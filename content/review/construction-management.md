@@ -1,0 +1,55 @@
+# Review log: construction-management
+
+Skeptical-PE review of all 20 prompts (every answer, alias, note and tier). Answers before: 720; after: 736.
+Changes: 2 cuts, 3 retiers, 39 fixes (aliases, notes, splits, verified additions). No prompt needed retiring.
+
+- **FIX** `cm-project-delivery-contract-type` / "Lump sum": added aliases "firm fixed price", "FFP" (federal FAR name for the same contract type).
+- **FIX** `cm-project-delivery-contract-type` / "Cost plus fixed fee": added at tier 3: the most common federal cost-reimbursement type was missing; distinct from the generic "Cost plus fee".
+- **RETIER** `cm-project-delivery-contract-type` / "Design-build-operate" 5→4: DBO is at least as common as DBOM (tier 3) in water and wastewater work; tier 5 overstates it.
+- **FIX** `cm-project-delivery-contract-type` / "Bridging": note reworded ("completes the design").
+- **FIX** `cm-bid-process-document-event` / "Buy America certification": note added: "Buy America" and the "Buy American" alias are different statutes; note now covers both so the alias is defensible.
+- **FIX** `cm-bid-process-document-event` / "Notice to proceed": added at tier 2: common closing step of the bid-award sequence (award, contract, bonds, NTP).
+- **FIX** `cm-estimate-type-cost-component` / "Direct cost": added at tier 1: basic direct/indirect split taught in every estimating course was missing.
+- **FIX** `cm-estimate-type-cost-component` / "Indirect cost": added at tier 1: see "Direct cost".
+- **FIX** `cm-cpm-calculation-term` / "Independent float": note corrected to the textbook definition (old wording "no matter how early or late the neighbors run" was imprecise).
+- **FIX** `cm-cpm-calculation-term` / "Critical path": added alias "longest path" (P6 "longest path" definition of the critical path).
+- **FIX** `cm-schedule-type-technique` / "Linear scheduling method": removed alias "march chart": not a widely recognized US synonym; could not verify.
+- **FIX** `cm-schedule-type-technique` / "Look-ahead schedule": added aliases "two-week lookahead", "2-week lookahead", "six-week lookahead".
+- **FIX** `cm-schedule-type-technique` / "Network diagram": added aliases "precedence diagram", "PDM", "precedence diagramming method".
+- **FIX** `cm-schedule-type-technique` / "Takt planning": added at tier 3: location-based technique now widely used on US building jobs.
+- **CUT** `cm-contract-clause-term` / "Choice of law": generic contract boilerplate, not construction-specific; it is covered by `eth-contract-element-clause`, and the two prompts were over the validator near-duplicate limit (51%).
+- **CUT** `cm-contract-clause-term` / "Integration clause": same reason as "Choice of law": generic boilerplate that duplicates `eth-contract-element-clause`.
+- **FIX** `cm-contract-clause-term` / "Prompt payment clause": added at tier 3: standard clause tied to federal and state prompt payment acts.
+- **FIX** `cm-bond-insurance-type` / "Contractor's professional liability": removed alias "CPrL": not a standard abbreviation; could not verify.
+- **FIX** `cm-construction-admin-document` / "Field order": removed alias "field directive": "field directive" is used by many agencies for a priced/unpriced work directive (CCD-like), not the no-cost field order.
+- **FIX** `cm-construction-admin-document` / "Commissioning report": removed alias "commissioning plan": the Cx plan is a different document; added as its own answer.
+- **FIX** `cm-construction-admin-document` / "Lien waiver": added at tier 2: routinely collected with every pay application.
+- **FIX** `cm-earthwork-mass-haul-term` / "Neat line": removed alias "pay line": pay line and neat line differ (rock and tunnel pay lines are often set outside the neat line).
+- **FIX** `cm-earthwork-mass-haul-term` / "Neat line": note reworded to stop equating neat line with pay line.
+- **FIX** `cm-equipment-production-cost-term` / "Effective grade": removed alias "total resistance": total resistance (lb) is a different quantity; added as its own answer.
+- **FIX** `cm-equipment-production-cost-term` / "Total resistance": added at tier 3: split out of "Effective grade".
+- **FIX** `cm-equipment-production-cost-term` / "Standby rate": removed alias "idle time": idle time is not the same thing as a standby rate.
+- **FIX** `cm-equipment-production-cost-term` / "Owning and operating cost": added at tier 2: the standard combined equipment cost term was missing.
+- **FIX** `cm-temporary-structure-work` / "Material hoist": renamed to "Construction hoist"; material and personnel hoists are different machines under OSHA 1926.552, so the old name with "personnel hoist" as alias equated two things.
+- **FIX** `cm-temporary-structure-work` / "Construction hoist": added alias "material hoist" (kept old name as alias).
+- **FIX** `cm-temporary-structure-work` / "Launching nose": removed alias "launching girder": a launching girder/gantry is a different machine (overhead erection gantry), not the nose on a launched girder.
+- **RETIER** `cm-construction-drawing-view` / "Orthographic projection" 4→3: taught in first-year engineering graphics; less obscure than tier 4.
+- **RETIER** `cm-construction-drawing-view` / "Perspective" 4→3: familiar to nearly every student from graphics courses.
+- **FIX** `cm-construction-drawing-view` / "Rebar placing drawings": removed alias "bar bending schedule": British term for a bar list, not a drawing type.
+- **FIX** `cm-construction-drawing-view` / "Structural drawings": added at tier 1: discipline drawing sets are among the first answers people give.
+- **FIX** `cm-construction-drawing-view` / "Architectural drawings": added at tier 1: see "Structural drawings".
+- **FIX** `cm-construction-drawing-view` / "Drainage plan": added at tier 3: standard civil sheet.
+- **FIX** `cm-green-building-rating-system` / "TRUE zero waste": removed alias "TRUE": "true" is an everyday word (and a banned word in the matcher); exact alias would let junk score.
+- **FIX** `cm-project-party-role` / "Contracting officer": added alias "CO" (standard federal abbreviation).
+- **FIX** `cm-project-party-role` / "Surveyor": added at tier 2: obvious project party was missing.
+- **FIX** `cm-claim-delay-dispute-resolution` / "Extended general conditions": added at tier 3: standard delay-damages claim element was missing.
+- **FIX** `cm-bim-term-tool` / "OpenRoads": added at tier 4: civil BIM tool, relevant to the audience.
+- **FIX** `cm-masterformat-division` / "Process Heating and Cooling": added at tier 5: verified MasterFormat division missing from the list.
+- **FIX** `cm-masterformat-division` / "Process Gas and Liquid Handling": added at tier 5: verified MasterFormat division missing from the list.
+- **FIX** `cm-construction-admin-document` / "Commissioning plan": added at tier 4: restored as its own answer after removing it as an alias of "Commissioning report".
+
+## Sources checked
+- CSI MasterFormat 2020 division numbers and titles: https://en.wikipedia.org/wiki/MasterFormat
+- AIA document numbers and titles (A201, A305, G702, G703, G704, G706, G707, G710, G714): AIA Contract Documents lists (content.aia.org synopses by series; help.aiacontracts.com)
+- OSHA 29 CFR 1926.552 (material vs personnel hoists): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.552
+- Textbook-level checks (CPM float definitions, EVM formulas, mass-haul terms, equipment production) against standard construction-engineering references; no change made where not confident.

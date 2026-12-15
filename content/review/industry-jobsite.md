@@ -1,0 +1,90 @@
+# Review log: industry-jobsite
+
+Skeptical-PE review of all 20 prompts (every answer, alias, note and tier). Answers before: 785; after: 811.
+Changes: 10 cuts, 0 retiers, 57 fixes (aliases, notes, splits, verified additions). No prompt needed retiring.
+
+- **FIX** `job-heavy-construction-equipment` / "Roller": added aliases "vibratory roller", "sheepsfoot roller", "padfoot roller", "smooth drum roller" (common roller types).
+- **FIX** `job-ppe-jobsite-safety-measure` / "Safety glasses": removed aliases "goggles", "safety goggles": goggles are a different PPE item; added as their own answer.
+- **FIX** `job-ppe-jobsite-safety-measure` / "Safety goggles": added at tier 1: split from "Safety glasses".
+- **FIX** `job-ppe-jobsite-safety-measure` / "Sidewalk shed": removed aliases "debris netting", "catch platform": debris netting and catch platforms are different measures from a sidewalk shed.
+- **FIX** `job-ppe-jobsite-safety-measure` / "Trench box": added at tier 2: classic physical safety measure missing from a broad prompt.
+- **FIX** `job-rigging-hardware-sling-hitch` / "Shackle": removed alias "clevis": a clevis is a different fitting; added as its own answer.
+- **FIX** `job-rigging-hardware-sling-hitch` / "Clevis": added at tier 3: split from "Shackle".
+- **FIX** `job-excavation-trench-safety` / "Plasticity test": removed alias "ribbon test": OSHA Appendix A plasticity test rolls 1/8 in. threads; the ribbon test is a different field texture test.
+- **FIX** `job-excavation-trench-safety` / "Five-foot rule": note now cites the paragraph (verified).
+- **FIX** `job-excavation-trench-safety` / "Twenty-foot rule": added at tier 4: verified on osha.gov trenching fact sheet and 2003 interpretation letter.
+- **FIX** `job-excavation-trench-safety` / "Unconfined compressive strength": added at tier 4: verified against Appendix A.
+- **FIX** `job-construction-trade` / "Framer": added at tier 1: one of the most common trade answers was missing.
+- **FIX** `job-construction-trade` / "HVAC technician": added at tier 2: common answer was missing.
+- **FIX** `job-jobsite-slang` / "Yellow iron": removed alias "iron": "iron" alone usually means structural steel (ironworkers), not heavy equipment.
+- **FIX** `job-jobsite-slang` / "Hoe ram": removed alias "hoe pack": a hoe pack is an excavator-mounted compactor, not a breaker.
+- **FIX** `job-jobsite-slang` / "Stick": note corrected: EMT conduit sticks are 10 ft, so "often 20 ft" was wrong for conduit.
+- **FIX** `job-jobsite-slang` / "Brain bucket": added at tier 2: widespread hard-hat slang.
+- **FIX** `job-jobsite-slang` / "Muck": added at tier 3: widespread excavation and tunneling slang.
+- **FIX** `job-hand-power-tool` / "Impact driver": removed alias "impact wrench": an impact wrench is a different tool; added as its own answer.
+- **FIX** `job-hand-power-tool` / "Impact wrench": added at tier 2: split from "Impact driver".
+- **FIX** `job-hand-power-tool` / "Rotary hammer": removed alias "hammer drill": a hammer drill is a different (clutch-type) tool; added as its own answer.
+- **FIX** `job-hand-power-tool` / "Hammer drill": added at tier 2: split from "Rotary hammer".
+- **FIX** `job-hand-power-tool` / "Trowel": added at tier 1: obvious hand tool was missing.
+- **FIX** `job-hand-power-tool` / "Screwdriver": added at tier 1: obvious hand tool was missing.
+- **FIX** `job-hand-power-tool` / "Adjustable wrench": added at tier 1: obvious hand tool was missing.
+- **FIX** `job-hand-power-tool` / "Wheelbarrow": added at tier 1: obvious jobsite tool was missing.
+- **FIX** `job-hand-power-tool` / "Bull float": added at tier 3: standard concrete finishing tool was missing.
+- **CUT** `job-concrete-truck-pump-term` / "Concrete bucket": placing by crane bucket is not a part of a truck or pump or a term for placing with one.
+- **CUT** `job-concrete-truck-pump-term` / "Buggy": placing by buggy is an alternative to the truck/pump, not placing with one.
+- **FIX** `job-concrete-truck-pump-term` / "Wear plate": removed alias "wear ring": the wear (cutting) ring is a separate part that seals against the wear plate.
+- **FIX** `job-concrete-truck-pump-term` / "Material cylinders": removed alias "concrete cylinders": "concrete cylinders" means test cylinders to nearly everyone.
+- **FIX** `job-concrete-truck-pump-term` / "Rock valve": added at tier 5: the other common pump valve design besides the S-valve.
+- **FIX** `job-jobsite-hazard` / "Hexavalent chromium": note added cement source.
+- **FIX** `job-jobsite-hazard` / "Fire": added at tier 2: basic hazard (hot work, fuel) was missing; exact-name hit on the sweep word "fire" is legitimate.
+- **FIX** `job-jobsite-hazard` / "Drowning": added at tier 3: covered by OSHA 1926.106; was missing.
+- **CUT** `job-construction-staking-mark` / "Cut sheet": a cut sheet is an office document, not a stake, mark or note on a stake.
+- **CUT** `job-construction-staking-mark` / "Machine control": a grading method, not a stake, mark or note.
+- **FIX** `job-construction-staking-mark` / "Back of curb": removed alias "BC": "BC" on a stake usually means beginning of curve.
+- **FIX** `job-construction-staking-mark` / "Point of curvature": added aliases "BC", "beginning of curve" (BC is the common stake abbreviation).
+- **FIX** `job-construction-staking-mark` / "Point of tangency": added aliases "EC", "end of curve".
+- **FIX** `job-safety-program-document` / "Excavation permit": removed alias "trench permit": core key "trench" let the bare word "trench" score tier 4.
+- **FIX** `job-scaffold-ladder-type` / "Step stool": added at tier 3: OSHA 1926.1050 ladder type, verified.
+- **FIX** `job-scaffold-ladder-type` / "Extension trestle ladder": added at tier 5: OSHA 1926.1050 ladder type, verified.
+- **FIX** `job-scaffold-ladder-type` / "Form scaffold": added at tier 5: verified OSHA scaffold type.
+- **FIX** `job-scaffold-ladder-type` / "Repair bracket scaffold": added at tier 5: verified OSHA scaffold type.
+- **FIX** `job-scaffold-ladder-type` / "Lean-to scaffold": note now cites the paragraph.
+- **CUT** `job-site-logistics-plan-item` / "Hoist runback?": unclear term with a stray "?"; not a recognized logistics-plan item.
+- **CUT** `job-site-logistics-plan-item` / "Laydown sequencing": a planning concept, not something drawn on the plan.
+- **FIX** `job-site-logistics-plan-item` / "Material hoist": renamed to "Construction hoist"; material and personnel hoists differ (OSHA 1926.552); aliases now "material hoist", "personnel hoist", "buck hoist", "construction elevator".
+- **FIX** `job-site-logistics-plan-item` / "Property line": added at tier 2: shown on every logistics plan; was missing.
+- **FIX** `job-site-logistics-plan-item` / "Power line clearance zone": added at tier 4: common logistics-plan callout.
+- **FIX** `job-site-logistics-plan-item` / "Truck queuing area": added at tier 4: common urban logistics callout.
+- **FIX** `job-site-logistics-plan-item` / "Crane assembly area": added at tier 5: tier 5 deep cut to replace the two cut items.
+- **FIX** `job-site-logistics-plan-item` / "Inlet protection": added at tier 5: erosion-control item routinely shown on logistics plans.
+- **CUT** `job-fastener-concrete-anchor` / "Rock bolt": ground reinforcement in rock, not a construction fastener or concrete anchor.
+- **FIX** `job-fastener-concrete-anchor` / "High-strength bolt": added at tier 2: structural steel fastener was missing.
+- **FIX** `job-fastener-concrete-anchor` / "Threaded rod": added at tier 2: common fastener was missing.
+- **FIX** `job-fastener-concrete-anchor` / "Staple": added at tier 2: common fastener was missing.
+- **CUT** `job-demolition-method-equipment` / "Asbestos abatement": a pre-demolition hazmat activity, not a demolition method or equipment.
+- **CUT** `job-demolition-method-equipment` / "Hazardous materials inspection": a pre-demolition survey, not a method or equipment.
+- **CUT** `job-demolition-method-equipment` / "Engineering survey": an OSHA pre-demolition requirement (1926.850(a)), not a method or equipment.
+- **FIX** `job-demolition-method-equipment` / "Sledgehammer": added at tier 1: obvious hand demolition tool was missing.
+- **FIX** `job-demolition-method-equipment` / "Manual demolition": added at tier 2: basic method was missing (named "Manual" so the bare word "hand" cannot score).
+- **FIX** `job-demolition-method-equipment` / "Mobile crusher": added at tier 3: common demolition-recycling equipment.
+- **FIX** `job-construction-permit-inspection` / "Zoning permit": added at tier 2: common permit was missing.
+- **FIX** `job-construction-permit-inspection` / "Tree removal permit": added at tier 3: common local permit was missing.
+- **FIX** `job-hand-power-tool` / "Bull float": added alias "float" (the bare word already partially matched; made explicit).
+
+## Not added (sweep collision; proposed for content/sweep-allow.json)
+- "Competent person" in `job-excavation-trench-safety` (tier 1): the classic trench answer (1926.650(b), does the 1926.651(k) daily inspections), but the sweep word "person" partially matches it. Proposed allow-list key `person|job-excavation-trench-safety`, reason: "'person' typed alone in a trench-safety prompt can only mean the OSHA competent person".
+- "Boatswains' chair" in `job-scaffold-ladder-type` (tier 4, an OSHA 1926.450(b) scaffold type): the sweep word "chair" partially matches it. Proposed allow-list key `chair|job-scaffold-ladder-type`, reason: "the boatswains' chair is literally the 'chair' scaffold".
+
+## Sources checked
+- OSHA 1926.450 scaffold definitions: https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.450
+- OSHA 1926.451(f)(2) lean-to/shore scaffold prohibition: https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.451
+- OSHA 1926.1050 ladder definitions: https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1050
+- OSHA 1926.651 (egress 4 ft / 25 ft, spoil 2 ft, competent-person inspections, atmosphere testing): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.651
+- OSHA 1926.652 (5 ft rule, PE-designed systems): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.652
+- OSHA Subpart P Appendix A (soil types, UCS thresholds, manual tests): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartPAppA
+- OSHA trenching fact sheet (20 ft PE-design rule): https://www.osha.gov/sites/default/files/publications/trench_excavation_fs.pdf
+- OSHA 1926.552 hoists: https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.552
+
+## Curation (after review)
+- **FIX** `job-excavation-trench-safety` / "Competent person": restored at tier 1 (OSHA 1926.650(b)); allow-listed "person" in `content/sweep-allow.json`, since in a trench-safety prompt it can only mean this.
+- **FIX** `job-scaffold-ladder-type` / "Boatswain's chair": restored at tier 4 (OSHA 1926.450(b)); allow-listed "chair".
