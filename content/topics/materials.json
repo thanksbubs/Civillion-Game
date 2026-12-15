@@ -243,15 +243,16 @@
           "note": "Puts hydration on hold for hours; used to keep returned concrete or long hauls usable."
         },
         {
-          "name": "Crystalline admixture",
+          "name": "Permeability-reducing admixture",
           "tier": 4,
           "aliases": [
-            "crystalline waterproofing",
-            "permeability-reducing admixture",
             "PRA",
-            "PRAH"
+            "PRAH",
+            "PRAN",
+            "crystalline admixture",
+            "crystalline waterproofing"
           ],
-          "note": "Forms insoluble crystals in pores and cracks to reduce permeability."
+          "note": "ACI 212.3R class that includes crystalline admixtures, which grow insoluble crystals in pores and cracks."
         },
         {
           "name": "Latex",
@@ -464,6 +465,15 @@
           ]
         },
         {
+          "name": "High-performance concrete",
+          "tier": 2,
+          "aliases": [
+            "HPC",
+            "high performance concrete"
+          ],
+          "note": "Engineered for special performance such as durability or early strength, not just high strength."
+        },
+        {
           "name": "Roller-compacted concrete",
           "tier": 3,
           "aliases": [
@@ -477,7 +487,7 @@
           "aliases": [
             "UHPC"
           ],
-          "note": "Strengths above roughly 20 ksi, dense paste and steel fibers."
+          "note": "ACI 239 sets a specified strength of at least 22 ksi (150 MPa); dense paste plus steel fibers."
         },
         {
           "name": "Flowable fill",
@@ -546,6 +556,17 @@
             "AC"
           ],
           "note": "Aggregate bound by asphalt binder: the 'blacktop' mix."
+        },
+        {
+          "name": "Lean concrete",
+          "tier": 3,
+          "aliases": [
+            "lean mix",
+            "lean concrete base",
+            "blinding concrete",
+            "mud mat"
+          ],
+          "note": "Low-cement mix used for blinding, mud mats, fill and pavement base."
         },
         {
           "name": "Engineered cementitious composite",
@@ -958,16 +979,6 @@
           "note": "Lateral confinement (as from spirals) raises apparent compressive strength."
         },
         {
-          "name": "Testing machine stiffness",
-          "tier": 5,
-          "aliases": [
-            "machine stiffness",
-            "platen stiffness",
-            "eccentric loading"
-          ],
-          "note": "Machine stiffness, platen condition and alignment change the measured strength."
-        },
-        {
           "name": "Vacuum dewatering",
           "tier": 5,
           "aliases": [
@@ -1207,22 +1218,6 @@
           "note": "Low-carbon, rapid-setting cement built on ye'elimite instead of alite."
         },
         {
-          "name": "Magnesium phosphate cement",
-          "tier": 5,
-          "aliases": [
-            "MPC"
-          ],
-          "note": "Very fast-setting cement used for rapid repairs."
-        },
-        {
-          "name": "Sorel cement",
-          "tier": 5,
-          "aliases": [
-            "magnesium oxychloride cement"
-          ],
-          "note": "Magnesia and magnesium chloride; used for flooring, not water-resistant."
-        },
-        {
           "name": "Geopolymer cement",
           "tier": 5,
           "aliases": [
@@ -1308,7 +1303,9 @@
           "aliases": [
             "split cylinder test",
             "split tensile",
-            "Brazilian test"
+            "Brazilian test",
+            "tensile strength",
+            "splitting tensile test"
           ]
         },
         {
@@ -2144,23 +2141,25 @@
           "name": "Monocarbonate",
           "tier": 5,
           "aliases": [
-            "hemicarbonate",
             "carboaluminate"
           ],
-          "note": "Forms when limestone is in the cement."
+          "note": "Calcium monocarboaluminate; forms when limestone is in the cement."
         },
         {
           "name": "Tobermorite",
           "tier": 5,
-          "aliases": [
-            "jennite"
-          ],
-          "note": "Crystalline minerals used as models for C-S-H structure."
+          "aliases": [],
+          "note": "Crystalline calcium silicate hydrate used as a structural model for C-S-H."
         },
         {
           "name": "Syngenite",
           "tier": 5,
           "note": "Potassium-calcium sulfate that can cause early stiffening."
+        },
+        {
+          "name": "Jennite",
+          "tier": 5,
+          "note": "Calcium-rich crystalline C-S-H mineral; with tobermorite, a model for C-S-H gel."
         }
       ]
     },
@@ -2305,8 +2304,7 @@
           "aliases": [
             "deleterious substances",
             "clay lumps",
-            "friable particles",
-            "organic impurities"
+            "friable particles"
           ]
         },
         {
@@ -2427,8 +2425,7 @@
           "name": "Aggregate crushing value",
           "tier": 5,
           "aliases": [
-            "ACV",
-            "ten percent fines"
+            "ACV"
           ],
           "note": "British-style strength test crushing aggregate in a cylinder."
         },
@@ -3284,7 +3281,7 @@
         },
         {
           "name": "Specific gravity",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "SG",
             "relative density"
@@ -3405,11 +3402,9 @@
           "name": "Creep",
           "tier": 3,
           "aliases": [
-            "duration of load",
-            "load duration",
-            "DOL"
+            "creep deflection"
           ],
-          "note": "Wood carries more short-term load than long-term load; hence load duration factors."
+          "note": "Deflection keeps growing under sustained load, more so in green or wet wood."
         },
         {
           "name": "Thermal conductivity",
@@ -3483,6 +3478,16 @@
             "longitudinal shrinkage"
           ],
           "note": "Tangential shrinkage is about twice radial; longitudinal is tiny."
+        },
+        {
+          "name": "Duration of load",
+          "tier": 3,
+          "aliases": [
+            "load duration",
+            "DOL",
+            "load duration effect"
+          ],
+          "note": "Wood carries more short-term than long-term load; hence the NDS load duration factor CD."
         },
         {
           "name": "Coefficient of thermal expansion",
@@ -3562,12 +3567,12 @@
           "note": "Basis of capacitance-type moisture meters."
         },
         {
-          "name": "Treatability",
+          "name": "Permeability",
           "tier": 5,
           "aliases": [
-            "permeability"
+            "treatability"
           ],
-          "note": "How easily preservatives penetrate a species."
+          "note": "Governs how easily preservatives penetrate; heartwood of many species resists treatment."
         }
       ]
     },
@@ -3751,11 +3756,9 @@
           "tier": 4,
           "aliases": [
             "MDO",
-            "high-density overlay",
-            "HDO",
             "overlaid plywood"
           ],
-          "note": "Resin-paper faced plywood for signs and concrete forms."
+          "note": "Resin-treated paper face on plywood; a paintable surface for signs and forms."
         },
         {
           "name": "Waferboard",
@@ -3794,6 +3797,15 @@
           "aliases": [
             "Baltic birch"
           ]
+        },
+        {
+          "name": "High-density overlay",
+          "tier": 4,
+          "aliases": [
+            "HDO",
+            "HDO plywood"
+          ],
+          "note": "Hard resin-fiber face on plywood for high-reuse concrete forms."
         },
         {
           "name": "Scrimber",
@@ -3908,7 +3920,7 @@
         },
         {
           "name": "Decay",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "rot",
             "fungal decay",
@@ -4186,23 +4198,6 @@
           ]
         },
         {
-          "name": "Fire-retardant treatment",
-          "tier": 2,
-          "aliases": [
-            "fire-retardant treated",
-            "FRT",
-            "fire retardant"
-          ]
-        },
-        {
-          "name": "Kiln drying",
-          "tier": 2,
-          "aliases": [
-            "kiln dried",
-            "KD"
-          ]
-        },
-        {
           "name": "Copper naphthenate",
           "tier": 2,
           "aliases": [
@@ -4259,15 +4254,6 @@
           "note": "Ammonia carrier for hard-to-treat western species like Douglas-fir."
         },
         {
-          "name": "Heat treatment",
-          "tier": 3,
-          "aliases": [
-            "heat-treated",
-            "HT"
-          ],
-          "note": "Kills pests; required for wood packaging in international shipping."
-        },
-        {
           "name": "Thermal modification",
           "tier": 3,
           "aliases": [
@@ -4318,13 +4304,6 @@
             "field treatment"
           ],
           "note": "For cut ends and field-drilled holes."
-        },
-        {
-          "name": "Linseed oil",
-          "tier": 4,
-          "aliases": [
-            "boiled linseed oil"
-          ]
         },
         {
           "name": "Sodium silicate",
@@ -4548,8 +4527,7 @@
           "name": "Insulating blankets",
           "tier": 3,
           "aliases": [
-            "curing blankets",
-            "heated enclosure"
+            "curing blankets"
           ]
         },
         {
@@ -4591,7 +4569,6 @@
           "name": "Vibrating screed",
           "tier": 4,
           "aliases": [
-            "roller screed",
             "truss screed"
           ]
         },
@@ -4620,6 +4597,15 @@
           "aliases": [
             "mag float"
           ]
+        },
+        {
+          "name": "Roller screed",
+          "tier": 4,
+          "aliases": [
+            "tube screed",
+            "roller tube screed"
+          ],
+          "note": "A spinning tube rolled along the forms to strike off the surface."
         },
         {
           "name": "Highway straightedge",
@@ -5095,8 +5081,7 @@
           "name": "Absolute viscosity",
           "tier": 2,
           "aliases": [
-            "capillary viscometer",
-            "kinematic viscosity"
+            "capillary viscometer"
           ]
         },
         {
@@ -5185,6 +5170,14 @@
             "TFOT",
             "thin film oven"
           ]
+        },
+        {
+          "name": "Kinematic viscosity",
+          "tier": 3,
+          "aliases": [
+            "kinematic viscosity test"
+          ],
+          "note": "Capillary viscometer test of binder at 275 F (135 C), reported in centistokes."
         },
         {
           "name": "Dynamic modulus",
@@ -5890,8 +5883,7 @@
           "name": "Spectral analysis of surface waves",
           "tier": 5,
           "aliases": [
-            "SASW",
-            "MASW"
+            "SASW"
           ],
           "note": "Surface-wave dispersion gives stiffness versus depth of pavements and decks."
         },
@@ -6085,8 +6077,7 @@
           "tier": 3,
           "aliases": [
             "epoxy overlay",
-            "thin polymer overlay",
-            "thin bonded overlay"
+            "thin polymer overlay"
           ]
         },
         {
@@ -6096,7 +6087,7 @@
             "embedded anodes",
             "sacrificial anodes"
           ],
-          "note": "Zinc anodes tied to rebar in patches to stop ring-anode corrosion around them."
+          "note": "Zinc anodes tied to the rebar in patches to curb ring-anode (halo) corrosion around the repair."
         },
         {
           "name": "Cathodic protection",

@@ -564,7 +564,7 @@
         {
           "name": "Capillary fringe",
           "tier": 3,
-          "note": "Saturated zone just above the water table held by capillarity."
+          "note": "Nearly saturated layer just above the water table, held up by capillarity."
         },
         {
           "name": "Flowing artesian aquifer",
@@ -1016,7 +1016,7 @@
         },
         {
           "name": "Hybrid doctrine",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "California doctrine",
             "mixed system",
@@ -1131,7 +1131,7 @@
           "aliases": [
             "pueblo water rights"
           ],
-          "note": "Spanish/Mexican-era municipal rights recognized in California and New Mexico."
+          "note": "Spanish/Mexican-era municipal rights; upheld for Los Angeles and San Diego."
         },
         {
           "name": "Prescriptive water rights",
@@ -1601,10 +1601,18 @@
         },
         {
           "name": "Lag time",
-          "tier": 4,
+          "tier": 3,
           "aliases": [
             "basin lag",
             "watershed lag"
+          ]
+        },
+        {
+          "name": "Basin relief",
+          "tier": 3,
+          "aliases": [
+            "relief",
+            "total relief"
           ]
         },
         {
@@ -1645,14 +1653,6 @@
             "channel frequency"
           ],
           "note": "Number of stream segments per unit area."
-        },
-        {
-          "name": "Basin relief",
-          "tier": 5,
-          "aliases": [
-            "relief",
-            "total relief"
-          ]
         },
         {
           "name": "Ruggedness number",
@@ -2089,7 +2089,7 @@
             "Espey",
             "Espey 10-minute unit hydrograph"
           ],
-          "note": "Urban synthetic UH from Texas watersheds."
+          "note": "Synthetic 10-minute unit hydrograph for urban watersheds (Espey, Altman and Graves, 1977)."
         },
         {
           "name": "Peak rate factor",
@@ -2226,7 +2226,7 @@
         },
         {
           "name": "Philip equation",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "Philip"
           ],
@@ -2363,7 +2363,7 @@
         },
         {
           "name": "Penman-Monteith",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "Penman-Monteith equation",
             "FAO Penman-Monteith",
@@ -2450,7 +2450,7 @@
         },
         {
           "name": "Priestley-Taylor",
-          "tier": 2
+          "tier": 3
         },
         {
           "name": "Eddy covariance",
@@ -2653,7 +2653,6 @@
           "name": "Hydrologic risk",
           "tier": 2,
           "aliases": [
-            "risk",
             "risk of exceedance"
           ]
         },
@@ -2738,11 +2737,10 @@
           "name": "Bulletin 17C",
           "tier": 3,
           "aliases": [
-            "Bulletin 17B",
             "17C",
             "B17C"
           ],
-          "note": "USGS guidelines for flood frequency (LP3 with regional skew)."
+          "note": "USGS 2018 flood-frequency guidelines: LP3 fit by the expected moments algorithm."
         },
         {
           "name": "Skew coefficient",
@@ -2768,6 +2766,15 @@
           "aliases": [
             "National Flood Insurance Program"
           ]
+        },
+        {
+          "name": "Bulletin 17B",
+          "tier": 4,
+          "aliases": [
+            "17B",
+            "B17B"
+          ],
+          "note": "The 1982 USGS flood-frequency guidelines, replaced by Bulletin 17C."
         },
         {
           "name": "Generalized extreme value",
@@ -3067,10 +3074,7 @@
         },
         {
           "name": "Intrinsic permeability",
-          "tier": 3,
-          "aliases": [
-            "permeability"
-          ]
+          "tier": 3
         },
         {
           "name": "Image well method",
@@ -3177,10 +3181,17 @@
           "name": "Leakance",
           "tier": 5,
           "aliases": [
-            "leakage factor",
             "leakage coefficient"
           ],
           "note": "Vertical conductivity of a confining bed over its thickness."
+        },
+        {
+          "name": "Leakage factor",
+          "tier": 5,
+          "aliases": [
+            "Hantush leakage factor"
+          ],
+          "note": "Hantush's B = √(Tb'/K'), a length that scales drawdown in a leaky aquifer."
         },
         {
           "name": "Distance-drawdown method",
@@ -3328,6 +3339,14 @@
           ]
         },
         {
+          "name": "Normal pool",
+          "tier": 2,
+          "aliases": [
+            "normal pool elevation",
+            "normal water surface"
+          ]
+        },
+        {
           "name": "Storage-outflow curve",
           "tier": 3,
           "aliases": [
@@ -3417,14 +3436,6 @@
             "spillway design flood"
           ],
           "note": "Flood used to size a dam's spillway and freeboard."
-        },
-        {
-          "name": "Normal pool",
-          "tier": 2,
-          "aliases": [
-            "normal pool elevation",
-            "normal water surface"
-          ]
         },
         {
           "name": "Straddle-stagger",
@@ -3525,13 +3536,6 @@
           ]
         },
         {
-          "name": "Fuse plug",
-          "tier": 2,
-          "aliases": [
-            "fuse plug spillway"
-          ]
-        },
-        {
           "name": "Stilling basin",
           "tier": 2
         },
@@ -3557,6 +3561,13 @@
           "tier": 2,
           "aliases": [
             "radial gate"
+          ]
+        },
+        {
+          "name": "Fuse plug",
+          "tier": 3,
+          "aliases": [
+            "fuse plug spillway"
           ]
         },
         {
@@ -4251,8 +4262,7 @@
           "name": "Silt fence J-hook",
           "tier": 5,
           "aliases": [
-            "J-hook",
-            "smile"
+            "J-hook"
           ],
           "note": "Curved silt fence segments that pond water instead of letting it run along the fence."
         },
@@ -4679,8 +4689,7 @@
           "name": "Standardized Runoff Index",
           "tier": 4,
           "aliases": [
-            "SRI",
-            "Standardized Streamflow Index"
+            "SRI"
           ]
         },
         {
@@ -4837,9 +4846,13 @@
         },
         {
           "name": "WaterGEMS",
+          "tier": 3
+        },
+        {
+          "name": "WaterCAD",
           "tier": 3,
           "aliases": [
-            "WaterCAD"
+            "Bentley WaterCAD"
           ]
         },
         {
@@ -4906,11 +4919,6 @@
           "aliases": [
             "ResSim"
           ]
-        },
-        {
-          "name": "HEC-DSS",
-          "tier": 4,
-          "note": "Data storage system used by the HEC programs."
         },
         {
           "name": "SRH-2D",

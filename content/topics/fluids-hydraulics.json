@@ -380,7 +380,6 @@
           "name": "Technical atmosphere",
           "tier": 4,
           "aliases": [
-            "at",
             "kgf/cm2",
             "kilogram-force per square centimeter"
           ],
@@ -608,7 +607,7 @@
           "aliases": [
             "ion gauge"
           ],
-          "note": "For ultra-high vacuum."
+          "note": "For high and ultra-high vacuum."
         },
         {
           "name": "Deadweight tester",
@@ -657,7 +656,8 @@
           "name": "Steel",
           "tier": 0,
           "aliases": [
-            "commercial steel"
+            "commercial steel",
+            "carbon steel"
           ]
         },
         {
@@ -751,7 +751,7 @@
           "aliases": [
             "drawn tube"
           ],
-          "note": "The smoothest entry on the Moody chart's roughness table."
+          "note": "Smoothest commercial entry on Moody's 1944 roughness table (ε ≈ 0.000005 ft)."
         },
         {
           "name": "Brass",
@@ -1081,6 +1081,16 @@
           "aliases": [
             "Ernst Mach"
           ]
+        },
+        {
+          "name": "Gardner Williams",
+          "tier": 4,
+          "aliases": [
+            "Williams",
+            "Gardner S. Williams",
+            "Gardner Stewart Williams"
+          ],
+          "note": "Co-author with Allen Hazen of the Hazen-Williams formula."
         },
         {
           "name": "Hagen",
@@ -1476,7 +1486,7 @@
           "aliases": [
             "Rouse parameter"
           ],
-          "note": "Settling velocity over shear velocity; sets the suspended sediment profile."
+          "note": "Settling velocity over (von Kármán constant × shear velocity); sets the suspended sediment profile."
         },
         {
           "name": "Peclet number",
@@ -1847,6 +1857,15 @@
           ]
         },
         {
+          "name": "Water hammer pressure",
+          "tier": 3,
+          "aliases": [
+            "surge pressure",
+            "Joukowsky pressure"
+          ],
+          "note": "Pressure rise from sudden valve closure, about rho·c·ΔV."
+        },
+        {
           "name": "Turbine head",
           "tier": 4,
           "aliases": [
@@ -1884,15 +1903,6 @@
           "note": "Upward water pressure under a dam or slab."
         },
         {
-          "name": "Water hammer pressure",
-          "tier": 5,
-          "aliases": [
-            "surge pressure",
-            "Joukowsky pressure"
-          ],
-          "note": "Pressure rise from sudden valve closure, about rho·c·ΔV."
-        },
-        {
           "name": "Osmotic pressure",
           "tier": 5
         },
@@ -1902,10 +1912,6 @@
         },
         {
           "name": "Stagnation head",
-          "tier": 5
-        },
-        {
-          "name": "Partial pressure",
           "tier": 5
         },
         {
@@ -2028,7 +2034,7 @@
         },
         {
           "name": "Subcritical",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "tranquil",
             "subcritical flow",
@@ -2037,7 +2043,7 @@
         },
         {
           "name": "Supercritical",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "rapid",
             "shooting",
@@ -2292,19 +2298,19 @@
           ]
         },
         {
+          "name": "Manning's equation",
+          "tier": 2,
+          "aliases": [
+            "Manning"
+          ]
+        },
+        {
           "name": "Hagen-Poiseuille law",
           "tier": 3,
           "aliases": [
             "Poiseuille's law",
             "Poiseuille",
             "Hagen-Poiseuille equation"
-          ]
-        },
-        {
-          "name": "Manning's equation",
-          "tier": 3,
-          "aliases": [
-            "Manning"
           ]
         },
         {
@@ -2354,7 +2360,7 @@
         },
         {
           "name": "Colebrook equation",
-          "tier": 4,
+          "tier": 3,
           "aliases": [
             "Colebrook-White",
             "Colebrook"
@@ -2599,10 +2605,15 @@
         {
           "name": "Coupling",
           "tier": 3,
-          "aliases": [
-            "union"
-          ],
           "note": "Usually a very small loss."
+        },
+        {
+          "name": "Union",
+          "tier": 4,
+          "aliases": [
+            "pipe union"
+          ],
+          "note": "Three-piece fitting that lets pipe be disconnected; a very small loss like a coupling."
         },
         {
           "name": "Angle valve",
@@ -3259,15 +3270,6 @@
           ]
         },
         {
-          "name": "Minor loss coefficient",
-          "tier": 2,
-          "aliases": [
-            "K factor",
-            "loss coefficient",
-            "K"
-          ]
-        },
-        {
           "name": "Hydraulic grade line",
           "tier": 2,
           "aliases": [
@@ -3387,9 +3389,16 @@
           "name": "WaterGEMS",
           "tier": 4,
           "aliases": [
-            "WaterCAD",
             "Bentley WaterGEMS"
           ]
+        },
+        {
+          "name": "WaterCAD",
+          "tier": 4,
+          "aliases": [
+            "Bentley WaterCAD"
+          ],
+          "note": "Bentley's water distribution modeling program; WaterGEMS is its GIS-integrated sibling."
         },
         {
           "name": "Method of balancing flows",
@@ -3638,9 +3647,16 @@
           "name": "Lead-lag",
           "tier": 4,
           "aliases": [
-            "duty-standby",
             "lead/lag pumps"
           ]
+        },
+        {
+          "name": "Duty-standby",
+          "tier": 4,
+          "aliases": [
+            "duty/standby"
+          ],
+          "note": "One pump runs while an identical pump is held in reserve."
         },
         {
           "name": "Dry well",
@@ -3686,7 +3702,7 @@
           "aliases": [
             "NPSH margin ratio"
           ],
-          "note": "Extra NPSH available above required, often 1.1 to 1.5 ×."
+          "note": "NPSH available minus NPSH required, often stated as the ratio NPSHA/NPSHR."
         }
       ]
     },
@@ -3814,7 +3830,7 @@
         },
         {
           "name": "Duckbill weir",
-          "tier": 3
+          "tier": 4
         },
         {
           "name": "Piano key weir",
@@ -4055,7 +4071,7 @@
         },
         {
           "name": "Fuse plug",
-          "tier": 5,
+          "tier": 4,
           "note": "Erodible embankment section that washes out at a set level."
         },
         {
@@ -4532,6 +4548,14 @@
           "note": "Low-head axial turbine with the generator in a bulb in the flow."
         },
         {
+          "name": "Water wheel",
+          "tier": 3,
+          "aliases": [
+            "overshot wheel",
+            "undershot wheel"
+          ]
+        },
+        {
           "name": "Turgo turbine",
           "tier": 4,
           "aliases": [
@@ -4586,14 +4610,6 @@
         {
           "name": "Lobe pump",
           "tier": 4
-        },
-        {
-          "name": "Water wheel",
-          "tier": 4,
-          "aliases": [
-            "overshot wheel",
-            "undershot wheel"
-          ]
         },
         {
           "name": "Gorlov helical turbine",
