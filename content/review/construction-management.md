@@ -53,3 +53,22 @@ Changes: 2 cuts, 3 retiers, 39 fixes (aliases, notes, splits, verified additions
 - AIA document numbers and titles (A201, A305, G702, G703, G704, G706, G707, G710, G714): AIA Contract Documents lists (content.aia.org synopses by series; help.aiacontracts.com)
 - OSHA 29 CFR 1926.552 (material vs personnel hoists): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.552
 - Textbook-level checks (CPM float definitions, EVM formulas, mass-haul terms, equipment production) against standard construction-engineering references; no change made where not confident.
+
+## Verification pass
+Verify-or-cut pass over the items the review checked only against "textbook-level" references (CPM float and EVM formulas, mass-haul terms), plus a spot check of 10 tier-4/5 answers. No cuts, no changes.
+
+Verified:
+- EVM formulas and terms ("Cost performance index", "Schedule performance index", "Critical ratio" = CPI x SPI): https://www.pmi.org/learning/library/earned-value-analysis-forecast-outcomes-7898
+- "Earned schedule" (Lipke 2003; fixes SPI ending at 1.0) and "SPI(t)": https://en.wikipedia.org/wiki/Earned_schedule
+- "ANSI/EIA-748" (32 guidelines) and "C/SCSC" (1967 DoD, 35 criteria): https://en.wikipedia.org/wiki/Earned_value_management
+- Mass-haul terms ("Mass haul diagram", "Balance point", "Balance line", "Overhaul", "Free haul", average haul): https://www.webpages.uidaho.edu/niatt_labmanual/Chapters/roadwaydesign/theoryandconcepts/Earthwork.htm; "Bruckner curve" alias (Bruckner, 1870s): https://mghnasiri.github.io/MathematicalModeling/applications/construction-earthmoving.html
+- Spot check: "Eichleay formula" (ASBCA No. 5183, 1960; unabsorbed home office overhead): https://law.justia.com/cases/federal/appellate-courts/F3/105/1418/598970/
+- Spot check: "Severin doctrine" (Severin v. United States, 1943): https://en.wikipedia.org/wiki/Severin_doctrine
+- Spot check: "Liquidating agreement": https://www.americanbar.org/groups/construction_industry/resources/under-construction/archive/liquidating-agreements-bridging-contractual-gap/
+- Spot check: "Contract Disputes Act" (1978): https://en.wikipedia.org/wiki/Contract_Disputes_Act_of_1978
+- Spot check: "Perch" (16.5 x 1.5 x 1 ft = 24.75 cu ft): https://chestofbooks.com/architecture/Building-Construction-V2/Measurement-Of-Stonework.html
+- Spot check: "EP 1110-1-8" (USACE equipment ownership and operating expense schedule): https://webcf.waybackmachine.org/web/20231010135257/http://www.usace.army.mil/Cost-Engineering/EP1110-1-8
+- Spot check: "Escrow bid documents" (AASHTO Guide Spec 103.08 model): https://www.fhwa.dot.gov/construction/contracts/881201.cfm and https://dot.alaska.gov/stwddes/dcspubs/assets/pdf/directives/25/052825_Escrow.pdf
+- Spot check: "C/SCSC" and "ANSI/EIA-748" (see above)
+- Spot check: "Critical ratio" (see above)
+- Spot check: "Earned schedule" (see above)

@@ -49,3 +49,27 @@ Changes: 21 cuts, 1 retier, 14 fixes (additions are logged as FIX).
 - Ferry Borges-Castanheta model: JCSS Probabilistic Model Code, Part 2 general principles.
 - Percent within limits / AASHTO R 9: WVDOH MP 401.13.50, INDOT 588 testing, FAA EB-56.
 - Bulletin 17C (LP3), Wakeby (Houghton), Hilber-Hughes-Taylor (1977), Dormand-Prince/ode45, Hasofer-Lind, Ditlevsen bounds, versine/exsecant curve formulas, Reuleaux/Steinmetz formulas: checked against standard references; left unchanged.
+
+## Verification pass
+Verify-or-cut pass over the items the review "checked against standard references" without a URL, plus a spot check of 11 tier-4/5 answers. No cuts or fixes were needed.
+
+Verified:
+- `mth-probability-distribution` / "Log-Pearson Type III" (Bulletin 17C): https://pubs.usgs.gov/publication/tm4B5
+- "Wakeby distribution" (five parameters, defined by its quantile function; Houghton 1978, flood flows): https://en.wikipedia.org/wiki/Wakeby_distribution
+- "HHT-alpha method" (Hilber, Hughes and Taylor 1977; Newmark family with numerical dissipation): https://escholarship.org/content/qt18z548gt/qt18z548gt_noSplash_6be5848661ddcaf30147227177365b6a.pdf
+- "Dormand-Prince" (default method of MATLAB ode45): https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method
+- "Hasofer-Lind index" (1974, invariant index in standard normal space) and "Ditlevsen bounds" (1979, narrow reliability bounds for systems): https://openturns.github.io/openturns/1.16/_sources/theory/reliability_sensitivity/reliability_index.rst.txt, https://vbn.aau.dk/files/217412911/Chapter_124_System_Reliability.pdf
+- "Versine" (M = R·vers(Δ/2)) and "Exsecant" (E = R·exsec(Δ/2)): https://en.wikipedia.org/wiki/Versine, https://engineering.purdue.edu/%7Ece361/JFRICKER/HW/HC_02fHW6.pdf
+- "Reuleaux triangle" (area (π − √3)s²/2): https://en.wikipedia.org/wiki/Reuleaux_triangle
+- "Steinmetz solid" (volume 16r³/3): https://en.wikipedia.org/wiki/Steinmetz_solid
+- Spot check: "Hilbert matrix" (entries 1/(i + j − 1), ill-conditioned): https://en.wikipedia.org/wiki/Hilbert_matrix
+- Spot check: "Trimean" ((Q1 + 2·median + Q3)/4): https://en.wikipedia.org/wiki/Trimean
+- Spot check: "Chord function" (crd θ = 2 sin(θ/2); Ptolemy's table of chords): https://en.wikipedia.org/wiki/Chord_(geometry)
+- Spot check: "Durand-Kerner method" (Weierstrass method, all roots at once): https://en.wikipedia.org/wiki/Durand%E2%80%93Kerner_method
+- Spot check: "Lilliefors test": https://en.wikipedia.org/wiki/Lilliefors_test
+- Spot check: "Chauvenet's criterion": https://en.wikipedia.org/wiki/Chauvenet%27s_criterion
+- Spot check: "Prismoid" (V = L(A1 + 4Am + A2)/6): https://en.wikipedia.org/wiki/Prismoid
+- Spot check: "Napier's rules" (right spherical triangles): https://en.wikipedia.org/wiki/Spherical_trigonometry
+- Spot check: "Bessel's correction": https://en.wikipedia.org/wiki/Bessel%27s_correction
+- Spot check: "Joukowsky transform" (circle to airfoil; Zhukovsky spelling): https://en.wikipedia.org/wiki/Joukowsky_transform
+- Spot check: "Butcher" (Butcher tableau, John C. Butcher): https://en.wikipedia.org/wiki/Butcher_tableau

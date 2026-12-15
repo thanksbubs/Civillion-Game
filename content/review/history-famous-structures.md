@@ -44,3 +44,23 @@ Sources checked:
 - https://en.wikipedia.org/wiki/Galerie_des_machines
 - https://en.wikipedia.org/wiki/Superior_Dome
 - https://en.wikipedia.org/wiki/Coolidge_Dam
+
+## Verification pass
+Spot check of 10+ tier-4/5 answers (dates and "first" claims first); the review log already cites sources for its other checks. No cuts.
+
+- **FIX** `his-famous-tunnel` / "Malpas Tunnel": note now says "Europe's first navigable canal tunnel" instead of "the first canal tunnel" (the source claim is limited to Europe).
+- **FIX** `his-famous-dam` / "Jawa Dam": note no longer gives "about 3000 BC" as a firm date; radiocarbon work puts construction around 3500-3400 BC, so it now says "late 4th millennium BC; often called the oldest known dam."
+
+Verified:
+- Spot check: "Transcona grain elevator" (1913; tilted nearly 27 degrees): https://cgs.ca/pdf/heritage/Rev5-CGA19-Transcona-EN.pdf and https://eng-resources.charlotte.edu/failurecasestudies/?p=202
+- Spot check: "Gleno Dam" (1923 multiple-arch failure, Italy): https://en.wikipedia.org/wiki/Gleno_Dam
+- Spot check: "Malpas Tunnel" (1679; note fixed): https://en.wikipedia.org/wiki/Malpas_Tunnel
+- Spot check: "Lincoln Cathedral" (tallest building 1311-1548): https://en.wikipedia.org/wiki/Lincoln_Cathedral
+- Spot check: "Ithiel Town" (lattice truss patent, 1820): https://en.wikipedia.org/wiki/Ithiel_Town
+- Spot check: "Wendel Bollman" (patent 1852): https://en.wikipedia.org/wiki/Wendel_Bollman
+- Spot check: "Ditherington Flax Mill" (1797, first iron-framed building): https://en.wikipedia.org/wiki/Ditherington_Flax_Mill
+- Spot check: "Dunlap's Creek Bridge" (1839, first US cast-iron arch bridge): https://en.wikipedia.org/wiki/Dunlap%27s_Creek_Bridge
+- Spot check: "Sadd el-Kafara" (about 2650 BC; "about 2600 BC" kept): https://en.wikipedia.org/wiki/Sadd_el-Kafara
+- Spot check: "Jawa Dam" (note fixed): https://en.wikipedia.org/wiki/History_of_dams and https://jordantimes.com/node/299667
+- Spot check: "Duge Bridge" (opened 2016, about 565 m; world's highest at opening): https://en.wikipedia.org/wiki/Duge_Bridge
+- Spot check: "Seoul Olympic Gymnastics Arena" (first cable dome, Geiger, completed 1986): https://en.wikipedia.org/wiki/Olympic_Gymnastics_Arena

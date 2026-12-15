@@ -37,3 +37,28 @@ Sources checked:
 - AASHTO *Guidelines for Geometric Design of Low-Volume Roads*, 2nd ed. (2019), scope ADT ≤ 2,000: aashtojournal.transportation.org; NYSDOT HDM Ch. 4
 - en.wikipedia.org/wiki/ACR-PCR_method; ICAO SAM ACR/PCR page (28 Nov 2024 applicability)
 - en.wikipedia.org/wiki/Tarmacadam (Hooley, 1902)
+
+## Verification pass
+Verify-or-cut pass over the Green Book, HCM, BPR and AASHTO 93 values the review kept without a cited source, the two items it marked "not independently re-verified" (TUDI spacing, ASTM D6433 distress names), plus a spot check of 10 tier-4/5 answers. No cuts.
+
+- **FIX** `tra-traffic-calming` / "Watts profile hump": note no longer calls it a "circular-arc" hump (sources disagree on the profile: parabolic, circular and sinusoidal are all cited) and now credits G. R. Watts's 1970s work at the Transport and Road Research Laboratory (TRL's predecessor) with the 3 to 4 in height.
+
+Verified:
+- "Driver eye height" (3.5 ft), "Object height" (2.0 ft SSD, 3.5 ft PSD), "Deceleration rate" (11.2 ft/s^2): https://www.txdot.gov/manuals/des/rdw/chapter-4--basic-design-criteria/4-11-sight-distance.html and https://wsdot.wa.gov/publications/manuals/fulltext/m22-01/1260.pdf
+- Critical length of grade (10 mph reduction criterion): https://www.txdot.gov/manuals/des/rdw/chapter-4--basic-design-criteria/4-8-vertical-alignment/4-8-1-grades.html
+- "30th highest hour" (design hour volume): https://en.wikipedia.org/wiki/K_factor_(traffic_engineering)
+- "BPR function" (alpha 0.15, beta 4; Bureau of Public Roads 1964): https://www.nap.edu/read/13678/chapter/119
+- "Follower density" (HCM two-lane service measure replacing PTSF/ATS) and "Influence area" (1,500 ft, lanes 1 and 2): https://mctrans.ce.ufl.edu/two-lane-highways-analysis-a-look-ahead-at-the-upcoming-release-of-the-hcm-from-a-practitioners-perspective/ and https://nap.nationalacademies.org/read/22891/chapter/6
+- "Overall standard deviation" (S0 about 0.45 for flexible): https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/06a.cfm
+- "Tight urban diamond" (200-400 ft between ramp-terminal signals): https://www.fhwa.dot.gov/publications/research/safety/09060/009.cfm
+- PCI distress names (ASTM D6433 / PAVER): "Weathering" (split from raveling), "Swell" (asphalt distress 18), "Shrinkage cracks", "Linear cracking", "Shattered slab"/divided slab: https://transportation.erdc.dren.mil/paver/Documents/Road%20Asphalt%20Distress%20Manual.pdf and https://transportation.erdc.dren.mil/triservice/downloads/PAVER/Road%20Concrete%20Distress%20Manual.pdf
+- Spot check: "Watts profile hump" (12 ft, 3-4 in; G. R. Watts, TRRL): https://arlingtonma.gov/home/showpublisheddocument/2300/635367831264800000 and https://trid.trb.org/View/139512 (note fixed above)
+- Spot check: "Edie's generalized definitions" (flow and density over a time-space region): https://its.berkeley.edu/node/4148
+- Spot check: "Enoscope" (mirror box for manual spot speed studies): https://www.rcet.org.in/uploads/academics/regulation2021/rohini_91065862865.pdf
+- Spot check: "Windmill interchange": https://en.wikipedia.org/wiki/Windmill_interchange
+- Spot check: "Gussasphalt" (poured, void-free, steel deck surfacing): https://nippo-c.co.jp/en/tech_info/general/SG02033_g.html
+- Spot check: "Braess's paradox" (Braess 1968): https://en.wikipedia.org/wiki/Braess%27s_paradox
+- Spot check: "Fratar method" (growth-factor trip distribution): https://en.wikipedia.org/wiki/Trip_distribution
+- Spot check: "Super 2" (Texas two-lane highway with periodic passing lanes): https://en.wikipedia.org/wiki/2%2B1_road
+- Spot check: "Exclusive pedestrian phase" / "Barnes dance" (Henry Barnes): https://en.wikipedia.org/wiki/Pedestrian_scramble
+- Spot check: "Telford base" (hand-pitched large stones under smaller stone): https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/telfords-roads

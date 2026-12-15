@@ -36,3 +36,24 @@ No prompt needs retiring. Every prompt keeps at least 28 answers and has at leas
 - **FIX** `mat-concrete-repair` / "Galvanic anodes": note reworded to "ring-anode (halo) corrosion around the repair".
 
 Sources checked: en.wikipedia.org/wiki/Sorel_cement (non-hydraulic); en.wikipedia.org/wiki/Hydraulic_cement; ASTM C1866/C1866M (ground-glass pozzolan specification, store.astm.org listing); ACI 239R-18 preview on concrete.org (UHPC at least 22,000 psi / 150 MPa). Standard textbook facts were checked from knowledge and left as they were: ASTM C595 Type IL limestone 5–15%; C150/C1157 type designations; ACI 306 500 psi before freezing; DEF at about 158 °F; A1 at 727 °C; Superpave 1.16° gyration angle and 600 kPa.
+
+## Verification pass
+Verify-or-cut pass over the standard and textbook facts the review kept from knowledge, plus a spot check of 11 tier-4/5 answers. No cuts or fixes were needed.
+
+Verified:
+- `mat-cement-type` / "Type IL" (ASTM C595, more than 5% and up to 15% limestone): https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-23-104.pdf
+- C150/C595 designations and "Type GU", "Type HE", "Type MS", "Type HS", "Type MH", "Type LH" (ASTM C1157 performance types): https://www.concrete.org/frequentlyaskedquestions/faqid/672.aspx
+- "Early-age freezing" (protect until about 500 psi, ACI 306): https://www.concrete.org/Portals/0/Files/PDF/Previews/306R-16_preview.pdf, https://www.nrmca.org/wp-content/uploads/2021/01/27pr.pdf
+- "Delayed ettringite formation" (about 70 °C / 158 °F): https://en.wikipedia.org/wiki/Accelerated_curing
+- "Lower critical temperature" (A1, 727 °C / 1341 °F): https://en.wikipedia.org/wiki/Austenite
+- "Gyration angle" (1.16°) and "Ram pressure" (600 kPa), AASHTO T 312: https://www.in.gov/indot/div/mt/aashto/testmethods/aashto_t312.pdf
+- "Permeability-reducing admixture" (ACI 212.3R PRAN/PRAH classes): https://www.concrete.org/Portals/0/Files/PDF/Previews/212.3R-10web.pdf
+- Spot check: "Expansive cement" (ASTM C845 Type K): https://store.astm.org/c0845_c0845m-24.html
+- Spot check: "Mortar cement" (ASTM C1329, flexural bond strength requirement): https://store.astm.org/c1329_c1329m-23.html
+- Spot check: "Quenching and self-tempering" (ASTM A913 shapes): https://store.astm.org/a0913_a0913m-19.html
+- Spot check: "Super Air Meter" (SAM number correlates with C457 spacing factor): https://www.fhwa.dot.gov/pavement/concrete/airmeter.cfm
+- Spot check: "Pyrrhotite" (crumbling foundations, Connecticut and Quebec): https://www.gao.gov/assets/gao-20-649.pdf
+- Spot check: "Accelerated low water corrosion" (microbial attack near low tide on steel piling): https://pmc.ncbi.nlm.nih.gov/articles/PMC7301844
+- Spot check: "Kyanizing" (mercuric chloride), "Burnettizing" (zinc chloride), "Boucherie process" (sap displacement): https://cameo.mfa.org/wiki/Kyanize, https://inspectapedia.com/Environment/Wood-Preservation-History-Gauntt.pdf
+- Spot check: "Pin knot" (not over 1/2 in.): https://spib.org/glossary
+- Spot check: "Gel-space ratio" (Powers: strength ∝ x³): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871264/

@@ -44,3 +44,30 @@ Sources checked:
 - **CUT** `eth-contract-element-clause` / "Escalation clause": construction-specific clause, kept in `cm-contract-clause-term`.
 - **CUT** `eth-contract-element-clause` / "No damages for delay": construction-specific clause, kept in `cm-contract-clause-term`.
 - **CUT** `eth-contract-element-clause` / "Consequential damages waiver": construction-specific clause, kept in `cm-contract-clause-term`.
+
+## Verification pass
+Verify-or-cut pass over the NSPE items the review confirmed only from search snippets, the founding/date facts it kept from knowledge, and a spot check of 11 tier-4/5 answers. No cuts.
+
+- **FIX** `eth-license-credential` / "Diplomate, Water Resources Engineer": added aliases "BC.WRE", "Board Certified Water Resources Engineer"; note says the credential has been styled BC.WRE since ASCE's August 2023 rename (the "D" became "BC").
+- **FIX** `eth-license-credential` / "Diplomate, Geotechnical Engineer": added aliases "BC.GE", "Board Certified Geotechnical Engineer"; note updated for the same rename.
+- **FIX** `eth-license-credential` / "Diplomate, Coastal Engineer": added aliases "BC.CE", "Board Certified Coastal Engineer"; note updated for the same rename.
+
+Verified:
+- `eth-nspe-code-duty` / "No supplier kickbacks" (NSPE III.5.a, free engineering designs from suppliers), "Notify before reviewing work" (III.7.a), "Employer equipment only with consent" (III.6.c), "Part-time work per employer policy" (III.6.b): https://www.engr.colostate.edu/CBE101/_downloads/17708963564e1cd509719fc4f79017da/nspe_code_of_ethics.pdf, https://www.nspe.org/career-growth/ethics/board-ethical-review-cases/review-engineer-work-design-engineer-client
+- "Recuse as public official" (II.4.d) and "Treat all with dignity" (III.1.f): https://ncees.org/wp-content/uploads/U.S.-Codes-of-Ethics-handout-2019.pdf
+- "Brooks Act" (1972, qualifications-based selection): https://en.wikipedia.org/wiki/Brooks_Act
+- "Spearin doctrine" (US v. Spearin, 1918): https://en.wikipedia.org/wiki/United_States_v._Spearin
+- "Chi Epsilon" (1922): https://en.wikipedia.org/wiki/Chi_Epsilon
+- "Tau Beta Pi" (1885): https://en.wikipedia.org/wiki/Tau_Beta_Pi
+- "Institution of Civil Engineers" (1818; Telford first president): https://en.wikipedia.org/wiki/Institution_of_Civil_Engineers
+- "ISSMGE" (Terzaghi first president): https://en.wikipedia.org/wiki/International_Society_for_Soil_Mechanics_and_Geotechnical_Engineering
+- "Initial decision maker" (AIA A201; architect by default): https://www.buildingenclosureonline.com/articles/82704-aia-contracts-and-the-initial-decision-maker
+- "Engineer's decision" (FIDIC 2017 Sub-Clause 3.7 agree or determine): https://howardkennedy.com/Latest/Article/FIDIC-2017-Books-_Clause-3-_The-Engineer
+- Spot check: "Smeatonian Society" (1771, first engineering society): https://en.wikipedia.org/wiki/Smeatonian_Society_of_Civil_Engineers
+- Spot check: "BART whistleblowers" (three engineers fired 1972): https://onlineethics.org/print/pdf/node/36131
+- Spot check: "Goodrich A7D brake" (Vandivier, falsified qualification report): https://www.jec.senate.gov/reports/91st%20Congress/Air%20Force%20A-7D%20Brake%20Problem%20(474).pdf
+- Spot check: "Normalization of deviance" (Diane Vaughan, Challenger): https://en.wikipedia.org/wiki/Normalization_of_deviance
+- Spot check: "Seven-step guide" (Michael Davis): https://onlineethics.org/node/44841
+- Spot check: "Diplomate, Coastal Engineer" (ACOPNE) and the 2023 D-to-BC rename: https://www.asce.org/publications-and-news/civil-engineering-source/article/2023/08/24/are-you-a-board-certified-civil-engineer-your-career-and-projects-success-may-depend-on-it
+- Spot check: "Safe harbor rate" (FHWA/state DOT safe harbor indirect cost rate): https://www.govinfo.gov/content/pkg/FR-2019-06-21/html/2019-13241.htm
+- Spot check: "Unpaid child support" (42 U.S.C. 666(a), PRWORA license suspension): https://www.ncsl.org/research/human-services/license-restrictions-for-failure-to-pay-child-support.aspx

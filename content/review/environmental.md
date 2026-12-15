@@ -28,3 +28,33 @@ Allow-list proposal: none. "HELP model" was tried as a new alias on "Hydrologic 
 Sources checked:
 - en.wikipedia.org/wiki/Massachusetts_v._Environmental_Protection_Agency (2007 holding that GHGs are air pollutants).
 - Standard references, from professional knowledge: Metcalf & Eddy *Wastewater Engineering*, Davis & Cornwell *Introduction to Environmental Engineering*, 40 CFR 141, 258 and 503. These were not re-fetched; no item rests on them alone in a way the review could not confirm.
+
+## Verification pass
+Verify-or-cut pass over the regulatory dates and numeric facts the review kept from professional knowledge, plus a spot check of 11 tier-4/5 eponyms. No cuts or fixes were needed.
+
+Verified:
+- "Surface Water Treatment Rule" (June 29, 1989, 54 FR 27486): https://www.govinfo.gov/content/pkg/FR-1994-07-29/html/94-17650.htm
+- "Oil Pollution Act" (1990, after Exxon Valdez): https://en.wikipedia.org/wiki/Oil_Pollution_Act_of_1990
+- "EPCRA" (1986, creates TRI, SARA Title III) and "SARA" (1986): https://en.wikipedia.org/wiki/Emergency_Planning_and_Community_Right-to-Know_Act
+- "HSWA" (Nov 8, 1984; land disposal restrictions; Subtitle I USTs): https://epa.gov/hw/historical-information-about-hazardous-waste-land-disposal-restrictions-ldr-program
+- "LT2ESWTR" (Jan 5, 2006; Cryptosporidium): https://www.federalregister.gov/documents/2006/01/05/06-4/national-primary-drinking-water-regulations-long-term-2-enhanced-surface-water-treatment-rule
+- "Ground Water Rule" (Nov 8, 2006; fecal contamination): https://www.federalregister.gov/documents/2006/11/08/06-8763/national-primary-drinking-water-regulations-ground-water-rule
+- "Revised Total Coliform Rule" (Feb 13, 2013; E. coli MCL): https://www.govinfo.gov/content/pkg/FR-2013-02-13/html/2012-31205.htm
+- "Ocean Dumping Act" (MPRSA, 1972): https://en.wikipedia.org/wiki/Marine_Protection,_Research,_and_Sanctuaries_Act_of_1972
+- "Pollution Prevention Act" (1990, national pollution-prevention policy): https://en.wikipedia.org/wiki/Pollution_Prevention_Act_of_1990
+- "Water Quality Act of 1987" (NPDES stormwater; CWSRF): https://en.wikipedia.org/wiki/Water_Quality_Act_of_1987
+- "Rivers and Harbors Act" (1899; permits for work in navigable waters; Refuse Act): https://en.wikipedia.org/wiki/Rivers_and_Harbors_Act_of_1899
+- "Pasteurization" (70 °C for 30 min, Part 503 Appendix B PFRP): https://www.law.cornell.edu/cfr/text/40/appendix-B_to_part_503
+- "Post-closure care" (30 years, 40 CFR 258.61) and "Alternative daily cover" (6 in. earthen cover, 258.21): https://www.law.cornell.edu/cfr/text/40/258.61, https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-258/subpart-C/section-258.21
+- "Glucose-glutamic acid check" (198 ± 30.5 mg/L, SM 5210B): https://www.tn.gov/content/dam/tn/environment/water/ftc/wwt-info/tdec_ftc_bod-5210-b_2016.pdf
+- "Phenolphthalein alkalinity" (pH 8.3) and "Methyl orange alkalinity" (about pH 4.5): https://www.whitman.edu/chemistry/edusolns_software/AlkalinityBackground.pdf
+- "Grains per gallon" (17.1 mg/L as CaCO3) and "German degrees of hardness" (10 mg/L CaO): https://en.wikipedia.org/wiki/Hard_water
+- "Temperature correction" (theta about 1.047 for k1): https://www.engineering.iastate.edu/~tge/ce326/BOD-DO-SAG-CE326.pdf
+- Spot check: "Kraus process" (digester supernatant fed to return sludge for nutrient-deficient waste): https://www.tpomag.com/online_exclusives/2024/07/treatment-plant-operator-exam-study-guide-answers-24-7-24
+- Spot check: "Wuhrmann process" (post-anoxic, endogenous carbon) and "Ludzack-Ettinger" (pre-anoxic, no internal recycle; Barnard added it in 1973): https://repository.lib.ncsu.edu/server/api/core/bitstreams/0af847a9-1f81-4b5e-8c1c-b1b8a4ce96e4/content, https://intechopen.com/chapters/65973
+- Spot check: "Westbank process" (BC plant; influent/fermentate split between anaerobic and anoxic zones): https://www.epa.gov/system/files/documents/2022-08/Innovative%20Nutrient%20Removal%20Technologies%20Report.pdf
+- Spot check: "VIP process" (Virginia Initiative Plant, HRSD) and "Johannesburg process" (nitrate kept out of the anaerobic zone): https://www.waterandwastewater.com/hampton-roads-sanitation-district-virginia-initiative-plant-norfolk/, https://open.uct.ac.za/server/api/core/bitstreams/aeb8740f-39c0-46c8-81c3-2dcd6c150ec0/content
+- Spot check: "Churchill equation", "Owens-Gibbs equation" (shallow streams), "O'Connor-Dobbins equation": https://xon.sdsu.edu/onlineoxygenation.php
+- Spot check: "Fujimoto method" (graphical k and L0 method, Fujimoto 1961): https://www.inderscience.com/filter.php?aid=60443
+- Spot check: "Ryznar stability index" (2pHs − pH) and "Puckorius scaling index" (uses equilibrium pH): https://metricgate.com/docs/ryznar-stability-index/
+- Spot check: "Aggressive index" (AWWA C400 criterion for asbestos-cement pipe): https://nap.nationalacademies.org/read/325/chapter/4

@@ -36,3 +36,17 @@ Sources checked:
 - https://en.wikipedia.org/wiki/Torsion_spring (torsion balance, Coulomb 1777)
 - https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular238.pdf and https://ntrs.nasa.gov/citations/19930084880 (Tuckerman gauge)
 - https://nvlpubs.nist.gov/nistpubs/circ/nbscircular528.pdf and the HBM strain-gauge measurement text (Huggenberger tensometer)
+
+## Verification pass
+Spot check of 10 tier-4/5 answers (eponyms and dates first); the review log already cites sources for the items it checked. No cuts, no changes.
+
+Verified:
+- Spot check: "Jourawski formula" (Zhuravskii, Russian bridge engineer, 1855): https://en.wikipedia.org/wiki/Dmitrii_Ivanovich_Zhuravskii
+- Spot check: "Galileo's cantilever" (1638; rotation about the base, uniform tension): https://en.wikipedia.org/wiki/Two_New_Sciences and https://newtonexcelbach.com/2008/02/27/the-history-of-the-theory-of-beam-bending-part-1/
+- Spot check: "Hill's criterion" (Hill 1948, anisotropic extension of von Mises): https://en.wikipedia.org/wiki/Hill_yield_criteria
+- Spot check: "Willam-Warnke" (three- and five-parameter concrete surfaces): https://en.wikipedia.org/wiki/Willam%E2%80%93Warnke_yield_criterion and https://ansyshelp.ansys.com/public/views/secured/corp/v251/en/ans_arch/oidqf124mlg.html
+- Spot check: "Bresler-Pister" (three-parameter criterion): https://en.wikipedia.org/wiki/Yield_surface
+- Spot check: "Kitagawa-Takahashi diagram" (1976; fatigue limit vs. long-crack threshold): https://www.efatigue.com/smalldefect/background/smalldefect.html
+- Spot check: "Basquin's equation" (1910 power law for high-cycle fatigue) and "Neuber's rule" (notch stress and strain): https://arxiv.org/pdf/1909.10741 and https://www.gruppofrattura.it/pdf/fig/numero44/58
+- Spot check: "Reduced modulus" (Engesser-von Karman double modulus): https://faculty.uml.edu/tzuyang_yu/Teaching/documents/SS_LN03_0131_Bucklingofcolumns-II.pdf
+- Spot check: "Curved beam theory" (Winkler-Bach; neutral axis shifts toward the center of curvature): https://www.informit.com/articles/article.aspx?p=2982118&seqNum=14

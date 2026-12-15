@@ -29,3 +29,28 @@ Changes: 5 cuts, 3 retiers, 9 fixes (additions are logged as FIX).
 - Standard engineering-economy texts' terminology (Newnan, Sullivan, Park, Blank & Tarquin) for cost concepts, replacement-analysis terms ("outsider viewpoint", "cash flow approach"/"opportunity cost approach", reasons for replacement), pure/mixed investment, and FE Reference Handbook factor list (P/G, F/G, A/G).
 - SAVE International value-methodology job plan phases and FAST conventions; Choosing by Advantages (Suhr).
 - Facts confirmed from prior knowledge and left unchanged: USD LIBOR panel end 30 June 2023; Build America Bonds 2009–2010 (ARRA); TIFIA/WIFIA program scope; GARVEE definition; NHCCI (FHWA, quarterly); Fisher ideal index; Altman Z-score (five ratios); Rule of 78s.
+
+## Verification pass
+Verify-or-cut pass over the items the review kept from knowledge, plus a spot check of 10 tier-4/5 answers. No cuts or fixes were needed.
+
+Verified:
+- `eco-interest-rate-type` / "LIBOR" (USD panel ended 30 June 2023): https://en.wikipedia.org/wiki/Libor
+- "Build America Bonds" (taxable, federal subsidy, ARRA, April 2009 – end of 2010): https://en.wikipedia.org/wiki/Build_America_Bonds
+- "TIFIA" (USDOT credit program) and "WIFIA" (EPA credit program modeled on TIFIA): https://www.transportation.gov/buildamerica/financing/tifia/program-overview, https://www.epa.gov/resilient-investments/water-infrastructure-finance-and-innovation-act-program
+- "GARVEE bonds" (debt backed by future Title 23 federal-aid highway funds): https://www.fhwa.dot.gov/ipd/finance/tools_programs/federal_debt_financing/garvees
+- "National Highway Construction Cost Index" (FHWA, quarterly; itself a chained Fisher index): https://www.fhwa.dot.gov/policy/otps/nhcci/
+- "Fisher ideal index" (geometric mean of Laspeyres and Paasche): https://en.wikipedia.org/wiki/Fisher_index
+- "Altman Z-score" (original model: five weighted ratios, bankruptcy prediction): https://en.wikipedia.org/wiki/Altman_Z-score
+- "Rule of 78s" (front-loads interest; matters on early payoff): https://en.wikipedia.org/wiki/Rule_of_78s
+- "Choosing by Advantages" (Suhr; decisions based on importance of advantages): https://leanconstruction.org/lean-topics/choosing-by-advantages
+- "How-why logic" (FAST: how left-to-right, why right-to-left): https://www.isixsigma.com/dictionary/function-analysis-system-technique-fast/
+- Spot check: "Reference class forecasting" (Kahneman/Tversky theory, Flyvbjerg method, outside view vs optimism bias): https://en.wikipedia.org/wiki/Reference_class_forecasting
+- Spot check: "Pugh matrix" (better/same/worse against a reference design): https://en.wikipedia.org/wiki/Pugh_method
+- Spot check: "Kaldor-Hicks efficiency" (alias "potential Pareto improvement"): https://en.wikipedia.org/wiki/Kaldor%E2%80%93Hicks_efficiency
+- Spot check: "Lang factor" (purchased equipment cost × factor = plant cost): https://en.wikipedia.org/wiki/Lang_factor
+- Spot check: "Dynamic programming" (Bellman 1955, RAND P-632, equipment replacement policy): https://www.rand.org/pubs/papers/P632.html
+- Spot check: "OMB Circular A-94 rate" (discount rates for federal benefit-cost analysis): https://www.whitehouse.gov/wp-content/uploads/2023/11/CircularA-94.pdf
+- Spot check: "Principles and Guidelines" / PR&G (federal water-resources evaluation; Corps, Reclamation): https://www.everycrsreport.com/reports/IF10221.html
+- Spot check: "Turner Building Cost Index" (quarterly, Turner Construction): https://turnerconstruction.com/uploads/cost-index-Q4-2025.pdf
+- Spot check: "Hurwicz criterion" (weights best and worst outcomes by optimism coefficient): https://link.springer.com/article/10.1007/s10100-014-0364-5
+- Spot check: "Contract assets" (ASC 606: right to consideration conditioned on something other than time): https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-14-presentation/14-4-contract-assets

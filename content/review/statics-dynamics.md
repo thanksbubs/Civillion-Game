@@ -33,3 +33,18 @@ Sources checked:
 - https://structures.tcaup.umich.edu/lectures/2024/Lec14/14_324w24_GerberBeams.pdf
 - https://arxiv.org/pdf/1307.4942 (Torricelli's principle)
 - https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.755
+
+## Verification pass
+Spot check of 10 tier-4/5 answers (eponyms and dates first); the review log already cites sources for the items it checked. No cuts, no changes.
+
+Verified:
+- Spot check: "Quebec Bridge" (cantilever truss; collapses in 1907 and 1916): https://en.wikipedia.org/wiki/Quebec_Bridge
+- Spot check: "Shukhov tower" (hyperboloid steel lattice, Moscow, 1922): https://en.wikipedia.org/wiki/Shukhov_Tower
+- Spot check: "Statue of Liberty frame" (Eiffel and Koechlin's iron truss pylon): https://en.wikipedia.org/wiki/Statue_of_Liberty
+- Spot check: "Maxwell's stability rule" (Maxwell 1864 counting rule): https://homepages.abdn.ac.uk/j.s.reid/pages/Maxwell/Legacy/MaxRecip.html
+- Spot check: "Henneberg's method" (substitute member for complex trusses): https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_(Udoeyo)/01%3A_Chapters/1.05%3A_Internal_Forces_in_Plane_Trusses
+- Spot check: "Kennedy's theorem" (Aronhold 1872 / Kennedy 1886; three instant centers collinear): https://en.wikipedia.org/wiki/Instant_centre_of_rotation and https://rbb.union.edu/courses/mer312/content/data/Lectures/MER312%20L11%20IC%20Aronhold%20Kennedy%20Theorem.pdf
+- Spot check: "Stevinus's wreath of spheres" (clootcrans argument for the inclined plane): https://en.wikipedia.org/wiki/Simon_Stevin
+- Spot check: "Lami's theorem" (each force proportional to the sine of the angle between the other two): https://en.wikipedia.org/wiki/Lami%27s_theorem
+- Spot check: "Williot diagram" (graphical truss displacement construction): https://en.wikipedia.org/wiki/Williot_diagram
+- Spot check: "Bow's notation" (Robert Bow, 1873): https://structurae.net/en/persons/robert-bow

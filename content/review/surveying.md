@@ -28,3 +28,24 @@ Sources checked:
 ## Curation (after review)
 - **FIX** `sur-plss` / "Lot": display name restored to the real PLSS term "Government lot" (aliases govt lot, gov lot, lot); "government" allow-listed in `content/sweep-allow.json`.
 - **FIX** `sur-instrument-parts` / "Telescope standards": display name restored to "Standards" (the term for a theodolite's uprights), aliases telescope standards, uprights.
+
+## Verification pass
+Verify-or-cut pass over the items the review kept without a cited source (chain units, Spanish land-grant units, C and R constant, historical surveyors, PLSS corner terms), plus a spot check of 10 tier-4/5 answers. No cuts, no changes.
+
+Verified:
+- "Gunter's chain" / "Chain" / "Edmund Gunter" (66 ft, 100 links, 1620, 80 chains per mile) and "Link" (7.92 in): https://en.wikipedia.org/wiki/Gunter%27s_chain
+- "Vara" (Texas vara 33 1/3 in), "League" (about 4,428 acres) and "Labor" (about 177 acres): https://texashistory.unt.edu/ark:/67531/metapth117141/m1/100/ and https://glo.texas.gov/sites/default/files/2025-01/GLO%20Headright%20and%20Military%20Land%20Grants%202022.pdf
+- "Curvature and refraction" (0.0206 M^2 ft, M in thousands of ft): https://archive.nptel.ac.in/content/storage2/courses/105107122/modules/module4/html/70.htm
+- "Mason and Dixon" (Pennsylvania-Maryland line, 1763-1767): https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line
+- "George Washington" (William & Mary surveyor's license; Culpeper County surveyor, July 1749): https://en.wikipedia.org/wiki/George_Washington
+- "Abraham Lincoln" (deputy to Sangamon County surveyor John Calhoun, 1833-1830s): https://www.nps.gov/liho/learn/historyculture/newsalem.htm
+- PLSS corner terms: existent/obliterated/lost corner definitions and proportionate measurement (https://www.ntc.blm.gov/krc/system/files/legacy/uploads/13701/lost_oblit.pdf); standard and closing corners on standard parallels (https://www.ntc.blm.gov/krc/uploads/538/Circular_on_restoration_of_lost_or_oblit.pdf)
+- Spot check: "Solar compass" / "William Austin Burt" (developed about 1835, patented 1836): https://en.wikipedia.org/wiki/Solar_compass
+- Spot check: "Gemma Frisius" (first described triangulation, 1533): https://en.wikipedia.org/wiki/Gemma_Frisius
+- Spot check: "Jean Picard" (meridian arc 1669-1670): https://en.wikipedia.org/wiki/Jean_Picard
+- Spot check: "Pierre Vernier" (vernier scale, 1631): https://en.wikipedia.org/wiki/Pierre_Vernier
+- Spot check: "John Fillmore Hayford" (ellipsoid adopted by IUGG in 1924): https://en.wikipedia.org/wiki/Hayford_ellipsoid
+- Spot check: "Friedrich Struve" (arc over 2,820 km; UNESCO 2005): https://en.wikipedia.org/wiki/Struve_Geodetic_Arc
+- Spot check: "Robert Erskine" (first Geographer and Surveyor-General of the Continental Army, 1777): https://allthingsliberty.com/2019/12/robert-erskine-surveyor-general-of-the-continental-army/
+- Spot check: "Seven Ranges" (first PLSS tract, eastern Ohio, begun 1785): https://en.wikipedia.org/wiki/Seven_Ranges
+- Spot check: "Lost corner", "Obliterated corner", "Existent corner" notes match the BLM definitions above.

@@ -32,3 +32,20 @@ No prompt needed rewording; `flu-gvf-profiles` stays at 17 answers because it al
 - usbr.gov Water Measurement Manual, ch. 7 (Cipolletti 1H:4V side slopes; Thomson 90° V-notch history).
 - Hydraulic Institute roughness data credited to Moody (1944) (drawn tubing 0.000005 ft; asphalted cast iron 0.0004 ft; riveted steel; wood stave).
 - ANSI/HI 9.6.1 table of contents (NPSH margin defined as NPSHA minus NPSHR; minimums vary by application).
+
+## Verification pass
+Spot check of 10 tier-4/5 answers (eponyms and dates first); the review log lists no other items kept without a source. No cuts. The existing validator warning (`flu-gvf-profiles` has 17 answers, below the 25 target) predates this pass.
+
+- **FIX** `flu-pioneers` / "Kolmogorov": note no longer calls his 1941 work the theory of "the turbulent energy cascade" (the cascade idea is Richardson's, 1920s); it now describes K41 as the theory of small-scale turbulence (-5/3 spectrum, Kolmogorov microscales).
+
+Verified:
+- Spot check: "Buckingham" (pi theorem, 1914): https://en.wikipedia.org/wiki/Buckingham_%CF%80_theorem
+- Spot check: "Shields" (incipient motion, 1936): https://en.wikipedia.org/wiki/Shields_formula
+- Spot check: "Joukowsky" (water hammer, 1898): https://en.wikipedia.org/wiki/Water_hammer
+- Spot check: "Ven Te Chow" (Open-Channel Hydraulics, 1959): https://en.wikipedia.org/wiki/Ven_Te_Chow
+- Spot check: "Hans Albert Einstein" (sediment transport; son of Albert Einstein): https://en.wikipedia.org/wiki/Hans_Albert_Einstein
+- Spot check: "Kolmogorov" (1941 paper; note fixed above): https://en.wikipedia.org/wiki/Energy_cascade
+- Spot check: "Bakhmeteff" (early varied-flow theory, 1912): https://e-space.mmu.ac.uk/35013
+- Spot check: "Orangeburg pipe" (bituminized wood-fiber pipe, used to the 1970s): https://en.wikipedia.org/wiki/Orangeburg_pipe
+- Spot check: "Method of balancing flows" (Cross, Illinois Bulletin 286, 1936): https://ideals.illinois.edu/items/4876/bitstreams/19082/data.pdf
+- Spot check: "Global gradient algorithm" (Todini and Pilati, used by EPANET): https://epanet22.readthedocs.io/en/latest/12_analysis_algorithms.html

@@ -88,3 +88,20 @@ Changes: 10 cuts, 0 retiers, 57 fixes (aliases, notes, splits, verified addition
 ## Curation (after review)
 - **FIX** `job-excavation-trench-safety` / "Competent person": restored at tier 1 (OSHA 1926.650(b)); allow-listed "person" in `content/sweep-allow.json`, since in a trench-safety prompt it can only mean this.
 - **FIX** `job-scaffold-ladder-type` / "Boatswain's chair": restored at tier 4 (OSHA 1926.450(b)); allow-listed "chair".
+
+## Verification pass
+Spot check of 10+ tier-4/5 answers (OSHA and ASME citations first); the review log lists no items kept without a source. No cuts. The two existing validator warnings (redundant "Boatswain's chair" aliases) predate this pass.
+
+- **FIX** `job-jobsite-hazard` / "Hexavalent chromium": note no longer cites OSHA 1926.1126 for wet portland cement; 1926.1126(a)(3) excludes portland cement exposures. The citation now attaches to welding and cutting, and the note still says wet cement contains Cr(VI) (OSHA cement guidance).
+- **FIX** `job-concrete-truck-pump-term` / "Rock valve": note no longer calls it "gate-style"; it is a pivoting hopper valve that switches the outlet between the two pumping cylinders.
+
+Verified:
+- Spot check: "Hexavalent chromium" (1926.1126 scope and cement exclusion; Cr(VI) in wet cement): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1126 and https://osha.gov/sites/default/files/publications/OSHA-3351-portland-cement.pdf
+- Spot check: "Rock valve" (pivoting valve alternating between material cylinders): https://patents.google.com/patent/US4019839A/en
+- Spot check: "Kickout" (accidental release or failure of a cross brace): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.650
+- Spot check: "Unconfined compressive strength" (Type A at least 1.5 tsf, Type C 0.5 tsf or less) and "Drying test": https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartPAppA
+- Spot check: "Twenty-foot rule" (slopes over 20 ft designed by a registered PE): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartPAppB
+- Spot check: "Lean-to scaffold" (prohibited, 1926.451(f)(2)): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.451
+- Spot check: "Boatswain's chair", "Chimney hoist", "Form scaffold", "Repair bracket scaffold", "Top plate bracket scaffold" (1926.450(b) definitions): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.450
+- Spot check: "Power line clearance zone" (1926.1408, 20 ft / Table A): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1408
+- Spot check: "Below-the-hook lifting device" (ASME B30.20): https://blog.ansi.org/ansi/asme-b30-20-2025-below-hook-lifting-devices/

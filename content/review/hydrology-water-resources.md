@@ -34,3 +34,20 @@ No prompt needed rewording or retirement.
 - USACE HEC TP-77 and USGS reports citing Espey, Altman and Graves (1977) and Commons (1942) Texas dimensionless hydrograph.
 - en.wikipedia.org: Ashfork-Bainbridge Steel Dam (1898 steel dam, Arizona).
 - droughtmanagement.info / WMO-GWP Handbook of Drought Indicators (Rainfall Anomaly Index, van Rooy 1965; Effective Drought Index, Byun and Wilhite 1999, daily).
+
+## Verification pass
+Spot check of 10 tier-4/5 answers (eponyms, standards and dates first); the review log lists no other items kept without a source. No cuts.
+
+- **FIX** `hyd-flood-frequency-floodplain` / "Bulletin 17B": note no longer calls it "USGS" guidelines (17B was issued by the federal Interagency Advisory Committee on Water Data and published by USGS); it now says "federal interagency ... (published by USGS)" and dates 17C to 2018.
+
+Verified:
+- Spot check: "Bulletin 17B" (1982; superseded by Bulletin 17C, USGS TM 4-B5, 2018): https://pubs.usgs.gov/publication/tm4B5
+- Spot check: "Steel dam" (Ashfork-Bainbridge Steel Dam, Arizona, 1898; one of three in the US): https://en.wikipedia.org/wiki/Ashfork-Bainbridge_Steel_Dam
+- Spot check: "Espey unit hydrograph" (Espey, Altman and Graves 1977, ten-minute unit hydrographs for small urban watersheds, ASCE UWRRP TM 32): https://www.roundrocktexas.gov/wp-content/uploads/2014/12/Drainage-Bibliography.pdf
+- Spot check: "Kohler-Nordenson-Fox" (Weather Bureau Research Paper 38, 1955, pan-to-lake evaporation): https://library.oarcloud.noaa.gov/noaa_documents.lib/NOAA_historic_documents/WB/Research_papers/WB_Research_Paper_38.pdf
+- Spot check: "Papadopulos-Cooper" (1967, storage in a large-diameter well): https://scilit.com/publications/27839a10ffa59f8640c4a1c6dd421fba
+- Spot check: "DuBoys" (1879 tractive-force bed-load formula): https://www.personal.kent.edu/~amoore5/FST_L_22.pdf
+- Spot check: "Wilcock-Crowe" (2003 surface-based sand/gravel transport model): https://ascelibrary.com/doi/10.1061/(ASCE)0733-9429(2003)129:2(120)
+- Spot check: "Rainfall Anomaly Index" (van Rooy 1965): https://www.droughtmanagement.info/rainfall-anomaly-index-rai/
+- Spot check: "Ghyben-Herzberg relation" (about 40:1): https://en.wikipedia.org/wiki/Ghyben-Herzberg_relation
+- Spot check: "Lane's balance" (Qs x ds proportional to Qw x S, Lane 1955): https://www.as.uky.edu/node/247374

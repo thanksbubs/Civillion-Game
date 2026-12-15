@@ -24,3 +24,30 @@ Sources checked:
 - https://en.wikipedia.org/wiki/Unified_Soil_Classification_System
 - https://en.wikipedia.org/wiki/Slope_stability_analysis
 - Wakefield sheet piling: US patent 527,469 (patents.google.com/patent/US527469A) and Pile Buck sheet piling overview
+
+## Verification pass
+Verify-or-cut pass over the names, dates and ASTM designations the review kept from knowledge, plus a spot check of 10 tier-4/5 answers. No cuts.
+
+- **FIX** `geo-bearing-capacity` / "Prandtl solution": note no longer says "1921"; sources date the punch solution to 1920 (Göttingen) with a 1921 ZAMM follow-up, so the note now says "about 1920".
+- **FIX** `geo-consolidation` / "Terzaghi consolidation theory": note said "1925 theory"; Terzaghi first published it in 1923 and popularized it in *Erdbaumechanik* (1925). Note now says both.
+
+Verified:
+- "Jaky equation" (K0 = 1 − sin φ) and "Mayne-Kulhawy K0" (1982, K0–OCR): https://ascelibrary.com/doi/10.1061/AJGEB6.0001306
+- "Seed-Whitman" (1970 simplification of M-O) and "Bell's equation" (1915, Rankine extended to cohesion): https://www.nrc.gov/docs/ML1115/ML11153A076.pdf, https://en.wikipedia.org/wiki/Lateral_earth_pressure
+- "Steedman-Zeng" (Géotechnique 40(1), 1990; origin of the pseudo-dynamic method): https://www.arxiv.org/pdf/1501.04006
+- "Wood's method" (Wood 1973, Caltech EERL 73-05, rigid non-yielding walls): https://thesis.library.caltech.edu/11816/
+- "Janssen equation" (1895 silo pressure, wall friction and arching): https://arxiv.org/abs/cond-mat/0511618
+- "Reissner" (1924 Nq) and "Michalowski" (1997 limit-analysis Nγ): https://pmc.ncbi.nlm.nih.gov/articles/PMC5011472
+- "Meyerhof-Hanna" (1978, Can. Geotech. J., strong over weak layers): https://dalspace.library.dal.ca/items/9a61cf8c-9ed1-4664-90c6-f89743cfce4c
+- "Vesic" (1973 JSMFD paper; Nγ = 2(Nq + 1) tan φ): https://ascelibrary.com/doi/10.1061/JSFEAQ.0001846
+- "Barron radial consolidation" (1948 ASCE Trans.) and "Asaoka method" (1978, observational settlement prediction): https://www.cedd.gov.hk/filemanager/eng/content_100/p3a_c.pdf, https://www.jstage.jst.go.jp/article/sandf1995/36/3/36_3_31/_article
+- "Simplified procedure" (Seed and Idriss 1971): https://www.ce.memphis.edu/7137/PDFs/Reference2/Youd%20ad%20Idriss.pdf
+- ASTM designations: D2487 oven-dried LL < 0.75 (https://cdn.standards.iteh.ai/samples/62955/1a8894d343dd4aff8bac8a709a47cc0f/ASTM-D2487-06e1.pdf), D4829 expansion index (https://store.astm.org/d4829-21.html), D4253 vibratory table (https://store.astm.org/d4253-16.html)
+- Spot check: "Greathead shield" (1869 Tower Subway; London tubes) and "Brunel shield" (Thames Tunnel, begun 1825, opened 1843): https://en.wikipedia.org/wiki/Tunnelling_shield
+- Spot check: "Ishihara boundary curves" (1985): https://nap.nationalacademies.org/read/23474/chapter/9
+- Spot check: "Cousins charts" (1978) and "Janbu charts" (1968): https://ascelibrary.com/doi/10.1061/AJGEB6.0000585
+- Spot check: "Liquefaction severity number" (van Ballegooy et al., Christchurch): https://journals.sagepub.com/doi/full/10.1193/031813EQS070M
+- Spot check: "Lowe-Karafiath" (side-force angle = average of ground and base slopes): https://www.eoas.ubc.ca/courses/eosc433/lecture-material/Krahn-2002HardyAddress.pdf
+- Spot check: "Steady state of deformation" (Castro and Poulos): https://nehrpsearch.nist.gov/article/PB82-235508/XAB
+- Spot check: "Franki pile" (pressure-injected footing, rammed dry-concrete base): https://en.wikipedia.org/wiki/Franki_piling_system
+- Spot check: "Becker penetration test" (closed-end casing in gravels): https://research.engineering.ucdavis.edu/gpa/site-characterization/becker-drilling-penetration-testing
