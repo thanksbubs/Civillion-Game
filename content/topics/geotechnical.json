@@ -620,8 +620,7 @@
           "name": "Combi-wall",
           "tier": 5,
           "aliases": [
-            "combined wall",
-            "king pile wall"
+            "combined wall"
           ],
           "note": "Large king piles alternating with sheet piles for high loads."
         }
@@ -877,7 +876,7 @@
         },
         {
           "name": "Mass of water",
-          "tier": 5,
+          "tier": 3,
           "aliases": [
             "Mw"
           ]
@@ -1394,7 +1393,10 @@
           "tier": 0,
           "aliases": [
             "Atterberg limits test",
-            "Atterberg"
+            "Atterberg",
+            "liquid limit test",
+            "plastic limit test",
+            "Casagrande cup"
           ]
         },
         {
@@ -1484,12 +1486,15 @@
           "tier": 2,
           "aliases": [
             "unconfined compressive strength test",
-            "UC test"
+            "UC test",
+            "UCS",
+            "UCS test",
+            "unconfined compression"
           ]
         },
         {
           "name": "California bearing ratio",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "CBR",
             "CBR test"
@@ -2006,7 +2011,7 @@
         },
         {
           "name": "Hollow stem auger",
-          "tier": 4,
+          "tier": 3,
           "aliases": [
             "hollow-stem auger boring",
             "HSA"
@@ -2450,7 +2455,7 @@
           "aliases": [
             "SR"
           ],
-          "note": "Ratio of volume change to water content change below the liquid limit."
+          "note": "Volume change (as a percent of dry volume) per unit change in water content above the shrinkage limit."
         },
         {
           "name": "Volumetric shrinkage",
@@ -2509,7 +2514,9 @@
             "preconsolidation stress",
             "maximum past pressure",
             "past maximum pressure",
-            "sigma p"
+            "sigma p",
+            "pc",
+            "sigma c"
           ]
         },
         {
@@ -2783,7 +2790,7 @@
     {
       "id": "geo-lateral-earth-pressure",
       "topic": "geotechnical",
-      "text": "Name a lateral earth pressure theory, state or coefficient",
+      "text": "Name a lateral earth pressure theory, state, coefficient or term",
       "difficulty": "fe",
       "fe": [
         "geotechnical"
@@ -3129,7 +3136,12 @@
         },
         {
           "name": "Vesic",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "Vesić",
+            "Vesic method"
+          ],
+          "note": "Vesić (1973): N gamma = 2(Nq + 1) tan phi, plus shape, depth and inclination factors."
         },
         {
           "name": "Shape factors",
@@ -4592,7 +4604,7 @@
         },
         {
           "name": "French drain",
-          "tier": 4,
+          "tier": 2,
           "aliases": [
             "interceptor drain",
             "trench drain"
@@ -5180,13 +5192,21 @@
           "name": "Pipe umbrella",
           "tier": 4,
           "aliases": [
-            "forepoling",
-            "spiling",
             "canopy tube",
             "umbrella arch",
             "pipe roof"
           ],
           "note": "Pre-support pipes installed ahead of the face."
+        },
+        {
+          "name": "Forepoling",
+          "tier": 4,
+          "aliases": [
+            "spiling",
+            "spiles",
+            "forepoles"
+          ],
+          "note": "Bars, boards or pipes driven ahead of the face to support the crown before excavation."
         },
         {
           "name": "Top heading and bench",

@@ -129,13 +129,14 @@
           "note": "Small sighting level held by hand for rough elevations."
         },
         {
-          "name": "Metal detector",
+          "name": "Magnetic locator",
           "tier": 2,
           "aliases": [
-            "magnetic locator",
-            "mag locator"
+            "mag locator",
+            "magnetometer",
+            "metal detector"
           ],
-          "note": "Finds buried iron pins and monuments."
+          "note": "Fluxgate locator that finds buried iron pins and monuments; often called a metal detector."
         },
         {
           "name": "3D laser scanner",
@@ -1103,7 +1104,7 @@
           "aliases": [
             "Jefferson"
           ],
-          "note": "Surveyed with his father; shaped the rectangular land survey system."
+          "note": "Son of surveyor Peter Jefferson; his 1784 land committee report led to the rectangular survey system."
         },
         {
           "name": "Mason and Dixon",
@@ -1352,7 +1353,7 @@
           "aliases": [
             "Fry"
           ],
-          "note": "Taught young George Washington surveying; mapped Virginia with Peter Jefferson."
+          "note": "Mapped colonial Virginia with Peter Jefferson (the Fry-Jefferson map)."
         },
         {
           "name": "Friedrich Struve",
@@ -2131,7 +2132,8 @@
           "name": "Standard error of unit weight",
           "tier": 5,
           "aliases": [
-            "reference variance"
+            "standard deviation of unit weight",
+            "reference standard deviation"
           ],
           "note": "Least squares statistic; near 1 when weights are right."
         },
@@ -2481,7 +2483,7 @@
         },
         {
           "name": "NATRF2022",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "NATRF"
           ],
@@ -2489,7 +2491,7 @@
         },
         {
           "name": "NAPGD2022",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "NAPGD"
           ],
@@ -2880,7 +2882,7 @@
           "aliases": [
             "human",
             "human mistake",
-            "personalerror"
+            "personal error"
           ],
           "note": "Errors from the observer's limits of sight and touch; often called personal error."
         },
@@ -4265,14 +4267,6 @@
           "name": "Existent corner",
           "tier": 5,
           "note": "Corner whose position can be identified by the monument or its accessories."
-        },
-        {
-          "name": "Closing jog",
-          "tier": 5,
-          "aliases": [
-            "convergency offset"
-          ],
-          "note": "Offset between a closing corner and the nearest standard corner."
         },
         {
           "name": "Seven Ranges",
