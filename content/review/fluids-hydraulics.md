@@ -1,0 +1,34 @@
+# Review log: fluids-hydraulics
+
+Skeptical-PE review of all 20 prompts (643 answers before, 645 after: 2 cut, 4 added by splitting conflated aliases or fixing a junk match). Every answer was checked for correctness, fit to the prompt, tier, aliases and notes; facts tied to named people, dates, standards and roughness tables were checked against the sources below.
+No prompt needed rewording; `flu-gvf-profiles` stays at 17 answers because it already lists every standard profile (M1–M3, S1–S3, C1, C3, H2, H3, A2, A3) and all five slope classes.
+
+- **FIX** `flu-pressure-units` / "Technical atmosphere": removed alias "at" (common English word; would let junk input score tier 4).
+- **FIX** `flu-pressure-measuring-devices` / "Ionization gauge": note rewritten (ion gauges cover high vacuum too, not only UHV).
+- **FIX** `flu-pipe-materials` / "Steel": added alias "carbon steel" (common name).
+- **FIX** `flu-pipe-materials` / "Drawn tubing": note rewritten (many textbook tables list glass/plastic as perfectly smooth, so "the smoothest entry" needed the source named).
+- **FIX** `flu-dimensionless-numbers` / "Rouse number": note rewritten (definition includes the von Kármán constant).
+- **RETIER** `flu-pressure-head-kinds` / "Water hammer pressure" 5→3: "water hammer" is a tier-0 idea and partially matches this answer; not a deep cut.
+- **CUT** `flu-pressure-head-kinds` / "Partial pressure": a gas-mixture/thermodynamics concept, not a pressure or head used in fluid mechanics practice.
+- **RETIER** `flu-flow-classifications` / "Subcritical" 3→2: core open-channel classification taught in every CE hydraulics course.
+- **RETIER** `flu-flow-classifications` / "Supercritical" 3→2: core open-channel classification taught in every CE hydraulics course.
+- **RETIER** `flu-named-equations` / "Manning's equation" 3→2: one of the first equations a civil engineer names; FE staple.
+- **RETIER** `flu-named-equations` / "Colebrook equation" 4→3: FE-handbook staple behind the Moody chart; not a deep cut.
+- **FIX** `flu-minor-loss-fittings` / "Coupling": removed alias "union" (a union is a different fitting).
+- **FIX** `flu-minor-loss-fittings` / "Union": added at tier 4 (split out of the "Coupling" aliases as its own answer).
+- **CUT** `flu-pipe-network-methods` / "Minor loss coefficient": a coefficient, not an equation, method or tool; the method is already covered by "Equivalent length method".
+- **FIX** `flu-pipe-network-methods` / "WaterGEMS": removed alias "WaterCAD" (a separate Bentley product).
+- **FIX** `flu-pipe-network-methods` / "WaterCAD": added at tier 4 (split from "WaterGEMS" aliases; different product).
+- **FIX** `flu-pump-system-terms` / "Lead-lag": removed alias "duty-standby" (duty-standby, with one pump held in reserve, is a different arrangement from lead-lag sequencing).
+- **FIX** `flu-pump-system-terms` / "Duty-standby": added at tier 4 (split from "Lead-lag" aliases as its own answer).
+- **FIX** `flu-pump-system-terms` / "NPSH margin": note rewritten (the "1.1 to 1.5" range could not be verified; Hydraulic Institute minimums vary by application).
+- **RETIER** `flu-weir-types` / "Duckbill weir" 3→4: rarely taught or seen; less common than labyrinth or Crump weirs.
+- **RETIER** `flu-hydraulic-structures` / "Fuse plug" 5→4: standard emergency-spillway feature; aligned with its tier in hyd-spillways-outlets.
+- **RETIER** `flu-pumps-turbines` / "Water wheel" 4→3: familiar to almost everyone; not a deep cut.
+- **FIX** `flu-pioneers` / "Gardner Williams": added at tier 4 (Hazen's co-author was missing, and bare "williams" was fuzz-matching "William Froude").
+
+## Sources checked
+- en.wikipedia.org: Hydraulic jump (Bélanger equation; undular jump at Fr 1.0–1.7), Hardy Cross method (1936; balancing heads vs balancing flows), Pieze (1 pz = 1 kPa, MTS system), Rouse number (w_s / κu*).
+- usbr.gov Water Measurement Manual, ch. 7 (Cipolletti 1H:4V side slopes; Thomson 90° V-notch history).
+- Hydraulic Institute roughness data credited to Moody (1944) (drawn tubing 0.000005 ft; asphalted cast iron 0.0004 ft; riveted steel; wood stave).
+- ANSI/HI 9.6.1 table of contents (NPSH margin defined as NPSHA minus NPSHR; minimums vary by application).

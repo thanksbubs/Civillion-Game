@@ -112,7 +112,7 @@
           "aliases": [
             "camelback"
           ],
-          "note": "A Parker truss with exactly five top-chord slopes."
+          "note": "A Parker truss whose top chord has exactly five segments."
         },
         {
           "name": "Whipple truss",
@@ -153,11 +153,9 @@
           "name": "Lenticular truss",
           "tier": 3,
           "aliases": [
-            "Pauli truss",
-            "lenticular",
-            "Brunel truss"
+            "lenticular"
           ],
-          "note": "Lens-shaped truss with both chords curved."
+          "note": "Lens-shaped truss with both chords curved, as in Brunel's Royal Albert Bridge."
         },
         {
           "name": "Cantilever truss",
@@ -926,19 +924,21 @@
           ]
         },
         {
-          "name": "Externally indeterminate",
+          "name": "External indeterminacy",
           "tier": 2,
           "aliases": [
-            "external indeterminacy",
-            "externally determinate"
+            "externally indeterminate",
+            "externally determinate",
+            "external determinacy"
           ]
         },
         {
-          "name": "Internally indeterminate",
+          "name": "Internal indeterminacy",
           "tier": 2,
           "aliases": [
-            "internal indeterminacy",
-            "internally determinate"
+            "internally indeterminate",
+            "internally determinate",
+            "internal determinacy"
           ]
         },
         {
@@ -1300,8 +1300,7 @@
           "name": "Sill plate",
           "tier": 4,
           "aliases": [
-            "mudsill",
-            "sole plate"
+            "mudsill"
           ]
         },
         {
@@ -1331,6 +1330,14 @@
             "cable anchorage"
           ],
           "note": "Where suspension bridge main cables are tied down into the ground."
+        },
+        {
+          "name": "Sole plate",
+          "tier": 4,
+          "aliases": [
+            "bottom plate"
+          ],
+          "note": "Bottom plate of a stud wall, bearing on the floor framing below."
         },
         {
           "name": "Squash block",
@@ -1566,21 +1573,6 @@
           ]
         },
         {
-          "name": "Compatibility of displacements",
-          "tier": 4,
-          "aliases": [
-            "displacement compatibility"
-          ],
-          "note": "The redundant's displacement on the released structure must match the real support."
-        },
-        {
-          "name": "Stiffness coefficient",
-          "tier": 4,
-          "aliases": [
-            "kij"
-          ]
-        },
-        {
           "name": "Pinned-end carry-over",
           "tier": 4,
           "aliases": [
@@ -1812,15 +1804,6 @@
           ]
         },
         {
-          "name": "Galerkin method",
-          "tier": 4,
-          "aliases": [
-            "Galerkin",
-            "method of weighted residuals",
-            "weighted residuals"
-          ]
-        },
-        {
           "name": "Lower bound theorem",
           "tier": 4,
           "aliases": [
@@ -1975,8 +1958,7 @@
           "name": "Uniform live load",
           "tier": 2,
           "aliases": [
-            "distributed live load",
-            "lane load"
+            "distributed live load"
           ]
         },
         {
@@ -2417,7 +2399,7 @@
         },
         {
           "name": "Collector",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "drag strut",
             "drag member",
@@ -2427,7 +2409,7 @@
         },
         {
           "name": "Chord",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "diaphragm chord"
           ],
@@ -2487,7 +2469,7 @@
         },
         {
           "name": "Core wall",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "concrete core",
             "elevator core"
@@ -2567,7 +2549,13 @@
         {
           "name": "Continuity ties",
           "tier": 4,
-          "note": "Continuous ties across the diaphragm that deliver wall anchorage forces into it."
+          "note": "Continuous cross ties across the diaphragm depth that distribute wall anchorage forces into it.",
+          "aliases": [
+            "crossties",
+            "cross-ties",
+            "continuous cross ties",
+            "continuous ties"
+          ]
         },
         {
           "name": "Shear key",
@@ -2608,14 +2596,6 @@
           "note": "Smaller diaphragm portion that delivers wall anchorage loads into the continuity ties."
         },
         {
-          "name": "Crossties",
-          "tier": 5,
-          "aliases": [
-            "cross-ties"
-          ],
-          "note": "Continuous ties that carry wall anchorage forces across the whole diaphragm depth."
-        },
-        {
           "name": "Drag truss",
           "tier": 5,
           "aliases": [
@@ -2630,13 +2610,6 @@
             "collector connection"
           ],
           "note": "Collectors need splices and connections designed for the collector force, often with overstrength."
-        },
-        {
-          "name": "Shear tab",
-          "tier": 5,
-          "aliases": [
-            "shear plate"
-          ]
         },
         {
           "name": "Slab on grade",
@@ -2746,7 +2719,7 @@
         },
         {
           "name": "Williot",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "Victor Williot"
           ]
@@ -3095,8 +3068,7 @@
           "tier": 3,
           "aliases": [
             "bandwidth",
-            "band matrix",
-            "sparse matrix"
+            "band matrix"
           ]
         },
         {
@@ -3124,11 +3096,13 @@
           ]
         },
         {
-          "name": "Global coordinates",
+          "name": "Global and local coordinates",
           "tier": 3,
           "aliases": [
+            "global coordinates",
             "local coordinates",
-            "global axes"
+            "global axes",
+            "local axes"
           ]
         },
         {
@@ -3145,6 +3119,14 @@
           "aliases": [
             "characteristic polynomial"
           ]
+        },
+        {
+          "name": "Sparse matrix",
+          "tier": 3,
+          "aliases": [
+            "sparsity"
+          ],
+          "note": "Mostly zeros; FE solvers store and factor only the nonzero terms."
         },
         {
           "name": "Cholesky decomposition",
@@ -3306,12 +3288,13 @@
           "note": "Distributes lateral load by tributary area instead of by relative stiffness."
         },
         {
-          "name": "Homogeneous material",
+          "name": "Homogeneous and isotropic",
           "tier": 2,
           "aliases": [
             "homogeneous",
             "isotropic",
-            "homogeneous and isotropic"
+            "homogeneous material",
+            "isotropic material"
           ]
         },
         {
@@ -3810,7 +3793,8 @@
           "tier": 5,
           "aliases": [
             "Hopf"
-          ]
+          ],
+          "note": "Equilibrium loses stability into growing oscillation, as in flutter under follower loads."
         }
       ]
     },

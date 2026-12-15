@@ -441,14 +441,14 @@
         },
         {
           "name": "Live load",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "occupancy load"
           ]
         },
         {
           "name": "Dead load",
-          "tier": 3
+          "tier": 2
         },
         {
           "name": "Bending moment",
@@ -549,7 +549,8 @@
         },
         {
           "name": "Centrifugal force",
-          "tier": 5
+          "tier": 5,
+          "note": "The d'Alembert inertia force (m·v²/r outward), drawn only when working in a rotating frame."
         },
         {
           "name": "Wrench",
@@ -796,8 +797,7 @@
           "tier": 5,
           "aliases": [
             "Anglepoise lamp",
-            "architect lamp",
-            "desk lamp"
+            "architect lamp"
           ],
           "note": "Springs balance the arm's weight in any position: a classic frame-equilibrium problem."
         },
@@ -810,7 +810,7 @@
         },
         {
           "name": "Stepladder",
-          "tier": 5,
+          "tier": 3,
           "note": "Two hinged frames tied by a spreader: a staple frames problem."
         },
         {
@@ -997,13 +997,6 @@
           "tier": 3,
           "aliases": [
             "greenhouse"
-          ]
-        },
-        {
-          "name": "Ski lift tower",
-          "tier": 3,
-          "aliases": [
-            "chairlift tower"
           ]
         },
         {
@@ -1803,7 +1796,7 @@
             "ellipse of inertia",
             "Culmann ellipse"
           ],
-          "note": "Ellipse whose radii are the radii of gyration about each centroidal axis."
+          "note": "Central ellipse of a section: its tangent parallel to any centroidal axis lies one radius of gyration from that axis."
         },
         {
           "name": "Poinsot ellipsoid",
@@ -2089,9 +2082,7 @@
         {
           "name": "Infinitesimal mechanism",
           "tier": 5,
-          "aliases": [
-            "finite mechanism"
-          ],
+          "aliases": [],
           "note": "Truss that passes the counting rule but can still move a tiny amount."
         }
       ]
@@ -2574,7 +2565,7 @@
           "aliases": [
             "Torricelli"
           ],
-          "note": "Heavy bodies are in equilibrium when their combined center of gravity is as low as it can go."
+          "note": "Heavy bodies are in equilibrium when their combined center of gravity cannot descend any lower."
         },
         {
           "name": "Stevinus's wreath of spheres",
@@ -2757,9 +2748,7 @@
         {
           "name": "Lead angle",
           "tier": 3,
-          "aliases": [
-            "helix angle"
-          ]
+          "aliases": []
         },
         {
           "name": "Circle of friction",
@@ -3178,8 +3167,7 @@
           "name": "Angular velocity",
           "tier": 1,
           "aliases": [
-            "omega",
-            "rad/s"
+            "omega"
           ]
         },
         {
@@ -3987,8 +3975,7 @@
           "name": "Radar gun",
           "tier": 2,
           "aliases": [
-            "speed gun",
-            "lidar gun"
+            "speed gun"
           ]
         },
         {
@@ -4188,7 +4175,7 @@
           "aliases": [
             "sling load"
           ],
-          "note": "Grows as the sling angle flattens: T = W/(n sin θ)."
+          "note": "Grows as the sling angle flattens: T = W/(n sin θ), with θ measured from horizontal."
         },
         {
           "name": "Working load limit",
@@ -4870,7 +4857,8 @@
         },
         {
           "name": "Hoeckens linkage",
-          "tier": 4
+          "tier": 4,
+          "note": "Four-bar linkage that turns rotation into approximate straight-line motion."
         },
         {
           "name": "Oldham coupling",
