@@ -38,3 +38,7 @@ Checked only against secondary sources or professional knowledge (not confirmabl
 - TMS 402-22 deleting the empirical design appendix (search results quoting a STRUCTURE magazine article and a TMS cross-reference list; masonrysociety.org and structuremag.org were not reachable).
 - ACI 318-19 changes to the minimum shear reinforcement trigger and to the Ie expression (Bischoff-type in place of Branson's): from knowledge of the code; the 318-25 preview does not include those sections.
 - AWS A3.0 back weld versus backing weld, RCSC/ASTM F3125 galvanizing limits, AISC 360-22 D1 L/r ≤ 300 recommendation, NDS factor list, lumber grading terms (aisc.org returned 403; awc.org not reachable).
+
+## Curation (after review)
+- `des-nds-adjustment-factor`: all 27 factors and symbols cross-checked against the NDS factor tables (incl. glulam C_I, C_vr, C_c; connection C_g, C_Δ, C_eg, C_tn, C_di, C_st; pole/pile C_ct, C_cs, C_ls). No changes needed.
+- Items the review could not check on official sites (TMS 402-22 empirical design, ACI 318-19 Ie and minimum-stirrup changes) only led to cuts or alias removals, so no unverified answer remains from them.
