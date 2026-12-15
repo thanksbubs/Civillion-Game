@@ -1,11 +1,5 @@
-import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
-import { answer, next } from "./helpers.ts";
-
-async function audit(page: import("@playwright/test").Page) {
-  const r = await new AxeBuilder({ page: page as unknown as ConstructorParameters<typeof AxeBuilder>[0]["page"] }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
-  expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
-}
+import { answer, audit, next } from "./helpers.ts";
 
 for (const theme of ["light", "dark"] as const) {
   test(`axe: home, play, results, stats (${theme})`, async ({ page }) => {

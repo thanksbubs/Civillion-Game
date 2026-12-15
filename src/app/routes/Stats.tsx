@@ -1,3 +1,5 @@
+import { deleteSyncedRounds } from "../lib/sync.ts";
+import { hasStoredSession } from "../lib/supabase.ts";
 import { Link } from "react-router-dom";
 import { dateKey } from "../../engine/dates.ts";
 import { FE_AREAS, feVerdict } from "../../engine/fe.ts";
@@ -120,10 +122,15 @@ export function Stats() {
         <button
           className="btn btn-ghost btn-sm"
           onClick={() => {
-            if (confirm("Erase all local stats on this device? This can't be undone.")) clear();
+            const msg = hasStoredSession()
+              ? "Erase your stats on this device and the copy saved to your account? Leaderboard results stay. This can't be undone."
+              : "Erase all stats on this device? This can't be undone.";
+            if (!confirm(msg)) return;
+            clear();
+            void deleteSyncedRounds().catch(() => alert("Your stats were erased here, but the saved copy couldn't be reached. Try again online."));
           }}
         >
-          Reset local stats
+          Reset stats
         </button>
       </section>
     </div>

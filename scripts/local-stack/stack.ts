@@ -20,7 +20,21 @@ import postgres from "postgres";
 
 const ROOT = resolve(import.meta.dirname, "../..");
 
+/** API keys for a stack secret (deterministic, so a test build can embed the anon key). */
+export function stackKeys(jwtSecret: string): { anonKey: string; serviceKey: string } {
+  const exp = 4102444800; // 2100-01-01
+  return {
+    anonKey: signJwt({ role: "anon", iss: "civillion-local", exp }, jwtSecret),
+    serviceKey: signJwt({ role: "service_role", iss: "civillion-local", exp }, jwtSecret),
+  };
+}
+
+/** Not a secret: only for the throwaway local stack used by the browser tests. */
+export const E2E_JWT_SECRET = "civillion-local-stack-e2e-only-not-a-secret";
+export const E2E_STACK_PORT = 54321;
+
 export interface StackOptions {
+  jwtSecret?: string;
   /** Gateway port (default: a free port). */
   port?: number;
   epoch?: string;
@@ -129,10 +143,8 @@ export async function startStack(opts: StackOptions = {}): Promise<Stack> {
   const fnPort = await freePort();
   const gwPort = opts.port ?? (await freePort());
   const url = `http://127.0.0.1:${gwPort}`;
-  const jwtSecret = randomBytes(32).toString("hex");
-  const longExp = Math.floor(Date.now() / 1000) + 10 * 365 * 86400;
-  const anonKey = signJwt({ role: "anon", iss: "civillion-local", exp: longExp }, jwtSecret);
-  const serviceKey = signJwt({ role: "service_role", iss: "civillion-local", exp: longExp }, jwtSecret);
+  const jwtSecret = opts.jwtSecret ?? process.env.STACK_JWT_SECRET ?? randomBytes(32).toString("hex");
+  const { anonKey, serviceKey } = stackKeys(jwtSecret);
 
   let sql: postgres.Sql | null = null;
   let gateway: Server | null = null;
@@ -141,8 +153,15 @@ export async function startStack(opts: StackOptions = {}): Promise<Stack> {
     gateway?.closeAllConnections();
     await sql?.end({ timeout: 2 }).catch(() => {});
     for (const p of procs.reverse()) if (p.exitCode === null) p.kill("SIGTERM");
-    const [cmd, args] = pgCmd("pg_ctl", ["-D", join(dir, "data"), "-m", "fast", "stop"]);
-    spawnSync(cmd, [...args], { stdio: "ignore" });
+    // SIGTERM is Postgres's "smart" shutdown; SIGINT ("fast") doesn't wait for clients. Give it a moment.
+    const pg = procs.find((p) => p.spawnargs.some((a) => a.endsWith("/postgres")));
+    if (pg && pg.exitCode === null) {
+      pg.kill("SIGINT");
+      await new Promise<void>((r) => {
+        const t = setTimeout(() => (pg.kill("SIGKILL"), r()), 5000);
+        pg.once("exit", () => (clearTimeout(t), r()));
+      });
+    }
     rmSync(dir, { recursive: true, force: true });
   };
 
@@ -152,12 +171,18 @@ export async function startStack(opts: StackOptions = {}): Promise<Stack> {
       const [cmd, args] = pgCmd("initdb", ["-D", join(dir, "data"), "-U", "postgres", "--auth=trust", "-E", "UTF8", "--locale=C.UTF-8"]);
       const r = spawnSync(cmd, [...args], { encoding: "utf8" });
       if (r.status !== 0) throw new Error(`initdb failed: ${r.stderr}`);
-      const [c2, a2] = pgCmd("pg_ctl", [
-        "-D", join(dir, "data"), "-w", "-l", join(dir, "pg.log"),
-        "-o", `-p ${pgPort} -k ${dir} -c listen_addresses=127.0.0.1 -c fsync=off -c timezone=UTC`, "start",
+      // A direct child (not pg_ctl's daemon) so it shares our process group and dies with us.
+      const [c2, a2] = pgCmd("postgres", [
+        "-D", join(dir, "data"), "-p", String(pgPort), "-k", dir,
+        "-c", "listen_addresses=127.0.0.1", "-c", "fsync=off", "-c", "timezone=UTC",
       ]);
-      const s = spawnSync(c2, [...a2], { encoding: "utf8" });
-      if (s.status !== 0) throw new Error(`postgres failed to start: ${s.stderr}${readFileSync(join(dir, "pg.log"), "utf8")}`);
+      const pg = spawn(c2, [...a2], { stdio: opts.log ? ["ignore", "ignore", "inherit"] : "ignore" });
+      procs.push(pg);
+      await waitFor("Postgres", async () => {
+        if (pg.exitCode !== null) throw new Error("postgres exited");
+        const r = spawnSync(join(bins.pgBin, "pg_isready"), ["-h", "127.0.0.1", "-p", String(pgPort)]);
+        return r.status === 0;
+      });
       log(`postgres on ${pgPort}`);
     }
     sql = postgres({ host: "127.0.0.1", port: pgPort, user: "postgres", database: "postgres", onnotice: () => {} });
@@ -387,4 +412,5 @@ if (process.argv[1] && resolve(process.argv[1]) === resolve(import.meta.filename
   const bye = () => void s.stop().then(() => process.exit(0));
   process.on("SIGINT", bye);
   process.on("SIGTERM", bye);
+  process.on("SIGHUP", bye);
 }

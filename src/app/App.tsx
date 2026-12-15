@@ -5,11 +5,15 @@ import { useMediaQuery } from "./hooks/useMediaQuery.ts";
 import { HowTo } from "./routes/HowTo.tsx";
 import { Home } from "./routes/Home.tsx";
 import { Party } from "./routes/Party.tsx";
-import { Leaderboards, NotFound } from "./routes/Placeholder.tsx";
+import { Account } from "./routes/Account.tsx";
+import { Leaderboards } from "./routes/Leaderboards.tsx";
+import { NotFound } from "./routes/Placeholder.tsx";
 import { PlayDaily, PlayFe, PlayPractice } from "./routes/Play.tsx";
 import { Results } from "./routes/Results.tsx";
 import { Settings } from "./routes/Settings.tsx";
 import { Stats } from "./routes/Stats.tsx";
+import { startSync } from "./lib/sync.ts";
+import { startAccountIfNeeded } from "./state/account.ts";
 import { useSettings } from "./state/settings.ts";
 
 function useAppearance() {
@@ -32,10 +36,15 @@ const NAV = [
   { to: "/stats", label: "Stats", icon: "chart" },
   { to: "/how-to-play", label: "How to play", icon: "help" },
   { to: "/settings", label: "Settings", icon: "gear" },
+  { to: "/account", label: "Account", icon: "user" },
 ] as const;
 
 function Layout() {
   useAppearance();
+  useEffect(() => {
+    startSync();
+    startAccountIfNeeded();
+  }, []);
   const { pathname } = useLocation();
   const playing = /^\/(daily|practice|fe)$/.test(pathname);
   useEffect(() => {
@@ -90,6 +99,7 @@ export function App() {
           <Route path="how-to-play" element={<HowTo />} />
           <Route path="settings" element={<Settings />} />
           <Route path="leaderboards" element={<Leaderboards />} />
+          <Route path="account" element={<Account />} />
           <Route path="party/*" element={<Party />} />
           <Route path="*" element={<NotFound />} />
         </Route>

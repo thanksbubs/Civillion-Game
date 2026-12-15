@@ -3,18 +3,34 @@
  * - locally (practice, FE, party, offline/unranked daily): matching against loaded topic bundles
  * - server-scored (ranked daily, Phase 4): answers never reach the client before finish()
  */
-import type { Prompt } from "../../engine/types.ts";
+import type { Prompt, Tier } from "../../engine/types.ts";
 import { match } from "../../engine/match.ts";
 import { compiled } from "./content.ts";
 
 export type { GuessResult, RevealAnswer, RevealPrompt, RoundPrompt } from "../../engine/protocol.ts";
 import type { GuessResult, RevealPrompt, RoundPrompt } from "../../engine/protocol.ts";
 
+/** A prompt already settled before this page loaded (resuming a server daily). */
+export interface SettledItem {
+  typed: string | null;
+  name: string | null;
+  tier: Tier | null;
+  judged?: boolean;
+}
+
+export interface RoundStart {
+  prompts: RoundPrompt[];
+  /** Resume point: earlier prompts are already settled (index = prompts.length → only finish() is left). */
+  resume?: { index: number; settled: SettledItem[] };
+}
+
 export interface RoundBackend {
   ranked: boolean;
-  start(): Promise<RoundPrompt[]>;
-  /** The prompt at `index` is now on screen (server stamps its clock). */
-  open(index: number): Promise<void>;
+  /** Set by start() for the daily: the server's day and number (authoritative). */
+  info?: { dateKey: string; dailyNo: number };
+  start(): Promise<RoundStart>;
+  /** The prompt at `index` is now on screen (the server stamps its clock). Returns ms left, if known. */
+  open(index: number): Promise<number | void>;
   guess(index: number, text: string): Promise<GuessResult>;
   /** Time ran out or the player skipped. */
   miss(index: number): Promise<void>;
@@ -31,17 +47,24 @@ export const toReveal = (p: Prompt): RevealPrompt => ({
   answers: p.answers.map((a) => ({ name: a.name, tier: a.tier, ...(a.note ? { note: a.note } : {}) })),
 });
 
+/** Second opinion for "not on our list" (the judge Edge Function); null = no opinion. */
+export type LocalJudge = (promptId: string, text: string) => Promise<GuessResult | null>;
+
 /** Local matching against prompts already loaded from topic bundles. */
-export function localBackend(prompts: Prompt[]): RoundBackend {
+export function localBackend(prompts: Prompt[], judge?: LocalJudge): RoundBackend {
   return {
     ranked: false,
-    start: async () => prompts.map(toRoundPrompt),
+    start: async () => ({ prompts: prompts.map(toRoundPrompt) }),
     open: async () => {},
     guess: async (index, text) => {
       const p = prompts[index];
       if (!p) return { kind: "closed" };
       const r = match(compiled(p), text);
       if (r.kind === "match") return { kind: "match", name: r.answer.name, tier: r.answer.tier };
+      if (r.kind === "none" && judge) {
+        const j = await judge(p.id, text).catch(() => null);
+        if (j?.kind === "match") return j;
+      }
       return { kind: r.kind };
     },
     miss: async () => {},

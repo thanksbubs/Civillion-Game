@@ -28,7 +28,10 @@ const MESSAGES: Record<Feedback["kind"], string> = {
 };
 export const REVEAL_MS = 1800;
 
-export function useRound(load: () => Promise<RoundBackend>, onFinish: (outcomes: Outcome[], prompts: RoundPrompt[], reveal: RevealPrompt[], ranked: boolean) => void) {
+export function useRound(
+  load: () => Promise<RoundBackend>,
+  onFinish: (outcomes: Outcome[], prompts: RoundPrompt[], reveal: RevealPrompt[], backend: RoundBackend) => void,
+) {
   const [status, setStatus] = useState<RoundStatus>("loading");
   const [error, setError] = useState<string>("");
   const [prompts, setPrompts] = useState<RoundPrompt[]>([]);
@@ -40,6 +43,7 @@ export function useRound(load: () => Promise<RoundBackend>, onFinish: (outcomes:
   const backend = useRef<RoundBackend | null>(null);
   const advanceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const finished = useRef(false);
+  const finishRef = useRef<() => Promise<void>>(async () => {});
   const fbN = useRef(0);
   const st = useRef({ status, idx, deadline, outcomes, prompts });
   const onFinishRef = useRef(onFinish);
@@ -51,12 +55,15 @@ export function useRound(load: () => Promise<RoundBackend>, onFinish: (outcomes:
   const openPrompt = useCallback(async (i: number) => {
     setIdx(i);
     setFeedback(null);
+    let ms = SECONDS_PER_PROMPT * 1000;
     try {
-      await backend.current!.open(i);
+      const left = await backend.current!.open(i);
+      // The server's clock wins (e.g. after a reload mid-prompt); 0 means it already timed out.
+      if (typeof left === "number") ms = Math.max(0, Math.min(ms, left));
     } catch {
-      /* the server stamps its own clock; a failed open only costs grace time */
+      /* the server stamps its own clock on the next guess; a failed open only costs grace time */
     }
-    setDeadline(Date.now() + SECONDS_PER_PROMPT * 1000);
+    setDeadline(Date.now() + ms);
     setStatus("playing");
   }, []);
 
@@ -69,11 +76,16 @@ export function useRound(load: () => Promise<RoundBackend>, onFinish: (outcomes:
         const b = await load();
         if (!alive) return;
         backend.current = b;
-        const ps = await b.start();
+        const { prompts: ps, resume } = await b.start();
         if (!alive) return;
+        const outs: (Outcome | undefined)[] = Array(ps.length).fill(undefined);
+        resume?.settled.forEach((o, i) => (outs[i] = o));
         setPrompts(ps);
-        setOutcomes(Array(ps.length).fill(undefined));
-        await openPrompt(0);
+        setOutcomes(outs);
+        st.current = { ...st.current, prompts: ps, outcomes: outs };
+        const at = resume?.index ?? 0;
+        if (at >= ps.length) await finishRef.current();
+        else await openPrompt(at);
       } catch (e) {
         if (!alive) return;
         setError((e as Error).message || "Couldn't start the round.");
@@ -94,13 +106,17 @@ export function useRound(load: () => Promise<RoundBackend>, onFinish: (outcomes:
       const reveal = await backend.current!.finish();
       const outs = st.current.outcomes.map((o) => o ?? { typed: null, name: null, tier: null });
       setStatus("done");
-      onFinishRef.current(outs, st.current.prompts, reveal, backend.current!.ranked);
+      onFinishRef.current(outs, st.current.prompts, reveal, backend.current!);
     } catch (e) {
       finished.current = false;
       setError((e as Error).message || "Couldn't finish the round.");
       setStatus("error");
     }
   }, []);
+
+  useLayoutEffect(() => {
+    finishRef.current = finish;
+  }, [finish]);
 
   const next = useCallback(() => {
     if (advanceTimer.current) clearTimeout(advanceTimer.current);

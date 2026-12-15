@@ -1,5 +1,6 @@
 import { useSettings, type MotionPref, type ThemePref } from "../state/settings.ts";
 import { playTier } from "../lib/sound.ts";
+import { pushDisplayName } from "../lib/sync.ts";
 
 function Seg<T extends string>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
   return (
@@ -61,11 +62,12 @@ export function Settings() {
             maxLength={20}
             value={s.playerName}
             onChange={(e) => s.set({ playerName: e.target.value.replace(/[^\p{L}\p{N} ._-]/gu, "") })}
+            onBlur={() => void pushDisplayName(s.playerName).catch(() => {})}
             autoComplete="nickname"
           />
         </label>
       </div>
-      <p className="small muted">Settings and stats are saved on this device.</p>
+      <p className="small muted">Settings are saved on this device. Stats are too, and follow you to other devices once you have an account.</p>
     </div>
   );
 }

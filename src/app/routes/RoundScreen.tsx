@@ -8,6 +8,7 @@ import { Tower } from "../components/Tower.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
 import { MILESTONES } from "../lib/content.ts";
+import { syncSoon } from "../lib/sync.ts";
 import type { RevealPrompt, RoundBackend, RoundPrompt } from "../lib/round.ts";
 import { useReveals } from "../state/reveals.ts";
 import { useStats, type Mode, type RoundRecord } from "../state/stats.ts";
@@ -34,14 +35,17 @@ export function RoundScreen({
   const wide = useMediaQuery("(min-width: 900px)");
 
   const onFinish = useCallback(
-    (outs: Outcome[], prompts: RoundPrompt[], reveal: RevealPrompt[], ranked: boolean) => {
-      const id = mode === "daily" ? `daily-${dateKey}` : `${mode}-${Date.now().toString(36)}`;
+    (outs: Outcome[], prompts: RoundPrompt[], reveal: RevealPrompt[], backend: RoundBackend) => {
+      // A server daily knows its own day and number (they win over the client's clock).
+      const day = backend.info?.dateKey ?? dateKey;
+      const no = backend.info?.dailyNo ?? dailyNo;
+      const id = mode === "daily" ? `daily-${day}` : `${mode}-${Date.now().toString(36)}`;
       const rec: RoundRecord = {
         id,
         mode,
-        dateKey,
-        ...(dailyNo ? { dailyNo } : {}),
-        ranked,
+        dateKey: day,
+        ...(no ? { dailyNo: no } : {}),
+        ranked: backend.ranked,
         at: Date.now(),
         points: outs.reduce((n, o) => n + pointsFor(o.tier), 0),
         items: prompts.map((p, i) => ({
@@ -56,7 +60,8 @@ export function RoundScreen({
         })),
       };
       addRound(rec);
-      putReveal(id, reveal, mode === "daily" ? dateKey : undefined);
+      putReveal(id, reveal, mode === "daily" ? day : undefined);
+      void syncSoon();
       navigate(`/results/${id}`, { replace: true });
     },
     [mode, dateKey, dailyNo, addRound, putReveal, navigate],

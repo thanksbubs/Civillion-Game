@@ -38,7 +38,9 @@ export const errorBody = (code: string, message: string) => ({ error: { code, me
 
 let admin: SupabaseClient | null = null;
 export function serviceClient(): SupabaseClient {
-  admin ??= createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), {
+  // Hosted functions get SUPABASE_SERVICE_ROLE_KEY automatically. CIVILLION_SERVICE_KEY is a fallback for
+  // projects that only issue the newer secret keys (set it with `supabase secrets set`).
+  admin ??= createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY") || env("CIVILLION_SERVICE_KEY"), {
     auth: { persistSession: false, autoRefreshToken: false },
   });
   return admin;

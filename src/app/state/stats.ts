@@ -34,6 +34,8 @@ interface StatsState {
   /** Recently seen prompt ids (practice avoids them). */
   recent: string[];
   addRound: (r: RoundRecord) => void;
+  /** Rounds from another device (sync): added or replaced by id, history kept in play order. */
+  mergeRounds: (rs: RoundRecord[]) => void;
   clear: () => void;
 }
 
@@ -50,6 +52,12 @@ export const useStats = create<StatsState>()(
           rounds: [...s.rounds.filter((x) => x.id !== r.id), r].slice(-MAX_ROUNDS),
           recent: [...r.items.map((i) => i.promptId), ...s.recent.filter((id) => !r.items.some((i) => i.promptId === id))].slice(0, MAX_RECENT),
         })),
+      mergeRounds: (rs) =>
+        set((s) => {
+          const byId = new Map(s.rounds.map((r) => [r.id, r]));
+          for (const r of rs) byId.set(r.id, r);
+          return { rounds: [...byId.values()].sort((a, b) => a.at - b.at).slice(-MAX_ROUNDS) };
+        }),
       clear: () => set({ rounds: [], recent: [] }),
     }),
     { name: "civillion:stats", version: 1 },

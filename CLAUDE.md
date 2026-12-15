@@ -14,6 +14,10 @@ It must be accurate enough that a PE trusts it, approachable enough that a sopho
 | Content report → `CONTENT_REPORT.md` | `npm run content:report` |
 | Common-word sweep | `npm run content:sweep` |
 | Everything CI runs | `npm run ci` |
+| Local backend (Postgres + PostgREST + Deno functions, port 54321) | `npm run stack` (needs `DENO_BIN`, `POSTGREST_BIN`, Postgres 16 binaries) |
+| Backend HTTP tests | `npm run test:stack` (same prerequisites; skipped if missing) |
+| Online e2e against the local stack | `npm run e2e:backend` |
+| Deploy Edge Functions | `npm run functions:deploy` (see `DEPLOY.md`) |
 
 Playwright is pinned to the version preinstalled in the cloud container (`@playwright/test` 1.63.0); do not run `playwright install` locally there. Always pass `--trace off` (the `e2e` script does).
 
@@ -23,9 +27,12 @@ Playwright is pinned to the version preinstalled in the cloud container (`@playw
 - `content/topics/<topic>.json` – the answer bank, one file per topic. Source of truth. `content/review/<topic>.md` – review logs.
 - `content/milestones.json` – tower milestones with heights and a source URL each.
 - `scripts/` – validator, content build, report, sweep, old-bank import.
-- `supabase/` – SQL migrations (RLS on every table) and Deno Edge Functions (`daily`, `judge`).
+- `src/server/` – pure TS server logic (daily scoring session, judge guard/prompt/verdict parsing, stores). Shared with Edge Functions like the engine; unit-tested with an in-memory store.
+- `supabase/` – SQL migrations (RLS on every table; leaderboards and groups are SQL functions) and Deno Edge Functions (`daily`, `judge`, `account`). `_shared/http.ts` is hand-written; the rest of `_shared/` is generated.
+- `scripts/local-stack/` – Docker-free local Supabase stand-in used by stack tests and online e2e.
+- `tests/unit/db/` – migrations + RLS tested on PGlite. `tests/stack/` – HTTP tests against the local stack.
 - `tests/unit/` – vitest. `tests/e2e/` – Playwright.
-- Generated, never edited or committed: `src/generated/`, `public/content/`, `supabase/functions/_shared/engine/`.
+- Generated, never edited or committed: `src/generated/`, `public/content/`, `supabase/functions/_shared/{engine,server,content.json}`.
 
 ## Game constants (single source: `src/engine/scoring.ts`)
 Tiers (ranked by how OBSCURE an answer is for the target audience, not by importance):
@@ -46,7 +53,7 @@ Daily: rolls over at midnight **America/New_York**; number = days since `DAILY_E
 - ≥15 answers per prompt, target 25–40; every tier 0–5 non-empty. Low tiers = what nearly everyone says; tier 5 = true deep cuts that make a PE grin.
 - Answers are short phrases a person would type (1–5 words). `name` is the display form; `aliases` cover abbreviations, symbols, Greek spelled out, common misspellings, US/UK spellings, singular/plural, alternate names ("w/c" ↔ "water-cement ratio", "LTB" ↔ "lateral-torsional buckling"). Optional `note`: one line shown on the review screen.
 - No two prompts so similar they share most answers (validator flags >50% key overlap).
-- **Never delete a prompt** that may have appeared in a daily; set `"retiredOn": "YYYY-MM-DD"` instead (it stops being scheduled that day; past schedules stay reproducible). New prompts get `addedOn` = the day they are added. Never change an existing prompt's `id`, `topic`, `difficulty` or `addedOn` (they feed the schedule).
+- **Never delete a prompt** that may have appeared in a daily; set `"retiredOn": "YYYY-MM-DD"` instead (it stops being scheduled that day; past schedules stay reproducible). New prompts get `addedOn` = **tomorrow (America/New_York) or later**, and `retiredOn` likewise, so today's daily is never reshuffled mid-day. Never change an existing prompt's `id`, `topic`, `difficulty` or `addedOn` (they feed the schedule).
 - Work-in-progress prompts live in `content/drafts/` (same format; not validated, not shipped).
 - Where a bare generic word is a legitimate answer, add it as an explicit alias (e.g. `"truss"` on "Truss bridge"); the matcher will not infer it.
 - After drafting a topic, run a skeptical-PE review pass (separate reviewer, sees only the file) and log every cut / retier with a reason in `content/review/<topic>.md`.
@@ -73,6 +80,8 @@ Required tests stay green: every alias matches its own answer; no two answers in
 ## Conventions
 - TypeScript strict; no `any` in engine code. Prefer small pure functions; UI state in Zustand stores persisted to localStorage (`civillion:*` keys).
 - Accessibility is a feature: keyboard-only play, labelled controls, `aria-live` for answer feedback, visible focus, WCAG AA contrast, 44 px targets, honor `prefers-reduced-motion`.
-- Daily answers must never reach the client before the round is submitted (server-scored via the `daily` Edge Function; offline fallback is unranked).
+- Daily answers must never reach the client before the round is submitted (server-scored via the `daily` Edge Function; offline fallback is unranked). Known limit: public topic bundles (needed for offline practice) contain every answer, so the leaderboard is honor-based against deliberate lookup.
+- Leaderboards show only signed-in (non-anonymous) players, plus the caller's own row. Results are written only by the service role inside `daily`.
+- The judge model id comes from the `JUDGE_MODEL` secret; never hard-code a model id in the repo.
 - UI changes: verify in Playwright at 1280 px and 390 px (light + dark) and look at the screenshots before calling it done.
 - Commit after each green phase; never commit secrets (`.env*` is ignored; use `.env.example`).

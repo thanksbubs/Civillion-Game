@@ -7,7 +7,7 @@ import { PROMPTS_PER_ROUND } from "../../engine/scoring.ts";
 import { resolveTopics } from "../components/TopicPicker.tsx";
 import { DAILY_EPOCH } from "../lib/config.ts";
 import { PROMPT_INDEX, dailyPromptMetas, loadPrompts, topicsWithContent } from "../lib/content.ts";
-import { dailyBackend } from "../lib/daily.ts";
+import { dailyBackend, localJudge } from "../lib/daily.ts";
 import { localBackend } from "../lib/round.ts";
 import { useSettings } from "../state/settings.ts";
 import { dailyRecord, useStats } from "../state/stats.ts";
@@ -40,7 +40,7 @@ export function PlayPractice() {
     if (!topics.length) return [];
     return pickPracticeRound(PROMPT_INDEX, topics, PROMPTS_PER_ROUND, Math.random, new Set(recent)).map((p) => p.id);
   });
-  const load = useCallback(async () => localBackend(await loadPrompts(ids)), [ids]);
+  const load = useCallback(async () => localBackend(await loadPrompts(ids), localJudge()), [ids]);
   if (!ids.length)
     return (
       <div className="card center">
@@ -56,6 +56,6 @@ export function PlayPractice() {
 export function PlayFe() {
   const recent = useStats((s) => s.recent);
   const [ids] = useState(() => pickFeRound(PROMPT_INDEX, PROMPTS_PER_ROUND, Math.random, new Set(recent)).map((p) => p.id));
-  const load = useCallback(async () => localBackend(await loadPrompts(ids)), [ids]);
+  const load = useCallback(async () => localBackend(await loadPrompts(ids), localJudge()), [ids]);
   return <RoundScreen mode="fe" title="FE Exam Mode" load={load} dateKey={dateKey()} />;
 }

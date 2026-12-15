@@ -18,7 +18,7 @@ Deno.serve(async (req) => {
   try {
     const userId = await callerId(req);
     if (!userId) return json(req, errorBody("auth", "Sign-in session required"), 401);
-    if (!judgeEnabled()) return json(req, { kind: "none" });
+    if (!judgeEnabled()) return json(req, { kind: "none", disabled: true });
     let body: { promptId?: unknown; text?: unknown };
     try {
       body = (await readBody(req)) as typeof body;

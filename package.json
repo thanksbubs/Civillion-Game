@@ -17,12 +17,14 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "e2e": "playwright test --trace off",
+    "e2e:backend": "tsx scripts/local-stack/build-e2e.ts && E2E_BACKEND=1 playwright test --trace off --project=backend-desktop --project=backend-phone",
     "content:validate": "tsx scripts/validate-content.ts",
     "content:build": "tsx scripts/build-content.ts",
     "content:report": "tsx scripts/content-report.ts",
     "content:sweep": "tsx scripts/sweep.ts",
     "stack": "npm run content:build && tsx scripts/local-stack/stack.ts",
     "test:stack": "npm run content:build && vitest run -c vitest.stack.config.ts",
+    "functions:deploy": "npm run content:build && npx --yes supabase functions deploy daily judge account --use-api --no-verify-jwt",
     "ci": "npm run content:validate && npm run typecheck && npm run lint && npm test && npm run build && npm run e2e"
   },
   "dependencies": {

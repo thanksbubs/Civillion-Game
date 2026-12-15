@@ -4,7 +4,7 @@ import reactHooks from "eslint-plugin-react-hooks";
 import globals from "globals";
 
 export default tseslint.config(
-  { ignores: ["dist", "dev-dist", "node_modules", "supabase/functions/_shared/engine", "supabase/functions/_shared/server", "src/generated", "public", "coverage", "test-results", "playwright-report"] },
+  { ignores: ["dist", "dist-backend", "dev-dist", "node_modules", "supabase/functions/_shared/engine", "supabase/functions/_shared/server", "src/generated", "public", "coverage", "test-results", "playwright-report"] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

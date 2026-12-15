@@ -1,3 +1,4 @@
+import AxeBuilder from "@axe-core/playwright";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { expect, type Page } from "@playwright/test";
@@ -37,4 +38,10 @@ export async function answer(page: Page, tier = 0): Promise<A> {
 
 export async function next(page: Page) {
   await page.locator(".reveal .btn").click();
+}
+
+/** axe WCAG 2.1 AA audit of the current page; fails with the list of violations. */
+export async function audit(page: Page) {
+  const r = await new AxeBuilder({ page: page as unknown as ConstructorParameters<typeof AxeBuilder>[0]["page"] }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+  expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
 }
