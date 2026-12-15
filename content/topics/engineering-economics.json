@@ -1,0 +1,5242 @@
+{
+  "topic": "engineering-economics",
+  "prompts": [
+    {
+      "id": "eco-method-compare-alternatives",
+      "topic": "engineering-economics",
+      "text": "Name a method for comparing engineering alternatives",
+      "difficulty": "intro",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Present worth analysis",
+          "tier": 0,
+          "aliases": [
+            "present worth",
+            "PW",
+            "net present value",
+            "NPV",
+            "present value",
+            "PV",
+            "net present worth",
+            "NPW"
+          ]
+        },
+        {
+          "name": "Annual worth analysis",
+          "tier": 0,
+          "aliases": [
+            "annual worth",
+            "AW",
+            "equivalent uniform annual worth",
+            "EUAW",
+            "equivalent uniform annual cost",
+            "EUAC",
+            "annual cost",
+            "equivalent annual cost"
+          ]
+        },
+        {
+          "name": "Rate of return analysis",
+          "tier": 1,
+          "aliases": [
+            "rate of return",
+            "ROR",
+            "internal rate of return",
+            "IRR"
+          ]
+        },
+        {
+          "name": "Benefit-cost ratio",
+          "tier": 1,
+          "aliases": [
+            "benefit-cost analysis",
+            "B/C ratio",
+            "B/C",
+            "BCR",
+            "cost-benefit analysis",
+            "BCA"
+          ]
+        },
+        {
+          "name": "Payback period",
+          "tier": 1,
+          "aliases": [
+            "payback",
+            "simple payback",
+            "payback analysis"
+          ]
+        },
+        {
+          "name": "Future worth analysis",
+          "tier": 1,
+          "aliases": [
+            "future worth",
+            "FW",
+            "future value",
+            "FV",
+            "net future worth"
+          ]
+        },
+        {
+          "name": "Incremental rate of return",
+          "tier": 2,
+          "aliases": [
+            "incremental IRR",
+            "incremental ROR",
+            "incremental rate of return analysis"
+          ]
+        },
+        {
+          "name": "Capitalized cost",
+          "tier": 2,
+          "aliases": [
+            "capitalized cost analysis",
+            "capitalized worth"
+          ]
+        },
+        {
+          "name": "Breakeven analysis",
+          "tier": 2,
+          "aliases": [
+            "breakeven"
+          ]
+        },
+        {
+          "name": "Life-cycle cost analysis",
+          "tier": 2,
+          "aliases": [
+            "LCCA",
+            "life-cycle cost",
+            "life-cycle costing",
+            "LCC"
+          ]
+        },
+        {
+          "name": "Discounted payback",
+          "tier": 2,
+          "aliases": [
+            "discounted payback period"
+          ]
+        },
+        {
+          "name": "Incremental benefit-cost",
+          "tier": 2,
+          "aliases": [
+            "incremental B/C",
+            "incremental benefit-cost ratio",
+            "incremental BCR"
+          ]
+        },
+        {
+          "name": "External rate of return",
+          "tier": 3,
+          "aliases": [
+            "ERR"
+          ],
+          "note": "Rate of return that assumes reinvestment at the MARR instead of at the IRR."
+        },
+        {
+          "name": "Modified internal rate of return",
+          "tier": 3,
+          "aliases": [
+            "MIRR",
+            "modified IRR"
+          ]
+        },
+        {
+          "name": "Sensitivity analysis",
+          "tier": 3,
+          "aliases": [
+            "sensitivity"
+          ]
+        },
+        {
+          "name": "Cost-effectiveness analysis",
+          "tier": 3,
+          "aliases": [
+            "cost effectiveness",
+            "CEA"
+          ],
+          "note": "Compares cost per unit of a non-monetary outcome when benefits can't be priced."
+        },
+        {
+          "name": "Least common multiple of lives",
+          "tier": 3,
+          "aliases": [
+            "LCM",
+            "least common multiple",
+            "lowest common multiple",
+            "repeatability assumption"
+          ],
+          "note": "Repeats each alternative's cash flows until the lives line up for a present worth comparison."
+        },
+        {
+          "name": "Study period approach",
+          "tier": 3,
+          "aliases": [
+            "study period",
+            "planning horizon",
+            "analysis period"
+          ]
+        },
+        {
+          "name": "Profitability index",
+          "tier": 3,
+          "aliases": [
+            "PI",
+            "present worth index"
+          ]
+        },
+        {
+          "name": "Expected value",
+          "tier": 3,
+          "aliases": [
+            "EV",
+            "expected value analysis",
+            "expected monetary value",
+            "EMV"
+          ]
+        },
+        {
+          "name": "Decision tree",
+          "tier": 4,
+          "aliases": [
+            "decision tree analysis"
+          ]
+        },
+        {
+          "name": "Weighted decision matrix",
+          "tier": 4,
+          "aliases": [
+            "decision matrix",
+            "weighted scoring",
+            "weighted scoring model",
+            "weighted sum model"
+          ]
+        },
+        {
+          "name": "Monte Carlo simulation",
+          "tier": 4,
+          "aliases": [
+            "Monte Carlo"
+          ]
+        },
+        {
+          "name": "Real options analysis",
+          "tier": 4,
+          "aliases": [
+            "real options"
+          ],
+          "note": "Values the flexibility to delay, expand or abandon a project."
+        },
+        {
+          "name": "Multi-criteria decision analysis",
+          "tier": 4,
+          "aliases": [
+            "MCDA",
+            "MCDM",
+            "multi-criteria analysis",
+            "multiattribute analysis"
+          ]
+        },
+        {
+          "name": "Analytic hierarchy process",
+          "tier": 5,
+          "aliases": [
+            "AHP"
+          ],
+          "note": "Saaty's pairwise-comparison method for weighting criteria."
+        },
+        {
+          "name": "Savings-to-investment ratio",
+          "tier": 5,
+          "aliases": [
+            "SIR"
+          ],
+          "note": "NIST Handbook 135 measure used in federal energy life-cycle cost analysis."
+        },
+        {
+          "name": "Adjusted internal rate of return",
+          "tier": 5,
+          "aliases": [
+            "AIRR"
+          ],
+          "note": "NIST Handbook 135 measure: IRR with reinvestment at the discount rate."
+        },
+        {
+          "name": "Pugh matrix",
+          "tier": 5,
+          "aliases": [
+            "Pugh concept selection",
+            "Pugh method"
+          ],
+          "note": "Scores concepts as better/same/worse against a datum design."
+        },
+        {
+          "name": "Multi-attribute utility theory",
+          "tier": 5,
+          "aliases": [
+            "MAUT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-life-cycle-cost-category",
+      "topic": "engineering-economics",
+      "text": "Name a cost category in a life-cycle cost analysis",
+      "difficulty": "intro",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Initial cost",
+          "tier": 0,
+          "aliases": [
+            "first cost",
+            "capital cost",
+            "construction cost",
+            "initial investment",
+            "upfront cost",
+            "acquisition cost"
+          ]
+        },
+        {
+          "name": "Maintenance cost",
+          "tier": 0,
+          "aliases": [
+            "maintenance",
+            "routine maintenance"
+          ]
+        },
+        {
+          "name": "Operating cost",
+          "tier": 1,
+          "aliases": [
+            "operation cost",
+            "operations",
+            "O&M",
+            "operation and maintenance"
+          ]
+        },
+        {
+          "name": "Salvage value",
+          "tier": 1,
+          "aliases": [
+            "salvage",
+            "residual value",
+            "resale value"
+          ]
+        },
+        {
+          "name": "Replacement cost",
+          "tier": 1,
+          "aliases": [
+            "replacement"
+          ]
+        },
+        {
+          "name": "Energy cost",
+          "tier": 1,
+          "aliases": [
+            "utility cost",
+            "utilities"
+          ]
+        },
+        {
+          "name": "Repair cost",
+          "tier": 2,
+          "aliases": [
+            "repairs"
+          ]
+        },
+        {
+          "name": "Disposal cost",
+          "tier": 2,
+          "aliases": [
+            "disposal",
+            "demolition cost",
+            "decommissioning cost",
+            "end-of-life cost"
+          ]
+        },
+        {
+          "name": "Design cost",
+          "tier": 2,
+          "aliases": [
+            "engineering cost",
+            "design fees",
+            "engineering fees"
+          ]
+        },
+        {
+          "name": "Rehabilitation cost",
+          "tier": 2,
+          "aliases": [
+            "rehabilitation",
+            "rehab",
+            "rehab cost",
+            "major rehabilitation"
+          ]
+        },
+        {
+          "name": "User costs",
+          "tier": 2,
+          "aliases": [
+            "road user costs"
+          ]
+        },
+        {
+          "name": "Financing cost",
+          "tier": 2,
+          "aliases": [
+            "financing",
+            "interest cost",
+            "finance charges"
+          ]
+        },
+        {
+          "name": "Insurance",
+          "tier": 2,
+          "aliases": [
+            "insurance cost",
+            "insurance premiums"
+          ]
+        },
+        {
+          "name": "Land acquisition",
+          "tier": 3,
+          "aliases": [
+            "land cost",
+            "right-of-way cost",
+            "right-of-way acquisition"
+          ]
+        },
+        {
+          "name": "Inspection cost",
+          "tier": 3,
+          "aliases": [
+            "inspection",
+            "monitoring cost"
+          ]
+        },
+        {
+          "name": "Property taxes",
+          "tier": 3,
+          "aliases": [
+            "taxes"
+          ]
+        },
+        {
+          "name": "Remaining service life value",
+          "tier": 3,
+          "aliases": [
+            "remaining service life",
+            "RSL value",
+            "RSL"
+          ],
+          "note": "FHWA term: value of an asset's leftover life at the end of the analysis period."
+        },
+        {
+          "name": "Downtime cost",
+          "tier": 3,
+          "aliases": [
+            "downtime"
+          ]
+        },
+        {
+          "name": "Work zone user costs",
+          "tier": 3,
+          "aliases": [
+            "work zone costs",
+            "work zone delay"
+          ]
+        },
+        {
+          "name": "Environmental costs",
+          "tier": 3,
+          "aliases": [
+            "environmental impact cost"
+          ]
+        },
+        {
+          "name": "Training cost",
+          "tier": 3,
+          "aliases": [
+            "training",
+            "operator training"
+          ]
+        },
+        {
+          "name": "Vehicle operating costs",
+          "tier": 4,
+          "aliases": [
+            "VOC"
+          ],
+          "note": "A road user cost: fuel, tires and wear that change with pavement condition and delay."
+        },
+        {
+          "name": "Crash costs",
+          "tier": 4,
+          "aliases": [
+            "accident costs",
+            "safety costs"
+          ]
+        },
+        {
+          "name": "Delay costs",
+          "tier": 4,
+          "aliases": [
+            "travel time cost",
+            "user delay cost"
+          ]
+        },
+        {
+          "name": "Agency costs",
+          "tier": 4,
+          "aliases": [
+            "owner costs"
+          ],
+          "note": "FHWA LCCA term for all costs borne by the owning agency (vs user costs)."
+        },
+        {
+          "name": "Utility relocation",
+          "tier": 4,
+          "aliases": [
+            "utility relocation cost"
+          ]
+        },
+        {
+          "name": "Contingency",
+          "tier": 4,
+          "aliases": [
+            "contingency cost"
+          ]
+        },
+        {
+          "name": "Recurring costs",
+          "tier": 4,
+          "aliases": [
+            "annually recurring costs"
+          ]
+        },
+        {
+          "name": "Nonrecurring costs",
+          "tier": 4
+        },
+        {
+          "name": "Externalities",
+          "tier": 5,
+          "aliases": [
+            "external costs"
+          ]
+        },
+        {
+          "name": "Spare parts inventory",
+          "tier": 5,
+          "aliases": [
+            "spare parts",
+            "spares"
+          ]
+        },
+        {
+          "name": "Commissioning cost",
+          "tier": 5,
+          "aliases": [
+            "commissioning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-cost-concept",
+      "topic": "engineering-economics",
+      "text": "Name a cost concept used in engineering economic decisions",
+      "difficulty": "intro",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Sunk cost",
+          "tier": 0
+        },
+        {
+          "name": "Opportunity cost",
+          "tier": 0
+        },
+        {
+          "name": "Fixed cost",
+          "tier": 0
+        },
+        {
+          "name": "Variable cost",
+          "tier": 1
+        },
+        {
+          "name": "Marginal cost",
+          "tier": 1
+        },
+        {
+          "name": "Direct cost",
+          "tier": 1
+        },
+        {
+          "name": "Indirect cost",
+          "tier": 1
+        },
+        {
+          "name": "Overhead",
+          "tier": 2,
+          "aliases": [
+            "overhead cost",
+            "burden"
+          ]
+        },
+        {
+          "name": "Incremental cost",
+          "tier": 2,
+          "aliases": [
+            "differential cost"
+          ]
+        },
+        {
+          "name": "Life-cycle cost",
+          "tier": 2,
+          "aliases": [
+            "whole-life cost"
+          ]
+        },
+        {
+          "name": "Recurring cost",
+          "tier": 2
+        },
+        {
+          "name": "Nonrecurring cost",
+          "tier": 2,
+          "aliases": [
+            "one-time cost"
+          ]
+        },
+        {
+          "name": "Average cost",
+          "tier": 2,
+          "aliases": [
+            "average unit cost"
+          ]
+        },
+        {
+          "name": "Capital cost",
+          "tier": 2,
+          "aliases": [
+            "capital expenditure",
+            "capex"
+          ]
+        },
+        {
+          "name": "Noncash cost",
+          "tier": 3,
+          "aliases": [
+            "noncash expense"
+          ],
+          "note": "Cost recorded in the books with no cash outlay, such as depreciation."
+        },
+        {
+          "name": "Out-of-pocket cost",
+          "tier": 3,
+          "aliases": [
+            "out of pocket"
+          ]
+        },
+        {
+          "name": "Semivariable cost",
+          "tier": 3,
+          "aliases": [
+            "mixed cost"
+          ]
+        },
+        {
+          "name": "Step cost",
+          "tier": 3,
+          "aliases": [
+            "step-fixed cost",
+            "stepped cost"
+          ]
+        },
+        {
+          "name": "Avoidable cost",
+          "tier": 3
+        },
+        {
+          "name": "Standard cost",
+          "tier": 3
+        },
+        {
+          "name": "Prime cost",
+          "tier": 3,
+          "note": "Direct materials plus direct labor."
+        },
+        {
+          "name": "Social cost",
+          "tier": 3
+        },
+        {
+          "name": "Unavoidable cost",
+          "tier": 4
+        },
+        {
+          "name": "Implicit cost",
+          "tier": 4,
+          "aliases": [
+            "imputed cost"
+          ]
+        },
+        {
+          "name": "Explicit cost",
+          "tier": 4
+        },
+        {
+          "name": "Period cost",
+          "tier": 4
+        },
+        {
+          "name": "Product cost",
+          "tier": 4,
+          "aliases": [
+            "inventoriable cost"
+          ]
+        },
+        {
+          "name": "Transaction cost",
+          "tier": 4
+        },
+        {
+          "name": "Committed cost",
+          "tier": 5,
+          "aliases": [
+            "locked-in cost"
+          ],
+          "note": "Most of a project's life-cycle cost is committed during early design."
+        },
+        {
+          "name": "Relevant cost",
+          "tier": 5
+        },
+        {
+          "name": "Joint cost",
+          "tier": 5
+        },
+        {
+          "name": "Discretionary cost",
+          "tier": 5,
+          "aliases": [
+            "managed cost"
+          ]
+        },
+        {
+          "name": "Conversion cost",
+          "tier": 5,
+          "note": "Direct labor plus manufacturing overhead."
+        }
+      ]
+    },
+    {
+      "id": "eco-cash-flow-pattern",
+      "topic": "engineering-economics",
+      "text": "Name a cash flow pattern or series used in engineering economy",
+      "difficulty": "intro",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Uniform series",
+          "tier": 0,
+          "aliases": [
+            "uniform annual series",
+            "equal payment series",
+            "annuity",
+            "annual series"
+          ]
+        },
+        {
+          "name": "Single payment",
+          "tier": 0,
+          "aliases": [
+            "lump sum",
+            "single amount",
+            "single payment cash flow"
+          ]
+        },
+        {
+          "name": "Arithmetic gradient",
+          "tier": 1,
+          "aliases": [
+            "linear gradient",
+            "uniform gradient",
+            "gradient series",
+            "arithmetic gradient series"
+          ]
+        },
+        {
+          "name": "Geometric gradient",
+          "tier": 1,
+          "aliases": [
+            "geometric gradient series",
+            "escalating series",
+            "percentage gradient"
+          ]
+        },
+        {
+          "name": "Perpetuity",
+          "tier": 1,
+          "aliases": [
+            "infinite series",
+            "perpetual annuity"
+          ]
+        },
+        {
+          "name": "Shifted series",
+          "tier": 2,
+          "aliases": [
+            "deferred annuity",
+            "deferred series",
+            "shifted uniform series"
+          ]
+        },
+        {
+          "name": "Annuity due",
+          "tier": 2,
+          "aliases": [
+            "beginning-of-period series"
+          ]
+        },
+        {
+          "name": "Ordinary annuity",
+          "tier": 2,
+          "aliases": [
+            "end-of-period series",
+            "annuity immediate"
+          ]
+        },
+        {
+          "name": "Decreasing gradient",
+          "tier": 2,
+          "aliases": [
+            "negative gradient",
+            "decreasing arithmetic gradient"
+          ]
+        },
+        {
+          "name": "Irregular cash flows",
+          "tier": 2,
+          "aliases": [
+            "nonuniform series",
+            "uneven cash flows",
+            "mixed cash flows"
+          ]
+        },
+        {
+          "name": "Conventional cash flow",
+          "tier": 3,
+          "aliases": [
+            "simple investment"
+          ],
+          "note": "One sign change: outflows first, then inflows, so there is a single IRR."
+        },
+        {
+          "name": "Nonconventional cash flow",
+          "tier": 3,
+          "aliases": [
+            "nonsimple investment",
+            "multiple sign changes"
+          ]
+        },
+        {
+          "name": "Continuous cash flow",
+          "tier": 3,
+          "aliases": [
+            "continuous funds flow",
+            "uniform continuous flow"
+          ]
+        },
+        {
+          "name": "Growing perpetuity",
+          "tier": 3,
+          "aliases": [
+            "geometric perpetuity"
+          ]
+        },
+        {
+          "name": "Balloon payment",
+          "tier": 3,
+          "aliases": [
+            "balloon"
+          ]
+        },
+        {
+          "name": "Shifted gradient",
+          "tier": 3,
+          "aliases": [
+            "deferred gradient"
+          ]
+        },
+        {
+          "name": "Sinking fund series",
+          "tier": 3,
+          "aliases": [
+            "sinking fund deposits",
+            "sinking fund"
+          ],
+          "note": "A uniform series of deposits that accumulates a required future sum."
+        },
+        {
+          "name": "Capital recovery series",
+          "tier": 4,
+          "aliases": [
+            "capital recovery"
+          ]
+        },
+        {
+          "name": "Deferred perpetuity",
+          "tier": 4,
+          "aliases": [
+            "shifted perpetuity"
+          ]
+        },
+        {
+          "name": "Declining geometric gradient",
+          "tier": 4,
+          "aliases": [
+            "negative geometric gradient",
+            "decreasing geometric gradient"
+          ]
+        },
+        {
+          "name": "Repeating cycle",
+          "tier": 4,
+          "aliases": [
+            "repeated cycles",
+            "repeating cash flow cycle"
+          ]
+        },
+        {
+          "name": "Equal principal payments",
+          "tier": 4,
+          "aliases": [
+            "constant principal payments"
+          ]
+        },
+        {
+          "name": "Pure investment",
+          "tier": 5,
+          "aliases": [
+            "pure investment project"
+          ],
+          "note": "Net investment balance never goes positive before the end of the life (Park)."
+        },
+        {
+          "name": "Mixed investment",
+          "tier": 5,
+          "aliases": [
+            "mixed investment project"
+          ],
+          "note": "At some point the project \"lends\" back to the investor; IRR may not be unique."
+        },
+        {
+          "name": "Bullet loan",
+          "tier": 5,
+          "aliases": [
+            "interest-only loan",
+            "bullet repayment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-loan-term",
+      "topic": "engineering-economics",
+      "text": "Name a term related to loans or mortgages",
+      "difficulty": "intro",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Principal",
+          "tier": 0,
+          "aliases": [
+            "loan principal",
+            "principal amount"
+          ]
+        },
+        {
+          "name": "Interest",
+          "tier": 0,
+          "aliases": [
+            "interest payment",
+            "interest charge"
+          ]
+        },
+        {
+          "name": "Mortgage",
+          "tier": 0,
+          "aliases": [
+            "home loan",
+            "mortgage loan"
+          ]
+        },
+        {
+          "name": "Down payment",
+          "tier": 1
+        },
+        {
+          "name": "Amortization",
+          "tier": 1,
+          "aliases": [
+            "amortisation",
+            "amortization schedule",
+            "amortization table"
+          ]
+        },
+        {
+          "name": "APR",
+          "tier": 1,
+          "aliases": [
+            "annual percentage rate"
+          ]
+        },
+        {
+          "name": "Loan term",
+          "tier": 1,
+          "aliases": [
+            "term",
+            "length of loan"
+          ]
+        },
+        {
+          "name": "Monthly payment",
+          "tier": 1,
+          "aliases": [
+            "payment",
+            "loan payment"
+          ]
+        },
+        {
+          "name": "Collateral",
+          "tier": 2,
+          "aliases": [
+            "security",
+            "secured loan"
+          ]
+        },
+        {
+          "name": "Refinancing",
+          "tier": 2,
+          "aliases": [
+            "refinance",
+            "refi"
+          ]
+        },
+        {
+          "name": "Balloon payment",
+          "tier": 2,
+          "aliases": [
+            "balloon"
+          ]
+        },
+        {
+          "name": "Fixed-rate mortgage",
+          "tier": 2,
+          "aliases": [
+            "fixed rate",
+            "fixed interest rate"
+          ]
+        },
+        {
+          "name": "Adjustable-rate mortgage",
+          "tier": 2,
+          "aliases": [
+            "ARM",
+            "adjustable rate",
+            "variable rate"
+          ]
+        },
+        {
+          "name": "Credit score",
+          "tier": 2,
+          "aliases": [
+            "FICO score",
+            "FICO"
+          ]
+        },
+        {
+          "name": "Default",
+          "tier": 2,
+          "aliases": [
+            "loan default"
+          ]
+        },
+        {
+          "name": "Foreclosure",
+          "tier": 2,
+          "aliases": [
+            "foreclose"
+          ]
+        },
+        {
+          "name": "Escrow",
+          "tier": 3,
+          "aliases": [
+            "escrow account"
+          ]
+        },
+        {
+          "name": "Points",
+          "tier": 3,
+          "aliases": [
+            "discount points",
+            "mortgage points"
+          ]
+        },
+        {
+          "name": "Loan-to-value ratio",
+          "tier": 3,
+          "aliases": [
+            "LTV",
+            "loan to value"
+          ]
+        },
+        {
+          "name": "Prepayment penalty",
+          "tier": 3,
+          "aliases": [
+            "prepayment"
+          ]
+        },
+        {
+          "name": "Origination fee",
+          "tier": 3,
+          "aliases": [
+            "origination"
+          ]
+        },
+        {
+          "name": "Unpaid balance",
+          "tier": 3,
+          "aliases": [
+            "remaining balance",
+            "outstanding balance",
+            "loan balance"
+          ]
+        },
+        {
+          "name": "Private mortgage insurance",
+          "tier": 3,
+          "aliases": [
+            "PMI"
+          ]
+        },
+        {
+          "name": "Debt-to-income ratio",
+          "tier": 3,
+          "aliases": [
+            "DTI",
+            "debt to income"
+          ]
+        },
+        {
+          "name": "Lien",
+          "tier": 3,
+          "aliases": [
+            "mortgage lien"
+          ]
+        },
+        {
+          "name": "Debt service coverage ratio",
+          "tier": 4,
+          "aliases": [
+            "DSCR",
+            "debt service coverage"
+          ]
+        },
+        {
+          "name": "Negative amortization",
+          "tier": 4,
+          "aliases": [
+            "neg am"
+          ]
+        },
+        {
+          "name": "Closing costs",
+          "tier": 4,
+          "aliases": [
+            "settlement costs"
+          ]
+        },
+        {
+          "name": "Underwriting",
+          "tier": 4,
+          "aliases": [
+            "loan underwriting"
+          ]
+        },
+        {
+          "name": "Line of credit",
+          "tier": 4,
+          "aliases": [
+            "LOC",
+            "credit line",
+            "revolving credit"
+          ]
+        },
+        {
+          "name": "Interest-only loan",
+          "tier": 4,
+          "aliases": [
+            "interest only"
+          ]
+        },
+        {
+          "name": "Recourse loan",
+          "tier": 5,
+          "aliases": [
+            "recourse"
+          ]
+        },
+        {
+          "name": "Nonrecourse loan",
+          "tier": 5,
+          "aliases": [
+            "nonrecourse",
+            "non-recourse debt"
+          ],
+          "note": "Lender can seize only the collateral, the norm in project finance."
+        },
+        {
+          "name": "Loan covenant",
+          "tier": 5,
+          "aliases": [
+            "covenant",
+            "debt covenant"
+          ]
+        },
+        {
+          "name": "Rule of 78s",
+          "tier": 5,
+          "aliases": [
+            "rule of 78"
+          ],
+          "note": "Front-loads interest on precomputed loans when paid off early."
+        }
+      ]
+    },
+    {
+      "id": "eco-interest-factor-notation",
+      "topic": "engineering-economics",
+      "text": "Name a term or symbol from interest factor notation",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "P/F",
+          "tier": 0,
+          "aliases": [
+            "(P/F, i, n)",
+            "single payment present worth",
+            "present worth factor",
+            "P F",
+            "P given F",
+            "discount factor"
+          ]
+        },
+        {
+          "name": "F/P",
+          "tier": 0,
+          "aliases": [
+            "(F/P, i, n)",
+            "single payment compound amount",
+            "compound amount factor",
+            "FP",
+            "F given P"
+          ]
+        },
+        {
+          "name": "P/A",
+          "tier": 0,
+          "aliases": [
+            "(P/A, i, n)",
+            "uniform series present worth",
+            "series present worth",
+            "PA",
+            "P given A"
+          ]
+        },
+        {
+          "name": "A/P",
+          "tier": 1,
+          "aliases": [
+            "(A/P, i, n)",
+            "capital recovery factor",
+            "CRF",
+            "capital recovery",
+            "AP",
+            "A given P"
+          ]
+        },
+        {
+          "name": "F/A",
+          "tier": 1,
+          "aliases": [
+            "(F/A, i, n)",
+            "uniform series compound amount",
+            "series compound amount",
+            "FA",
+            "F given A"
+          ]
+        },
+        {
+          "name": "A/F",
+          "tier": 1,
+          "aliases": [
+            "(A/F, i, n)",
+            "sinking fund factor",
+            "sinking fund",
+            "SFF",
+            "AF",
+            "A given F"
+          ]
+        },
+        {
+          "name": "Present worth (P)",
+          "tier": 1,
+          "aliases": [
+            "present worth",
+            "present value",
+            "P",
+            "PV"
+          ]
+        },
+        {
+          "name": "Future worth (F)",
+          "tier": 1,
+          "aliases": [
+            "future worth",
+            "future value",
+            "F",
+            "FV"
+          ]
+        },
+        {
+          "name": "Annual worth (A)",
+          "tier": 1,
+          "aliases": [
+            "A",
+            "annual amount",
+            "uniform series amount",
+            "equivalent annual worth"
+          ]
+        },
+        {
+          "name": "Interest rate (i)",
+          "tier": 2,
+          "aliases": [
+            "interest rate",
+            "i",
+            "interest rate per period"
+          ]
+        },
+        {
+          "name": "Number of periods (n)",
+          "tier": 2,
+          "aliases": [
+            "number of periods",
+            "n",
+            "number of compounding periods"
+          ]
+        },
+        {
+          "name": "P/G",
+          "tier": 2,
+          "aliases": [
+            "(P/G, i, n)",
+            "arithmetic gradient present worth",
+            "gradient present worth",
+            "PG",
+            "P given G"
+          ]
+        },
+        {
+          "name": "A/G",
+          "tier": 2,
+          "aliases": [
+            "(A/G, i, n)",
+            "arithmetic gradient uniform series",
+            "gradient uniform series",
+            "AG",
+            "A given G"
+          ]
+        },
+        {
+          "name": "Gradient (G)",
+          "tier": 2,
+          "aliases": [
+            "G",
+            "arithmetic gradient amount",
+            "uniform gradient"
+          ]
+        },
+        {
+          "name": "Interest tables",
+          "tier": 2,
+          "aliases": [
+            "factor tables",
+            "compound interest tables",
+            "interest factor tables"
+          ]
+        },
+        {
+          "name": "F/G",
+          "tier": 3,
+          "aliases": [
+            "(F/G, i, n)",
+            "arithmetic gradient future worth",
+            "gradient future worth",
+            "FG",
+            "F given G"
+          ]
+        },
+        {
+          "name": "Geometric gradient rate",
+          "tier": 3,
+          "aliases": [
+            "geometric gradient",
+            "geometric growth rate"
+          ]
+        },
+        {
+          "name": "Nominal interest rate (r)",
+          "tier": 3,
+          "aliases": [
+            "nominal rate",
+            "r",
+            "nominal interest rate",
+            "nominal annual rate"
+          ]
+        },
+        {
+          "name": "Effective interest rate",
+          "tier": 3,
+          "aliases": [
+            "effective rate",
+            "ie",
+            "effective annual rate",
+            "EAR"
+          ]
+        },
+        {
+          "name": "Compounding periods per year (m)",
+          "tier": 3,
+          "aliases": [
+            "m",
+            "compounding frequency",
+            "compounding periods per year"
+          ]
+        },
+        {
+          "name": "Linear interpolation",
+          "tier": 3,
+          "aliases": [
+            "interpolation",
+            "interpolating between tables"
+          ]
+        },
+        {
+          "name": "Geometric gradient factor",
+          "tier": 4,
+          "aliases": [
+            "geometric gradient present worth"
+          ]
+        },
+        {
+          "name": "Continuous compounding factor",
+          "tier": 4,
+          "aliases": [
+            "continuous compounding",
+            "continuous interest"
+          ]
+        },
+        {
+          "name": "Capitalized cost factor",
+          "tier": 4,
+          "aliases": [
+            "A/i",
+            "perpetuity factor",
+            "capitalized cost"
+          ],
+          "note": "P = A/i: present worth of a uniform series that lasts forever."
+        },
+        {
+          "name": "Compounding period",
+          "tier": 4,
+          "aliases": [
+            "interest period"
+          ]
+        },
+        {
+          "name": "End-of-period convention",
+          "tier": 4,
+          "aliases": [
+            "end-of-year convention",
+            "EOY convention"
+          ]
+        },
+        {
+          "name": "Continuous funds flow factor",
+          "tier": 5,
+          "aliases": [
+            "continuous uniform series factor",
+            "funds flow factor"
+          ],
+          "note": "Factor for money that flows continuously through the year rather than in lumps."
+        },
+        {
+          "name": "Mid-period convention",
+          "tier": 5,
+          "aliases": [
+            "mid-year convention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-depreciation",
+      "topic": "engineering-economics",
+      "text": "Name a depreciation method or depreciation term",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Straight-line",
+          "tier": 0,
+          "aliases": [
+            "straight-line depreciation",
+            "SL",
+            "straight line method"
+          ]
+        },
+        {
+          "name": "MACRS",
+          "tier": 0,
+          "aliases": [
+            "modified accelerated cost recovery system"
+          ]
+        },
+        {
+          "name": "Declining balance",
+          "tier": 1,
+          "aliases": [
+            "DB",
+            "declining balance method",
+            "declining-balance depreciation"
+          ]
+        },
+        {
+          "name": "Double declining balance",
+          "tier": 1,
+          "aliases": [
+            "DDB",
+            "200% declining balance"
+          ]
+        },
+        {
+          "name": "Sum-of-years'-digits",
+          "tier": 1,
+          "aliases": [
+            "SOYD",
+            "SYD"
+          ]
+        },
+        {
+          "name": "Book value",
+          "tier": 1,
+          "aliases": [
+            "BV",
+            "net book value"
+          ]
+        },
+        {
+          "name": "Salvage value",
+          "tier": 1,
+          "aliases": [
+            "salvage",
+            "residual value",
+            "scrap value"
+          ]
+        },
+        {
+          "name": "Recovery period",
+          "tier": 2,
+          "aliases": [
+            "MACRS recovery period",
+            "depreciable life",
+            "tax life"
+          ]
+        },
+        {
+          "name": "Useful life",
+          "tier": 2,
+          "aliases": [
+            "service life"
+          ]
+        },
+        {
+          "name": "Cost basis",
+          "tier": 2,
+          "aliases": [
+            "basis",
+            "unadjusted basis",
+            "depreciable basis",
+            "initial basis"
+          ]
+        },
+        {
+          "name": "Depreciation rate",
+          "tier": 2,
+          "aliases": [
+            "MACRS rate",
+            "depreciation percentage"
+          ]
+        },
+        {
+          "name": "Accumulated depreciation",
+          "tier": 2,
+          "aliases": [
+            "cumulative depreciation"
+          ]
+        },
+        {
+          "name": "Units of production",
+          "tier": 2,
+          "aliases": [
+            "unit of production method",
+            "activity method"
+          ]
+        },
+        {
+          "name": "Half-year convention",
+          "tier": 2,
+          "aliases": [
+            "half-year"
+          ]
+        },
+        {
+          "name": "150% declining balance",
+          "tier": 2,
+          "aliases": [
+            "150 DB",
+            "150% DB"
+          ]
+        },
+        {
+          "name": "Depreciation recapture",
+          "tier": 3,
+          "aliases": [
+            "recapture"
+          ]
+        },
+        {
+          "name": "Section 179",
+          "tier": 3,
+          "aliases": [
+            "Section 179 deduction",
+            "Sec 179",
+            "179 expensing"
+          ]
+        },
+        {
+          "name": "Bonus depreciation",
+          "tier": 3,
+          "aliases": [
+            "special depreciation allowance"
+          ]
+        },
+        {
+          "name": "Switch to straight line",
+          "tier": 3,
+          "aliases": [
+            "switchover",
+            "switching to straight line"
+          ],
+          "note": "DDB switches to SL in the year SL gives the larger deduction; MACRS rates build this in."
+        },
+        {
+          "name": "Mid-quarter convention",
+          "tier": 3,
+          "aliases": [
+            "mid quarter"
+          ]
+        },
+        {
+          "name": "Amortization",
+          "tier": 3,
+          "aliases": [
+            "amortisation"
+          ]
+        },
+        {
+          "name": "Depreciation tax shield",
+          "tier": 3,
+          "aliases": [
+            "tax shield",
+            "depreciation shield"
+          ]
+        },
+        {
+          "name": "Market value",
+          "tier": 3,
+          "aliases": [
+            "fair market value"
+          ]
+        },
+        {
+          "name": "Obsolescence",
+          "tier": 3,
+          "aliases": [
+            "functional obsolescence"
+          ]
+        },
+        {
+          "name": "General Depreciation System",
+          "tier": 4,
+          "aliases": [
+            "GDS"
+          ]
+        },
+        {
+          "name": "Alternative Depreciation System",
+          "tier": 4,
+          "aliases": [
+            "ADS"
+          ],
+          "note": "Slower straight-line MACRS variant required for some property."
+        },
+        {
+          "name": "Property class",
+          "tier": 4,
+          "aliases": [
+            "MACRS property class",
+            "asset class"
+          ]
+        },
+        {
+          "name": "Capital gain",
+          "tier": 4
+        },
+        {
+          "name": "Depletion",
+          "tier": 4,
+          "aliases": [
+            "cost depletion",
+            "percentage depletion"
+          ]
+        },
+        {
+          "name": "Adjusted basis",
+          "tier": 4,
+          "aliases": [
+            "adjusted cost basis"
+          ]
+        },
+        {
+          "name": "Mid-month convention",
+          "tier": 4,
+          "aliases": [
+            "mid month"
+          ]
+        },
+        {
+          "name": "Accelerated Cost Recovery System",
+          "tier": 5,
+          "aliases": [
+            "ACRS"
+          ],
+          "note": "US tax depreciation system for 1981–1986, replaced by MACRS."
+        },
+        {
+          "name": "Asset Depreciation Range",
+          "tier": 5,
+          "aliases": [
+            "ADR"
+          ],
+          "note": "1971 IRS system of class-life ranges that preceded ACRS."
+        },
+        {
+          "name": "Sinking fund depreciation",
+          "tier": 5,
+          "aliases": [
+            "sinking fund method"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-interest-rate-type",
+      "topic": "engineering-economics",
+      "text": "Name a type of interest rate or discount rate",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "MARR",
+          "tier": 0,
+          "aliases": [
+            "minimum attractive rate of return"
+          ]
+        },
+        {
+          "name": "Nominal interest rate",
+          "tier": 0,
+          "aliases": [
+            "nominal rate",
+            "nominal"
+          ]
+        },
+        {
+          "name": "Effective interest rate",
+          "tier": 0,
+          "aliases": [
+            "effective rate",
+            "effective annual rate",
+            "EAR",
+            "effective"
+          ]
+        },
+        {
+          "name": "Internal rate of return",
+          "tier": 1,
+          "aliases": [
+            "IRR",
+            "rate of return",
+            "ROR"
+          ]
+        },
+        {
+          "name": "Inflation rate",
+          "tier": 1,
+          "aliases": [
+            "inflation"
+          ]
+        },
+        {
+          "name": "Simple interest",
+          "tier": 1,
+          "aliases": [
+            "simple interest rate"
+          ]
+        },
+        {
+          "name": "Compound interest",
+          "tier": 1,
+          "aliases": [
+            "compound interest rate",
+            "compounding"
+          ]
+        },
+        {
+          "name": "APR",
+          "tier": 1,
+          "aliases": [
+            "annual percentage rate"
+          ]
+        },
+        {
+          "name": "Real interest rate",
+          "tier": 2,
+          "aliases": [
+            "real rate",
+            "inflation-free rate",
+            "real discount rate"
+          ]
+        },
+        {
+          "name": "Market interest rate",
+          "tier": 2,
+          "aliases": [
+            "market rate",
+            "inflated rate",
+            "combined rate"
+          ]
+        },
+        {
+          "name": "Hurdle rate",
+          "tier": 2,
+          "aliases": [
+            "hurdle"
+          ]
+        },
+        {
+          "name": "Continuous compounding",
+          "tier": 2,
+          "aliases": [
+            "continuously compounded rate",
+            "continuous rate"
+          ]
+        },
+        {
+          "name": "Prime rate",
+          "tier": 2,
+          "aliases": [
+            "prime"
+          ]
+        },
+        {
+          "name": "Fixed rate",
+          "tier": 2,
+          "aliases": [
+            "fixed interest rate"
+          ]
+        },
+        {
+          "name": "Variable rate",
+          "tier": 2,
+          "aliases": [
+            "adjustable rate",
+            "floating rate"
+          ]
+        },
+        {
+          "name": "APY",
+          "tier": 2,
+          "aliases": [
+            "annual percentage yield"
+          ]
+        },
+        {
+          "name": "External rate of return",
+          "tier": 3,
+          "aliases": [
+            "ERR"
+          ]
+        },
+        {
+          "name": "Cost of capital",
+          "tier": 3,
+          "aliases": [
+            "WACC",
+            "weighted average cost of capital"
+          ]
+        },
+        {
+          "name": "Federal funds rate",
+          "tier": 3,
+          "aliases": [
+            "fed funds rate",
+            "fed rate"
+          ]
+        },
+        {
+          "name": "Coupon rate",
+          "tier": 3,
+          "aliases": [
+            "bond rate",
+            "coupon"
+          ]
+        },
+        {
+          "name": "Yield to maturity",
+          "tier": 3,
+          "aliases": [
+            "YTM"
+          ]
+        },
+        {
+          "name": "Social discount rate",
+          "tier": 3,
+          "aliases": [
+            "social rate of discount"
+          ]
+        },
+        {
+          "name": "Risk-free rate",
+          "tier": 3,
+          "aliases": [
+            "risk-free"
+          ]
+        },
+        {
+          "name": "Reinvestment rate",
+          "tier": 3,
+          "aliases": [
+            "reinvestment"
+          ]
+        },
+        {
+          "name": "Escalation rate",
+          "tier": 3,
+          "aliases": [
+            "escalation"
+          ]
+        },
+        {
+          "name": "Modified internal rate of return",
+          "tier": 4,
+          "aliases": [
+            "MIRR"
+          ]
+        },
+        {
+          "name": "Risk-adjusted discount rate",
+          "tier": 4,
+          "aliases": [
+            "RADR"
+          ]
+        },
+        {
+          "name": "SOFR",
+          "tier": 4,
+          "aliases": [
+            "Secured Overnight Financing Rate"
+          ],
+          "note": "Replaced LIBOR as the main US dollar benchmark rate."
+        },
+        {
+          "name": "LIBOR",
+          "tier": 4,
+          "aliases": [
+            "London Interbank Offered Rate"
+          ],
+          "note": "Retired benchmark; final US dollar rates were published 30 June 2023."
+        },
+        {
+          "name": "Cost of equity",
+          "tier": 4,
+          "aliases": [
+            "required return on equity"
+          ]
+        },
+        {
+          "name": "Cost of debt",
+          "tier": 4,
+          "aliases": [
+            "after-tax cost of debt"
+          ]
+        },
+        {
+          "name": "OMB Circular A-94 rate",
+          "tier": 5,
+          "aliases": [
+            "A-94 rate",
+            "OMB discount rate",
+            "Circular A-94"
+          ],
+          "note": "Federal discount rates for benefit-cost analysis of government projects."
+        },
+        {
+          "name": "Treasury bill rate",
+          "tier": 5,
+          "aliases": [
+            "T-bill rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-inflation-index-term",
+      "topic": "engineering-economics",
+      "text": "Name an inflation or price index term",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "CPI",
+          "tier": 0,
+          "aliases": [
+            "consumer price index"
+          ]
+        },
+        {
+          "name": "Inflation",
+          "tier": 0,
+          "aliases": [
+            "price inflation"
+          ]
+        },
+        {
+          "name": "Constant dollars",
+          "tier": 1,
+          "aliases": [
+            "real dollars",
+            "today's dollars",
+            "base-year dollars"
+          ]
+        },
+        {
+          "name": "Deflation",
+          "tier": 1,
+          "aliases": [
+            "deflationary"
+          ]
+        },
+        {
+          "name": "Current dollars",
+          "tier": 1,
+          "aliases": [
+            "actual dollars",
+            "then-current dollars",
+            "nominal dollars",
+            "inflated dollars"
+          ]
+        },
+        {
+          "name": "PPI",
+          "tier": 1,
+          "aliases": [
+            "producer price index"
+          ]
+        },
+        {
+          "name": "Base year",
+          "tier": 2,
+          "aliases": [
+            "base period"
+          ]
+        },
+        {
+          "name": "Purchasing power",
+          "tier": 2,
+          "aliases": [
+            "buying power"
+          ]
+        },
+        {
+          "name": "Real interest rate",
+          "tier": 2,
+          "aliases": [
+            "inflation-free interest rate",
+            "real rate"
+          ]
+        },
+        {
+          "name": "ENR Construction Cost Index",
+          "tier": 2,
+          "aliases": [
+            "ENR CCI",
+            "construction cost index",
+            "ENR index"
+          ]
+        },
+        {
+          "name": "ENR Building Cost Index",
+          "tier": 2,
+          "aliases": [
+            "ENR BCI",
+            "building cost index"
+          ]
+        },
+        {
+          "name": "Escalation",
+          "tier": 2,
+          "aliases": [
+            "cost escalation",
+            "price escalation"
+          ]
+        },
+        {
+          "name": "Hyperinflation",
+          "tier": 2
+        },
+        {
+          "name": "Cost index",
+          "tier": 2,
+          "aliases": [
+            "cost indices"
+          ]
+        },
+        {
+          "name": "Stagflation",
+          "tier": 3,
+          "aliases": [
+            "stagflationary"
+          ]
+        },
+        {
+          "name": "GDP deflator",
+          "tier": 3,
+          "aliases": [
+            "implicit price deflator"
+          ]
+        },
+        {
+          "name": "Market interest rate",
+          "tier": 3,
+          "aliases": [
+            "inflated interest rate",
+            "combined interest rate"
+          ],
+          "note": "Includes inflation: i_f = i + f + i·f."
+        },
+        {
+          "name": "Fisher equation",
+          "tier": 3,
+          "aliases": [
+            "Fisher effect"
+          ]
+        },
+        {
+          "name": "RSMeans City Cost Index",
+          "tier": 3,
+          "aliases": [
+            "RSMeans index",
+            "Means cost index",
+            "city cost index"
+          ]
+        },
+        {
+          "name": "Disinflation",
+          "tier": 3,
+          "aliases": [
+            "disinflationary"
+          ]
+        },
+        {
+          "name": "Core inflation",
+          "tier": 3,
+          "aliases": [
+            "core CPI"
+          ]
+        },
+        {
+          "name": "Cost-of-living adjustment",
+          "tier": 3,
+          "aliases": [
+            "COLA"
+          ]
+        },
+        {
+          "name": "National Highway Construction Cost Index",
+          "tier": 4,
+          "aliases": [
+            "NHCCI"
+          ],
+          "note": "FHWA's quarterly price index for highway construction."
+        },
+        {
+          "name": "Chemical Engineering Plant Cost Index",
+          "tier": 4,
+          "aliases": [
+            "CEPCI"
+          ]
+        },
+        {
+          "name": "Marshall & Swift index",
+          "tier": 4,
+          "aliases": [
+            "Marshall and Swift",
+            "M&S index"
+          ]
+        },
+        {
+          "name": "Laspeyres index",
+          "tier": 4,
+          "aliases": [
+            "Laspeyres"
+          ],
+          "note": "Fixed-basket index weighted by base-period quantities (like the CPI)."
+        },
+        {
+          "name": "Paasche index",
+          "tier": 4,
+          "aliases": [
+            "Paasche"
+          ],
+          "note": "Index weighted by current-period quantities."
+        },
+        {
+          "name": "PCE price index",
+          "tier": 4,
+          "aliases": [
+            "PCE",
+            "personal consumption expenditures"
+          ]
+        },
+        {
+          "name": "Location factor",
+          "tier": 4,
+          "aliases": [
+            "location adjustment factor"
+          ]
+        },
+        {
+          "name": "Turner Building Cost Index",
+          "tier": 5,
+          "aliases": [
+            "Turner index"
+          ]
+        },
+        {
+          "name": "Fisher ideal index",
+          "tier": 5,
+          "aliases": [
+            "Fisher price index"
+          ],
+          "note": "Geometric mean of the Laspeyres and Paasche indexes."
+        },
+        {
+          "name": "Chained CPI",
+          "tier": 5,
+          "aliases": [
+            "C-CPI-U",
+            "chained consumer price index"
+          ]
+        },
+        {
+          "name": "TIPS",
+          "tier": 5,
+          "aliases": [
+            "Treasury Inflation-Protected Securities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-breakeven-cvp-term",
+      "topic": "engineering-economics",
+      "text": "Name a term from breakeven or cost-volume-profit analysis",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Breakeven point",
+          "tier": 0,
+          "aliases": [
+            "BEP",
+            "break even",
+            "breakeven quantity",
+            "breakeven volume"
+          ]
+        },
+        {
+          "name": "Fixed cost",
+          "tier": 0
+        },
+        {
+          "name": "Variable cost",
+          "tier": 0
+        },
+        {
+          "name": "Revenue",
+          "tier": 1,
+          "aliases": [
+            "total revenue",
+            "sales revenue"
+          ]
+        },
+        {
+          "name": "Profit",
+          "tier": 1,
+          "aliases": [
+            "net profit"
+          ]
+        },
+        {
+          "name": "Contribution margin",
+          "tier": 1,
+          "aliases": [
+            "unit contribution margin",
+            "contribution"
+          ]
+        },
+        {
+          "name": "Breakeven chart",
+          "tier": 2,
+          "aliases": [
+            "breakeven graph",
+            "CVP chart"
+          ]
+        },
+        {
+          "name": "Margin of safety",
+          "tier": 2,
+          "aliases": [
+            "safety margin"
+          ]
+        },
+        {
+          "name": "Total cost",
+          "tier": 2
+        },
+        {
+          "name": "Unit price",
+          "tier": 2,
+          "aliases": [
+            "selling price",
+            "price per unit"
+          ]
+        },
+        {
+          "name": "Sales volume",
+          "tier": 2,
+          "aliases": [
+            "quantity sold",
+            "production volume",
+            "output volume"
+          ]
+        },
+        {
+          "name": "Marginal cost",
+          "tier": 2
+        },
+        {
+          "name": "Average cost",
+          "tier": 2,
+          "aliases": [
+            "average unit cost"
+          ]
+        },
+        {
+          "name": "Contribution margin ratio",
+          "tier": 3,
+          "aliases": [
+            "CM ratio"
+          ]
+        },
+        {
+          "name": "Operating leverage",
+          "tier": 3,
+          "aliases": [
+            "degree of operating leverage",
+            "DOL"
+          ]
+        },
+        {
+          "name": "Marginal revenue",
+          "tier": 3,
+          "aliases": [
+            "MR"
+          ]
+        },
+        {
+          "name": "Semivariable cost",
+          "tier": 3,
+          "aliases": [
+            "mixed cost"
+          ]
+        },
+        {
+          "name": "Relevant range",
+          "tier": 3,
+          "aliases": [
+            "relevant range of activity"
+          ],
+          "note": "Output range over which the fixed and variable cost assumptions hold."
+        },
+        {
+          "name": "Target profit",
+          "tier": 3,
+          "aliases": [
+            "target income"
+          ]
+        },
+        {
+          "name": "Sensitivity analysis",
+          "tier": 3,
+          "aliases": [
+            "sensitivity"
+          ]
+        },
+        {
+          "name": "Make-or-buy decision",
+          "tier": 3,
+          "aliases": [
+            "make or buy",
+            "make versus buy"
+          ]
+        },
+        {
+          "name": "Capacity",
+          "tier": 3,
+          "aliases": [
+            "plant capacity",
+            "production capacity"
+          ]
+        },
+        {
+          "name": "Shutdown point",
+          "tier": 4,
+          "aliases": [
+            "shutdown price"
+          ]
+        },
+        {
+          "name": "Economies of scale",
+          "tier": 4
+        },
+        {
+          "name": "Sales mix",
+          "tier": 4,
+          "aliases": [
+            "product mix"
+          ]
+        },
+        {
+          "name": "Step cost",
+          "tier": 4,
+          "aliases": [
+            "step-fixed cost",
+            "stepped cost"
+          ]
+        },
+        {
+          "name": "Cash breakeven point",
+          "tier": 4,
+          "aliases": [
+            "cash break-even"
+          ]
+        },
+        {
+          "name": "Indifference point",
+          "tier": 4,
+          "aliases": [
+            "point of indifference"
+          ],
+          "note": "Output level where two alternatives cost the same."
+        },
+        {
+          "name": "Profit-volume chart",
+          "tier": 5,
+          "aliases": [
+            "PV chart",
+            "P/V chart",
+            "profit volume graph"
+          ]
+        },
+        {
+          "name": "Breakeven sales dollars",
+          "tier": 5,
+          "aliases": [
+            "dollar breakeven",
+            "breakeven revenue"
+          ]
+        },
+        {
+          "name": "Absorption costing",
+          "tier": 5,
+          "aliases": [
+            "full costing"
+          ]
+        },
+        {
+          "name": "Variable costing",
+          "tier": 5,
+          "aliases": [
+            "direct costing",
+            "marginal costing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-benefit-cost-public",
+      "topic": "engineering-economics",
+      "text": "Name a term from benefit-cost analysis of public projects",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "B/C ratio",
+          "tier": 0,
+          "aliases": [
+            "benefit-cost ratio",
+            "B C ratio",
+            "BCR"
+          ]
+        },
+        {
+          "name": "Disbenefits",
+          "tier": 0
+        },
+        {
+          "name": "Discount rate",
+          "tier": 1,
+          "aliases": [
+            "interest rate"
+          ]
+        },
+        {
+          "name": "Net benefits",
+          "tier": 1,
+          "aliases": [
+            "benefits minus costs"
+          ]
+        },
+        {
+          "name": "Conventional B/C ratio",
+          "tier": 1,
+          "aliases": [
+            "conventional B/C",
+            "conventional benefit-cost ratio"
+          ]
+        },
+        {
+          "name": "Modified B/C ratio",
+          "tier": 1,
+          "aliases": [
+            "modified B/C",
+            "modified benefit-cost ratio"
+          ],
+          "note": "O&M costs are subtracted from benefits instead of added to costs."
+        },
+        {
+          "name": "Incremental B/C analysis",
+          "tier": 1,
+          "aliases": [
+            "incremental B/C",
+            "incremental benefit-cost",
+            "incremental analysis"
+          ]
+        },
+        {
+          "name": "Sponsor costs",
+          "tier": 2
+        },
+        {
+          "name": "User benefits",
+          "tier": 2,
+          "aliases": [
+            "road user benefits"
+          ]
+        },
+        {
+          "name": "Externalities",
+          "tier": 2,
+          "aliases": [
+            "external costs"
+          ]
+        },
+        {
+          "name": "Opportunity cost",
+          "tier": 2
+        },
+        {
+          "name": "Social discount rate",
+          "tier": 2,
+          "aliases": [
+            "SDR"
+          ]
+        },
+        {
+          "name": "Willingness to pay",
+          "tier": 2,
+          "aliases": [
+            "WTP"
+          ]
+        },
+        {
+          "name": "Consumer surplus",
+          "tier": 2
+        },
+        {
+          "name": "Present worth of benefits",
+          "tier": 2,
+          "aliases": [
+            "PW of benefits"
+          ]
+        },
+        {
+          "name": "Do-nothing alternative",
+          "tier": 2,
+          "aliases": [
+            "do nothing",
+            "null alternative",
+            "no-build alternative",
+            "no build"
+          ]
+        },
+        {
+          "name": "Value of travel time",
+          "tier": 3,
+          "aliases": [
+            "VTT",
+            "value of time",
+            "travel time savings"
+          ]
+        },
+        {
+          "name": "Value of a statistical life",
+          "tier": 3,
+          "aliases": [
+            "VSL"
+          ]
+        },
+        {
+          "name": "OMB Circular A-94",
+          "tier": 3,
+          "aliases": [
+            "A-94",
+            "Circular A-94"
+          ],
+          "note": "Federal guidance on discount rates and methods for benefit-cost analysis."
+        },
+        {
+          "name": "Shadow price",
+          "tier": 3,
+          "aliases": [
+            "shadow pricing"
+          ]
+        },
+        {
+          "name": "Intangibles",
+          "tier": 3,
+          "aliases": [
+            "intangible benefits",
+            "intangible costs"
+          ]
+        },
+        {
+          "name": "Multiplier effect",
+          "tier": 3,
+          "aliases": [
+            "economic multiplier",
+            "multipliers"
+          ]
+        },
+        {
+          "name": "Distributional effects",
+          "tier": 3,
+          "aliases": [
+            "distributional analysis",
+            "equity effects"
+          ]
+        },
+        {
+          "name": "Pareto efficiency",
+          "tier": 3,
+          "aliases": [
+            "Pareto optimal",
+            "Pareto improvement"
+          ]
+        },
+        {
+          "name": "Kaldor-Hicks efficiency",
+          "tier": 4,
+          "aliases": [
+            "Kaldor-Hicks",
+            "potential Pareto improvement"
+          ],
+          "note": "A project passes if winners could compensate losers, even if they don't."
+        },
+        {
+          "name": "Contingent valuation",
+          "tier": 4,
+          "aliases": [
+            "stated preference"
+          ]
+        },
+        {
+          "name": "Hedonic pricing",
+          "tier": 4,
+          "aliases": [
+            "hedonic pricing method"
+          ]
+        },
+        {
+          "name": "Travel cost method",
+          "tier": 4,
+          "aliases": [
+            "travel cost"
+          ]
+        },
+        {
+          "name": "Double counting",
+          "tier": 4,
+          "aliases": [
+            "double-counting benefits"
+          ]
+        },
+        {
+          "name": "Transfer payments",
+          "tier": 4,
+          "aliases": [
+            "transfers"
+          ]
+        },
+        {
+          "name": "Producer surplus",
+          "tier": 4
+        },
+        {
+          "name": "Principles and Guidelines",
+          "tier": 5,
+          "aliases": [
+            "P&G",
+            "Principles and Requirements",
+            "PR&G"
+          ],
+          "note": "Federal rules for benefit-cost evaluation of water resources projects (Corps, Reclamation)."
+        },
+        {
+          "name": "Benefit transfer",
+          "tier": 5,
+          "aliases": [
+            "benefit transfer method"
+          ],
+          "note": "Reuses value estimates from earlier studies at a new site."
+        },
+        {
+          "name": "Deadweight loss",
+          "tier": 5,
+          "aliases": [
+            "excess burden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-tax-term",
+      "topic": "engineering-economics",
+      "text": "Name a tax or tax term that affects an engineering economy study",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Income tax",
+          "tier": 0,
+          "aliases": [
+            "corporate income tax"
+          ]
+        },
+        {
+          "name": "Property tax",
+          "tier": 0
+        },
+        {
+          "name": "Sales tax",
+          "tier": 1
+        },
+        {
+          "name": "Marginal tax rate",
+          "tier": 1,
+          "aliases": [
+            "marginal rate"
+          ]
+        },
+        {
+          "name": "Taxable income",
+          "tier": 1,
+          "aliases": [
+            "taxable earnings"
+          ]
+        },
+        {
+          "name": "Capital gains tax",
+          "tier": 1,
+          "aliases": [
+            "capital gains"
+          ]
+        },
+        {
+          "name": "After-tax cash flow",
+          "tier": 1,
+          "aliases": [
+            "ATCF"
+          ]
+        },
+        {
+          "name": "Before-tax cash flow",
+          "tier": 2,
+          "aliases": [
+            "BTCF"
+          ]
+        },
+        {
+          "name": "Effective tax rate",
+          "tier": 2,
+          "aliases": [
+            "average tax rate"
+          ]
+        },
+        {
+          "name": "Depreciation",
+          "tier": 2,
+          "aliases": [
+            "depreciation deduction"
+          ]
+        },
+        {
+          "name": "Tax credit",
+          "tier": 2
+        },
+        {
+          "name": "Tax deduction",
+          "tier": 2,
+          "aliases": [
+            "deduction"
+          ]
+        },
+        {
+          "name": "Depreciation recapture",
+          "tier": 2,
+          "aliases": [
+            "recapture"
+          ]
+        },
+        {
+          "name": "Combined tax rate",
+          "tier": 2,
+          "aliases": [
+            "combined incremental tax rate",
+            "state and federal combined rate"
+          ]
+        },
+        {
+          "name": "Fuel tax",
+          "tier": 2,
+          "aliases": [
+            "gas tax",
+            "gasoline tax",
+            "motor fuel tax"
+          ]
+        },
+        {
+          "name": "Payroll tax",
+          "tier": 2,
+          "aliases": [
+            "FICA"
+          ]
+        },
+        {
+          "name": "Investment tax credit",
+          "tier": 3,
+          "aliases": [
+            "ITC"
+          ]
+        },
+        {
+          "name": "Tax shield",
+          "tier": 3,
+          "aliases": [
+            "depreciation tax shield"
+          ]
+        },
+        {
+          "name": "After-tax MARR",
+          "tier": 3,
+          "aliases": [
+            "after-tax rate of return"
+          ]
+        },
+        {
+          "name": "Excise tax",
+          "tier": 3,
+          "aliases": [
+            "excise"
+          ]
+        },
+        {
+          "name": "State income tax",
+          "tier": 3,
+          "aliases": [
+            "state tax"
+          ]
+        },
+        {
+          "name": "Net operating loss",
+          "tier": 3,
+          "aliases": [
+            "NOL",
+            "loss carryforward",
+            "carryforward"
+          ]
+        },
+        {
+          "name": "Tax bracket",
+          "tier": 3
+        },
+        {
+          "name": "Use tax",
+          "tier": 3
+        },
+        {
+          "name": "Ordinary income",
+          "tier": 3,
+          "aliases": [
+            "ordinary income tax"
+          ]
+        },
+        {
+          "name": "Franchise tax",
+          "tier": 4
+        },
+        {
+          "name": "Value-added tax",
+          "tier": 4,
+          "aliases": [
+            "VAT"
+          ]
+        },
+        {
+          "name": "Alternative minimum tax",
+          "tier": 4,
+          "aliases": [
+            "AMT"
+          ]
+        },
+        {
+          "name": "Tax-exempt bonds",
+          "tier": 4,
+          "aliases": [
+            "tax-free bonds"
+          ]
+        },
+        {
+          "name": "Section 179",
+          "tier": 4,
+          "aliases": [
+            "Section 179 deduction"
+          ]
+        },
+        {
+          "name": "Production tax credit",
+          "tier": 4,
+          "aliases": [
+            "PTC"
+          ],
+          "note": "Per-kWh federal credit for renewable electricity generation."
+        },
+        {
+          "name": "Gross receipts tax",
+          "tier": 4,
+          "aliases": [
+            "gross receipts"
+          ]
+        },
+        {
+          "name": "Severance tax",
+          "tier": 5,
+          "note": "State tax on extracting natural resources such as oil, gas or coal."
+        },
+        {
+          "name": "Depletion allowance",
+          "tier": 5,
+          "aliases": [
+            "percentage depletion"
+          ]
+        },
+        {
+          "name": "Interest tax shield",
+          "tier": 5,
+          "aliases": [
+            "interest deductibility",
+            "interest deduction"
+          ]
+        },
+        {
+          "name": "Ad valorem tax",
+          "tier": 5,
+          "aliases": [
+            "ad valorem"
+          ],
+          "note": "Tax set as a percentage of assessed value; most property taxes work this way."
+        }
+      ]
+    },
+    {
+      "id": "eco-cost-estimating-term",
+      "topic": "engineering-economics",
+      "text": "Name a cost estimating term or type of estimate",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Unit cost",
+          "tier": 0,
+          "aliases": [
+            "unit price"
+          ]
+        },
+        {
+          "name": "Contingency",
+          "tier": 0,
+          "aliases": [
+            "contingency allowance"
+          ]
+        },
+        {
+          "name": "Overhead",
+          "tier": 1,
+          "aliases": [
+            "overhead costs",
+            "indirect costs"
+          ]
+        },
+        {
+          "name": "Markup",
+          "tier": 1
+        },
+        {
+          "name": "Quantity takeoff",
+          "tier": 1,
+          "aliases": [
+            "takeoff",
+            "QTO"
+          ]
+        },
+        {
+          "name": "Order-of-magnitude estimate",
+          "tier": 1,
+          "aliases": [
+            "ROM",
+            "rough order of magnitude",
+            "order of magnitude"
+          ]
+        },
+        {
+          "name": "Labor cost",
+          "tier": 1,
+          "aliases": [
+            "labour cost"
+          ]
+        },
+        {
+          "name": "Parametric estimate",
+          "tier": 2,
+          "aliases": [
+            "parametric estimating",
+            "parametric"
+          ]
+        },
+        {
+          "name": "Cost index",
+          "tier": 2,
+          "aliases": [
+            "cost indices"
+          ]
+        },
+        {
+          "name": "Escalation",
+          "tier": 2,
+          "aliases": [
+            "cost escalation"
+          ]
+        },
+        {
+          "name": "Square-foot estimate",
+          "tier": 2,
+          "aliases": [
+            "cost per square foot",
+            "square foot cost",
+            "per square foot"
+          ]
+        },
+        {
+          "name": "Bottom-up estimate",
+          "tier": 2,
+          "aliases": [
+            "bottom up",
+            "bottom-up estimating"
+          ]
+        },
+        {
+          "name": "Detailed estimate",
+          "tier": 2,
+          "aliases": [
+            "definitive estimate",
+            "bid estimate"
+          ]
+        },
+        {
+          "name": "Conceptual estimate",
+          "tier": 2,
+          "aliases": [
+            "preliminary estimate"
+          ]
+        },
+        {
+          "name": "Engineer's estimate",
+          "tier": 2,
+          "aliases": [
+            "owner's estimate"
+          ]
+        },
+        {
+          "name": "RSMeans",
+          "tier": 2,
+          "aliases": [
+            "Means data"
+          ]
+        },
+        {
+          "name": "Six-tenths rule",
+          "tier": 3,
+          "aliases": [
+            "0.6 rule",
+            "cost-capacity factor",
+            "capacity exponent",
+            "power-sizing"
+          ],
+          "note": "Cost scales with capacity to about the 0.6 power for process plants."
+        },
+        {
+          "name": "Learning curve",
+          "tier": 3,
+          "aliases": [
+            "experience curve",
+            "learning curve effect"
+          ]
+        },
+        {
+          "name": "Analogous estimate",
+          "tier": 3,
+          "aliases": [
+            "analogous estimating",
+            "comparative estimate"
+          ]
+        },
+        {
+          "name": "Location factor",
+          "tier": 3,
+          "aliases": [
+            "location adjustment"
+          ]
+        },
+        {
+          "name": "Labor burden",
+          "tier": 3,
+          "aliases": [
+            "labor burden rate",
+            "burden"
+          ]
+        },
+        {
+          "name": "Allowance",
+          "tier": 3
+        },
+        {
+          "name": "General conditions",
+          "tier": 3,
+          "aliases": [
+            "general requirements"
+          ]
+        },
+        {
+          "name": "Assembly estimate",
+          "tier": 3,
+          "aliases": [
+            "systems estimate"
+          ]
+        },
+        {
+          "name": "Production rate",
+          "tier": 3,
+          "aliases": [
+            "productivity rate",
+            "productivity"
+          ]
+        },
+        {
+          "name": "Direct cost",
+          "tier": 3
+        },
+        {
+          "name": "AACE estimate class",
+          "tier": 4,
+          "aliases": [
+            "AACE class",
+            "estimate class",
+            "Class 5 estimate"
+          ],
+          "note": "AACE 18R-97 classes run from Class 5 (concept screening) to Class 1 (definitive)."
+        },
+        {
+          "name": "Crew rate",
+          "tier": 4,
+          "aliases": [
+            "crew cost"
+          ]
+        },
+        {
+          "name": "Top-down estimate",
+          "tier": 4,
+          "aliases": [
+            "top down"
+          ]
+        },
+        {
+          "name": "Cost estimating relationship",
+          "tier": 4,
+          "aliases": [
+            "CER"
+          ]
+        },
+        {
+          "name": "Range estimating",
+          "tier": 4,
+          "aliases": [
+            "range estimate"
+          ]
+        },
+        {
+          "name": "Work breakdown structure",
+          "tier": 4,
+          "aliases": [
+            "WBS"
+          ]
+        },
+        {
+          "name": "Lang factor",
+          "tier": 5,
+          "aliases": [
+            "Lang factor method"
+          ],
+          "note": "Multiplies purchased equipment cost to estimate total process plant cost."
+        },
+        {
+          "name": "Basis of estimate",
+          "tier": 5,
+          "aliases": [
+            "BOE"
+          ]
+        },
+        {
+          "name": "Escalation to midpoint",
+          "tier": 5,
+          "aliases": [
+            "midpoint of construction"
+          ],
+          "note": "Estimates are commonly escalated to the midpoint of construction."
+        },
+        {
+          "name": "Plug number",
+          "tier": 5,
+          "aliases": [
+            "plug"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-replacement-analysis",
+      "topic": "engineering-economics",
+      "text": "Name a term or factor in replacement analysis",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Defender",
+          "tier": 0,
+          "aliases": [
+            "defender asset"
+          ]
+        },
+        {
+          "name": "Challenger",
+          "tier": 0,
+          "aliases": [
+            "challenger asset"
+          ]
+        },
+        {
+          "name": "Economic service life",
+          "tier": 1,
+          "aliases": [
+            "ESL",
+            "economic life",
+            "minimum cost life"
+          ]
+        },
+        {
+          "name": "Sunk cost",
+          "tier": 1
+        },
+        {
+          "name": "Market value",
+          "tier": 1,
+          "aliases": [
+            "current market value"
+          ]
+        },
+        {
+          "name": "Salvage value",
+          "tier": 1,
+          "aliases": [
+            "salvage"
+          ]
+        },
+        {
+          "name": "Operating and maintenance costs",
+          "tier": 2,
+          "aliases": [
+            "O&M costs",
+            "O&M",
+            "operating costs"
+          ]
+        },
+        {
+          "name": "Obsolescence",
+          "tier": 2,
+          "aliases": [
+            "technological obsolescence"
+          ]
+        },
+        {
+          "name": "Deterioration",
+          "tier": 2,
+          "aliases": [
+            "wear and tear",
+            "physical deterioration"
+          ]
+        },
+        {
+          "name": "Remaining life",
+          "tier": 2,
+          "aliases": [
+            "remaining useful life",
+            "RUL"
+          ]
+        },
+        {
+          "name": "Minimum EUAC",
+          "tier": 2,
+          "aliases": [
+            "minimum equivalent annual cost",
+            "lowest EUAC"
+          ]
+        },
+        {
+          "name": "Study period",
+          "tier": 2,
+          "aliases": [
+            "planning horizon"
+          ]
+        },
+        {
+          "name": "Opportunity cost",
+          "tier": 2
+        },
+        {
+          "name": "Trade-in value",
+          "tier": 2,
+          "aliases": [
+            "trade in",
+            "trade-in allowance"
+          ]
+        },
+        {
+          "name": "Outsider viewpoint",
+          "tier": 3,
+          "aliases": [
+            "consultant's viewpoint"
+          ],
+          "note": "Treat the defender as if bought today at its market value; ignore sunk costs."
+        },
+        {
+          "name": "Marginal cost",
+          "tier": 3,
+          "aliases": [
+            "marginal cost of one more year"
+          ]
+        },
+        {
+          "name": "Capital recovery cost",
+          "tier": 3,
+          "aliases": [
+            "CR cost",
+            "capital recovery"
+          ]
+        },
+        {
+          "name": "Physical life",
+          "tier": 3,
+          "aliases": [
+            "physical service life"
+          ]
+        },
+        {
+          "name": "Ownership life",
+          "tier": 3,
+          "aliases": [
+            "ownership period"
+          ]
+        },
+        {
+          "name": "Useful life",
+          "tier": 3,
+          "aliases": [
+            "service life"
+          ]
+        },
+        {
+          "name": "Retirement",
+          "tier": 3,
+          "aliases": [
+            "abandonment"
+          ]
+        },
+        {
+          "name": "One-additional-year analysis",
+          "tier": 3,
+          "aliases": [
+            "one additional year",
+            "one year later analysis"
+          ]
+        },
+        {
+          "name": "Book value",
+          "tier": 3,
+          "aliases": [
+            "BV"
+          ]
+        },
+        {
+          "name": "Accounting life",
+          "tier": 4,
+          "aliases": [
+            "tax life",
+            "depreciation life"
+          ]
+        },
+        {
+          "name": "Augmentation",
+          "tier": 4,
+          "aliases": [
+            "augment"
+          ],
+          "note": "Keep the defender and add capacity alongside it instead of replacing it."
+        },
+        {
+          "name": "Cash flow approach",
+          "tier": 4,
+          "aliases": [
+            "cash flow method"
+          ]
+        },
+        {
+          "name": "Altered requirements",
+          "tier": 4,
+          "aliases": [
+            "changed requirements"
+          ]
+        },
+        {
+          "name": "Overhaul",
+          "tier": 4,
+          "aliases": [
+            "major overhaul"
+          ]
+        },
+        {
+          "name": "Infinite planning horizon",
+          "tier": 5,
+          "aliases": [
+            "infinite horizon"
+          ]
+        },
+        {
+          "name": "Reduced performance",
+          "tier": 5,
+          "aliases": [
+            "declining performance"
+          ]
+        },
+        {
+          "name": "Dynamic programming",
+          "tier": 5,
+          "aliases": [
+            "Bellman equipment replacement"
+          ],
+          "note": "Bellman's 1955 formulation of the equipment replacement problem."
+        }
+      ]
+    },
+    {
+      "id": "eco-bond-term",
+      "topic": "engineering-economics",
+      "text": "Name a term used in bond analysis",
+      "difficulty": "fe",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Face value",
+          "tier": 0,
+          "aliases": [
+            "par value",
+            "face amount",
+            "par"
+          ]
+        },
+        {
+          "name": "Coupon rate",
+          "tier": 0,
+          "aliases": [
+            "coupon",
+            "bond rate"
+          ]
+        },
+        {
+          "name": "Maturity",
+          "tier": 1,
+          "aliases": [
+            "maturity date"
+          ]
+        },
+        {
+          "name": "Yield to maturity",
+          "tier": 1,
+          "aliases": [
+            "YTM",
+            "yield"
+          ]
+        },
+        {
+          "name": "Interest payment",
+          "tier": 1,
+          "aliases": [
+            "coupon payment",
+            "bond interest"
+          ]
+        },
+        {
+          "name": "Municipal bond",
+          "tier": 1,
+          "aliases": [
+            "muni",
+            "muni bond"
+          ]
+        },
+        {
+          "name": "Bond price",
+          "tier": 2,
+          "aliases": [
+            "bond value",
+            "present worth of a bond"
+          ]
+        },
+        {
+          "name": "Discount bond",
+          "tier": 2,
+          "aliases": [
+            "bond at a discount",
+            "selling at a discount"
+          ]
+        },
+        {
+          "name": "Premium bond",
+          "tier": 2,
+          "aliases": [
+            "bond at a premium",
+            "selling at a premium"
+          ]
+        },
+        {
+          "name": "Zero-coupon bond",
+          "tier": 2,
+          "aliases": [
+            "zero coupon"
+          ]
+        },
+        {
+          "name": "Credit rating",
+          "tier": 2,
+          "aliases": [
+            "bond rating"
+          ]
+        },
+        {
+          "name": "General obligation bond",
+          "tier": 2,
+          "aliases": [
+            "GO bond",
+            "general obligation"
+          ]
+        },
+        {
+          "name": "Revenue bond",
+          "tier": 2
+        },
+        {
+          "name": "Default risk",
+          "tier": 2,
+          "aliases": [
+            "default"
+          ]
+        },
+        {
+          "name": "Callable bond",
+          "tier": 3,
+          "aliases": [
+            "call provision",
+            "call feature"
+          ]
+        },
+        {
+          "name": "Current yield",
+          "tier": 3,
+          "aliases": [
+            "current yield on a bond"
+          ]
+        },
+        {
+          "name": "Junk bond",
+          "tier": 3,
+          "aliases": [
+            "high-yield bond"
+          ]
+        },
+        {
+          "name": "Debenture",
+          "tier": 3
+        },
+        {
+          "name": "Sinking fund provision",
+          "tier": 3,
+          "aliases": [
+            "sinking fund"
+          ]
+        },
+        {
+          "name": "Investment grade",
+          "tier": 3,
+          "aliases": [
+            "investment-grade bond"
+          ]
+        },
+        {
+          "name": "Convertible bond",
+          "tier": 3,
+          "aliases": [
+            "convertible"
+          ]
+        },
+        {
+          "name": "Treasury bond",
+          "tier": 3,
+          "aliases": [
+            "T-bond"
+          ]
+        },
+        {
+          "name": "Corporate bond",
+          "tier": 3
+        },
+        {
+          "name": "Yield curve",
+          "tier": 4
+        },
+        {
+          "name": "Interest rate risk",
+          "tier": 4,
+          "aliases": [
+            "rate risk"
+          ]
+        },
+        {
+          "name": "Tax-exempt bond",
+          "tier": 4,
+          "aliases": [
+            "tax-exempt"
+          ]
+        },
+        {
+          "name": "Bond indenture",
+          "tier": 4,
+          "aliases": [
+            "indenture"
+          ]
+        },
+        {
+          "name": "Accrued interest",
+          "tier": 4,
+          "aliases": [
+            "accrued"
+          ]
+        },
+        {
+          "name": "Duration",
+          "tier": 4,
+          "aliases": [
+            "Macaulay duration"
+          ],
+          "note": "Weighted-average time to receive a bond's cash flows."
+        },
+        {
+          "name": "Serial bonds",
+          "tier": 4
+        },
+        {
+          "name": "Convexity",
+          "tier": 5,
+          "aliases": [
+            "bond convexity"
+          ]
+        },
+        {
+          "name": "Private activity bond",
+          "tier": 5,
+          "aliases": [
+            "PAB"
+          ]
+        },
+        {
+          "name": "Build America Bonds",
+          "tier": 5,
+          "aliases": [
+            "BABs"
+          ],
+          "note": "Taxable municipal bonds with a federal subsidy, issued 2009–2010."
+        },
+        {
+          "name": "Yield to call",
+          "tier": 5,
+          "aliases": [
+            "YTC"
+          ]
+        },
+        {
+          "name": "Bond counsel",
+          "tier": 5,
+          "aliases": [
+            "bond attorney"
+          ]
+        },
+        {
+          "name": "Modified duration",
+          "tier": 5,
+          "aliases": [
+            "modified Macaulay duration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-infrastructure-financing-source",
+      "topic": "engineering-economics",
+      "text": "Name a source of funding or financing for an infrastructure project",
+      "difficulty": "practitioner",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Bonds",
+          "tier": 0,
+          "aliases": [
+            "bond issue",
+            "bond financing"
+          ]
+        },
+        {
+          "name": "Taxes",
+          "tier": 0,
+          "aliases": [
+            "tax revenue",
+            "general fund"
+          ]
+        },
+        {
+          "name": "Grants",
+          "tier": 0,
+          "aliases": [
+            "federal grants"
+          ]
+        },
+        {
+          "name": "Loans",
+          "tier": 1,
+          "aliases": [
+            "bank loan"
+          ]
+        },
+        {
+          "name": "Tolls",
+          "tier": 1,
+          "aliases": [
+            "toll revenue",
+            "toll road"
+          ]
+        },
+        {
+          "name": "Gas tax",
+          "tier": 1,
+          "aliases": [
+            "fuel tax",
+            "motor fuel tax",
+            "gasoline tax"
+          ]
+        },
+        {
+          "name": "Public-private partnership",
+          "tier": 1,
+          "aliases": [
+            "P3",
+            "PPP"
+          ]
+        },
+        {
+          "name": "User fees",
+          "tier": 1,
+          "aliases": [
+            "user charges"
+          ]
+        },
+        {
+          "name": "Federal aid",
+          "tier": 2,
+          "aliases": [
+            "federal funding",
+            "federal-aid highway program"
+          ]
+        },
+        {
+          "name": "Sales tax",
+          "tier": 2,
+          "aliases": [
+            "local option sales tax",
+            "transportation sales tax"
+          ]
+        },
+        {
+          "name": "Impact fees",
+          "tier": 2,
+          "aliases": [
+            "development impact fees"
+          ]
+        },
+        {
+          "name": "Special assessment",
+          "tier": 2,
+          "aliases": [
+            "special assessment district"
+          ]
+        },
+        {
+          "name": "Equity",
+          "tier": 2,
+          "aliases": [
+            "equity financing",
+            "private equity"
+          ]
+        },
+        {
+          "name": "Retained earnings",
+          "tier": 2,
+          "aliases": [
+            "internal funds"
+          ]
+        },
+        {
+          "name": "Water and sewer rates",
+          "tier": 2,
+          "aliases": [
+            "utility rates",
+            "water rates",
+            "sewer rates"
+          ]
+        },
+        {
+          "name": "Developer contributions",
+          "tier": 2,
+          "aliases": [
+            "developer funded",
+            "exactions"
+          ]
+        },
+        {
+          "name": "State revolving fund",
+          "tier": 3,
+          "aliases": [
+            "SRF",
+            "clean water SRF",
+            "drinking water SRF",
+            "CWSRF",
+            "DWSRF"
+          ]
+        },
+        {
+          "name": "TIFIA",
+          "tier": 3,
+          "aliases": [
+            "TIFIA loan"
+          ],
+          "note": "USDOT credit program (Transportation Infrastructure Finance and Innovation Act)."
+        },
+        {
+          "name": "Tax increment financing",
+          "tier": 3,
+          "aliases": [
+            "TIF"
+          ]
+        },
+        {
+          "name": "GARVEE bonds",
+          "tier": 3,
+          "aliases": [
+            "GARVEE",
+            "grant anticipation revenue vehicle"
+          ],
+          "note": "Bonds repaid from expected future federal-aid highway funds."
+        },
+        {
+          "name": "Revenue bonds",
+          "tier": 3
+        },
+        {
+          "name": "General obligation bonds",
+          "tier": 3,
+          "aliases": [
+            "GO bonds"
+          ]
+        },
+        {
+          "name": "Congestion pricing",
+          "tier": 3,
+          "aliases": [
+            "congestion charge",
+            "express lanes",
+            "HOT lanes"
+          ]
+        },
+        {
+          "name": "Availability payments",
+          "tier": 3,
+          "note": "Government pays a P3 concessionaire for keeping an asset open and performing."
+        },
+        {
+          "name": "Value capture",
+          "tier": 3,
+          "aliases": [
+            "land value capture"
+          ]
+        },
+        {
+          "name": "WIFIA",
+          "tier": 4,
+          "aliases": [
+            "WIFIA loan"
+          ],
+          "note": "EPA credit program (Water Infrastructure Finance and Innovation Act)."
+        },
+        {
+          "name": "Private activity bonds",
+          "tier": 4,
+          "aliases": [
+            "PABs"
+          ]
+        },
+        {
+          "name": "State infrastructure bank",
+          "tier": 4,
+          "aliases": [
+            "SIB"
+          ]
+        },
+        {
+          "name": "Vehicle registration fees",
+          "tier": 4,
+          "aliases": [
+            "registration fees",
+            "license fees"
+          ]
+        },
+        {
+          "name": "Community Development Block Grant",
+          "tier": 4,
+          "aliases": [
+            "CDBG"
+          ]
+        },
+        {
+          "name": "Mileage-based user fee",
+          "tier": 4,
+          "aliases": [
+            "VMT fee",
+            "road usage charge",
+            "MBUF"
+          ]
+        },
+        {
+          "name": "Certificates of participation",
+          "tier": 4,
+          "aliases": [
+            "COPs"
+          ],
+          "note": "Lease-backed financing that avoids voter approval required for GO debt."
+        },
+        {
+          "name": "Build America Bonds",
+          "tier": 5,
+          "aliases": [
+            "BABs"
+          ]
+        },
+        {
+          "name": "Shadow tolls",
+          "tier": 5,
+          "note": "Government pays the operator per vehicle; drivers pay nothing."
+        },
+        {
+          "name": "Joint development",
+          "tier": 5,
+          "aliases": [
+            "transit joint development"
+          ]
+        },
+        {
+          "name": "Green bonds",
+          "tier": 5
+        },
+        {
+          "name": "Asset recycling",
+          "tier": 5,
+          "aliases": [
+            "asset leasing",
+            "asset monetization"
+          ],
+          "note": "Lease or sell an existing asset to fund new infrastructure."
+        },
+        {
+          "name": "Pension fund investment",
+          "tier": 5,
+          "aliases": [
+            "pension funds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-financial-ratio-metric",
+      "topic": "engineering-economics",
+      "text": "Name a financial ratio or profitability metric",
+      "difficulty": "practitioner",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "ROI",
+          "tier": 0,
+          "aliases": [
+            "return on investment"
+          ]
+        },
+        {
+          "name": "Profit margin",
+          "tier": 0,
+          "aliases": [
+            "net profit margin",
+            "net margin"
+          ]
+        },
+        {
+          "name": "ROE",
+          "tier": 1,
+          "aliases": [
+            "return on equity"
+          ]
+        },
+        {
+          "name": "ROA",
+          "tier": 1,
+          "aliases": [
+            "return on assets"
+          ]
+        },
+        {
+          "name": "Current ratio",
+          "tier": 1,
+          "aliases": [
+            "working capital ratio"
+          ]
+        },
+        {
+          "name": "Debt-to-equity ratio",
+          "tier": 1,
+          "aliases": [
+            "D/E",
+            "debt to equity",
+            "debt/equity"
+          ]
+        },
+        {
+          "name": "Gross margin",
+          "tier": 1,
+          "aliases": [
+            "gross profit margin"
+          ]
+        },
+        {
+          "name": "Quick ratio",
+          "tier": 2,
+          "aliases": [
+            "acid-test ratio",
+            "acid test"
+          ]
+        },
+        {
+          "name": "EBITDA",
+          "tier": 2,
+          "aliases": [
+            "earnings before interest taxes depreciation amortization"
+          ]
+        },
+        {
+          "name": "Earnings per share",
+          "tier": 2,
+          "aliases": [
+            "EPS"
+          ]
+        },
+        {
+          "name": "Price-to-earnings ratio",
+          "tier": 2,
+          "aliases": [
+            "P/E",
+            "P/E ratio",
+            "PE ratio"
+          ]
+        },
+        {
+          "name": "Operating margin",
+          "tier": 2,
+          "aliases": [
+            "operating profit margin",
+            "EBIT margin"
+          ]
+        },
+        {
+          "name": "Working capital",
+          "tier": 2,
+          "aliases": [
+            "net working capital"
+          ]
+        },
+        {
+          "name": "Payback period",
+          "tier": 2,
+          "aliases": [
+            "payback"
+          ]
+        },
+        {
+          "name": "Net present value",
+          "tier": 2,
+          "aliases": [
+            "NPV"
+          ]
+        },
+        {
+          "name": "Internal rate of return",
+          "tier": 2,
+          "aliases": [
+            "IRR"
+          ]
+        },
+        {
+          "name": "Times interest earned",
+          "tier": 3,
+          "aliases": [
+            "TIE",
+            "interest coverage ratio",
+            "interest coverage"
+          ]
+        },
+        {
+          "name": "Inventory turnover",
+          "tier": 3,
+          "aliases": [
+            "inventory turns"
+          ]
+        },
+        {
+          "name": "Asset turnover",
+          "tier": 3,
+          "aliases": [
+            "total asset turnover"
+          ]
+        },
+        {
+          "name": "Debt ratio",
+          "tier": 3,
+          "aliases": [
+            "debt to assets",
+            "debt-to-asset ratio"
+          ]
+        },
+        {
+          "name": "Return on capital employed",
+          "tier": 3,
+          "aliases": [
+            "ROCE"
+          ]
+        },
+        {
+          "name": "Receivables turnover",
+          "tier": 3,
+          "aliases": [
+            "accounts receivable turnover"
+          ]
+        },
+        {
+          "name": "Days sales outstanding",
+          "tier": 3,
+          "aliases": [
+            "DSO"
+          ]
+        },
+        {
+          "name": "Dividend yield",
+          "tier": 3,
+          "aliases": [
+            "dividend yield ratio"
+          ]
+        },
+        {
+          "name": "Profitability index",
+          "tier": 3,
+          "aliases": [
+            "PI"
+          ]
+        },
+        {
+          "name": "Free cash flow",
+          "tier": 3,
+          "aliases": [
+            "FCF"
+          ]
+        },
+        {
+          "name": "Return on invested capital",
+          "tier": 4,
+          "aliases": [
+            "ROIC"
+          ]
+        },
+        {
+          "name": "Debt service coverage ratio",
+          "tier": 4,
+          "aliases": [
+            "DSCR"
+          ]
+        },
+        {
+          "name": "Economic value added",
+          "tier": 4,
+          "aliases": [
+            "EVA"
+          ]
+        },
+        {
+          "name": "Equity multiplier",
+          "tier": 4,
+          "aliases": [
+            "financial leverage ratio"
+          ]
+        },
+        {
+          "name": "Cash conversion cycle",
+          "tier": 4,
+          "aliases": [
+            "CCC"
+          ]
+        },
+        {
+          "name": "Payables turnover",
+          "tier": 4,
+          "aliases": [
+            "accounts payable turnover"
+          ]
+        },
+        {
+          "name": "DuPont analysis",
+          "tier": 5,
+          "aliases": [
+            "DuPont identity",
+            "DuPont formula"
+          ],
+          "note": "Splits ROE into profit margin × asset turnover × equity multiplier."
+        },
+        {
+          "name": "Altman Z-score",
+          "tier": 5,
+          "aliases": [
+            "Altman Z"
+          ],
+          "note": "Bankruptcy-risk score combining five weighted ratios."
+        },
+        {
+          "name": "Fixed charge coverage ratio",
+          "tier": 5,
+          "aliases": [
+            "fixed charge coverage"
+          ]
+        },
+        {
+          "name": "Net debt to EBITDA",
+          "tier": 5,
+          "aliases": [
+            "net debt/EBITDA",
+            "leverage ratio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-financial-statement-term",
+      "topic": "engineering-economics",
+      "text": "Name a line item or term from a balance sheet or income statement",
+      "difficulty": "practitioner",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Revenue",
+          "tier": 0,
+          "aliases": [
+            "sales",
+            "total revenue"
+          ]
+        },
+        {
+          "name": "Assets",
+          "tier": 0,
+          "aliases": [
+            "total assets"
+          ]
+        },
+        {
+          "name": "Liabilities",
+          "tier": 0,
+          "aliases": [
+            "total liabilities"
+          ]
+        },
+        {
+          "name": "Net income",
+          "tier": 1,
+          "aliases": [
+            "net profit",
+            "bottom line",
+            "earnings"
+          ]
+        },
+        {
+          "name": "Equity",
+          "tier": 1,
+          "aliases": [
+            "owner's equity",
+            "shareholders' equity",
+            "stockholders' equity"
+          ]
+        },
+        {
+          "name": "Expenses",
+          "tier": 1,
+          "aliases": [
+            "operating expenses"
+          ]
+        },
+        {
+          "name": "Depreciation",
+          "tier": 1,
+          "aliases": [
+            "depreciation expense"
+          ]
+        },
+        {
+          "name": "Accounts receivable",
+          "tier": 1,
+          "aliases": [
+            "AR",
+            "A/R",
+            "receivables"
+          ]
+        },
+        {
+          "name": "Accounts payable",
+          "tier": 1,
+          "aliases": [
+            "AP",
+            "A/P",
+            "payables"
+          ]
+        },
+        {
+          "name": "Cash",
+          "tier": 2,
+          "aliases": [
+            "cash and cash equivalents"
+          ]
+        },
+        {
+          "name": "Retained earnings",
+          "tier": 2,
+          "aliases": [
+            "retained profits"
+          ]
+        },
+        {
+          "name": "Cost of goods sold",
+          "tier": 2,
+          "aliases": [
+            "COGS",
+            "cost of sales"
+          ]
+        },
+        {
+          "name": "Gross profit",
+          "tier": 2,
+          "aliases": [
+            "gross income"
+          ]
+        },
+        {
+          "name": "Operating income",
+          "tier": 2,
+          "aliases": [
+            "EBIT",
+            "operating profit"
+          ]
+        },
+        {
+          "name": "Inventory",
+          "tier": 2
+        },
+        {
+          "name": "Current assets",
+          "tier": 2
+        },
+        {
+          "name": "Current liabilities",
+          "tier": 2
+        },
+        {
+          "name": "Long-term debt",
+          "tier": 3,
+          "aliases": [
+            "long-term liabilities"
+          ]
+        },
+        {
+          "name": "Accumulated depreciation",
+          "tier": 3,
+          "aliases": [
+            "cumulative depreciation"
+          ]
+        },
+        {
+          "name": "Fixed assets",
+          "tier": 3,
+          "aliases": [
+            "PP&E",
+            "property plant and equipment"
+          ]
+        },
+        {
+          "name": "Interest expense",
+          "tier": 3
+        },
+        {
+          "name": "Income tax expense",
+          "tier": 3,
+          "aliases": [
+            "tax expense"
+          ]
+        },
+        {
+          "name": "Accrued liabilities",
+          "tier": 3,
+          "aliases": [
+            "accruals",
+            "accrued expenses"
+          ]
+        },
+        {
+          "name": "Dividends",
+          "tier": 3
+        },
+        {
+          "name": "Goodwill",
+          "tier": 3,
+          "aliases": [
+            "purchased goodwill"
+          ]
+        },
+        {
+          "name": "Notes payable",
+          "tier": 3
+        },
+        {
+          "name": "SG&A",
+          "tier": 3,
+          "aliases": [
+            "selling general and administrative"
+          ]
+        },
+        {
+          "name": "Unearned revenue",
+          "tier": 3,
+          "aliases": [
+            "deferred revenue"
+          ]
+        },
+        {
+          "name": "Billings in excess of costs",
+          "tier": 4,
+          "aliases": [
+            "overbillings",
+            "BIEC"
+          ],
+          "note": "Contractor liability under percentage-of-completion: billed ahead of work done."
+        },
+        {
+          "name": "Costs in excess of billings",
+          "tier": 4,
+          "aliases": [
+            "underbillings",
+            "CIEB"
+          ],
+          "note": "Contractor asset under percentage-of-completion: work done but not yet billed."
+        },
+        {
+          "name": "Retainage receivable",
+          "tier": 4,
+          "aliases": [
+            "retainage",
+            "retention receivable"
+          ]
+        },
+        {
+          "name": "Intangible assets",
+          "tier": 4,
+          "aliases": [
+            "intangibles"
+          ]
+        },
+        {
+          "name": "Additional paid-in capital",
+          "tier": 4,
+          "aliases": [
+            "APIC",
+            "paid-in capital"
+          ]
+        },
+        {
+          "name": "Other comprehensive income",
+          "tier": 5,
+          "aliases": [
+            "OCI"
+          ]
+        },
+        {
+          "name": "Noncontrolling interest",
+          "tier": 5,
+          "aliases": [
+            "minority interest"
+          ]
+        },
+        {
+          "name": "Deferred tax liability",
+          "tier": 5,
+          "aliases": [
+            "deferred taxes"
+          ]
+        },
+        {
+          "name": "Contract assets",
+          "tier": 5,
+          "note": "ASC 606 term for a contractor's right to payment for work performed."
+        }
+      ]
+    },
+    {
+      "id": "eco-value-engineering-term",
+      "topic": "engineering-economics",
+      "text": "Name a value engineering term or technique",
+      "difficulty": "practitioner",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Life-cycle cost",
+          "tier": 0,
+          "aliases": [
+            "LCC",
+            "life cycle costing",
+            "LCCA"
+          ]
+        },
+        {
+          "name": "Function analysis",
+          "tier": 0,
+          "aliases": [
+            "functional analysis"
+          ]
+        },
+        {
+          "name": "Brainstorming",
+          "tier": 1,
+          "aliases": [
+            "brainstorm"
+          ]
+        },
+        {
+          "name": "VE proposal",
+          "tier": 1,
+          "aliases": [
+            "VEP",
+            "value engineering proposal"
+          ]
+        },
+        {
+          "name": "Value engineering change proposal",
+          "tier": 1,
+          "aliases": [
+            "VECP"
+          ],
+          "note": "Contractor-initiated VE proposal after award; savings are usually shared."
+        },
+        {
+          "name": "Constructability review",
+          "tier": 1,
+          "aliases": [
+            "constructability",
+            "buildability"
+          ]
+        },
+        {
+          "name": "Cost savings",
+          "tier": 1,
+          "aliases": [
+            "savings"
+          ]
+        },
+        {
+          "name": "FAST diagram",
+          "tier": 2,
+          "aliases": [
+            "function analysis system technique",
+            "FAST"
+          ]
+        },
+        {
+          "name": "Job plan",
+          "tier": 2,
+          "aliases": [
+            "VE job plan",
+            "value methodology job plan"
+          ]
+        },
+        {
+          "name": "Creative phase",
+          "tier": 2,
+          "aliases": [
+            "speculation phase",
+            "creativity phase"
+          ]
+        },
+        {
+          "name": "Information phase",
+          "tier": 2,
+          "aliases": [
+            "information gathering phase"
+          ]
+        },
+        {
+          "name": "Evaluation phase",
+          "tier": 2,
+          "aliases": [
+            "analysis phase"
+          ]
+        },
+        {
+          "name": "Development phase",
+          "tier": 2,
+          "aliases": [
+            "development"
+          ]
+        },
+        {
+          "name": "Presentation phase",
+          "tier": 2,
+          "aliases": [
+            "presentation"
+          ]
+        },
+        {
+          "name": "Implementation phase",
+          "tier": 2,
+          "aliases": [
+            "implementation"
+          ]
+        },
+        {
+          "name": "Design-to-cost",
+          "tier": 2
+        },
+        {
+          "name": "SAVE International",
+          "tier": 3,
+          "aliases": [
+            "SAVE"
+          ]
+        },
+        {
+          "name": "Certified Value Specialist",
+          "tier": 3,
+          "aliases": [
+            "CVS"
+          ]
+        },
+        {
+          "name": "Verb-noun",
+          "tier": 3,
+          "aliases": [
+            "verb noun pair",
+            "verb-noun function"
+          ],
+          "note": "Functions are described with an active verb and a measurable noun (\"support load\")."
+        },
+        {
+          "name": "Basic function",
+          "tier": 3,
+          "aliases": [
+            "primary function"
+          ]
+        },
+        {
+          "name": "Secondary function",
+          "tier": 3,
+          "aliases": [
+            "supporting function"
+          ]
+        },
+        {
+          "name": "Function worth",
+          "tier": 3,
+          "aliases": [
+            "worth"
+          ]
+        },
+        {
+          "name": "Value methodology",
+          "tier": 3,
+          "aliases": [
+            "VM"
+          ]
+        },
+        {
+          "name": "Pareto analysis",
+          "tier": 3,
+          "aliases": [
+            "80/20 rule",
+            "Pareto principle"
+          ]
+        },
+        {
+          "name": "Value index",
+          "tier": 3,
+          "aliases": [
+            "value equals function over cost",
+            "V = F/C"
+          ],
+          "note": "Value = function (or worth) divided by cost."
+        },
+        {
+          "name": "Lawrence Miles",
+          "tier": 4,
+          "aliases": [
+            "Miles",
+            "Larry Miles"
+          ],
+          "note": "GE engineer who developed value analysis in the 1940s."
+        },
+        {
+          "name": "Target costing",
+          "tier": 4,
+          "aliases": [
+            "target cost"
+          ]
+        },
+        {
+          "name": "Shared savings",
+          "tier": 4,
+          "aliases": [
+            "savings sharing"
+          ]
+        },
+        {
+          "name": "Cost model",
+          "tier": 4,
+          "aliases": [
+            "cost worth model"
+          ]
+        },
+        {
+          "name": "Pre-workshop",
+          "tier": 4,
+          "aliases": [
+            "pre-study",
+            "pre-workshop phase"
+          ]
+        },
+        {
+          "name": "Weighted evaluation",
+          "tier": 4,
+          "aliases": [
+            "criteria weighting",
+            "evaluation matrix"
+          ]
+        },
+        {
+          "name": "Choosing by Advantages",
+          "tier": 5,
+          "aliases": [
+            "CBA"
+          ],
+          "note": "Decision system that compares the importance of advantages, not pros and cons."
+        },
+        {
+          "name": "Paired comparison",
+          "tier": 5
+        },
+        {
+          "name": "Higher-order function",
+          "tier": 5
+        },
+        {
+          "name": "How-why logic",
+          "tier": 5,
+          "aliases": [
+            "how why"
+          ],
+          "note": "FAST diagrams read \"how\" to the right and \"why\" to the left."
+        },
+        {
+          "name": "Scope lines",
+          "tier": 5
+        },
+        {
+          "name": "Critical path of functions",
+          "tier": 5,
+          "aliases": [
+            "critical function path"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco-risk-uncertainty-technique",
+      "topic": "engineering-economics",
+      "text": "Name a technique for analyzing risk or uncertainty in an economic study",
+      "difficulty": "practitioner",
+      "fe": [
+        "economics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Sensitivity analysis",
+          "tier": 0,
+          "aliases": [
+            "sensitivity"
+          ]
+        },
+        {
+          "name": "Monte Carlo simulation",
+          "tier": 0,
+          "aliases": [
+            "Monte Carlo"
+          ]
+        },
+        {
+          "name": "Expected value",
+          "tier": 1,
+          "aliases": [
+            "EV",
+            "expected monetary value",
+            "EMV"
+          ]
+        },
+        {
+          "name": "Decision tree",
+          "tier": 1,
+          "aliases": [
+            "decision tree analysis"
+          ]
+        },
+        {
+          "name": "Scenario analysis",
+          "tier": 1,
+          "aliases": [
+            "best case worst case",
+            "what-if analysis",
+            "scenarios"
+          ]
+        },
+        {
+          "name": "Breakeven analysis",
+          "tier": 1,
+          "aliases": [
+            "breakeven"
+          ]
+        },
+        {
+          "name": "Tornado diagram",
+          "tier": 2,
+          "aliases": [
+            "tornado chart",
+            "tornado plot"
+          ]
+        },
+        {
+          "name": "Spider plot",
+          "tier": 2,
+          "aliases": [
+            "spider diagram",
+            "spider chart"
+          ]
+        },
+        {
+          "name": "Probability distribution",
+          "tier": 2
+        },
+        {
+          "name": "Standard deviation",
+          "tier": 2,
+          "aliases": [
+            "SD",
+            "sigma"
+          ]
+        },
+        {
+          "name": "Risk register",
+          "tier": 2,
+          "aliases": [
+            "risk log"
+          ]
+        },
+        {
+          "name": "Risk matrix",
+          "tier": 2,
+          "aliases": [
+            "probability-impact matrix",
+            "heat map"
+          ]
+        },
+        {
+          "name": "Three-point estimate",
+          "tier": 2,
+          "aliases": [
+            "three point estimating",
+            "PERT estimate"
+          ]
+        },
+        {
+          "name": "Risk-adjusted discount rate",
+          "tier": 3,
+          "aliases": [
+            "RADR"
+          ]
+        },
+        {
+          "name": "Certainty equivalent",
+          "tier": 3
+        },
+        {
+          "name": "Coefficient of variation",
+          "tier": 3,
+          "aliases": [
+            "CV"
+          ]
+        },
+        {
+          "name": "Real options",
+          "tier": 3,
+          "aliases": [
+            "real options analysis"
+          ]
+        },
+        {
+          "name": "Variance",
+          "tier": 3,
+          "aliases": [
+            "variance analysis"
+          ]
+        },
+        {
+          "name": "Latin hypercube sampling",
+          "tier": 3,
+          "aliases": [
+            "LHS",
+            "Latin hypercube"
+          ]
+        },
+        {
+          "name": "Expected utility",
+          "tier": 3,
+          "aliases": [
+            "utility theory"
+          ]
+        },
+        {
+          "name": "Minimax regret",
+          "tier": 3,
+          "aliases": [
+            "regret",
+            "Savage criterion"
+          ],
+          "note": "Pick the option whose worst-case regret is smallest."
+        },
+        {
+          "name": "Payback period",
+          "tier": 3,
+          "aliases": [
+            "payback"
+          ]
+        },
+        {
+          "name": "Maximin",
+          "tier": 4,
+          "aliases": [
+            "Wald criterion",
+            "pessimistic criterion"
+          ]
+        },
+        {
+          "name": "Maximax",
+          "tier": 4,
+          "aliases": [
+            "optimistic criterion"
+          ]
+        },
+        {
+          "name": "Hurwicz criterion",
+          "tier": 4,
+          "aliases": [
+            "Hurwicz"
+          ],
+          "note": "Weights each option's best and worst outcomes by an optimism coefficient."
+        },
+        {
+          "name": "Laplace criterion",
+          "tier": 4,
+          "aliases": [
+            "equal likelihood criterion"
+          ]
+        },
+        {
+          "name": "Bayesian analysis",
+          "tier": 4,
+          "aliases": [
+            "Bayesian updating",
+            "Bayes"
+          ]
+        },
+        {
+          "name": "Value at risk",
+          "tier": 4,
+          "aliases": [
+            "VaR"
+          ]
+        },
+        {
+          "name": "Expected value of perfect information",
+          "tier": 4,
+          "aliases": [
+            "EVPI"
+          ]
+        },
+        {
+          "name": "Delphi method",
+          "tier": 4,
+          "aliases": [
+            "Delphi"
+          ]
+        },
+        {
+          "name": "Conditional value at risk",
+          "tier": 5,
+          "aliases": [
+            "CVaR",
+            "expected shortfall"
+          ]
+        },
+        {
+          "name": "Mean-variance analysis",
+          "tier": 5,
+          "aliases": [
+            "Markowitz",
+            "mean variance"
+          ]
+        },
+        {
+          "name": "Stochastic dominance",
+          "tier": 5,
+          "aliases": [
+            "first-order stochastic dominance"
+          ]
+        },
+        {
+          "name": "Reference class forecasting",
+          "tier": 5,
+          "aliases": [
+            "outside view"
+          ],
+          "note": "Flyvbjerg's fix for optimism bias: base forecasts on outcomes of similar past projects."
+        },
+        {
+          "name": "Expected value of sample information",
+          "tier": 5,
+          "aliases": [
+            "EVSI"
+          ]
+        }
+      ]
+    }
+  ]
+}

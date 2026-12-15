@@ -2,9 +2,9 @@
   "topic": "construction-management",
   "prompts": [
     {
-      "id": "cm-construction-contract-type-project-delivery",
+      "id": "cm-project-delivery-contract-type",
       "topic": "construction-management",
-      "text": "Name a construction contract type or project delivery method",
+      "text": "Name a project delivery method, construction contract type or procurement approach",
       "difficulty": "fe",
       "fe": [
         "construction"
@@ -30,23 +30,38 @@
           "tier": 1,
           "aliases": [
             "CMAR",
-            "CM at risk"
+            "CM at risk",
+            "CM@R"
           ]
         },
         {
           "name": "Lump sum",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "stipulated sum",
-            "fixed price"
+            "fixed price",
+            "lump sum contract",
+            "fixed-price contract"
           ]
         },
         {
-          "name": "Cost plus",
+          "name": "Competitive bidding",
+          "tier": 1,
+          "aliases": [
+            "low bid",
+            "hard bid",
+            "sealed bid",
+            "competitive bid",
+            "lowest responsive bidder"
+          ]
+        },
+        {
+          "name": "Cost plus fee",
           "tier": 2,
           "aliases": [
-            "cost-plus fee",
-            "cost reimbursable"
+            "cost plus",
+            "cost reimbursable",
+            "cost-reimbursable contract"
           ]
         },
         {
@@ -82,15 +97,79 @@
           "tier": 2,
           "aliases": [
             "CM agency",
-            "construction manager as advisor"
-          ]
+            "CM as advisor",
+            "construction manager as advisor",
+            "CMa"
+          ],
+          "note": "The CM is the owner's paid advisor and holds no trade contracts or cost risk."
         },
         {
           "name": "Public-private partnership",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "P3",
             "PPP"
+          ]
+        },
+        {
+          "name": "Negotiated contract",
+          "tier": 2,
+          "aliases": [
+            "negotiated bid",
+            "negotiated"
+          ]
+        },
+        {
+          "name": "Qualifications-based selection",
+          "tier": 3,
+          "aliases": [
+            "QBS",
+            "Brooks Act"
+          ],
+          "note": "Required by the federal Brooks Act for hiring A/E firms: rank by qualifications first, then negotiate the fee."
+        },
+        {
+          "name": "Best value procurement",
+          "tier": 3,
+          "aliases": [
+            "best value",
+            "best-value selection"
+          ],
+          "note": "Award weighs price together with technical score, schedule and qualifications."
+        },
+        {
+          "name": "Progressive design-build",
+          "tier": 3,
+          "aliases": [
+            "progressive DB",
+            "PDB"
+          ],
+          "note": "Design-builder is picked mostly on qualifications; the price is set later, during design."
+        },
+        {
+          "name": "Multiple prime",
+          "tier": 3,
+          "aliases": [
+            "multi-prime",
+            "multiple prime contracts"
+          ],
+          "note": "The owner holds separate contracts with several prime trade contractors."
+        },
+        {
+          "name": "Job order contracting",
+          "tier": 3,
+          "aliases": [
+            "JOC"
+          ],
+          "note": "A long-term contract for many small jobs priced from a unit price book times a bid coefficient."
+        },
+        {
+          "name": "Turnkey",
+          "tier": 3,
+          "aliases": [
+            "EPC",
+            "engineering procurement construction",
+            "engineer-procure-construct"
           ]
         },
         {
@@ -101,44 +180,21 @@
           ]
         },
         {
-          "name": "Progressive design-build",
+          "name": "Construction manager/general contractor",
           "tier": 3,
           "aliases": [
-            "progressive DB"
-          ]
-        },
-        {
-          "name": "Job order contracting",
-          "tier": 3,
-          "aliases": [
-            "JOC"
-          ]
+            "CM/GC",
+            "CMGC"
+          ],
+          "note": "The name many state DOTs use for CMAR-style delivery."
         },
         {
           "name": "Bridging",
-          "tier": 3
-        },
-        {
-          "name": "Multiple prime",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
-            "multi-prime"
-          ]
-        },
-        {
-          "name": "Turnkey",
-          "tier": 3,
-          "aliases": [
-            "EPC",
-            "engineering procurement construction"
-          ]
-        },
-        {
-          "name": "Alliance contracting",
-          "tier": 3,
-          "aliases": [
-            "alliancing"
-          ]
+            "bridging design-build"
+          ],
+          "note": "The owner's consultant designs to about 30%, then a design-builder finishes and builds it."
         },
         {
           "name": "Build-operate-transfer",
@@ -166,7 +222,8 @@
           "tier": 4,
           "aliases": [
             "IDIQ"
-          ]
+          ],
+          "note": "Federal contract type: task orders issued as needed within a minimum and maximum."
         },
         {
           "name": "Cost plus incentive fee",
@@ -176,18 +233,53 @@
           ]
         },
         {
-          "name": "Cost plus award fee",
+          "name": "A+B bidding",
           "tier": 4,
           "aliases": [
-            "CPAF"
-          ]
+            "A+B",
+            "cost plus time bidding"
+          ],
+          "note": "Low bid = price (A) + bid contract days (B) x a daily road user cost."
         },
         {
           "name": "Target cost contract",
           "tier": 4,
           "aliases": [
-            "target cost"
+            "target cost",
+            "target price"
+          ],
+          "note": "Owner and contractor share overruns and savings against an agreed target."
+        },
+        {
+          "name": "Cost plus award fee",
+          "tier": 5,
+          "aliases": [
+            "CPAF"
           ]
+        },
+        {
+          "name": "Fixed price incentive fee",
+          "tier": 5,
+          "aliases": [
+            "FPIF"
+          ]
+        },
+        {
+          "name": "Lane rental",
+          "tier": 5,
+          "aliases": [
+            "lane rental contract"
+          ],
+          "note": "The contractor pays a rental charge for each period a traffic lane is closed."
+        },
+        {
+          "name": "Alliance contracting",
+          "tier": 5,
+          "aliases": [
+            "alliancing",
+            "project alliance"
+          ],
+          "note": "Owner and builders share risk and reward under one agreement; common in Australia."
         },
         {
           "name": "Early contractor involvement",
@@ -197,45 +289,18 @@
           ]
         },
         {
-          "name": "Construction manager/general contractor",
+          "name": "Design-build-operate",
           "tier": 5,
           "aliases": [
-            "CM/GC",
-            "CMGC"
-          ]
-        },
-        {
-          "name": "A+B bidding",
-          "tier": 5,
-          "aliases": [
-            "A plus B bidding"
-          ]
-        },
-        {
-          "name": "Lane rental",
-          "tier": 5
-        },
-        {
-          "name": "Best value procurement",
-          "tier": 5,
-          "aliases": [
-            "best value"
-          ]
-        },
-        {
-          "name": "Qualifications-based selection",
-          "tier": 5,
-          "aliases": [
-            "QBS",
-            "Brooks Act"
+            "DBO"
           ]
         }
       ]
     },
     {
-      "id": "cm-document-line-item-construction-bid",
+      "id": "cm-bid-process-document-event",
       "topic": "construction-management",
-      "text": "Name a document or line item in a construction bid or estimate",
+      "text": "Name a document, form or event in a construction bid process",
       "difficulty": "fe",
       "fe": [
         "construction"
@@ -243,282 +308,277 @@
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Drawings",
+          "name": "Plans",
           "tier": 0,
           "aliases": [
-            "plans",
-            "blueprints"
+            "drawings",
+            "blueprints",
+            "construction drawings",
+            "bid drawings"
           ]
         },
         {
           "name": "Specifications",
           "tier": 0,
           "aliases": [
-            "specs"
+            "specs",
+            "project manual"
           ]
         },
         {
           "name": "Bid form",
-          "tier": 0,
-          "aliases": [
-            "bid",
-            "proposal"
-          ]
-        },
-        {
-          "name": "Quantity takeoff",
           "tier": 1,
           "aliases": [
-            "takeoff",
-            "QTO"
-          ]
-        },
-        {
-          "name": "Schedule of values",
-          "tier": 2,
-          "aliases": [
-            "SOV"
+            "proposal form",
+            "bid proposal"
           ]
         },
         {
           "name": "Bid bond",
-          "tier": 2
-        },
-        {
-          "name": "Performance bond",
-          "tier": 2
-        },
-        {
-          "name": "Payment bond",
-          "tier": 2
+          "tier": 1
         },
         {
           "name": "Addendum",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "addenda"
           ]
         },
         {
-          "name": "Request for information",
-          "tier": 2,
-          "aliases": [
-            "RFI"
-          ]
-        },
-        {
-          "name": "Contingency",
-          "tier": 2
-        },
-        {
-          "name": "Overhead and profit",
-          "tier": 2,
-          "aliases": [
-            "overhead",
-            "markup"
-          ]
-        },
-        {
-          "name": "Scope of work",
-          "tier": 2,
-          "aliases": [
-            "scope"
-          ]
-        },
-        {
-          "name": "Unit prices",
-          "tier": 2
-        },
-        {
-          "name": "Bid alternates",
-          "tier": 2,
-          "aliases": [
-            "alternates"
-          ]
-        },
-        {
-          "name": "Allowances",
-          "tier": 2,
-          "aliases": [
-            "allowance"
-          ]
-        },
-        {
           "name": "Invitation to bid",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "ITB",
-            "request for proposal",
+            "invitation for bids",
+            "IFB",
+            "advertisement for bids",
+            "bid advertisement"
+          ]
+        },
+        {
+          "name": "Request for proposal",
+          "tier": 2,
+          "aliases": [
             "RFP"
           ]
         },
         {
-          "name": "Bid tabulation",
-          "tier": 3,
+          "name": "Request for qualifications",
+          "tier": 2,
           "aliases": [
-            "bid tab",
-            "bid leveling"
+            "RFQ"
+          ]
+        },
+        {
+          "name": "Instructions to bidders",
+          "tier": 2
+        },
+        {
+          "name": "Bid tabulation",
+          "tier": 2,
+          "aliases": [
+            "bid tab"
+          ]
+        },
+        {
+          "name": "Pre-bid meeting",
+          "tier": 2,
+          "aliases": [
+            "pre-bid conference",
+            "pre-bid walk"
           ]
         },
         {
           "name": "Subcontractor quotes",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
-            "sub bids"
+            "sub quotes",
+            "sub bids",
+            "subcontractor bids"
           ]
         },
         {
-          "name": "Exclusions",
+          "name": "Engineer's estimate",
+          "tier": 2,
+          "aliases": [
+            "owner's estimate"
+          ]
+        },
+        {
+          "name": "Bid alternates",
           "tier": 3,
           "aliases": [
-            "clarifications",
-            "qualifications"
+            "alternates",
+            "add alternate",
+            "deduct alternate"
+          ]
+        },
+        {
+          "name": "Allowances",
+          "tier": 3,
+          "aliases": [
+            "cash allowance"
+          ]
+        },
+        {
+          "name": "Bid schedule",
+          "tier": 3,
+          "aliases": [
+            "schedule of bid items",
+            "bid item list",
+            "bid items"
+          ]
+        },
+        {
+          "name": "Notice of award",
+          "tier": 3,
+          "aliases": [
+            "NOA",
+            "award letter"
+          ]
+        },
+        {
+          "name": "Agreement form",
+          "tier": 3,
+          "aliases": [
+            "owner-contractor agreement",
+            "form of agreement"
           ]
         },
         {
           "name": "General conditions",
           "tier": 3,
           "aliases": [
-            "general requirements"
+            "general conditions of the contract",
+            "AIA A201"
           ]
         },
         {
-          "name": "Labor rates",
+          "name": "Supplementary conditions",
           "tier": 3,
           "aliases": [
-            "crew rates",
-            "productivity rates"
+            "special conditions",
+            "special provisions",
+            "supplemental conditions"
           ]
         },
         {
-          "name": "Escalation",
-          "tier": 3
-        },
-        {
-          "name": "Value engineering",
+          "name": "Contractor qualification statement",
           "tier": 3,
           "aliases": [
-            "VE"
+            "prequalification",
+            "qualification statement",
+            "AIA A305",
+            "prequalification statement"
           ]
         },
         {
-          "name": "Instructions to bidders",
-          "tier": 3
-        },
-        {
-          "name": "Pre-bid meeting",
+          "name": "Plan holders list",
           "tier": 3,
           "aliases": [
-            "pre-bid conference"
+            "plan holders"
           ]
         },
         {
-          "name": "Mobilization",
-          "tier": 3
-        },
-        {
-          "name": "CSI MasterFormat",
+          "name": "Geotechnical report",
           "tier": 3,
           "aliases": [
-            "MasterFormat"
+            "geotech report",
+            "soils report",
+            "boring logs"
           ]
         },
         {
-          "name": "Prevailing wage",
-          "tier": 4,
+          "name": "Bid opening",
+          "tier": 3,
           "aliases": [
-            "Davis-Bacon wages"
+            "bid letting",
+            "letting"
           ]
+        },
+        {
+          "name": "Non-collusion affidavit",
+          "tier": 4
         },
         {
           "name": "DBE participation",
           "tier": 4,
           "aliases": [
             "DBE",
+            "DBE goal",
+            "DBE utilization",
             "MBE",
             "WBE"
-          ]
+          ],
+          "note": "Disadvantaged Business Enterprise commitment forms on federal-aid jobs."
         },
         {
-          "name": "Builder's risk insurance",
+          "name": "Wage determination",
           "tier": 4,
           "aliases": [
-            "builder's risk"
-          ]
+            "Davis-Bacon wage rates",
+            "prevailing wage",
+            "prevailing wage determination",
+            "wage rates"
+          ],
+          "note": "Davis-Bacon or state prevailing wage rates that bidders must pay."
         },
         {
-          "name": "Liquidated damages",
+          "name": "Bid protest",
           "tier": 4,
           "aliases": [
-            "LDs"
+            "protest"
           ]
         },
         {
-          "name": "Retainage",
-          "tier": 4
-        },
-        {
-          "name": "RSMeans",
+          "name": "Technical proposal",
           "tier": 4,
           "aliases": [
-            "RS Means",
-            "cost database"
-          ]
+            "technical volume"
+          ],
+          "note": "The non-price half of a best-value or design-build proposal."
         },
         {
-          "name": "Plan holders list",
-          "tier": 4,
-          "aliases": [
-            "plan room"
-          ]
-        },
-        {
-          "name": "Square foot estimate",
-          "tier": 4,
-          "aliases": [
-            "parametric estimate",
-            "order of magnitude"
-          ]
-        },
-        {
-          "name": "UniFormat",
-          "tier": 4,
-          "aliases": [
-            "assemblies estimate"
-          ]
-        },
-        {
-          "name": "Non-collusion affidavit",
-          "tier": 5
-        },
-        {
-          "name": "Subcontractor default insurance",
+          "name": "Surety power of attorney",
           "tier": 5,
           "aliases": [
-            "SDI"
-          ]
+            "power of attorney"
+          ],
+          "note": "Attached to a bid bond to prove the agent can bind the surety."
         },
         {
-          "name": "Lien waiver",
-          "tier": 5
-        },
-        {
-          "name": "Certified payroll",
-          "tier": 5
-        },
-        {
-          "name": "Buy America",
+          "name": "Buy America certification",
           "tier": 5,
           "aliases": [
-            "Buy American"
+            "Buy America",
+            "Buy American",
+            "BABA",
+            "Build America Buy America"
           ]
+        },
+        {
+          "name": "Debarment certification",
+          "tier": 5,
+          "aliases": [
+            "suspension and debarment",
+            "debarment"
+          ]
+        },
+        {
+          "name": "Escrow bid documents",
+          "tier": 5,
+          "aliases": [
+            "bid documents in escrow",
+            "EBD"
+          ],
+          "note": "The low bidder's estimate backup, sealed and held for use if a dispute arises."
         }
       ]
     },
     {
-      "id": "cm-type-construction-drawing-view",
+      "id": "cm-estimate-type-cost-component",
       "topic": "construction-management",
-      "text": "Name a type of construction drawing or view",
+      "text": "Name a type of construction cost estimate or a cost component in one",
       "difficulty": "fe",
       "fe": [
         "construction"
@@ -526,47 +586,1790 @@
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Plan",
+          "name": "Labor",
           "tier": 0,
           "aliases": [
-            "floor plan"
+            "labor cost",
+            "direct labor",
+            "labour"
           ]
         },
         {
-          "name": "Elevation",
+          "name": "Materials",
+          "tier": 0,
+          "aliases": [
+            "material cost"
+          ]
+        },
+        {
+          "name": "Equipment",
+          "tier": 0,
+          "aliases": [
+            "equipment cost"
+          ]
+        },
+        {
+          "name": "Home office overhead",
+          "tier": 1,
+          "aliases": [
+            "overhead",
+            "general overhead"
+          ]
+        },
+        {
+          "name": "Profit",
+          "tier": 1,
+          "aliases": [
+            "markup",
+            "fee"
+          ]
+        },
+        {
+          "name": "Contingency",
+          "tier": 1
+        },
+        {
+          "name": "Field overhead",
+          "tier": 2,
+          "aliases": [
+            "job overhead",
+            "general conditions",
+            "project overhead",
+            "jobsite overhead"
+          ],
+          "note": "Site costs not tied to one work item: super, trailer, temp utilities, cleanup."
+        },
+        {
+          "name": "Subcontracts",
+          "tier": 2,
+          "aliases": [
+            "subcontractor costs",
+            "subs"
+          ]
+        },
+        {
+          "name": "Detailed estimate",
+          "tier": 2,
+          "aliases": [
+            "bottom-up estimate",
+            "definitive estimate",
+            "bid estimate"
+          ]
+        },
+        {
+          "name": "Square foot estimate",
+          "tier": 2,
+          "aliases": [
+            "cost per square foot",
+            "SF estimate"
+          ]
+        },
+        {
+          "name": "Order of magnitude estimate",
+          "tier": 2,
+          "aliases": [
+            "ROM",
+            "rough order of magnitude",
+            "ballpark estimate",
+            "order of magnitude"
+          ]
+        },
+        {
+          "name": "Conceptual estimate",
+          "tier": 2,
+          "aliases": [
+            "preliminary estimate",
+            "schematic estimate",
+            "feasibility estimate"
+          ]
+        },
+        {
+          "name": "Bond premium",
+          "tier": 2,
+          "aliases": [
+            "bonds",
+            "bond cost"
+          ]
+        },
+        {
+          "name": "Insurance",
+          "tier": 2,
+          "aliases": [
+            "insurance cost"
+          ]
+        },
+        {
+          "name": "Escalation",
+          "tier": 2,
+          "aliases": [
+            "inflation",
+            "price escalation"
+          ]
+        },
+        {
+          "name": "Assemblies estimate",
+          "tier": 3,
+          "aliases": [
+            "systems estimate",
+            "UniFormat estimate",
+            "elemental estimate"
+          ]
+        },
+        {
+          "name": "Parametric estimate",
+          "tier": 3,
+          "aliases": [
+            "parametric"
+          ],
+          "note": "Cost from statistical relationships, e.g. dollars per lane-mile or per bed."
+        },
+        {
+          "name": "Unit price estimate",
+          "tier": 3,
+          "aliases": [
+            "unit cost estimate"
+          ]
+        },
+        {
+          "name": "Labor burden",
+          "tier": 3,
+          "aliases": [
+            "payroll burden",
+            "fringe benefits",
+            "fringes",
+            "burden"
+          ],
+          "note": "Payroll taxes, insurance and fringes added on top of the base wage."
+        },
+        {
+          "name": "Mobilization",
+          "tier": 3,
+          "aliases": [
+            "mob",
+            "mobilization and demobilization",
+            "demobilization"
+          ]
+        },
+        {
+          "name": "Sales tax",
+          "tier": 3,
+          "aliases": [
+            "tax"
+          ]
+        },
+        {
+          "name": "Freight",
+          "tier": 3,
+          "aliases": [
+            "shipping",
+            "delivery charges"
+          ]
+        },
+        {
+          "name": "Waste factor",
+          "tier": 3,
+          "aliases": [
+            "waste allowance",
+            "waste"
+          ]
+        },
+        {
+          "name": "Permits and fees",
+          "tier": 3,
+          "aliases": [
+            "permits"
+          ]
+        },
+        {
+          "name": "Small tools and consumables",
+          "tier": 3,
+          "aliases": [
+            "small tools",
+            "consumables"
+          ]
+        },
+        {
+          "name": "AACE estimate class",
+          "tier": 4,
+          "aliases": [
+            "AACE class",
+            "class 1 estimate",
+            "class 2 estimate",
+            "class 3 estimate",
+            "class 4 estimate",
+            "class 5 estimate"
+          ],
+          "note": "AACE 18R-97 classes run from Class 5 (concept screening) to Class 1 (check estimate)."
+        },
+        {
+          "name": "Independent cost estimate",
+          "tier": 4,
+          "aliases": [
+            "ICE",
+            "IGE"
+          ]
+        },
+        {
+          "name": "Life cycle cost estimate",
+          "tier": 4,
+          "aliases": [
+            "life cycle cost",
+            "LCC"
+          ]
+        },
+        {
+          "name": "Overtime premium",
+          "tier": 4,
+          "aliases": [
+            "overtime",
+            "OT premium"
+          ]
+        },
+        {
+          "name": "Cost-capacity factor",
+          "tier": 4,
+          "aliases": [
+            "six-tenths rule",
+            "0.6 rule",
+            "capacity factor estimate"
+          ],
+          "note": "Cost scales with capacity raised to about 0.6, used for plant estimates."
+        },
+        {
+          "name": "Cost index",
+          "tier": 4,
+          "aliases": [
+            "ENR cost index",
+            "Building Cost Index",
+            "Construction Cost Index",
+            "ENR CCI"
+          ],
+          "note": "Used to bring historical costs forward to today's dollars."
+        },
+        {
+          "name": "Basis of estimate",
+          "tier": 5,
+          "aliases": [
+            "BOE"
+          ],
+          "note": "The document listing the assumptions, scope and sources behind an estimate."
+        },
+        {
+          "name": "Design allowance",
+          "tier": 5,
+          "aliases": [
+            "design contingency",
+            "design growth"
+          ],
+          "note": "Covers scope that will appear as an incomplete design is finished."
+        },
+        {
+          "name": "Location factor",
+          "tier": 5,
+          "aliases": [
+            "city cost index",
+            "location adjustment factor"
+          ],
+          "note": "Adjusts national average costs to a specific city."
+        },
+        {
+          "name": "Range estimate",
+          "tier": 5,
+          "aliases": [
+            "probabilistic estimate",
+            "Monte Carlo cost estimate"
+          ],
+          "note": "Gives a cost distribution instead of a single number."
+        }
+      ]
+    },
+    {
+      "id": "cm-cpm-calculation-term",
+      "topic": "construction-management",
+      "text": "Name a term used in critical path method (CPM) calculations",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Critical path",
+          "tier": 0,
+          "aliases": [
+            "critical activity"
+          ]
+        },
+        {
+          "name": "Total float",
+          "tier": 0,
+          "aliases": [
+            "float",
+            "slack",
+            "total slack",
+            "TF"
+          ]
+        },
+        {
+          "name": "Free float",
+          "tier": 1,
+          "aliases": [
+            "free slack"
+          ]
+        },
+        {
+          "name": "Early start",
+          "tier": 1,
+          "aliases": [
+            "ES",
+            "early start date"
+          ]
+        },
+        {
+          "name": "Early finish",
+          "tier": 1,
+          "aliases": [
+            "EF",
+            "early finish date"
+          ]
+        },
+        {
+          "name": "Late start",
+          "tier": 1,
+          "aliases": [
+            "LS",
+            "late start date"
+          ]
+        },
+        {
+          "name": "Late finish",
+          "tier": 1,
+          "aliases": [
+            "LF",
+            "late finish date"
+          ]
+        },
+        {
+          "name": "Forward pass",
+          "tier": 1,
+          "aliases": [
+            "forward"
+          ]
+        },
+        {
+          "name": "Backward pass",
+          "tier": 1,
+          "aliases": [
+            "backward"
+          ]
+        },
+        {
+          "name": "Duration",
+          "tier": 1,
+          "aliases": [
+            "activity duration"
+          ]
+        },
+        {
+          "name": "Activity on node",
+          "tier": 2,
+          "aliases": [
+            "AON",
+            "precedence diagram",
+            "PDM",
+            "precedence diagramming method"
+          ]
+        },
+        {
+          "name": "Activity on arrow",
+          "tier": 2,
+          "aliases": [
+            "AOA",
+            "arrow diagram",
+            "ADM",
+            "arrow diagramming method"
+          ]
+        },
+        {
+          "name": "Finish-to-start",
+          "tier": 2,
+          "aliases": [
+            "FS"
+          ]
+        },
+        {
+          "name": "Start-to-start",
+          "tier": 2,
+          "aliases": [
+            "SS"
+          ]
+        },
+        {
+          "name": "Finish-to-finish",
+          "tier": 2,
+          "aliases": [
+            "FF"
+          ]
+        },
+        {
+          "name": "Start-to-finish",
+          "tier": 2,
+          "aliases": [
+            "SF"
+          ]
+        },
+        {
+          "name": "Lag",
+          "tier": 2,
+          "aliases": [
+            "lag time"
+          ]
+        },
+        {
+          "name": "Lead",
+          "tier": 2,
+          "aliases": [
+            "negative lag"
+          ]
+        },
+        {
+          "name": "Predecessor",
+          "tier": 2
+        },
+        {
+          "name": "Successor",
+          "tier": 2
+        },
+        {
+          "name": "Dummy activity",
+          "tier": 2,
+          "aliases": [
+            "dummy"
+          ],
+          "note": "Zero-duration arrow used only to show logic in an arrow (AOA) diagram."
+        },
+        {
+          "name": "Crashing",
+          "tier": 2,
+          "aliases": [
+            "crash",
+            "schedule crashing"
+          ]
+        },
+        {
+          "name": "Near-critical path",
+          "tier": 3,
+          "aliases": [
+            "near critical",
+            "near-critical activity"
+          ]
+        },
+        {
+          "name": "Independent float",
+          "tier": 3,
+          "aliases": [
+            "independent slack"
+          ],
+          "note": "Float available no matter how early or late the activity's neighbors run."
+        },
+        {
+          "name": "Interfering float",
+          "tier": 3,
+          "aliases": [
+            "interfering slack"
+          ],
+          "note": "Total float minus free float: using it delays successors but not the project."
+        },
+        {
+          "name": "Merge activity",
+          "tier": 3,
+          "aliases": [
+            "merge point",
+            "merge event"
+          ],
+          "note": "An activity with two or more predecessors."
+        },
+        {
+          "name": "Burst activity",
+          "tier": 3,
+          "aliases": [
+            "burst point",
+            "burst event"
+          ],
+          "note": "An activity with two or more successors."
+        },
+        {
+          "name": "Milestone",
+          "tier": 3,
+          "aliases": [
+            "zero-duration activity"
+          ]
+        },
+        {
+          "name": "Negative float",
+          "tier": 3,
+          "aliases": [
+            "negative slack"
+          ],
+          "note": "Shows the schedule cannot meet a required date."
+        },
+        {
+          "name": "Driving relationship",
+          "tier": 3,
+          "aliases": [
+            "driving path",
+            "driving predecessor"
+          ]
+        },
+        {
+          "name": "Constraint",
+          "tier": 3,
+          "aliases": [
+            "date constraint",
+            "must start on",
+            "start no earlier than"
+          ]
+        },
+        {
+          "name": "Crash duration",
+          "tier": 4,
+          "aliases": [
+            "crash time"
+          ]
+        },
+        {
+          "name": "Normal duration",
+          "tier": 4,
+          "aliases": [
+            "normal time"
+          ]
+        },
+        {
+          "name": "Cost slope",
+          "tier": 4,
+          "aliases": [
+            "crash cost slope",
+            "crash cost per day"
+          ],
+          "note": "(Crash cost - normal cost) / (normal time - crash time); crash the cheapest critical activity first."
+        },
+        {
+          "name": "Data date",
+          "tier": 4,
+          "aliases": [
+            "status date",
+            "time now"
+          ],
+          "note": "The date through which progress is recorded in a schedule update."
+        },
+        {
+          "name": "Hammock activity",
+          "tier": 5,
+          "aliases": [
+            "hammock"
+          ],
+          "note": "A summary activity whose dates are set by the activities it spans."
+        },
+        {
+          "name": "Retained logic",
+          "tier": 5,
+          "aliases": [
+            "retained logic scheduling"
+          ],
+          "note": "Out-of-sequence work keeps its original logic links in the update."
+        },
+        {
+          "name": "Progress override",
+          "tier": 5,
+          "aliases": [
+            "override logic"
+          ],
+          "note": "Out-of-sequence work is allowed to proceed, ignoring the unfinished predecessor."
+        },
+        {
+          "name": "Open end",
+          "tier": 5,
+          "aliases": [
+            "dangling activity",
+            "dangling logic",
+            "open-ended activity"
+          ],
+          "note": "An activity missing a predecessor or successor: a classic schedule-quality flaw."
+        },
+        {
+          "name": "i-j node",
+          "tier": 5,
+          "aliases": [
+            "i-j notation",
+            "i-j method"
+          ],
+          "note": "AOA labeling where each activity is named by its start (i) and end (j) node."
+        }
+      ]
+    },
+    {
+      "id": "cm-schedule-type-technique",
+      "topic": "construction-management",
+      "text": "Name a type of construction schedule or scheduling technique",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Gantt chart",
+          "tier": 0,
+          "aliases": [
+            "bar chart",
+            "Gantt",
+            "Gantt schedule"
+          ]
+        },
+        {
+          "name": "Critical path method",
+          "tier": 0,
+          "aliases": [
+            "CPM",
+            "critical path schedule",
+            "CPM schedule"
+          ]
+        },
+        {
+          "name": "PERT",
+          "tier": 1,
+          "aliases": [
+            "program evaluation and review technique"
+          ]
+        },
+        {
+          "name": "Baseline schedule",
+          "tier": 1,
+          "aliases": [
+            "baseline",
+            "as-planned schedule",
+            "target schedule"
+          ]
+        },
+        {
+          "name": "Look-ahead schedule",
+          "tier": 1,
+          "aliases": [
+            "lookahead",
+            "three-week lookahead",
+            "3-week lookahead"
+          ]
+        },
+        {
+          "name": "Master schedule",
+          "tier": 2,
+          "aliases": [
+            "summary schedule",
+            "master project schedule"
+          ]
+        },
+        {
+          "name": "Milestone schedule",
+          "tier": 2,
+          "aliases": [
+            "milestone chart"
+          ]
+        },
+        {
+          "name": "As-built schedule",
+          "tier": 2,
+          "aliases": [
+            "as-built"
+          ]
+        },
+        {
+          "name": "Recovery schedule",
+          "tier": 2,
+          "aliases": [
+            "recovery plan"
+          ]
+        },
+        {
+          "name": "Fast-tracking",
+          "tier": 2,
+          "aliases": [
+            "fast track"
+          ],
+          "note": "Overlapping design and construction, or phases normally done in sequence."
+        },
+        {
+          "name": "Resource leveling",
+          "tier": 2,
+          "aliases": [
+            "resource levelling",
+            "leveling"
+          ]
+        },
+        {
+          "name": "Network diagram",
+          "tier": 2,
+          "aliases": [
+            "network schedule",
+            "logic network",
+            "logic diagram"
+          ]
+        },
+        {
+          "name": "Crashing",
+          "tier": 2,
+          "aliases": [
+            "schedule crashing",
+            "crash"
+          ]
+        },
+        {
+          "name": "Line of balance",
+          "tier": 3,
+          "aliases": [
+            "LOB"
+          ],
+          "note": "Plots repetitive units vs. time so each crew's production line stays apart."
+        },
+        {
+          "name": "Linear scheduling method",
+          "tier": 3,
+          "aliases": [
+            "linear scheduling",
+            "LSM",
+            "time-distance diagram",
+            "time-location chart",
+            "march chart"
+          ],
+          "note": "Location vs. time chart for linear jobs like highways, pipelines and tunnels."
+        },
+        {
+          "name": "Time-scaled logic diagram",
+          "tier": 3,
+          "aliases": [
+            "time-scaled network",
+            "time scaled logic"
+          ]
+        },
+        {
+          "name": "Schedule update",
+          "tier": 3,
+          "aliases": [
+            "updated schedule",
+            "progress update"
+          ]
+        },
+        {
+          "name": "Monte Carlo simulation",
+          "tier": 3,
+          "aliases": [
+            "schedule risk analysis",
+            "Monte Carlo",
+            "quantitative schedule risk analysis"
+          ]
+        },
+        {
+          "name": "Resource-loaded schedule",
+          "tier": 3,
+          "aliases": [
+            "resource loading",
+            "resource loaded"
+          ]
+        },
+        {
+          "name": "Cost-loaded schedule",
+          "tier": 3,
+          "aliases": [
+            "cost loading",
+            "cost loaded"
+          ],
+          "note": "Each activity carries its cost, so progress drives the pay request and S-curve."
+        },
+        {
+          "name": "Rolling wave planning",
+          "tier": 3,
+          "aliases": [
+            "rolling wave"
+          ]
+        },
+        {
+          "name": "Integrated master schedule",
+          "tier": 3,
+          "aliases": [
+            "IMS"
+          ]
+        },
+        {
+          "name": "Short-interval schedule",
+          "tier": 4,
+          "aliases": [
+            "short interval scheduling",
+            "SIS"
+          ]
+        },
+        {
+          "name": "Flowline",
+          "tier": 4,
+          "aliases": [
+            "flowline schedule"
+          ]
+        },
+        {
+          "name": "Critical chain",
+          "tier": 4,
+          "aliases": [
+            "critical chain project management",
+            "CCPM"
+          ],
+          "note": "Strips padding from tasks and pools it into project and feeding buffers."
+        },
+        {
+          "name": "Fragnet",
+          "tier": 4,
+          "note": "A schedule fragment inserted to model a change or delay."
+        },
+        {
+          "name": "Resource smoothing",
+          "tier": 4,
+          "aliases": [
+            "smoothing"
+          ],
+          "note": "Shifts work within float to even out resources without moving the end date."
+        },
+        {
+          "name": "GERT",
+          "tier": 5,
+          "aliases": [
+            "graphical evaluation and review technique"
+          ]
+        },
+        {
+          "name": "Repetitive scheduling method",
+          "tier": 5,
+          "aliases": [
+            "RSM"
+          ]
+        },
+        {
+          "name": "Location-based scheduling",
+          "tier": 5,
+          "aliases": [
+            "LBMS",
+            "location-based management system"
+          ]
+        },
+        {
+          "name": "4D scheduling",
+          "tier": 5,
+          "aliases": [
+            "4D",
+            "4D schedule",
+            "4D BIM"
+          ],
+          "note": "The CPM schedule linked to a 3D model to animate the build sequence."
+        }
+      ]
+    },
+    {
+      "id": "cm-earned-value-term",
+      "topic": "construction-management",
+      "text": "Name an earned value management term or metric",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Earned value",
+          "tier": 0,
+          "aliases": [
+            "EV",
+            "BCWP",
+            "budgeted cost of work performed"
+          ]
+        },
+        {
+          "name": "Planned value",
+          "tier": 0,
+          "aliases": [
+            "PV",
+            "BCWS",
+            "budgeted cost of work scheduled"
+          ]
+        },
+        {
+          "name": "Actual cost",
+          "tier": 0,
+          "aliases": [
+            "AC",
+            "ACWP",
+            "actual cost of work performed"
+          ]
+        },
+        {
+          "name": "Cost performance index",
+          "tier": 1,
+          "aliases": [
+            "CPI"
+          ],
+          "note": "EV / AC; below 1.0 means over budget."
+        },
+        {
+          "name": "Schedule performance index",
+          "tier": 1,
+          "aliases": [
+            "SPI"
+          ],
+          "note": "EV / PV; below 1.0 means behind schedule."
+        },
+        {
+          "name": "Cost variance",
+          "tier": 1,
+          "aliases": [
+            "CV"
+          ],
+          "note": "EV - AC"
+        },
+        {
+          "name": "Schedule variance",
+          "tier": 1,
+          "aliases": [
+            "SV"
+          ],
+          "note": "EV - PV"
+        },
+        {
+          "name": "Budget at completion",
+          "tier": 2,
+          "aliases": [
+            "BAC"
+          ]
+        },
+        {
+          "name": "Estimate at completion",
+          "tier": 2,
+          "aliases": [
+            "EAC"
+          ],
+          "note": "Often BAC / CPI."
+        },
+        {
+          "name": "Estimate to complete",
+          "tier": 2,
+          "aliases": [
+            "ETC"
+          ]
+        },
+        {
+          "name": "Variance at completion",
+          "tier": 2,
+          "aliases": [
+            "VAC"
+          ],
+          "note": "BAC - EAC"
+        },
+        {
+          "name": "Percent complete",
+          "tier": 2,
+          "aliases": [
+            "percent completion",
+            "percentage complete"
+          ]
+        },
+        {
+          "name": "S-curve",
+          "tier": 2,
+          "aliases": [
+            "cumulative cost curve"
+          ]
+        },
+        {
+          "name": "To-complete performance index",
+          "tier": 3,
+          "aliases": [
+            "TCPI"
+          ],
+          "note": "The CPI needed on remaining work to finish on budget."
+        },
+        {
+          "name": "Performance measurement baseline",
+          "tier": 3,
+          "aliases": [
+            "PMB"
+          ]
+        },
+        {
+          "name": "Control account",
+          "tier": 3,
+          "aliases": [
+            "cost account"
+          ]
+        },
+        {
+          "name": "Work breakdown structure",
+          "tier": 3,
+          "aliases": [
+            "WBS"
+          ]
+        },
+        {
+          "name": "Management reserve",
+          "tier": 3,
+          "aliases": [
+            "MR"
+          ],
+          "note": "Budget held outside the baseline for unknown unknowns."
+        },
+        {
+          "name": "Work package",
+          "tier": 3
+        },
+        {
+          "name": "Contingency reserve",
+          "tier": 4,
+          "aliases": [
+            "contingency"
+          ]
+        },
+        {
+          "name": "Earned schedule",
+          "tier": 4,
+          "aliases": [
+            "earned schedule method"
+          ],
+          "note": "Measures schedule performance in time units; fixes SPI drifting to 1.0 at the end."
+        },
+        {
+          "name": "Undistributed budget",
+          "tier": 4,
+          "aliases": [
+            "UB"
+          ]
+        },
+        {
+          "name": "Planning package",
+          "tier": 4
+        },
+        {
+          "name": "Weighted milestone method",
+          "tier": 4,
+          "aliases": [
+            "weighted milestones"
+          ]
+        },
+        {
+          "name": "50/50 rule",
+          "tier": 4,
+          "aliases": [
+            "50-50 rule",
+            "fifty-fifty rule"
+          ],
+          "note": "Credit 50% of an activity's value when it starts and 50% when it finishes."
+        },
+        {
+          "name": "0/100 rule",
+          "tier": 4,
+          "aliases": [
+            "0-100 rule",
+            "zero-hundred rule"
+          ]
+        },
+        {
+          "name": "Level of effort",
+          "tier": 4,
+          "aliases": [
+            "LOE"
+          ],
+          "note": "Support work measured by time passing, not by a product."
+        },
+        {
+          "name": "Apportioned effort",
+          "tier": 4
+        },
+        {
+          "name": "SPI(t)",
+          "tier": 5,
+          "aliases": [
+            "time-based SPI"
+          ],
+          "note": "Earned-schedule version of SPI: ES / actual time."
+        },
+        {
+          "name": "Independent EAC",
+          "tier": 5,
+          "aliases": [
+            "IEAC"
+          ]
+        },
+        {
+          "name": "ANSI/EIA-748",
+          "tier": 5,
+          "aliases": [
+            "EIA-748",
+            "ANSI EIA 748"
+          ],
+          "note": "The industry standard of 32 guidelines for an earned value management system."
+        },
+        {
+          "name": "Contract budget base",
+          "tier": 5,
+          "aliases": [
+            "CBB"
+          ]
+        },
+        {
+          "name": "Over target baseline",
+          "tier": 5,
+          "aliases": [
+            "OTB"
+          ]
+        },
+        {
+          "name": "C/SCSC",
+          "tier": 5,
+          "aliases": [
+            "CSCSC",
+            "cost/schedule control systems criteria"
+          ],
+          "note": "The 1967 DoD criteria that preceded the EVMS standard."
+        },
+        {
+          "name": "Critical ratio",
+          "tier": 5,
+          "aliases": [
+            "cost-schedule index",
+            "CR"
+          ],
+          "note": "CPI x SPI."
+        }
+      ]
+    },
+    {
+      "id": "cm-contract-clause-term",
+      "topic": "construction-management",
+      "text": "Name a construction contract clause or contract term",
+      "difficulty": "practitioner",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Change order",
+          "tier": 0,
+          "aliases": [
+            "CO"
+          ]
+        },
+        {
+          "name": "Liquidated damages",
+          "tier": 0,
+          "aliases": [
+            "LDs",
+            "LD"
+          ]
+        },
+        {
+          "name": "Retainage",
+          "tier": 1,
+          "aliases": [
+            "retention",
+            "retainage clause"
+          ]
+        },
+        {
+          "name": "Warranty",
+          "tier": 1,
+          "aliases": [
+            "guarantee",
+            "warranty clause"
+          ]
+        },
+        {
+          "name": "Scope of work",
+          "tier": 1,
+          "aliases": [
+            "SOW",
+            "scope"
+          ]
+        },
+        {
+          "name": "Indemnification",
+          "tier": 1,
+          "aliases": [
+            "indemnity",
+            "hold harmless",
+            "indemnification clause"
+          ]
+        },
+        {
+          "name": "Differing site conditions",
+          "tier": 2,
+          "aliases": [
+            "DSC",
+            "changed conditions",
+            "concealed conditions"
+          ]
+        },
+        {
+          "name": "Force majeure",
+          "tier": 2,
+          "aliases": [
+            "act of God"
+          ]
+        },
+        {
+          "name": "Substantial completion",
+          "tier": 2
+        },
+        {
+          "name": "Notice to proceed",
+          "tier": 2,
+          "aliases": [
+            "NTP"
+          ]
+        },
+        {
+          "name": "Termination for convenience",
+          "tier": 2,
+          "aliases": [
+            "T for C",
+            "T4C"
+          ]
+        },
+        {
+          "name": "Termination for default",
+          "tier": 2,
+          "aliases": [
+            "termination for cause",
+            "default termination"
+          ]
+        },
+        {
+          "name": "Pay-when-paid",
+          "tier": 2,
+          "note": "Sub is paid within a reasonable time after the GC is paid; timing, not a condition."
+        },
+        {
+          "name": "Pay-if-paid",
+          "tier": 2,
+          "note": "Owner payment is a condition precedent to paying the sub; unenforceable in some states."
+        },
+        {
+          "name": "No-damages-for-delay",
+          "tier": 3,
+          "aliases": [
+            "NDFD"
+          ],
+          "note": "Limits the contractor's delay remedy to a time extension only."
+        },
+        {
+          "name": "Consequential damages waiver",
+          "tier": 3,
+          "aliases": [
+            "mutual waiver of consequential damages",
+            "waiver of consequential damages"
+          ]
+        },
+        {
+          "name": "Flow-down clause",
+          "tier": 3,
+          "aliases": [
+            "flowdown"
+          ]
+        },
+        {
+          "name": "Time is of the essence",
+          "tier": 3,
+          "aliases": [
+            "TOE"
+          ]
+        },
+        {
+          "name": "Limitation of liability",
+          "tier": 3,
+          "aliases": [
+            "liability cap",
+            "LoL"
+          ]
+        },
+        {
+          "name": "Lien waiver",
+          "tier": 3,
+          "aliases": [
+            "waiver of lien",
+            "conditional lien waiver",
+            "unconditional lien waiver",
+            "lien release"
+          ]
+        },
+        {
+          "name": "Escalation clause",
+          "tier": 3,
+          "aliases": [
+            "price adjustment clause",
+            "material price escalation",
+            "price escalation clause"
+          ]
+        },
+        {
+          "name": "Notice provision",
+          "tier": 3,
+          "aliases": [
+            "notice requirements",
+            "notice clause",
+            "notice of claim"
+          ]
+        },
+        {
+          "name": "Final completion",
+          "tier": 3
+        },
+        {
+          "name": "Stop-work order",
+          "tier": 3,
+          "aliases": [
+            "suspension of work"
+          ]
+        },
+        {
+          "name": "Variation in quantities",
+          "tier": 4,
+          "aliases": [
+            "VIQ",
+            "variation in estimated quantities",
+            "overrun",
+            "underrun"
+          ],
+          "note": "Unit prices can be renegotiated when quantities stray past a set percentage."
+        },
+        {
+          "name": "Waiver of subrogation",
+          "tier": 4,
+          "aliases": [
+            "subrogation waiver"
+          ]
+        },
+        {
+          "name": "Anti-assignment clause",
+          "tier": 4,
+          "aliases": [
+            "assignment clause",
+            "non-assignment clause"
+          ]
+        },
+        {
+          "name": "Order of precedence",
+          "tier": 4,
+          "aliases": [
+            "precedence clause",
+            "order of precedence clause"
+          ],
+          "note": "Says which contract document governs when two conflict."
+        },
+        {
+          "name": "Integration clause",
+          "tier": 4,
+          "aliases": [
+            "merger clause",
+            "entire agreement"
+          ]
+        },
+        {
+          "name": "Choice of law",
+          "tier": 4,
+          "aliases": [
+            "governing law",
+            "choice-of-law clause"
+          ]
+        },
+        {
+          "name": "Value engineering change proposal",
+          "tier": 4,
+          "aliases": [
+            "VECP",
+            "value engineering clause"
+          ],
+          "note": "Contractor proposes a cheaper equal design and shares the savings."
+        },
+        {
+          "name": "Incentive/disincentive clause",
+          "tier": 4,
+          "aliases": [
+            "I/D clause",
+            "early completion bonus",
+            "incentive clause",
+            "bonus clause"
+          ]
+        },
+        {
+          "name": "Site investigation clause",
+          "tier": 5,
+          "aliases": [
+            "site inspection clause",
+            "site visit clause"
+          ],
+          "note": "Bidder represents that it examined the site; used to resist DSC claims."
+        },
+        {
+          "name": "Exculpatory clause",
+          "tier": 5,
+          "aliases": [
+            "disclaimer clause"
+          ],
+          "note": "Tries to disclaim owner responsibility, e.g. for subsurface data."
+        },
+        {
+          "name": "Pass-through clause",
+          "tier": 5,
+          "aliases": [
+            "pass-through"
+          ],
+          "note": "Lets a GC carry a sub's claim to the owner."
+        },
+        {
+          "name": "Liquidating agreement",
+          "tier": 5,
+          "aliases": [
+            "liquidation agreement"
+          ],
+          "note": "GC admits liability to the sub, capped at what it recovers from the owner."
+        }
+      ]
+    },
+    {
+      "id": "cm-bond-insurance-type",
+      "topic": "construction-management",
+      "text": "Name a type of construction bond or construction insurance",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Performance bond",
           "tier": 0
         },
         {
-          "name": "Section",
+          "name": "Payment bond",
           "tier": 0,
           "aliases": [
-            "cross section"
+            "labor and material bond",
+            "L&M bond"
           ]
         },
         {
-          "name": "Detail",
+          "name": "Bid bond",
+          "tier": 0
+        },
+        {
+          "name": "General liability insurance",
           "tier": 1,
           "aliases": [
-            "details"
+            "CGL",
+            "commercial general liability",
+            "general liability",
+            "GL"
           ]
         },
         {
-          "name": "Site plan",
-          "tier": 2
+          "name": "Workers' compensation",
+          "tier": 1,
+          "aliases": [
+            "workers comp",
+            "workman's comp",
+            "workers compensation insurance",
+            "WC"
+          ]
         },
         {
-          "name": "Foundation plan",
-          "tier": 2
+          "name": "Builder's risk insurance",
+          "tier": 1,
+          "aliases": [
+            "builder's risk",
+            "course of construction insurance"
+          ]
         },
         {
-          "name": "Framing plan",
-          "tier": 2
+          "name": "Professional liability insurance",
+          "tier": 2,
+          "aliases": [
+            "errors and omissions",
+            "E&O",
+            "professional liability",
+            "malpractice insurance"
+          ]
+        },
+        {
+          "name": "Umbrella liability",
+          "tier": 2,
+          "aliases": [
+            "umbrella policy",
+            "excess liability",
+            "umbrella"
+          ]
+        },
+        {
+          "name": "Commercial auto insurance",
+          "tier": 2,
+          "aliases": [
+            "auto liability",
+            "business auto",
+            "commercial auto"
+          ]
+        },
+        {
+          "name": "Maintenance bond",
+          "tier": 2,
+          "aliases": [
+            "warranty bond",
+            "guarantee bond"
+          ]
+        },
+        {
+          "name": "License bond",
+          "tier": 2,
+          "aliases": [
+            "contractor license bond"
+          ]
+        },
+        {
+          "name": "Pollution liability",
+          "tier": 2,
+          "aliases": [
+            "contractor's pollution liability",
+            "CPL",
+            "environmental insurance"
+          ]
+        },
+        {
+          "name": "Equipment floater",
+          "tier": 3,
+          "aliases": [
+            "inland marine",
+            "contractor's equipment insurance",
+            "inland marine insurance"
+          ]
+        },
+        {
+          "name": "Owner-controlled insurance program",
+          "tier": 3,
+          "aliases": [
+            "OCIP",
+            "wrap-up",
+            "wrap up insurance"
+          ],
+          "note": "One policy bought by the owner covering everyone on site."
+        },
+        {
+          "name": "Contractor-controlled insurance program",
+          "tier": 3,
+          "aliases": [
+            "CCIP"
+          ]
+        },
+        {
+          "name": "Subcontractor default insurance",
+          "tier": 3,
+          "aliases": [
+            "SDI"
+          ],
+          "note": "GC-bought alternative to bonding subs; covers the cost of a sub's default."
+        },
+        {
+          "name": "Supply bond",
+          "tier": 3
+        },
+        {
+          "name": "Permit bond",
+          "tier": 3,
+          "aliases": [
+            "street opening bond",
+            "right-of-way bond",
+            "excavation bond"
+          ]
+        },
+        {
+          "name": "Subdivision bond",
+          "tier": 4,
+          "aliases": [
+            "site improvement bond",
+            "improvement bond"
+          ],
+          "note": "Guarantees a developer will build the public streets and utilities."
+        },
+        {
+          "name": "Lien bond",
+          "tier": 4,
+          "aliases": [
+            "lien release bond",
+            "mechanic's lien bond",
+            "bond to discharge lien"
+          ]
+        },
+        {
+          "name": "Employer's liability",
+          "tier": 4,
+          "note": "Part Two of a workers' comp policy: covers suits by injured workers."
+        },
+        {
+          "name": "Owner's protective liability",
+          "tier": 4,
+          "aliases": [
+            "OCP",
+            "owners and contractors protective"
+          ]
+        },
+        {
+          "name": "Additional insured endorsement",
+          "tier": 4,
+          "aliases": [
+            "additional insured",
+            "AI endorsement"
+          ]
+        },
+        {
+          "name": "Completion bond",
+          "tier": 4,
+          "note": "Guarantees completion to the lender rather than the owner."
+        },
+        {
+          "name": "Railroad protective liability",
+          "tier": 5,
+          "aliases": [
+            "RRPL",
+            "railroad protective"
+          ],
+          "note": "Required by railroads before work on or near their right-of-way."
+        },
+        {
+          "name": "USL&H coverage",
+          "tier": 5,
+          "aliases": [
+            "USL&H",
+            "Longshore and Harbor Workers",
+            "longshore coverage"
+          ],
+          "note": "Federal workers' comp for marine construction near navigable water."
+        },
+        {
+          "name": "Contractor's professional liability",
+          "tier": 5,
+          "aliases": [
+            "CPrL"
+          ]
+        },
+        {
+          "name": "Wage and welfare bond",
+          "tier": 5,
+          "aliases": [
+            "union wage and welfare bond"
+          ],
+          "note": "Guarantees a contractor pays union wages and benefit-fund contributions."
+        },
+        {
+          "name": "Riggers liability",
+          "tier": 5,
+          "aliases": [
+            "riggers liability insurance"
+          ],
+          "note": "Covers damage to others' property while it hangs from your crane."
+        },
+        {
+          "name": "Delay in startup",
+          "tier": 5,
+          "aliases": [
+            "DSU",
+            "soft costs coverage"
+          ],
+          "note": "Builder's risk add-on for lost income and soft costs after a covered loss."
+        },
+        {
+          "name": "Dual obligee rider",
+          "tier": 5,
+          "aliases": [
+            "dual obligee"
+          ],
+          "note": "Adds the lender as a second obligee on a performance bond."
+        }
+      ]
+    },
+    {
+      "id": "cm-construction-admin-document",
+      "topic": "construction-management",
+      "text": "Name a document or log used to administer a project during construction",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Request for information",
+          "tier": 0,
+          "aliases": [
+            "RFI",
+            "RFIs"
+          ]
+        },
+        {
+          "name": "Change order",
+          "tier": 0,
+          "aliases": [
+            "CO"
+          ]
+        },
+        {
+          "name": "Submittal",
+          "tier": 0
         },
         {
           "name": "Shop drawings",
+          "tier": 1
+        },
+        {
+          "name": "Daily report",
+          "tier": 1,
+          "aliases": [
+            "daily log",
+            "dailies",
+            "daily diary",
+            "daily field report"
+          ]
+        },
+        {
+          "name": "Punch list",
+          "tier": 1,
+          "aliases": [
+            "snag list",
+            "punch"
+          ]
+        },
+        {
+          "name": "Meeting minutes",
+          "tier": 1,
+          "aliases": [
+            "minutes"
+          ]
+        },
+        {
+          "name": "Pay application",
           "tier": 2,
           "aliases": [
-            "shop drawing"
+            "pay app",
+            "payment application",
+            "application for payment",
+            "progress payment request",
+            "AIA G702"
+          ]
+        },
+        {
+          "name": "Schedule of values",
+          "tier": 2,
+          "aliases": [
+            "SOV",
+            "AIA G703"
           ]
         },
         {
@@ -578,40 +2381,1192 @@
           ]
         },
         {
-          "name": "Isometric",
+          "name": "Certificate of substantial completion",
           "tier": 2,
           "aliases": [
-            "isometric view"
+            "substantial completion certificate",
+            "AIA G704"
           ]
+        },
+        {
+          "name": "Change order request",
+          "tier": 2,
+          "aliases": [
+            "COR",
+            "change request",
+            "potential change order",
+            "PCO",
+            "change order proposal"
+          ]
+        },
+        {
+          "name": "Field order",
+          "tier": 2,
+          "aliases": [
+            "field directive"
+          ],
+          "note": "A written minor change with no cost or time impact."
+        },
+        {
+          "name": "Submittal log",
+          "tier": 2,
+          "aliases": [
+            "submittal register"
+          ]
+        },
+        {
+          "name": "Inspection report",
+          "tier": 2
+        },
+        {
+          "name": "Test report",
+          "tier": 2,
+          "aliases": [
+            "lab report",
+            "testing report",
+            "lab test report"
+          ]
+        },
+        {
+          "name": "O&M manuals",
+          "tier": 2,
+          "aliases": [
+            "operation and maintenance manuals"
+          ]
+        },
+        {
+          "name": "Construction change directive",
+          "tier": 3,
+          "aliases": [
+            "CCD",
+            "AIA G714"
+          ],
+          "note": "Orders a change before price or time is agreed."
+        },
+        {
+          "name": "Transmittal",
+          "tier": 3,
+          "aliases": [
+            "letter of transmittal"
+          ]
+        },
+        {
+          "name": "Nonconformance report",
+          "tier": 3,
+          "aliases": [
+            "NCR",
+            "notice of nonconformance",
+            "deficiency notice"
+          ]
+        },
+        {
+          "name": "Progress photos",
+          "tier": 3,
+          "aliases": [
+            "photo log",
+            "construction photos"
+          ]
+        },
+        {
+          "name": "Mill certificates",
+          "tier": 3,
+          "aliases": [
+            "mill certs",
+            "mill test report",
+            "MTR"
+          ]
+        },
+        {
+          "name": "Certificate of occupancy",
+          "tier": 3,
+          "aliases": [
+            "CofO",
+            "occupancy permit"
+          ]
+        },
+        {
+          "name": "Delivery tickets",
+          "tier": 3,
+          "aliases": [
+            "batch tickets",
+            "concrete tickets"
+          ]
+        },
+        {
+          "name": "Time cards",
+          "tier": 3,
+          "aliases": [
+            "timesheets"
+          ]
+        },
+        {
+          "name": "Certified payroll",
+          "tier": 3
+        },
+        {
+          "name": "Site-specific safety plan",
+          "tier": 3,
+          "aliases": [
+            "SSSP",
+            "health and safety plan",
+            "HASP",
+            "safety plan"
+          ]
+        },
+        {
+          "name": "Quality control plan",
+          "tier": 3,
+          "aliases": [
+            "QC plan",
+            "QA/QC plan",
+            "quality plan"
+          ]
+        },
+        {
+          "name": "Commissioning report",
+          "tier": 4,
+          "aliases": [
+            "Cx report",
+            "commissioning plan"
+          ]
+        },
+        {
+          "name": "SWPPP inspection report",
+          "tier": 4,
+          "aliases": [
+            "SWPPP inspection",
+            "stormwater inspection report",
+            "SWPPP report"
+          ]
+        },
+        {
+          "name": "Architect's supplemental instructions",
+          "tier": 4,
+          "aliases": [
+            "ASI",
+            "AIA G710",
+            "supplemental instructions"
+          ],
+          "note": "Clarifies or makes a minor change with no change in cost or time."
+        },
+        {
+          "name": "Pour card",
+          "tier": 4,
+          "aliases": [
+            "pour sign-off",
+            "pre-pour checklist",
+            "pour release"
+          ]
+        },
+        {
+          "name": "Bulletin",
+          "tier": 5,
+          "aliases": [
+            "design bulletin",
+            "revision bulletin"
+          ],
+          "note": "A packaged set of design revisions issued during construction."
+        },
+        {
+          "name": "Consent of surety",
+          "tier": 5,
+          "aliases": [
+            "consent of surety to final payment",
+            "AIA G707"
+          ]
+        },
+        {
+          "name": "Contractor's affidavit of payment",
+          "tier": 5,
+          "aliases": [
+            "affidavit of payment of debts",
+            "AIA G706",
+            "affidavit of payment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-earthwork-mass-haul-term",
+      "topic": "construction-management",
+      "text": "Name a term used in earthwork quantities or mass haul analysis",
+      "difficulty": "fe",
+      "fe": [
+        "construction",
+        "surveying"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Cut",
+          "tier": 0,
+          "aliases": [
+            "excavation"
+          ]
+        },
+        {
+          "name": "Fill",
+          "tier": 0,
+          "aliases": [
+            "embankment"
+          ]
+        },
+        {
+          "name": "Swell",
+          "tier": 1,
+          "aliases": [
+            "swell factor",
+            "bulking",
+            "percent swell"
+          ]
+        },
+        {
+          "name": "Shrinkage",
+          "tier": 1,
+          "aliases": [
+            "shrink",
+            "shrinkage factor",
+            "percent shrinkage"
+          ]
+        },
+        {
+          "name": "Borrow",
+          "tier": 1,
+          "aliases": [
+            "borrow pit",
+            "borrow material"
+          ]
+        },
+        {
+          "name": "Waste",
+          "tier": 1,
+          "aliases": [
+            "spoil",
+            "waste material"
+          ]
+        },
+        {
+          "name": "Bank cubic yard",
+          "tier": 2,
+          "aliases": [
+            "BCY",
+            "bank yards",
+            "bank measure",
+            "in-situ volume"
+          ]
+        },
+        {
+          "name": "Loose cubic yard",
+          "tier": 2,
+          "aliases": [
+            "LCY",
+            "loose measure",
+            "loose yards"
+          ]
+        },
+        {
+          "name": "Compacted cubic yard",
+          "tier": 2,
+          "aliases": [
+            "CCY",
+            "compacted measure",
+            "compacted yards"
+          ]
+        },
+        {
+          "name": "Mass haul diagram",
+          "tier": 2,
+          "aliases": [
+            "mass diagram",
+            "mass haul curve",
+            "mass haul",
+            "Bruckner curve"
+          ]
+        },
+        {
+          "name": "Average end area",
+          "tier": 2,
+          "aliases": [
+            "average end area method",
+            "AEA",
+            "end area method"
+          ]
+        },
+        {
+          "name": "Cross section",
+          "tier": 2
+        },
+        {
+          "name": "Balance point",
+          "tier": 2,
+          "note": "Where the mass diagram crosses the balance line: cut equals fill between points."
+        },
+        {
+          "name": "Free haul",
+          "tier": 2,
+          "aliases": [
+            "free-haul distance",
+            "FHD"
+          ],
+          "note": "Haul distance included in the excavation unit price."
+        },
+        {
+          "name": "Overhaul",
+          "tier": 2,
+          "aliases": [
+            "overhaul distance"
+          ],
+          "note": "Haul beyond the free-haul distance, often paid in station-yards."
+        },
+        {
+          "name": "Haul distance",
+          "tier": 2,
+          "aliases": [
+            "haul",
+            "average haul"
+          ]
+        },
+        {
+          "name": "Balance line",
+          "tier": 3
+        },
+        {
+          "name": "Station-yard",
+          "tier": 3,
+          "aliases": [
+            "sta-yd"
+          ],
+          "note": "One cubic yard moved one station (100 ft); the unit of overhaul."
+        },
+        {
+          "name": "Limit of economic haul",
+          "tier": 3,
+          "aliases": [
+            "LEH",
+            "economic haul limit",
+            "limit of profitable haul"
+          ],
+          "note": "Past it, wasting and borrowing is cheaper than hauling."
+        },
+        {
+          "name": "Load factor",
+          "tier": 3,
+          "note": "Bank volume over loose volume: 1 / (1 + swell)."
+        },
+        {
+          "name": "Prismoidal formula",
+          "tier": 3,
+          "aliases": [
+            "prismoidal method",
+            "prismoidal correction"
+          ]
+        },
+        {
+          "name": "Grid method",
+          "tier": 3,
+          "aliases": [
+            "borrow pit method",
+            "unit area method",
+            "grid"
+          ]
+        },
+        {
+          "name": "Clearing and grubbing",
+          "tier": 3,
+          "aliases": [
+            "clearing",
+            "grubbing"
+          ]
+        },
+        {
+          "name": "Stripping",
+          "tier": 3,
+          "aliases": [
+            "topsoil stripping",
+            "strip topsoil"
+          ]
+        },
+        {
+          "name": "Undercut",
+          "tier": 3,
+          "aliases": [
+            "overexcavation",
+            "undercutting"
+          ]
+        },
+        {
+          "name": "Common excavation",
+          "tier": 3
+        },
+        {
+          "name": "Rock excavation",
+          "tier": 3
+        },
+        {
+          "name": "Grade point",
+          "tier": 4,
+          "note": "Where the profile changes from cut to fill (zero cut or fill)."
+        },
+        {
+          "name": "Catch point",
+          "tier": 4,
+          "aliases": [
+            "daylight point",
+            "daylight line"
+          ],
+          "note": "Where a cut or fill slope meets existing ground."
+        },
+        {
+          "name": "Contour method",
+          "tier": 4,
+          "aliases": [
+            "contour area method"
+          ]
+        },
+        {
+          "name": "Mass ordinate",
+          "tier": 4,
+          "note": "Cumulative cut minus adjusted fill at a station."
+        },
+        {
+          "name": "Unclassified excavation",
+          "tier": 4,
+          "aliases": [
+            "unclassified"
+          ],
+          "note": "Paid at one price regardless of soil or rock."
+        },
+        {
+          "name": "Cut-fill map",
+          "tier": 4,
+          "aliases": [
+            "cut/fill map",
+            "isopach map"
+          ]
+        },
+        {
+          "name": "Overburden",
+          "tier": 4
+        },
+        {
+          "name": "Truncated prism",
+          "tier": 5,
+          "aliases": [
+            "truncated prism method"
+          ]
+        },
+        {
+          "name": "Neat line",
+          "tier": 5,
+          "aliases": [
+            "pay line"
+          ],
+          "note": "The limit that pay quantities are measured to, regardless of overbreak."
+        }
+      ]
+    },
+    {
+      "id": "cm-equipment-production-cost-term",
+      "topic": "construction-management",
+      "text": "Name a term from equipment production or equipment cost analysis",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Cycle time",
+          "tier": 0,
+          "aliases": [
+            "cycle"
+          ]
+        },
+        {
+          "name": "Productivity",
+          "tier": 0,
+          "aliases": [
+            "production rate",
+            "production"
+          ]
+        },
+        {
+          "name": "Fuel cost",
+          "tier": 1,
+          "aliases": [
+            "fuel consumption",
+            "fuel"
+          ]
+        },
+        {
+          "name": "Depreciation",
+          "tier": 1
+        },
+        {
+          "name": "Operating cost",
+          "tier": 1
+        },
+        {
+          "name": "Ownership cost",
+          "tier": 1,
+          "aliases": [
+            "owning cost"
+          ]
+        },
+        {
+          "name": "Heaped capacity",
+          "tier": 2,
+          "aliases": [
+            "heaped",
+            "heaped volume"
+          ]
+        },
+        {
+          "name": "Struck capacity",
+          "tier": 2,
+          "aliases": [
+            "struck",
+            "struck volume"
+          ]
+        },
+        {
+          "name": "Bucket fill factor",
+          "tier": 2,
+          "aliases": [
+            "fill factor",
+            "bucket factor"
+          ]
+        },
+        {
+          "name": "Job efficiency",
+          "tier": 2,
+          "aliases": [
+            "efficiency factor",
+            "50-minute hour",
+            "operating efficiency",
+            "job efficiency factor",
+            "efficiency"
+          ]
+        },
+        {
+          "name": "Rolling resistance",
+          "tier": 2,
+          "aliases": [
+            "RR"
+          ]
+        },
+        {
+          "name": "Grade resistance",
+          "tier": 2,
+          "aliases": [
+            "GR"
+          ]
+        },
+        {
+          "name": "Rimpull",
+          "tier": 2
+        },
+        {
+          "name": "Payload",
+          "tier": 2
+        },
+        {
+          "name": "Operator cost",
+          "tier": 2,
+          "aliases": [
+            "operator wages"
+          ]
+        },
+        {
+          "name": "Repair and maintenance",
+          "tier": 2,
+          "aliases": [
+            "maintenance and repair",
+            "R&M",
+            "repairs"
+          ]
+        },
+        {
+          "name": "Salvage value",
+          "tier": 2,
+          "aliases": [
+            "salvage",
+            "residual value"
+          ]
+        },
+        {
+          "name": "Drawbar pull",
+          "tier": 3,
+          "aliases": [
+            "drawbar"
+          ],
+          "note": "Usable towing force of a crawler tractor at the hitch."
+        },
+        {
+          "name": "Coefficient of traction",
+          "tier": 3,
+          "aliases": [
+            "traction coefficient",
+            "traction"
+          ],
+          "note": "Limits usable pull: coefficient x weight on the drivers."
+        },
+        {
+          "name": "Effective grade",
+          "tier": 3,
+          "aliases": [
+            "equivalent grade",
+            "total resistance"
+          ],
+          "note": "Rolling plus grade resistance expressed as a percent grade."
+        },
+        {
+          "name": "Altitude derating",
+          "tier": 3,
+          "aliases": [
+            "altitude deration",
+            "altitude adjustment"
+          ]
+        },
+        {
+          "name": "Swing angle",
+          "tier": 3,
+          "aliases": [
+            "angle of swing"
+          ]
+        },
+        {
+          "name": "Haul time",
+          "tier": 3,
+          "aliases": [
+            "travel time",
+            "haul and return time"
+          ]
+        },
+        {
+          "name": "Load time",
+          "tier": 3,
+          "aliases": [
+            "loading time"
+          ]
+        },
+        {
+          "name": "Spot time",
+          "tier": 3,
+          "aliases": [
+            "spotting time"
+          ]
+        },
+        {
+          "name": "Dump time",
+          "tier": 3,
+          "aliases": [
+            "dumping time"
+          ]
+        },
+        {
+          "name": "Match factor",
+          "tier": 4,
+          "aliases": [
+            "fleet match",
+            "balanced fleet"
+          ],
+          "note": "Ratio of truck arrival rate to loader service rate; 1.0 is a balanced fleet."
+        },
+        {
+          "name": "Tire cost",
+          "tier": 4,
+          "aliases": [
+            "tires",
+            "tire wear"
+          ]
+        },
+        {
+          "name": "Interest, insurance and taxes",
+          "tier": 4,
+          "aliases": [
+            "IIT"
+          ]
+        },
+        {
+          "name": "Rental rate",
+          "tier": 4,
+          "aliases": [
+            "equipment rental rate",
+            "Rental Rate Blue Book",
+            "Blue Book"
+          ]
+        },
+        {
+          "name": "Availability",
+          "tier": 4,
+          "aliases": [
+            "mechanical availability"
+          ]
+        },
+        {
+          "name": "Utilization",
+          "tier": 4,
+          "aliases": [
+            "utilization rate"
+          ]
+        },
+        {
+          "name": "Standby rate",
+          "tier": 4,
+          "aliases": [
+            "standby",
+            "idle time",
+            "standby time"
+          ]
+        },
+        {
+          "name": "Gross vehicle weight",
+          "tier": 4,
+          "aliases": [
+            "GVW"
+          ]
+        },
+        {
+          "name": "Retarder chart",
+          "tier": 5,
+          "aliases": [
+            "retarder curve"
+          ],
+          "note": "Shows the safe downhill speed for a loaded truck on a given grade."
+        },
+        {
+          "name": "Bunching",
+          "tier": 5,
+          "aliases": [
+            "truck bunching"
+          ],
+          "note": "Haul units arriving in clumps, so the loader waits and then the trucks wait."
+        },
+        {
+          "name": "EP 1110-1-8",
+          "tier": 5,
+          "aliases": [
+            "USACE equipment ownership schedule"
+          ],
+          "note": "The Corps of Engineers' equipment ownership and operating expense schedule."
+        }
+      ]
+    },
+    {
+      "id": "cm-temporary-structure-work",
+      "topic": "construction-management",
+      "text": "Name a temporary structure or temporary work used during construction",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Scaffolding",
+          "tier": 0,
+          "aliases": [
+            "scaffold"
+          ]
+        },
+        {
+          "name": "Formwork",
+          "tier": 0,
+          "aliases": [
+            "forms",
+            "concrete forms"
+          ]
+        },
+        {
+          "name": "Shoring",
+          "tier": 0,
+          "aliases": [
+            "shores"
+          ]
+        },
+        {
+          "name": "Falsework",
+          "tier": 1
+        },
+        {
+          "name": "Trench box",
+          "tier": 1,
+          "aliases": [
+            "trench shield"
+          ]
+        },
+        {
+          "name": "Cofferdam",
+          "tier": 1
+        },
+        {
+          "name": "Construction fence",
+          "tier": 1,
+          "aliases": [
+            "temporary fence",
+            "site fence",
+            "perimeter fence"
+          ]
+        },
+        {
+          "name": "Job trailer",
+          "tier": 1,
+          "aliases": [
+            "site trailer",
+            "construction trailer",
+            "field office",
+            "office trailer"
+          ]
+        },
+        {
+          "name": "Silt fence",
+          "tier": 2,
+          "aliases": [
+            "silt fencing"
+          ]
+        },
+        {
+          "name": "Temporary bridge",
+          "tier": 2,
+          "aliases": [
+            "temp bridge"
+          ]
+        },
+        {
+          "name": "Reshoring",
+          "tier": 2,
+          "aliases": [
+            "reshores"
+          ]
+        },
+        {
+          "name": "Sheet piling",
+          "tier": 2,
+          "aliases": [
+            "sheet piles",
+            "sheet pile wall",
+            "sheeting"
+          ]
+        },
+        {
+          "name": "Soldier pile and lagging",
+          "tier": 2,
+          "aliases": [
+            "soldier piles",
+            "lagging",
+            "soldier beam and lagging"
+          ]
+        },
+        {
+          "name": "Haul road",
+          "tier": 2,
+          "aliases": [
+            "temporary road",
+            "access road"
+          ]
+        },
+        {
+          "name": "Portable toilet",
+          "tier": 2,
+          "aliases": [
+            "porta-potty",
+            "porta-john"
+          ]
+        },
+        {
+          "name": "Temporary power",
+          "tier": 2,
+          "aliases": [
+            "temp power",
+            "generator"
+          ]
+        },
+        {
+          "name": "Construction entrance",
+          "tier": 2,
+          "aliases": [
+            "stabilized construction entrance",
+            "rock construction entrance",
+            "construction exit"
+          ]
+        },
+        {
+          "name": "Temporary bracing",
+          "tier": 2,
+          "aliases": [
+            "wall bracing",
+            "temporary braces",
+            "pipe braces"
+          ]
+        },
+        {
+          "name": "Sidewalk shed",
+          "tier": 3,
+          "aliases": [
+            "sidewalk bridge",
+            "covered walkway"
+          ]
+        },
+        {
+          "name": "Wellpoint system",
+          "tier": 3,
+          "aliases": [
+            "wellpoints",
+            "dewatering",
+            "dewatering system"
+          ]
+        },
+        {
+          "name": "Rakers",
+          "tier": 3,
+          "aliases": [
+            "raking shore"
+          ]
+        },
+        {
+          "name": "Material hoist",
+          "tier": 3,
+          "aliases": [
+            "personnel hoist",
+            "construction elevator",
+            "buck hoist",
+            "man hoist"
+          ]
+        },
+        {
+          "name": "Debris chute",
+          "tier": 3,
+          "aliases": [
+            "trash chute",
+            "garbage chute"
+          ]
+        },
+        {
+          "name": "Sediment basin",
+          "tier": 3,
+          "aliases": [
+            "sediment trap",
+            "sediment pond"
+          ]
+        },
+        {
+          "name": "Crane mat",
+          "tier": 3,
+          "aliases": [
+            "timber mats"
+          ]
+        },
+        {
+          "name": "Cribbing",
+          "tier": 3,
+          "aliases": [
+            "crib",
+            "timber cribbing"
+          ]
+        },
+        {
+          "name": "Flying shores",
+          "tier": 4
+        },
+        {
+          "name": "Needle beams",
+          "tier": 4,
+          "aliases": [
+            "needling"
+          ]
+        },
+        {
+          "name": "Diversion channel",
+          "tier": 4,
+          "aliases": [
+            "stream diversion",
+            "temporary diversion"
+          ]
+        },
+        {
+          "name": "Work trestle",
+          "tier": 4,
+          "aliases": [
+            "temporary trestle",
+            "work bridge"
+          ]
+        },
+        {
+          "name": "Erection tower",
+          "tier": 4,
+          "aliases": [
+            "temporary tower",
+            "shoring tower"
+          ]
+        },
+        {
+          "name": "Turbidity curtain",
+          "tier": 4,
+          "aliases": [
+            "silt curtain",
+            "floating turbidity barrier"
+          ]
+        },
+        {
+          "name": "Weather enclosure",
+          "tier": 4,
+          "aliases": [
+            "winter enclosure",
+            "heated enclosure",
+            "tenting"
+          ]
+        },
+        {
+          "name": "Bailey bridge",
+          "tier": 4,
+          "aliases": [
+            "panel bridge"
+          ],
+          "note": "A prefabricated steel panel truss bridge, widely used for detours."
+        },
+        {
+          "name": "Jump form",
+          "tier": 4,
+          "aliases": [
+            "climbing form",
+            "climbing formwork"
+          ]
+        },
+        {
+          "name": "Ground freezing",
+          "tier": 5,
+          "aliases": [
+            "freeze wall",
+            "frozen earth wall"
+          ],
+          "note": "Brine or liquid nitrogen freezes soil into a temporary wall around an excavation."
+        },
+        {
+          "name": "Launching nose",
+          "tier": 5,
+          "aliases": [
+            "launching girder"
+          ],
+          "note": "Light steel extension on the front of an incrementally launched girder."
+        },
+        {
+          "name": "Form traveler",
+          "tier": 5,
+          "aliases": [
+            "traveler"
+          ],
+          "note": "Moving formwork for each segment of a cast-in-place balanced cantilever."
+        },
+        {
+          "name": "Shoofly",
+          "tier": 5,
+          "aliases": [
+            "shoofly track"
+          ],
+          "note": "A temporary detour track or road around a work zone."
+        }
+      ]
+    },
+    {
+      "id": "cm-construction-drawing-view",
+      "topic": "construction-management",
+      "text": "Name a type of construction drawing or drawing view",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Plan",
+          "tier": 0,
+          "aliases": [
+            "floor plan",
+            "plan view"
+          ]
+        },
+        {
+          "name": "Elevation",
+          "tier": 0,
+          "aliases": [
+            "elevation view"
+          ]
+        },
+        {
+          "name": "Section",
+          "tier": 0,
+          "aliases": [
+            "cross section",
+            "section view"
+          ]
+        },
+        {
+          "name": "Detail",
+          "tier": 1
+        },
+        {
+          "name": "Site plan",
+          "tier": 1
+        },
+        {
+          "name": "Shop drawings",
+          "tier": 2
+        },
+        {
+          "name": "As-built drawings",
+          "tier": 2,
+          "aliases": [
+            "as-builts",
+            "record drawings"
+          ]
+        },
+        {
+          "name": "Foundation plan",
+          "tier": 2
+        },
+        {
+          "name": "Framing plan",
+          "tier": 2
         },
         {
           "name": "Plan and profile",
           "tier": 2,
           "aliases": [
-            "profile"
+            "profile",
+            "P&P"
           ]
         },
         {
-          "name": "Roof plan",
-          "tier": 2
-        },
-        {
-          "name": "Schedules",
+          "name": "Isometric",
           "tier": 2,
           "aliases": [
-            "schedule"
-          ]
-        },
-        {
-          "name": "Reflected ceiling plan",
-          "tier": 2,
-          "aliases": [
-            "RCP"
+            "isometric view",
+            "isometric drawing"
           ]
         },
         {
           "name": "Grading plan",
+          "tier": 2
+        },
+        {
+          "name": "Roof plan",
           "tier": 3
+        },
+        {
+          "name": "Schedules",
+          "tier": 3,
+          "aliases": [
+            "door schedule",
+            "finish schedule"
+          ]
+        },
+        {
+          "name": "Reflected ceiling plan",
+          "tier": 3,
+          "aliases": [
+            "RCP"
+          ]
         },
         {
           "name": "Erection drawings",
@@ -625,44 +3580,46 @@
           "tier": 3,
           "aliases": [
             "placing drawings",
-            "bar bending schedule"
+            "bar bending schedule",
+            "rebar shop drawings"
           ]
         },
         {
           "name": "Topographic survey",
           "tier": 3,
           "aliases": [
-            "boundary survey",
-            "survey"
+            "topo",
+            "topographic map",
+            "topo survey"
           ]
         },
         {
           "name": "Demolition plan",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "demo plan"
+          ]
         },
         {
           "name": "Utility plan",
           "tier": 3
         },
         {
-          "name": "Erosion and sediment control plan",
+          "name": "Erosion control plan",
           "tier": 3,
           "aliases": [
-            "SWPPP"
+            "erosion and sediment control plan",
+            "SWPPP",
+            "E&S plan"
           ]
         },
         {
           "name": "MEP drawings",
           "tier": 3,
           "aliases": [
-            "mechanical drawings"
-          ]
-        },
-        {
-          "name": "General notes",
-          "tier": 3,
-          "aliases": [
-            "structural general notes"
+            "mechanical drawings",
+            "electrical drawings",
+            "plumbing drawings"
           ]
         },
         {
@@ -673,15 +3630,64 @@
           ]
         },
         {
+          "name": "Typical section",
+          "tier": 3,
+          "aliases": [
+            "typical cross section"
+          ]
+        },
+        {
+          "name": "Traffic control plan",
+          "tier": 3,
+          "aliases": [
+            "maintenance of traffic plan",
+            "MOT plan",
+            "TCP"
+          ]
+        },
+        {
+          "name": "Perspective",
+          "tier": 3,
+          "aliases": [
+            "perspective view"
+          ]
+        },
+        {
+          "name": "Orthographic projection",
+          "tier": 3,
+          "aliases": [
+            "orthographic",
+            "orthographic view"
+          ]
+        },
+        {
+          "name": "Landscape plan",
+          "tier": 3,
+          "aliases": [
+            "planting plan"
+          ]
+        },
+        {
           "name": "Axonometric",
           "tier": 4,
           "aliases": [
-            "oblique projection"
+            "axonometric view"
+          ]
+        },
+        {
+          "name": "Oblique projection",
+          "tier": 4,
+          "aliases": [
+            "oblique",
+            "oblique view"
           ]
         },
         {
           "name": "Exploded view",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "exploded"
+          ]
         },
         {
           "name": "Wall section",
@@ -692,89 +3698,96 @@
           "tier": 4
         },
         {
-          "name": "BIM coordination drawings",
+          "name": "Coordination drawings",
           "tier": 4,
           "aliases": [
-            "coordination drawings",
-            "clash detection"
+            "BIM coordination drawings",
+            "MEP coordination drawings"
           ]
         },
         {
           "name": "Key plan",
-          "tier": 4
+          "tier": 4,
+          "note": "A small inset plan showing which part of the building a sheet covers."
         },
         {
-          "name": "Keynotes",
-          "tier": 4
-        },
-        {
-          "name": "Traffic control plan",
+          "name": "Staging plan",
           "tier": 4,
           "aliases": [
-            "maintenance of traffic",
-            "MOT plan",
-            "phasing plan"
+            "phasing plan",
+            "construction phasing plan",
+            "site logistics plan"
           ]
         },
         {
-          "name": "Typical section",
-          "tier": 4
+          "name": "Right-of-way plan",
+          "tier": 4,
+          "aliases": [
+            "ROW plan"
+          ]
+        },
+        {
+          "name": "Striping plan",
+          "tier": 4,
+          "aliases": [
+            "pavement marking plan",
+            "signing and striping plan"
+          ]
         },
         {
           "name": "Cyanotype blueprint",
           "tier": 5,
           "aliases": [
             "cyanotype"
-          ]
+          ],
+          "note": "The original blueprint: white lines on blue from iron-salt paper."
         },
         {
           "name": "Diazo print",
           "tier": 5,
           "aliases": [
-            "whiteprint"
-          ]
+            "whiteprint",
+            "blueline"
+          ],
+          "note": "Blue lines on white; replaced cyanotypes and was replaced by plotters."
         },
         {
           "name": "Sepia print",
           "tier": 5,
           "aliases": [
             "sepia"
-          ]
-        },
-        {
-          "name": "Vellum",
-          "tier": 5,
-          "aliases": [
-            "Mylar"
-          ]
+          ],
+          "note": "A reproducible print that could be marked up and copied again."
         }
       ]
     },
     {
-      "id": "cm-green-building-sustainability-rating-system",
+      "id": "cm-green-building-rating-system",
       "topic": "construction-management",
-      "text": "Name a green building or sustainability rating system or tool",
-      "difficulty": "fe",
-      "fe": [
-        "construction"
-      ],
+      "text": "Name a green building or sustainable infrastructure rating system or tool",
+      "difficulty": "intro",
+      "fe": [],
       "addedOn": "2026-12-15",
       "answers": [
         {
           "name": "LEED",
-          "tier": 0
-        },
-        {
-          "name": "Envision",
-          "tier": 1
+          "tier": 0,
+          "aliases": [
+            "Leadership in Energy and Environmental Design"
+          ]
         },
         {
           "name": "Energy Star",
-          "tier": 2
+          "tier": 1,
+          "aliases": [
+            "ENERGY STAR Portfolio Manager",
+            "Portfolio Manager"
+          ]
         },
         {
-          "name": "BREEAM",
-          "tier": 2
+          "name": "Envision",
+          "tier": 2,
+          "note": "Sustainable infrastructure rating system from the Institute for Sustainable Infrastructure."
         },
         {
           "name": "Passive House",
@@ -785,45 +3798,32 @@
           ]
         },
         {
+          "name": "BREEAM",
+          "tier": 3
+        },
+        {
           "name": "WELL Building Standard",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
-            "WELL"
+            "WELL",
+            "WELL certification"
           ]
         },
         {
           "name": "Living Building Challenge",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "LBC"
           ]
         },
         {
           "name": "Green Globes",
-          "tier": 2
-        },
-        {
-          "name": "Net zero energy",
-          "tier": 2,
-          "aliases": [
-            "net zero",
-            "zero energy building"
-          ]
+          "tier": 3
         },
         {
           "name": "Greenroads",
-          "tier": 3
-        },
-        {
-          "name": "FHWA INVEST",
           "tier": 3,
-          "aliases": [
-            "INVEST"
-          ]
-        },
-        {
-          "name": "SITES",
-          "tier": 3
+          "note": "Sustainability rating system for road projects."
         },
         {
           "name": "Environmental product declaration",
@@ -840,104 +3840,1905 @@
           ]
         },
         {
-          "name": "EC3",
+          "name": "HERS Index",
           "tier": 3,
           "aliases": [
+            "HERS",
+            "Home Energy Rating System"
+          ]
+        },
+        {
+          "name": "FHWA INVEST",
+          "tier": 4,
+          "aliases": [
+            "INVEST"
+          ],
+          "note": "FHWA's self-assessment tool for sustainable highways."
+        },
+        {
+          "name": "SITES",
+          "tier": 4,
+          "note": "Rating system for sustainable landscapes and site design."
+        },
+        {
+          "name": "EC3",
+          "tier": 4,
+          "aliases": [
             "embodied carbon calculator",
-            "embodied carbon"
+            "Embodied Carbon in Construction Calculator"
           ]
         },
         {
           "name": "Fitwel",
-          "tier": 3
-        },
-        {
-          "name": "Parksmart",
-          "tier": 3
-        },
-        {
-          "name": "TRUE zero waste",
-          "tier": 3,
-          "aliases": [
-            "TRUE"
-          ]
-        },
-        {
-          "name": "Architecture 2030",
-          "tier": 3,
-          "aliases": [
-            "2030 Challenge"
-          ]
-        },
-        {
-          "name": "CASBEE",
           "tier": 4
+        },
+        {
+          "name": "National Green Building Standard",
+          "tier": 4,
+          "aliases": [
+            "NGBS",
+            "ICC 700"
+          ]
         },
         {
           "name": "Green Star",
-          "tier": 4
+          "tier": 4,
+          "note": "Australia's rating system."
+        },
+        {
+          "name": "CASBEE",
+          "tier": 4,
+          "note": "Japan's rating system."
         },
         {
           "name": "DGNB",
-          "tier": 4
-        },
-        {
-          "name": "HQE",
-          "tier": 4
-        },
-        {
-          "name": "EDGE",
-          "tier": 4
-        },
-        {
-          "name": "NABERS",
-          "tier": 4
-        },
-        {
-          "name": "BEAM Plus",
-          "tier": 4
-        },
-        {
-          "name": "Green Mark",
-          "tier": 4
-        },
-        {
-          "name": "IgCC",
           "tier": 4,
-          "aliases": [
-            "International Green Construction Code",
-            "ASHRAE 189.1"
-          ]
+          "note": "Germany's rating system."
         },
         {
           "name": "CEEQUAL",
-          "tier": 4
+          "tier": 4,
+          "note": "UK civil-works rating scheme, now part of BREEAM Infrastructure."
         },
         {
-          "name": "China Three Star",
+          "name": "Parksmart",
+          "tier": 5,
+          "note": "Rating system for parking structures."
+        },
+        {
+          "name": "TRUE zero waste",
           "tier": 5,
           "aliases": [
-            "Green Building Label"
+            "TRUE",
+            "TRUE certification"
           ]
+        },
+        {
+          "name": "HQE",
+          "tier": 5,
+          "note": "France's rating system."
+        },
+        {
+          "name": "EDGE",
+          "tier": 5,
+          "note": "IFC's rating system for resource-efficient buildings in emerging markets."
+        },
+        {
+          "name": "NABERS",
+          "tier": 5,
+          "note": "Australia's operational energy and environment rating."
+        },
+        {
+          "name": "Green Mark",
+          "tier": 5,
+          "note": "Singapore's rating system."
         },
         {
           "name": "Estidama",
           "tier": 5,
           "aliases": [
             "Pearl Rating System"
-          ]
+          ],
+          "note": "Abu Dhabi's Pearl Rating System."
         },
         {
           "name": "Minergie",
-          "tier": 5
+          "tier": 5,
+          "note": "Swiss low-energy building standard."
         },
         {
           "name": "GRIHA",
+          "tier": 5,
+          "note": "India's national rating system."
+        },
+        {
+          "name": "Enterprise Green Communities",
+          "tier": 5,
+          "aliases": [
+            "Green Communities"
+          ],
+          "note": "Green criteria for US affordable housing."
+        }
+      ]
+    },
+    {
+      "id": "cm-project-party-role",
+      "topic": "construction-management",
+      "text": "Name a party or role on a construction project",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Owner",
+          "tier": 0,
+          "aliases": [
+            "client",
+            "project owner"
+          ]
+        },
+        {
+          "name": "General contractor",
+          "tier": 0,
+          "aliases": [
+            "GC",
+            "prime contractor",
+            "contractor"
+          ]
+        },
+        {
+          "name": "Architect",
+          "tier": 0
+        },
+        {
+          "name": "Subcontractor",
+          "tier": 0,
+          "aliases": [
+            "sub",
+            "trade contractor"
+          ]
+        },
+        {
+          "name": "Engineer of record",
+          "tier": 1,
+          "aliases": [
+            "EOR",
+            "design engineer"
+          ]
+        },
+        {
+          "name": "Project manager",
+          "tier": 1,
+          "aliases": [
+            "PM"
+          ]
+        },
+        {
+          "name": "Superintendent",
+          "tier": 1,
+          "aliases": [
+            "super"
+          ]
+        },
+        {
+          "name": "Construction manager",
+          "tier": 1,
+          "aliases": [
+            "CM"
+          ]
+        },
+        {
+          "name": "Inspector",
+          "tier": 2,
+          "aliases": [
+            "building inspector",
+            "city inspector"
+          ]
+        },
+        {
+          "name": "Supplier",
+          "tier": 2,
+          "aliases": [
+            "vendor",
+            "material supplier"
+          ]
+        },
+        {
+          "name": "Surety",
+          "tier": 2,
+          "aliases": [
+            "bonding company",
+            "surety company"
+          ]
+        },
+        {
+          "name": "Estimator",
+          "tier": 2
+        },
+        {
+          "name": "Project engineer",
+          "tier": 2
+        },
+        {
+          "name": "Foreman",
+          "tier": 2,
+          "aliases": [
+            "foremen"
+          ]
+        },
+        {
+          "name": "Owner's representative",
+          "tier": 2,
+          "aliases": [
+            "owner's rep"
+          ]
+        },
+        {
+          "name": "Authority having jurisdiction",
+          "tier": 2,
+          "aliases": [
+            "AHJ",
+            "building department",
+            "building official"
+          ]
+        },
+        {
+          "name": "Developer",
+          "tier": 2
+        },
+        {
+          "name": "Special inspector",
+          "tier": 3,
+          "aliases": [
+            "special inspections"
+          ]
+        },
+        {
+          "name": "Resident engineer",
+          "tier": 3,
+          "aliases": [
+            "RE",
+            "resident project representative",
+            "RPR"
+          ]
+        },
+        {
+          "name": "Scheduler",
+          "tier": 3,
+          "aliases": [
+            "planner",
+            "project controls"
+          ]
+        },
+        {
+          "name": "Geotechnical engineer",
+          "tier": 3,
+          "aliases": [
+            "geotech",
+            "geotechnical engineer of record"
+          ]
+        },
+        {
+          "name": "Safety manager",
+          "tier": 3,
+          "aliases": [
+            "safety officer",
+            "safety director"
+          ]
+        },
+        {
+          "name": "Testing agency",
+          "tier": 3,
+          "aliases": [
+            "testing lab",
+            "materials testing lab",
+            "testing laboratory"
+          ]
+        },
+        {
+          "name": "Lender",
+          "tier": 3,
+          "aliases": [
+            "bank",
+            "construction lender"
+          ]
+        },
+        {
+          "name": "Commissioning agent",
+          "tier": 3,
+          "aliases": [
+            "CxA",
+            "commissioning authority"
+          ]
+        },
+        {
+          "name": "Insurer",
+          "tier": 3,
+          "aliases": [
+            "insurance carrier",
+            "insurance company"
+          ]
+        },
+        {
+          "name": "Field engineer",
+          "tier": 3
+        },
+        {
+          "name": "Program manager",
+          "tier": 4,
+          "aliases": [
+            "program management"
+          ]
+        },
+        {
+          "name": "Specialty engineer",
+          "tier": 4,
+          "aliases": [
+            "delegated design engineer",
+            "delegated engineer"
+          ],
+          "note": "Designs a delegated component, such as precast connections or temporary shoring."
+        },
+        {
+          "name": "Design-builder",
+          "tier": 4,
+          "aliases": [
+            "design-build entity"
+          ]
+        },
+        {
+          "name": "Quality control manager",
+          "tier": 4,
+          "aliases": [
+            "QC manager",
+            "QCM"
+          ]
+        },
+        {
+          "name": "Fabricator",
+          "tier": 4,
+          "aliases": [
+            "steel fabricator"
+          ]
+        },
+        {
+          "name": "Erector",
+          "tier": 4,
+          "aliases": [
+            "steel erector"
+          ]
+        },
+        {
+          "name": "Utility company",
+          "tier": 4,
+          "aliases": [
+            "utility owner"
+          ]
+        },
+        {
+          "name": "Contracting officer",
+          "tier": 4,
+          "aliases": [
+            "KO"
+          ],
+          "note": "The only person who can bind the federal government to a contract or change."
+        },
+        {
+          "name": "Contracting officer's representative",
+          "tier": 5,
+          "aliases": [
+            "COR"
+          ]
+        },
+        {
+          "name": "Independent engineer",
+          "tier": 5,
+          "aliases": [
+            "lender's engineer"
+          ],
+          "note": "Reviews progress and draws for the lender on financed projects."
+        },
+        {
+          "name": "Claims consultant",
           "tier": 5
         },
         {
-          "name": "LOTUS",
+          "name": "Clerk of the works",
+          "tier": 5,
+          "note": "Owner's on-site representative who watches workmanship."
+        },
+        {
+          "name": "Initial decision maker",
+          "tier": 5,
+          "aliases": [
+            "IDM"
+          ],
+          "note": "AIA A201 role that rules on claims before mediation."
+        }
+      ]
+    },
+    {
+      "id": "cm-takeoff-unit-measure",
+      "topic": "construction-management",
+      "text": "Name a unit of measure used in a construction quantity takeoff or estimate",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Cubic yard",
+          "tier": 0,
+          "aliases": [
+            "CY",
+            "yd3",
+            "cu yd"
+          ]
+        },
+        {
+          "name": "Square foot",
+          "tier": 0,
+          "aliases": [
+            "SF",
+            "sq ft",
+            "ft2",
+            "square feet"
+          ]
+        },
+        {
+          "name": "Linear foot",
+          "tier": 0,
+          "aliases": [
+            "LF",
+            "lin ft",
+            "lineal foot",
+            "linear feet"
+          ]
+        },
+        {
+          "name": "Ton",
+          "tier": 1,
+          "aliases": [
+            "short ton"
+          ]
+        },
+        {
+          "name": "Each",
+          "tier": 1,
+          "aliases": [
+            "EA"
+          ]
+        },
+        {
+          "name": "Lump sum",
+          "tier": 1,
+          "aliases": [
+            "LS"
+          ]
+        },
+        {
+          "name": "Square yard",
+          "tier": 1,
+          "aliases": [
+            "SY",
+            "sq yd",
+            "yd2"
+          ]
+        },
+        {
+          "name": "Cubic foot",
+          "tier": 1,
+          "aliases": [
+            "CF",
+            "cu ft",
+            "ft3",
+            "cubic feet"
+          ]
+        },
+        {
+          "name": "Board foot",
+          "tier": 2,
+          "aliases": [
+            "BF",
+            "board feet",
+            "FBM"
+          ]
+        },
+        {
+          "name": "Pound",
+          "tier": 2,
+          "aliases": [
+            "lb",
+            "lbs"
+          ]
+        },
+        {
+          "name": "Labor hour",
+          "tier": 2,
+          "aliases": [
+            "man-hour",
+            "work hour",
+            "MH"
+          ]
+        },
+        {
+          "name": "Gallon",
+          "tier": 2,
+          "aliases": [
+            "gal"
+          ]
+        },
+        {
+          "name": "Acre",
+          "tier": 2
+        },
+        {
+          "name": "Square",
+          "tier": 2,
+          "aliases": [
+            "roofing square"
+          ],
+          "note": "100 square feet of roofing."
+        },
+        {
+          "name": "Thousand board feet",
+          "tier": 3,
+          "aliases": [
+            "MBF",
+            "MFBM"
+          ]
+        },
+        {
+          "name": "Station",
+          "tier": 3,
+          "aliases": [
+            "sta"
+          ],
+          "note": "100 linear feet along an alignment."
+        },
+        {
+          "name": "Cubic meter",
+          "tier": 3,
+          "aliases": [
+            "m3",
+            "cubic metre"
+          ]
+        },
+        {
+          "name": "Square meter",
+          "tier": 3,
+          "aliases": [
+            "m2",
+            "square metre"
+          ]
+        },
+        {
+          "name": "Meter",
+          "tier": 3,
+          "aliases": [
+            "metre",
+            "linear meter"
+          ]
+        },
+        {
+          "name": "Tonne",
+          "tier": 3,
+          "aliases": [
+            "metric ton"
+          ]
+        },
+        {
+          "name": "Mile",
+          "tier": 3,
+          "aliases": [
+            "mi"
+          ]
+        },
+        {
+          "name": "Lane mile",
+          "tier": 3
+        },
+        {
+          "name": "Sack",
+          "tier": 3,
+          "aliases": [
+            "bag",
+            "sack of cement"
+          ],
+          "note": "A 94 lb sack of portland cement."
+        },
+        {
+          "name": "Hundred square feet",
+          "tier": 4,
+          "aliases": [
+            "CSF"
+          ]
+        },
+        {
+          "name": "Thousand square feet",
+          "tier": 4,
+          "aliases": [
+            "MSF"
+          ]
+        },
+        {
+          "name": "Bundle",
+          "tier": 4,
+          "aliases": [
+            "bdl"
+          ]
+        },
+        {
+          "name": "Roll",
+          "tier": 4
+        },
+        {
+          "name": "Hundredweight",
+          "tier": 4,
+          "aliases": [
+            "cwt"
+          ],
+          "note": "100 lb; rebar is often priced per cwt."
+        },
+        {
+          "name": "Vertical linear foot",
+          "tier": 4,
+          "aliases": [
+            "VLF",
+            "vertical foot",
+            "VF"
+          ],
+          "note": "Depth unit for manholes and drilled shafts."
+        },
+        {
+          "name": "Square foot of contact area",
+          "tier": 4,
+          "aliases": [
+            "SFCA",
+            "square feet contact area"
+          ],
+          "note": "The usual formwork unit: area of form touching concrete."
+        },
+        {
+          "name": "Equipment hour",
+          "tier": 4,
+          "aliases": [
+            "machine hour",
+            "operating hour"
+          ]
+        },
+        {
+          "name": "Crew day",
+          "tier": 4
+        },
+        {
+          "name": "Ton-mile",
           "tier": 5
+        },
+        {
+          "name": "Thousand units",
+          "tier": 5,
+          "aliases": [
+            "per thousand",
+            "per M"
+          ],
+          "note": "Masonry units such as brick are priced per thousand (M)."
+        },
+        {
+          "name": "Perch",
+          "tier": 5,
+          "note": "Stone masonry volume: 16.5 ft x 1.5 ft x 1 ft = 24.75 cu ft."
+        },
+        {
+          "name": "Hundred linear feet",
+          "tier": 5,
+          "aliases": [
+            "CLF"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-claim-delay-dispute-resolution",
+      "topic": "construction-management",
+      "text": "Name a construction claim, delay type, delay analysis or dispute resolution method",
+      "difficulty": "practitioner",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Litigation",
+          "tier": 0,
+          "aliases": [
+            "lawsuit",
+            "court",
+            "suing"
+          ]
+        },
+        {
+          "name": "Arbitration",
+          "tier": 0,
+          "aliases": [
+            "arbitrate"
+          ]
+        },
+        {
+          "name": "Mediation",
+          "tier": 0,
+          "aliases": [
+            "mediator"
+          ]
+        },
+        {
+          "name": "Negotiation",
+          "tier": 1,
+          "aliases": [
+            "negotiate"
+          ]
+        },
+        {
+          "name": "Excusable delay",
+          "tier": 2,
+          "aliases": [
+            "excusable"
+          ]
+        },
+        {
+          "name": "Compensable delay",
+          "tier": 2,
+          "aliases": [
+            "compensable"
+          ]
+        },
+        {
+          "name": "Concurrent delay",
+          "tier": 2,
+          "aliases": [
+            "concurrency"
+          ]
+        },
+        {
+          "name": "Nonexcusable delay",
+          "tier": 2,
+          "aliases": [
+            "inexcusable delay"
+          ]
+        },
+        {
+          "name": "Dispute review board",
+          "tier": 2,
+          "aliases": [
+            "DRB",
+            "dispute resolution board",
+            "dispute board"
+          ]
+        },
+        {
+          "name": "Differing site conditions",
+          "tier": 2,
+          "aliases": [
+            "DSC",
+            "changed conditions"
+          ]
+        },
+        {
+          "name": "Acceleration",
+          "tier": 2,
+          "aliases": [
+            "acceleration claim",
+            "directed acceleration"
+          ]
+        },
+        {
+          "name": "Partnering",
+          "tier": 2
+        },
+        {
+          "name": "Constructive change",
+          "tier": 3,
+          "note": "Owner conduct, not a formal change order, that changes the work."
+        },
+        {
+          "name": "Time impact analysis",
+          "tier": 3,
+          "aliases": [
+            "TIA"
+          ],
+          "note": "Inserts a fragnet for the delay into the current schedule to measure impact."
+        },
+        {
+          "name": "Windows analysis",
+          "tier": 3,
+          "note": "Analyzes delay one schedule period at a time."
+        },
+        {
+          "name": "As-planned vs as-built",
+          "tier": 3,
+          "aliases": [
+            "as-planned versus as-built",
+            "APvAB"
+          ]
+        },
+        {
+          "name": "Collapsed as-built",
+          "tier": 3,
+          "aliases": [
+            "but-for analysis",
+            "but for schedule"
+          ]
+        },
+        {
+          "name": "Impacted as-planned",
+          "tier": 3
+        },
+        {
+          "name": "Loss of productivity",
+          "tier": 3,
+          "aliases": [
+            "lost productivity",
+            "inefficiency claim"
+          ]
+        },
+        {
+          "name": "Measured mile",
+          "tier": 3,
+          "aliases": [
+            "measured mile analysis"
+          ],
+          "note": "Compares productivity in unimpacted periods with impacted ones."
+        },
+        {
+          "name": "Total cost method",
+          "tier": 3,
+          "aliases": [
+            "total cost claim"
+          ]
+        },
+        {
+          "name": "Mechanic's lien",
+          "tier": 3,
+          "aliases": [
+            "construction lien",
+            "lien"
+          ]
+        },
+        {
+          "name": "Cardinal change",
+          "tier": 3,
+          "note": "A change so drastic it falls outside the contract's scope altogether."
+        },
+        {
+          "name": "Request for equitable adjustment",
+          "tier": 3,
+          "aliases": [
+            "REA"
+          ]
+        },
+        {
+          "name": "Modified total cost",
+          "tier": 4,
+          "aliases": [
+            "modified total cost method"
+          ]
+        },
+        {
+          "name": "Eichleay formula",
+          "tier": 4,
+          "aliases": [
+            "Eichleay"
+          ],
+          "note": "Prices unabsorbed home office overhead during an owner-caused suspension."
+        },
+        {
+          "name": "Spearin doctrine",
+          "tier": 4,
+          "aliases": [
+            "Spearin",
+            "implied warranty of design"
+          ],
+          "note": "The owner warrants the adequacy of plans and specs it provides (US v. Spearin, 1918)."
+        },
+        {
+          "name": "Quantum meruit",
+          "tier": 4,
+          "note": "Recovery of reasonable value for work done when there is no enforceable contract."
+        },
+        {
+          "name": "Mini-trial",
+          "tier": 4
+        },
+        {
+          "name": "Med-arb",
+          "tier": 4,
+          "aliases": [
+            "mediation-arbitration"
+          ]
+        },
+        {
+          "name": "Early neutral evaluation",
+          "tier": 4,
+          "aliases": [
+            "ENE"
+          ]
+        },
+        {
+          "name": "Standing neutral",
+          "tier": 4,
+          "aliases": [
+            "project neutral"
+          ]
+        },
+        {
+          "name": "Constructive acceleration",
+          "tier": 4,
+          "note": "Owner refuses a valid time extension, forcing the contractor to speed up."
+        },
+        {
+          "name": "Suspension of work",
+          "tier": 4,
+          "aliases": [
+            "suspension claim"
+          ]
+        },
+        {
+          "name": "Board of Contract Appeals",
+          "tier": 5,
+          "aliases": [
+            "BCA",
+            "ASBCA",
+            "CBCA"
+          ]
+        },
+        {
+          "name": "Contract Disputes Act",
+          "tier": 5,
+          "aliases": [
+            "CDA"
+          ],
+          "note": "1978 federal law setting the claims and appeals process for federal contracts."
+        },
+        {
+          "name": "Summary jury trial",
+          "tier": 5
+        },
+        {
+          "name": "Severin doctrine",
+          "tier": 5,
+          "note": "A GC can sponsor a sub's claim only if it remains liable to the sub."
+        },
+        {
+          "name": "Pacing delay",
+          "tier": 5,
+          "aliases": [
+            "pacing"
+          ],
+          "note": "Deliberately slowing work in response to another party's delay."
+        },
+        {
+          "name": "Expert determination",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "cm-lean-construction-term",
+      "topic": "construction-management",
+      "text": "Name a lean construction tool, term or principle",
+      "difficulty": "practitioner",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Last Planner System",
+          "tier": 0,
+          "aliases": [
+            "Last Planner",
+            "LPS"
+          ]
+        },
+        {
+          "name": "Just-in-time",
+          "tier": 0,
+          "aliases": [
+            "JIT"
+          ]
+        },
+        {
+          "name": "Pull planning",
+          "tier": 1,
+          "aliases": [
+            "pull plan",
+            "pull scheduling"
+          ]
+        },
+        {
+          "name": "Takt time",
+          "tier": 1,
+          "aliases": [
+            "takt",
+            "takt planning",
+            "takt time planning"
+          ]
+        },
+        {
+          "name": "Value stream mapping",
+          "tier": 1,
+          "aliases": [
+            "VSM",
+            "value stream map"
+          ]
+        },
+        {
+          "name": "Waste",
+          "tier": 1,
+          "aliases": [
+            "muda"
+          ]
+        },
+        {
+          "name": "5S",
+          "tier": 2,
+          "aliases": [
+            "five S"
+          ]
+        },
+        {
+          "name": "Kaizen",
+          "tier": 2,
+          "aliases": [
+            "continuous improvement"
+          ]
+        },
+        {
+          "name": "Gemba",
+          "tier": 2,
+          "aliases": [
+            "gemba walk",
+            "genchi genbutsu"
+          ]
+        },
+        {
+          "name": "Target value design",
+          "tier": 2,
+          "aliases": [
+            "TVD",
+            "target costing"
+          ]
+        },
+        {
+          "name": "A3 report",
+          "tier": 2,
+          "aliases": [
+            "A3",
+            "A3 thinking"
+          ]
+        },
+        {
+          "name": "Five whys",
+          "tier": 2,
+          "aliases": [
+            "5 whys"
+          ]
+        },
+        {
+          "name": "Kanban",
+          "tier": 2
+        },
+        {
+          "name": "Poka-yoke",
+          "tier": 2,
+          "aliases": [
+            "mistake proofing",
+            "error proofing"
+          ]
+        },
+        {
+          "name": "Integrated project delivery",
+          "tier": 2,
+          "aliases": [
+            "IPD"
+          ]
+        },
+        {
+          "name": "Toyota Production System",
+          "tier": 2,
+          "aliases": [
+            "TPS"
+          ]
+        },
+        {
+          "name": "Plan percent complete",
+          "tier": 3,
+          "aliases": [
+            "PPC",
+            "percent plan complete"
+          ],
+          "note": "Share of weekly promises actually completed: the Last Planner metric."
+        },
+        {
+          "name": "Lookahead planning",
+          "tier": 3,
+          "aliases": [
+            "lookahead",
+            "six-week lookahead",
+            "lookahead schedule"
+          ]
+        },
+        {
+          "name": "Constraint log",
+          "tier": 3,
+          "aliases": [
+            "constraint analysis"
+          ]
+        },
+        {
+          "name": "Weekly work plan",
+          "tier": 3,
+          "aliases": [
+            "WWP"
+          ]
+        },
+        {
+          "name": "Big Room",
+          "tier": 3,
+          "aliases": [
+            "Obeya",
+            "big room meeting"
+          ]
+        },
+        {
+          "name": "Choosing by Advantages",
+          "tier": 3,
+          "aliases": [
+            "CBA"
+          ],
+          "note": "Decision method that compares the importance of advantages, not pros and cons."
+        },
+        {
+          "name": "First-run study",
+          "tier": 3
+        },
+        {
+          "name": "Andon",
+          "tier": 3,
+          "aliases": [
+            "andon cord"
+          ]
+        },
+        {
+          "name": "Heijunka",
+          "tier": 3,
+          "aliases": [
+            "level loading",
+            "production leveling"
+          ]
+        },
+        {
+          "name": "Set-based design",
+          "tier": 3,
+          "aliases": [
+            "set-based concurrent engineering"
+          ]
+        },
+        {
+          "name": "Plan-do-check-act",
+          "tier": 3,
+          "aliases": [
+            "PDCA",
+            "PDSA",
+            "Deming cycle",
+            "Deming wheel"
+          ]
+        },
+        {
+          "name": "Seven wastes",
+          "tier": 3,
+          "aliases": [
+            "TIMWOOD",
+            "DOWNTIME",
+            "eight wastes",
+            "8 wastes",
+            "7 wastes"
+          ]
+        },
+        {
+          "name": "Phase scheduling",
+          "tier": 4,
+          "aliases": [
+            "phase pull",
+            "phase pull plan"
+          ]
+        },
+        {
+          "name": "Make-ready process",
+          "tier": 4,
+          "aliases": [
+            "make ready",
+            "making ready"
+          ]
+        },
+        {
+          "name": "Reasons for variance",
+          "tier": 4,
+          "aliases": [
+            "reasons for noncompletion",
+            "RNC",
+            "variance reasons"
+          ]
+        },
+        {
+          "name": "Muri",
+          "tier": 4,
+          "aliases": [
+            "overburden"
+          ]
+        },
+        {
+          "name": "Mura",
+          "tier": 4,
+          "aliases": [
+            "unevenness"
+          ]
+        },
+        {
+          "name": "Plus/delta",
+          "tier": 4,
+          "aliases": [
+            "plus delta"
+          ]
+        },
+        {
+          "name": "Should-can-will-did",
+          "tier": 5,
+          "note": "The Last Planner chain: what should be done, can be, will be, and was."
+        },
+        {
+          "name": "Reverse phase scheduling",
+          "tier": 5,
+          "aliases": [
+            "RPS"
+          ]
+        },
+        {
+          "name": "Lean Project Delivery System",
+          "tier": 5,
+          "aliases": [
+            "LPDS"
+          ]
+        },
+        {
+          "name": "Workable backlog",
+          "tier": 5,
+          "note": "Ready-to-go tasks held in reserve in case a weekly assignment fails."
+        }
+      ]
+    },
+    {
+      "id": "cm-bim-term-tool",
+      "topic": "construction-management",
+      "text": "Name a BIM term, tool or deliverable",
+      "difficulty": "practitioner",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Revit",
+          "tier": 0,
+          "aliases": [
+            "Autodesk Revit"
+          ]
+        },
+        {
+          "name": "Clash detection",
+          "tier": 0,
+          "aliases": [
+            "clash",
+            "clash avoidance",
+            "clash check"
+          ]
+        },
+        {
+          "name": "3D model",
+          "tier": 1,
+          "aliases": [
+            "3D",
+            "3D modeling",
+            "3D modelling"
+          ]
+        },
+        {
+          "name": "4D",
+          "tier": 1,
+          "aliases": [
+            "4D scheduling",
+            "4D BIM"
+          ],
+          "note": "Model linked to the schedule."
+        },
+        {
+          "name": "5D",
+          "tier": 1,
+          "aliases": [
+            "5D BIM",
+            "5D estimating"
+          ],
+          "note": "Model linked to cost."
+        },
+        {
+          "name": "Navisworks",
+          "tier": 1,
+          "aliases": [
+            "Navisworks Manage"
+          ]
+        },
+        {
+          "name": "Level of development",
+          "tier": 2,
+          "aliases": [
+            "LOD",
+            "level of detail",
+            "LOD 100",
+            "LOD 200",
+            "LOD 300",
+            "LOD 350",
+            "LOD 400",
+            "LOD 500"
+          ]
+        },
+        {
+          "name": "IFC",
+          "tier": 2,
+          "aliases": [
+            "Industry Foundation Classes"
+          ]
+        },
+        {
+          "name": "Digital twin",
+          "tier": 2
+        },
+        {
+          "name": "Point cloud",
+          "tier": 2,
+          "aliases": [
+            "laser scan",
+            "laser scanning",
+            "3D laser scanning",
+            "LiDAR scan"
+          ]
+        },
+        {
+          "name": "Federated model",
+          "tier": 2,
+          "aliases": [
+            "federated",
+            "composite model"
+          ]
+        },
+        {
+          "name": "Common data environment",
+          "tier": 2,
+          "aliases": [
+            "CDE"
+          ]
+        },
+        {
+          "name": "BIM execution plan",
+          "tier": 2,
+          "aliases": [
+            "BEP",
+            "BxP",
+            "BIM project execution plan"
+          ]
+        },
+        {
+          "name": "Model coordination",
+          "tier": 2,
+          "aliases": [
+            "coordination meeting",
+            "MEP coordination",
+            "coordination"
+          ]
+        },
+        {
+          "name": "Tekla",
+          "tier": 2,
+          "aliases": [
+            "Tekla Structures"
+          ]
+        },
+        {
+          "name": "Civil 3D",
+          "tier": 2,
+          "aliases": [
+            "AutoCAD Civil 3D"
+          ]
+        },
+        {
+          "name": "COBie",
+          "tier": 3,
+          "aliases": [
+            "Construction Operations Building information exchange"
+          ],
+          "note": "Spreadsheet format for handing building asset data to facility managers."
+        },
+        {
+          "name": "Scan to BIM",
+          "tier": 3
+        },
+        {
+          "name": "BIM 360",
+          "tier": 3,
+          "aliases": [
+            "Autodesk Construction Cloud",
+            "ACC",
+            "Autodesk Build"
+          ]
+        },
+        {
+          "name": "Hard clash",
+          "tier": 3
+        },
+        {
+          "name": "Virtual design and construction",
+          "tier": 3,
+          "aliases": [
+            "VDC"
+          ]
+        },
+        {
+          "name": "Parametric modeling",
+          "tier": 3,
+          "aliases": [
+            "parametric",
+            "parametric modelling"
+          ]
+        },
+        {
+          "name": "Archicad",
+          "tier": 3
+        },
+        {
+          "name": "As-built model",
+          "tier": 3,
+          "aliases": [
+            "record model"
+          ]
+        },
+        {
+          "name": "ISO 19650",
+          "tier": 4,
+          "note": "International standard for managing information over a project's life using BIM."
+        },
+        {
+          "name": "Soft clash",
+          "tier": 4,
+          "aliases": [
+            "clearance clash"
+          ],
+          "note": "An object intrudes on another's required clearance or access space."
+        },
+        {
+          "name": "Model-based estimating",
+          "tier": 4,
+          "aliases": [
+            "model-based takeoff",
+            "model-based quantity takeoff"
+          ]
+        },
+        {
+          "name": "Open BIM",
+          "tier": 4
+        },
+        {
+          "name": "BCF",
+          "tier": 4,
+          "aliases": [
+            "BIM Collaboration Format"
+          ]
+        },
+        {
+          "name": "Solibri",
+          "tier": 4,
+          "aliases": [
+            "Solibri Model Checker"
+          ]
+        },
+        {
+          "name": "Synchro",
+          "tier": 4,
+          "aliases": [
+            "Synchro 4D"
+          ]
+        },
+        {
+          "name": "Augmented reality",
+          "tier": 4,
+          "aliases": [
+            "AR",
+            "mixed reality",
+            "HoloLens"
+          ]
+        },
+        {
+          "name": "Dynamo",
+          "tier": 4,
+          "note": "Visual programming add-in for Revit."
+        },
+        {
+          "name": "Workflow clash",
+          "tier": 5,
+          "aliases": [
+            "4D clash",
+            "time clash"
+          ],
+          "note": "A sequencing conflict, such as two crews in one space at once."
+        },
+        {
+          "name": "Model view definition",
+          "tier": 5,
+          "aliases": [
+            "MVD"
+          ],
+          "note": "A defined subset of IFC for a specific data exchange."
+        },
+        {
+          "name": "Asset information model",
+          "tier": 5,
+          "aliases": [
+            "AIM"
+          ]
+        },
+        {
+          "name": "Exchange information requirements",
+          "tier": 5,
+          "aliases": [
+            "EIR",
+            "employer's information requirements"
+          ]
+        },
+        {
+          "name": "gbXML",
+          "tier": 5,
+          "aliases": [
+            "green building XML"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-masterformat-division",
+      "topic": "construction-management",
+      "text": "Name a CSI MasterFormat division, by name or number",
+      "difficulty": "practitioner",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Concrete",
+          "tier": 0,
+          "aliases": [
+            "division 03",
+            "division 3",
+            "03",
+            "div 3"
+          ]
+        },
+        {
+          "name": "Metals",
+          "tier": 1,
+          "aliases": [
+            "division 05",
+            "division 5",
+            "05",
+            "div 5"
+          ]
+        },
+        {
+          "name": "Masonry",
+          "tier": 1,
+          "aliases": [
+            "division 04",
+            "division 4",
+            "04",
+            "div 4"
+          ]
+        },
+        {
+          "name": "General Requirements",
+          "tier": 1,
+          "aliases": [
+            "division 01",
+            "division 1",
+            "01",
+            "div 1"
+          ]
+        },
+        {
+          "name": "Electrical",
+          "tier": 1,
+          "aliases": [
+            "division 26",
+            "26",
+            "div 26"
+          ]
+        },
+        {
+          "name": "Earthwork",
+          "tier": 2,
+          "aliases": [
+            "division 31",
+            "31",
+            "div 31"
+          ]
+        },
+        {
+          "name": "Wood, Plastics, and Composites",
+          "tier": 2,
+          "aliases": [
+            "division 06",
+            "division 6",
+            "06",
+            "wood",
+            "div 6"
+          ]
+        },
+        {
+          "name": "Thermal and Moisture Protection",
+          "tier": 2,
+          "aliases": [
+            "division 07",
+            "division 7",
+            "07",
+            "div 7"
+          ]
+        },
+        {
+          "name": "Openings",
+          "tier": 2,
+          "aliases": [
+            "division 08",
+            "division 8",
+            "08",
+            "doors and windows",
+            "div 8"
+          ]
+        },
+        {
+          "name": "Finishes",
+          "tier": 2,
+          "aliases": [
+            "division 09",
+            "division 9",
+            "09",
+            "div 9"
+          ]
+        },
+        {
+          "name": "Plumbing",
+          "tier": 2,
+          "aliases": [
+            "division 22",
+            "22",
+            "div 22"
+          ]
+        },
+        {
+          "name": "HVAC",
+          "tier": 2,
+          "aliases": [
+            "division 23",
+            "23",
+            "heating ventilating and air conditioning",
+            "div 23"
+          ]
+        },
+        {
+          "name": "Existing Conditions",
+          "tier": 3,
+          "aliases": [
+            "division 02",
+            "division 2",
+            "02",
+            "demolition",
+            "div 2"
+          ]
+        },
+        {
+          "name": "Specialties",
+          "tier": 3,
+          "aliases": [
+            "division 10",
+            "10",
+            "div 10"
+          ]
+        },
+        {
+          "name": "Equipment",
+          "tier": 3,
+          "aliases": [
+            "division 11",
+            "11",
+            "div 11"
+          ]
+        },
+        {
+          "name": "Furnishings",
+          "tier": 3,
+          "aliases": [
+            "division 12",
+            "12",
+            "div 12"
+          ]
+        },
+        {
+          "name": "Special Construction",
+          "tier": 3,
+          "aliases": [
+            "division 13",
+            "13",
+            "div 13"
+          ]
+        },
+        {
+          "name": "Conveying Equipment",
+          "tier": 3,
+          "aliases": [
+            "division 14",
+            "14",
+            "elevators",
+            "div 14"
+          ]
+        },
+        {
+          "name": "Fire Suppression",
+          "tier": 3,
+          "aliases": [
+            "division 21",
+            "21",
+            "sprinklers",
+            "div 21"
+          ]
+        },
+        {
+          "name": "Exterior Improvements",
+          "tier": 3,
+          "aliases": [
+            "division 32",
+            "32",
+            "site improvements",
+            "div 32"
+          ]
+        },
+        {
+          "name": "Utilities",
+          "tier": 3,
+          "aliases": [
+            "division 33",
+            "33",
+            "div 33"
+          ]
+        },
+        {
+          "name": "Procurement and Contracting Requirements",
+          "tier": 4,
+          "aliases": [
+            "division 00",
+            "00",
+            "division 0",
+            "div 0",
+            "procurement and contracting"
+          ]
+        },
+        {
+          "name": "Communications",
+          "tier": 4,
+          "aliases": [
+            "division 27",
+            "27",
+            "div 27"
+          ]
+        },
+        {
+          "name": "Electronic Safety and Security",
+          "tier": 4,
+          "aliases": [
+            "division 28",
+            "28",
+            "div 28"
+          ]
+        },
+        {
+          "name": "Integrated Automation",
+          "tier": 4,
+          "aliases": [
+            "division 25",
+            "25",
+            "div 25"
+          ]
+        },
+        {
+          "name": "Transportation",
+          "tier": 4,
+          "aliases": [
+            "division 34",
+            "34",
+            "div 34"
+          ]
+        },
+        {
+          "name": "Waterway and Marine Construction",
+          "tier": 4,
+          "aliases": [
+            "division 35",
+            "35",
+            "div 35"
+          ]
+        },
+        {
+          "name": "Process Interconnections",
+          "tier": 5,
+          "aliases": [
+            "division 40",
+            "40",
+            "process integration",
+            "div 40"
+          ]
+        },
+        {
+          "name": "Material Processing and Handling Equipment",
+          "tier": 5,
+          "aliases": [
+            "division 41",
+            "41",
+            "div 41"
+          ]
+        },
+        {
+          "name": "Pollution and Waste Control Equipment",
+          "tier": 5,
+          "aliases": [
+            "division 44",
+            "44",
+            "div 44"
+          ]
+        },
+        {
+          "name": "Industry-Specific Manufacturing Equipment",
+          "tier": 5,
+          "aliases": [
+            "division 45",
+            "45",
+            "div 45"
+          ]
+        },
+        {
+          "name": "Water and Wastewater Equipment",
+          "tier": 5,
+          "aliases": [
+            "division 46",
+            "46",
+            "div 46"
+          ]
+        },
+        {
+          "name": "Electrical Power Generation",
+          "tier": 5,
+          "aliases": [
+            "division 48",
+            "48",
+            "div 48"
+          ]
         }
       ]
     }

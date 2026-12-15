@@ -2,32 +2,15 @@
   "topic": "ethics-practice",
   "prompts": [
     {
-      "id": "eth-engineering-license-exam-certification-professional",
+      "id": "eth-professional-society",
       "topic": "ethics-practice",
-      "text": "Name an engineering license, exam, certification or professional organization",
-      "difficulty": "fe",
+      "text": "Name a professional society or organization for civil engineers",
+      "difficulty": "intro",
       "fe": [
         "ethics"
       ],
       "addedOn": "2026-12-15",
       "answers": [
-        {
-          "name": "Professional Engineer",
-          "tier": 0,
-          "aliases": [
-            "PE",
-            "PE license",
-            "PE exam"
-          ]
-        },
-        {
-          "name": "Fundamentals of Engineering exam",
-          "tier": 0,
-          "aliases": [
-            "FE exam",
-            "FE"
-          ]
-        },
         {
           "name": "ASCE",
           "tier": 0,
@@ -36,24 +19,17 @@
           ]
         },
         {
-          "name": "Engineer in Training",
+          "name": "NSPE",
           "tier": 1,
           "aliases": [
-            "EIT",
-            "engineer intern",
-            "EI"
+            "National Society of Professional Engineers"
           ]
         },
         {
-          "name": "NCEES",
-          "tier": 2
-        },
-        {
-          "name": "Structural Engineer license",
-          "tier": 2,
+          "name": "ITE",
+          "tier": 1,
           "aliases": [
-            "SE",
-            "SE exam"
+            "Institute of Transportation Engineers"
           ]
         },
         {
@@ -71,85 +47,94 @@
           ]
         },
         {
-          "name": "ASTM International",
+          "name": "SEI",
           "tier": 2,
           "aliases": [
-            "ASTM"
-          ]
+            "Structural Engineering Institute"
+          ],
+          "note": "ASCE's structural institute."
         },
         {
-          "name": "AASHTO",
-          "tier": 2
-        },
-        {
-          "name": "LEED AP",
+          "name": "Geo-Institute",
           "tier": 2,
           "aliases": [
-            "LEED Green Associate"
-          ]
-        },
-        {
-          "name": "OSHA 30",
-          "tier": 2,
-          "aliases": [
-            "OSHA 10"
-          ]
-        },
-        {
-          "name": "Project Management Professional",
-          "tier": 2,
-          "aliases": [
-            "PMP"
-          ]
-        },
-        {
-          "name": "NSPE",
-          "tier": 2
+            "GI"
+          ],
+          "note": "ASCE's geotechnical institute."
         },
         {
           "name": "Engineers Without Borders",
           "tier": 2,
           "aliases": [
-            "EWB"
+            "EWB",
+            "EWB-USA"
           ]
         },
         {
-          "name": "ITE",
-          "tier": 3,
+          "name": "Chi Epsilon",
+          "tier": 2,
           "aliases": [
-            "Institute of Transportation Engineers"
-          ]
+            "XE"
+          ],
+          "note": "The civil engineering honor society, founded in 1922."
         },
         {
-          "name": "SEI",
-          "tier": 3,
+          "name": "AWWA",
+          "tier": 2,
           "aliases": [
-            "Structural Engineering Institute"
-          ]
-        },
-        {
-          "name": "Geo-Institute",
-          "tier": 3,
-          "aliases": [
-            "GI"
+            "American Water Works Association"
           ]
         },
         {
           "name": "EWRI",
-          "tier": 3
-        },
-        {
-          "name": "AWWA",
           "tier": 3,
           "aliases": [
-            "American Water Works Association"
-          ]
+            "Environmental and Water Resources Institute"
+          ],
+          "note": "ASCE's water resources and environmental institute."
         },
         {
           "name": "WEF",
           "tier": 3,
           "aliases": [
             "Water Environment Federation"
+          ]
+        },
+        {
+          "name": "Tau Beta Pi",
+          "tier": 3,
+          "aliases": [
+            "TBP"
+          ],
+          "note": "Engineering honor society founded in 1885."
+        },
+        {
+          "name": "SWE",
+          "tier": 3,
+          "aliases": [
+            "Society of Women Engineers"
+          ]
+        },
+        {
+          "name": "NSBE",
+          "tier": 3,
+          "aliases": [
+            "National Society of Black Engineers"
+          ]
+        },
+        {
+          "name": "SHPE",
+          "tier": 3,
+          "aliases": [
+            "Society of Hispanic Professional Engineers"
+          ]
+        },
+        {
+          "name": "AGC",
+          "tier": 3,
+          "aliases": [
+            "Associated General Contractors",
+            "Associated General Contractors of America"
           ]
         },
         {
@@ -163,167 +148,4816 @@
           "name": "PCI",
           "tier": 3,
           "aliases": [
-            "Precast/Prestressed Concrete Institute"
+            "Precast/Prestressed Concrete Institute",
+            "Precast Prestressed Concrete Institute"
+          ]
+        },
+        {
+          "name": "ASHE",
+          "tier": 4,
+          "aliases": [
+            "American Society of Highway Engineers"
+          ]
+        },
+        {
+          "name": "EERI",
+          "tier": 4,
+          "aliases": [
+            "Earthquake Engineering Research Institute"
+          ]
+        },
+        {
+          "name": "NCSEA",
+          "tier": 4,
+          "aliases": [
+            "National Council of Structural Engineers Associations"
+          ]
+        },
+        {
+          "name": "ACEC",
+          "tier": 4,
+          "aliases": [
+            "American Council of Engineering Companies"
+          ],
+          "note": "Trade association of engineering consulting firms."
+        },
+        {
+          "name": "APWA",
+          "tier": 4,
+          "aliases": [
+            "American Public Works Association"
           ]
         },
         {
           "name": "PTI",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
             "Post-Tensioning Institute"
           ]
         },
         {
-          "name": "AWS",
-          "tier": 3,
-          "aliases": [
-            "American Welding Society",
-            "CWI",
-            "certified welding inspector"
-          ]
-        },
-        {
-          "name": "NICET",
-          "tier": 3
-        },
-        {
-          "name": "Certified Construction Manager",
-          "tier": 3,
-          "aliases": [
-            "CCM"
-          ]
-        },
-        {
-          "name": "AGC",
-          "tier": 3,
-          "aliases": [
-            "Associated General Contractors"
-          ]
-        },
-        {
-          "name": "ACI field technician",
-          "tier": 3,
-          "aliases": [
-            "ACI certification"
-          ]
-        },
-        {
-          "name": "Chi Epsilon",
-          "tier": 3
-        },
-        {
           "name": "CRSI",
-          "tier": 4
-        },
-        {
-          "name": "NCSEA",
-          "tier": 4
-        },
-        {
-          "name": "ICC special inspector",
           "tier": 4,
           "aliases": [
-            "ICC",
-            "International Code Council"
+            "Concrete Reinforcing Steel Institute"
           ]
         },
         {
-          "name": "EERI",
-          "tier": 4
-        },
-        {
-          "name": "ISSMGE",
-          "tier": 4
-        },
-        {
-          "name": "ASDSO",
+          "name": "ARTBA",
           "tier": 4,
           "aliases": [
-            "USSD"
+            "American Road and Transportation Builders Association"
           ]
-        },
-        {
-          "name": "IABSE",
-          "tier": 4
-        },
-        {
-          "name": "CTBUH",
-          "tier": 4,
-          "aliases": [
-            "Council on Tall Buildings and Urban Habitat"
-          ]
-        },
-        {
-          "name": "Envision Sustainability Professional",
-          "tier": 4,
-          "aliases": [
-            "ENV SP"
-          ]
-        },
-        {
-          "name": "Order of the Engineer",
-          "tier": 4
-        },
-        {
-          "name": "ABET",
-          "tier": 4
         },
         {
           "name": "Institution of Civil Engineers",
           "tier": 4,
           "aliases": [
             "ICE"
-          ]
+          ],
+          "note": "UK body founded in 1818; Thomas Telford was its first president."
         },
         {
           "name": "IStructE",
-          "tier": 4
-        },
-        {
-          "name": "Chartered Engineer",
           "tier": 4,
           "aliases": [
-            "CEng"
+            "Institution of Structural Engineers"
           ]
         },
         {
-          "name": "P.Eng",
+          "name": "SAME",
           "tier": 4,
           "aliases": [
-            "PEng"
+            "Society of American Military Engineers"
           ]
         },
         {
-          "name": "Tau Beta Pi",
-          "tier": 4
-        },
-        {
-          "name": "Iron Ring",
+          "name": "CTBUH",
           "tier": 5,
           "aliases": [
-            "Ritual of the Calling of an Engineer"
+            "Council on Tall Buildings"
+          ],
+          "note": "Council on Tall Buildings and Urban Habitat; keeps the official tall-building height records."
+        },
+        {
+          "name": "IABSE",
+          "tier": 5,
+          "note": "International Association for Bridge and Structural Engineering."
+        },
+        {
+          "name": "ISSMGE",
+          "tier": 5,
+          "note": "International Society for Soil Mechanics and Geotechnical Engineering; Karl Terzaghi was its first president."
+        },
+        {
+          "name": "ASDSO",
+          "tier": 5,
+          "aliases": [
+            "Association of State Dam Safety Officials"
           ]
         },
         {
-          "name": "Smeatonian Society",
-          "tier": 5
+          "name": "USSD",
+          "tier": 5,
+          "aliases": [
+            "United States Society on Dams"
+          ]
         },
         {
           "name": "FIDIC",
-          "tier": 5
-        },
-        {
-          "name": "Distinguished Member of ASCE",
           "tier": 5,
           "aliases": [
-            "Dist.M.ASCE"
+            "International Federation of Consulting Engineers"
+          ],
+          "note": "Publishes the widely used FIDIC international contract forms."
+        },
+        {
+          "name": "Smeatonian Society",
+          "tier": 5,
+          "aliases": [
+            "Smeatonian Society of Civil Engineers"
+          ],
+          "note": "Founded by John Smeaton in 1771, the first engineering society."
+        }
+      ]
+    },
+    {
+      "id": "eth-license-credential",
+      "topic": "ethics-practice",
+      "text": "Name an engineering license or professional credential",
+      "difficulty": "intro",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Professional Engineer",
+          "tier": 0,
+          "aliases": [
+            "PE",
+            "PE license"
           ]
         },
         {
-          "name": "Fellow of ASCE",
+          "name": "Engineer in Training",
+          "tier": 0,
+          "aliases": [
+            "EIT",
+            "Engineer Intern",
+            "EI"
+          ],
+          "note": "NCEES Model Law calls it Engineer Intern; many states still say EIT."
+        },
+        {
+          "name": "Structural Engineer",
+          "tier": 1,
+          "aliases": [
+            "SE",
+            "SE license"
+          ]
+        },
+        {
+          "name": "Professional Land Surveyor",
+          "tier": 1,
+          "aliases": [
+            "PLS",
+            "licensed land surveyor",
+            "land surveyor license"
+          ]
+        },
+        {
+          "name": "Land Surveyor in Training",
+          "tier": 2,
+          "aliases": [
+            "LSIT",
+            "SIT",
+            "surveyor in training",
+            "surveyor intern"
+          ]
+        },
+        {
+          "name": "LEED AP",
+          "tier": 2,
+          "aliases": [
+            "LEED Accredited Professional"
+          ]
+        },
+        {
+          "name": "Project Management Professional",
+          "tier": 2,
+          "aliases": [
+            "PMP"
+          ]
+        },
+        {
+          "name": "OSHA 30 card",
+          "tier": 2,
+          "aliases": [
+            "OSHA 30",
+            "OSHA 10",
+            "OSHA 30-hour"
+          ],
+          "note": "OSHA Outreach training cards, often required on jobsites."
+        },
+        {
+          "name": "Chartered Engineer",
+          "tier": 2,
+          "aliases": [
+            "CEng"
+          ],
+          "note": "UK professional title."
+        },
+        {
+          "name": "P.Eng.",
+          "tier": 2,
+          "note": "The Canadian professional engineer license."
+        },
+        {
+          "name": "LEED Green Associate",
+          "tier": 3,
+          "aliases": [
+            "LEED GA"
+          ]
+        },
+        {
+          "name": "Certified Construction Manager",
+          "tier": 3,
+          "aliases": [
+            "CCM"
+          ],
+          "note": "Awarded by the Construction Management Association of America."
+        },
+        {
+          "name": "Envision Sustainability Professional",
+          "tier": 3,
+          "aliases": [
+            "ENV SP"
+          ],
+          "note": "Credential for the Envision infrastructure rating system."
+        },
+        {
+          "name": "Certified Floodplain Manager",
+          "tier": 3,
+          "aliases": [
+            "CFM"
+          ]
+        },
+        {
+          "name": "ACI Field Testing Technician",
+          "tier": 3,
+          "aliases": [
+            "ACI Grade I",
+            "ACI field technician",
+            "ACI certification"
+          ]
+        },
+        {
+          "name": "Certified Welding Inspector",
+          "tier": 3,
+          "aliases": [
+            "CWI",
+            "AWS CWI"
+          ]
+        },
+        {
+          "name": "NICET certification",
+          "tier": 3,
+          "aliases": [
+            "NICET"
+          ]
+        },
+        {
+          "name": "ICC special inspector",
+          "tier": 3,
+          "aliases": [
+            "ICC certification",
+            "special inspector"
+          ]
+        },
+        {
+          "name": "Professional Traffic Operations Engineer",
+          "tier": 3,
+          "aliases": [
+            "PTOE"
+          ]
+        },
+        {
+          "name": "Professional Geologist",
+          "tier": 3,
+          "aliases": [
+            "PG"
+          ]
+        },
+        {
+          "name": "Professional Transportation Planner",
+          "tier": 4,
+          "aliases": [
+            "PTP"
+          ]
+        },
+        {
+          "name": "Board Certified Environmental Engineer",
+          "tier": 4,
+          "aliases": [
+            "BCEE"
+          ],
+          "note": "Board certification from the American Academy of Environmental Engineers and Scientists."
+        },
+        {
+          "name": "Diplomate, Water Resources Engineer",
+          "tier": 4,
+          "aliases": [
+            "D.WRE"
+          ],
+          "note": "Board certification from the American Academy of Water Resources Engineers."
+        },
+        {
+          "name": "Diplomate, Geotechnical Engineer",
+          "tier": 4,
+          "aliases": [
+            "D.GE"
+          ],
+          "note": "Board certification from the Academy of Geo-Professionals."
+        },
+        {
+          "name": "Certified Safety Professional",
+          "tier": 4,
+          "aliases": [
+            "CSP"
+          ]
+        },
+        {
+          "name": "Road Safety Professional",
+          "tier": 4,
+          "aliases": [
+            "RSP",
+            "RSP1",
+            "RSP2"
+          ]
+        },
+        {
+          "name": "CPESC",
+          "tier": 4,
+          "note": "Certified Professional in Erosion and Sediment Control."
+        },
+        {
+          "name": "Diplomate, Coastal Engineer",
           "tier": 5,
           "aliases": [
-            "F.ASCE"
+            "D.CE",
+            "Dipl. CE"
+          ],
+          "note": "Board certification from the Academy of Coastal, Ocean, Port and Navigation Engineers."
+        },
+        {
+          "name": "CPSWQ",
+          "tier": 5,
+          "aliases": [
+            "Certified Professional in Stormwater Quality"
+          ]
+        },
+        {
+          "name": "Certified Professional Estimator",
+          "tier": 5,
+          "aliases": [
+            "CPE"
+          ]
+        },
+        {
+          "name": "SECB certification",
+          "tier": 5,
+          "aliases": [
+            "SECB",
+            "Structural Engineering Certification Board"
+          ]
+        },
+        {
+          "name": "International Professional Engineer",
+          "tier": 5,
+          "aliases": [
+            "IntPE"
+          ],
+          "note": "International register of professional engineers."
+        },
+        {
+          "name": "APEC Engineer",
+          "tier": 5,
+          "aliases": [
+            "APEC Engineer register"
+          ]
+        },
+        {
+          "name": "Eur Ing",
+          "tier": 5,
+          "aliases": [
+            "European Engineer"
+          ],
+          "note": "FEANI's European engineer title."
+        }
+      ]
+    },
+    {
+      "id": "eth-ethical-issue",
+      "topic": "ethics-practice",
+      "text": "Name a type of ethical issue engineers face",
+      "difficulty": "intro",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Conflict of interest",
+          "tier": 0,
+          "aliases": [
+            "COI"
+          ]
+        },
+        {
+          "name": "Bribery",
+          "tier": 0,
+          "aliases": [
+            "bribe"
+          ]
+        },
+        {
+          "name": "Accepting gifts",
+          "tier": 1,
+          "aliases": [
+            "gifts",
+            "gratuities"
+          ]
+        },
+        {
+          "name": "Whistleblowing",
+          "tier": 1,
+          "aliases": [
+            "whistleblower",
+            "blowing the whistle"
+          ]
+        },
+        {
+          "name": "Plagiarism",
+          "tier": 1,
+          "aliases": [
+            "plagiarizing"
+          ]
+        },
+        {
+          "name": "Falsifying data",
+          "tier": 2,
+          "aliases": [
+            "data falsification",
+            "fudging data",
+            "fabricating data",
+            "falsification"
+          ]
+        },
+        {
+          "name": "Working outside competence",
+          "tier": 2,
+          "aliases": [
+            "practicing outside competence",
+            "outside area of competence"
+          ]
+        },
+        {
+          "name": "Plan stamping",
+          "tier": 2,
+          "aliases": [
+            "stamping plans",
+            "sealing others' work"
+          ],
+          "note": "Sealing plans you did not prepare or supervise."
+        },
+        {
+          "name": "Kickbacks",
+          "tier": 2
+        },
+        {
+          "name": "Breach of confidentiality",
+          "tier": 2,
+          "aliases": [
+            "confidentiality",
+            "leaking confidential information"
+          ]
+        },
+        {
+          "name": "Misrepresenting qualifications",
+          "tier": 2,
+          "aliases": [
+            "resume padding",
+            "padding resume",
+            "misrepresentation"
+          ]
+        },
+        {
+          "name": "Cutting corners",
+          "tier": 2,
+          "aliases": [
+            "cutting corners on safety"
+          ]
+        },
+        {
+          "name": "Billing fraud",
+          "tier": 3,
+          "aliases": [
+            "fraud",
+            "overbilling",
+            "padding timesheets",
+            "padding hours"
+          ]
+        },
+        {
+          "name": "Pay-to-play",
+          "tier": 3,
+          "aliases": [
+            "political contributions",
+            "campaign contributions"
+          ]
+        },
+        {
+          "name": "Discrimination",
+          "tier": 3
+        },
+        {
+          "name": "Harassment",
+          "tier": 3,
+          "aliases": [
+            "sexual harassment"
+          ]
+        },
+        {
+          "name": "Environmental harm",
+          "tier": 3,
+          "aliases": [
+            "environmental damage",
+            "pollution"
+          ]
+        },
+        {
+          "name": "Moonlighting",
+          "tier": 3,
+          "aliases": [
+            "dual employment",
+            "side work"
+          ]
+        },
+        {
+          "name": "Using employer resources",
+          "tier": 3,
+          "aliases": [
+            "using company equipment",
+            "misusing employer equipment"
+          ]
+        },
+        {
+          "name": "Covering up mistakes",
+          "tier": 4,
+          "aliases": [
+            "cover-up",
+            "hiding mistakes",
+            "hiding errors"
+          ]
+        },
+        {
+          "name": "Unlicensed practice",
+          "tier": 4,
+          "aliases": [
+            "practicing without a license",
+            "aiding unlicensed practice"
+          ]
+        },
+        {
+          "name": "Intellectual property theft",
+          "tier": 4,
+          "aliases": [
+            "IP theft",
+            "stealing designs"
+          ]
+        },
+        {
+          "name": "Disparaging other engineers",
+          "tier": 4,
+          "aliases": [
+            "criticizing other engineers",
+            "injuring another engineer's reputation"
+          ]
+        },
+        {
+          "name": "Contingency fees",
+          "tier": 4,
+          "aliases": [
+            "contingent fee"
+          ]
+        },
+        {
+          "name": "Environmental justice",
+          "tier": 4,
+          "note": "Fair distribution of a project's burdens and benefits across communities."
+        },
+        {
+          "name": "Paid by multiple parties",
+          "tier": 4,
+          "aliases": [
+            "compensation from multiple parties",
+            "double compensation"
+          ],
+          "note": "Accepting pay from more than one party on a project without full disclosure."
+        },
+        {
+          "name": "Overruled engineering judgment",
+          "tier": 5,
+          "aliases": [
+            "judgment overruled",
+            "management override"
+          ],
+          "note": "NSPE requires notifying the client or authority when an overruled judgment endangers life."
+        },
+        {
+          "name": "Informed consent",
+          "tier": 5,
+          "aliases": [
+            "lack of informed consent"
+          ]
+        },
+        {
+          "name": "Groupthink",
+          "tier": 5,
+          "note": "Pressure toward consensus that silences dissent; cited in the Challenger launch decision."
+        },
+        {
+          "name": "Normalization of deviance",
+          "tier": 5,
+          "aliases": [
+            "normalisation of deviance"
+          ],
+          "note": "Diane Vaughan's term for accepting repeated anomalies as normal (Challenger)."
+        }
+      ]
+    },
+    {
+      "id": "eth-soft-skill",
+      "topic": "ethics-practice",
+      "text": "Name a soft skill an engineer needs",
+      "difficulty": "intro",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Communication",
+          "tier": 0,
+          "aliases": [
+            "communication skills",
+            "communicating"
+          ]
+        },
+        {
+          "name": "Teamwork",
+          "tier": 0,
+          "aliases": [
+            "being a team player"
+          ]
+        },
+        {
+          "name": "Leadership",
+          "tier": 1,
+          "aliases": [
+            "leading"
+          ]
+        },
+        {
+          "name": "Time management",
+          "tier": 1,
+          "aliases": [
+            "managing time"
+          ]
+        },
+        {
+          "name": "Problem solving",
+          "tier": 1
+        },
+        {
+          "name": "Presentation skills",
+          "tier": 2,
+          "aliases": [
+            "presenting",
+            "speaking in public",
+            "giving presentations"
+          ]
+        },
+        {
+          "name": "Technical writing",
+          "tier": 2,
+          "aliases": [
+            "writing",
+            "report writing"
+          ]
+        },
+        {
+          "name": "Collaboration",
+          "tier": 2,
+          "aliases": [
+            "collaborating"
+          ]
+        },
+        {
+          "name": "Critical thinking",
+          "tier": 2
+        },
+        {
+          "name": "Active listening",
+          "tier": 2,
+          "aliases": [
+            "listening"
+          ]
+        },
+        {
+          "name": "Adaptability",
+          "tier": 2,
+          "aliases": [
+            "flexibility"
+          ]
+        },
+        {
+          "name": "Creativity",
+          "tier": 2
+        },
+        {
+          "name": "Negotiation",
+          "tier": 3,
+          "aliases": [
+            "negotiating"
+          ]
+        },
+        {
+          "name": "Conflict resolution",
+          "tier": 3,
+          "aliases": [
+            "resolving conflicts"
+          ]
+        },
+        {
+          "name": "Emotional intelligence",
+          "tier": 3,
+          "aliases": [
+            "EQ"
+          ]
+        },
+        {
+          "name": "Delegation",
+          "tier": 3,
+          "aliases": [
+            "delegating"
+          ]
+        },
+        {
+          "name": "Mentoring",
+          "tier": 3,
+          "aliases": [
+            "mentorship",
+            "coaching"
+          ]
+        },
+        {
+          "name": "Networking",
+          "tier": 3
+        },
+        {
+          "name": "Attention to detail",
+          "tier": 3,
+          "aliases": [
+            "detail oriented"
+          ]
+        },
+        {
+          "name": "Professionalism",
+          "tier": 3
+        },
+        {
+          "name": "Accountability",
+          "tier": 3
+        },
+        {
+          "name": "Client management",
+          "tier": 4,
+          "aliases": [
+            "client relations",
+            "client service",
+            "customer service"
+          ]
+        },
+        {
+          "name": "Business development",
+          "tier": 4,
+          "aliases": [
+            "marketing",
+            "BD"
+          ]
+        },
+        {
+          "name": "Empathy",
+          "tier": 4
+        },
+        {
+          "name": "Persuasion",
+          "tier": 4,
+          "aliases": [
+            "persuading"
+          ]
+        },
+        {
+          "name": "Meeting facilitation",
+          "tier": 4,
+          "aliases": [
+            "facilitation",
+            "running meetings"
+          ]
+        },
+        {
+          "name": "Cultural awareness",
+          "tier": 4,
+          "aliases": [
+            "cultural competence"
+          ]
+        },
+        {
+          "name": "Stress management",
+          "tier": 4
+        },
+        {
+          "name": "Systems thinking",
+          "tier": 5
+        },
+        {
+          "name": "Storytelling",
+          "tier": 5
+        },
+        {
+          "name": "Giving feedback",
+          "tier": 5,
+          "aliases": [
+            "feedback",
+            "constructive feedback"
+          ]
+        },
+        {
+          "name": "Humility",
+          "tier": 5
+        },
+        {
+          "name": "Managing up",
+          "tier": 5,
+          "note": "Keeping your own supervisor informed and aligned."
+        }
+      ]
+    },
+    {
+      "id": "eth-project-stakeholder",
+      "topic": "ethics-practice",
+      "text": "Name a stakeholder in a public infrastructure project",
+      "difficulty": "intro",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "General public",
+          "tier": 0,
+          "aliases": [
+            "public",
+            "residents",
+            "citizens"
+          ]
+        },
+        {
+          "name": "Owner",
+          "tier": 0,
+          "aliases": [
+            "client",
+            "project owner"
+          ]
+        },
+        {
+          "name": "Contractor",
+          "tier": 0,
+          "aliases": [
+            "general contractor",
+            "GC",
+            "builder"
+          ]
+        },
+        {
+          "name": "Taxpayers",
+          "tier": 1
+        },
+        {
+          "name": "Design engineer",
+          "tier": 1,
+          "aliases": [
+            "engineer",
+            "engineer of record",
+            "designer",
+            "consultant"
+          ]
+        },
+        {
+          "name": "State DOT",
+          "tier": 1,
+          "aliases": [
+            "DOT",
+            "department of transportation"
+          ]
+        },
+        {
+          "name": "Local government",
+          "tier": 1,
+          "aliases": [
+            "city",
+            "municipality",
+            "town",
+            "county government"
+          ]
+        },
+        {
+          "name": "Regulatory agencies",
+          "tier": 2,
+          "aliases": [
+            "regulators",
+            "permitting agency"
+          ]
+        },
+        {
+          "name": "Elected officials",
+          "tier": 2,
+          "aliases": [
+            "politicians",
+            "city council",
+            "legislators",
+            "mayor"
+          ]
+        },
+        {
+          "name": "Neighbors",
+          "tier": 2,
+          "aliases": [
+            "adjacent property owners",
+            "abutters",
+            "nearby residents"
+          ]
+        },
+        {
+          "name": "Subcontractors",
+          "tier": 2,
+          "aliases": [
+            "subs"
+          ]
+        },
+        {
+          "name": "Utility companies",
+          "tier": 2,
+          "aliases": [
+            "utilities",
+            "utility owners"
+          ]
+        },
+        {
+          "name": "Environmental groups",
+          "tier": 2,
+          "aliases": [
+            "environmentalists"
+          ]
+        },
+        {
+          "name": "Local businesses",
+          "tier": 2,
+          "aliases": [
+            "businesses",
+            "business owners"
+          ]
+        },
+        {
+          "name": "Road users",
+          "tier": 2,
+          "aliases": [
+            "users",
+            "drivers",
+            "motorists"
+          ]
+        },
+        {
+          "name": "Construction workers",
+          "tier": 2,
+          "aliases": [
+            "workers",
+            "laborers"
+          ]
+        },
+        {
+          "name": "Funding agency",
+          "tier": 3,
+          "aliases": [
+            "funders",
+            "federal government",
+            "FHWA"
+          ]
+        },
+        {
+          "name": "Suppliers",
+          "tier": 3,
+          "aliases": [
+            "vendors",
+            "material suppliers"
+          ]
+        },
+        {
+          "name": "Architect",
+          "tier": 3
+        },
+        {
+          "name": "Emergency services",
+          "tier": 3,
+          "aliases": [
+            "first responders",
+            "police",
+            "fire department"
+          ]
+        },
+        {
+          "name": "Labor unions",
+          "tier": 3,
+          "aliases": [
+            "unions",
+            "trade unions"
+          ]
+        },
+        {
+          "name": "Lenders",
+          "tier": 3,
+          "aliases": [
+            "banks",
+            "bondholders",
+            "investors"
+          ]
+        },
+        {
+          "name": "Insurers",
+          "tier": 3,
+          "aliases": [
+            "insurance companies"
+          ]
+        },
+        {
+          "name": "News media",
+          "tier": 3,
+          "aliases": [
+            "media",
+            "press"
+          ]
+        },
+        {
+          "name": "Pedestrians and cyclists",
+          "tier": 3,
+          "aliases": [
+            "pedestrians",
+            "cyclists",
+            "bicyclists"
+          ]
+        },
+        {
+          "name": "Construction manager",
+          "tier": 3,
+          "aliases": [
+            "CM"
+          ]
+        },
+        {
+          "name": "Future generations",
+          "tier": 4
+        },
+        {
+          "name": "Tribal nations",
+          "tier": 4,
+          "aliases": [
+            "tribes",
+            "Native American tribes",
+            "tribal governments"
+          ]
+        },
+        {
+          "name": "Surety",
+          "tier": 4,
+          "aliases": [
+            "bonding company",
+            "surety company"
+          ]
+        },
+        {
+          "name": "Railroads",
+          "tier": 4
+        },
+        {
+          "name": "Historic preservation office",
+          "tier": 4,
+          "aliases": [
+            "SHPO",
+            "State Historic Preservation Office"
+          ]
+        },
+        {
+          "name": "Disadvantaged communities",
+          "tier": 4,
+          "aliases": [
+            "underserved communities",
+            "environmental justice communities"
+          ]
+        },
+        {
+          "name": "US Army Corps of Engineers",
+          "tier": 5,
+          "aliases": [
+            "USACE",
+            "Army Corps",
+            "Corps of Engineers"
+          ]
+        },
+        {
+          "name": "Metropolitan planning organization",
+          "tier": 5,
+          "aliases": [
+            "MPO"
+          ]
+        },
+        {
+          "name": "Fish and Wildlife Service",
+          "tier": 5,
+          "aliases": [
+            "USFWS",
+            "US Fish and Wildlife Service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-nspe-code-duty",
+      "topic": "ethics-practice",
+      "text": "Name a duty or rule in the NSPE Code of Ethics",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Hold public safety paramount",
+          "tier": 0,
+          "aliases": [
+            "safety",
+            "public welfare",
+            "public safety",
+            "safety health and welfare",
+            "health safety and welfare",
+            "protect the public",
+            "hold paramount public safety"
+          ],
+          "note": "Fundamental Canon 1: hold paramount the safety, health, and welfare of the public."
+        },
+        {
+          "name": "Practice within competence",
+          "tier": 1,
+          "aliases": [
+            "competence",
+            "areas of competence",
+            "work only within competence"
+          ],
+          "note": "Fundamental Canon 2: perform services only in areas of their competence."
+        },
+        {
+          "name": "Disclose conflicts of interest",
+          "tier": 1,
+          "aliases": [
+            "conflict of interest",
+            "avoid conflicts of interest"
+          ]
+        },
+        {
+          "name": "Truthful public statements",
+          "tier": 1,
+          "aliases": [
+            "be truthful",
+            "truthfulness",
+            "honesty",
+            "objective and truthful"
+          ],
+          "note": "Fundamental Canon 3: issue public statements only in an objective and truthful manner."
+        },
+        {
+          "name": "Faithful agent or trustee",
+          "tier": 2,
+          "aliases": [
+            "faithful agents",
+            "act as faithful agents",
+            "loyalty to employer"
+          ],
+          "note": "Fundamental Canon 4: act for each employer or client as faithful agents or trustees."
+        },
+        {
+          "name": "Avoid deceptive acts",
+          "tier": 2,
+          "aliases": [
+            "deceptive acts",
+            "no deceptive acts",
+            "avoid deception"
+          ],
+          "note": "Fundamental Canon 5."
+        },
+        {
+          "name": "Conduct yourself honorably",
+          "tier": 2,
+          "aliases": [
+            "act honorably",
+            "honorably responsibly ethically lawfully",
+            "honor of the profession"
+          ],
+          "note": "Fundamental Canon 6: conduct themselves honorably, responsibly, ethically, and lawfully."
+        },
+        {
+          "name": "Keep client confidentiality",
+          "tier": 2,
+          "aliases": [
+            "confidentiality",
+            "confidential information",
+            "protect confidential information"
+          ]
+        },
+        {
+          "name": "No gifts to secure work",
+          "tier": 2,
+          "aliases": [
+            "no bribes",
+            "no gifts",
+            "refuse gifts",
+            "no gratuities",
+            "bribery"
+          ]
+        },
+        {
+          "name": "Seal only your own work",
+          "tier": 2,
+          "aliases": [
+            "sign only own work",
+            "don't stamp others' work",
+            "no plan stamping"
+          ],
+          "note": "Sign and seal only plans prepared under your direction and control."
+        },
+        {
+          "name": "Report code violations",
+          "tier": 2,
+          "aliases": [
+            "report violations",
+            "report unethical conduct",
+            "whistleblowing"
+          ]
+        },
+        {
+          "name": "Notify if judgment overruled",
+          "tier": 3,
+          "aliases": [
+            "judgment overruled",
+            "notify authorities if overruled"
+          ],
+          "note": "If overruled where life or property is endangered, notify the employer or client and appropriate authority."
+        },
+        {
+          "name": "One-party compensation only",
+          "tier": 3,
+          "aliases": [
+            "compensation from more than one party",
+            "double compensation",
+            "paid by both parties"
+          ],
+          "note": "No pay from more than one party on a project unless fully disclosed and agreed."
+        },
+        {
+          "name": "Don't falsify qualifications",
+          "tier": 3,
+          "aliases": [
+            "misrepresent qualifications",
+            "falsify qualifications",
+            "exaggerate qualifications"
+          ]
+        },
+        {
+          "name": "Don't aid unlawful practice",
+          "tier": 3,
+          "aliases": [
+            "aid unlicensed practice",
+            "aiding unlicensed practice",
+            "unlawful practice of engineering"
+          ]
+        },
+        {
+          "name": "Acknowledge errors",
+          "tier": 3,
+          "aliases": [
+            "admit mistakes",
+            "admit errors",
+            "acknowledge mistakes"
+          ]
+        },
+        {
+          "name": "Give credit to others",
+          "tier": 3,
+          "aliases": [
+            "give credit where due",
+            "credit others' work"
+          ]
+        },
+        {
+          "name": "Sustainable development",
+          "tier": 3,
+          "aliases": [
+            "sustainability",
+            "protect the environment"
+          ],
+          "note": "Engineers are encouraged to follow the principles of sustainable development."
+        },
+        {
+          "name": "No political contributions",
+          "tier": 3,
+          "aliases": [
+            "political contributions",
+            "campaign contributions"
+          ],
+          "note": "No contributions intended to influence the award of a public contract."
+        },
+        {
+          "name": "Continuing professional development",
+          "tier": 3,
+          "aliases": [
+            "continuing education",
+            "lifelong learning",
+            "keep skills current"
+          ]
+        },
+        {
+          "name": "Don't injure others' reputations",
+          "tier": 4,
+          "aliases": [
+            "don't criticize other engineers",
+            "untruthful criticism",
+            "reputation of other engineers"
+          ]
+        },
+        {
+          "name": "No commissions to secure work",
+          "tier": 4,
+          "aliases": [
+            "brokerage fees",
+            "paying commissions"
+          ]
+        },
+        {
+          "name": "Serve in civic affairs",
+          "tier": 4,
+          "aliases": [
+            "civic affairs",
+            "community service",
+            "serve the community"
+          ]
+        },
+        {
+          "name": "Employer equipment only with consent",
+          "tier": 4,
+          "aliases": [
+            "employer's equipment",
+            "using company equipment"
+          ],
+          "note": "Don't use an employer's equipment, supplies or offices for outside private practice without consent."
+        },
+        {
+          "name": "Approve only conforming documents",
+          "tier": 4,
+          "aliases": [
+            "conformity with standards",
+            "approve only compliant documents"
+          ],
+          "note": "Approve only engineering documents that conform to applicable standards."
+        },
+        {
+          "name": "No supplier kickbacks",
+          "tier": 4,
+          "aliases": [
+            "supplier gifts",
+            "free designs from suppliers"
+          ],
+          "note": "Don't accept consideration from suppliers for specifying their product."
+        },
+        {
+          "name": "Truthful advertising",
+          "tier": 4,
+          "aliases": [
+            "no misleading advertising",
+            "no false advertising"
+          ]
+        },
+        {
+          "name": "Avoid fraudulent ventures",
+          "tier": 4,
+          "aliases": [
+            "fraudulent enterprises",
+            "dishonest enterprises"
+          ],
+          "note": "Don't let your name be associated with firms believed to be engaged in fraud."
+        },
+        {
+          "name": "Notify before reviewing work",
+          "tier": 5,
+          "aliases": [
+            "review another engineer's work"
+          ],
+          "note": "Review another engineer's work for the same client only with that engineer's knowledge."
+        },
+        {
+          "name": "Recuse as public official",
+          "tier": 5,
+          "aliases": [
+            "recusal",
+            "recuse"
+          ],
+          "note": "Engineers in public service shall not decide on services they or their firm provide."
+        },
+        {
+          "name": "Advise if project won't succeed",
+          "tier": 5,
+          "aliases": [
+            "warn client project will fail",
+            "project will not be successful"
+          ],
+          "note": "Advise clients or employers when you believe a project will not be successful."
+        },
+        {
+          "name": "Respect client design ownership",
+          "tier": 5,
+          "aliases": [
+            "client owns designs",
+            "designs belong to client"
+          ],
+          "note": "Designs supplied by a client may not be duplicated for others without permission."
+        },
+        {
+          "name": "Part-time work per employer policy",
+          "tier": 5,
+          "aliases": [
+            "outside work",
+            "part-time work"
+          ],
+          "note": "Salaried engineers take part-time work only as employer policy allows."
+        }
+      ]
+    },
+    {
+      "id": "eth-licensure-law-term",
+      "topic": "ethics-practice",
+      "text": "Name a term from engineering licensure laws or board rules",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Seal",
+          "tier": 0,
+          "aliases": [
+            "stamp",
+            "PE stamp",
+            "professional seal",
+            "engineer's seal"
+          ]
+        },
+        {
+          "name": "Comity",
+          "tier": 0,
+          "aliases": [
+            "reciprocity",
+            "licensure by endorsement",
+            "endorsement"
+          ],
+          "note": "Licensure in another state based on an existing license."
+        },
+        {
+          "name": "Continuing education",
+          "tier": 1,
+          "aliases": [
+            "continuing professional competency",
+            "CPC",
+            "CE"
+          ]
+        },
+        {
+          "name": "Professional development hour",
+          "tier": 1,
+          "aliases": [
+            "PDH"
+          ]
+        },
+        {
+          "name": "Responsible charge",
+          "tier": 1,
+          "note": "Direct control and personal supervision of engineering work."
+        },
+        {
+          "name": "State licensing board",
+          "tier": 1,
+          "aliases": [
+            "licensing board",
+            "state board",
+            "board of licensure",
+            "board of registration"
+          ]
+        },
+        {
+          "name": "Engineer Intern",
+          "tier": 2,
+          "aliases": [
+            "EI",
+            "EIT",
+            "engineer in training"
+          ]
+        },
+        {
+          "name": "Model Law",
+          "tier": 2,
+          "aliases": [
+            "NCEES Model Law",
+            "Model Rules"
+          ]
+        },
+        {
+          "name": "Practice of engineering",
+          "tier": 2,
+          "aliases": [
+            "definition of engineering practice"
+          ]
+        },
+        {
+          "name": "Certificate of authorization",
+          "tier": 2,
+          "aliases": [
+            "COA",
+            "firm license",
+            "firm registration"
+          ],
+          "note": "License that lets a firm offer engineering services."
+        },
+        {
+          "name": "Revocation",
+          "tier": 2,
+          "aliases": [
+            "license revocation",
+            "revoked license"
+          ]
+        },
+        {
+          "name": "Suspension",
+          "tier": 2,
+          "aliases": [
+            "license suspension",
+            "suspended license"
+          ]
+        },
+        {
+          "name": "Reprimand",
+          "tier": 2,
+          "aliases": [
+            "letter of reprimand"
+          ]
+        },
+        {
+          "name": "Experience requirement",
+          "tier": 2,
+          "aliases": [
+            "qualifying experience",
+            "progressive experience",
+            "four years of experience"
+          ]
+        },
+        {
+          "name": "NCEES Record",
+          "tier": 3,
+          "aliases": [
+            "council record"
+          ],
+          "note": "Stored transcripts, exams, experience and references for comity applications."
+        },
+        {
+          "name": "Model Law Engineer",
+          "tier": 3,
+          "aliases": [
+            "MLE"
+          ],
+          "note": "NCEES Record designation: ABET degree, 4 years of experience, FE and PE passed."
+        },
+        {
+          "name": "Probation",
+          "tier": 3
+        },
+        {
+          "name": "Civil penalty",
+          "tier": 3,
+          "aliases": [
+            "fine",
+            "administrative fine"
+          ]
+        },
+        {
+          "name": "Industrial exemption",
+          "tier": 3,
+          "aliases": [
+            "industry exemption",
+            "manufacturing exemption"
+          ],
+          "note": "Lets engineers working on an employer's own products practice without a license in many states."
+        },
+        {
+          "name": "Inactive status",
+          "tier": 3,
+          "aliases": [
+            "inactive license"
+          ]
+        },
+        {
+          "name": "Unlicensed practice",
+          "tier": 3,
+          "aliases": [
+            "practicing without a license",
+            "unlawful practice"
+          ]
+        },
+        {
+          "name": "Cease and desist order",
+          "tier": 3,
+          "aliases": [
+            "cease and desist"
+          ]
+        },
+        {
+          "name": "Professional references",
+          "tier": 3,
+          "aliases": [
+            "references"
+          ]
+        },
+        {
+          "name": "Model Law Structural Engineer",
+          "tier": 4,
+          "aliases": [
+            "MLSE"
+          ]
+        },
+        {
+          "name": "Consent order",
+          "tier": 4,
+          "aliases": [
+            "consent agreement",
+            "settlement agreement"
+          ]
+        },
+        {
+          "name": "Retired status",
+          "tier": 4,
+          "aliases": [
+            "retired license"
+          ]
+        },
+        {
+          "name": "Practice act",
+          "tier": 4,
+          "aliases": [
+            "practice law"
+          ],
+          "note": "A law restricting who may practice engineering, not just who may use the title."
+        },
+        {
+          "name": "Title act",
+          "tier": 4,
+          "aliases": [
+            "title protection",
+            "title law"
+          ],
+          "note": "A law restricting use of the title \"engineer\" or \"PE\"."
+        },
+        {
+          "name": "Incidental practice",
+          "tier": 4,
+          "aliases": [
+            "incidental engineering"
+          ],
+          "note": "Limited engineering by an architect (or vice versa) incidental to their own work."
+        },
+        {
+          "name": "Rules of professional conduct",
+          "tier": 4,
+          "aliases": [
+            "professional conduct rules"
+          ]
+        },
+        {
+          "name": "Temporary permit",
+          "tier": 4,
+          "aliases": [
+            "temporary license"
+          ]
+        },
+        {
+          "name": "Lapsed license",
+          "tier": 4,
+          "aliases": [
+            "expired license"
+          ]
+        },
+        {
+          "name": "Model Law Surveyor",
+          "tier": 5,
+          "aliases": [
+            "MLS"
+          ]
+        },
+        {
+          "name": "Sunset review",
+          "tier": 5,
+          "aliases": [
+            "sunset law",
+            "sunset provision"
+          ],
+          "note": "Periodic legislative review of whether a licensing board should continue."
+        },
+        {
+          "name": "Good character and reputation",
+          "tier": 5,
+          "aliases": [
+            "good moral character",
+            "good character"
+          ]
+        },
+        {
+          "name": "Decoupling",
+          "tier": 5,
+          "aliases": [
+            "decoupled exams"
+          ],
+          "note": "Letting candidates take the exams before finishing the experience requirement."
+        },
+        {
+          "name": "Member board",
+          "tier": 5,
+          "note": "NCEES's term for a state or territorial licensing board."
+        }
+      ]
+    },
+    {
+      "id": "eth-liability-legal-term",
+      "topic": "ethics-practice",
+      "text": "Name a legal term related to engineering liability",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Negligence",
+          "tier": 0
+        },
+        {
+          "name": "Lawsuit",
+          "tier": 0,
+          "aliases": [
+            "suing",
+            "sued"
+          ]
+        },
+        {
+          "name": "Standard of care",
+          "tier": 1,
+          "note": "The care a reasonably prudent engineer would use under similar circumstances."
+        },
+        {
+          "name": "Liability insurance",
+          "tier": 1,
+          "aliases": [
+            "professional liability insurance",
+            "errors and omissions insurance",
+            "E&O",
+            "malpractice insurance"
+          ]
+        },
+        {
+          "name": "Breach of contract",
+          "tier": 1
+        },
+        {
+          "name": "Malpractice",
+          "tier": 1,
+          "aliases": [
+            "professional malpractice"
+          ]
+        },
+        {
+          "name": "Tort",
+          "tier": 2,
+          "note": "A civil wrong (other than breach of contract) that causes harm."
+        },
+        {
+          "name": "Gross negligence",
+          "tier": 2
+        },
+        {
+          "name": "Statute of limitations",
+          "tier": 2
+        },
+        {
+          "name": "Indemnification",
+          "tier": 2,
+          "aliases": [
+            "indemnity",
+            "hold harmless",
+            "indemnify"
+          ]
+        },
+        {
+          "name": "Compensatory damages",
+          "tier": 2,
+          "aliases": [
+            "damages"
+          ]
+        },
+        {
+          "name": "Duty of care",
+          "tier": 2
+        },
+        {
+          "name": "Expert witness",
+          "tier": 2,
+          "aliases": [
+            "expert testimony"
+          ]
+        },
+        {
+          "name": "Strict liability",
+          "tier": 2,
+          "note": "Liability without proof of fault."
+        },
+        {
+          "name": "Statute of repose",
+          "tier": 3,
+          "note": "Bars claims a fixed time after project completion, whenever the defect is found."
+        },
+        {
+          "name": "Limitation of liability",
+          "tier": 3,
+          "aliases": [
+            "LoL",
+            "limit of liability",
+            "liability cap"
+          ]
+        },
+        {
+          "name": "Joint and several liability",
+          "tier": 3
+        },
+        {
+          "name": "Vicarious liability",
+          "tier": 3,
+          "aliases": [
+            "respondeat superior"
+          ],
+          "note": "An employer's liability for an employee's acts."
+        },
+        {
+          "name": "Consequential damages",
+          "tier": 3,
+          "aliases": [
+            "indirect damages"
+          ]
+        },
+        {
+          "name": "Punitive damages",
+          "tier": 3,
+          "aliases": [
+            "exemplary damages"
+          ]
+        },
+        {
+          "name": "Deposition",
+          "tier": 3
+        },
+        {
+          "name": "Comparative negligence",
+          "tier": 3,
+          "aliases": [
+            "comparative fault"
+          ]
+        },
+        {
+          "name": "Privity",
+          "tier": 3,
+          "aliases": [
+            "privity of contract"
+          ]
+        },
+        {
+          "name": "Contributory negligence",
+          "tier": 4,
+          "note": "Older rule barring recovery if the plaintiff was at all at fault."
+        },
+        {
+          "name": "Economic loss doctrine",
+          "tier": 4,
+          "aliases": [
+            "economic loss rule"
+          ],
+          "note": "Limits tort recovery for purely economic losses between contracting parties."
+        },
+        {
+          "name": "Certificate of merit",
+          "tier": 4,
+          "aliases": [
+            "affidavit of merit"
+          ],
+          "note": "Some states require one from an engineer before suing an engineer."
+        },
+        {
+          "name": "Res ipsa loquitur",
+          "tier": 4,
+          "note": "\"The thing speaks for itself\": negligence inferred from the event."
+        },
+        {
+          "name": "Proximate cause",
+          "tier": 4
+        },
+        {
+          "name": "Waiver of subrogation",
+          "tier": 4,
+          "aliases": [
+            "subrogation"
+          ]
+        },
+        {
+          "name": "Spearin doctrine",
+          "tier": 4,
+          "aliases": [
+            "Spearin",
+            "implied warranty of design"
+          ],
+          "note": "Owner impliedly warrants the adequacy of plans and specs it furnishes (US v. Spearin, 1918)."
+        },
+        {
+          "name": "Third-party beneficiary",
+          "tier": 5
+        },
+        {
+          "name": "Betterment",
+          "tier": 5,
+          "aliases": [
+            "betterment rule"
+          ],
+          "note": "An owner cannot recover the cost of items it would have paid for anyway."
+        },
+        {
+          "name": "Discovery rule",
+          "tier": 5,
+          "note": "The limitations clock starts when the defect is discovered or should have been."
+        },
+        {
+          "name": "Preponderance of the evidence",
+          "tier": 5
+        },
+        {
+          "name": "Duty to warn",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "eth-contract-element-clause",
+      "topic": "ethics-practice",
+      "text": "Name an element of a valid contract or a common contract clause",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Offer",
+          "tier": 0
+        },
+        {
+          "name": "Acceptance",
+          "tier": 0
+        },
+        {
+          "name": "Consideration",
+          "tier": 0,
+          "note": "Something of value exchanged by each party."
+        },
+        {
+          "name": "Scope of work",
+          "tier": 1,
+          "aliases": [
+            "SOW",
+            "scope of services",
+            "scope"
+          ]
+        },
+        {
+          "name": "Mutual assent",
+          "tier": 1,
+          "aliases": [
+            "meeting of the minds",
+            "mutual agreement"
+          ]
+        },
+        {
+          "name": "Legal capacity",
+          "tier": 1,
+          "aliases": [
+            "capacity",
+            "competent parties"
+          ]
+        },
+        {
+          "name": "Lawful purpose",
+          "tier": 1,
+          "aliases": [
+            "legality",
+            "legal purpose",
+            "lawful object"
+          ]
+        },
+        {
+          "name": "Payment terms",
+          "tier": 2,
+          "aliases": [
+            "payment clause",
+            "terms of payment"
+          ]
+        },
+        {
+          "name": "Indemnification clause",
+          "tier": 2,
+          "aliases": [
+            "indemnity clause",
+            "hold harmless clause",
+            "hold harmless"
+          ]
+        },
+        {
+          "name": "Changes clause",
+          "tier": 2,
+          "aliases": [
+            "change order clause",
+            "change orders"
+          ]
+        },
+        {
+          "name": "Termination for convenience",
+          "tier": 2,
+          "aliases": [
+            "T for C"
+          ]
+        },
+        {
+          "name": "Termination for cause",
+          "tier": 2,
+          "aliases": [
+            "termination for default"
+          ]
+        },
+        {
+          "name": "Force majeure",
+          "tier": 2,
+          "aliases": [
+            "act of God"
+          ]
+        },
+        {
+          "name": "Liquidated damages",
+          "tier": 2,
+          "aliases": [
+            "LDs",
+            "LD"
+          ]
+        },
+        {
+          "name": "Insurance requirements",
+          "tier": 2,
+          "aliases": [
+            "insurance clause"
+          ]
+        },
+        {
+          "name": "Contract time",
+          "tier": 2,
+          "aliases": [
+            "completion date",
+            "time for completion"
+          ]
+        },
+        {
+          "name": "Dispute resolution clause",
+          "tier": 3,
+          "aliases": [
+            "disputes clause"
+          ]
+        },
+        {
+          "name": "Differing site conditions",
+          "tier": 3,
+          "aliases": [
+            "DSC",
+            "changed conditions"
+          ]
+        },
+        {
+          "name": "Retainage",
+          "tier": 3,
+          "aliases": [
+            "retention"
+          ]
+        },
+        {
+          "name": "Warranty",
+          "tier": 3,
+          "aliases": [
+            "warranty clause",
+            "guarantee"
+          ]
+        },
+        {
+          "name": "No damages for delay",
+          "tier": 3
+        },
+        {
+          "name": "Limitation of liability clause",
+          "tier": 3,
+          "aliases": [
+            "LoL clause"
+          ]
+        },
+        {
+          "name": "Notice to proceed",
+          "tier": 3,
+          "aliases": [
+            "NTP"
+          ]
+        },
+        {
+          "name": "Time is of the essence",
+          "tier": 3
+        },
+        {
+          "name": "Pay-when-paid",
+          "tier": 3
+        },
+        {
+          "name": "Consequential damages waiver",
+          "tier": 3,
+          "aliases": [
+            "mutual waiver of consequential damages"
+          ]
+        },
+        {
+          "name": "Flow-down clause",
+          "tier": 4,
+          "aliases": [
+            "flowdown"
+          ]
+        },
+        {
+          "name": "Severability",
+          "tier": 4,
+          "aliases": [
+            "severability clause"
+          ]
+        },
+        {
+          "name": "Choice of law",
+          "tier": 4,
+          "aliases": [
+            "governing law"
+          ]
+        },
+        {
+          "name": "Entire agreement",
+          "tier": 4,
+          "aliases": [
+            "integration clause",
+            "merger clause"
+          ]
+        },
+        {
+          "name": "Assignment clause",
+          "tier": 4,
+          "aliases": [
+            "no assignment"
+          ]
+        },
+        {
+          "name": "Escalation clause",
+          "tier": 4,
+          "aliases": [
+            "price escalation",
+            "price adjustment clause"
+          ]
+        },
+        {
+          "name": "Statute of frauds",
+          "tier": 5,
+          "note": "Requires certain contracts to be in writing to be enforceable."
+        },
+        {
+          "name": "Parol evidence rule",
+          "tier": 5,
+          "note": "Bars prior or side agreements from contradicting a final written contract."
+        },
+        {
+          "name": "Pay-if-paid",
+          "tier": 5,
+          "note": "Makes the owner's payment a condition precedent to paying the sub."
+        },
+        {
+          "name": "Order of precedence",
+          "tier": 5,
+          "aliases": [
+            "precedence of documents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-intellectual-property",
+      "topic": "ethics-practice",
+      "text": "Name a type of intellectual property or a term for protecting it",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Patent",
+          "tier": 0
+        },
+        {
+          "name": "Copyright",
+          "tier": 0
+        },
+        {
+          "name": "Trademark",
+          "tier": 0,
+          "aliases": [
+            "™"
+          ]
+        },
+        {
+          "name": "Trade secret",
+          "tier": 1
+        },
+        {
+          "name": "Utility patent",
+          "tier": 2
+        },
+        {
+          "name": "Design patent",
+          "tier": 2
+        },
+        {
+          "name": "Provisional patent application",
+          "tier": 2,
+          "aliases": [
+            "provisional patent",
+            "provisional application"
+          ]
+        },
+        {
+          "name": "Nondisclosure agreement",
+          "tier": 2,
+          "aliases": [
+            "NDA",
+            "confidentiality agreement"
+          ]
+        },
+        {
+          "name": "Service mark",
+          "tier": 2,
+          "aliases": [
+            "SM"
+          ]
+        },
+        {
+          "name": "Registered trademark",
+          "tier": 2,
+          "aliases": [
+            "registered mark"
+          ]
+        },
+        {
+          "name": "Licensing agreement",
+          "tier": 2,
+          "aliases": [
+            "license agreement",
+            "patent license",
+            "licensing"
+          ]
+        },
+        {
+          "name": "Plant patent",
+          "tier": 3
+        },
+        {
+          "name": "Trade dress",
+          "tier": 3
+        },
+        {
+          "name": "Patent pending",
+          "tier": 3
+        },
+        {
+          "name": "Prior art",
+          "tier": 3
+        },
+        {
+          "name": "Fair use",
+          "tier": 3
+        },
+        {
+          "name": "Public domain works",
+          "tier": 3
+        },
+        {
+          "name": "Infringement",
+          "tier": 3,
+          "aliases": [
+            "patent infringement",
+            "copyright infringement"
+          ]
+        },
+        {
+          "name": "Royalty",
+          "tier": 3
+        },
+        {
+          "name": "Work made for hire",
+          "tier": 3,
+          "aliases": [
+            "work for hire"
+          ]
+        },
+        {
+          "name": "USPTO",
+          "tier": 3,
+          "aliases": [
+            "Patent and Trademark Office",
+            "US Patent and Trademark Office"
+          ]
+        },
+        {
+          "name": "Invention assignment agreement",
+          "tier": 4,
+          "aliases": [
+            "invention assignment",
+            "assignment of inventions"
+          ]
+        },
+        {
+          "name": "Patent claims",
+          "tier": 4,
+          "aliases": [
+            "claims"
+          ]
+        },
+        {
+          "name": "Nonobviousness",
+          "tier": 4,
+          "aliases": [
+            "obviousness"
+          ]
+        },
+        {
+          "name": "Novelty",
+          "tier": 4
+        },
+        {
+          "name": "PCT application",
+          "tier": 4,
+          "aliases": [
+            "Patent Cooperation Treaty",
+            "international patent application"
+          ]
+        },
+        {
+          "name": "US Copyright Office",
+          "tier": 4,
+          "aliases": [
+            "Copyright Office"
+          ]
+        },
+        {
+          "name": "First inventor to file",
+          "tier": 4,
+          "aliases": [
+            "first to file"
+          ]
+        },
+        {
+          "name": "Mask work",
+          "tier": 5,
+          "note": "Protection for semiconductor chip layouts."
+        },
+        {
+          "name": "Geographical indication",
+          "tier": 5
+        },
+        {
+          "name": "Industrial design right",
+          "tier": 5,
+          "aliases": [
+            "industrial design",
+            "registered design"
+          ],
+          "note": "The non-US counterpart of a design patent."
+        },
+        {
+          "name": "Database right",
+          "tier": 5,
+          "aliases": [
+            "sui generis database right"
+          ]
+        },
+        {
+          "name": "DMCA",
+          "tier": 5,
+          "aliases": [
+            "Digital Millennium Copyright Act"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-ethics-case-study",
+      "topic": "ethics-practice",
+      "text": "Name a famous engineering ethics case",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Challenger disaster",
+          "tier": 0,
+          "aliases": [
+            "Space Shuttle Challenger",
+            "Challenger",
+            "Morton Thiokol"
+          ],
+          "note": "O-ring concerns raised by engineers (Roger Boisjoly) were overruled before the 1986 launch."
+        },
+        {
+          "name": "Hyatt Regency walkway collapse",
+          "tier": 0,
+          "aliases": [
+            "Hyatt Regency",
+            "Kansas City Hyatt",
+            "Hyatt"
+          ],
+          "note": "1981: a hanger-rod detail changed in shop drawings doubled the load on one connection."
+        },
+        {
+          "name": "Citicorp Center",
+          "tier": 1,
+          "aliases": [
+            "Citigroup Center",
+            "Citicorp",
+            "601 Lexington",
+            "LeMessurier"
+          ],
+          "note": "1978: LeMessurier found a wind-load flaw in his own tower and had it secretly repaired."
+        },
+        {
+          "name": "Ford Pinto",
+          "tier": 1,
+          "aliases": [
+            "Pinto"
+          ]
+        },
+        {
+          "name": "Flint water crisis",
+          "tier": 1,
+          "aliases": [
+            "Flint",
+            "Flint Michigan"
+          ]
+        },
+        {
+          "name": "Volkswagen emissions scandal",
+          "tier": 1,
+          "aliases": [
+            "dieselgate",
+            "VW emissions",
+            "VW scandal"
+          ]
+        },
+        {
+          "name": "Boeing 737 MAX",
+          "tier": 2,
+          "aliases": [
+            "737 MAX"
+          ]
+        },
+        {
+          "name": "Columbia disaster",
+          "tier": 2,
+          "aliases": [
+            "Space Shuttle Columbia",
+            "Columbia"
+          ]
+        },
+        {
+          "name": "Bhopal disaster",
+          "tier": 2,
+          "aliases": [
+            "Bhopal"
+          ]
+        },
+        {
+          "name": "Chernobyl disaster",
+          "tier": 2,
+          "aliases": [
+            "Chernobyl"
+          ]
+        },
+        {
+          "name": "Deepwater Horizon",
+          "tier": 2,
+          "aliases": [
+            "BP oil spill"
+          ]
+        },
+        {
+          "name": "Love Canal",
+          "tier": 2
+        },
+        {
+          "name": "Three Mile Island",
+          "tier": 2,
+          "aliases": [
+            "TMI"
+          ]
+        },
+        {
+          "name": "Quebec Bridge collapse",
+          "tier": 3,
+          "aliases": [
+            "Quebec Bridge"
+          ],
+          "note": "1907: Theodore Cooper approved continuing work despite deflection warnings."
+        },
+        {
+          "name": "Therac-25",
+          "tier": 3
+        },
+        {
+          "name": "Surfside condo collapse",
+          "tier": 3,
+          "aliases": [
+            "Champlain Towers South",
+            "Surfside"
+          ]
+        },
+        {
+          "name": "FIU bridge collapse",
+          "tier": 3,
+          "aliases": [
+            "FIU pedestrian bridge",
+            "FIU bridge"
+          ]
+        },
+        {
+          "name": "St. Francis Dam failure",
+          "tier": 3,
+          "aliases": [
+            "St. Francis Dam",
+            "Saint Francis Dam",
+            "Mulholland"
+          ]
+        },
+        {
+          "name": "GM ignition switch recall",
+          "tier": 3,
+          "aliases": [
+            "GM ignition switch"
+          ]
+        },
+        {
+          "name": "Titan submersible",
+          "tier": 3,
+          "aliases": [
+            "OceanGate",
+            "Titan"
+          ]
+        },
+        {
+          "name": "Grenfell Tower fire",
+          "tier": 3,
+          "aliases": [
+            "Grenfell"
+          ]
+        },
+        {
+          "name": "Fukushima Daiichi",
+          "tier": 3,
+          "aliases": [
+            "Fukushima"
+          ]
+        },
+        {
+          "name": "DC-10 cargo door",
+          "tier": 4,
+          "aliases": [
+            "Turkish Airlines Flight 981",
+            "Applegate memo"
+          ]
+        },
+        {
+          "name": "BART whistleblowers",
+          "tier": 4,
+          "aliases": [
+            "BART case"
+          ],
+          "note": "1972: three BART engineers were fired after raising control-system safety concerns."
+        },
+        {
+          "name": "Goodrich A7D brake",
+          "tier": 4,
+          "aliases": [
+            "A7D brake scandal",
+            "A-7D brake"
+          ],
+          "note": "Falsified qualification tests on an aircraft brake (Kermit Vandivier)."
+        },
+        {
+          "name": "Aberfan disaster",
+          "tier": 4,
+          "aliases": [
+            "Aberfan"
+          ]
+        },
+        {
+          "name": "Chevrolet Corvair",
+          "tier": 4,
+          "aliases": [
+            "Corvair",
+            "Unsafe at Any Speed"
+          ]
+        },
+        {
+          "name": "Minamata disease",
+          "tier": 4,
+          "aliases": [
+            "Minamata"
+          ]
+        },
+        {
+          "name": "Mars Climate Orbiter",
+          "tier": 4,
+          "aliases": [
+            "metric conversion error"
+          ]
+        },
+        {
+          "name": "Takata airbags",
+          "tier": 4,
+          "aliases": [
+            "Takata airbag recall",
+            "Takata"
+          ]
+        },
+        {
+          "name": "Toyota unintended acceleration",
+          "tier": 4,
+          "aliases": [
+            "Toyota sudden acceleration"
+          ]
+        },
+        {
+          "name": "Lac-Megantic rail disaster",
+          "tier": 5,
+          "aliases": [
+            "Lac-Megantic"
+          ]
+        },
+        {
+          "name": "Piper Alpha",
+          "tier": 5
+        },
+        {
+          "name": "Seveso disaster",
+          "tier": 5,
+          "aliases": [
+            "Seveso"
+          ]
+        },
+        {
+          "name": "Johnstown Flood",
+          "tier": 5,
+          "aliases": [
+            "South Fork Dam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-ethical-theory",
+      "topic": "ethics-practice",
+      "text": "Name an ethical theory or an ethics problem-solving tool",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Utilitarianism",
+          "tier": 0,
+          "aliases": [
+            "utilitarian",
+            "greatest good for the greatest number"
+          ]
+        },
+        {
+          "name": "Deontology",
+          "tier": 0,
+          "aliases": [
+            "duty ethics",
+            "deontological ethics",
+            "Kantian ethics",
+            "Kant"
+          ]
+        },
+        {
+          "name": "Virtue ethics",
+          "tier": 1,
+          "aliases": [
+            "virtue",
+            "Aristotle"
+          ]
+        },
+        {
+          "name": "Rights ethics",
+          "tier": 1,
+          "aliases": [
+            "rights-based ethics",
+            "human rights"
+          ]
+        },
+        {
+          "name": "Golden Rule",
+          "tier": 1
+        },
+        {
+          "name": "Code of ethics",
+          "tier": 1,
+          "aliases": [
+            "professional code"
+          ]
+        },
+        {
+          "name": "Consequentialism",
+          "tier": 2
+        },
+        {
+          "name": "Categorical imperative",
+          "tier": 2,
+          "note": "Kant: act only on maxims you could will to be universal law."
+        },
+        {
+          "name": "Cost-benefit analysis",
+          "tier": 2,
+          "aliases": [
+            "benefit-cost analysis",
+            "risk-benefit analysis"
+          ]
+        },
+        {
+          "name": "Care ethics",
+          "tier": 2,
+          "aliases": [
+            "ethics of care"
+          ]
+        },
+        {
+          "name": "Ethical relativism",
+          "tier": 2,
+          "aliases": [
+            "relativism",
+            "moral relativism"
+          ]
+        },
+        {
+          "name": "Social contract theory",
+          "tier": 2,
+          "aliases": [
+            "social contract"
+          ]
+        },
+        {
+          "name": "Ethical egoism",
+          "tier": 2,
+          "aliases": [
+            "egoism"
+          ]
+        },
+        {
+          "name": "Act utilitarianism",
+          "tier": 3
+        },
+        {
+          "name": "Rule utilitarianism",
+          "tier": 3
+        },
+        {
+          "name": "Line drawing",
+          "tier": 3,
+          "aliases": [
+            "line-drawing method"
+          ],
+          "note": "Compare a case against clear positive and negative paradigm cases."
+        },
+        {
+          "name": "Precautionary principle",
+          "tier": 3
+        },
+        {
+          "name": "Veil of ignorance",
+          "tier": 3,
+          "aliases": [
+            "Rawls",
+            "justice as fairness",
+            "Rawlsian"
+          ]
+        },
+        {
+          "name": "Creative middle way",
+          "tier": 3,
+          "aliases": [
+            "creative middle solution"
+          ],
+          "note": "Seek an option that satisfies competing obligations rather than choosing one."
+        },
+        {
+          "name": "Divine command theory",
+          "tier": 3
+        },
+        {
+          "name": "Newspaper test",
+          "tier": 3,
+          "aliases": [
+            "front page test",
+            "mirror test"
+          ],
+          "note": "Would you be comfortable seeing this decision reported in the news?"
+        },
+        {
+          "name": "Flow charting",
+          "tier": 4,
+          "aliases": [
+            "flow chart method"
+          ]
+        },
+        {
+          "name": "Casuistry",
+          "tier": 4,
+          "aliases": [
+            "case-based reasoning"
+          ]
+        },
+        {
+          "name": "Natural law theory",
+          "tier": 4
+        },
+        {
+          "name": "Principle of double effect",
+          "tier": 4,
+          "aliases": [
+            "double effect"
+          ]
+        },
+        {
+          "name": "Universalizability test",
+          "tier": 4,
+          "aliases": [
+            "universalizability"
+          ]
+        },
+        {
+          "name": "Reversibility test",
+          "tier": 4,
+          "aliases": [
+            "reversibility"
+          ]
+        },
+        {
+          "name": "Respect for persons",
+          "tier": 4
+        },
+        {
+          "name": "Discourse ethics",
+          "tier": 5,
+          "aliases": [
+            "Habermas"
+          ]
+        },
+        {
+          "name": "Prima facie duties",
+          "tier": 5,
+          "aliases": [
+            "W. D. Ross",
+            "Ross's duties"
+          ]
+        },
+        {
+          "name": "Kohlberg's stages",
+          "tier": 5,
+          "aliases": [
+            "Kohlberg",
+            "stages of moral development"
+          ]
+        },
+        {
+          "name": "Seven-step guide",
+          "tier": 5,
+          "aliases": [
+            "Michael Davis seven-step guide"
+          ],
+          "note": "Michael Davis's seven-step guide to ethical decision-making."
+        }
+      ]
+    },
+    {
+      "id": "eth-dispute-resolution",
+      "topic": "ethics-practice",
+      "text": "Name a way to resolve a contract dispute",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Mediation",
+          "tier": 0,
+          "aliases": [
+            "mediate",
+            "mediator"
+          ]
+        },
+        {
+          "name": "Arbitration",
+          "tier": 0,
+          "aliases": [
+            "binding arbitration",
+            "arbitrate"
+          ]
+        },
+        {
+          "name": "Litigation",
+          "tier": 0,
+          "aliases": [
+            "lawsuit",
+            "going to court",
+            "court",
+            "trial"
+          ]
+        },
+        {
+          "name": "Negotiation",
+          "tier": 1,
+          "aliases": [
+            "negotiate",
+            "direct negotiation"
+          ]
+        },
+        {
+          "name": "Dispute review board",
+          "tier": 2,
+          "aliases": [
+            "DRB",
+            "dispute resolution board"
+          ],
+          "note": "Standing panel of neutrals that follows the project and recommends settlements."
+        },
+        {
+          "name": "Settlement",
+          "tier": 2,
+          "aliases": [
+            "settlement agreement"
+          ]
+        },
+        {
+          "name": "Alternative dispute resolution",
+          "tier": 2,
+          "aliases": [
+            "ADR"
+          ]
+        },
+        {
+          "name": "Partnering",
+          "tier": 2
+        },
+        {
+          "name": "Mini-trial",
+          "tier": 3
+        },
+        {
+          "name": "Step negotiation",
+          "tier": 3,
+          "aliases": [
+            "stepped negotiation",
+            "escalation ladder"
+          ]
+        },
+        {
+          "name": "Nonbinding arbitration",
+          "tier": 3,
+          "aliases": [
+            "advisory arbitration"
+          ]
+        },
+        {
+          "name": "Early neutral evaluation",
+          "tier": 3,
+          "aliases": [
+            "ENE",
+            "neutral evaluation"
+          ]
+        },
+        {
+          "name": "Expert determination",
+          "tier": 3
+        },
+        {
+          "name": "Adjudication",
+          "tier": 3,
+          "aliases": [
+            "construction adjudication"
+          ],
+          "note": "Fast interim decision process, statutory in the UK construction industry."
+        },
+        {
+          "name": "Summary jury trial",
+          "tier": 3
+        },
+        {
+          "name": "Med-arb",
+          "tier": 3,
+          "aliases": [
+            "mediation-arbitration"
+          ]
+        },
+        {
+          "name": "Project neutral",
+          "tier": 3,
+          "aliases": [
+            "standing neutral"
+          ]
+        },
+        {
+          "name": "Small claims court",
+          "tier": 3
+        },
+        {
+          "name": "Dispute adjudication board",
+          "tier": 4,
+          "aliases": [
+            "DAB",
+            "DAAB",
+            "dispute avoidance and adjudication board"
+          ],
+          "note": "FIDIC's standing board for disputes."
+        },
+        {
+          "name": "Fact-finding",
+          "tier": 4
+        },
+        {
+          "name": "Settlement conference",
+          "tier": 4
+        },
+        {
+          "name": "Arb-med",
+          "tier": 4,
+          "aliases": [
+            "arbitration-mediation"
+          ]
+        },
+        {
+          "name": "Initial decision maker",
+          "tier": 5,
+          "aliases": [
+            "IDM"
+          ],
+          "note": "AIA A201's first-step decision maker, usually the architect."
+        },
+        {
+          "name": "Engineer's decision",
+          "tier": 5,
+          "aliases": [
+            "decision of the engineer"
+          ],
+          "note": "Under EJCDC and FIDIC forms, the engineer makes the first-step decision."
+        },
+        {
+          "name": "Private judging",
+          "tier": 5,
+          "aliases": [
+            "rent-a-judge",
+            "private judge"
+          ]
+        },
+        {
+          "name": "Baseball arbitration",
+          "tier": 5,
+          "aliases": [
+            "final offer arbitration"
+          ],
+          "note": "Arbitrator must pick one side's final number."
+        },
+        {
+          "name": "Ombudsman",
+          "tier": 5,
+          "aliases": [
+            "ombuds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-ncees-exam",
+      "topic": "ethics-practice",
+      "text": "Name an NCEES exam",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "FE exam",
+          "tier": 0,
+          "aliases": [
+            "FE",
+            "Fundamentals of Engineering",
+            "Fundamentals of Engineering exam"
+          ]
+        },
+        {
+          "name": "PE exam",
+          "tier": 0,
+          "aliases": [
+            "PE",
+            "Principles and Practice of Engineering"
+          ]
+        },
+        {
+          "name": "SE exam",
+          "tier": 1,
+          "aliases": [
+            "SE",
+            "Structural Engineering exam",
+            "16-hour SE"
+          ]
+        },
+        {
+          "name": "FE Civil",
+          "tier": 1,
+          "aliases": [
+            "FE civil exam"
+          ]
+        },
+        {
+          "name": "PE Civil",
+          "tier": 1,
+          "aliases": [
+            "PE civil exam"
+          ]
+        },
+        {
+          "name": "PE Civil: Structural",
+          "tier": 2,
+          "aliases": [
+            "PE structural depth"
+          ]
+        },
+        {
+          "name": "PE Civil: Geotechnical",
+          "tier": 2,
+          "aliases": [
+            "PE geotechnical",
+            "PE geotech"
+          ]
+        },
+        {
+          "name": "PE Civil: Transportation",
+          "tier": 2,
+          "aliases": [
+            "PE transportation"
+          ]
+        },
+        {
+          "name": "PE Civil: Water Resources",
+          "tier": 2,
+          "aliases": [
+            "PE water resources",
+            "PE WRE",
+            "PE water resources and environmental"
+          ]
+        },
+        {
+          "name": "PE Civil: Construction",
+          "tier": 2,
+          "aliases": [
+            "PE construction"
+          ]
+        },
+        {
+          "name": "FE Mechanical",
+          "tier": 2
+        },
+        {
+          "name": "FE Environmental",
+          "tier": 2
+        },
+        {
+          "name": "FE Electrical and Computer",
+          "tier": 3,
+          "aliases": [
+            "FE electrical"
+          ]
+        },
+        {
+          "name": "FE Chemical",
+          "tier": 3
+        },
+        {
+          "name": "FE Industrial and Systems",
+          "tier": 3,
+          "aliases": [
+            "FE industrial"
+          ]
+        },
+        {
+          "name": "FE Other Disciplines",
+          "tier": 3,
+          "aliases": [
+            "FE other"
+          ]
+        },
+        {
+          "name": "PE Environmental",
+          "tier": 3
+        },
+        {
+          "name": "PE Mechanical",
+          "tier": 3,
+          "aliases": [
+            "PE HVAC and Refrigeration",
+            "PE Machine Design and Materials",
+            "PE Thermal and Fluid Systems"
+          ]
+        },
+        {
+          "name": "PE Electrical and Computer",
+          "tier": 3,
+          "aliases": [
+            "PE electrical",
+            "PE power",
+            "PE Electrical Power"
+          ]
+        },
+        {
+          "name": "FS exam",
+          "tier": 3,
+          "aliases": [
+            "FS",
+            "Fundamentals of Surveying"
+          ]
+        },
+        {
+          "name": "PS exam",
+          "tier": 3,
+          "aliases": [
+            "PS",
+            "Principles and Practice of Surveying"
+          ]
+        },
+        {
+          "name": "PE Architectural",
+          "tier": 4
+        },
+        {
+          "name": "PE Fire Protection",
+          "tier": 4
+        },
+        {
+          "name": "PE Chemical",
+          "tier": 4
+        },
+        {
+          "name": "PE Agricultural and Biological",
+          "tier": 4,
+          "aliases": [
+            "PE agricultural"
+          ]
+        },
+        {
+          "name": "PE Control Systems",
+          "tier": 4
+        },
+        {
+          "name": "PE Industrial and Systems",
+          "tier": 4,
+          "aliases": [
+            "PE industrial"
+          ]
+        },
+        {
+          "name": "PE Petroleum",
+          "tier": 4
+        },
+        {
+          "name": "PE Mining and Mineral Processing",
+          "tier": 5,
+          "aliases": [
+            "PE mining"
+          ]
+        },
+        {
+          "name": "PE Naval Architecture and Marine",
+          "tier": 5,
+          "aliases": [
+            "PE naval architecture"
+          ]
+        },
+        {
+          "name": "PE Nuclear",
+          "tier": 5
+        },
+        {
+          "name": "PE Metallurgical and Materials",
+          "tier": 5,
+          "aliases": [
+            "PE metallurgical"
+          ]
+        },
+        {
+          "name": "PLSS exam",
+          "tier": 5,
+          "aliases": [
+            "Public Land Survey System exam"
+          ],
+          "note": "New NCEES exam on the Public Land Survey System, first offered October 2027."
+        }
+      ]
+    },
+    {
+      "id": "eth-board-discipline-reason",
+      "topic": "ethics-practice",
+      "text": "Name a reason a licensing board might discipline an engineer",
+      "difficulty": "fe",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Negligence",
+          "tier": 0,
+          "aliases": [
+            "professional negligence"
+          ]
+        },
+        {
+          "name": "Incompetence",
+          "tier": 0
+        },
+        {
+          "name": "Fraud",
+          "tier": 1,
+          "aliases": [
+            "fraudulent practice"
+          ]
+        },
+        {
+          "name": "Practicing outside competence",
+          "tier": 1,
+          "aliases": [
+            "outside area of competence",
+            "working outside expertise"
+          ]
+        },
+        {
+          "name": "Gross negligence",
+          "tier": 1
+        },
+        {
+          "name": "Plan stamping",
+          "tier": 2,
+          "aliases": [
+            "stamping others' plans",
+            "sealing unsupervised work",
+            "misuse of seal"
+          ],
+          "note": "Sealing documents not prepared under your responsible charge."
+        },
+        {
+          "name": "Misconduct",
+          "tier": 2,
+          "aliases": [
+            "professional misconduct",
+            "unprofessional conduct"
+          ]
+        },
+        {
+          "name": "Practicing on an expired license",
+          "tier": 2,
+          "aliases": [
+            "expired license",
+            "lapsed license"
+          ]
+        },
+        {
+          "name": "Missing continuing education",
+          "tier": 2,
+          "aliases": [
+            "missing PDH",
+            "PDH deficiency",
+            "failing CE requirements"
+          ]
+        },
+        {
+          "name": "Bribery",
+          "tier": 2,
+          "aliases": [
+            "bribes",
+            "kickbacks"
+          ]
+        },
+        {
+          "name": "Undisclosed conflict of interest",
+          "tier": 2,
+          "aliases": [
+            "conflict of interest"
+          ]
+        },
+        {
+          "name": "Felony conviction",
+          "tier": 2,
+          "aliases": [
+            "felony",
+            "criminal conviction"
+          ]
+        },
+        {
+          "name": "Lying on license application",
+          "tier": 2,
+          "aliases": [
+            "false application",
+            "fraud in obtaining license",
+            "misrepresentation on application"
+          ]
+        },
+        {
+          "name": "Aiding unlicensed practice",
+          "tier": 3,
+          "aliases": [
+            "aiding and abetting unlicensed practice"
+          ]
+        },
+        {
+          "name": "Discipline in another state",
+          "tier": 3,
+          "aliases": [
+            "out-of-state discipline",
+            "disciplined in another jurisdiction"
+          ]
+        },
+        {
+          "name": "False statements",
+          "tier": 3,
+          "aliases": [
+            "false reports",
+            "false testimony",
+            "misleading statements"
+          ]
+        },
+        {
+          "name": "Failure to report violations",
+          "tier": 3,
+          "aliases": [
+            "not reporting violations"
+          ]
+        },
+        {
+          "name": "Substance abuse",
+          "tier": 3,
+          "aliases": [
+            "practicing while impaired",
+            "impairment"
+          ]
+        },
+        {
+          "name": "Cheating on the exam",
+          "tier": 3,
+          "aliases": [
+            "cheating",
+            "exam subversion",
+            "exam irregularity"
+          ]
+        },
+        {
+          "name": "Unlicensed firm practice",
+          "tier": 3,
+          "aliases": [
+            "no certificate of authorization"
+          ]
+        },
+        {
+          "name": "Copying others' plans",
+          "tier": 4,
+          "aliases": [
+            "plagiarizing plans",
+            "using others' plans"
+          ]
+        },
+        {
+          "name": "Ignoring board inquiries",
+          "tier": 4,
+          "aliases": [
+            "failure to cooperate with investigation",
+            "not responding to the board"
+          ]
+        },
+        {
+          "name": "Misleading advertising",
+          "tier": 4,
+          "aliases": [
+            "false advertising"
+          ]
+        },
+        {
+          "name": "Breach of confidentiality",
+          "tier": 4,
+          "aliases": [
+            "disclosing confidential information"
+          ]
+        },
+        {
+          "name": "Practicing while suspended",
+          "tier": 4,
+          "aliases": [
+            "suspended license"
+          ]
+        },
+        {
+          "name": "Unpaid child support",
+          "tier": 5,
+          "aliases": [
+            "child support arrears"
+          ],
+          "note": "Federal law requires states to be able to suspend professional licenses for child support arrears."
+        },
+        {
+          "name": "Violating a board order",
+          "tier": 5,
+          "aliases": [
+            "violating probation",
+            "violating consent order"
+          ]
+        },
+        {
+          "name": "Sealing preliminary documents",
+          "tier": 5,
+          "aliases": [
+            "sealing incomplete documents"
+          ]
+        },
+        {
+          "name": "Adjudicated mental incompetence",
+          "tier": 5,
+          "aliases": [
+            "mentally incompetent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-consultant-selection-fee",
+      "topic": "ethics-practice",
+      "text": "Name a term for hiring, scoping or paying an engineering consultant",
+      "difficulty": "practitioner",
+      "fe": [
+        "ethics",
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Lump sum",
+          "tier": 0,
+          "aliases": [
+            "fixed fee",
+            "lump-sum fee",
+            "fixed price"
+          ]
+        },
+        {
+          "name": "Hourly rate",
+          "tier": 0,
+          "aliases": [
+            "hourly",
+            "hourly billing"
+          ]
+        },
+        {
+          "name": "Time and materials",
+          "tier": 1,
+          "aliases": [
+            "T&M"
+          ]
+        },
+        {
+          "name": "Request for proposal",
+          "tier": 1,
+          "aliases": [
+            "RFP"
+          ]
+        },
+        {
+          "name": "Request for qualifications",
+          "tier": 1,
+          "aliases": [
+            "RFQ"
+          ]
+        },
+        {
+          "name": "Qualifications-based selection",
+          "tier": 1,
+          "aliases": [
+            "QBS"
+          ],
+          "note": "Select the most qualified firm first, then negotiate the fee."
+        },
+        {
+          "name": "Brooks Act",
+          "tier": 2,
+          "note": "1972 federal law requiring QBS for federal A/E contracts."
+        },
+        {
+          "name": "Cost plus fixed fee",
+          "tier": 2,
+          "aliases": [
+            "CPFF",
+            "cost-plus"
+          ]
+        },
+        {
+          "name": "Statement of qualifications",
+          "tier": 2,
+          "aliases": [
+            "SOQ"
+          ]
+        },
+        {
+          "name": "Shortlist",
+          "tier": 2,
+          "aliases": [
+            "shortlisting"
+          ]
+        },
+        {
+          "name": "Fee negotiation",
+          "tier": 2,
+          "aliases": [
+            "negotiating the fee"
+          ]
+        },
+        {
+          "name": "Not-to-exceed",
+          "tier": 2,
+          "aliases": [
+            "NTE"
+          ]
+        },
+        {
+          "name": "Scope creep",
+          "tier": 2
+        },
+        {
+          "name": "Retainer",
+          "tier": 2
+        },
+        {
+          "name": "Percentage of construction cost",
+          "tier": 2,
+          "aliases": [
+            "percent of construction cost"
+          ]
+        },
+        {
+          "name": "Multiplier",
+          "tier": 3,
+          "aliases": [
+            "raw labor multiplier",
+            "overhead multiplier"
+          ]
+        },
+        {
+          "name": "Overhead rate",
+          "tier": 3,
+          "aliases": [
+            "indirect cost rate"
+          ]
+        },
+        {
+          "name": "Task order",
+          "tier": 3
+        },
+        {
+          "name": "On-call contract",
+          "tier": 3,
+          "aliases": [
+            "on call",
+            "IDIQ",
+            "indefinite delivery indefinite quantity"
+          ]
+        },
+        {
+          "name": "Sole source",
+          "tier": 3,
+          "aliases": [
+            "sole-source selection"
+          ]
+        },
+        {
+          "name": "Best value",
+          "tier": 3
+        },
+        {
+          "name": "Low bid",
+          "tier": 3,
+          "aliases": [
+            "lowest bid",
+            "low-bid selection"
+          ],
+          "note": "Generally barred for A/E services where QBS laws apply."
+        },
+        {
+          "name": "Additional services",
+          "tier": 3,
+          "aliases": [
+            "extra services"
+          ]
+        },
+        {
+          "name": "Mini-Brooks Act",
+          "tier": 3,
+          "aliases": [
+            "little Brooks Act",
+            "state QBS law"
+          ]
+        },
+        {
+          "name": "SF 330",
+          "tier": 4,
+          "aliases": [
+            "Standard Form 330"
+          ],
+          "note": "Federal A/E qualifications form."
+        },
+        {
+          "name": "Utilization rate",
+          "tier": 4,
+          "aliases": [
+            "billability",
+            "chargeability"
+          ]
+        },
+        {
+          "name": "Cost reimbursable",
+          "tier": 4,
+          "aliases": [
+            "cost reimbursement"
+          ]
+        },
+        {
+          "name": "FAR audit",
+          "tier": 4,
+          "aliases": [
+            "FAR overhead audit",
+            "Federal Acquisition Regulation"
+          ]
+        },
+        {
+          "name": "DBE goal",
+          "tier": 4,
+          "aliases": [
+            "DBE",
+            "disadvantaged business enterprise"
+          ]
+        },
+        {
+          "name": "Expression of interest",
+          "tier": 4,
+          "aliases": [
+            "EOI",
+            "letter of interest"
+          ]
+        },
+        {
+          "name": "Safe harbor rate",
+          "tier": 5,
+          "aliases": [
+            "safe harbor overhead rate",
+            "safe harbor indirect cost rate"
+          ],
+          "note": "Default indirect cost rate allowed for firms without an audited FAR rate."
+        },
+        {
+          "name": "Two-envelope method",
+          "tier": 5,
+          "aliases": [
+            "two-envelope",
+            "two envelope system"
+          ],
+          "note": "Fee proposal sealed separately and opened only after ranking."
+        },
+        {
+          "name": "Quality and cost-based selection",
+          "tier": 5,
+          "aliases": [
+            "QCBS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-pdh-activity",
+      "topic": "ethics-practice",
+      "text": "Name an activity that can earn PDH (continuing education) credit",
+      "difficulty": "practitioner",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Webinar",
+          "tier": 0,
+          "aliases": [
+            "online webinar"
+          ]
+        },
+        {
+          "name": "Conference",
+          "tier": 0,
+          "aliases": [
+            "attending a conference"
+          ]
+        },
+        {
+          "name": "Seminar",
+          "tier": 1
+        },
+        {
+          "name": "College course",
+          "tier": 1,
+          "aliases": [
+            "university course",
+            "graduate course",
+            "taking a class",
+            "college credit"
+          ],
+          "note": "NCEES Model Rules: one semester hour = 45 PDH."
+        },
+        {
+          "name": "Workshop",
+          "tier": 1
+        },
+        {
+          "name": "Online course",
+          "tier": 1,
+          "aliases": [
+            "online class"
+          ]
+        },
+        {
+          "name": "Teaching a course",
+          "tier": 2,
+          "aliases": [
+            "teaching",
+            "teaching a class",
+            "instructing"
+          ]
+        },
+        {
+          "name": "Presenting at a conference",
+          "tier": 2,
+          "aliases": [
+            "giving a presentation",
+            "technical presentation",
+            "presenting"
+          ]
+        },
+        {
+          "name": "Short course",
+          "tier": 2
+        },
+        {
+          "name": "Publishing a technical paper",
+          "tier": 2,
+          "aliases": [
+            "published technical paper",
+            "journal article",
+            "publishing",
+            "writing a book"
+          ]
+        },
+        {
+          "name": "In-house training",
+          "tier": 2,
+          "aliases": [
+            "lunch and learn"
+          ]
+        },
+        {
+          "name": "Self-study",
+          "tier": 2
+        },
+        {
+          "name": "Professional society meeting",
+          "tier": 2,
+          "aliases": [
+            "ASCE meeting",
+            "section meeting",
+            "society meetings"
+          ]
+        },
+        {
+          "name": "Committee service",
+          "tier": 3,
+          "aliases": [
+            "serving on a committee",
+            "code committee",
+            "technical committee"
+          ]
+        },
+        {
+          "name": "Obtaining a patent",
+          "tier": 3,
+          "aliases": [
+            "patent",
+            "earning a patent"
+          ],
+          "note": "NCEES Model Rules count each patent as 10 PDH."
+        },
+        {
+          "name": "Ethics course",
+          "tier": 3,
+          "aliases": [
+            "ethics training",
+            "ethics module"
+          ]
+        },
+        {
+          "name": "Technical tour",
+          "tier": 3,
+          "aliases": [
+            "site tour",
+            "field trip"
+          ]
+        },
+        {
+          "name": "On-demand video course",
+          "tier": 3,
+          "aliases": [
+            "recorded webinar",
+            "video course"
+          ]
+        },
+        {
+          "name": "Laws and rules course",
+          "tier": 4,
+          "aliases": [
+            "state laws and rules",
+            "jurisprudence course"
+          ]
+        },
+        {
+          "name": "Correspondence course",
+          "tier": 4
+        },
+        {
+          "name": "Society officer",
+          "tier": 4,
+          "aliases": [
+            "serving as a society officer",
+            "professional society officer"
+          ]
+        },
+        {
+          "name": "Short course with CEUs",
+          "tier": 4,
+          "aliases": [
+            "CEU",
+            "CEUs",
+            "continuing education units"
+          ],
+          "note": "One CEU equals 10 PDH under the NCEES Model Rules."
+        },
+        {
+          "name": "Graduate degree",
+          "tier": 5,
+          "aliases": [
+            "master's degree"
+          ],
+          "note": "Formal college credit converts to PDH (1 semester hour = 45 PDH)."
+        },
+        {
+          "name": "Trade show technical session",
+          "tier": 5,
+          "aliases": [
+            "technical session at a trade show"
+          ]
+        },
+        {
+          "name": "Professional society journal reading",
+          "tier": 5,
+          "aliases": [
+            "reading technical journals"
+          ],
+          "note": "Accepted as self-study by some boards, within limits."
+        }
+      ]
+    },
+    {
+      "id": "eth-design-phase-deliverable",
+      "topic": "ethics-practice",
+      "text": "Name a design phase or deliverable on an engineering project",
+      "difficulty": "practitioner",
+      "fe": [
+        "ethics",
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Plans",
+          "tier": 0,
+          "aliases": [
+            "drawings",
+            "construction drawings",
+            "plan set",
+            "blueprints"
+          ]
+        },
+        {
+          "name": "Specifications",
+          "tier": 0,
+          "aliases": [
+            "specs",
+            "spec book"
+          ]
+        },
+        {
+          "name": "Cost estimate",
+          "tier": 1,
+          "aliases": [
+            "engineer's estimate",
+            "estimate",
+            "opinion of probable cost"
+          ]
+        },
+        {
+          "name": "Calculations",
+          "tier": 1,
+          "aliases": [
+            "calcs",
+            "design calculations",
+            "calc package"
+          ]
+        },
+        {
+          "name": "Preliminary design",
+          "tier": 1,
+          "aliases": [
+            "30% design",
+            "30 percent submittal",
+            "preliminary engineering"
+          ]
+        },
+        {
+          "name": "Final design",
+          "tier": 1,
+          "aliases": [
+            "100% plans",
+            "final plans"
+          ]
+        },
+        {
+          "name": "Schematic design",
+          "tier": 2,
+          "aliases": [
+            "SD"
+          ]
+        },
+        {
+          "name": "Design development",
+          "tier": 2,
+          "aliases": [
+            "DD"
+          ]
+        },
+        {
+          "name": "Construction documents",
+          "tier": 2,
+          "aliases": [
+            "CDs",
+            "CD phase"
+          ]
+        },
+        {
+          "name": "Feasibility study",
+          "tier": 2,
+          "aliases": [
+            "feasibility"
+          ]
+        },
+        {
+          "name": "Conceptual design",
+          "tier": 2,
+          "aliases": [
+            "concept design"
+          ]
+        },
+        {
+          "name": "Geotechnical report",
+          "tier": 2,
+          "aliases": [
+            "geotech report",
+            "soils report"
+          ]
+        },
+        {
+          "name": "Bid documents",
+          "tier": 2,
+          "aliases": [
+            "bid set",
+            "bid package"
+          ]
+        },
+        {
+          "name": "Record drawings",
+          "tier": 2,
+          "aliases": [
+            "as-builts",
+            "as-built drawings"
+          ]
+        },
+        {
+          "name": "PS&E",
+          "tier": 3,
+          "aliases": [
+            "plans specifications and estimate"
+          ],
+          "note": "DOT term for the final plans, specifications and estimate package."
+        },
+        {
+          "name": "Basis of design",
+          "tier": 3,
+          "aliases": [
+            "basis of design report",
+            "BOD"
+          ]
+        },
+        {
+          "name": "60% submittal",
+          "tier": 3,
+          "aliases": [
+            "60 percent design",
+            "60% plans"
+          ]
+        },
+        {
+          "name": "90% submittal",
+          "tier": 3,
+          "aliases": [
+            "90 percent design",
+            "pre-final submittal"
+          ]
+        },
+        {
+          "name": "Issued for construction",
+          "tier": 3,
+          "aliases": [
+            "IFC",
+            "IFC set"
+          ]
+        },
+        {
+          "name": "Addendum",
+          "tier": 3,
+          "aliases": [
+            "addenda"
+          ]
+        },
+        {
+          "name": "Drainage report",
+          "tier": 3,
+          "aliases": [
+            "stormwater report",
+            "hydrology report"
+          ]
+        },
+        {
+          "name": "NEPA document",
+          "tier": 3,
+          "aliases": [
+            "EIS",
+            "environmental impact statement",
+            "environmental assessment",
+            "categorical exclusion"
+          ]
+        },
+        {
+          "name": "Permit set",
+          "tier": 3,
+          "aliases": [
+            "permit drawings"
+          ]
+        },
+        {
+          "name": "Alternatives analysis",
+          "tier": 4,
+          "aliases": [
+            "alternatives study"
+          ]
+        },
+        {
+          "name": "Value engineering study",
+          "tier": 4,
+          "aliases": [
+            "VE study",
+            "value engineering"
+          ]
+        },
+        {
+          "name": "Technical memorandum",
+          "tier": 4,
+          "aliases": [
+            "tech memo",
+            "design memo",
+            "design memorandum"
+          ]
+        },
+        {
+          "name": "Traffic impact study",
+          "tier": 4,
+          "aliases": [
+            "TIS",
+            "traffic study"
+          ]
+        },
+        {
+          "name": "Shop drawing review",
+          "tier": 4,
+          "aliases": [
+            "shop drawings",
+            "submittal review"
+          ]
+        },
+        {
+          "name": "O&M manual",
+          "tier": 4,
+          "aliases": [
+            "operations and maintenance manual"
+          ]
+        },
+        {
+          "name": "Type, size and location study",
+          "tier": 5,
+          "aliases": [
+            "TS&L",
+            "TSL study",
+            "type size and location"
+          ],
+          "note": "Bridge study fixing structure type, span arrangement and location."
+        },
+        {
+          "name": "Preliminary engineering report",
+          "tier": 5,
+          "aliases": [
+            "PER"
+          ],
+          "note": "Common term for water and wastewater project planning reports."
+        },
+        {
+          "name": "Special provisions",
+          "tier": 5,
+          "note": "Project-specific modifications to a DOT's standard specifications."
+        },
+        {
+          "name": "Design exception",
+          "tier": 5,
+          "aliases": [
+            "design exception report"
+          ],
+          "note": "Documents why a controlling design criterion is not met."
+        }
+      ]
+    },
+    {
+      "id": "eth-quality-control-practice",
+      "topic": "ethics-practice",
+      "text": "Name a quality control practice in an engineering design office",
+      "difficulty": "practitioner",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Peer review",
+          "tier": 0
+        },
+        {
+          "name": "Checklist",
+          "tier": 0,
+          "aliases": [
+            "QC checklist"
+          ]
+        },
+        {
+          "name": "Independent check",
+          "tier": 1,
+          "aliases": [
+            "independent review",
+            "calc check",
+            "checking calculations",
+            "checker"
+          ]
+        },
+        {
+          "name": "Redlines",
+          "tier": 1,
+          "aliases": [
+            "redlining",
+            "markups"
+          ]
+        },
+        {
+          "name": "QA/QC plan",
+          "tier": 1,
+          "aliases": [
+            "QC plan",
+            "quality plan",
+            "quality management plan"
+          ]
+        },
+        {
+          "name": "Back-checking",
+          "tier": 2,
+          "aliases": [
+            "backcheck"
+          ],
+          "note": "The originator verifies the checker's comments were correctly incorporated."
+        },
+        {
+          "name": "Design review",
+          "tier": 2
+        },
+        {
+          "name": "Standard details",
+          "tier": 2,
+          "aliases": [
+            "typical details",
+            "standard drawings"
+          ]
+        },
+        {
+          "name": "Constructability review",
+          "tier": 2
+        },
+        {
+          "name": "Spot checks",
+          "tier": 2,
+          "aliases": [
+            "spot checking"
+          ]
+        },
+        {
+          "name": "Hand calculation check",
+          "tier": 2,
+          "aliases": [
+            "hand calcs",
+            "hand checks",
+            "verifying software output"
+          ]
+        },
+        {
+          "name": "Document control",
+          "tier": 2,
+          "aliases": [
+            "version control",
+            "revision control"
+          ]
+        },
+        {
+          "name": "Sanity check",
+          "tier": 2,
+          "aliases": [
+            "reasonableness check",
+            "order of magnitude check",
+            "gut check"
+          ]
+        },
+        {
+          "name": "Clash detection",
+          "tier": 3,
+          "aliases": [
+            "BIM clash detection",
+            "clash check"
+          ]
+        },
+        {
+          "name": "Interdisciplinary review",
+          "tier": 3,
+          "aliases": [
+            "interdiscipline coordination",
+            "IDC",
+            "coordination review"
+          ]
+        },
+        {
+          "name": "Third-party review",
+          "tier": 3,
+          "aliases": [
+            "independent third-party review",
+            "outside review"
+          ]
+        },
+        {
+          "name": "Lessons learned",
+          "tier": 3,
+          "aliases": [
+            "lessons-learned database"
+          ]
+        },
+        {
+          "name": "Model verification",
+          "tier": 3,
+          "aliases": [
+            "model validation",
+            "benchmark problem"
+          ]
+        },
+        {
+          "name": "Cold-eyes review",
+          "tier": 3,
+          "aliases": [
+            "red team review"
+          ]
+        },
+        {
+          "name": "Root cause analysis",
+          "tier": 4,
+          "aliases": [
+            "RCA"
+          ]
+        },
+        {
+          "name": "Quality audit",
+          "tier": 4,
+          "aliases": [
+            "QA audit",
+            "internal audit"
+          ]
+        },
+        {
+          "name": "Corrective action",
+          "tier": 4,
+          "aliases": [
+            "CAPA",
+            "corrective action report"
+          ]
+        },
+        {
+          "name": "ISO 9001",
+          "tier": 4,
+          "aliases": [
+            "ISO 9001 certification"
+          ]
+        },
+        {
+          "name": "Standard operating procedures",
+          "tier": 4,
+          "aliases": [
+            "SOPs"
+          ]
+        },
+        {
+          "name": "Spreadsheet verification",
+          "tier": 4,
+          "aliases": [
+            "spreadsheet checking",
+            "locked spreadsheets"
+          ]
+        },
+        {
+          "name": "Change control",
+          "tier": 4,
+          "aliases": [
+            "design freeze",
+            "change management"
+          ]
+        },
+        {
+          "name": "Plan-do-check-act",
+          "tier": 5,
+          "aliases": [
+            "PDCA",
+            "Deming cycle"
+          ]
+        },
+        {
+          "name": "Pre-mortem",
+          "tier": 5
+        },
+        {
+          "name": "Six Sigma",
+          "tier": 5
+        },
+        {
+          "name": "Total quality management",
+          "tier": 5,
+          "aliases": [
+            "TQM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eth-liability-risk-practice",
+      "topic": "ethics-practice",
+      "text": "Name a way an engineering firm manages professional liability risk",
+      "difficulty": "practitioner",
+      "fe": [
+        "ethics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Professional liability insurance",
+          "tier": 0,
+          "aliases": [
+            "E&O insurance",
+            "errors and omissions insurance",
+            "liability insurance",
+            "insurance"
+          ]
+        },
+        {
+          "name": "Limitation of liability clause",
+          "tier": 1,
+          "aliases": [
+            "limitation of liability",
+            "LoL",
+            "liability cap",
+            "limit of liability"
+          ]
+        },
+        {
+          "name": "Good documentation",
+          "tier": 1,
+          "aliases": [
+            "documentation",
+            "document everything",
+            "record keeping",
+            "confirming emails"
+          ]
+        },
+        {
+          "name": "Clear scope of services",
+          "tier": 1,
+          "aliases": [
+            "clear scope",
+            "defined scope",
+            "well-defined scope"
+          ]
+        },
+        {
+          "name": "Written contracts",
+          "tier": 1,
+          "aliases": [
+            "written agreement",
+            "signed contract",
+            "contracts"
+          ]
+        },
+        {
+          "name": "Attorney contract review",
+          "tier": 2,
+          "aliases": [
+            "legal review",
+            "contract review",
+            "lawyer review"
+          ]
+        },
+        {
+          "name": "Avoid warranties and guarantees",
+          "tier": 2,
+          "aliases": [
+            "no guarantees",
+            "avoid guarantees",
+            "no warranties"
+          ]
+        },
+        {
+          "name": "Documenting scope changes",
+          "tier": 2,
+          "aliases": [
+            "written change orders",
+            "scope change documentation",
+            "amendments"
+          ]
+        },
+        {
+          "name": "Meeting minutes",
+          "tier": 2,
+          "aliases": [
+            "minutes"
+          ]
+        },
+        {
+          "name": "Stay within competence",
+          "tier": 2,
+          "aliases": [
+            "work within expertise"
+          ]
+        },
+        {
+          "name": "Mutual indemnification",
+          "tier": 3,
+          "aliases": [
+            "mutual indemnity"
+          ]
+        },
+        {
+          "name": "Waiver of consequential damages",
+          "tier": 3,
+          "aliases": [
+            "consequential damages waiver"
+          ]
+        },
+        {
+          "name": "Client screening",
+          "tier": 3,
+          "aliases": [
+            "client selection",
+            "go/no-go decision",
+            "go no go"
+          ]
+        },
+        {
+          "name": "Observe, not inspect",
+          "tier": 3,
+          "aliases": [
+            "observation not inspection",
+            "construction observation"
+          ],
+          "note": "Contracts say \"observe\" because \"inspect\" can imply a guarantee of the contractor's work."
+        },
+        {
+          "name": "Careful certification wording",
+          "tier": 3,
+          "aliases": [
+            "certification language",
+            "avoid certifying"
+          ]
+        },
+        {
+          "name": "Records retention",
+          "tier": 3,
+          "aliases": [
+            "document retention",
+            "retention policy"
+          ]
+        },
+        {
+          "name": "Standard of care clause",
+          "tier": 3,
+          "aliases": [
+            "standard of care language"
+          ]
+        },
+        {
+          "name": "Certificates of insurance",
+          "tier": 3,
+          "aliases": [
+            "COI"
+          ]
+        },
+        {
+          "name": "Risk register",
+          "tier": 3,
+          "aliases": [
+            "risk assessment",
+            "risk management plan"
+          ]
+        },
+        {
+          "name": "Reuse restrictions",
+          "tier": 4,
+          "aliases": [
+            "no-reuse clause",
+            "instruments of service",
+            "ownership of documents"
+          ],
+          "note": "Limits liability if the client reuses drawings on another project."
+        },
+        {
+          "name": "Not-for-construction stamps",
+          "tier": 4,
+          "aliases": [
+            "not for construction",
+            "preliminary stamp",
+            "draft watermark"
+          ]
+        },
+        {
+          "name": "Means and methods disclaimer",
+          "tier": 4,
+          "aliases": [
+            "jobsite safety exclusion",
+            "means and methods"
+          ],
+          "note": "Makes clear the contractor controls construction means, methods and site safety."
+        },
+        {
+          "name": "Subconsultant agreements",
+          "tier": 4,
+          "aliases": [
+            "subconsultant insurance",
+            "flow-down provisions"
+          ]
+        },
+        {
+          "name": "Early claim reporting",
+          "tier": 5,
+          "aliases": [
+            "prompt claims notice",
+            "notice to insurer"
+          ]
+        },
+        {
+          "name": "No third-party beneficiaries clause",
+          "tier": 5,
+          "aliases": [
+            "third-party beneficiary disclaimer"
+          ]
+        },
+        {
+          "name": "Hazardous materials exclusion",
+          "tier": 5,
+          "aliases": [
+            "pollution exclusion",
+            "hazmat clause"
+          ]
+        },
+        {
+          "name": "Project-specific insurance",
+          "tier": 5,
+          "aliases": [
+            "project policy",
+            "project professional policy"
           ]
         }
       ]

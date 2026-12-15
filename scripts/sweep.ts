@@ -6,7 +6,9 @@ import { allowKey, runSweep, COMMON_WORDS } from "./lib/sweep.ts";
 
 const allowFile = join(ROOT, "content/sweep-allow.json");
 const allow: Record<string, string> = existsSync(allowFile) ? JSON.parse(readFileSync(allowFile, "utf8")) : {};
-const prompts = loadPrompts();
+const ti = process.argv.indexOf("--topic");
+const only = ti > 0 ? process.argv[ti + 1] : undefined;
+const prompts = loadPrompts().filter((p) => !only || p.topic === only);
 const hits = runSweep(prompts);
 const legit = hits.filter((h) => h.exactName);
 const flagged = hits.filter((h) => !h.exactName && !allow[allowKey(h)]);

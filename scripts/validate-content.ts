@@ -2,8 +2,14 @@
 import { readTopicFiles } from "./lib/content.ts";
 import { validateFiles } from "./lib/validate.ts";
 
+// --topic <id> limits the report to one topic file (near-duplicate checks still compare against all topics).
+const ti = process.argv.indexOf("--topic");
+const only = ti > 0 ? process.argv[ti + 1] : undefined;
 const files = readTopicFiles();
-const { issues, prompts } = validateFiles(files);
+const result = validateFiles(files);
+const inTopic = (where: string) => !only || where.startsWith(`${only}.json`) || result.prompts.some((p) => p.id === where && p.topic === only);
+const issues = result.issues.filter((i) => inTopic(i.where));
+const prompts = result.prompts.filter((p) => !only || p.topic === only);
 const errors = issues.filter((i) => i.level === "error");
 const warnings = issues.filter((i) => i.level === "warning");
 const verbose = process.argv.includes("--verbose");

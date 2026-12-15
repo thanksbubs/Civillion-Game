@@ -2,22 +2,26 @@
   "topic": "transportation",
   "prompts": [
     {
-      "id": "tra-pavement-type-pavement-layer",
+      "id": "tra-pavement-type-layer",
       "topic": "transportation",
-      "text": "Name a pavement type or pavement layer",
-      "difficulty": "fe",
+      "text": "Name a pavement type or a layer in a pavement structure",
+      "difficulty": "intro",
       "fe": [
         "transportation"
       ],
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Asphalt",
+          "name": "Asphalt pavement",
           "tier": 0,
           "aliases": [
+            "asphalt",
             "flexible pavement",
             "hot mix asphalt",
-            "HMA"
+            "HMA",
+            "blacktop",
+            "asphalt concrete",
+            "AC"
           ]
         },
         {
@@ -25,30 +29,43 @@
           "tier": 0,
           "aliases": [
             "rigid pavement",
-            "PCC pavement"
-          ]
-        },
-        {
-          "name": "Base course",
-          "tier": 0,
-          "aliases": [
-            "base",
-            "aggregate base"
+            "PCC pavement",
+            "portland cement concrete",
+            "PCC",
+            "concrete"
           ]
         },
         {
           "name": "Subgrade",
-          "tier": 1
+          "tier": 0,
+          "aliases": [
+            "roadbed soil",
+            "natural subgrade"
+          ]
+        },
+        {
+          "name": "Base course",
+          "tier": 1,
+          "aliases": [
+            "base",
+            "aggregate base",
+            "crushed aggregate base",
+            "base layer"
+          ]
         },
         {
           "name": "Subbase",
-          "tier": 2
+          "tier": 1,
+          "aliases": [
+            "subbase course"
+          ]
         },
         {
           "name": "Surface course",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
-            "wearing course"
+            "wearing course",
+            "top course"
           ]
         },
         {
@@ -59,43 +76,60 @@
           ]
         },
         {
-          "name": "Prime coat",
-          "tier": 2
-        },
-        {
-          "name": "Tack coat",
-          "tier": 2
-        },
-        {
-          "name": "Chip seal",
+          "name": "Composite pavement",
           "tier": 2,
           "aliases": [
-            "seal coat"
+            "asphalt over concrete"
           ]
         },
         {
           "name": "Gravel road",
           "tier": 2,
           "aliases": [
-            "unpaved road"
+            "unpaved road",
+            "aggregate surfaced road"
           ]
-        },
-        {
-          "name": "Composite pavement",
-          "tier": 2
         },
         {
           "name": "Porous asphalt",
           "tier": 2,
           "aliases": [
-            "pervious pavement"
+            "open-graded porous asphalt"
           ]
         },
         {
-          "name": "Jointed plain concrete pavement",
-          "tier": 3,
+          "name": "Pervious concrete",
+          "tier": 2,
           "aliases": [
-            "JPCP"
+            "porous concrete",
+            "pervious concrete pavement"
+          ]
+        },
+        {
+          "name": "Tack coat",
+          "tier": 2
+        },
+        {
+          "name": "Prime coat",
+          "tier": 2
+        },
+        {
+          "name": "Jointed plain concrete pavement",
+          "tier": 2,
+          "aliases": [
+            "JPCP",
+            "jointed concrete pavement"
+          ]
+        },
+        {
+          "name": "Interlocking concrete pavers",
+          "tier": 2,
+          "aliases": [
+            "pavers",
+            "paver blocks",
+            "block pavement",
+            "segmental pavers",
+            "interlocking pavers"
           ]
         },
         {
@@ -103,183 +137,1376 @@
           "tier": 3,
           "aliases": [
             "JRCP"
-          ]
+          ],
+          "note": "Longer slabs with distributed steel to hold cracks tight."
         },
         {
           "name": "Continuously reinforced concrete pavement",
           "tier": 3,
           "aliases": [
             "CRCP"
-          ]
+          ],
+          "note": "No transverse joints; longitudinal steel holds closely spaced cracks tight."
         },
         {
           "name": "Open-graded friction course",
           "tier": 3,
           "aliases": [
             "OGFC"
-          ]
+          ],
+          "note": "Porous surface layer that drains water and cuts spray."
         },
         {
           "name": "Stone matrix asphalt",
           "tier": 3,
           "aliases": [
-            "SMA"
-          ]
+            "SMA",
+            "stone mastic asphalt"
+          ],
+          "note": "Gap-graded, stone-on-stone mix with a rich mastic; rut resistant."
         },
         {
           "name": "Warm mix asphalt",
           "tier": 3,
           "aliases": [
             "WMA"
-          ]
+          ],
+          "note": "Additives let asphalt be mixed and placed 30-100 °F cooler."
         },
         {
           "name": "Cement-treated base",
           "tier": 3,
           "aliases": [
-            "CTB"
-          ]
+            "CTB",
+            "soil-cement base",
+            "soil cement"
+          ],
+          "note": "Base aggregate or soil stabilized with a few percent cement."
         },
         {
           "name": "Full-depth asphalt",
-          "tier": 3
-        },
-        {
-          "name": "Slurry seal",
-          "tier": 3
-        },
-        {
-          "name": "Microsurfacing",
-          "tier": 3
-        },
-        {
-          "name": "Cold patch",
           "tier": 3,
           "aliases": [
-            "cold mix"
-          ]
+            "full-depth HMA"
+          ],
+          "note": "Asphalt layers placed directly on the subgrade."
         },
         {
-          "name": "Superpave",
-          "tier": 4
+          "name": "Perpetual pavement",
+          "tier": 3,
+          "aliases": [
+            "long-life pavement"
+          ],
+          "note": "Thick asphalt designed so only the surface ever needs replacing."
         },
         {
-          "name": "Interlocking pavers",
+          "name": "Roller-compacted concrete",
+          "tier": 3,
+          "aliases": [
+            "RCC",
+            "RCC pavement"
+          ],
+          "note": "Zero-slump concrete placed with pavers and compacted with rollers."
+        },
+        {
+          "name": "Asphalt-treated base",
+          "tier": 3,
+          "aliases": [
+            "ATB",
+            "black base",
+            "asphalt base"
+          ],
+          "note": "Base course bound with asphalt."
+        },
+        {
+          "name": "Bituminous surface treatment",
+          "tier": 3,
+          "aliases": [
+            "BST",
+            "chip seal surface",
+            "surface treatment"
+          ],
+          "note": "Sprayed binder and chips as the only wearing surface on low-volume roads."
+        },
+        {
+          "name": "Permeable base",
           "tier": 4,
           "aliases": [
-            "block pavement",
-            "pavers"
-          ]
+            "open-graded drainage layer",
+            "ATPB",
+            "asphalt-treated permeable base",
+            "drainage layer"
+          ],
+          "note": "Open-graded layer that drains water out of the pavement."
         },
         {
-          "name": "RCC pavement",
+          "name": "Lime-stabilized subgrade",
           "tier": 4,
           "aliases": [
-            "roller-compacted concrete pavement"
-          ]
-        },
-        {
-          "name": "Whitetopping",
-          "tier": 4,
-          "aliases": [
-            "ultra-thin whitetopping"
-          ]
-        },
-        {
-          "name": "Fog seal",
-          "tier": 4
-        },
-        {
-          "name": "Cape seal",
-          "tier": 4
-        },
-        {
-          "name": "Asphalt-treated permeable base",
-          "tier": 4,
-          "aliases": [
-            "ATPB"
-          ]
-        },
-        {
-          "name": "Reclaimed asphalt pavement",
-          "tier": 4,
-          "aliases": [
-            "RAP"
-          ]
-        },
-        {
-          "name": "Full-depth reclamation",
-          "tier": 4,
-          "aliases": [
-            "FDR"
-          ]
+            "lime-treated subgrade",
+            "lime stabilization"
+          ],
+          "note": "Lime added to clay subgrade to cut plasticity and swell."
         },
         {
           "name": "Macadam",
           "tier": 4,
           "aliases": [
-            "tarmac",
+            "water-bound macadam"
+          ],
+          "note": "Layered crushed stone, after John Loudon McAdam."
+        },
+        {
+          "name": "Tarmac",
+          "tier": 4,
+          "aliases": [
+            "tarmacadam",
             "bituminous macadam"
+          ],
+          "note": "Macadam bound with tar; patented by Edgar Hooley in 1902."
+        },
+        {
+          "name": "Precast concrete pavement",
+          "tier": 4,
+          "aliases": [
+            "precast panels",
+            "PCP"
+          ],
+          "note": "Factory-made slabs set for rapid repairs or replacement."
+        },
+        {
+          "name": "Brick pavement",
+          "tier": 4,
+          "aliases": [
+            "brick street",
+            "paving brick"
           ]
+        },
+        {
+          "name": "Cobblestone",
+          "tier": 4,
+          "aliases": [
+            "cobbles",
+            "cobblestone street"
+          ]
+        },
+        {
+          "name": "Asphalt rubber",
+          "tier": 4,
+          "aliases": [
+            "rubberized asphalt",
+            "crumb rubber asphalt"
+          ],
+          "note": "Binder modified with ground tire rubber."
         },
         {
           "name": "Telford base",
           "tier": 5,
           "aliases": [
             "Telford"
-          ]
+          ],
+          "note": "Hand-placed large stones under smaller stone; Thomas Telford's method."
         },
         {
           "name": "Belgian block",
           "tier": 5,
           "aliases": [
-            "setts",
-            "cobblestone"
-          ]
+            "granite setts",
+            "setts"
+          ],
+          "note": "Cut granite blocks, often from ship ballast in older US cities."
         },
         {
           "name": "Corduroy road",
-          "tier": 5
+          "tier": 5,
+          "note": "Logs laid crosswise over swampy ground."
         },
         {
           "name": "Plank road",
-          "tier": 5
-        },
-        {
-          "name": "Otta seal",
-          "tier": 5
-        },
-        {
-          "name": "Brick pavement",
-          "tier": 5
-        },
-        {
-          "name": "Asphalt rubber",
           "tier": 5,
-          "aliases": [
-            "rubberized asphalt"
-          ]
+          "note": "1800s toll roads surfaced with sawn timber planks."
         },
         {
           "name": "Gussasphalt",
           "tier": 5,
           "aliases": [
-            "mastic asphalt"
-          ]
+            "mastic asphalt",
+            "poured asphalt"
+          ],
+          "note": "Pourable, void-free asphalt used on steel bridge decks."
         },
         {
-          "name": "Hot in-place recycling",
+          "name": "Geocell base",
           "tier": 5,
           "aliases": [
-            "HIR"
-          ]
+            "geocell",
+            "cellular confinement"
+          ],
+          "note": "Honeycomb geosynthetic that confines granular base."
+        },
+        {
+          "name": "Prestressed concrete pavement",
+          "tier": 5,
+          "aliases": [
+            "post-tensioned pavement",
+            "PCP slab"
+          ],
+          "note": "Post-tensioned slabs allowing thinner pavement and fewer joints."
         }
       ]
     },
     {
-      "id": "tra-traffic-control-device-transportation-engineering",
+      "id": "tra-traffic-control-device",
       "topic": "transportation",
-      "text": "Name a traffic control device or transportation engineering term",
+      "text": "Name a traffic control device",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Stop sign",
+          "tier": 0
+        },
+        {
+          "name": "Traffic signal",
+          "tier": 0,
+          "aliases": [
+            "traffic light",
+            "stoplight",
+            "signal"
+          ]
+        },
+        {
+          "name": "Yield sign",
+          "tier": 0
+        },
+        {
+          "name": "Pavement markings",
+          "tier": 1,
+          "aliases": [
+            "road markings",
+            "lane markings",
+            "striping",
+            "lane lines"
+          ]
+        },
+        {
+          "name": "Speed limit sign",
+          "tier": 1,
+          "aliases": [
+            "speed limit"
+          ]
+        },
+        {
+          "name": "Crosswalk markings",
+          "tier": 1,
+          "aliases": [
+            "crosswalk",
+            "zebra crossing",
+            "marked crosswalk"
+          ]
+        },
+        {
+          "name": "Traffic cone",
+          "tier": 1,
+          "aliases": [
+            "cones",
+            "safety cone"
+          ]
+        },
+        {
+          "name": "Pedestrian signal",
+          "tier": 2,
+          "aliases": [
+            "walk signal",
+            "pedestrian signal head",
+            "countdown signal"
+          ]
+        },
+        {
+          "name": "Warning sign",
+          "tier": 2,
+          "aliases": [
+            "diamond sign"
+          ]
+        },
+        {
+          "name": "Guide sign",
+          "tier": 2,
+          "aliases": [
+            "directional sign",
+            "destination sign"
+          ]
+        },
+        {
+          "name": "Regulatory sign",
+          "tier": 2
+        },
+        {
+          "name": "Barricade",
+          "tier": 2,
+          "aliases": [
+            "Type III barricade"
+          ]
+        },
+        {
+          "name": "Drum",
+          "tier": 2,
+          "aliases": [
+            "channelizing drum",
+            "traffic drum",
+            "barrel"
+          ]
+        },
+        {
+          "name": "Flashing beacon",
+          "tier": 2,
+          "aliases": [
+            "flashing yellow beacon",
+            "warning beacon"
+          ]
+        },
+        {
+          "name": "Stop line",
+          "tier": 2,
+          "aliases": [
+            "stop bar",
+            "limit line"
+          ]
+        },
+        {
+          "name": "Railroad crossing gate",
+          "tier": 2,
+          "aliases": [
+            "crossing gate",
+            "gate arm",
+            "grade crossing gate"
+          ]
+        },
+        {
+          "name": "Crossbuck",
+          "tier": 3,
+          "aliases": [
+            "railroad crossbuck",
+            "crossbuck sign"
+          ],
+          "note": "X-shaped sign marking a highway-rail grade crossing."
+        },
+        {
+          "name": "Rectangular rapid flashing beacon",
+          "tier": 3,
+          "aliases": [
+            "RRFB"
+          ],
+          "note": "Pedestrian-activated LED beacons added to the MUTCD in 2023 (11th ed.)."
+        },
+        {
+          "name": "Pedestrian hybrid beacon",
+          "tier": 3,
+          "aliases": [
+            "PHB",
+            "HAWK",
+            "HAWK signal"
+          ],
+          "note": "Dark until a pedestrian pushes the button; then yellow, red, flashing red."
+        },
+        {
+          "name": "Raised pavement marker",
+          "tier": 3,
+          "aliases": [
+            "RPM",
+            "Botts' dots",
+            "cat's eyes",
+            "reflectors"
+          ],
+          "note": "Retroreflective or ceramic markers on the lane lines."
+        },
+        {
+          "name": "Delineator",
+          "tier": 3,
+          "aliases": [
+            "post delineator"
+          ],
+          "note": "Retroreflective post-mounted device outlining the roadway edge."
+        },
+        {
+          "name": "Chevron alignment sign",
+          "tier": 3,
+          "aliases": [
+            "chevron sign",
+            "chevrons"
+          ],
+          "note": "Guides drivers around a sharp curve."
+        },
+        {
+          "name": "Arrow board",
+          "tier": 3,
+          "aliases": [
+            "arrow panel",
+            "flashing arrow board"
+          ],
+          "note": "Lighted arrow directing traffic out of a closed lane."
+        },
+        {
+          "name": "Changeable message sign",
+          "tier": 3,
+          "aliases": [
+            "CMS",
+            "VMS",
+            "variable message sign",
+            "DMS",
+            "dynamic message sign",
+            "PCMS"
+          ],
+          "note": "Electronic sign whose message can be changed."
+        },
+        {
+          "name": "Edge line",
+          "tier": 3,
+          "aliases": [
+            "fog line"
+          ],
+          "note": "White line marking the right edge of the traveled way."
+        },
+        {
+          "name": "Centerline",
+          "tier": 3,
+          "aliases": [
+            "double yellow",
+            "double yellow line"
+          ],
+          "note": "Yellow line separating opposing traffic."
+        },
+        {
+          "name": "Lane-use control signal",
+          "tier": 3,
+          "aliases": [
+            "lane control signal",
+            "overhead lane signal",
+            "red X"
+          ],
+          "note": "Overhead green arrow or red X over each lane."
+        },
+        {
+          "name": "Object marker",
+          "tier": 3,
+          "note": "Marks obstructions in or near the roadway."
+        },
+        {
+          "name": "Yield line",
+          "tier": 3,
+          "aliases": [
+            "shark teeth",
+            "yield markings"
+          ],
+          "note": "Row of white triangles where vehicles must yield."
+        },
+        {
+          "name": "Flagger paddle",
+          "tier": 4,
+          "aliases": [
+            "STOP/SLOW paddle",
+            "stop slow paddle"
+          ],
+          "note": "Handheld sign used by work zone flaggers."
+        },
+        {
+          "name": "Shared lane marking",
+          "tier": 4,
+          "aliases": [
+            "sharrow"
+          ],
+          "note": "Bike-and-chevrons symbol in a lane shared by bikes and cars."
+        },
+        {
+          "name": "Bike box",
+          "tier": 4,
+          "aliases": [
+            "bicycle box",
+            "advanced stop line"
+          ],
+          "note": "Area ahead of the stop line where cyclists wait at a red light."
+        },
+        {
+          "name": "Tubular marker",
+          "tier": 4,
+          "note": "Flexible post used to channelize traffic."
+        },
+        {
+          "name": "Longitudinal channelizing device",
+          "tier": 4,
+          "aliases": [
+            "LCD",
+            "longitudinal channelizer"
+          ],
+          "note": "Continuous lightweight barrier-like device that channels traffic."
+        },
+        {
+          "name": "In-roadway warning lights",
+          "tier": 4,
+          "aliases": [
+            "in-pavement lights",
+            "flashing crosswalk lights"
+          ],
+          "note": "Flashing lights embedded across a crosswalk."
+        },
+        {
+          "name": "Green bike lane marking",
+          "tier": 4,
+          "aliases": [
+            "green bike lane",
+            "green pavement"
+          ],
+          "note": "Green-colored pavement for bike lanes, added in the 2023 MUTCD."
+        },
+        {
+          "name": "Opposing traffic lane divider",
+          "tier": 5,
+          "note": "Upright device separating opposing traffic in a work zone."
+        },
+        {
+          "name": "Vertical panel",
+          "tier": 5,
+          "note": "Striped panel used as a channelizing device."
+        },
+        {
+          "name": "Red bus lane marking",
+          "tier": 5,
+          "aliases": [
+            "red bus lane",
+            "red colored pavement"
+          ],
+          "note": "Red pavement for transit lanes, added in the 2023 MUTCD."
+        },
+        {
+          "name": "Word marking",
+          "tier": 5,
+          "aliases": [
+            "symbol markings"
+          ],
+          "note": "Pavement text such as STOP AHEAD or ONLY."
+        },
+        {
+          "name": "Gore markings",
+          "tier": 5,
+          "aliases": [
+            "gore chevrons",
+            "gore area markings"
+          ],
+          "note": "Chevron or diagonal markings in the gore of a ramp split."
+        }
+      ]
+    },
+    {
+      "id": "tra-road-functional-class",
+      "topic": "transportation",
+      "text": "Name a roadway functional class or a type of road",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Interstate",
+          "tier": 0,
+          "aliases": [
+            "interstate highway",
+            "interstate system"
+          ]
+        },
+        {
+          "name": "Freeway",
+          "tier": 0,
+          "aliases": [
+            "motorway",
+            "controlled-access highway"
+          ]
+        },
+        {
+          "name": "Arterial",
+          "tier": 0,
+          "aliases": [
+            "arterial road",
+            "arterial street"
+          ]
+        },
+        {
+          "name": "Local road",
+          "tier": 0,
+          "aliases": [
+            "local street",
+            "local"
+          ]
+        },
+        {
+          "name": "Collector",
+          "tier": 1,
+          "aliases": [
+            "collector road",
+            "collector street"
+          ]
+        },
+        {
+          "name": "Expressway",
+          "tier": 1
+        },
+        {
+          "name": "Principal arterial",
+          "tier": 1,
+          "aliases": [
+            "other principal arterial"
+          ]
+        },
+        {
+          "name": "Minor arterial",
+          "tier": 1
+        },
+        {
+          "name": "Major collector",
+          "tier": 2
+        },
+        {
+          "name": "Minor collector",
+          "tier": 2
+        },
+        {
+          "name": "Frontage road",
+          "tier": 2,
+          "aliases": [
+            "service road",
+            "access road"
+          ]
+        },
+        {
+          "name": "Toll road",
+          "tier": 2,
+          "aliases": [
+            "turnpike",
+            "tollway"
+          ]
+        },
+        {
+          "name": "Divided highway",
+          "tier": 2,
+          "aliases": [
+            "dual carriageway"
+          ]
+        },
+        {
+          "name": "Cul-de-sac",
+          "tier": 2
+        },
+        {
+          "name": "Alley",
+          "tier": 2,
+          "aliases": [
+            "alleyway"
+          ]
+        },
+        {
+          "name": "Parkway",
+          "tier": 2
+        },
+        {
+          "name": "Boulevard",
+          "tier": 2
+        },
+        {
+          "name": "Two-lane highway",
+          "tier": 2,
+          "aliases": [
+            "two-lane rural highway",
+            "rural two-lane road"
+          ]
+        },
+        {
+          "name": "Multilane highway",
+          "tier": 2
+        },
+        {
+          "name": "Other freeways and expressways",
+          "tier": 3,
+          "note": "FHWA functional class between Interstate and other principal arterial."
+        },
+        {
+          "name": "Beltway",
+          "tier": 3,
+          "aliases": [
+            "ring road",
+            "loop",
+            "beltline"
+          ],
+          "note": "Circumferential highway around a city."
+        },
+        {
+          "name": "Bypass",
+          "tier": 3,
+          "aliases": [
+            "bypass route"
+          ],
+          "note": "Route that carries through traffic around a town center."
+        },
+        {
+          "name": "Auxiliary interstate",
+          "tier": 3,
+          "aliases": [
+            "three-digit interstate",
+            "spur route"
+          ],
+          "note": "Three-digit route: odd first digit for spurs, even for loops."
+        },
+        {
+          "name": "US route",
+          "tier": 3,
+          "aliases": [
+            "US highway"
+          ]
+        },
+        {
+          "name": "State highway",
+          "tier": 3,
+          "aliases": [
+            "state route"
+          ]
+        },
+        {
+          "name": "County road",
+          "tier": 3
+        },
+        {
+          "name": "Collector-distributor road",
+          "tier": 3,
+          "aliases": [
+            "C-D road"
+          ],
+          "note": "Parallel roadway that separates weaving ramp traffic from the freeway mainline."
+        },
+        {
+          "name": "Woonerf",
+          "tier": 4,
+          "aliases": [
+            "living street",
+            "shared street"
+          ],
+          "note": "Dutch-style street shared by pedestrians, bikes and slow cars."
+        },
+        {
+          "name": "Complete street",
+          "tier": 4,
+          "note": "Street designed for all users and modes."
+        },
+        {
+          "name": "Bicycle boulevard",
+          "tier": 4,
+          "aliases": [
+            "neighborhood greenway",
+            "bike boulevard"
+          ],
+          "note": "Low-volume street prioritized for bicycles."
+        },
+        {
+          "name": "Low-volume road",
+          "tier": 4,
+          "aliases": [
+            "LVR"
+          ],
+          "note": "AASHTO: roads with ADT of 2,000 or less."
+        },
+        {
+          "name": "National Highway System",
+          "tier": 4,
+          "aliases": [
+            "NHS"
+          ],
+          "note": "Federal network of roads important to the economy and defense."
+        },
+        {
+          "name": "Scenic byway",
+          "tier": 4,
+          "aliases": [
+            "National Scenic Byway"
+          ]
+        },
+        {
+          "name": "Super 2",
+          "tier": 5,
+          "aliases": [
+            "super two",
+            "super-two highway"
+          ],
+          "note": "Two-lane highway with periodic passing lanes."
+        },
+        {
+          "name": "STRAHNET",
+          "tier": 5,
+          "aliases": [
+            "Strategic Highway Network"
+          ],
+          "note": "Defense-critical routes, part of the NHS."
+        },
+        {
+          "name": "Forest road",
+          "tier": 5,
+          "aliases": [
+            "forest service road"
+          ],
+          "note": "Low-standard road managed by the US Forest Service."
+        },
+        {
+          "name": "Section-line road",
+          "tier": 5,
+          "note": "Rural road following PLSS section lines."
+        }
+      ]
+    },
+    {
+      "id": "tra-traffic-calming",
+      "topic": "transportation",
+      "text": "Name a traffic calming measure",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Speed bump",
+          "tier": 0
+        },
+        {
+          "name": "Speed hump",
+          "tier": 0
+        },
+        {
+          "name": "Neighborhood traffic circle",
+          "tier": 1,
+          "aliases": [
+            "traffic circle",
+            "mini traffic circle"
+          ]
+        },
+        {
+          "name": "Roundabout",
+          "tier": 1
+        },
+        {
+          "name": "Speed table",
+          "tier": 1,
+          "aliases": [
+            "flat-top hump"
+          ]
+        },
+        {
+          "name": "Raised crosswalk",
+          "tier": 1
+        },
+        {
+          "name": "Chicane",
+          "tier": 1
+        },
+        {
+          "name": "Curb extension",
+          "tier": 1,
+          "aliases": [
+            "bulb-out",
+            "bump-out",
+            "nub"
+          ]
+        },
+        {
+          "name": "Road diet",
+          "tier": 2,
+          "aliases": [
+            "rechannelization",
+            "lane reduction"
+          ]
+        },
+        {
+          "name": "Lane narrowing",
+          "tier": 2,
+          "aliases": [
+            "narrow lanes",
+            "narrower lanes"
+          ]
+        },
+        {
+          "name": "Median island",
+          "tier": 2,
+          "aliases": [
+            "pedestrian refuge island",
+            "refuge island",
+            "center island"
+          ]
+        },
+        {
+          "name": "Diverter",
+          "tier": 2,
+          "aliases": [
+            "diagonal diverter",
+            "traffic diverter"
+          ]
+        },
+        {
+          "name": "Choker",
+          "tier": 2,
+          "aliases": [
+            "neckdown",
+            "pinch point",
+            "midblock narrowing"
+          ]
+        },
+        {
+          "name": "Speed cushion",
+          "tier": 2,
+          "aliases": [
+            "speed lump"
+          ]
+        },
+        {
+          "name": "Raised intersection",
+          "tier": 2,
+          "aliases": [
+            "intersection table",
+            "plateau"
+          ]
+        },
+        {
+          "name": "Speed feedback sign",
+          "tier": 2,
+          "aliases": [
+            "radar speed sign",
+            "driver feedback sign",
+            "your speed sign",
+            "dynamic speed display"
+          ]
+        },
+        {
+          "name": "Textured pavement",
+          "tier": 2,
+          "aliases": [
+            "stamped pavement",
+            "colored pavement"
+          ]
+        },
+        {
+          "name": "Half closure",
+          "tier": 3,
+          "aliases": [
+            "partial closure",
+            "semi-diverter"
+          ],
+          "note": "Blocks one direction of travel at an intersection."
+        },
+        {
+          "name": "Full street closure",
+          "tier": 3,
+          "aliases": [
+            "street closure",
+            "full closure"
+          ],
+          "note": "Barrier closing a street to through traffic."
+        },
+        {
+          "name": "Forced turn island",
+          "tier": 3,
+          "aliases": [
+            "forced-turn channelization",
+            "right-in right-out island"
+          ],
+          "note": "Island that prevents certain movements."
+        },
+        {
+          "name": "Lateral shift",
+          "tier": 3,
+          "note": "Lane alignment that jogs sideways to break up a straight shot."
+        },
+        {
+          "name": "Realigned intersection",
+          "tier": 3,
+          "aliases": [
+            "modified T"
+          ],
+          "note": "Reshapes a skewed or T intersection to slow turning traffic."
+        },
+        {
+          "name": "On-street parking",
+          "tier": 3,
+          "aliases": [
+            "parking lane"
+          ],
+          "note": "Parked cars narrow the effective roadway."
+        },
+        {
+          "name": "Gateway treatment",
+          "tier": 3,
+          "aliases": [
+            "gateway",
+            "entry treatment"
+          ],
+          "note": "Signs, landscaping or narrowing marking the entry to a slower area."
+        },
+        {
+          "name": "Tighter corner radii",
+          "tier": 3,
+          "aliases": [
+            "small curb radius",
+            "reduced curb radius",
+            "tight corner radius"
+          ],
+          "note": "Smaller curb return radii slow turning vehicles."
+        },
+        {
+          "name": "Transverse rumble strips",
+          "tier": 3,
+          "aliases": [
+            "rumble strips"
+          ],
+          "note": "Grooved or raised strips across the lane that alert drivers."
+        },
+        {
+          "name": "Optical speed bars",
+          "tier": 4,
+          "aliases": [
+            "perceptual markings",
+            "transverse bars",
+            "converging chevrons"
+          ],
+          "note": "Markings spaced closer and closer to create a sense of speed."
+        },
+        {
+          "name": "Hardened centerline",
+          "tier": 4,
+          "aliases": [
+            "left turn hardening",
+            "turn hardening"
+          ],
+          "note": "Curbs or posts on the centerline that slow left turns."
+        },
+        {
+          "name": "Mini-roundabout",
+          "tier": 4,
+          "note": "Small roundabout with a fully traversable central island."
+        },
+        {
+          "name": "Street trees",
+          "tier": 4,
+          "aliases": [
+            "tree planting"
+          ],
+          "note": "Vertical edge elements that make drivers slow down."
+        },
+        {
+          "name": "Woonerf",
+          "tier": 4,
+          "aliases": [
+            "living street",
+            "shared street"
+          ],
+          "note": "Street shared by pedestrians, cyclists and slow vehicles."
+        },
+        {
+          "name": "Modal filter",
+          "tier": 5,
+          "aliases": [
+            "filtered permeability",
+            "bike-only access"
+          ],
+          "note": "Barrier that lets bikes and pedestrians through but not cars."
+        },
+        {
+          "name": "Watts profile hump",
+          "tier": 5,
+          "aliases": [
+            "Watts hump",
+            "12-foot hump"
+          ],
+          "note": "Classic 12-ft circular-arc hump developed at the UK Transport Research Laboratory."
+        },
+        {
+          "name": "Sinusoidal speed hump",
+          "tier": 5,
+          "aliases": [
+            "sinusoidal hump"
+          ],
+          "note": "Gentler entry profile, more comfortable for cyclists."
+        },
+        {
+          "name": "Speed kidney",
+          "tier": 5,
+          "note": "Kidney-shaped humps that let a driver at the target speed steer a smooth line."
+        }
+      ]
+    },
+    {
+      "id": "tra-intersection-type-control",
+      "topic": "transportation",
+      "text": "Name an at-grade intersection type or form of intersection control",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Four-way stop",
+          "tier": 0,
+          "aliases": [
+            "all-way stop",
+            "AWSC",
+            "all-way stop control",
+            "4-way stop"
+          ]
+        },
+        {
+          "name": "Signalized intersection",
+          "tier": 0,
+          "aliases": [
+            "traffic signal",
+            "signal control",
+            "signalized"
+          ]
+        },
+        {
+          "name": "Roundabout",
+          "tier": 0,
+          "aliases": [
+            "modern roundabout"
+          ]
+        },
+        {
+          "name": "T-intersection",
+          "tier": 0,
+          "aliases": [
+            "three-leg intersection",
+            "tee intersection"
+          ]
+        },
+        {
+          "name": "Two-way stop",
+          "tier": 1,
+          "aliases": [
+            "TWSC",
+            "two-way stop control",
+            "minor-street stop control",
+            "2-way stop"
+          ]
+        },
+        {
+          "name": "Four-leg intersection",
+          "tier": 1,
+          "aliases": [
+            "cross intersection",
+            "four-legged intersection"
+          ]
+        },
+        {
+          "name": "Yield control",
+          "tier": 1,
+          "aliases": [
+            "yield-controlled intersection",
+            "yield sign"
+          ]
+        },
+        {
+          "name": "Uncontrolled intersection",
+          "tier": 1,
+          "aliases": [
+            "no control"
+          ]
+        },
+        {
+          "name": "Y-intersection",
+          "tier": 2,
+          "aliases": [
+            "wye intersection"
+          ]
+        },
+        {
+          "name": "Offset intersection",
+          "tier": 2,
+          "aliases": [
+            "staggered intersection",
+            "offset T"
+          ]
+        },
+        {
+          "name": "Skewed intersection",
+          "tier": 2,
+          "aliases": [
+            "skewed"
+          ]
+        },
+        {
+          "name": "Traffic circle",
+          "tier": 2,
+          "aliases": [
+            "rotary"
+          ]
+        },
+        {
+          "name": "Multileg intersection",
+          "tier": 2,
+          "aliases": [
+            "five-leg intersection"
+          ]
+        },
+        {
+          "name": "Channelized intersection",
+          "tier": 2,
+          "aliases": [
+            "slip lane",
+            "right-turn slip lane",
+            "channelized right turn"
+          ]
+        },
+        {
+          "name": "Median U-turn",
+          "tier": 3,
+          "aliases": [
+            "MUT",
+            "Michigan left",
+            "median U-turn intersection"
+          ],
+          "note": "Left turns made via a U-turn in the median beyond the intersection."
+        },
+        {
+          "name": "RCUT",
+          "tier": 3,
+          "aliases": [
+            "restricted crossing U-turn",
+            "superstreet",
+            "J-turn"
+          ],
+          "note": "Minor-street through and left traffic turns right, then makes a U-turn."
+        },
+        {
+          "name": "Continuous flow intersection",
+          "tier": 3,
+          "aliases": [
+            "CFI",
+            "displaced left turn",
+            "DLT"
+          ],
+          "note": "Left turns cross opposing lanes before the main intersection."
+        },
+        {
+          "name": "Jughandle",
+          "tier": 3,
+          "note": "Ramp on the right that replaces a direct left turn."
+        },
+        {
+          "name": "Mini-roundabout",
+          "tier": 3,
+          "note": "Small roundabout with a fully traversable central island."
+        },
+        {
+          "name": "Multilane roundabout",
+          "tier": 3,
+          "aliases": [
+            "two-lane roundabout",
+            "dual-lane roundabout"
+          ],
+          "note": "Roundabout with two or more circulating lanes."
+        },
+        {
+          "name": "Quadrant roadway intersection",
+          "tier": 3,
+          "aliases": [
+            "QR intersection",
+            "quadrant intersection"
+          ],
+          "note": "Connector road in one quadrant carries the left turns."
+        },
+        {
+          "name": "Continuous green T",
+          "tier": 4,
+          "aliases": [
+            "green T",
+            "seagull intersection"
+          ],
+          "note": "Through lanes on the top of the T never stop."
+        },
+        {
+          "name": "Turbo roundabout",
+          "tier": 4,
+          "note": "Spiral multilane roundabout with raised lane dividers."
+        },
+        {
+          "name": "Bowtie intersection",
+          "tier": 4,
+          "aliases": [
+            "bowtie"
+          ],
+          "note": "Roundabouts on the cross street handle the left turns."
+        },
+        {
+          "name": "Peanut roundabout",
+          "tier": 4,
+          "aliases": [
+            "peanut"
+          ],
+          "note": "Two linked teardrop roundabouts."
+        },
+        {
+          "name": "Intersection control beacon",
+          "tier": 4,
+          "aliases": [
+            "flashing red beacon",
+            "overhead flashing beacon"
+          ],
+          "note": "Flashing beacon over the intersection, red for stop control."
+        },
+        {
+          "name": "Echelon intersection",
+          "tier": 4,
+          "aliases": [
+            "elevated intersection"
+          ],
+          "note": "Two approaches raised to a second level so each runs two-phase."
+        },
+        {
+          "name": "Thru-cut",
+          "tier": 5,
+          "aliases": [
+            "thru-cut intersection",
+            "through cut"
+          ],
+          "note": "Restricts through movements from the minor street, usually at a signal."
+        },
+        {
+          "name": "Through-about",
+          "tier": 5,
+          "aliases": [
+            "hamburger roundabout"
+          ],
+          "note": "Main road cuts straight through the central island, with signals."
+        },
+        {
+          "name": "Partial displaced left turn",
+          "tier": 5,
+          "aliases": [
+            "partial CFI",
+            "partial DLT"
+          ],
+          "note": "Displaced lefts on only the major-road approaches."
+        },
+        {
+          "name": "Signalized roundabout",
+          "tier": 5,
+          "aliases": [
+            "signal-controlled roundabout"
+          ],
+          "note": "Signals at the entries of a large roundabout; common in the UK."
+        }
+      ]
+    },
+    {
+      "id": "tra-traffic-flow-parameter",
+      "topic": "transportation",
+      "text": "Name a traffic flow parameter or traffic volume measure",
       "difficulty": "fe",
       "fe": [
         "transportation"
@@ -287,357 +1514,4906 @@
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Traffic signal",
+          "name": "Flow rate",
           "tier": 0,
           "aliases": [
-            "traffic light",
-            "stoplight"
+            "flow",
+            "traffic flow",
+            "q",
+            "traffic volume",
+            "volume"
           ]
         },
         {
-          "name": "Stop sign",
-          "tier": 0
-        },
-        {
-          "name": "Roundabout",
+          "name": "Density",
           "tier": 0,
           "aliases": [
-            "traffic circle"
+            "k",
+            "concentration",
+            "traffic density"
           ]
         },
         {
-          "name": "Speed limit",
-          "tier": 0
+          "name": "Speed",
+          "tier": 0,
+          "aliases": [
+            "traffic speed"
+          ]
         },
+        {
+          "name": "Headway",
+          "tier": 1,
+          "aliases": [
+            "time headway"
+          ]
+        },
+        {
+          "name": "Spacing",
+          "tier": 1,
+          "aliases": [
+            "space headway"
+          ]
+        },
+        {
+          "name": "Capacity",
+          "tier": 1
+        },
+        {
+          "name": "AADT",
+          "tier": 1,
+          "aliases": [
+            "annual average daily traffic"
+          ]
+        },
+        {
+          "name": "Free-flow speed",
+          "tier": 1,
+          "aliases": [
+            "FFS"
+          ]
+        },
+        {
+          "name": "ADT",
+          "tier": 2,
+          "aliases": [
+            "average daily traffic"
+          ]
+        },
+        {
+          "name": "Jam density",
+          "tier": 2,
+          "aliases": [
+            "kj"
+          ]
+        },
+        {
+          "name": "Space mean speed",
+          "tier": 2,
+          "aliases": [
+            "SMS"
+          ]
+        },
+        {
+          "name": "Time mean speed",
+          "tier": 2,
+          "aliases": [
+            "TMS"
+          ]
+        },
+        {
+          "name": "Occupancy",
+          "tier": 2,
+          "aliases": [
+            "lane occupancy",
+            "detector occupancy"
+          ]
+        },
+        {
+          "name": "Design hourly volume",
+          "tier": 2,
+          "aliases": [
+            "DHV",
+            "design hour volume"
+          ]
+        },
+        {
+          "name": "Peak hour volume",
+          "tier": 2,
+          "aliases": [
+            "PHV"
+          ]
+        },
+        {
+          "name": "Critical density",
+          "tier": 2,
+          "aliases": [
+            "optimum density",
+            "kc"
+          ]
+        },
+        {
+          "name": "85th percentile speed",
+          "tier": 2,
+          "aliases": [
+            "V85",
+            "operating speed"
+          ]
+        },
+        {
+          "name": "K-factor",
+          "tier": 3,
+          "aliases": [
+            "design hour factor"
+          ],
+          "note": "Share of AADT in the design hour."
+        },
+        {
+          "name": "Directional distribution factor",
+          "tier": 3,
+          "aliases": [
+            "D-factor",
+            "directional split"
+          ],
+          "note": "Share of design hour traffic in the peak direction."
+        },
+        {
+          "name": "Optimum speed",
+          "tier": 3,
+          "aliases": [
+            "critical speed",
+            "uc"
+          ],
+          "note": "Speed at which flow reaches capacity."
+        },
+        {
+          "name": "Shockwave speed",
+          "tier": 3,
+          "aliases": [
+            "wave speed",
+            "shock wave"
+          ],
+          "note": "Speed of the boundary between two traffic states."
+        },
+        {
+          "name": "30th highest hour",
+          "tier": 3,
+          "aliases": [
+            "thirtieth highest hour",
+            "30HV"
+          ],
+          "note": "Hourly volume exceeded only 29 hours a year; classic design hour."
+        },
+        {
+          "name": "Percent trucks",
+          "tier": 3,
+          "aliases": [
+            "truck percentage",
+            "percent heavy vehicles"
+          ],
+          "note": "Share of heavy vehicles in the stream."
+        },
+        {
+          "name": "Arrival rate",
+          "tier": 3,
+          "aliases": [
+            "lambda"
+          ],
+          "note": "Vehicles per unit time arriving at a queue."
+        },
+        {
+          "name": "Vehicle miles traveled",
+          "tier": 3,
+          "aliases": [
+            "VMT"
+          ],
+          "note": "Total distance driven by all vehicles on a network."
+        },
+        {
+          "name": "Gap",
+          "tier": 3,
+          "aliases": [
+            "time gap"
+          ],
+          "note": "Time between the rear of one vehicle and the front of the next."
+        },
+        {
+          "name": "Seasonal adjustment factor",
+          "tier": 4,
+          "aliases": [
+            "seasonal factor",
+            "monthly factor"
+          ],
+          "note": "Converts a short count to AADT."
+        },
+        {
+          "name": "Day-of-week factor",
+          "tier": 4,
+          "aliases": [
+            "daily factor"
+          ]
+        },
+        {
+          "name": "Axle correction factor",
+          "tier": 4,
+          "aliases": [
+            "axle factor"
+          ],
+          "note": "Converts axle hits from a road tube to vehicles."
+        },
+        {
+          "name": "Vehicle hours traveled",
+          "tier": 4,
+          "aliases": [
+            "VHT"
+          ]
+        },
+        {
+          "name": "Capacity drop",
+          "tier": 4,
+          "note": "Discharge flow falls once a bottleneck breaks down."
+        },
+        {
+          "name": "Pace",
+          "tier": 4,
+          "aliases": [
+            "10 mph pace"
+          ],
+          "note": "The 10-mph range holding the most vehicles in a spot speed study."
+        },
+        {
+          "name": "Truck AADT",
+          "tier": 4,
+          "aliases": [
+            "AADTT"
+          ],
+          "note": "Annual average daily truck traffic."
+        },
+        {
+          "name": "Clearance",
+          "tier": 5,
+          "note": "Gap measured from rear bumper to front bumper, in time or distance."
+        },
+        {
+          "name": "Travel time index",
+          "tier": 5,
+          "aliases": [
+            "TTI"
+          ],
+          "note": "Peak travel time divided by free-flow travel time."
+        },
+        {
+          "name": "Planning time index",
+          "tier": 5,
+          "aliases": [
+            "PTI"
+          ],
+          "note": "95th-percentile travel time over free-flow travel time."
+        },
+        {
+          "name": "Edie's generalized definitions",
+          "tier": 5,
+          "aliases": [
+            "Edie"
+          ],
+          "note": "Defines flow and density over a time-space region."
+        },
+        {
+          "name": "Hourly expansion factor",
+          "tier": 5,
+          "note": "Expands a short count to a full hour or day."
+        }
+      ]
+    },
+    {
+      "id": "tra-hcm-concept",
+      "topic": "transportation",
+      "text": "Name a Highway Capacity Manual (HCM) concept or performance measure",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
         {
           "name": "Level of service",
-          "tier": 1,
+          "tier": 0,
           "aliases": [
             "LOS"
           ]
         },
         {
-          "name": "Crosswalk",
-          "tier": 2
-        },
-        {
-          "name": "Rumble strips",
-          "tier": 2
-        },
-        {
-          "name": "Guardrail",
-          "tier": 2,
-          "aliases": [
-            "guide rail"
-          ]
-        },
-        {
-          "name": "Median barrier",
-          "tier": 2,
-          "aliases": [
-            "Jersey barrier",
-            "median"
-          ]
-        },
-        {
-          "name": "Speed hump",
-          "tier": 2,
-          "aliases": [
-            "speed bump"
-          ]
-        },
-        {
-          "name": "Cloverleaf interchange",
-          "tier": 2,
-          "aliases": [
-            "interchange",
-            "cloverleaf"
-          ]
-        },
-        {
-          "name": "Ramp",
-          "tier": 2,
-          "aliases": [
-            "on-ramp",
-            "off-ramp"
-          ]
-        },
-        {
-          "name": "Average daily traffic",
-          "tier": 2,
-          "aliases": [
-            "AADT",
-            "ADT"
-          ]
-        },
-        {
           "name": "Peak hour factor",
-          "tier": 2,
+          "tier": 0,
           "aliases": [
-            "PHF",
-            "peak hour"
+            "PHF"
           ]
         },
         {
-          "name": "Stopping sight distance",
-          "tier": 2,
+          "name": "Volume-to-capacity ratio",
+          "tier": 0,
           "aliases": [
-            "sight distance",
-            "SSD"
+            "v/c",
+            "v/c ratio"
           ]
         },
         {
-          "name": "Superelevation",
+          "name": "Control delay",
+          "tier": 1,
+          "aliases": [
+            "delay"
+          ]
+        },
+        {
+          "name": "Capacity",
+          "tier": 1
+        },
+        {
+          "name": "Free-flow speed",
+          "tier": 1,
+          "aliases": [
+            "FFS"
+          ]
+        },
+        {
+          "name": "Density",
+          "tier": 1,
+          "aliases": [
+            "pc/mi/ln"
+          ]
+        },
+        {
+          "name": "Passenger car equivalent",
+          "tier": 2,
+          "aliases": [
+            "PCE",
+            "ET"
+          ]
+        },
+        {
+          "name": "Heavy vehicle adjustment factor",
+          "tier": 2,
+          "aliases": [
+            "fHV",
+            "heavy vehicle factor"
+          ]
+        },
+        {
+          "name": "Base free-flow speed",
+          "tier": 2,
+          "aliases": [
+            "BFFS"
+          ]
+        },
+        {
+          "name": "Basic freeway segment",
+          "tier": 2,
+          "aliases": [
+            "basic freeway"
+          ]
+        },
+        {
+          "name": "Weaving segment",
+          "tier": 2,
+          "aliases": [
+            "weaving",
+            "weave"
+          ]
+        },
+        {
+          "name": "Merge and diverge segment",
+          "tier": 2,
+          "aliases": [
+            "ramp junction",
+            "merge segment",
+            "diverge segment"
+          ]
+        },
+        {
+          "name": "Two-lane highway",
           "tier": 2
         },
         {
-          "name": "Vertical curve",
-          "tier": 2,
-          "aliases": [
-            "crest curve",
-            "sag curve"
-          ]
-        },
-        {
-          "name": "Horizontal curve",
+          "name": "Multilane highway",
           "tier": 2
         },
         {
-          "name": "Diverging diamond interchange",
-          "tier": 3,
+          "name": "Uninterrupted flow",
+          "tier": 2,
           "aliases": [
-            "DDI"
+            "uninterrupted flow facility"
           ]
         },
         {
-          "name": "Single-point urban interchange",
-          "tier": 3,
+          "name": "Interrupted flow",
+          "tier": 2,
           "aliases": [
-            "SPUI"
+            "interrupted flow facility"
           ]
         },
         {
-          "name": "HOV lane",
+          "name": "Service flow rate",
           "tier": 3,
           "aliases": [
-            "carpool lane"
+            "SF",
+            "service volume"
+          ],
+          "note": "Maximum flow rate for a given level of service."
+        },
+        {
+          "name": "Demand-to-capacity ratio",
+          "tier": 3,
+          "aliases": [
+            "d/c"
+          ],
+          "note": "Uses demand rather than measured volume."
+        },
+        {
+          "name": "Analysis period",
+          "tier": 3,
+          "aliases": [
+            "15-minute analysis period"
+          ],
+          "note": "Usually the peak 15 minutes."
+        },
+        {
+          "name": "Percent time-spent-following",
+          "tier": 3,
+          "aliases": [
+            "PTSF"
+          ],
+          "note": "Two-lane highway measure used before HCM6."
+        },
+        {
+          "name": "Average travel speed",
+          "tier": 3,
+          "aliases": [
+            "ATS"
+          ],
+          "note": "Two-lane highway measure used before HCM6."
+        },
+        {
+          "name": "Lane width adjustment",
+          "tier": 3,
+          "aliases": [
+            "fLW"
+          ],
+          "note": "Free-flow speed reduction for lanes narrower than 12 ft."
+        },
+        {
+          "name": "Lateral clearance adjustment",
+          "tier": 3,
+          "aliases": [
+            "fLC",
+            "total lateral clearance",
+            "TLC"
+          ],
+          "note": "Speed reduction for obstructions close to the traveled way."
+        },
+        {
+          "name": "Base conditions",
+          "tier": 3,
+          "aliases": [
+            "ideal conditions"
+          ],
+          "note": "Good weather, 12-ft lanes, no heavy vehicles, familiar drivers."
+        },
+        {
+          "name": "Speed-flow curve",
+          "tier": 3,
+          "aliases": [
+            "speed-flow relationship"
+          ],
+          "note": "HCM curve of speed versus flow rate."
+        },
+        {
+          "name": "Follower density",
+          "tier": 4,
+          "aliases": [
+            "FD"
+          ],
+          "note": "HCM6 two-lane highway service measure."
+        },
+        {
+          "name": "Percent followers",
+          "tier": 4,
+          "aliases": [
+            "PF"
+          ],
+          "note": "Share of vehicles in a following platoon; used on two-lane highways."
+        },
+        {
+          "name": "Driver population factor",
+          "tier": 4,
+          "aliases": [
+            "fp"
+          ],
+          "note": "Adjusts for unfamiliar drivers."
+        },
+        {
+          "name": "Total ramp density",
+          "tier": 4,
+          "aliases": [
+            "TRD"
+          ],
+          "note": "Ramps per mile; reduces freeway free-flow speed."
+        },
+        {
+          "name": "Influence area",
+          "tier": 4,
+          "aliases": [
+            "ramp influence area"
+          ],
+          "note": "1,500-ft area where merge or diverge affects lanes 1 and 2."
+        },
+        {
+          "name": "Pedestrian space",
+          "tier": 4,
+          "aliases": [
+            "ped space"
+          ],
+          "note": "Square feet per pedestrian; a pedestrian LOS measure."
+        },
+        {
+          "name": "Bicycle LOS",
+          "tier": 4,
+          "aliases": [
+            "bicycle level of service",
+            "BLOS"
           ]
         },
         {
-          "name": "Bus rapid transit",
-          "tier": 3,
+          "name": "Travel time reliability",
+          "tier": 4,
           "aliases": [
-            "BRT"
+            "reliability"
           ]
         },
         {
-          "name": "Ramp metering",
-          "tier": 3,
+          "name": "Uniform delay",
+          "tier": 5,
           "aliases": [
-            "ramp meter"
+            "d1"
+          ],
+          "note": "Delay if arrivals were perfectly uniform."
+        },
+        {
+          "name": "Incremental delay",
+          "tier": 5,
+          "aliases": [
+            "d2"
+          ],
+          "note": "Delay from random arrivals and oversaturation."
+        },
+        {
+          "name": "Initial queue delay",
+          "tier": 5,
+          "aliases": [
+            "d3"
+          ],
+          "note": "Delay from a queue left over from the prior period."
+        },
+        {
+          "name": "Lane utilization adjustment factor",
+          "tier": 5,
+          "aliases": [
+            "fLU"
+          ],
+          "note": "Accounts for uneven use of lanes in a lane group."
+        },
+        {
+          "name": "Breakpoint",
+          "tier": 5,
+          "aliases": [
+            "speed-flow breakpoint"
+          ],
+          "note": "Flow rate where freeway speed starts to drop below FFS."
+        }
+      ]
+    },
+    {
+      "id": "tra-signal-timing-term",
+      "topic": "transportation",
+      "text": "Name a traffic signal timing term",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Cycle length",
+          "tier": 0,
+          "aliases": [
+            "cycle",
+            "C"
           ]
         },
         {
-          "name": "Chicane",
-          "tier": 3
-        },
-        {
-          "name": "Curb extension",
-          "tier": 3,
+          "name": "Green time",
+          "tier": 0,
           "aliases": [
-            "bulb-out",
-            "bump-out"
+            "green",
+            "green interval"
           ]
         },
         {
-          "name": "Road diet",
-          "tier": 3
+          "name": "Yellow change interval",
+          "tier": 0,
+          "aliases": [
+            "yellow",
+            "amber",
+            "yellow time",
+            "yellow interval",
+            "change interval"
+          ]
         },
         {
-          "name": "Rectangular rapid flashing beacon",
+          "name": "Red clearance interval",
+          "tier": 1,
+          "aliases": [
+            "all-red",
+            "red clearance",
+            "all-red interval"
+          ]
+        },
+        {
+          "name": "Phase",
+          "tier": 1,
+          "aliases": [
+            "signal phase"
+          ]
+        },
+        {
+          "name": "Protected left turn",
+          "tier": 1,
+          "aliases": [
+            "protected left",
+            "protected phase",
+            "green arrow"
+          ]
+        },
+        {
+          "name": "Permitted left turn",
+          "tier": 1,
+          "aliases": [
+            "permitted left",
+            "permissive left"
+          ]
+        },
+        {
+          "name": "Lost time",
+          "tier": 2,
+          "aliases": [
+            "total lost time",
+            "tL"
+          ]
+        },
+        {
+          "name": "Start-up lost time",
+          "tier": 2
+        },
+        {
+          "name": "Clearance lost time",
+          "tier": 2,
+          "note": "Part of yellow and all-red not used by vehicles."
+        },
+        {
+          "name": "Effective green time",
+          "tier": 2,
+          "aliases": [
+            "effective green",
+            "g"
+          ]
+        },
+        {
+          "name": "Saturation flow rate",
+          "tier": 2,
+          "aliases": [
+            "saturation flow",
+            "s"
+          ]
+        },
+        {
+          "name": "Saturation headway",
+          "tier": 2
+        },
+        {
+          "name": "Offset",
+          "tier": 2,
+          "note": "Time between a reference point in one signal's cycle and the next signal's."
+        },
+        {
+          "name": "Split",
+          "tier": 2,
+          "aliases": [
+            "phase split"
+          ]
+        },
+        {
+          "name": "Pretimed control",
+          "tier": 2,
+          "aliases": [
+            "pretimed",
+            "fixed-time",
+            "fixed time control"
+          ]
+        },
+        {
+          "name": "Actuated control",
+          "tier": 2,
+          "aliases": [
+            "actuated",
+            "fully actuated",
+            "semi-actuated"
+          ]
+        },
+        {
+          "name": "Signal coordination",
+          "tier": 2,
+          "aliases": [
+            "coordination",
+            "coordinated signals",
+            "green wave",
+            "progression"
+          ]
+        },
+        {
+          "name": "Webster's optimum cycle",
+          "tier": 2,
+          "aliases": [
+            "Webster's formula",
+            "Webster",
+            "Webster's equation",
+            "optimum cycle length"
+          ]
+        },
+        {
+          "name": "Pedestrian clearance interval",
+          "tier": 2,
+          "aliases": [
+            "flashing don't walk",
+            "FDW",
+            "ped clearance"
+          ]
+        },
+        {
+          "name": "Walk interval",
+          "tier": 2,
+          "aliases": [
+            "walk"
+          ]
+        },
+        {
+          "name": "Critical lane group",
           "tier": 3,
           "aliases": [
-            "RRFB",
-            "pedestrian hybrid beacon",
-            "HAWK"
-          ]
+            "critical movement",
+            "critical lane volume",
+            "CLV"
+          ],
+          "note": "Movement with the highest flow ratio in each phase."
+        },
+        {
+          "name": "Flow ratio",
+          "tier": 3,
+          "aliases": [
+            "v/s ratio",
+            "critical v/s",
+            "y"
+          ],
+          "note": "Volume divided by saturation flow."
+        },
+        {
+          "name": "Protected-permitted",
+          "tier": 3,
+          "aliases": [
+            "protected/permitted",
+            "prot-perm",
+            "permitted-protected"
+          ],
+          "note": "Left turn with a green arrow plus a permitted period."
         },
         {
           "name": "Leading pedestrian interval",
           "tier": 3,
           "aliases": [
             "LPI"
+          ],
+          "note": "Walk starts a few seconds before parallel vehicles get green."
+        },
+        {
+          "name": "Flashing yellow arrow",
+          "tier": 3,
+          "aliases": [
+            "FYA"
+          ],
+          "note": "Permissive left-turn display: turn after yielding."
+        },
+        {
+          "name": "Lead-lag phasing",
+          "tier": 3,
+          "aliases": [
+            "lead-lag",
+            "lagging left",
+            "leading left"
+          ],
+          "note": "Opposing lefts run at different points in the cycle."
+        },
+        {
+          "name": "Ring-barrier diagram",
+          "tier": 3,
+          "aliases": [
+            "ring and barrier",
+            "NEMA phasing",
+            "dual ring"
+          ],
+          "note": "Standard eight-phase controller structure."
+        },
+        {
+          "name": "Time-space diagram",
+          "tier": 3,
+          "note": "Plots signal states along a corridor to design progression."
+        },
+        {
+          "name": "Bandwidth",
+          "tier": 3,
+          "aliases": [
+            "progression band",
+            "through band"
+          ],
+          "note": "Width of the green band in a time-space diagram."
+        },
+        {
+          "name": "Passage time",
+          "tier": 3,
+          "aliases": [
+            "vehicle extension",
+            "gap time",
+            "unit extension"
+          ],
+          "note": "Green added per detector actuation."
+        },
+        {
+          "name": "Minimum green",
+          "tier": 3,
+          "aliases": [
+            "min green"
           ]
         },
         {
-          "name": "Raised pavement markers",
+          "name": "Maximum green",
           "tier": 3,
           "aliases": [
-            "Botts' dots",
-            "delineators"
+            "max green"
+          ]
+        },
+        {
+          "name": "Dilemma zone",
+          "tier": 3,
+          "aliases": [
+            "option zone"
+          ],
+          "note": "Area where a driver can neither stop nor clear the intersection at onset of yellow."
+        },
+        {
+          "name": "Preemption",
+          "tier": 3,
+          "aliases": [
+            "railroad preemption",
+            "emergency vehicle preemption"
+          ],
+          "note": "Overrides normal operation for trains or emergency vehicles."
+        },
+        {
+          "name": "Recall",
+          "tier": 4,
+          "aliases": [
+            "minimum recall",
+            "max recall",
+            "ped recall"
+          ],
+          "note": "Places a call for a phase every cycle without detection."
+        },
+        {
+          "name": "Gap out",
+          "tier": 4,
+          "note": "Phase ends because the passage timer expired."
+        },
+        {
+          "name": "Max out",
+          "tier": 4,
+          "note": "Phase ends because it hit maximum green."
+        },
+        {
+          "name": "Transit signal priority",
+          "tier": 4,
+          "aliases": [
+            "TSP",
+            "signal priority"
+          ],
+          "note": "Extends green or truncates red for buses."
+        },
+        {
+          "name": "Exclusive pedestrian phase",
+          "tier": 4,
+          "aliases": [
+            "pedestrian scramble",
+            "Barnes dance",
+            "scramble"
+          ],
+          "note": "All vehicles stop so pedestrians cross in any direction."
+        },
+        {
+          "name": "Adaptive signal control",
+          "tier": 4,
+          "aliases": [
+            "adaptive control",
+            "ASCT",
+            "SCOOT",
+            "SCATS"
+          ],
+          "note": "Timings adjust in real time to detected demand."
+        },
+        {
+          "name": "Yellow trap",
+          "tier": 5,
+          "aliases": [
+            "left-turn trap",
+            "lagging left trap"
+          ],
+          "note": "Permissive left driver thinks opposing traffic is also stopping."
+        },
+        {
+          "name": "Force-off",
+          "tier": 5,
+          "note": "Point in a coordinated cycle where a phase must end."
+        },
+        {
+          "name": "Volume-density control",
+          "tier": 5,
+          "aliases": [
+            "gap reduction",
+            "added initial"
+          ],
+          "note": "Actuated features that shrink the gap or add initial green."
+        },
+        {
+          "name": "Overlap",
+          "tier": 5,
+          "aliases": [
+            "overlap phase"
+          ],
+          "note": "Signal output tied to two or more phases."
+        },
+        {
+          "name": "Double cycling",
+          "tier": 5,
+          "aliases": [
+            "half cycle"
+          ],
+          "note": "Running an intersection at half the corridor cycle."
+        }
+      ]
+    },
+    {
+      "id": "tra-curve-element",
+      "topic": "transportation",
+      "text": "Name an element or point of a highway horizontal or vertical curve",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Radius",
+          "tier": 0,
+          "aliases": [
+            "R",
+            "radius of curve"
+          ]
+        },
+        {
+          "name": "Point of curvature",
+          "tier": 0,
+          "aliases": [
+            "PC",
+            "BC",
+            "beginning of curve"
+          ]
+        },
+        {
+          "name": "Point of tangency",
+          "tier": 0,
+          "aliases": [
+            "PT",
+            "EC",
+            "end of curve"
+          ]
+        },
+        {
+          "name": "Point of intersection",
+          "tier": 1,
+          "aliases": [
+            "PI"
+          ]
+        },
+        {
+          "name": "Length of curve",
+          "tier": 1,
+          "aliases": [
+            "L",
+            "curve length"
+          ]
+        },
+        {
+          "name": "Tangent length",
+          "tier": 1,
+          "aliases": [
+            "T",
+            "tangent distance"
+          ]
+        },
+        {
+          "name": "Tangent grade",
+          "tier": 1,
+          "aliases": [
+            "grade",
+            "g1",
+            "g2",
+            "initial grade",
+            "final grade"
+          ]
+        },
+        {
+          "name": "PVI",
+          "tier": 1,
+          "aliases": [
+            "point of vertical intersection",
+            "VPI"
+          ]
+        },
+        {
+          "name": "Degree of curve",
+          "tier": 2,
+          "aliases": [
+            "D",
+            "degree of curvature"
+          ]
+        },
+        {
+          "name": "Deflection angle",
+          "tier": 2,
+          "aliases": [
+            "intersection angle",
+            "central angle",
+            "delta",
+            "I"
+          ]
+        },
+        {
+          "name": "Long chord",
+          "tier": 2,
+          "aliases": [
+            "LC",
+            "chord length"
+          ]
+        },
+        {
+          "name": "Middle ordinate",
+          "tier": 2,
+          "aliases": [
+            "M",
+            "middle ordinate distance"
+          ]
+        },
+        {
+          "name": "External distance",
+          "tier": 2,
+          "aliases": [
+            "E",
+            "external"
+          ]
+        },
+        {
+          "name": "BVC",
+          "tier": 2,
+          "aliases": [
+            "PVC",
+            "beginning of vertical curve",
+            "point of vertical curvature"
+          ]
+        },
+        {
+          "name": "EVC",
+          "tier": 2,
+          "aliases": [
+            "PVT",
+            "end of vertical curve",
+            "point of vertical tangency"
+          ]
+        },
+        {
+          "name": "K value",
+          "tier": 2,
+          "aliases": [
+            "K",
+            "rate of vertical curvature"
+          ]
+        },
+        {
+          "name": "Algebraic difference in grades",
+          "tier": 2,
+          "aliases": [
+            "A",
+            "algebraic grade difference"
+          ]
+        },
+        {
+          "name": "Crest curve",
+          "tier": 2,
+          "aliases": [
+            "crest vertical curve",
+            "summit curve"
+          ]
+        },
+        {
+          "name": "Sag curve",
+          "tier": 2,
+          "aliases": [
+            "sag vertical curve",
+            "valley curve"
+          ]
+        },
+        {
+          "name": "High point",
+          "tier": 3,
+          "aliases": [
+            "turning point",
+            "highest point"
+          ],
+          "note": "Where the crest curve's slope is zero; locate it for drainage."
+        },
+        {
+          "name": "Low point",
+          "tier": 3,
+          "aliases": [
+            "lowest point"
+          ],
+          "note": "Where the sag curve's slope is zero; locate the inlet here."
+        },
+        {
+          "name": "Tangent offset",
+          "tier": 3,
+          "aliases": [
+            "vertical offset"
+          ],
+          "note": "Vertical distance from the tangent line to the curve."
+        },
+        {
+          "name": "Rate of change of grade",
+          "tier": 3,
+          "aliases": [
+            "r"
+          ],
+          "note": "(g2 - g1)/L, constant along a parabolic curve."
+        },
+        {
+          "name": "Spiral curve",
+          "tier": 3,
+          "aliases": [
+            "spiral",
+            "transition curve",
+            "clothoid",
+            "Euler spiral"
+          ],
+          "note": "Curve whose radius changes linearly with length."
+        },
+        {
+          "name": "Compound curve",
+          "tier": 3,
+          "aliases": [
+            "PCC",
+            "point of compound curvature"
+          ],
+          "note": "Two curves in the same direction with different radii."
+        },
+        {
+          "name": "Reverse curve",
+          "tier": 3,
+          "aliases": [
+            "PRC",
+            "point of reverse curvature",
+            "S-curve"
+          ],
+          "note": "Two curves bending in opposite directions."
+        },
+        {
+          "name": "Equal-tangent parabola",
+          "tier": 3,
+          "aliases": [
+            "symmetrical vertical curve",
+            "parabolic curve"
+          ],
+          "note": "Standard vertical curve: PVI is midway along the curve."
+        },
+        {
+          "name": "Back tangent",
+          "tier": 3,
+          "note": "Tangent before the curve when stationing ahead."
+        },
+        {
+          "name": "Forward tangent",
+          "tier": 3,
+          "aliases": [
+            "ahead tangent"
+          ],
+          "note": "Tangent after the curve when stationing ahead."
+        },
+        {
+          "name": "Arc definition",
+          "tier": 4,
+          "aliases": [
+            "arc basis"
+          ],
+          "note": "D is the central angle subtended by a 100-ft arc; used in highway work."
+        },
+        {
+          "name": "Chord definition",
+          "tier": 4,
+          "aliases": [
+            "chord basis"
+          ],
+          "note": "D is the central angle subtended by a 100-ft chord; used for railroads."
+        },
+        {
+          "name": "Unequal-tangent curve",
+          "tier": 4,
+          "aliases": [
+            "asymmetrical vertical curve",
+            "unsymmetrical vertical curve"
+          ],
+          "note": "Vertical curve with different tangent lengths on each side of the PVI."
+        },
+        {
+          "name": "Subchord",
+          "tier": 4,
+          "note": "Short chord from the PC to the first full station."
+        },
+        {
+          "name": "TS point",
+          "tier": 4,
+          "aliases": [
+            "tangent to spiral"
+          ],
+          "note": "Where the spiral leaves the tangent."
+        },
+        {
+          "name": "SC point",
+          "tier": 4,
+          "aliases": [
+            "spiral to curve"
+          ],
+          "note": "Where the spiral meets the circular curve."
+        },
+        {
+          "name": "Broken-back curve",
+          "tier": 5,
+          "note": "Two same-direction curves joined by a short tangent; avoided in design."
+        },
+        {
+          "name": "Spiral angle",
+          "tier": 5,
+          "aliases": [
+            "theta s"
+          ],
+          "note": "Central angle subtended by the spiral."
+        },
+        {
+          "name": "CS point",
+          "tier": 5,
+          "aliases": [
+            "curve to spiral"
+          ],
+          "note": "Where the circular curve meets the exit spiral."
+        },
+        {
+          "name": "ST point",
+          "tier": 5,
+          "aliases": [
+            "spiral to tangent"
+          ],
+          "note": "Where the exit spiral meets the forward tangent."
+        }
+      ]
+    },
+    {
+      "id": "tra-sight-distance-geometric-design",
+      "topic": "transportation",
+      "text": "Name a sight distance type or a highway geometric design control",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Stopping sight distance",
+          "tier": 0,
+          "aliases": [
+            "SSD"
+          ]
+        },
+        {
+          "name": "Design speed",
+          "tier": 0
+        },
+        {
+          "name": "Superelevation",
+          "tier": 0,
+          "aliases": [
+            "e",
+            "banking",
+            "superelevation rate"
+          ]
+        },
+        {
+          "name": "Passing sight distance",
+          "tier": 1,
+          "aliases": [
+            "PSD"
+          ]
+        },
+        {
+          "name": "Perception-reaction time",
+          "tier": 1,
+          "aliases": [
+            "PRT",
+            "reaction time",
+            "PIEV time",
+            "brake reaction time"
+          ]
+        },
+        {
+          "name": "Side friction factor",
+          "tier": 1,
+          "aliases": [
+            "side friction",
+            "coefficient of side friction"
+          ]
+        },
+        {
+          "name": "Lane width",
+          "tier": 1
+        },
+        {
+          "name": "Decision sight distance",
+          "tier": 2,
+          "aliases": [
+            "DSD"
+          ]
+        },
+        {
+          "name": "Intersection sight distance",
+          "tier": 2,
+          "aliases": [
+            "ISD"
+          ]
+        },
+        {
+          "name": "Sight triangle",
+          "tier": 2,
+          "aliases": [
+            "clear sight triangle"
+          ]
+        },
+        {
+          "name": "Headlight sight distance",
+          "tier": 2
+        },
+        {
+          "name": "Design vehicle",
+          "tier": 2,
+          "aliases": [
+            "WB-67",
+            "WB-62"
+          ]
+        },
+        {
+          "name": "Cross slope",
+          "tier": 2,
+          "aliases": [
+            "normal crown",
+            "crown"
           ]
         },
         {
           "name": "Clear zone",
-          "tier": 3
+          "tier": 2
         },
         {
-          "name": "Impact attenuator",
+          "name": "Minimum radius",
+          "tier": 2,
+          "aliases": [
+            "Rmin"
+          ]
+        },
+        {
+          "name": "Maximum superelevation",
+          "tier": 2,
+          "aliases": [
+            "emax"
+          ]
+        },
+        {
+          "name": "Shoulder width",
+          "tier": 2
+        },
+        {
+          "name": "Braking distance",
+          "tier": 2
+        },
+        {
+          "name": "Superelevation runoff",
           "tier": 3,
           "aliases": [
-            "crash cushion"
-          ]
+            "runoff length",
+            "Lr"
+          ],
+          "note": "Length over which the outside lane goes from flat to full superelevation."
         },
         {
-          "name": "Cable barrier",
+          "name": "Tangent runout",
+          "tier": 3,
+          "aliases": [
+            "crown runout",
+            "Lt"
+          ],
+          "note": "Length over which the adverse crown is removed."
+        },
+        {
+          "name": "Horizontal sightline offset",
+          "tier": 3,
+          "aliases": [
+            "HSO",
+            "sightline offset"
+          ],
+          "note": "Clear distance from the inside lane center needed for SSD on a curve."
+        },
+        {
+          "name": "Driver eye height",
+          "tier": 3,
+          "aliases": [
+            "eye height"
+          ],
+          "note": "3.5 ft above the pavement in AASHTO sight distance models."
+        },
+        {
+          "name": "Object height",
+          "tier": 3,
+          "aliases": [
+            "height of object"
+          ],
+          "note": "2.0 ft for stopping sight distance; 3.5 ft for passing."
+        },
+        {
+          "name": "Deceleration rate",
+          "tier": 3,
+          "aliases": [
+            "braking deceleration",
+            "11.2 ft/s2"
+          ],
+          "note": "AASHTO assumes 11.2 ft/s² for stopping sight distance."
+        },
+        {
+          "name": "Climbing lane",
+          "tier": 3,
+          "aliases": [
+            "truck climbing lane"
+          ],
+          "note": "Added uphill lane for slow heavy vehicles."
+        },
+        {
+          "name": "Critical length of grade",
+          "tier": 3,
+          "note": "Grade length that drops a truck's speed by about 10 mph."
+        },
+        {
+          "name": "Maximum grade",
           "tier": 3
         },
         {
-          "name": "Time-space diagram",
-          "tier": 3
-        },
-        {
-          "name": "Gap acceptance",
-          "tier": 3
-        },
-        {
-          "name": "MUTCD",
-          "tier": 4
-        },
-        {
-          "name": "Highway Capacity Manual",
-          "tier": 4,
+          "name": "Vertical clearance",
+          "tier": 3,
           "aliases": [
-            "HCM"
+            "16 ft clearance"
           ]
         },
         {
-          "name": "AASHTO Green Book",
+          "name": "Offtracking",
+          "tier": 3,
+          "aliases": [
+            "swept path",
+            "swept path width"
+          ],
+          "note": "Rear wheels of a turning vehicle track inside the front wheels."
+        },
+        {
+          "name": "Taper",
+          "tier": 3,
+          "aliases": [
+            "lane drop taper",
+            "merging taper"
+          ],
+          "note": "Transition length for shifting or dropping a lane."
+        },
+        {
+          "name": "Maximum relative gradient",
           "tier": 4,
           "aliases": [
-            "Green Book"
-          ]
+            "relative gradient"
+          ],
+          "note": "Max slope of the pavement edge relative to the axis of rotation."
         },
         {
-          "name": "Shockwave theory",
+          "name": "Axis of rotation",
           "tier": 4,
           "aliases": [
-            "shockwave"
-          ]
+            "pivot point"
+          ],
+          "note": "Line about which the pavement is rotated to superelevate."
         },
         {
-          "name": "Greenshields model",
+          "name": "Recoverable slope",
           "tier": 4,
           "aliases": [
-            "Greenshields"
-          ]
+            "1V:4H slope"
+          ],
+          "note": "Foreslope flat enough for a driver to regain control."
         },
         {
-          "name": "Webster's method",
+          "name": "Traversable slope",
           "tier": 4,
           "aliases": [
-            "Webster's formula",
-            "Webster"
-          ]
+            "nonrecoverable slope"
+          ],
+          "note": "Slope a vehicle can cross but not stop on, such as 1V:3H."
         },
         {
-          "name": "Saturation flow rate",
-          "tier": 4
-        },
-        {
-          "name": "Critical lane volume",
+          "name": "Access control",
           "tier": 4,
           "aliases": [
-            "CLV"
-          ]
+            "control of access",
+            "access management"
+          ],
+          "note": "Limits on driveways and connections to a roadway."
         },
         {
-          "name": "Design hour factor",
+          "name": "Brake reaction distance",
           "tier": 4,
           "aliases": [
-            "K-factor"
-          ]
+            "perception-reaction distance"
+          ],
+          "note": "Distance traveled during perception-reaction time."
         },
         {
-          "name": "Turbo roundabout",
-          "tier": 4
-        },
-        {
-          "name": "Continuous flow intersection",
-          "tier": 4,
-          "aliases": [
-            "displaced left turn",
-            "CFI"
-          ]
-        },
-        {
-          "name": "Michigan left",
-          "tier": 4,
-          "aliases": [
-            "median U-turn",
-            "RCUT",
-            "superstreet"
-          ]
-        },
-        {
-          "name": "Jughandle",
-          "tier": 4,
-          "aliases": [
-            "jug handle"
-          ]
-        },
-        {
-          "name": "Parclo",
-          "tier": 4,
-          "aliases": [
-            "partial cloverleaf"
-          ]
-        },
-        {
-          "name": "Spiral curve",
-          "tier": 4,
-          "aliases": [
-            "clothoid",
-            "Euler spiral",
-            "transition curve"
-          ]
-        },
-        {
-          "name": "Bowtie intersection",
-          "tier": 5
-        },
-        {
-          "name": "Quadrant roadway intersection",
-          "tier": 5
-        },
-        {
-          "name": "Through-about",
+          "name": "Clear runout area",
           "tier": 5,
           "aliases": [
-            "hamburger roundabout"
+            "runout area"
+          ],
+          "note": "Flat area at the toe of a nonrecoverable slope."
+        },
+        {
+          "name": "Inferred design speed",
+          "tier": 5,
+          "note": "Highest speed for which all elements meet criteria when it differs from the design speed."
+        },
+        {
+          "name": "Target speed",
+          "tier": 5,
+          "note": "Speed designers want drivers to travel, common in urban street design."
+        },
+        {
+          "name": "Cross-slope break",
+          "tier": 5,
+          "aliases": [
+            "rollover",
+            "rollover rate"
+          ],
+          "note": "Algebraic difference between lane and shoulder slopes."
+        }
+      ]
+    },
+    {
+      "id": "tra-pavement-distress",
+      "topic": "transportation",
+      "text": "Name a pavement distress",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Pothole",
+          "tier": 0
+        },
+        {
+          "name": "Rutting",
+          "tier": 0,
+          "aliases": [
+            "ruts",
+            "wheel path rutting"
           ]
         },
         {
-          "name": "LWR model",
-          "tier": 5,
+          "name": "Alligator cracking",
+          "tier": 0,
           "aliases": [
-            "Lighthill-Whitham-Richards"
+            "fatigue cracking",
+            "crocodile cracking"
           ]
         },
         {
-          "name": "Wardrop equilibrium",
+          "name": "Transverse cracking",
+          "tier": 1,
+          "aliases": [
+            "transverse cracks",
+            "thermal cracking",
+            "low-temperature cracking"
+          ]
+        },
+        {
+          "name": "Longitudinal cracking",
+          "tier": 1,
+          "aliases": [
+            "longitudinal cracks"
+          ]
+        },
+        {
+          "name": "Raveling",
+          "tier": 1,
+          "aliases": [
+            "ravelling"
+          ]
+        },
+        {
+          "name": "Bleeding",
+          "tier": 1,
+          "aliases": [
+            "flushing"
+          ]
+        },
+        {
+          "name": "Spalling",
+          "tier": 1,
+          "aliases": [
+            "joint spalling",
+            "spall"
+          ]
+        },
+        {
+          "name": "Block cracking",
+          "tier": 2
+        },
+        {
+          "name": "Edge cracking",
+          "tier": 2
+        },
+        {
+          "name": "Reflection cracking",
+          "tier": 2,
+          "aliases": [
+            "reflective cracking"
+          ]
+        },
+        {
+          "name": "Shoving",
+          "tier": 2
+        },
+        {
+          "name": "Corrugation",
+          "tier": 2,
+          "aliases": [
+            "washboarding",
+            "washboard"
+          ]
+        },
+        {
+          "name": "Faulting",
+          "tier": 2,
+          "aliases": [
+            "joint faulting"
+          ]
+        },
+        {
+          "name": "Pumping",
+          "tier": 2,
+          "aliases": [
+            "water bleeding and pumping"
+          ]
+        },
+        {
+          "name": "Corner break",
+          "tier": 2,
+          "aliases": [
+            "corner cracking"
+          ]
+        },
+        {
+          "name": "D-cracking",
+          "tier": 2,
+          "aliases": [
+            "durability cracking"
+          ]
+        },
+        {
+          "name": "Polished aggregate",
+          "tier": 2,
+          "aliases": [
+            "polishing"
+          ]
+        },
+        {
+          "name": "Punchout",
+          "tier": 2,
+          "aliases": [
+            "edge punchout"
+          ]
+        },
+        {
+          "name": "Depression",
+          "tier": 3,
+          "aliases": [
+            "birdbath"
+          ],
+          "note": "Localized low area that holds water."
+        },
+        {
+          "name": "Slippage cracking",
+          "tier": 3,
+          "aliases": [
+            "crescent cracking"
+          ],
+          "note": "Crescent-shaped cracks where a poorly bonded surface layer slides."
+        },
+        {
+          "name": "Joint seal damage",
+          "tier": 3,
+          "aliases": [
+            "joint sealant failure"
+          ],
+          "note": "Failed sealant lets water and incompressibles into joints."
+        },
+        {
+          "name": "Blowup",
+          "tier": 3,
+          "aliases": [
+            "buckling"
+          ],
+          "note": "Slab ends push up when hot slabs expand against each other."
+        },
+        {
+          "name": "Map cracking",
+          "tier": 3,
+          "aliases": [
+            "crazing"
+          ],
+          "note": "Fine interconnected surface cracks in concrete."
+        },
+        {
+          "name": "Scaling",
+          "tier": 3,
+          "note": "Flaking of the concrete surface, often from deicer and freeze-thaw."
+        },
+        {
+          "name": "Lane-to-shoulder dropoff",
+          "tier": 3,
+          "aliases": [
+            "shoulder drop-off",
+            "edge drop-off"
+          ],
+          "note": "Shoulder settles below the lane edge."
+        },
+        {
+          "name": "Patch deterioration",
+          "tier": 3,
+          "aliases": [
+            "patch failure"
+          ],
+          "note": "Distress in a previously patched area."
+        },
+        {
+          "name": "Popouts",
+          "tier": 3,
+          "note": "Small pieces breaking out of a concrete surface."
+        },
+        {
+          "name": "Frost heave",
+          "tier": 3,
+          "aliases": [
+            "frost heaving"
+          ],
+          "note": "Ice lenses in the subgrade push the pavement up."
+        },
+        {
+          "name": "Stripping",
+          "tier": 3,
+          "aliases": [
+            "moisture damage"
+          ],
+          "note": "Loss of bond between asphalt binder and aggregate."
+        },
+        {
+          "name": "Roughness",
+          "tier": 3,
+          "aliases": [
+            "IRI",
+            "international roughness index",
+            "ride quality"
+          ],
+          "note": "Ride quality, usually reported as IRI in in./mile."
+        },
+        {
+          "name": "Lane-to-shoulder separation",
+          "tier": 4,
+          "note": "Widening joint between the lane and shoulder."
+        },
+        {
+          "name": "Plastic shrinkage cracking",
+          "tier": 4,
+          "aliases": [
+            "shrinkage cracking"
+          ],
+          "note": "Early-age cracks from rapid surface drying."
+        },
+        {
+          "name": "Delamination",
+          "tier": 4,
+          "aliases": [
+            "debonding"
+          ],
+          "note": "Loss of bond between pavement layers."
+        },
+        {
+          "name": "Shattered slab",
+          "tier": 4,
+          "aliases": [
+            "divided slab"
+          ],
+          "note": "Concrete slab broken into four or more pieces."
+        },
+        {
+          "name": "Slab curling",
+          "tier": 4,
+          "aliases": [
+            "curling and warping",
+            "curling"
+          ],
+          "note": "Slab edges lift from temperature and moisture gradients."
+        },
+        {
+          "name": "Alkali-silica reaction",
+          "tier": 4,
+          "aliases": [
+            "ASR"
+          ],
+          "note": "Expansive gel from reactive aggregate cracks concrete."
+        },
+        {
+          "name": "Bumps and sags",
+          "tier": 4,
+          "aliases": [
+            "bump",
+            "sag"
+          ],
+          "note": "Small upward or downward displacements (PCI distress)."
+        },
+        {
+          "name": "Weathering",
+          "tier": 4,
+          "note": "Loss of asphalt binder and fine aggregate from the surface (ASTM D6433)."
+        },
+        {
+          "name": "Top-down cracking",
+          "tier": 4,
+          "note": "Longitudinal cracks starting at the surface in the wheel paths."
+        },
+        {
+          "name": "Swell",
+          "tier": 5,
+          "note": "Upward bulge from expansive soil or frost."
+        },
+        {
+          "name": "Shrinkage cracks",
+          "tier": 5,
+          "note": "Hairline cracks in concrete that don't span the slab (PCI distress)."
+        },
+        {
+          "name": "Linear cracking",
+          "tier": 5,
+          "note": "Longitudinal, transverse and diagonal cracks dividing a slab into pieces (PCI distress)."
+        }
+      ]
+    },
+    {
+      "id": "tra-pavement-design-input",
+      "topic": "transportation",
+      "text": "Name an input, term or method used in pavement thickness design",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "ESAL",
+          "tier": 0,
+          "aliases": [
+            "equivalent single axle load",
+            "18-kip ESAL"
+          ]
+        },
+        {
+          "name": "Structural number",
+          "tier": 0,
+          "aliases": [
+            "SN"
+          ]
+        },
+        {
+          "name": "California bearing ratio",
+          "tier": 1,
+          "aliases": [
+            "CBR"
+          ]
+        },
+        {
+          "name": "Resilient modulus",
+          "tier": 1,
+          "aliases": [
+            "MR",
+            "subgrade resilient modulus"
+          ]
+        },
+        {
+          "name": "Layer coefficient",
+          "tier": 1,
+          "aliases": [
+            "a1",
+            "a2",
+            "a3",
+            "structural layer coefficient"
+          ]
+        },
+        {
+          "name": "Design life",
+          "tier": 1,
+          "aliases": [
+            "design period",
+            "analysis period",
+            "performance period"
+          ]
+        },
+        {
+          "name": "Serviceability",
+          "tier": 2,
+          "aliases": [
+            "PSI",
+            "present serviceability index"
+          ]
+        },
+        {
+          "name": "Terminal serviceability",
+          "tier": 2,
+          "aliases": [
+            "pt"
+          ]
+        },
+        {
+          "name": "Initial serviceability",
+          "tier": 2,
+          "aliases": [
+            "p0",
+            "po"
+          ]
+        },
+        {
+          "name": "Change in serviceability",
+          "tier": 2,
+          "aliases": [
+            "delta PSI"
+          ]
+        },
+        {
+          "name": "Reliability",
+          "tier": 2,
+          "aliases": [
+            "design reliability"
+          ]
+        },
+        {
+          "name": "Drainage coefficient",
+          "tier": 2,
+          "aliases": [
+            "m2",
+            "m3",
+            "drainage factor"
+          ]
+        },
+        {
+          "name": "Modulus of subgrade reaction",
+          "tier": 2,
+          "aliases": [
+            "k-value",
+            "subgrade modulus"
+          ]
+        },
+        {
+          "name": "AASHTO 93",
+          "tier": 2,
+          "aliases": [
+            "AASHTO 1993",
+            "1993 AASHTO Guide",
+            "AASHTO method"
+          ]
+        },
+        {
+          "name": "MEPDG",
+          "tier": 2,
+          "aliases": [
+            "Mechanistic-Empirical Pavement Design Guide",
+            "Pavement ME",
+            "AASHTOWare Pavement ME",
+            "mechanistic-empirical"
+          ]
+        },
+        {
+          "name": "Load equivalency factor",
+          "tier": 2,
+          "aliases": [
+            "LEF",
+            "equivalency factor"
+          ]
+        },
+        {
+          "name": "Standard normal deviate",
+          "tier": 3,
+          "aliases": [
+            "ZR"
+          ],
+          "note": "Z value for the chosen reliability in AASHTO 93."
+        },
+        {
+          "name": "Overall standard deviation",
+          "tier": 3,
+          "aliases": [
+            "S0",
+            "So"
+          ],
+          "note": "Combined variability of traffic and performance prediction; ~0.45 flexible."
+        },
+        {
+          "name": "Truck factor",
+          "tier": 3,
+          "aliases": [
+            "ESALs per truck"
+          ],
+          "note": "Average ESALs per truck."
+        },
+        {
+          "name": "Fourth power law",
+          "tier": 3,
+          "note": "Damage rises with roughly the fourth power of axle load."
+        },
+        {
+          "name": "Traffic growth rate",
+          "tier": 3,
+          "aliases": [
+            "growth factor",
+            "growth rate"
+          ],
+          "note": "Annual increase in traffic over the design life."
+        },
+        {
+          "name": "Lane distribution factor",
+          "tier": 3,
+          "aliases": [
+            "LD",
+            "DL"
+          ],
+          "note": "Share of directional trucks in the design lane."
+        },
+        {
+          "name": "Directional distribution factor",
+          "tier": 3,
+          "aliases": [
+            "DD",
+            "directional factor"
+          ],
+          "note": "Share of trucks in the design direction."
+        },
+        {
+          "name": "R-value",
+          "tier": 3,
+          "aliases": [
+            "resistance value",
+            "Hveem R-value"
+          ],
+          "note": "Stabilometer measure of subgrade or base strength."
+        },
+        {
+          "name": "Modulus of rupture",
+          "tier": 3,
+          "aliases": [
+            "S'c",
+            "flexural strength"
+          ],
+          "note": "Concrete flexural strength used in rigid pavement design."
+        },
+        {
+          "name": "Load transfer coefficient",
+          "tier": 3,
+          "aliases": [
+            "J",
+            "J factor"
+          ],
+          "note": "Rigid pavement factor for load transfer across joints."
+        },
+        {
+          "name": "International roughness index",
+          "tier": 3,
+          "aliases": [
+            "IRI"
+          ],
+          "note": "MEPDG performance criterion for ride quality."
+        },
+        {
+          "name": "Loss of support",
+          "tier": 4,
+          "aliases": [
+            "LS"
+          ],
+          "note": "Rigid design factor for erosion or voids under the slab."
+        },
+        {
+          "name": "Westergaard equations",
+          "tier": 4,
+          "aliases": [
+            "Westergaard",
+            "Westergaard analysis"
+          ],
+          "note": "Classic slab stress equations for interior, edge and corner loads."
+        },
+        {
+          "name": "Layered elastic theory",
+          "tier": 4,
+          "aliases": [
+            "Burmister",
+            "multilayer elastic theory",
+            "Burmister layered theory"
+          ],
+          "note": "Stresses and strains in a layered pavement system."
+        },
+        {
+          "name": "Asphalt Institute method",
+          "tier": 4,
+          "aliases": [
+            "AI method"
+          ],
+          "note": "Mechanistic-empirical flexible design using fatigue and rutting criteria."
+        },
+        {
+          "name": "PCA method",
+          "tier": 4,
+          "aliases": [
+            "Portland Cement Association method"
+          ],
+          "note": "Rigid design based on fatigue and erosion analysis."
+        },
+        {
+          "name": "Miner's rule",
+          "tier": 4,
+          "aliases": [
+            "cumulative damage",
+            "Miner's hypothesis",
+            "fatigue damage"
+          ],
+          "note": "Damage summed as n/N over load repetitions."
+        },
+        {
+          "name": "Axle load spectra",
+          "tier": 4,
+          "aliases": [
+            "load spectra"
+          ],
+          "note": "Distribution of axle loads by axle type; replaces ESALs in MEPDG."
+        },
+        {
+          "name": "Vehicle class distribution",
+          "tier": 4,
+          "aliases": [
+            "FHWA vehicle classes",
+            "13 vehicle classes",
+            "vehicle classification"
+          ],
+          "note": "Share of traffic in each FHWA vehicle class."
+        },
+        {
+          "name": "Falling weight deflectometer",
+          "tier": 4,
+          "aliases": [
+            "FWD",
+            "backcalculation"
+          ],
+          "note": "Measures deflection basins to backcalculate layer moduli."
+        },
+        {
+          "name": "Dynamic modulus",
+          "tier": 4,
+          "aliases": [
+            "E*"
+          ],
+          "note": "Asphalt mix stiffness under cyclic loading."
+        },
+        {
+          "name": "Transfer function",
+          "tier": 5,
+          "note": "Converts computed damage into predicted distress in MEPDG."
+        },
+        {
+          "name": "Critical strain",
           "tier": 5,
           "aliases": [
-            "Wardrop's principles",
-            "user equilibrium"
+            "tensile strain",
+            "vertical compressive strain"
+          ],
+          "note": "Tension under the asphalt (fatigue) or compression atop the subgrade (rutting)."
+        },
+        {
+          "name": "Local calibration",
+          "tier": 5,
+          "aliases": [
+            "calibration coefficients"
+          ],
+          "note": "Adjusts MEPDG models to local conditions."
+        },
+        {
+          "name": "EICM",
+          "tier": 5,
+          "aliases": [
+            "Enhanced Integrated Climatic Model"
+          ],
+          "note": "MEPDG climate model for temperature and moisture."
+        },
+        {
+          "name": "Frost penetration depth",
+          "tier": 5,
+          "aliases": [
+            "frost depth",
+            "frost penetration"
+          ],
+          "note": "Depth of freezing, which drives frost-protection design."
+        }
+      ]
+    },
+    {
+      "id": "tra-traffic-study",
+      "topic": "transportation",
+      "text": "Name a traffic engineering study or traffic data collection method",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Traffic count",
+          "tier": 0,
+          "aliases": [
+            "volume count",
+            "traffic volume count",
+            "vehicle count"
           ]
+        },
+        {
+          "name": "Speed study",
+          "tier": 0,
+          "aliases": [
+            "spot speed study",
+            "radar speed study",
+            "radar gun"
+          ]
+        },
+        {
+          "name": "Traffic impact study",
+          "tier": 0,
+          "aliases": [
+            "TIS",
+            "traffic impact analysis",
+            "TIA"
+          ]
+        },
+        {
+          "name": "Turning movement count",
+          "tier": 1,
+          "aliases": [
+            "TMC",
+            "intersection count"
+          ]
+        },
+        {
+          "name": "Travel time study",
+          "tier": 1,
+          "aliases": [
+            "travel time survey"
+          ]
+        },
+        {
+          "name": "Parking study",
+          "tier": 1,
+          "aliases": [
+            "parking occupancy study",
+            "parking survey"
+          ]
+        },
+        {
+          "name": "Origin-destination study",
+          "tier": 2,
+          "aliases": [
+            "O-D study",
+            "OD survey",
+            "origin destination survey"
+          ]
+        },
+        {
+          "name": "Delay study",
+          "tier": 2,
+          "aliases": [
+            "intersection delay study",
+            "stopped delay study"
+          ]
+        },
+        {
+          "name": "Signal warrant analysis",
+          "tier": 2,
+          "aliases": [
+            "signal warrant study",
+            "warrant study",
+            "traffic signal warrant"
+          ]
+        },
+        {
+          "name": "Pneumatic tube counter",
+          "tier": 2,
+          "aliases": [
+            "road tubes",
+            "tube counter",
+            "pneumatic road tube"
+          ]
+        },
+        {
+          "name": "Automatic traffic recorder",
+          "tier": 2,
+          "aliases": [
+            "ATR",
+            "permanent count station",
+            "continuous count station"
+          ]
+        },
+        {
+          "name": "Classification count",
+          "tier": 2,
+          "aliases": [
+            "vehicle classification count",
+            "class count"
+          ]
+        },
+        {
+          "name": "Pedestrian count",
+          "tier": 2,
+          "aliases": [
+            "pedestrian study",
+            "ped count"
+          ]
+        },
+        {
+          "name": "Gap study",
+          "tier": 2,
+          "aliases": [
+            "gap acceptance study"
+          ]
+        },
+        {
+          "name": "Floating car method",
+          "tier": 2,
+          "aliases": [
+            "floating car",
+            "test car method"
+          ]
+        },
+        {
+          "name": "License plate survey",
+          "tier": 3,
+          "aliases": [
+            "license plate matching",
+            "license plate study"
+          ],
+          "note": "Matches plates seen at points to get O-D or travel times."
+        },
+        {
+          "name": "Moving observer method",
+          "tier": 3,
+          "aliases": [
+            "moving observer"
+          ],
+          "note": "Test car runs with and against traffic to estimate flow and speed."
+        },
+        {
+          "name": "Cordon count",
+          "tier": 3,
+          "aliases": [
+            "cordon study"
+          ],
+          "note": "Counts every vehicle crossing a closed boundary around an area."
+        },
+        {
+          "name": "Screenline count",
+          "tier": 3,
+          "note": "Counts across a line splitting a study area; checks O-D data."
+        },
+        {
+          "name": "Inductive loop detector",
+          "tier": 3,
+          "aliases": [
+            "loop detector",
+            "induction loop"
+          ],
+          "note": "Wire loop in the pavement senses vehicles."
+        },
+        {
+          "name": "Video detection",
+          "tier": 3,
+          "aliases": [
+            "video detection system",
+            "video analytics"
+          ],
+          "note": "Cameras and software detect or count vehicles."
+        },
+        {
+          "name": "Queue length study",
+          "tier": 3,
+          "aliases": [
+            "queue study"
+          ]
+        },
+        {
+          "name": "Saturation flow study",
+          "tier": 3,
+          "aliases": [
+            "saturation flow measurement"
+          ],
+          "note": "Measures discharge headways at a signal."
+        },
+        {
+          "name": "Sight distance study",
+          "tier": 3,
+          "aliases": [
+            "sight distance survey"
+          ]
+        },
+        {
+          "name": "Parking turnover study",
+          "tier": 3,
+          "aliases": [
+            "parking turnover",
+            "parking duration study"
+          ],
+          "note": "Tracks how long vehicles stay in each space."
+        },
+        {
+          "name": "Speed zoning study",
+          "tier": 3,
+          "aliases": [
+            "engineering and traffic investigation",
+            "speed limit study"
+          ],
+          "note": "Uses 85th percentile speed and other factors to set a speed limit."
+        },
+        {
+          "name": "Manual count board",
+          "tier": 3,
+          "aliases": [
+            "tally counter",
+            "count board"
+          ],
+          "note": "Handheld counter for manual turning movement counts."
+        },
+        {
+          "name": "Household travel survey",
+          "tier": 4,
+          "aliases": [
+            "travel survey",
+            "travel diary"
+          ],
+          "note": "Household-level trip diaries that feed demand models."
+        },
+        {
+          "name": "Bluetooth re-identification",
+          "tier": 4,
+          "aliases": [
+            "Bluetooth matching",
+            "Bluetooth readers"
+          ],
+          "note": "Matches device IDs between sensors for travel times."
+        },
+        {
+          "name": "Probe vehicle data",
+          "tier": 4,
+          "aliases": [
+            "probe data",
+            "GPS probe data"
+          ],
+          "note": "Speeds and travel times from connected phones and vehicles."
+        },
+        {
+          "name": "Traffic conflict study",
+          "tier": 4,
+          "aliases": [
+            "traffic conflict technique",
+            "conflict analysis"
+          ],
+          "note": "Counts near-misses as a surrogate for crashes."
+        },
+        {
+          "name": "Compliance study",
+          "tier": 4,
+          "aliases": [
+            "stop sign compliance",
+            "red-light running study"
+          ],
+          "note": "Measures how drivers obey a control device."
+        },
+        {
+          "name": "Weigh-in-motion",
+          "tier": 4,
+          "aliases": [
+            "WIM"
+          ],
+          "note": "Sensors weigh axles at highway speed."
+        },
+        {
+          "name": "Microwave radar detector",
+          "tier": 4,
+          "aliases": [
+            "side-fire radar",
+            "radar detector"
+          ],
+          "note": "Roadside radar that measures volume, speed and occupancy."
+        },
+        {
+          "name": "Drone survey",
+          "tier": 4,
+          "aliases": [
+            "UAV traffic study",
+            "aerial video"
+          ],
+          "note": "Overhead video for flow, queues and conflicts."
+        },
+        {
+          "name": "Enoscope",
+          "tier": 5,
+          "aliases": [
+            "mirror box"
+          ],
+          "note": "L-shaped mirror box used with a stopwatch in old manual spot speed studies."
+        },
+        {
+          "name": "Coverage count",
+          "tier": 5,
+          "aliases": [
+            "short-term count"
+          ],
+          "note": "Short counts across a network, factored to AADT with ATR data."
+        },
+        {
+          "name": "Roadside interview",
+          "tier": 5,
+          "aliases": [
+            "roadside intercept survey"
+          ],
+          "note": "Stopping drivers to ask about their trips."
+        },
+        {
+          "name": "Trip generation study",
+          "tier": 5,
+          "aliases": [
+            "local trip rate study"
+          ],
+          "note": "Counts at similar sites to set local trip rates."
+        }
+      ]
+    },
+    {
+      "id": "tra-travel-demand",
+      "topic": "transportation",
+      "text": "Name a step or term from travel demand modeling",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Trip generation",
+          "tier": 0
+        },
+        {
+          "name": "Trip distribution",
+          "tier": 0
+        },
+        {
+          "name": "Mode choice",
+          "tier": 0,
+          "aliases": [
+            "modal split",
+            "mode split"
+          ]
+        },
+        {
+          "name": "Trip assignment",
+          "tier": 0,
+          "aliases": [
+            "traffic assignment",
+            "route assignment",
+            "route choice"
+          ]
+        },
+        {
+          "name": "Four-step model",
+          "tier": 1,
+          "aliases": [
+            "four-step process",
+            "4-step model",
+            "four step"
+          ]
+        },
+        {
+          "name": "Gravity model",
+          "tier": 1
+        },
+        {
+          "name": "Traffic analysis zone",
+          "tier": 1,
+          "aliases": [
+            "TAZ"
+          ]
+        },
+        {
+          "name": "Origin-destination matrix",
+          "tier": 2,
+          "aliases": [
+            "O-D matrix",
+            "trip table"
+          ]
+        },
+        {
+          "name": "Trip production",
+          "tier": 2,
+          "aliases": [
+            "productions"
+          ]
+        },
+        {
+          "name": "Trip attraction",
+          "tier": 2,
+          "aliases": [
+            "attractions"
+          ]
+        },
+        {
+          "name": "Friction factor",
+          "tier": 2,
+          "aliases": [
+            "Fij",
+            "travel time factor"
+          ]
+        },
+        {
+          "name": "Logit model",
+          "tier": 2,
+          "aliases": [
+            "multinomial logit",
+            "MNL",
+            "logit"
+          ]
+        },
+        {
+          "name": "Home-based work trip",
+          "tier": 2,
+          "aliases": [
+            "HBW",
+            "home-based work"
+          ]
+        },
+        {
+          "name": "ITE Trip Generation Manual",
+          "tier": 2,
+          "aliases": [
+            "ITE Trip Generation",
+            "trip generation manual",
+            "trip rates"
+          ]
+        },
+        {
+          "name": "Utility function",
+          "tier": 2,
+          "aliases": [
+            "utility"
+          ]
+        },
+        {
+          "name": "All-or-nothing assignment",
+          "tier": 2,
+          "aliases": [
+            "AON",
+            "all or nothing"
+          ]
+        },
+        {
+          "name": "User equilibrium",
+          "tier": 2,
+          "aliases": [
+            "Wardrop's first principle",
+            "Wardrop equilibrium",
+            "UE"
+          ]
+        },
+        {
+          "name": "Home-based other",
+          "tier": 3,
+          "aliases": [
+            "HBO"
+          ],
+          "note": "Trips between home and anywhere but work."
+        },
+        {
+          "name": "Non-home-based",
+          "tier": 3,
+          "aliases": [
+            "NHB"
+          ],
+          "note": "Trips with neither end at home."
+        },
+        {
+          "name": "Cross-classification",
+          "tier": 3,
+          "aliases": [
+            "category analysis"
+          ],
+          "note": "Trip rates by household category, such as size and autos owned."
+        },
+        {
+          "name": "Regression model",
+          "tier": 3,
+          "aliases": [
+            "linear regression",
+            "regression analysis"
+          ],
+          "note": "Trips predicted from zonal variables."
+        },
+        {
+          "name": "Centroid connector",
+          "tier": 3,
+          "aliases": [
+            "zone centroid",
+            "centroid"
+          ],
+          "note": "Link joining a zone's centroid to the network."
+        },
+        {
+          "name": "Skim matrix",
+          "tier": 3,
+          "aliases": [
+            "skims",
+            "travel time skim"
+          ],
+          "note": "Zone-to-zone travel times or costs from the network."
+        },
+        {
+          "name": "System optimum",
+          "tier": 3,
+          "aliases": [
+            "Wardrop's second principle",
+            "SO"
+          ],
+          "note": "Assignment minimizing total travel time for the network."
+        },
+        {
+          "name": "Impedance",
+          "tier": 3,
+          "aliases": [
+            "travel impedance",
+            "generalized cost"
+          ],
+          "note": "Combined time and cost of travel between zones."
+        },
+        {
+          "name": "BPR function",
+          "tier": 3,
+          "aliases": [
+            "BPR curve",
+            "volume-delay function",
+            "link performance function"
+          ],
+          "note": "t = t0[1 + 0.15(v/c)^4] from the Bureau of Public Roads."
+        },
+        {
+          "name": "Metropolitan planning organization",
+          "tier": 3,
+          "aliases": [
+            "MPO"
+          ],
+          "note": "Agency running regional planning and models."
+        },
+        {
+          "name": "Incremental assignment",
+          "tier": 4,
+          "note": "Loads demand in slices, updating link times each time."
+        },
+        {
+          "name": "Fratar method",
+          "tier": 4,
+          "aliases": [
+            "growth factor method",
+            "Fratar"
+          ],
+          "note": "Updates a trip table with zonal growth factors."
+        },
+        {
+          "name": "Furness method",
+          "tier": 4,
+          "aliases": [
+            "iterative proportional fitting",
+            "IPF",
+            "doubly constrained"
+          ],
+          "note": "Balances a matrix to match both productions and attractions."
+        },
+        {
+          "name": "Socioeconomic adjustment factor",
+          "tier": 4,
+          "aliases": [
+            "Kij",
+            "K factor"
+          ],
+          "note": "Adjusts gravity model flows for zone pairs."
+        },
+        {
+          "name": "Activity-based model",
+          "tier": 4,
+          "aliases": [
+            "ABM",
+            "activity-based"
+          ],
+          "note": "Models daily activity patterns and tours instead of trips."
+        },
+        {
+          "name": "Induced demand",
+          "tier": 4,
+          "aliases": [
+            "induced traffic",
+            "latent demand"
+          ],
+          "note": "New trips generated by added capacity."
+        },
+        {
+          "name": "Pass-by trips",
+          "tier": 4,
+          "aliases": [
+            "pass-by"
+          ],
+          "note": "Trips that stop at a site on the way elsewhere."
+        },
+        {
+          "name": "Value of time",
+          "tier": 4,
+          "aliases": [
+            "VOT",
+            "value of travel time"
+          ],
+          "note": "Dollar value travelers place on saved time."
+        },
+        {
+          "name": "Trip chaining",
+          "tier": 4,
+          "aliases": [
+            "trip chain",
+            "tour"
+          ],
+          "note": "Linking several stops in one journey."
+        },
+        {
+          "name": "Long-range transportation plan",
+          "tier": 4,
+          "aliases": [
+            "LRTP",
+            "metropolitan transportation plan",
+            "MTP"
+          ],
+          "note": "20+ year regional plan."
+        },
+        {
+          "name": "Intervening opportunities model",
+          "tier": 5,
+          "aliases": [
+            "intervening opportunities"
+          ],
+          "note": "Trips go to the nearest acceptable destination."
+        },
+        {
+          "name": "Diversion curve",
+          "tier": 5,
+          "note": "Shares traffic between routes by time or cost ratio."
         },
         {
           "name": "Braess's paradox",
           "tier": 5,
           "aliases": [
             "Braess paradox"
+          ],
+          "note": "Adding a link can make everyone's trip slower at equilibrium."
+        },
+        {
+          "name": "Nested logit",
+          "tier": 5,
+          "aliases": [
+            "nested logit model"
+          ],
+          "note": "Logit with nests that relax the IIA property."
+        },
+        {
+          "name": "Independence of irrelevant alternatives",
+          "tier": 5,
+          "aliases": [
+            "IIA",
+            "red bus blue bus"
+          ],
+          "note": "Logit property shown by the red-bus/blue-bus problem."
+        },
+        {
+          "name": "Frank-Wolfe algorithm",
+          "tier": 5,
+          "aliases": [
+            "Frank-Wolfe"
+          ],
+          "note": "Classic algorithm for solving user equilibrium."
+        },
+        {
+          "name": "Dynamic traffic assignment",
+          "tier": 5,
+          "aliases": [
+            "DTA"
+          ],
+          "note": "Assignment with time-varying demand and queues."
+        }
+      ]
+    },
+    {
+      "id": "tra-interchange-type",
+      "topic": "transportation",
+      "text": "Name a type of highway interchange",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Cloverleaf",
+          "tier": 0,
+          "aliases": [
+            "full cloverleaf",
+            "cloverleaf interchange"
           ]
+        },
+        {
+          "name": "Diamond interchange",
+          "tier": 0,
+          "aliases": [
+            "diamond"
+          ]
+        },
+        {
+          "name": "Trumpet interchange",
+          "tier": 1,
+          "aliases": [
+            "trumpet"
+          ]
+        },
+        {
+          "name": "Partial cloverleaf",
+          "tier": 1,
+          "aliases": [
+            "parclo",
+            "partial cloverleaf interchange",
+            "parclo B"
+          ]
+        },
+        {
+          "name": "Diverging diamond",
+          "tier": 1,
+          "aliases": [
+            "DDI",
+            "double crossover diamond",
+            "DCD"
+          ]
+        },
+        {
+          "name": "Single-point urban interchange",
+          "tier": 2,
+          "aliases": [
+            "SPUI",
+            "single-point interchange",
+            "SPI",
+            "single-point diamond"
+          ]
+        },
+        {
+          "name": "Stack interchange",
+          "tier": 2,
+          "aliases": [
+            "stack",
+            "four-level stack"
+          ]
+        },
+        {
+          "name": "Directional interchange",
+          "tier": 2,
+          "aliases": [
+            "fully directional",
+            "all-directional"
+          ]
+        },
+        {
+          "name": "Semi-directional interchange",
+          "tier": 2,
+          "aliases": [
+            "semi-directional"
+          ]
+        },
+        {
+          "name": "Roundabout interchange",
+          "tier": 2
+        },
+        {
+          "name": "System interchange",
+          "tier": 2,
+          "aliases": [
+            "freeway-to-freeway interchange"
+          ]
+        },
+        {
+          "name": "Service interchange",
+          "tier": 2,
+          "aliases": [
+            "access interchange"
+          ]
+        },
+        {
+          "name": "Three-level diamond",
+          "tier": 3,
+          "aliases": [
+            "three-level diamond interchange",
+            "3-level diamond"
+          ],
+          "note": "Both roads pass over a central signalized level."
+        },
+        {
+          "name": "Tight urban diamond",
+          "tier": 3,
+          "aliases": [
+            "TUDI",
+            "tight diamond"
+          ],
+          "note": "Diamond with ramp terminals about 200-400 ft apart."
+        },
+        {
+          "name": "Compressed diamond",
+          "tier": 3,
+          "note": "Ramp terminals farther apart than a TUDI but closer than a conventional diamond."
+        },
+        {
+          "name": "Split diamond",
+          "tier": 3,
+          "note": "Ramp terminals spread across two parallel cross streets."
+        },
+        {
+          "name": "Turbine interchange",
+          "tier": 3,
+          "aliases": [
+            "whirlpool interchange",
+            "turbine"
+          ],
+          "note": "Left-turn ramps spiral around the center."
+        },
+        {
+          "name": "Directional T",
+          "tier": 3,
+          "aliases": [
+            "T interchange",
+            "three-leg directional"
+          ],
+          "note": "Three-leg freeway junction with direct ramps."
+        },
+        {
+          "name": "Half diamond",
+          "tier": 3,
+          "aliases": [
+            "partial diamond"
+          ],
+          "note": "Ramps serve only one direction of travel."
+        },
+        {
+          "name": "Dumbbell interchange",
+          "tier": 3,
+          "aliases": [
+            "double roundabout interchange",
+            "dumbbell"
+          ],
+          "note": "Two roundabouts at the ramp terminals."
+        },
+        {
+          "name": "Cloverstack",
+          "tier": 4,
+          "aliases": [
+            "cloverstack interchange"
+          ],
+          "note": "Mix of loops and flyovers between a cloverleaf and a stack."
+        },
+        {
+          "name": "Dogbone interchange",
+          "tier": 4,
+          "aliases": [
+            "raindrop interchange",
+            "dogbone"
+          ],
+          "note": "Two teardrop roundabouts joined by a short link."
+        },
+        {
+          "name": "Y interchange",
+          "tier": 4,
+          "aliases": [
+            "wye interchange"
+          ],
+          "note": "Three-leg interchange where two freeways merge in a Y."
+        },
+        {
+          "name": "Folded diamond",
+          "tier": 4,
+          "aliases": [
+            "folded diamond interchange"
+          ],
+          "note": "Both ramps on one side of the cross road."
+        },
+        {
+          "name": "Single roundabout interchange",
+          "tier": 4,
+          "aliases": [
+            "SRI",
+            "single roundabout"
+          ],
+          "note": "One roundabout over or under the freeway serves all ramps."
+        },
+        {
+          "name": "Diamond with frontage roads",
+          "tier": 4,
+          "aliases": [
+            "Texas diamond",
+            "frontage road interchange"
+          ],
+          "note": "Ramps tie into one-way frontage roads, often with U-turn lanes."
+        },
+        {
+          "name": "Center-turn overpass",
+          "tier": 5,
+          "note": "Left turns cross on a separate center bridge."
+        },
+        {
+          "name": "Contraflow left interchange",
+          "tier": 5,
+          "aliases": [
+            "contraflow left"
+          ],
+          "note": "Left turns shift to the left side of oncoming traffic before the ramps."
+        },
+        {
+          "name": "Combination interchange",
+          "tier": 5,
+          "aliases": [
+            "hybrid interchange"
+          ],
+          "note": "Mixes loops, directional and semi-directional ramps."
+        },
+        {
+          "name": "Windmill interchange",
+          "tier": 5,
+          "aliases": [
+            "windmill"
+          ],
+          "note": "Pinwheel-like layout of left-turn ramps; rare."
+        }
+      ]
+    },
+    {
+      "id": "tra-crash-safety-term",
+      "topic": "transportation",
+      "text": "Name a road safety or crash analysis term",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Crash rate",
+          "tier": 0,
+          "aliases": [
+            "accident rate",
+            "crashes per million vehicle miles"
+          ]
+        },
+        {
+          "name": "Rear-end crash",
+          "tier": 0,
+          "aliases": [
+            "rear-end collision",
+            "rear end"
+          ]
+        },
+        {
+          "name": "Head-on crash",
+          "tier": 0,
+          "aliases": [
+            "head-on collision",
+            "head-on"
+          ]
+        },
+        {
+          "name": "Angle crash",
+          "tier": 1,
+          "aliases": [
+            "T-bone",
+            "broadside",
+            "right-angle crash"
+          ]
+        },
+        {
+          "name": "Sideswipe",
+          "tier": 1,
+          "aliases": [
+            "sideswipe crash"
+          ]
+        },
+        {
+          "name": "Run-off-road crash",
+          "tier": 1,
+          "aliases": [
+            "ROR",
+            "run off road",
+            "roadway departure"
+          ]
+        },
+        {
+          "name": "Fatal crash",
+          "tier": 1,
+          "aliases": [
+            "fatality"
+          ]
+        },
+        {
+          "name": "Property damage only",
+          "tier": 1,
+          "aliases": [
+            "PDO"
+          ]
+        },
+        {
+          "name": "Highway Safety Manual",
+          "tier": 2,
+          "aliases": [
+            "HSM"
+          ]
+        },
+        {
+          "name": "Crash modification factor",
+          "tier": 2,
+          "aliases": [
+            "CMF"
+          ]
+        },
+        {
+          "name": "KABCO scale",
+          "tier": 2,
+          "aliases": [
+            "KABCO",
+            "injury severity scale"
+          ]
+        },
+        {
+          "name": "Collision diagram",
+          "tier": 2
+        },
+        {
+          "name": "Condition diagram",
+          "tier": 2
+        },
+        {
+          "name": "Road safety audit",
+          "tier": 2,
+          "aliases": [
+            "RSA"
+          ]
+        },
+        {
+          "name": "Safety performance function",
+          "tier": 2,
+          "aliases": [
+            "SPF"
+          ]
+        },
+        {
+          "name": "Vision Zero",
+          "tier": 2
+        },
+        {
+          "name": "Safety countermeasure",
+          "tier": 2,
+          "aliases": [
+            "countermeasure",
+            "proven safety countermeasures"
+          ]
+        },
+        {
+          "name": "High crash location",
+          "tier": 2,
+          "aliases": [
+            "hot spot",
+            "black spot"
+          ]
+        },
+        {
+          "name": "Before-after study",
+          "tier": 2,
+          "aliases": [
+            "before and after"
+          ]
+        },
+        {
+          "name": "Rollover crash",
+          "tier": 2,
+          "aliases": [
+            "rollover"
+          ]
+        },
+        {
+          "name": "Crash reduction factor",
+          "tier": 3,
+          "aliases": [
+            "CRF"
+          ],
+          "note": "1 minus the CMF, as a percent reduction."
+        },
+        {
+          "name": "Empirical Bayes",
+          "tier": 3,
+          "aliases": [
+            "EB method",
+            "EB"
+          ],
+          "note": "Weights observed crashes with an SPF estimate to correct for RTM."
+        },
+        {
+          "name": "Regression to the mean",
+          "tier": 3,
+          "aliases": [
+            "RTM"
+          ],
+          "note": "High-crash years tend to be followed by lower ones regardless of treatment."
+        },
+        {
+          "name": "Network screening",
+          "tier": 3,
+          "note": "Ranking sites by potential for safety improvement."
+        },
+        {
+          "name": "Safe System approach",
+          "tier": 3,
+          "aliases": [
+            "Safe System"
+          ],
+          "note": "USDOT framework: humans make mistakes and are vulnerable."
+        },
+        {
+          "name": "Equivalent property damage only",
+          "tier": 3,
+          "aliases": [
+            "EPDO"
+          ],
+          "note": "Weights crashes by severity relative to PDO crashes."
+        },
+        {
+          "name": "Million entering vehicles",
+          "tier": 3,
+          "aliases": [
+            "MEV",
+            "crashes per million entering vehicles"
+          ],
+          "note": "Exposure basis for intersection crash rates."
+        },
+        {
+          "name": "Haddon matrix",
+          "tier": 3,
+          "aliases": [
+            "Haddon"
+          ],
+          "note": "Pre-crash, crash and post-crash by human, vehicle and environment."
+        },
+        {
+          "name": "HSIP",
+          "tier": 3,
+          "aliases": [
+            "Highway Safety Improvement Program"
+          ],
+          "note": "Core federal-aid safety funding program."
+        },
+        {
+          "name": "Vulnerable road user",
+          "tier": 3,
+          "aliases": [
+            "VRU"
+          ],
+          "note": "Pedestrians, cyclists and others outside a vehicle."
+        },
+        {
+          "name": "Fixed-object crash",
+          "tier": 3,
+          "aliases": [
+            "hit fixed object"
+          ],
+          "note": "Vehicle strikes a pole, tree or other roadside object."
+        },
+        {
+          "name": "Systemic safety",
+          "tier": 4,
+          "aliases": [
+            "systemic approach"
+          ],
+          "note": "Treats risk features network-wide, not just crash hot spots."
+        },
+        {
+          "name": "Expected crash frequency",
+          "tier": 4,
+          "aliases": [
+            "expected average crash frequency",
+            "Nexpected"
+          ],
+          "note": "Long-term average crashes for a site, from EB."
+        },
+        {
+          "name": "Predicted crash frequency",
+          "tier": 4,
+          "aliases": [
+            "Npredicted"
+          ],
+          "note": "SPF output adjusted by CMFs and the calibration factor."
+        },
+        {
+          "name": "Calibration factor",
+          "tier": 4,
+          "aliases": [
+            "local calibration factor"
+          ],
+          "note": "Scales HSM SPFs to local conditions."
+        },
+        {
+          "name": "Negative binomial regression",
+          "tier": 4,
+          "aliases": [
+            "negative binomial",
+            "NB model"
+          ],
+          "note": "Standard statistical form for SPFs."
+        },
+        {
+          "name": "FARS",
+          "tier": 4,
+          "aliases": [
+            "Fatality Analysis Reporting System"
+          ],
+          "note": "NHTSA census of fatal crashes."
+        },
+        {
+          "name": "CMF Clearinghouse",
+          "tier": 4,
+          "note": "Online database of crash modification factors."
+        },
+        {
+          "name": "Critical crash rate",
+          "tier": 4,
+          "aliases": [
+            "critical rate",
+            "rate quality control"
+          ],
+          "note": "Threshold rate above which a site is flagged."
+        },
+        {
+          "name": "Overdispersion parameter",
+          "tier": 5,
+          "aliases": [
+            "overdispersion",
+            "dispersion parameter"
+          ],
+          "note": "Variance term of the negative binomial SPF; sets EB weight."
+        },
+        {
+          "name": "MMUCC",
+          "tier": 5,
+          "aliases": [
+            "Model Minimum Uniform Crash Criteria"
+          ],
+          "note": "Recommended data elements for police crash reports."
+        },
+        {
+          "name": "Surrogate safety measure",
+          "tier": 5,
+          "aliases": [
+            "time to collision",
+            "TTC",
+            "post-encroachment time",
+            "PET"
+          ],
+          "note": "Near-miss metric used instead of crash counts."
+        },
+        {
+          "name": "Sliding window method",
+          "tier": 5,
+          "aliases": [
+            "sliding window"
+          ],
+          "note": "Network screening along a segment using a moving window."
+        },
+        {
+          "name": "Peak searching method",
+          "tier": 5,
+          "aliases": [
+            "peak searching"
+          ],
+          "note": "Network screening that expands windows to find the riskiest spot."
+        },
+        {
+          "name": "Excess expected crashes",
+          "tier": 5,
+          "aliases": [
+            "excess expected average crash frequency",
+            "PSI"
+          ],
+          "note": "Expected minus predicted crashes; a screening measure."
+        }
+      ]
+    },
+    {
+      "id": "tra-pavement-preservation-rehab",
+      "topic": "transportation",
+      "text": "Name a pavement preservation, maintenance or rehabilitation treatment",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Overlay",
+          "tier": 0,
+          "aliases": [
+            "asphalt overlay",
+            "resurfacing",
+            "HMA overlay"
+          ]
+        },
+        {
+          "name": "Pothole patching",
+          "tier": 0,
+          "aliases": [
+            "patching",
+            "pothole repair",
+            "patch"
+          ]
+        },
+        {
+          "name": "Crack sealing",
+          "tier": 0,
+          "aliases": [
+            "crack seal",
+            "crack sealant"
+          ]
+        },
+        {
+          "name": "Chip seal",
+          "tier": 1,
+          "aliases": [
+            "seal coat",
+            "chip sealing"
+          ]
+        },
+        {
+          "name": "Mill and overlay",
+          "tier": 1,
+          "aliases": [
+            "mill and fill",
+            "milling",
+            "cold milling",
+            "mill and pave",
+            "cold planing"
+          ]
+        },
+        {
+          "name": "Crack filling",
+          "tier": 1,
+          "aliases": [
+            "crack fill"
+          ]
+        },
+        {
+          "name": "Slurry seal",
+          "tier": 2
+        },
+        {
+          "name": "Microsurfacing",
+          "tier": 2
+        },
+        {
+          "name": "Fog seal",
+          "tier": 2
+        },
+        {
+          "name": "Diamond grinding",
+          "tier": 2
+        },
+        {
+          "name": "Full-depth repair",
+          "tier": 2,
+          "aliases": [
+            "full-depth patching",
+            "slab replacement"
+          ]
+        },
+        {
+          "name": "Partial-depth repair",
+          "tier": 2,
+          "aliases": [
+            "partial-depth patching",
+            "spall repair"
+          ]
+        },
+        {
+          "name": "Joint resealing",
+          "tier": 2,
+          "aliases": [
+            "joint sealing",
+            "joint seal"
+          ]
+        },
+        {
+          "name": "Reconstruction",
+          "tier": 2,
+          "aliases": [
+            "full reconstruction",
+            "remove and replace"
+          ]
+        },
+        {
+          "name": "Thin overlay",
+          "tier": 3,
+          "aliases": [
+            "thin HMA overlay",
+            "thin lift overlay"
+          ],
+          "note": "Asphalt overlay of about 1.5 in. or less."
+        },
+        {
+          "name": "Full-depth reclamation",
+          "tier": 3,
+          "aliases": [
+            "FDR"
+          ],
+          "note": "Pulverizes the asphalt and base together, often stabilized, to make a new base."
+        },
+        {
+          "name": "Cold in-place recycling",
+          "tier": 3,
+          "aliases": [
+            "CIR"
+          ],
+          "note": "Mills and remixes the top few inches with emulsion or foamed asphalt."
+        },
+        {
+          "name": "Hot in-place recycling",
+          "tier": 3,
+          "aliases": [
+            "HIR"
+          ],
+          "note": "Heats, scarifies and remixes the surface in place."
+        },
+        {
+          "name": "Dowel bar retrofit",
+          "tier": 3,
+          "aliases": [
+            "DBR",
+            "load transfer restoration"
+          ],
+          "note": "Slots cut across cracks or joints and dowels grouted in."
+        },
+        {
+          "name": "Whitetopping",
+          "tier": 3,
+          "aliases": [
+            "concrete overlay on asphalt",
+            "ultra-thin whitetopping",
+            "UTW",
+            "thin whitetopping"
+          ],
+          "note": "Concrete overlay placed on existing asphalt."
+        },
+        {
+          "name": "Cape seal",
+          "tier": 3,
+          "note": "Chip seal topped with slurry seal or microsurfacing."
+        },
+        {
+          "name": "Scrub seal",
+          "tier": 3,
+          "note": "Emulsion broomed into cracks, then covered with chips."
+        },
+        {
+          "name": "Rejuvenator",
+          "tier": 3,
+          "aliases": [
+            "rejuvenating seal",
+            "asphalt rejuvenator"
+          ],
+          "note": "Restores oxidized binder at the surface."
+        },
+        {
+          "name": "Slab stabilization",
+          "tier": 3,
+          "aliases": [
+            "undersealing",
+            "subsealing"
+          ],
+          "note": "Grout pumped under slabs to fill voids."
+        },
+        {
+          "name": "Slab jacking",
+          "tier": 3,
+          "aliases": [
+            "mudjacking",
+            "polyurethane foam lifting"
+          ],
+          "note": "Raises settled slabs by pumping material beneath them."
+        },
+        {
+          "name": "Cross-stitching",
+          "tier": 4,
+          "aliases": [
+            "stitching"
+          ],
+          "note": "Tie bars drilled across a longitudinal crack to hold it tight."
+        },
+        {
+          "name": "Unbonded concrete overlay",
+          "tier": 4,
+          "aliases": [
+            "unbonded overlay"
+          ],
+          "note": "Concrete overlay separated from the old pavement by an interlayer."
+        },
+        {
+          "name": "Bonded concrete overlay",
+          "tier": 4,
+          "aliases": [
+            "bonded overlay"
+          ],
+          "note": "Thin concrete overlay bonded to the existing pavement."
+        },
+        {
+          "name": "Rubblization",
+          "tier": 4,
+          "aliases": [
+            "rubblizing"
+          ],
+          "note": "Breaks old concrete into rubble to serve as base under an overlay."
+        },
+        {
+          "name": "Crack and seat",
+          "tier": 4,
+          "aliases": [
+            "break and seat"
+          ],
+          "note": "Cracks concrete slabs and seats them before an asphalt overlay."
+        },
+        {
+          "name": "Ultra-thin bonded wearing course",
+          "tier": 4,
+          "aliases": [
+            "UTBWC",
+            "Novachip",
+            "bonded wearing course"
+          ],
+          "note": "Gap-graded thin mix over a heavy emulsion membrane."
+        },
+        {
+          "name": "High friction surface treatment",
+          "tier": 4,
+          "aliases": [
+            "HFST"
+          ],
+          "note": "Calcined bauxite on a polymer binder at curves and approaches."
+        },
+        {
+          "name": "Diamond grooving",
+          "tier": 4,
+          "aliases": [
+            "grooving"
+          ],
+          "note": "Longitudinal or transverse grooves to improve drainage and friction."
+        },
+        {
+          "name": "Spray injection patching",
+          "tier": 4,
+          "aliases": [
+            "spray patching",
+            "spray injection"
+          ],
+          "note": "Patch built by blowing aggregate and emulsion into the hole."
+        },
+        {
+          "name": "Sand seal",
+          "tier": 4,
+          "note": "Emulsion covered with sand."
+        },
+        {
+          "name": "Shot blasting",
+          "tier": 5,
+          "aliases": [
+            "retexturing"
+          ],
+          "note": "Steel shot restores surface texture."
+        },
+        {
+          "name": "Precast slab replacement",
+          "tier": 5,
+          "aliases": [
+            "precast concrete panels",
+            "precast patch"
+          ],
+          "note": "Factory-made panels set in place for quick repairs."
+        },
+        {
+          "name": "Retrofit edge drains",
+          "tier": 5,
+          "aliases": [
+            "edge drains"
+          ],
+          "note": "Longitudinal drains added along the pavement edge."
+        },
+        {
+          "name": "Infrared patching",
+          "tier": 5,
+          "aliases": [
+            "infrared asphalt repair"
+          ],
+          "note": "Heats the old asphalt so a patch bonds seamlessly."
+        },
+        {
+          "name": "Stress absorbing membrane interlayer",
+          "tier": 5,
+          "aliases": [
+            "SAMI"
+          ],
+          "note": "Rubberized layer under an overlay to slow reflective cracking."
+        }
+      ]
+    },
+    {
+      "id": "tra-roundabout-feature",
+      "topic": "transportation",
+      "text": "Name a geometric feature or design term of a modern roundabout",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Central island",
+          "tier": 0,
+          "aliases": [
+            "center island"
+          ]
+        },
+        {
+          "name": "Splitter island",
+          "tier": 0,
+          "aliases": [
+            "splitter",
+            "divisional island"
+          ]
+        },
+        {
+          "name": "Yield line",
+          "tier": 0,
+          "aliases": [
+            "entry yield line"
+          ]
+        },
+        {
+          "name": "Truck apron",
+          "tier": 1,
+          "aliases": [
+            "apron",
+            "mountable apron"
+          ]
+        },
+        {
+          "name": "Circulatory roadway",
+          "tier": 1,
+          "aliases": [
+            "circulating roadway",
+            "circulating lane"
+          ]
+        },
+        {
+          "name": "Inscribed circle diameter",
+          "tier": 1,
+          "aliases": [
+            "ICD",
+            "inscribed diameter"
+          ]
+        },
+        {
+          "name": "Counterclockwise circulation",
+          "tier": 1,
+          "aliases": [
+            "counterclockwise flow",
+            "one-way circulation"
+          ]
+        },
+        {
+          "name": "Entry width",
+          "tier": 2
+        },
+        {
+          "name": "Entry radius",
+          "tier": 2,
+          "aliases": [
+            "entry curb radius"
+          ]
+        },
+        {
+          "name": "Exit radius",
+          "tier": 2,
+          "aliases": [
+            "exit curb radius"
+          ]
+        },
+        {
+          "name": "Pedestrian crossing",
+          "tier": 2,
+          "aliases": [
+            "crosswalk",
+            "splitter island crosswalk"
+          ]
+        },
+        {
+          "name": "Entry deflection",
+          "tier": 2,
+          "aliases": [
+            "deflection",
+            "entry path deflection"
+          ]
+        },
+        {
+          "name": "Fastest path",
+          "tier": 2,
+          "aliases": [
+            "fastest path radius",
+            "R1 radius"
+          ]
+        },
+        {
+          "name": "Right-turn bypass lane",
+          "tier": 2,
+          "aliases": [
+            "bypass lane",
+            "right-turn bypass"
+          ]
+        },
+        {
+          "name": "Landscape buffer",
+          "tier": 2,
+          "aliases": [
+            "landscaped strip",
+            "landscape strip"
+          ]
+        },
+        {
+          "name": "Yield at entry",
+          "tier": 2,
+          "aliases": [
+            "entry yield",
+            "yield-at-entry rule"
+          ]
+        },
+        {
+          "name": "Natural path",
+          "tier": 3,
+          "aliases": [
+            "vehicle natural path"
+          ],
+          "note": "Path a driver would naturally take given lane geometry."
+        },
+        {
+          "name": "Circulatory roadway width",
+          "tier": 3,
+          "aliases": [
+            "circulating width"
+          ],
+          "note": "Must accommodate the design vehicle, aided by the truck apron."
+        },
+        {
+          "name": "Exit width",
+          "tier": 3
+        },
+        {
+          "name": "Design vehicle",
+          "tier": 3,
+          "aliases": [
+            "WB-67",
+            "WB-62"
+          ],
+          "note": "Largest vehicle the geometry must accommodate."
+        },
+        {
+          "name": "Mountable curb",
+          "tier": 3,
+          "note": "Curb at the truck apron edge that trucks can ride over."
+        },
+        {
+          "name": "Approach alignment",
+          "tier": 3,
+          "aliases": [
+            "offset-left alignment",
+            "offset left"
+          ],
+          "note": "Offsetting approach centerlines left of center increases entry deflection."
+        },
+        {
+          "name": "Raised splitter island",
+          "tier": 3,
+          "note": "Raised island that slows entering traffic and gives a pedestrian refuge."
+        },
+        {
+          "name": "Path overlap",
+          "tier": 4,
+          "note": "Adjacent multilane entry paths cross, a key multilane design flaw."
+        },
+        {
+          "name": "Entry angle",
+          "tier": 4,
+          "aliases": [
+            "phi"
+          ],
+          "note": "Angle between entering and circulating paths."
+        },
+        {
+          "name": "View angle",
+          "tier": 4,
+          "note": "Angle a driver must look left to see conflicting traffic."
+        },
+        {
+          "name": "Spiral markings",
+          "tier": 4,
+          "aliases": [
+            "spiral lane markings",
+            "spiral striping"
+          ],
+          "note": "Lane lines that spiral outward so vehicles exit without changing lanes."
+        },
+        {
+          "name": "Detectable warning surface",
+          "tier": 4,
+          "aliases": [
+            "truncated domes",
+            "detectable warnings"
+          ],
+          "note": "Tactile surface at the curb ramps for blind pedestrians."
+        },
+        {
+          "name": "Entry flare",
+          "tier": 4,
+          "aliases": [
+            "flare"
+          ],
+          "note": "Entry widens near the yield line to add capacity."
+        },
+        {
+          "name": "Bicycle ramp",
+          "tier": 4,
+          "aliases": [
+            "bike ramp"
+          ],
+          "note": "Lets cyclists leave the lane for a shared-use path."
+        },
+        {
+          "name": "Sight distance to the left",
+          "tier": 4,
+          "aliases": [
+            "intersection sight distance to the left"
+          ],
+          "note": "Entering drivers must see circulating traffic to their left."
+        },
+        {
+          "name": "Circulating speed",
+          "tier": 5,
+          "aliases": [
+            "R2"
+          ],
+          "note": "Fastest-path speed around the central island."
+        },
+        {
+          "name": "Exit path radius",
+          "tier": 5,
+          "aliases": [
+            "R3"
+          ],
+          "note": "Fastest-path radius on exit."
+        },
+        {
+          "name": "Left-turn path radius",
+          "tier": 5,
+          "aliases": [
+            "R4"
+          ],
+          "note": "Fastest-path radius for the left-turn movement."
+        },
+        {
+          "name": "Right-turn path radius",
+          "tier": 5,
+          "aliases": [
+            "R5"
+          ],
+          "note": "Fastest-path radius for the right-turn movement."
+        },
+        {
+          "name": "Pedestrian channelization",
+          "tier": 5,
+          "aliases": [
+            "pedestrian fencing"
+          ],
+          "note": "Landscaping or fencing that guides pedestrians to the crosswalk."
+        }
+      ]
+    },
+    {
+      "id": "tra-airport-airside",
+      "topic": "transportation",
+      "text": "Name an airport airside feature, marking or runway design term",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Runway",
+          "tier": 0,
+          "aliases": [
+            "airstrip"
+          ]
+        },
+        {
+          "name": "Taxiway",
+          "tier": 0
+        },
+        {
+          "name": "Apron",
+          "tier": 0,
+          "aliases": [
+            "ramp",
+            "aircraft apron",
+            "tarmac"
+          ]
+        },
+        {
+          "name": "Control tower",
+          "tier": 1,
+          "aliases": [
+            "ATCT",
+            "air traffic control tower",
+            "tower"
+          ]
+        },
+        {
+          "name": "Hangar",
+          "tier": 1
+        },
+        {
+          "name": "Runway lights",
+          "tier": 1,
+          "aliases": [
+            "runway edge lights",
+            "runway lighting"
+          ]
+        },
+        {
+          "name": "Windsock",
+          "tier": 1,
+          "aliases": [
+            "wind cone"
+          ]
+        },
+        {
+          "name": "Runway threshold",
+          "tier": 2,
+          "aliases": [
+            "threshold",
+            "threshold markings",
+            "piano keys"
+          ]
+        },
+        {
+          "name": "Displaced threshold",
+          "tier": 2
+        },
+        {
+          "name": "Runway designation",
+          "tier": 2,
+          "aliases": [
+            "runway number",
+            "runway designation marking"
+          ]
+        },
+        {
+          "name": "Holding position marking",
+          "tier": 2,
+          "aliases": [
+            "hold short line",
+            "hold line",
+            "runway holding position"
+          ]
+        },
+        {
+          "name": "Touchdown zone",
+          "tier": 2,
+          "aliases": [
+            "TDZ",
+            "touchdown zone markings"
+          ]
+        },
+        {
+          "name": "Aiming point marking",
+          "tier": 2,
+          "aliases": [
+            "aiming point",
+            "fixed distance marker"
+          ]
+        },
+        {
+          "name": "PAPI",
+          "tier": 2,
+          "aliases": [
+            "precision approach path indicator",
+            "VASI"
+          ]
+        },
+        {
+          "name": "ILS",
+          "tier": 2,
+          "aliases": [
+            "instrument landing system",
+            "localizer",
+            "glide slope"
+          ]
+        },
+        {
+          "name": "Taxiway edge lights",
+          "tier": 2,
+          "aliases": [
+            "blue taxiway lights",
+            "taxiway lights"
+          ]
+        },
+        {
+          "name": "Runway safety area",
+          "tier": 2,
+          "aliases": [
+            "RSA"
+          ]
+        },
+        {
+          "name": "Wind rose",
+          "tier": 2
+        },
+        {
+          "name": "Crosswind runway",
+          "tier": 2
+        },
+        {
+          "name": "Runway protection zone",
+          "tier": 3,
+          "aliases": [
+            "RPZ"
+          ],
+          "note": "Trapezoid off the runway end kept clear to protect people on the ground."
+        },
+        {
+          "name": "Runway object free area",
+          "tier": 3,
+          "aliases": [
+            "ROFA",
+            "OFA",
+            "object free area"
+          ],
+          "note": "Area around the runway cleared of objects not needed for navigation."
+        },
+        {
+          "name": "Blast pad",
+          "tier": 3,
+          "aliases": [
+            "overrun"
+          ],
+          "note": "Paved area beyond the runway end that resists jet blast erosion."
+        },
+        {
+          "name": "Stopway",
+          "tier": 3,
+          "note": "Area beyond the runway that can support an aircraft during an aborted takeoff."
+        },
+        {
+          "name": "Clearway",
+          "tier": 3,
+          "note": "Obstacle-free area beyond the runway end counted toward takeoff distance."
+        },
+        {
+          "name": "Engineered materials arresting system",
+          "tier": 3,
+          "aliases": [
+            "EMAS"
+          ],
+          "note": "Crushable concrete bed that stops overrunning aircraft."
+        },
+        {
+          "name": "Rapid exit taxiway",
+          "tier": 3,
+          "aliases": [
+            "high-speed exit",
+            "high-speed taxiway exit",
+            "RET"
+          ],
+          "note": "Acute-angle exit letting aircraft leave the runway at speed."
+        },
+        {
+          "name": "Approach lighting system",
+          "tier": 3,
+          "aliases": [
+            "ALS",
+            "MALSR",
+            "ALSF"
+          ],
+          "note": "Light bars leading to the runway threshold."
+        },
+        {
+          "name": "REIL",
+          "tier": 3,
+          "aliases": [
+            "runway end identifier lights"
+          ],
+          "note": "Pair of flashing lights at the runway threshold."
+        },
+        {
+          "name": "Part 77 surfaces",
+          "tier": 3,
+          "aliases": [
+            "imaginary surfaces",
+            "FAR Part 77",
+            "obstruction surfaces"
+          ],
+          "note": "Imaginary surfaces defining obstructions to air navigation."
+        },
+        {
+          "name": "Taxilane",
+          "tier": 3,
+          "note": "Taxi route on an apron giving access to gates or hangars."
+        },
+        {
+          "name": "Declared distances",
+          "tier": 4,
+          "aliases": [
+            "TORA",
+            "TODA",
+            "ASDA",
+            "LDA"
+          ],
+          "note": "Runway lengths available for takeoff run, takeoff, accelerate-stop and landing."
+        },
+        {
+          "name": "Runway centerline lights",
+          "tier": 4,
+          "aliases": [
+            "centerline lights"
+          ],
+          "note": "White lights along the runway centerline, turning red near the end."
+        },
+        {
+          "name": "Airport reference code",
+          "tier": 4,
+          "aliases": [
+            "ARC",
+            "aircraft approach category",
+            "airplane design group",
+            "ADG"
+          ],
+          "note": "Approach speed category plus wingspan/tail height group."
+        },
+        {
+          "name": "Runway design code",
+          "tier": 4,
+          "aliases": [
+            "RDC"
+          ],
+          "note": "ARC-type code plus visibility minimums for the runway."
+        },
+        {
+          "name": "PCN",
+          "tier": 4,
+          "aliases": [
+            "pavement classification number",
+            "ACN-PCN",
+            "PCR",
+            "ACR-PCR"
+          ],
+          "note": "Reported pavement strength; ICAO's ACR-PCR method replaced ACN-PCN in 2024."
+        },
+        {
+          "name": "Deicing pad",
+          "tier": 4,
+          "aliases": [
+            "deicing apron",
+            "deicing facility"
+          ]
+        },
+        {
+          "name": "Jet blast deflector",
+          "tier": 4,
+          "aliases": [
+            "blast fence"
+          ],
+          "note": "Wall that redirects engine exhaust."
+        },
+        {
+          "name": "Runway grooving",
+          "tier": 4,
+          "aliases": [
+            "pavement grooving",
+            "saw-cut grooves"
+          ],
+          "note": "Transverse grooves for drainage and wet friction."
+        },
+        {
+          "name": "Run-up area",
+          "tier": 4,
+          "aliases": [
+            "holding bay",
+            "holding apron"
+          ],
+          "note": "Pad near the runway end for engine checks."
+        },
+        {
+          "name": "Obstacle free zone",
+          "tier": 4,
+          "aliases": [
+            "OFZ"
+          ],
+          "note": "Airspace above the runway kept clear of objects."
+        },
+        {
+          "name": "Runway guard lights",
+          "tier": 5,
+          "aliases": [
+            "wig-wags"
+          ],
+          "note": "Flashing yellow lights warning of a runway ahead."
+        },
+        {
+          "name": "Stop bar lights",
+          "tier": 5,
+          "aliases": [
+            "stop bar"
+          ],
+          "note": "Red lights across the taxiway at the holding position."
+        },
+        {
+          "name": "Runway visibility zone",
+          "tier": 5,
+          "aliases": [
+            "RVZ"
+          ],
+          "note": "Area between intersecting runways kept clear for line of sight."
+        },
+        {
+          "name": "FAARFIELD",
+          "tier": 5,
+          "aliases": [
+            "FAA pavement design software"
+          ],
+          "note": "FAA's layered elastic and 3D finite element airport pavement design program."
+        },
+        {
+          "name": "Runway distance remaining signs",
+          "tier": 5,
+          "aliases": [
+            "distance remaining signs"
+          ],
+          "note": "Black signs with white numbers counting down thousands of feet."
+        },
+        {
+          "name": "Blast pad chevrons",
+          "tier": 5,
+          "aliases": [
+            "chevron markings"
+          ],
+          "note": "Yellow chevrons marking a blast pad as unusable for landing or taxiing."
+        }
+      ]
+    },
+    {
+      "id": "tra-railroad-track-component",
+      "topic": "transportation",
+      "text": "Name a component of railroad track structure",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Rail",
+          "tier": 0,
+          "aliases": [
+            "steel rail"
+          ]
+        },
+        {
+          "name": "Railroad tie",
+          "tier": 0,
+          "aliases": [
+            "crosstie",
+            "tie",
+            "sleeper"
+          ]
+        },
+        {
+          "name": "Ballast",
+          "tier": 0,
+          "aliases": [
+            "track ballast"
+          ]
+        },
+        {
+          "name": "Spike",
+          "tier": 1,
+          "aliases": [
+            "rail spike",
+            "track spike",
+            "railroad spike"
+          ]
+        },
+        {
+          "name": "Tie plate",
+          "tier": 1
+        },
+        {
+          "name": "Switch",
+          "tier": 1,
+          "aliases": [
+            "railroad switch",
+            "switch points",
+            "points"
+          ]
+        },
+        {
+          "name": "Subballast",
+          "tier": 2
+        },
+        {
+          "name": "Subgrade",
+          "tier": 2,
+          "aliases": [
+            "track subgrade",
+            "formation"
+          ]
+        },
+        {
+          "name": "Frog",
+          "tier": 2,
+          "aliases": [
+            "crossing frog",
+            "railroad frog"
+          ]
+        },
+        {
+          "name": "Turnout",
+          "tier": 2
+        },
+        {
+          "name": "Joint bar",
+          "tier": 2,
+          "aliases": [
+            "fishplate",
+            "splice bar",
+            "angle bar"
+          ]
+        },
+        {
+          "name": "Rail anchor",
+          "tier": 2,
+          "aliases": [
+            "anticreeper"
+          ]
+        },
+        {
+          "name": "Continuous welded rail",
+          "tier": 2,
+          "aliases": [
+            "CWR",
+            "ribbon rail",
+            "welded rail"
+          ]
+        },
+        {
+          "name": "Guard rail",
+          "tier": 2,
+          "aliases": [
+            "check rail"
+          ]
+        },
+        {
+          "name": "Track gauge",
+          "tier": 2,
+          "aliases": [
+            "gauge",
+            "gage",
+            "standard gauge"
+          ]
+        },
+        {
+          "name": "Stock rail",
+          "tier": 3,
+          "note": "Fixed rail against which the switch point closes."
+        },
+        {
+          "name": "Switch stand",
+          "tier": 3,
+          "note": "Manual lever that throws a switch."
+        },
+        {
+          "name": "Elastic fastener",
+          "tier": 3,
+          "aliases": [
+            "Pandrol clip",
+            "e-clip",
+            "rail clip",
+            "elastic rail clip"
+          ],
+          "note": "Spring clip that holds rail to a concrete tie."
+        },
+        {
+          "name": "Concrete tie",
+          "tier": 3,
+          "aliases": [
+            "concrete sleeper",
+            "prestressed concrete tie"
+          ],
+          "note": "Prestressed tie common on heavy-haul and high-speed lines."
+        },
+        {
+          "name": "Bumping post",
+          "tier": 3,
+          "aliases": [
+            "bumper",
+            "buffer stop",
+            "end of track bumper"
+          ],
+          "note": "Stop at the end of a stub track."
+        },
+        {
+          "name": "Derail",
+          "tier": 3,
+          "aliases": [
+            "derailer"
+          ],
+          "note": "Device that guides runaway cars off the rail to protect the main track."
+        },
+        {
+          "name": "Track bolt",
+          "tier": 3,
+          "aliases": [
+            "rail bolt"
+          ],
+          "note": "Bolt clamping joint bars to the rail."
+        },
+        {
+          "name": "Diamond crossing",
+          "tier": 3,
+          "aliases": [
+            "crossing diamond",
+            "diamond"
+          ],
+          "note": "Where two tracks cross at grade."
+        },
+        {
+          "name": "Cant",
+          "tier": 3,
+          "aliases": [
+            "superelevation",
+            "track superelevation"
+          ],
+          "note": "Outer rail raised on curves."
+        },
+        {
+          "name": "Third rail",
+          "tier": 3,
+          "aliases": [
+            "contact rail"
+          ],
+          "note": "Powered rail beside the track for electric trains."
+        },
+        {
+          "name": "Catenary",
+          "tier": 3,
+          "aliases": [
+            "overhead catenary",
+            "overhead contact system",
+            "OCS"
+          ],
+          "note": "Overhead wire system for electric trains."
+        },
+        {
+          "name": "Switch machine",
+          "tier": 4,
+          "aliases": [
+            "power switch machine"
+          ],
+          "note": "Motor that throws a remotely controlled switch."
+        },
+        {
+          "name": "Ballast shoulder",
+          "tier": 4,
+          "aliases": [
+            "shoulder ballast"
+          ],
+          "note": "Ballast beyond the tie ends that resists lateral movement."
+        },
+        {
+          "name": "Crib ballast",
+          "tier": 4,
+          "aliases": [
+            "crib",
+            "tie crib"
+          ],
+          "note": "Ballast between adjacent ties."
+        },
+        {
+          "name": "Rail seat pad",
+          "tier": 4,
+          "aliases": [
+            "tie pad",
+            "rail pad"
+          ],
+          "note": "Pad between rail and concrete tie."
+        },
+        {
+          "name": "Insulated joint",
+          "tier": 4,
+          "aliases": [
+            "insulated rail joint",
+            "IRJ"
+          ],
+          "note": "Electrically separates track circuits for signaling."
+        },
+        {
+          "name": "Thermite weld",
+          "tier": 4,
+          "aliases": [
+            "thermite welding",
+            "Thermit"
+          ],
+          "note": "Field weld cast from an aluminum-iron oxide reaction."
+        },
+        {
+          "name": "Closure rail",
+          "tier": 4,
+          "note": "Rails between the switch heel and the frog."
+        },
+        {
+          "name": "Grade crossing panel",
+          "tier": 4,
+          "aliases": [
+            "crossing panel",
+            "rubber crossing surface"
+          ],
+          "note": "Road surface panels where a highway crosses the track."
+        },
+        {
+          "name": "Switch heater",
+          "tier": 4,
+          "note": "Keeps snow and ice out of the switch points."
+        },
+        {
+          "name": "Heel block",
+          "tier": 5,
+          "note": "Spacer at the heel of a switch point."
+        },
+        {
+          "name": "Wing rail",
+          "tier": 5,
+          "note": "Flared rails forming the sides of a frog's flangeway."
+        },
+        {
+          "name": "Gauge rod",
+          "tier": 5,
+          "aliases": [
+            "tie rod",
+            "gage rod"
+          ],
+          "note": "Rod holding rails to gauge."
+        },
+        {
+          "name": "Rail lubricator",
+          "tier": 5,
+          "aliases": [
+            "flange lubricator",
+            "gauge face lubricator"
+          ],
+          "note": "Greases the rail gauge face on curves to cut wear."
+        },
+        {
+          "name": "Rail expansion joint",
+          "tier": 5,
+          "aliases": [
+            "breather switch",
+            "expansion joint"
+          ],
+          "note": "Sliding joint that lets welded rail expand, used at bridges."
+        },
+        {
+          "name": "Spring frog",
+          "tier": 5,
+          "aliases": [
+            "spring rail frog"
+          ],
+          "note": "Frog with a movable spring-loaded wing rail."
+        },
+        {
+          "name": "Under-tie pad",
+          "tier": 5,
+          "aliases": [
+            "under sleeper pad",
+            "USP"
+          ],
+          "note": "Pad on the underside of a concrete tie."
         }
       ]
     }

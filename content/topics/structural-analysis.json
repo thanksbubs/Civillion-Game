@@ -2,10 +2,10 @@
   "topic": "structural-analysis",
   "prompts": [
     {
-      "id": "ana-type-truss",
+      "id": "ana-truss-type",
       "topic": "structural-analysis",
       "text": "Name a type of truss",
-      "difficulty": "fe",
+      "difficulty": "intro",
       "fe": [
         "structural"
       ],
@@ -34,16 +34,27 @@
         },
         {
           "name": "K truss",
-          "tier": 1,
-          "aliases": [
-            "K-truss"
-          ]
+          "tier": 1
         },
         {
           "name": "Fink truss",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "Fink"
+          ]
+        },
+        {
+          "name": "King post truss",
+          "tier": 1,
+          "aliases": [
+            "king post"
+          ]
+        },
+        {
+          "name": "Queen post truss",
+          "tier": 2,
+          "aliases": [
+            "queen post"
           ]
         },
         {
@@ -77,41 +88,22 @@
           ]
         },
         {
-          "name": "King post truss",
-          "tier": 2,
-          "aliases": [
-            "king post",
-            "kingpost"
-          ]
-        },
-        {
-          "name": "Queen post truss",
-          "tier": 2,
-          "aliases": [
-            "queen post",
-            "queenpost"
-          ]
-        },
-        {
           "name": "Scissor truss",
-          "tier": 2,
-          "aliases": [
-            "scissors truss"
-          ]
+          "tier": 2
         },
         {
           "name": "Vierendeel truss",
           "tier": 2,
           "aliases": [
             "Vierendeel"
-          ]
+          ],
+          "note": "Rigid-jointed panels with no diagonals; strictly a frame, not a true pin-jointed truss."
         },
         {
-          "name": "Town lattice truss",
+          "name": "Space truss",
           "tier": 2,
           "aliases": [
-            "lattice truss",
-            "Town truss"
+            "space frame"
           ]
         },
         {
@@ -119,7 +111,8 @@
           "tier": 3,
           "aliases": [
             "camelback"
-          ]
+          ],
+          "note": "A Parker truss with exactly five top-chord slopes."
         },
         {
           "name": "Whipple truss",
@@ -127,25 +120,25 @@
           "aliases": [
             "Whipple",
             "double-intersection Pratt"
-          ]
+          ],
+          "note": "Pratt variant whose diagonals cross two panels."
+        },
+        {
+          "name": "Town lattice truss",
+          "tier": 3,
+          "aliases": [
+            "lattice truss",
+            "Town truss"
+          ],
+          "note": "Dense crisscross of planks, patented by Ithiel Town for covered bridges."
         },
         {
           "name": "Bollman truss",
           "tier": 3,
           "aliases": [
             "Bollman"
-          ]
-        },
-        {
-          "name": "Fan truss",
-          "tier": 3
-        },
-        {
-          "name": "Hammerbeam",
-          "tier": 3,
-          "aliases": [
-            "hammer beam"
-          ]
+          ],
+          "note": "Early iron suspension-truss bridge; a surviving example stands in Savage, Maryland."
         },
         {
           "name": "Burr arch truss",
@@ -153,170 +146,414 @@
           "aliases": [
             "Burr truss",
             "Burr"
-          ]
-        },
-        {
-          "name": "Long truss",
-          "tier": 3
+          ],
+          "note": "Multiple kingposts sandwiched with an arch; common in covered bridges."
         },
         {
           "name": "Lenticular truss",
           "tier": 3,
           "aliases": [
             "Pauli truss",
-            "lenticular"
-          ]
+            "lenticular",
+            "Brunel truss"
+          ],
+          "note": "Lens-shaped truss with both chords curved."
         },
         {
-          "name": "Waddell A truss",
+          "name": "Cantilever truss",
+          "tier": 3,
+          "note": "Anchor arms and cantilever arms with a suspended span, as on the Forth Bridge."
+        },
+        {
+          "name": "Bailey truss",
           "tier": 3,
           "aliases": [
-            "Waddell"
-          ]
+            "Bailey bridge"
+          ],
+          "note": "Prefabricated panel truss bridge from World War II."
         },
         {
-          "name": "Allan truss",
+          "name": "Fan truss",
           "tier": 3,
           "aliases": [
-            "Allan"
+            "fan roof truss"
           ]
-        },
-        {
-          "name": "Brown truss",
-          "tier": 3
-        },
-        {
-          "name": "Gambrel truss",
-          "tier": 3
         },
         {
           "name": "Attic truss",
-          "tier": 3
-        },
-        {
-          "name": "Space truss",
           "tier": 3,
           "aliases": [
-            "space frame"
+            "room-in-attic truss"
           ]
         },
         {
-          "name": "Post truss",
+          "name": "Long truss",
           "tier": 4,
-          "aliases": [
-            "Post"
-          ]
+          "note": "Stephen Long's timber truss, an early American covered bridge design."
         },
         {
           "name": "Pegram truss",
           "tier": 4,
           "aliases": [
             "Pegram"
-          ]
+          ],
+          "note": "A hybrid of Warren and Parker trusses with equal-length top chord panels."
         },
         {
-          "name": "Haupt truss",
+          "name": "Post truss",
           "tier": 4,
           "aliases": [
-            "Haupt"
-          ]
+            "Post"
+          ],
+          "note": "A hybrid of the Warren and double-intersection Pratt trusses."
+        },
+        {
+          "name": "Waddell A truss",
+          "tier": 4,
+          "aliases": [
+            "Waddell"
+          ],
+          "note": "Short-span railroad truss shaped like a letter A."
+        },
+        {
+          "name": "Allan truss",
+          "tier": 4,
+          "aliases": [
+            "Allan"
+          ],
+          "note": "Australian timber truss, a Howe variant."
+        },
+        {
+          "name": "Brown truss",
+          "tier": 4,
+          "aliases": [
+            "Brown"
+          ],
+          "note": "Timber covered-bridge truss whose verticals are all in tension, except the end posts."
         },
         {
           "name": "Smith truss",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "Smith"
+          ],
+          "note": "Patented covered bridge truss by Robert W. Smith."
         },
         {
           "name": "Wichert truss",
           "tier": 4,
           "aliases": [
             "Wichert"
-          ]
+          ],
+          "note": "Continuous truss made determinate by a hinged kite-shaped panel over each pier."
         },
         {
-          "name": "Schwedler truss",
+          "name": "Gambrel truss",
           "tier": 4,
-          "aliases": [
-            "Schwedler"
-          ]
-        },
-        {
-          "name": "Double Warren",
-          "tier": 4,
-          "aliases": [
-            "double-intersection Warren"
-          ]
-        },
-        {
-          "name": "Warren with verticals",
-          "tier": 4,
-          "aliases": [
-            "subdivided Warren"
-          ]
-        },
-        {
-          "name": "Polonceau truss",
-          "tier": 4,
-          "aliases": [
-            "Polonceau",
-            "Wiegmann truss"
-          ]
-        },
-        {
-          "name": "Kellogg truss",
-          "tier": 4,
-          "aliases": [
-            "Kellogg"
-          ]
-        },
-        {
-          "name": "Lowthorpe truss",
-          "tier": 5,
-          "aliases": [
-            "Lowthorpe"
-          ]
-        },
-        {
-          "name": "Partridge truss",
-          "tier": 5,
-          "aliases": [
-            "Partridge"
-          ]
-        },
-        {
-          "name": "Childs truss",
-          "tier": 5,
-          "aliases": [
-            "Childs"
-          ]
-        },
-        {
-          "name": "McCallum truss",
-          "tier": 5,
-          "aliases": [
-            "McCallum"
-          ]
+          "note": "Roof truss giving a barn-style double slope."
         },
         {
           "name": "Thacher truss",
           "tier": 5,
           "aliases": [
             "Thacher"
-          ]
+          ],
+          "note": "Rare 19th-century patented truss with Pratt-like tension diagonals."
         },
         {
-          "name": "Linville truss",
+          "name": "Partridge truss",
           "tier": 5,
           "aliases": [
-            "Linville"
-          ]
+            "Partridge"
+          ],
+          "note": "Patented in 1872 by Reuben Partridge."
+        },
+        {
+          "name": "Neville truss",
+          "tier": 5,
+          "aliases": [
+            "Neville"
+          ],
+          "note": "Isosceles-triangle truss that the Warren (equilateral triangles) improved on."
+        },
+        {
+          "name": "Polonceau truss",
+          "tier": 5,
+          "aliases": [
+            "Polonceau",
+            "Wiegmann truss"
+          ],
+          "note": "French roof truss with tie rods below two inclined struts."
+        },
+        {
+          "name": "Hammerbeam roof",
+          "tier": 5,
+          "aliases": [
+            "hammer beam"
+          ],
+          "note": "Medieval timber roof truss with short cantilevered beams, as in Westminster Hall."
         }
       ]
     },
     {
-      "id": "ana-structural-analysis-method",
+      "id": "ana-structural-form",
+      "topic": "structural-analysis",
+      "text": "Name a structural form or system classified by how it carries load",
+      "difficulty": "intro",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Beam",
+          "tier": 0
+        },
+        {
+          "name": "Column",
+          "tier": 0
+        },
+        {
+          "name": "Truss",
+          "tier": 0
+        },
+        {
+          "name": "Arch",
+          "tier": 1
+        },
+        {
+          "name": "Cable",
+          "tier": 1,
+          "aliases": [
+            "suspension cable"
+          ]
+        },
+        {
+          "name": "Frame",
+          "tier": 1,
+          "aliases": [
+            "rigid frame",
+            "moment frame",
+            "portal frame"
+          ]
+        },
+        {
+          "name": "Slab",
+          "tier": 2,
+          "aliases": [
+            "plate",
+            "flat plate"
+          ]
+        },
+        {
+          "name": "Shell",
+          "tier": 2,
+          "aliases": [
+            "thin shell"
+          ]
+        },
+        {
+          "name": "Dome",
+          "tier": 2
+        },
+        {
+          "name": "Wall",
+          "tier": 2,
+          "aliases": [
+            "shear wall",
+            "bearing wall"
+          ]
+        },
+        {
+          "name": "Membrane",
+          "tier": 2,
+          "aliases": [
+            "tension membrane",
+            "fabric structure",
+            "tensile structure"
+          ]
+        },
+        {
+          "name": "Cantilever",
+          "tier": 2
+        },
+        {
+          "name": "Suspension structure",
+          "tier": 2,
+          "aliases": [
+            "suspension bridge",
+            "suspended structure"
+          ]
+        },
+        {
+          "name": "Cable-stayed structure",
+          "tier": 2,
+          "aliases": [
+            "cable-stayed",
+            "cable-stayed bridge",
+            "stay cables"
+          ]
+        },
+        {
+          "name": "Vault",
+          "tier": 3,
+          "aliases": [
+            "barrel vault"
+          ]
+        },
+        {
+          "name": "Grid",
+          "tier": 3,
+          "aliases": [
+            "grillage",
+            "beam grid"
+          ]
+        },
+        {
+          "name": "Diaphragm",
+          "tier": 3
+        },
+        {
+          "name": "Space frame",
+          "tier": 3
+        },
+        {
+          "name": "Folded plate",
+          "tier": 3,
+          "aliases": [
+            "folded plate structure"
+          ],
+          "note": "Thin flat plates joined at angles; the folds give depth and stiffness."
+        },
+        {
+          "name": "Funicular structure",
+          "tier": 3,
+          "aliases": [
+            "funicular",
+            "catenary arch",
+            "catenary"
+          ],
+          "note": "Shaped to follow the line of thrust so it carries load in pure tension or compression."
+        },
+        {
+          "name": "Tensegrity",
+          "tier": 3,
+          "note": "Isolated compression struts held in a continuous net of tension cables."
+        },
+        {
+          "name": "Tube structure",
+          "tier": 3,
+          "aliases": [
+            "framed tube",
+            "tube",
+            "bundled tube",
+            "tube-in-tube"
+          ],
+          "note": "Closely spaced perimeter columns act like a hollow cantilever tube."
+        },
+        {
+          "name": "Hyperbolic paraboloid",
+          "tier": 4,
+          "aliases": [
+            "hypar",
+            "saddle shell"
+          ],
+          "note": "A doubly curved shell made from straight lines."
+        },
+        {
+          "name": "Gridshell",
+          "tier": 4,
+          "note": "A shell made from a lattice of slender members."
+        },
+        {
+          "name": "Cable net",
+          "tier": 4
+        },
+        {
+          "name": "Air-supported structure",
+          "tier": 4,
+          "aliases": [
+            "pneumatic structure",
+            "inflatable structure"
+          ],
+          "note": "Membrane held up by slight internal air pressure."
+        },
+        {
+          "name": "Diagrid",
+          "tier": 4,
+          "note": "Diagonal grid of members carrying gravity and lateral load by triangulation."
+        },
+        {
+          "name": "Outrigger",
+          "tier": 4,
+          "aliases": [
+            "outrigger system"
+          ],
+          "note": "Stiff arms linking the core to perimeter columns to reduce sway."
+        },
+        {
+          "name": "Tied arch",
+          "tier": 4,
+          "aliases": [
+            "bowstring arch"
+          ],
+          "note": "Arch thrust is taken by a tie instead of abutments."
+        },
+        {
+          "name": "Reciprocal frame",
+          "tier": 5,
+          "aliases": [
+            "nexorade"
+          ],
+          "note": "Mutually supporting beams arranged in a closed circuit."
+        },
+        {
+          "name": "Lamella roof",
+          "tier": 5,
+          "aliases": [
+            "lamella",
+            "Zollinger roof"
+          ],
+          "note": "Vault built from a diamond pattern of short interlocking members."
+        },
+        {
+          "name": "Corbel arch",
+          "tier": 5,
+          "aliases": [
+            "corbelled arch",
+            "false arch"
+          ],
+          "note": "Courses stepped inward until they meet; carries load by cantilever, not arch action."
+        },
+        {
+          "name": "Megaframe",
+          "tier": 5,
+          "aliases": [
+            "superframe"
+          ],
+          "note": "A few huge columns and transfer levels carry the building's loads."
+        },
+        {
+          "name": "Tensairity",
+          "tier": 5,
+          "note": "Lightweight beams combining an inflated tube, a strut and cables."
+        },
+        {
+          "name": "Stressed skin",
+          "tier": 5,
+          "aliases": [
+            "stressed-skin panel",
+            "monocoque"
+          ],
+          "note": "The skin itself carries load, as in an aircraft fuselage or stressed-skin panel."
+        }
+      ]
+    },
+    {
+      "id": "ana-analysis-method",
       "topic": "structural-analysis",
       "text": "Name a structural analysis method",
-      "difficulty": "fe",
+      "difficulty": "intro",
       "fe": [
         "structural"
       ],
@@ -324,11 +561,17 @@
       "answers": [
         {
           "name": "Method of joints",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "joints"
+          ]
         },
         {
           "name": "Method of sections",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "sections"
+          ]
         },
         {
           "name": "Finite element analysis",
@@ -343,21 +586,23 @@
           "name": "Moment distribution",
           "tier": 1,
           "aliases": [
-            "Hardy Cross method"
+            "Hardy Cross method",
+            "moment distribution method"
           ]
         },
         {
           "name": "Slope-deflection",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
-            "slope deflection"
+            "slope-deflection method"
           ]
         },
         {
           "name": "Virtual work",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
-            "unit load method"
+            "unit load method",
+            "principle of virtual work"
           ]
         },
         {
@@ -365,7 +610,8 @@
           "tier": 2,
           "aliases": [
             "stiffness method",
-            "matrix stiffness"
+            "matrix stiffness method",
+            "displacement method"
           ]
         },
         {
@@ -378,16 +624,14 @@
         },
         {
           "name": "Influence lines",
-          "tier": 2,
-          "aliases": [
-            "influence line"
-          ]
+          "tier": 2
         },
         {
           "name": "Moment-area method",
           "tier": 2,
           "aliases": [
-            "moment area"
+            "moment area",
+            "area-moment method"
           ]
         },
         {
@@ -406,43 +650,109 @@
         },
         {
           "name": "Superposition",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "principle of superposition"
+          ]
         },
         {
           "name": "Castigliano's theorem",
           "tier": 2,
           "aliases": [
-            "Castigliano"
+            "Castigliano",
+            "Castigliano's method"
           ]
         },
         {
           "name": "Portal method",
-          "tier": 2
+          "tier": 2,
+          "note": "Approximate lateral frame analysis: inflection points at mid-height and midspan, interior columns take twice the shear."
         },
         {
           "name": "Cantilever method",
-          "tier": 2
+          "tier": 2,
+          "note": "Approximate lateral analysis treating the building as a cantilever; column axial forces vary with distance from the centroid."
         },
         {
           "name": "Three-moment equation",
           "tier": 3,
           "aliases": [
-            "Clapeyron three moment"
-          ]
+            "Clapeyron's theorem of three moments"
+          ],
+          "note": "Relates the moments at three consecutive supports of a continuous beam."
         },
         {
           "name": "Muller-Breslau principle",
           "tier": 3,
           "aliases": [
             "Muller-Breslau"
+          ],
+          "note": "The influence line has the shape of the deflected structure when the matching restraint is released."
+        },
+        {
+          "name": "Plastic analysis",
+          "tier": 3,
+          "aliases": [
+            "limit analysis"
           ]
         },
         {
-          "name": "Maxwell-Betti reciprocal theorem",
+          "name": "Yield line analysis",
           "tier": 3,
           "aliases": [
-            "Maxwell's reciprocal theorem",
-            "Betti's law"
+            "yield line",
+            "yield line theory"
+          ],
+          "note": "Upper-bound collapse analysis of slabs along assumed hinge lines."
+        },
+        {
+          "name": "Strut-and-tie model",
+          "tier": 3,
+          "aliases": [
+            "strut and tie",
+            "STM"
+          ],
+          "note": "A truss model for disturbed regions like deep beams and corbels."
+        },
+        {
+          "name": "Response spectrum analysis",
+          "tier": 3,
+          "aliases": [
+            "response spectrum",
+            "RSA"
+          ]
+        },
+        {
+          "name": "Modal analysis",
+          "tier": 3,
+          "aliases": [
+            "eigenvalue analysis"
+          ]
+        },
+        {
+          "name": "Equivalent lateral force",
+          "tier": 3,
+          "aliases": [
+            "ELF",
+            "equivalent lateral force procedure"
+          ],
+          "note": "ASCE 7 seismic analysis using a base shear distributed up the height."
+        },
+        {
+          "name": "Macaulay's method",
+          "tier": 3,
+          "aliases": [
+            "Macaulay",
+            "singularity functions",
+            "Macaulay brackets"
+          ]
+        },
+        {
+          "name": "Time history analysis",
+          "tier": 3,
+          "aliases": [
+            "response history analysis",
+            "time-history"
           ]
         },
         {
@@ -450,68 +760,51 @@
           "tier": 3,
           "aliases": [
             "Kani"
-          ]
+          ],
+          "note": "Iterative rotation-contribution method for frames, a cousin of moment distribution."
         },
         {
-          "name": "Plastic analysis",
-          "tier": 3,
+          "name": "Pushover analysis",
+          "tier": 4,
           "aliases": [
-            "limit analysis",
-            "collapse mechanism"
-          ]
-        },
-        {
-          "name": "Yield line theory",
-          "tier": 3,
-          "aliases": [
-            "yield line"
-          ]
-        },
-        {
-          "name": "Strut-and-tie method",
-          "tier": 3,
-          "aliases": [
-            "STM"
-          ]
-        },
-        {
-          "name": "Response spectrum analysis",
-          "tier": 3,
-          "aliases": [
-            "response spectrum"
-          ]
-        },
-        {
-          "name": "Modal analysis",
-          "tier": 3
-        },
-        {
-          "name": "Equivalent lateral force",
-          "tier": 3,
-          "aliases": [
-            "ELF"
-          ]
-        },
-        {
-          "name": "Macaulay's method",
-          "tier": 3,
-          "aliases": [
-            "singularity functions"
-          ]
+            "nonlinear static analysis",
+            "pushover"
+          ],
+          "note": "Monotonically increasing lateral load to map the capacity curve."
         },
         {
           "name": "Rayleigh-Ritz method",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
-            "Rayleigh-Ritz"
+            "Rayleigh-Ritz",
+            "Ritz method"
           ]
         },
         {
-          "name": "Newmark-beta method",
-          "tier": 3,
+          "name": "Column analogy",
+          "tier": 4,
           "aliases": [
-            "Newmark's method"
-          ]
+            "elastic center method"
+          ],
+          "note": "Hardy Cross's analogy treating fixed-end frames and arches like eccentrically loaded columns."
+        },
+        {
+          "name": "Williot-Mohr diagram",
+          "tier": 4,
+          "aliases": [
+            "Williot diagram"
+          ],
+          "note": "Graphical construction of truss joint displacements."
+        },
+        {
+          "name": "Graphic statics",
+          "tier": 4,
+          "aliases": [
+            "Cremona diagram",
+            "Maxwell-Cremona diagram",
+            "force polygon"
+          ],
+          "note": "Finding member forces by drawing force polygons to scale."
         },
         {
           "name": "Finite difference method",
@@ -521,409 +814,558 @@
           ]
         },
         {
-          "name": "Boundary element method",
+          "name": "Newmark-beta method",
           "tier": 4,
           "aliases": [
-            "BEM"
-          ]
-        },
-        {
-          "name": "Direct design method",
-          "tier": 4,
-          "aliases": [
-            "DDM"
-          ]
-        },
-        {
-          "name": "Equivalent frame method",
-          "tier": 4,
-          "aliases": [
-            "EFM"
-          ]
-        },
-        {
-          "name": "Nonlinear time history analysis",
-          "tier": 4,
-          "aliases": [
-            "time history analysis"
-          ]
-        },
-        {
-          "name": "Pushover analysis",
-          "tier": 4,
-          "aliases": [
-            "nonlinear static"
-          ]
-        },
-        {
-          "name": "Column analogy",
-          "tier": 4
-        },
-        {
-          "name": "Williot-Mohr diagram",
-          "tier": 4,
-          "aliases": [
-            "Williot diagram"
-          ]
-        },
-        {
-          "name": "Graphic statics",
-          "tier": 4,
-          "aliases": [
-            "Cremona diagram",
-            "Maxwell-Cremona diagram",
-            "force polygon"
-          ]
-        },
-        {
-          "name": "Galerkin method",
-          "tier": 4
-        },
-        {
-          "name": "Lower bound theorem",
-          "tier": 4,
-          "aliases": [
-            "upper bound theorem"
-          ]
-        },
-        {
-          "name": "Southwell plot",
-          "tier": 5
+            "Newmark's method",
+            "Newmark beta"
+          ],
+          "note": "Step-by-step numerical integration for dynamic response."
         },
         {
           "name": "Vianello-Stodola method",
           "tier": 5,
           "aliases": [
-            "Stodola"
-          ]
+            "Stodola method",
+            "Vianello method"
+          ],
+          "note": "Iterative method for buckling loads and natural frequencies."
         },
         {
           "name": "Dynamic relaxation",
-          "tier": 5
+          "tier": 5,
+          "note": "Explicit pseudo-dynamic solver used for form-finding of cable nets and membranes."
         },
         {
           "name": "Force density method",
-          "tier": 5
-        },
-        {
-          "name": "Discrete element method",
           "tier": 5,
-          "aliases": [
-            "DEM"
-          ]
-        },
-        {
-          "name": "Material point method",
-          "tier": 5,
-          "aliases": [
-            "MPM"
-          ]
-        },
-        {
-          "name": "Smoothed particle hydrodynamics",
-          "tier": 5,
-          "aliases": [
-            "SPH"
-          ]
-        },
-        {
-          "name": "Isogeometric analysis",
-          "tier": 5,
-          "aliases": [
-            "IGA"
-          ]
+          "note": "Linear form-finding method for cable nets."
         },
         {
           "name": "Hrennikoff lattice method",
           "tier": 5,
           "aliases": [
-            "Hrennikoff"
+            "Hrennikoff",
+            "lattice analogy"
+          ],
+          "note": "1941 method modeling continua as bar lattices, a forerunner of FEA."
+        },
+        {
+          "name": "Boundary element method",
+          "tier": 5,
+          "aliases": [
+            "BEM"
           ]
         }
       ]
     },
     {
-      "id": "ana-energy-principle-work-theorem-structural",
+      "id": "ana-determinacy-term",
       "topic": "structural-analysis",
-      "text": "Name an energy principle or work theorem from structural mechanics",
-      "difficulty": "fe",
+      "text": "Name a term used to classify a structure's determinacy or stability",
+      "difficulty": "intro",
       "fe": [
         "structural"
       ],
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Principle of virtual work",
+          "name": "Statically determinate",
           "tier": 0,
           "aliases": [
-            "virtual work",
-            "PVW",
-            "virtual work method"
+            "determinate"
           ]
         },
         {
-          "name": "Castigliano's theorem",
+          "name": "Statically indeterminate",
           "tier": 0,
           "aliases": [
-            "Castigliano",
-            "Castigliano's second theorem",
-            "Castigliano theorem"
+            "indeterminate",
+            "hyperstatic"
           ]
         },
         {
-          "name": "Maxwell's reciprocal theorem",
+          "name": "Unstable",
+          "tier": 0,
+          "aliases": [
+            "instability"
+          ]
+        },
+        {
+          "name": "Stable",
+          "tier": 1
+        },
+        {
+          "name": "Degree of indeterminacy",
           "tier": 1,
           "aliases": [
-            "Maxwell's theorem",
-            "reciprocal theorem",
-            "Maxwell reciprocal",
-            "Maxwell-Betti",
-            "Maxwell-Betti reciprocal theorem",
-            "Maxwell"
+            "degree of static indeterminacy",
+            "static indeterminacy"
           ]
         },
         {
-          "name": "Unit load method",
+          "name": "Redundant",
+          "tier": 1,
+          "aliases": [
+            "redundant force",
+            "redundant reaction"
+          ]
+        },
+        {
+          "name": "Geometrically unstable",
           "tier": 2,
           "aliases": [
-            "dummy load method",
-            "dummy unit load",
-            "unit load",
-            "dummy load"
+            "geometric instability"
           ]
         },
         {
-          "name": "Strain energy",
+          "name": "Mechanism",
           "tier": 2,
           "aliases": [
-            "elastic strain energy",
-            "internal work",
-            "strain energy method"
+            "collapse mechanism"
           ]
         },
         {
-          "name": "Conservation of energy",
+          "name": "Externally indeterminate",
           "tier": 2,
           "aliases": [
-            "work-energy principle",
-            "external work equals internal work",
-            "work energy",
-            "energy conservation"
+            "external indeterminacy",
+            "externally determinate"
           ]
         },
         {
-          "name": "Principle of virtual displacements",
+          "name": "Internally indeterminate",
           "tier": 2,
           "aliases": [
-            "virtual displacements",
-            "virtual displacement"
+            "internal indeterminacy",
+            "internally determinate"
           ]
         },
         {
-          "name": "Principle of virtual forces",
+          "name": "Equation of condition",
           "tier": 2,
           "aliases": [
-            "virtual forces",
-            "complementary virtual work",
-            "virtual force"
-          ]
+            "condition equation"
+          ],
+          "note": "An extra equilibrium equation from an internal hinge or roller, such as zero moment at a hinge."
         },
         {
-          "name": "Minimum potential energy",
+          "name": "Concurrent reactions",
           "tier": 2,
           "aliases": [
-            "principle of minimum potential energy",
-            "stationary potential energy",
-            "minimum total potential energy",
-            "potential energy"
-          ]
+            "reactions concurrent"
+          ],
+          "note": "Reaction lines all meet at one point, so the structure can rotate about it."
         },
         {
-          "name": "Betti's law",
+          "name": "Parallel reactions",
           "tier": 2,
           "aliases": [
-            "Betti's theorem",
-            "Betti"
+            "reactions parallel"
+          ],
+          "note": "All reactions parallel, so nothing resists translation perpendicular to them."
+        },
+        {
+          "name": "Partially constrained",
+          "tier": 2,
+          "aliases": [
+            "partial constraint"
+          ],
+          "note": "Too few reactions to prevent rigid-body motion."
+        },
+        {
+          "name": "Kinematic indeterminacy",
+          "tier": 2,
+          "aliases": [
+            "degree of kinematic indeterminacy",
+            "degrees of freedom",
+            "kinematically indeterminate"
           ]
         },
         {
-          "name": "Castigliano's first theorem",
+          "name": "Improperly constrained",
           "tier": 3,
           "aliases": [
-            "first theorem of Castigliano"
-          ]
+            "improper constraints"
+          ],
+          "note": "Enough reactions, but arranged so they cannot prevent motion."
         },
         {
-          "name": "Menabrea's theorem",
+          "name": "Internal hinge",
+          "tier": 3
+        },
+        {
+          "name": "Truss determinacy formula",
           "tier": 3,
           "aliases": [
-            "Menabrea",
-            "least work",
-            "theorem of least work",
-            "principle of least work"
-          ]
+            "b+r=2j",
+            "m+r=2j"
+          ],
+          "note": "For a plane truss, compare members plus reactions to twice the joints."
         },
         {
-          "name": "Clapeyron's theorem",
+          "name": "Frame determinacy formula",
           "tier": 3,
           "aliases": [
-            "Clapeyron",
-            "W = 1/2 P delta"
-          ]
+            "3m+r=3j+c",
+            "3b+r=3j+c"
+          ],
+          "note": "For a plane frame, compare 3 per member plus reactions to 3 per joint plus condition equations."
         },
         {
-          "name": "Engesser's theorem",
+          "name": "Released structure",
           "tier": 3,
           "aliases": [
-            "Crotti-Engesser theorem",
-            "Crotti-Engesser",
-            "Engesser",
-            "complementary energy theorem"
-          ]
+            "primary structure",
+            "basic structure"
+          ],
+          "note": "The determinate structure left after removing the redundants."
         },
         {
-          "name": "Minimum complementary energy",
+          "name": "Overconstrained",
           "tier": 3,
           "aliases": [
-            "principle of minimum complementary energy",
-            "complementary energy",
-            "stationary complementary energy"
+            "overrigid"
           ]
         },
         {
-          "name": "Rayleigh-Ritz method",
-          "tier": 3,
-          "aliases": [
-            "Rayleigh-Ritz",
-            "Ritz method",
-            "Ritz"
-          ]
+          "name": "Critical form",
+          "tier": 4,
+          "note": "A geometry that satisfies the counting rule but is still unstable."
         },
         {
-          "name": "Muller-Breslau principle",
-          "tier": 3,
-          "aliases": [
-            "Muller-Breslau",
-            "Müller-Breslau"
-          ]
+          "name": "Zero-load test",
+          "tier": 4,
+          "note": "If a truss can carry nonzero member forces with zero load, it is unstable."
         },
         {
-          "name": "Rayleigh's principle",
+          "name": "Infinitesimal mechanism",
           "tier": 4,
           "aliases": [
-            "Rayleigh quotient",
-            "Rayleigh's method",
-            "Rayleigh method"
-          ]
+            "infinitesimally unstable",
+            "shaky structure"
+          ],
+          "note": "Can move a tiny amount without member deformation, as with three collinear joints."
         },
         {
-          "name": "Hamilton's principle",
+          "name": "Maxwell's rule",
           "tier": 4,
           "aliases": [
-            "Hamilton"
-          ]
+            "Maxwell's stability rule"
+          ],
+          "note": "Maxwell's counting rule for rigidity of pin-jointed frameworks."
         },
         {
-          "name": "d'Alembert's principle",
+          "name": "Kinematically determinate",
           "tier": 4,
           "aliases": [
-            "d'Alembert"
+            "kinematic determinacy"
           ]
         },
         {
-          "name": "Lagrange's equations",
-          "tier": 4,
-          "aliases": [
-            "Lagrangian mechanics",
-            "Lagrange equations",
-            "Lagrange"
-          ]
-        },
-        {
-          "name": "Galerkin method",
-          "tier": 4,
-          "aliases": [
-            "Galerkin",
-            "method of weighted residuals",
-            "weighted residuals"
-          ]
-        },
-        {
-          "name": "Hellinger-Reissner principle",
-          "tier": 4,
-          "aliases": [
-            "Hellinger-Reissner"
-          ]
-        },
-        {
-          "name": "Hu-Washizu principle",
-          "tier": 4,
-          "aliases": [
-            "Hu-Washizu"
-          ]
-        },
-        {
-          "name": "Plastic limit theorems",
-          "tier": 4,
-          "aliases": [
-            "lower bound theorem",
-            "upper bound theorem",
-            "static theorem",
-            "kinematic theorem",
-            "limit analysis theorems"
-          ]
-        },
-        {
-          "name": "Shakedown theorem",
+          "name": "State of self-stress",
           "tier": 5,
           "aliases": [
-            "Melan's theorem",
-            "Koiter's theorem",
-            "Melan",
-            "shakedown"
-          ]
+            "self-stress"
+          ],
+          "note": "Member forces in equilibrium with no external load; possible only in indeterminate frameworks."
         },
         {
-          "name": "Fraeijs de Veubeke principle",
+          "name": "Calladine's rule",
           "tier": 5,
           "aliases": [
-            "Fraeijs de Veubeke",
-            "Veubeke"
-          ]
+            "extended Maxwell rule",
+            "Calladine"
+          ],
+          "note": "Maxwell's rule extended to count mechanisms and states of self-stress."
         },
         {
-          "name": "Trefftz method",
+          "name": "Gruebler equation",
           "tier": 5,
           "aliases": [
-            "Trefftz"
-          ]
+            "Grübler",
+            "Kutzbach criterion",
+            "Gruebler-Kutzbach"
+          ],
+          "note": "Mobility count for planar linkages; zero or less means a structure, not a mechanism."
         },
         {
-          "name": "Somigliana identity",
+          "name": "Rank of equilibrium matrix",
           "tier": 5,
           "aliases": [
-            "Somigliana"
-          ]
-        },
-        {
-          "name": "Principle of least action",
-          "tier": 5,
-          "aliases": [
-            "least action",
-            "Maupertuis's principle"
-          ]
-        },
-        {
-          "name": "Gauss's principle of least constraint",
-          "tier": 5,
-          "aliases": [
-            "least constraint"
-          ]
+            "equilibrium matrix rank"
+          ],
+          "note": "Linear-algebra test of stability: a rank deficiency reveals a mechanism."
         }
       ]
     },
     {
-      "id": "ana-term-force-method-moment-distribution",
+      "id": "ana-gravity-load-path",
+      "topic": "structural-analysis",
+      "text": "Name an element a gravity load can pass through on its way to the ground",
+      "difficulty": "intro",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Beam",
+          "tier": 0
+        },
+        {
+          "name": "Column",
+          "tier": 0
+        },
+        {
+          "name": "Foundation",
+          "tier": 0,
+          "aliases": [
+            "footing"
+          ]
+        },
+        {
+          "name": "Slab",
+          "tier": 0,
+          "aliases": [
+            "floor slab"
+          ]
+        },
+        {
+          "name": "Girder",
+          "tier": 1
+        },
+        {
+          "name": "Joist",
+          "tier": 1
+        },
+        {
+          "name": "Bearing wall",
+          "tier": 1,
+          "aliases": [
+            "load-bearing wall"
+          ]
+        },
+        {
+          "name": "Floor deck",
+          "tier": 1,
+          "aliases": [
+            "deck",
+            "metal deck",
+            "decking"
+          ]
+        },
+        {
+          "name": "Pile",
+          "tier": 2,
+          "aliases": [
+            "piling"
+          ]
+        },
+        {
+          "name": "Pile cap",
+          "tier": 2
+        },
+        {
+          "name": "Purlin",
+          "tier": 2
+        },
+        {
+          "name": "Rafter",
+          "tier": 2
+        },
+        {
+          "name": "Roof truss",
+          "tier": 2,
+          "aliases": [
+            "truss"
+          ]
+        },
+        {
+          "name": "Stud",
+          "tier": 2,
+          "aliases": [
+            "wall stud"
+          ]
+        },
+        {
+          "name": "Header",
+          "tier": 2
+        },
+        {
+          "name": "Soil",
+          "tier": 2,
+          "aliases": [
+            "bearing stratum",
+            "subgrade"
+          ]
+        },
+        {
+          "name": "Base plate",
+          "tier": 2,
+          "aliases": [
+            "column base plate"
+          ]
+        },
+        {
+          "name": "Drilled shaft",
+          "tier": 2,
+          "aliases": [
+            "caisson",
+            "drilled pier"
+          ]
+        },
+        {
+          "name": "Stringer",
+          "tier": 3
+        },
+        {
+          "name": "Floor beam",
+          "tier": 3
+        },
+        {
+          "name": "Bridge bearing",
+          "tier": 3,
+          "aliases": [
+            "bearing",
+            "elastomeric bearing pad"
+          ]
+        },
+        {
+          "name": "Pier",
+          "tier": 3,
+          "aliases": [
+            "bridge pier"
+          ]
+        },
+        {
+          "name": "Abutment",
+          "tier": 3
+        },
+        {
+          "name": "Hanger",
+          "tier": 3,
+          "aliases": [
+            "hanger rod",
+            "suspender"
+          ]
+        },
+        {
+          "name": "Main cable",
+          "tier": 3,
+          "aliases": [
+            "suspension cable"
+          ]
+        },
+        {
+          "name": "Transfer girder",
+          "tier": 3,
+          "aliases": [
+            "transfer beam"
+          ],
+          "note": "Picks up columns that don't continue down and moves their load sideways."
+        },
+        {
+          "name": "Bedrock",
+          "tier": 3,
+          "aliases": [
+            "rock"
+          ]
+        },
+        {
+          "name": "Grout pad",
+          "tier": 3,
+          "aliases": [
+            "leveling grout",
+            "nonshrink grout"
+          ]
+        },
+        {
+          "name": "Jack stud",
+          "tier": 4,
+          "aliases": [
+            "trimmer stud"
+          ],
+          "note": "Short stud under a header that carries its end reaction."
+        },
+        {
+          "name": "Top plate",
+          "tier": 4,
+          "aliases": [
+            "double top plate"
+          ],
+          "note": "Distributes rafter and joist loads into the studs."
+        },
+        {
+          "name": "Sill plate",
+          "tier": 4,
+          "aliases": [
+            "mudsill",
+            "sole plate"
+          ]
+        },
+        {
+          "name": "Pier cap",
+          "tier": 4,
+          "aliases": [
+            "cap beam",
+            "bent cap"
+          ]
+        },
+        {
+          "name": "Joist hanger",
+          "tier": 4
+        },
+        {
+          "name": "Rim board",
+          "tier": 4,
+          "aliases": [
+            "rim joist"
+          ],
+          "note": "Carries wall loads around the floor joists at the perimeter."
+        },
+        {
+          "name": "Anchorage",
+          "tier": 4,
+          "aliases": [
+            "cable anchorage"
+          ],
+          "note": "Where suspension bridge main cables are tied down into the ground."
+        },
+        {
+          "name": "Squash block",
+          "tier": 5,
+          "note": "Short blocks beside an I-joist that carry wall load past the joist."
+        },
+        {
+          "name": "Cripple stud",
+          "tier": 5,
+          "aliases": [
+            "cripple wall"
+          ],
+          "note": "Short studs above or below an opening, or in a short wall above the foundation."
+        },
+        {
+          "name": "Ledger",
+          "tier": 5,
+          "aliases": [
+            "ledger board"
+          ],
+          "note": "Board or angle fastened to a wall or girder that supports joist ends."
+        },
+        {
+          "name": "Shoring",
+          "tier": 5,
+          "aliases": [
+            "reshoring",
+            "shores"
+          ],
+          "note": "Temporary gravity load path while fresh concrete gains strength."
+        }
+      ]
+    },
+    {
+      "id": "ana-force-method-term",
       "topic": "structural-analysis",
       "text": "Name a term from the force method or moment distribution",
       "difficulty": "fe",
@@ -936,57 +1378,38 @@
           "name": "Distribution factor",
           "tier": 0,
           "aliases": [
-            "DF",
-            "distribution factors"
+            "DF"
           ]
         },
         {
           "name": "Carry-over factor",
           "tier": 0,
           "aliases": [
-            "carryover factor",
-            "carry over factor",
             "COF",
-            "carryover",
-            "carry-over"
+            "carryover"
           ]
         },
         {
           "name": "Fixed-end moment",
           "tier": 0,
           "aliases": [
-            "fixed end moment",
-            "FEM",
-            "fixed-end moments",
-            "FEMs"
+            "FEM"
           ]
         },
         {
           "name": "Redundant",
           "tier": 1,
           "aliases": [
-            "redundants",
             "redundant force",
-            "redundant reaction",
-            "redundant forces"
-          ]
-        },
-        {
-          "name": "Degree of indeterminacy",
-          "tier": 2,
-          "aliases": [
-            "degree of static indeterminacy",
-            "static indeterminacy",
-            "indeterminacy"
+            "redundant reaction"
           ]
         },
         {
           "name": "Compatibility equation",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "compatibility",
-            "compatibility condition",
-            "compatibility equations"
+            "compatibility condition"
           ]
         },
         {
@@ -995,7 +1418,6 @@
           "aliases": [
             "primary structure",
             "basic structure",
-            "primary determinate structure",
             "released"
           ]
         },
@@ -1003,9 +1425,7 @@
           "name": "Flexibility coefficient",
           "tier": 2,
           "aliases": [
-            "flexibility coefficients",
             "fij",
-            "f ij",
             "influence coefficient"
           ]
         },
@@ -1031,17 +1451,22 @@
           "name": "Unbalanced moment",
           "tier": 2,
           "aliases": [
-            "balancing moment",
             "unbalanced",
-            "balance moment"
+            "balancing moment"
           ]
         },
         {
           "name": "Consistent deformations",
           "tier": 2,
           "aliases": [
-            "method of consistent deformations",
-            "consistent deformation"
+            "method of consistent deformations"
+          ]
+        },
+        {
+          "name": "Degree of indeterminacy",
+          "tier": 2,
+          "aliases": [
+            "indeterminacy"
           ]
         },
         {
@@ -1056,29 +1481,25 @@
           "tier": 3,
           "aliases": [
             "3EI/L",
-            "pinned far end",
-            "far end pinned",
-            "far-end pinned"
-          ]
+            "far end pinned"
+          ],
+          "note": "Use 3EI/L, with no carry-over, when the far end is pinned."
         },
         {
           "name": "Sidesway",
           "tier": 3,
           "aliases": [
             "sway",
-            "sidesway correction",
-            "sway correction",
-            "side sway"
-          ]
+            "sidesway correction"
+          ],
+          "note": "Frames that sway need an extra correction cycle in moment distribution."
         },
         {
           "name": "Joint balancing",
           "tier": 3,
           "aliases": [
             "balancing",
-            "balance the joint",
-            "iteration",
-            "cycle"
+            "balance the joint"
           ]
         },
         {
@@ -1086,32 +1507,22 @@
           "tier": 3
         },
         {
-          "name": "Kinematic indeterminacy",
-          "tier": 3,
-          "aliases": [
-            "degrees of freedom",
-            "degree of freedom",
-            "DOF",
-            "kinematic degrees of freedom"
-          ]
-        },
-        {
           "name": "Hardy Cross",
           "tier": 3,
           "aliases": [
-            "Cross",
-            "Hardy Cross method"
-          ]
+            "Cross"
+          ],
+          "note": "Published moment distribution in 1930."
         },
         {
           "name": "Locked joint",
           "tier": 3,
           "aliases": [
-            "locking",
             "lock the joint",
             "clamped joint",
             "unlocking"
-          ]
+          ],
+          "note": "All joints start locked; each is then released and balanced in turn."
         },
         {
           "name": "Symmetry",
@@ -1120,7 +1531,8 @@
             "antisymmetry",
             "symmetric structure",
             "half structure"
-          ]
+          ],
+          "note": "Symmetric structures can be analyzed using half the structure."
         },
         {
           "name": "Support settlement",
@@ -1130,28 +1542,13 @@
           ]
         },
         {
-          "name": "Moment distribution table",
+          "name": "Maxwell's reciprocal theorem",
           "tier": 3,
           "aliases": [
-            "distribution table"
-          ]
-        },
-        {
-          "name": "Three-moment equation",
-          "tier": 4,
-          "aliases": [
-            "three moment equation",
-            "Clapeyron's equation",
-            "theorem of three moments"
-          ]
-        },
-        {
-          "name": "Column analogy",
-          "tier": 4,
-          "aliases": [
-            "elastic center",
-            "elastic centre"
-          ]
+            "reciprocal theorem",
+            "Maxwell-Betti"
+          ],
+          "note": "Guarantees fij = fji, so the flexibility matrix is symmetric."
         },
         {
           "name": "Lack of fit",
@@ -1165,77 +1562,79 @@
           "name": "Temperature change",
           "tier": 4,
           "aliases": [
-            "thermal load",
-            "temperature"
+            "thermal load"
           ]
         },
         {
-          "name": "Stiffness matrix",
+          "name": "Compatibility of displacements",
           "tier": 4,
           "aliases": [
-            "K matrix"
-          ]
-        },
-        {
-          "name": "Kani's method",
-          "tier": 4,
-          "aliases": [
-            "Kani"
-          ]
-        },
-        {
-          "name": "Slope-deflection",
-          "tier": 4,
-          "aliases": [
-            "slope deflection",
-            "slope-deflection equations"
-          ]
+            "displacement compatibility"
+          ],
+          "note": "The redundant's displacement on the released structure must match the real support."
         },
         {
           "name": "Stiffness coefficient",
           "tier": 4,
           "aliases": [
-            "kij",
-            "stiffness coefficients"
+            "kij"
+          ]
+        },
+        {
+          "name": "Pinned-end carry-over",
+          "tier": 4,
+          "aliases": [
+            "zero carry-over"
+          ],
+          "note": "A pinned far end receives no carried-over moment."
+        },
+        {
+          "name": "Fixed-end moment tables",
+          "tier": 4,
+          "aliases": [
+            "FEM tables"
           ]
         },
         {
           "name": "No-shear moment distribution",
           "tier": 5,
           "aliases": [
-            "no shear moment distribution",
             "no-shear method"
-          ]
+          ],
+          "note": "Moment distribution variant for symmetric multistory frames with sway."
         },
         {
           "name": "Sway equation",
           "tier": 5,
           "aliases": [
             "shear equation",
-            "sway factor"
-          ]
-        },
-        {
-          "name": "Fixed-end moment tables",
-          "tier": 5,
-          "aliases": [
-            "FEM tables",
-            "fixed end moment table"
-          ]
+            "shear condition"
+          ],
+          "note": "Story shear equilibrium written to solve for sidesway."
         },
         {
           "name": "Overhang moment",
           "tier": 5,
           "aliases": [
             "cantilever moment"
-          ]
+          ],
+          "note": "An overhang's moment is statically known and treated as an applied joint moment."
+        },
+        {
+          "name": "Least work",
+          "tier": 5,
+          "aliases": [
+            "theorem of least work",
+            "Menabrea's theorem"
+          ],
+          "note": "Redundants take the values that minimize strain energy."
         }
       ]
     },
     {
-      "id": "ana-matrix-linear-algebra-term-structural",
+      "id": "ana-energy-principle",
       "topic": "structural-analysis",
-      "text": "Name a matrix or linear algebra term used in structural analysis",
+      "text": "Name an energy principle or work theorem from structural mechanics",
       "difficulty": "fe",
       "fe": [
         "structural"
@@ -1243,371 +1642,513 @@
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Stiffness matrix",
+          "name": "Principle of virtual work",
           "tier": 0,
           "aliases": [
-            "global stiffness matrix",
-            "K matrix",
-            "K"
+            "virtual work",
+            "PVW"
           ]
         },
         {
-          "name": "Eigenvalue",
+          "name": "Castigliano's theorem",
           "tier": 0,
           "aliases": [
-            "eigenvalues"
+            "Castigliano",
+            "Castigliano's second theorem"
           ]
         },
         {
-          "name": "Inverse",
-          "tier": 0,
-          "aliases": [
-            "matrix inverse",
-            "inversion",
-            "inverse matrix"
-          ]
-        },
-        {
-          "name": "Eigenvector",
+          "name": "Maxwell's reciprocal theorem",
           "tier": 1,
           "aliases": [
-            "eigenvectors"
+            "Maxwell's theorem",
+            "reciprocal theorem",
+            "Maxwell-Betti",
+            "Maxwell"
           ]
         },
         {
-          "name": "Determinant",
+          "name": "Conservation of energy",
+          "tier": 1,
+          "aliases": [
+            "work-energy principle",
+            "external work equals internal work",
+            "work energy"
+          ]
+        },
+        {
+          "name": "Unit load method",
           "tier": 2,
           "aliases": [
-            "det"
+            "dummy load method",
+            "dummy unit load",
+            "unit load",
+            "dummy load"
           ]
         },
         {
-          "name": "Transpose",
+          "name": "Strain energy",
           "tier": 2,
           "aliases": [
-            "matrix transpose"
+            "elastic strain energy",
+            "internal work"
           ]
         },
         {
-          "name": "Identity matrix",
+          "name": "Principle of virtual displacements",
           "tier": 2,
           "aliases": [
-            "identity"
+            "virtual displacements"
           ]
         },
         {
-          "name": "Symmetric matrix",
+          "name": "Principle of virtual forces",
           "tier": 2,
           "aliases": [
-            "symmetric",
-            "symmetry"
+            "virtual forces",
+            "complementary virtual work"
           ]
         },
         {
-          "name": "Flexibility matrix",
+          "name": "Minimum potential energy",
+          "tier": 2,
+          "aliases": [
+            "principle of minimum potential energy",
+            "stationary potential energy",
+            "potential energy"
+          ]
+        },
+        {
+          "name": "Betti's law",
+          "tier": 2,
+          "aliases": [
+            "Betti's theorem",
+            "Betti"
+          ]
+        },
+        {
+          "name": "Castigliano's first theorem",
+          "tier": 3,
+          "aliases": [
+            "first theorem of Castigliano"
+          ],
+          "note": "Partial derivative of strain energy with respect to a displacement gives the force."
+        },
+        {
+          "name": "Least work",
+          "tier": 3,
+          "aliases": [
+            "theorem of least work",
+            "Menabrea's theorem",
+            "Menabrea"
+          ],
+          "note": "Redundants take the values that minimize strain energy."
+        },
+        {
+          "name": "Clapeyron's theorem",
+          "tier": 3,
+          "aliases": [
+            "Clapeyron"
+          ],
+          "note": "For linear elastic bodies, external work equals one half of load times displacement."
+        },
+        {
+          "name": "Crotti-Engesser theorem",
+          "tier": 3,
+          "aliases": [
+            "Engesser's theorem",
+            "Engesser",
+            "complementary energy theorem"
+          ],
+          "note": "Castigliano's second theorem generalized to nonlinear materials via complementary energy."
+        },
+        {
+          "name": "Minimum complementary energy",
+          "tier": 3,
+          "aliases": [
+            "principle of minimum complementary energy",
+            "complementary energy"
+          ]
+        },
+        {
+          "name": "Rayleigh-Ritz method",
+          "tier": 3,
+          "aliases": [
+            "Rayleigh-Ritz",
+            "Ritz method"
+          ]
+        },
+        {
+          "name": "Rayleigh's principle",
+          "tier": 4,
+          "aliases": [
+            "Rayleigh quotient",
+            "Rayleigh's method"
+          ],
+          "note": "An assumed mode shape gives an upper bound on the fundamental frequency."
+        },
+        {
+          "name": "Hamilton's principle",
+          "tier": 4,
+          "aliases": [
+            "Hamilton"
+          ],
+          "note": "Variational principle of dynamics: stationary integral of kinetic minus potential energy."
+        },
+        {
+          "name": "D'Alembert's principle",
+          "tier": 4,
+          "aliases": [
+            "d'Alembert",
+            "inertia force"
+          ]
+        },
+        {
+          "name": "Lagrange's equations",
+          "tier": 4,
+          "aliases": [
+            "Lagrangian mechanics",
+            "Lagrange"
+          ]
+        },
+        {
+          "name": "Galerkin method",
+          "tier": 4,
+          "aliases": [
+            "Galerkin",
+            "method of weighted residuals",
+            "weighted residuals"
+          ]
+        },
+        {
+          "name": "Lower bound theorem",
+          "tier": 4,
+          "aliases": [
+            "static theorem"
+          ],
+          "note": "Any statically admissible, safe moment field gives a collapse load at or below the true one."
+        },
+        {
+          "name": "Upper bound theorem",
+          "tier": 4,
+          "aliases": [
+            "kinematic theorem"
+          ],
+          "note": "Any assumed mechanism gives a collapse load at or above the true one."
+        },
+        {
+          "name": "Hellinger-Reissner principle",
+          "tier": 5,
+          "aliases": [
+            "Hellinger-Reissner"
+          ],
+          "note": "Mixed variational principle with stresses and displacements independent."
+        },
+        {
+          "name": "Hu-Washizu principle",
+          "tier": 5,
+          "aliases": [
+            "Hu-Washizu"
+          ],
+          "note": "Three-field variational principle: displacements, strains and stresses."
+        },
+        {
+          "name": "Shakedown theorem",
+          "tier": 5,
+          "aliases": [
+            "Melan's theorem",
+            "Koiter's theorem",
+            "shakedown"
+          ],
+          "note": "Under repeated loads, the structure settles into elastic response after initial yielding if a safe residual stress field exists."
+        },
+        {
+          "name": "Principle of least action",
+          "tier": 5,
+          "aliases": [
+            "least action"
+          ],
+          "note": "The integral of the Lagrangian is stationary along the true path."
+        },
+        {
+          "name": "Uniqueness theorem",
+          "tier": 5,
+          "note": "Plastic analysis: a load that is both upper and lower bound is the collapse load."
+        }
+      ]
+    },
+    {
+      "id": "ana-influence-line-term",
+      "topic": "structural-analysis",
+      "text": "Name a term from influence lines or moving-load analysis",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Muller-Breslau principle",
+          "tier": 0,
+          "aliases": [
+            "Muller-Breslau"
+          ]
+        },
+        {
+          "name": "Unit load",
+          "tier": 0,
+          "aliases": [
+            "unit moving load",
+            "moving unit load"
+          ]
+        },
+        {
+          "name": "Moving load",
+          "tier": 0,
+          "aliases": [
+            "rolling load"
+          ]
+        },
+        {
+          "name": "Influence line for moment",
+          "tier": 1,
+          "aliases": [
+            "moment influence line"
+          ]
+        },
+        {
+          "name": "Influence line for shear",
+          "tier": 1,
+          "aliases": [
+            "shear influence line"
+          ]
+        },
+        {
+          "name": "Influence line for reaction",
+          "tier": 1,
+          "aliases": [
+            "reaction influence line"
+          ]
+        },
+        {
+          "name": "Absolute maximum moment",
+          "tier": 1,
+          "aliases": [
+            "absolute max moment"
+          ],
+          "note": "The largest moment anywhere in the span from a moving load series."
+        },
+        {
+          "name": "Qualitative influence line",
+          "tier": 2,
+          "aliases": [
+            "qualitative"
+          ],
+          "note": "Shape sketched from the Muller-Breslau principle without numbers."
+        },
+        {
+          "name": "Influence line ordinate",
+          "tier": 2,
+          "aliases": [
+            "ordinate"
+          ]
+        },
+        {
+          "name": "Moment envelope",
+          "tier": 2,
+          "aliases": [
+            "envelope",
+            "shear envelope",
+            "force envelope"
+          ]
+        },
+        {
+          "name": "Concentrated load series",
+          "tier": 2,
+          "aliases": [
+            "series of concentrated loads",
+            "wheel loads",
+            "axle loads"
+          ]
+        },
+        {
+          "name": "Uniform live load",
+          "tier": 2,
+          "aliases": [
+            "distributed live load",
+            "lane load"
+          ]
+        },
+        {
+          "name": "Pattern loading",
+          "tier": 2,
+          "aliases": [
+            "checkerboard loading",
+            "skip loading"
+          ],
+          "note": "Loading only the spans that make the influence line ordinates add up."
+        },
+        {
+          "name": "Panel point",
           "tier": 2
         },
         {
-          "name": "Matrix multiplication",
-          "tier": 2,
-          "aliases": [
-            "matrix product",
-            "multiplication"
-          ]
+          "name": "Floor beam",
+          "tier": 2
         },
         {
-          "name": "Diagonal matrix",
-          "tier": 2,
-          "aliases": [
-            "diagonal"
-          ]
+          "name": "Stringer",
+          "tier": 2
         },
         {
-          "name": "Transformation matrix",
-          "tier": 2,
-          "aliases": [
-            "rotation matrix",
-            "direction cosine matrix"
-          ]
-        },
-        {
-          "name": "Characteristic equation",
-          "tier": 2,
-          "aliases": [
-            "characteristic polynomial"
-          ]
-        },
-        {
-          "name": "Gaussian elimination",
-          "tier": 2,
-          "aliases": [
-            "Gauss elimination",
-            "row reduction",
-            "Gauss-Jordan elimination",
-            "Gauss-Jordan"
-          ]
-        },
-        {
-          "name": "Cramer's rule",
-          "tier": 2,
-          "aliases": [
-            "Cramer"
-          ]
-        },
-        {
-          "name": "Singular matrix",
+          "name": "HL-93",
           "tier": 3,
           "aliases": [
-            "singular",
-            "non-invertible",
-            "noninvertible"
-          ]
+            "HL-93 loading"
+          ],
+          "note": "AASHTO LRFD vehicular live load: design truck or tandem, plus lane load."
         },
         {
-          "name": "Positive definite",
+          "name": "Design truck",
           "tier": 3,
           "aliases": [
-            "positive definiteness",
-            "positive-definite"
-          ]
+            "HS20 truck",
+            "HS20"
+          ],
+          "note": "8, 32 and 32 kip axles with a variable 14 to 30 ft rear spacing."
         },
         {
-          "name": "Trace",
-          "tier": 3
-        },
-        {
-          "name": "Rank",
-          "tier": 3
-        },
-        {
-          "name": "Banded matrix",
+          "name": "Design tandem",
           "tier": 3,
           "aliases": [
-            "bandwidth",
-            "band matrix",
-            "sparse matrix",
-            "sparse"
-          ]
+            "tandem"
+          ],
+          "note": "Two 25 kip axles 4 ft apart."
         },
         {
-          "name": "Orthogonal matrix",
+          "name": "Design lane load",
           "tier": 3,
           "aliases": [
-            "orthogonal"
-          ]
+            "0.64 klf"
+          ],
+          "note": "0.64 kip per foot of lane, uniformly distributed."
         },
         {
-          "name": "LU decomposition",
+          "name": "Dynamic load allowance",
           "tier": 3,
           "aliases": [
-            "LU factorization",
-            "LU"
-          ]
+            "impact factor",
+            "impact",
+            "IM"
+          ],
+          "note": "AASHTO adds 33% to truck and tandem effects for most components."
         },
         {
-          "name": "Augmented matrix",
-          "tier": 3
+          "name": "Increase-decrease method",
+          "tier": 3,
+          "note": "Moving a load series one wheel at a time and tracking the change in effect."
         },
         {
-          "name": "Triangular matrix",
+          "name": "Indirect loading",
           "tier": 3,
           "aliases": [
-            "upper triangular",
-            "lower triangular"
-          ]
+            "floor system loading"
+          ],
+          "note": "Load reaches the girder only at floor beams, so the influence line is straight between panel points."
         },
         {
-          "name": "Null space",
+          "name": "Influence line for deflection",
           "tier": 3,
           "aliases": [
-            "kernel",
-            "nullspace"
+            "deflection influence line"
           ]
         },
         {
-          "name": "Linear independence",
+          "name": "Maxwell's reciprocal theorem",
           "tier": 3,
           "aliases": [
-            "linearly independent"
-          ]
+            "Maxwell's theorem",
+            "reciprocal theorem"
+          ],
+          "note": "Why a deflection influence line equals the deflected shape under a unit load at the point."
         },
         {
-          "name": "Diagonalization",
-          "tier": 3,
-          "aliases": [
-            "diagonalize"
-          ]
-        },
-        {
-          "name": "Cholesky decomposition",
+          "name": "Cooper E-80",
           "tier": 4,
           "aliases": [
-            "Cholesky",
-            "Cholesky factorization"
-          ]
+            "E-80"
+          ],
+          "note": "AREMA railroad design loading of locomotives and trailing load."
         },
         {
-          "name": "Jacobi method",
+          "name": "Multiple presence factor",
           "tier": 4,
           "aliases": [
-            "Jacobi"
-          ]
+            "multiple presence"
+          ],
+          "note": "Adjusts for the chance of several fully loaded lanes at once."
         },
         {
-          "name": "Gauss-Seidel",
+          "name": "Live load distribution factor",
           "tier": 4,
           "aliases": [
-            "Gauss Seidel"
-          ]
+            "LLDF",
+            "girder distribution factor"
+          ],
+          "note": "Share of lane load carried by one girder."
         },
         {
-          "name": "Condition number",
+          "name": "Centerline rule",
           "tier": 4,
           "aliases": [
-            "ill-conditioned",
-            "ill conditioned"
-          ]
+            "resultant and load equidistant from midspan"
+          ],
+          "note": "Max moment under a wheel occurs when it and the load resultant straddle midspan equally."
         },
         {
-          "name": "Static condensation",
+          "name": "Critical load position",
           "tier": 4,
           "aliases": [
-            "Guyan reduction",
-            "condensation"
-          ]
+            "critical position"
+          ],
+          "note": "The load placement that gives the maximum response."
         },
         {
-          "name": "Kronecker delta",
-          "tier": 4
-        },
-        {
-          "name": "Spectral decomposition",
-          "tier": 4,
-          "aliases": [
-            "eigendecomposition",
-            "eigen decomposition"
-          ]
-        },
-        {
-          "name": "Jacobian",
-          "tier": 4,
-          "aliases": [
-            "Jacobian matrix"
-          ]
-        },
-        {
-          "name": "Hessian",
-          "tier": 4,
-          "aliases": [
-            "Hessian matrix"
-          ]
-        },
-        {
-          "name": "Assembly",
-          "tier": 4,
-          "aliases": [
-            "direct stiffness assembly",
-            "code numbers",
-            "connectivity"
-          ]
-        },
-        {
-          "name": "Mass matrix",
-          "tier": 4,
-          "aliases": [
-            "consistent mass matrix",
-            "lumped mass matrix"
-          ]
-        },
-        {
-          "name": "Geometric stiffness matrix",
-          "tier": 4,
-          "aliases": [
-            "stress stiffness matrix",
-            "geometric stiffness"
-          ]
-        },
-        {
-          "name": "Cayley-Hamilton theorem",
+          "name": "Influence surface",
           "tier": 5,
           "aliases": [
-            "Cayley-Hamilton"
-          ]
+            "Pucher charts"
+          ],
+          "note": "Two-dimensional influence line for plates and decks."
         },
         {
-          "name": "Rayleigh quotient",
-          "tier": 5
-        },
-        {
-          "name": "Skyline storage",
+          "name": "Fatigue truck",
           "tier": 5,
           "aliases": [
-            "skyline solver",
-            "skyline"
-          ]
+            "fatigue design truck"
+          ],
+          "note": "One design truck with a fixed 30 ft rear axle spacing for fatigue checks."
         },
         {
-          "name": "Frontal solver",
+          "name": "Notional rating load",
           "tier": 5,
           "aliases": [
-            "frontal method"
-          ]
+            "NRL"
+          ],
+          "note": "AASHTO rating load representing single-unit specialized hauling vehicles."
         },
         {
-          "name": "Penalty method",
-          "tier": 5
-        },
-        {
-          "name": "Schur complement",
-          "tier": 5
-        },
-        {
-          "name": "Power iteration",
+          "name": "Permit vehicle",
           "tier": 5,
           "aliases": [
-            "power method",
-            "vector iteration",
-            "Stodola method"
-          ]
-        },
-        {
-          "name": "Lanczos method",
-          "tier": 5,
-          "aliases": [
-            "Lanczos"
-          ]
-        },
-        {
-          "name": "Subspace iteration",
-          "tier": 5
-        },
-        {
-          "name": "Moore-Penrose pseudoinverse",
-          "tier": 5,
-          "aliases": [
-            "pseudoinverse",
-            "pseudo-inverse"
-          ]
-        },
-        {
-          "name": "QR algorithm",
-          "tier": 5,
-          "aliases": [
-            "QR decomposition",
-            "QR"
-          ]
-        },
-        {
-          "name": "Gram-Schmidt",
-          "tier": 5,
-          "aliases": [
-            "Gram Schmidt"
+            "permit load",
+            "overweight permit"
           ]
         }
       ]
     },
     {
-      "id": "ana-cause-internal-forces-indeterminate-structure",
+      "id": "ana-indeterminate-cause",
       "topic": "structural-analysis",
       "text": "Name a cause of internal forces in an indeterminate structure, other than applied loads",
       "difficulty": "fe",
@@ -1622,8 +2163,6 @@
           "aliases": [
             "temperature",
             "thermal expansion",
-            "thermal",
-            "uniform temperature change",
             "thermal loading"
           ]
         },
@@ -1632,9 +2171,8 @@
           "tier": 0,
           "aliases": [
             "settlement",
-            "support movement",
-            "foundation settlement",
-            "differential settlement"
+            "differential settlement",
+            "foundation settlement"
           ]
         },
         {
@@ -1643,20 +2181,17 @@
           "aliases": [
             "thermal gradient",
             "differential temperature",
-            "temperature differential",
             "thermal bowing"
           ]
         },
         {
           "name": "Fabrication error",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
-            "fabrication errors",
             "lack of fit",
             "misfit",
             "member too long",
-            "member too short",
-            "construction error"
+            "member too short"
           ]
         },
         {
@@ -1676,35 +2211,33 @@
           "aliases": [
             "prestress",
             "post-tensioning",
-            "pretensioning"
-          ]
+            "secondary moments"
+          ],
+          "note": "In continuous members, prestress causes secondary (hyperstatic) moments."
         },
         {
           "name": "Support rotation",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "foundation rotation",
-            "rotation of a support",
             "rotational settlement"
           ]
+        },
+        {
+          "name": "Construction sequence",
+          "tier": 2,
+          "aliases": [
+            "erection sequence",
+            "staged construction"
+          ],
+          "note": "The structure's system changes while load is applied."
         },
         {
           "name": "Moisture change",
           "tier": 3,
           "aliases": [
-            "swelling",
             "moisture expansion",
-            "moisture"
-          ]
-        },
-        {
-          "name": "Construction sequence",
-          "tier": 3,
-          "aliases": [
-            "erection sequence",
-            "staged construction",
-            "shoring removal",
-            "construction staging"
+            "swelling"
           ]
         },
         {
@@ -1713,74 +2246,101 @@
           "aliases": [
             "differential column shortening",
             "axial shortening"
-          ]
+          ],
+          "note": "Unequal shortening of tall-building columns forces slabs and beams to bend."
         },
         {
           "name": "Soil heave",
           "tier": 3,
           "aliases": [
-            "frost heave",
             "expansive soil",
             "swelling clay"
           ]
+        },
+        {
+          "name": "Frost heave",
+          "tier": 3
         },
         {
           "name": "Fire",
           "tier": 3,
           "aliases": [
             "fire exposure"
+          ],
+          "note": "Restrained thermal expansion in fire can create large axial forces."
+        },
+        {
+          "name": "Lateral support movement",
+          "tier": 3,
+          "aliases": [
+            "abutment spreading",
+            "support spreading",
+            "horizontal support displacement"
           ]
         },
         {
-          "name": "Welding residual stresses",
-          "tier": 4,
+          "name": "Heat of hydration",
+          "tier": 3,
           "aliases": [
-            "residual stresses",
-            "weld shrinkage",
-            "residual stress"
-          ]
-        },
-        {
-          "name": "Jacking",
-          "tier": 4,
-          "aliases": [
-            "intentional jacking",
-            "preloading",
-            "camber jacking",
-            "flat jacks"
-          ]
-        },
-        {
-          "name": "Connection slip",
-          "tier": 4,
-          "aliases": [
-            "bolt slip",
-            "slip"
-          ]
+            "early-age thermal"
+          ],
+          "note": "Restrained early-age heating and cooling of massive pours."
         },
         {
           "name": "Locked bearing",
           "tier": 4,
           "aliases": [
             "frozen bearing",
-            "seized bearing",
-            "bearing seizure"
-          ]
+            "seized bearing"
+          ],
+          "note": "A frozen expansion bearing turns thermal movement into force."
+        },
+        {
+          "name": "Jacking",
+          "tier": 4,
+          "aliases": [
+            "intentional jacking",
+            "flat jacks"
+          ],
+          "note": "Imposed displacements used to redistribute or preload a structure."
         },
         {
           "name": "Mining subsidence",
-          "tier": 5,
+          "tier": 4,
           "aliases": [
             "subsidence"
           ]
+        },
+        {
+          "name": "Scour",
+          "tier": 4,
+          "aliases": [
+            "bridge scour"
+          ],
+          "note": "Scour can undermine a pier and let it drop."
+        },
+        {
+          "name": "Adjacent excavation",
+          "tier": 4,
+          "aliases": [
+            "neighboring excavation"
+          ],
+          "note": "Ground movement next to a deep dig can move supports."
+        },
+        {
+          "name": "Dewatering",
+          "tier": 4,
+          "aliases": [
+            "groundwater drawdown"
+          ],
+          "note": "Lowering groundwater can consolidate soils and settle supports."
         },
         {
           "name": "Fault displacement",
           "tier": 5,
           "aliases": [
             "fault rupture",
-            "differential ground motion",
-            "seismic ground displacement"
+            "differential ground motion"
           ]
         },
         {
@@ -1789,14 +2349,31 @@
           "aliases": [
             "alkali-silica reaction",
             "ASR"
-          ]
+          ],
+          "note": "Expanding concrete in a restrained member behaves like a volume change."
+        },
+        {
+          "name": "Brick growth",
+          "tier": 5,
+          "aliases": [
+            "moisture expansion of brick"
+          ],
+          "note": "New clay brick expands permanently as it takes up moisture."
+        },
+        {
+          "name": "Delayed ettringite formation",
+          "tier": 5,
+          "aliases": [
+            "DEF"
+          ],
+          "note": "Expansion of concrete from late ettringite formation."
         }
       ]
     },
     {
-      "id": "ana-type-structural-element-system-how",
+      "id": "ana-lateral-load-path",
       "topic": "structural-analysis",
-      "text": "Name a type of structural element or system by how it carries load",
+      "text": "Name an element in a building's lateral load path",
       "difficulty": "fe",
       "fe": [
         "structural"
@@ -1804,299 +2381,1135 @@
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Beam",
+          "name": "Shear wall",
           "tier": 0
-        },
-        {
-          "name": "Column",
-          "tier": 0
-        },
-        {
-          "name": "Truss",
-          "tier": 0
-        },
-        {
-          "name": "Cable",
-          "tier": 1,
-          "aliases": [
-            "cables",
-            "rope",
-            "suspension cable"
-          ]
-        },
-        {
-          "name": "Arch",
-          "tier": 1
-        },
-        {
-          "name": "Frame",
-          "tier": 2,
-          "aliases": [
-            "rigid frame",
-            "moment frame",
-            "portal frame"
-          ]
-        },
-        {
-          "name": "Slab",
-          "tier": 2,
-          "aliases": [
-            "plate",
-            "flat plate"
-          ]
-        },
-        {
-          "name": "Shell",
-          "tier": 2,
-          "aliases": [
-            "thin shell"
-          ]
-        },
-        {
-          "name": "Tie",
-          "tier": 2,
-          "aliases": [
-            "tension member",
-            "hanger",
-            "tension rod"
-          ]
-        },
-        {
-          "name": "Strut",
-          "tier": 2,
-          "aliases": [
-            "compression member",
-            "compression strut"
-          ]
-        },
-        {
-          "name": "Beam-column",
-          "tier": 2,
-          "aliases": [
-            "beam column"
-          ]
-        },
-        {
-          "name": "Wall",
-          "tier": 2,
-          "aliases": [
-            "shear wall",
-            "bearing wall"
-          ]
-        },
-        {
-          "name": "Membrane",
-          "tier": 2,
-          "aliases": [
-            "tension membrane",
-            "fabric structure",
-            "tensile structure",
-            "tensile membrane"
-          ]
-        },
-        {
-          "name": "Cantilever",
-          "tier": 2
-        },
-        {
-          "name": "Dome",
-          "tier": 3
-        },
-        {
-          "name": "Grid",
-          "tier": 3,
-          "aliases": [
-            "grillage",
-            "beam grid",
-            "grid system"
-          ]
         },
         {
           "name": "Diaphragm",
-          "tier": 3
+          "tier": 0,
+          "aliases": [
+            "roof diaphragm",
+            "floor diaphragm"
+          ]
         },
         {
-          "name": "Space frame",
+          "name": "Braced frame",
+          "tier": 0,
+          "aliases": [
+            "bracing",
+            "braces"
+          ]
+        },
+        {
+          "name": "Moment frame",
+          "tier": 0,
+          "aliases": [
+            "moment-resisting frame",
+            "rigid frame"
+          ]
+        },
+        {
+          "name": "Foundation",
+          "tier": 1,
+          "aliases": [
+            "footing"
+          ]
+        },
+        {
+          "name": "Collector",
+          "tier": 1,
+          "aliases": [
+            "drag strut",
+            "drag member",
+            "collector beam"
+          ],
+          "note": "Drags diaphragm shear into the vertical elements."
+        },
+        {
+          "name": "Chord",
+          "tier": 1,
+          "aliases": [
+            "diaphragm chord"
+          ],
+          "note": "Diaphragm edge members that resist the bending of the diaphragm."
+        },
+        {
+          "name": "Cladding",
+          "tier": 2,
+          "aliases": [
+            "exterior wall",
+            "facade",
+            "curtain wall"
+          ],
+          "note": "Wind pressure starts on the cladding."
+        },
+        {
+          "name": "Girt",
+          "tier": 2,
+          "note": "Horizontal wall members spanning between columns."
+        },
+        {
+          "name": "Hold-down",
+          "tier": 2,
+          "aliases": [
+            "holdown",
+            "tie-down"
+          ],
+          "note": "Resists overturning uplift at shear wall ends."
+        },
+        {
+          "name": "Anchor bolts",
+          "tier": 2,
+          "aliases": [
+            "anchor rods"
+          ]
+        },
+        {
+          "name": "Sheathing",
+          "tier": 2,
+          "aliases": [
+            "plywood sheathing",
+            "OSB sheathing",
+            "wood structural panels"
+          ]
+        },
+        {
+          "name": "Roof deck",
+          "tier": 2,
+          "aliases": [
+            "metal roof deck",
+            "roof decking"
+          ]
+        },
+        {
+          "name": "Grade beam",
+          "tier": 2
+        },
+        {
+          "name": "Core wall",
+          "tier": 2,
+          "aliases": [
+            "concrete core",
+            "elevator core"
+          ]
+        },
+        {
+          "name": "Coupling beam",
           "tier": 3,
-          "aliases": [
-            "space truss"
-          ]
-        },
-        {
-          "name": "Folded plate",
-          "tier": 3,
-          "aliases": [
-            "folded plate structure"
-          ]
-        },
-        {
-          "name": "Vault",
-          "tier": 3,
-          "aliases": [
-            "barrel vault"
-          ]
-        },
-        {
-          "name": "Two-force member",
-          "tier": 3,
-          "aliases": [
-            "axial member",
-            "bar",
-            "link"
-          ]
-        },
-        {
-          "name": "Tensegrity",
-          "tier": 3
-        },
-        {
-          "name": "Funicular structure",
-          "tier": 3,
-          "aliases": [
-            "funicular",
-            "catenary arch",
-            "catenary"
-          ]
-        },
-        {
-          "name": "Three-hinged arch",
-          "tier": 3,
-          "aliases": [
-            "three hinged arch",
-            "3-hinged arch"
-          ]
-        },
-        {
-          "name": "Hyperbolic paraboloid",
-          "tier": 4,
-          "aliases": [
-            "hypar",
-            "saddle shell",
-            "HP shell"
-          ]
-        },
-        {
-          "name": "Gridshell",
-          "tier": 4,
-          "aliases": [
-            "grid shell"
-          ]
-        },
-        {
-          "name": "Cable net",
-          "tier": 4,
-          "aliases": [
-            "cable-net",
-            "cable net structure"
-          ]
-        },
-        {
-          "name": "Pneumatic structure",
-          "tier": 4,
-          "aliases": [
-            "air-supported structure",
-            "inflatable structure",
-            "air-inflated"
-          ]
-        },
-        {
-          "name": "Diagrid",
-          "tier": 4
+          "note": "Links two wall piers so they act together."
         },
         {
           "name": "Outrigger",
+          "tier": 3,
+          "aliases": [
+            "outrigger truss"
+          ]
+        },
+        {
+          "name": "Belt truss",
+          "tier": 3,
+          "aliases": [
+            "hat truss"
+          ]
+        },
+        {
+          "name": "Wind column",
+          "tier": 3,
+          "aliases": [
+            "wind post"
+          ]
+        },
+        {
+          "name": "Sill plate",
+          "tier": 3,
+          "aliases": [
+            "mudsill",
+            "sill anchorage"
+          ]
+        },
+        {
+          "name": "Boundary element",
+          "tier": 3,
+          "note": "Confined ends of a shear wall resisting the overturning compression."
+        },
+        {
+          "name": "Piles",
+          "tier": 3,
+          "aliases": [
+            "batter piles"
+          ]
+        },
+        {
+          "name": "Diaphragm nailing",
+          "tier": 3,
+          "aliases": [
+            "boundary nailing",
+            "edge nailing",
+            "shear nailing"
+          ]
+        },
+        {
+          "name": "Ledger",
+          "tier": 3,
+          "aliases": [
+            "ledger connection"
+          ]
+        },
+        {
+          "name": "Wall anchorage",
           "tier": 4,
           "aliases": [
-            "outrigger system"
-          ]
+            "out-of-plane anchorage",
+            "wall ties"
+          ],
+          "note": "Ties heavy walls to the diaphragm so they can't peel away."
         },
         {
-          "name": "Tied arch",
+          "name": "Continuity ties",
+          "tier": 4,
+          "note": "Continuous ties across the diaphragm that deliver wall anchorage forces into it."
+        },
+        {
+          "name": "Shear key",
+          "tier": 4
+        },
+        {
+          "name": "Passive soil pressure",
           "tier": 4,
           "aliases": [
-            "bowstring arch"
+            "passive resistance",
+            "passive pressure"
           ]
         },
         {
-          "name": "Cable-stayed system",
+          "name": "Base friction",
           "tier": 4,
           "aliases": [
-            "cable-stayed",
-            "stay cables"
-          ]
+            "sliding friction"
+          ],
+          "note": "Friction under footings and slabs resisting base shear."
         },
         {
-          "name": "Two-hinged arch",
+          "name": "Strap ties",
           "tier": 4,
           "aliases": [
-            "fixed arch",
-            "hingeless arch"
+            "strapping"
+          ],
+          "note": "Straps that transfer forces across openings and between floors."
+        },
+        {
+          "name": "Transfer diaphragm",
+          "tier": 4,
+          "note": "Floor slab that moves lateral force from one set of walls to another, e.g. at a podium."
+        },
+        {
+          "name": "Subdiaphragm",
+          "tier": 5,
+          "note": "Smaller diaphragm portion that delivers wall anchorage loads into the continuity ties."
+        },
+        {
+          "name": "Crossties",
+          "tier": 5,
+          "aliases": [
+            "cross-ties"
+          ],
+          "note": "Continuous ties that carry wall anchorage forces across the whole diaphragm depth."
+        },
+        {
+          "name": "Drag truss",
+          "tier": 5,
+          "aliases": [
+            "horizontal truss",
+            "horizontal bracing"
           ]
         },
         {
-          "name": "Vierendeel frame",
+          "name": "Collector splice",
+          "tier": 5,
+          "aliases": [
+            "collector connection"
+          ],
+          "note": "Collectors need splices and connections designed for the collector force, often with overstrength."
+        },
+        {
+          "name": "Shear tab",
+          "tier": 5,
+          "aliases": [
+            "shear plate"
+          ]
+        },
+        {
+          "name": "Slab on grade",
+          "tier": 5,
+          "aliases": [
+            "slab-on-grade tie"
+          ],
+          "note": "Ties footings together and can take base shear in friction."
+        }
+      ]
+    },
+    {
+      "id": "ana-person-method",
+      "topic": "structural-analysis",
+      "text": "Name a person with a structural analysis method, theorem or diagram named after them",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Castigliano",
+          "tier": 0,
+          "aliases": [
+            "Alberto Castigliano"
+          ]
+        },
+        {
+          "name": "Euler",
+          "tier": 0,
+          "aliases": [
+            "Leonhard Euler"
+          ]
+        },
+        {
+          "name": "Mohr",
+          "tier": 0,
+          "aliases": [
+            "Otto Mohr",
+            "Christian Otto Mohr"
+          ]
+        },
+        {
+          "name": "Maxwell",
+          "tier": 1,
+          "aliases": [
+            "James Clerk Maxwell"
+          ]
+        },
+        {
+          "name": "Hardy Cross",
+          "tier": 1,
+          "aliases": [
+            "Cross"
+          ]
+        },
+        {
+          "name": "Muller-Breslau",
+          "tier": 1,
+          "aliases": [
+            "Heinrich Muller-Breslau"
+          ]
+        },
+        {
+          "name": "Betti",
+          "tier": 2,
+          "aliases": [
+            "Enrico Betti"
+          ]
+        },
+        {
+          "name": "Clapeyron",
+          "tier": 2,
+          "aliases": [
+            "Emile Clapeyron"
+          ]
+        },
+        {
+          "name": "Macaulay",
+          "tier": 2,
+          "aliases": [
+            "William Macaulay"
+          ]
+        },
+        {
+          "name": "Bernoulli",
+          "tier": 2,
+          "aliases": [
+            "Jacob Bernoulli",
+            "Daniel Bernoulli"
+          ]
+        },
+        {
+          "name": "Timoshenko",
+          "tier": 2,
+          "aliases": [
+            "Stephen Timoshenko"
+          ]
+        },
+        {
+          "name": "Navier",
+          "tier": 2,
+          "aliases": [
+            "Claude-Louis Navier"
+          ]
+        },
+        {
+          "name": "Williot",
+          "tier": 2,
+          "aliases": [
+            "Victor Williot"
+          ]
+        },
+        {
+          "name": "Cremona",
+          "tier": 3,
+          "aliases": [
+            "Luigi Cremona"
+          ]
+        },
+        {
+          "name": "Culmann",
+          "tier": 3,
+          "aliases": [
+            "Karl Culmann"
+          ],
+          "note": "Father of graphic statics."
+        },
+        {
+          "name": "Ritter",
+          "tier": 3,
+          "aliases": [
+            "August Ritter"
+          ],
+          "note": "Method of sections is still called Ritter's method in Europe."
+        },
+        {
+          "name": "Rayleigh",
+          "tier": 3,
+          "aliases": [
+            "Lord Rayleigh"
+          ]
+        },
+        {
+          "name": "Ritz",
+          "tier": 3,
+          "aliases": [
+            "Walter Ritz"
+          ]
+        },
+        {
+          "name": "Galerkin",
+          "tier": 3,
+          "aliases": [
+            "Boris Galerkin"
+          ]
+        },
+        {
+          "name": "Menabrea",
+          "tier": 3,
+          "aliases": [
+            "Luigi Menabrea"
+          ],
+          "note": "Theorem of least work; he was also Prime Minister of Italy."
+        },
+        {
+          "name": "Engesser",
+          "tier": 3,
+          "aliases": [
+            "Friedrich Engesser"
+          ]
+        },
+        {
+          "name": "Maney",
+          "tier": 3,
+          "aliases": [
+            "George Maney",
+            "G. A. Maney"
+          ],
+          "note": "Introduced the slope-deflection method in the US in the 1910s."
+        },
+        {
+          "name": "Newmark",
+          "tier": 3,
+          "aliases": [
+            "Nathan Newmark"
+          ]
+        },
+        {
+          "name": "Duhamel",
+          "tier": 3,
+          "aliases": [
+            "Jean-Marie Duhamel"
+          ]
+        },
+        {
+          "name": "Kani",
+          "tier": 3,
+          "aliases": [
+            "Gaspar Kani"
+          ]
+        },
+        {
+          "name": "Winkler",
           "tier": 4,
           "aliases": [
-            "Vierendeel",
-            "Vierendeel truss"
+            "Emil Winkler"
+          ],
+          "note": "Beam on elastic foundation modeled with independent springs."
+        },
+        {
+          "name": "Bow",
+          "tier": 4,
+          "aliases": [
+            "Robert Bow",
+            "R. H. Bow"
+          ],
+          "note": "Bow's notation labels the spaces between forces in graphic statics."
+        },
+        {
+          "name": "Southwell",
+          "tier": 4,
+          "aliases": [
+            "Richard Southwell"
+          ],
+          "note": "Southwell plot; also relaxation methods."
+        },
+        {
+          "name": "Vianello",
+          "tier": 4,
+          "aliases": [
+            "Luigi Vianello"
           ]
         },
         {
-          "name": "Reciprocal frame",
-          "tier": 5,
+          "name": "Stodola",
+          "tier": 4,
           "aliases": [
-            "nexorade"
+            "Aurel Stodola"
           ]
         },
         {
-          "name": "Lamella roof",
-          "tier": 5,
+          "name": "Gerber",
+          "tier": 4,
           "aliases": [
-            "lamella",
-            "Zollinger roof"
+            "Heinrich Gerber"
+          ],
+          "note": "Gerber beam: cantilevered spans with hinges, making long continuous girders determinate."
+        },
+        {
+          "name": "Clough",
+          "tier": 4,
+          "aliases": [
+            "Ray Clough"
+          ],
+          "note": "Coined the term 'finite element method' in 1960."
+        },
+        {
+          "name": "Argyris",
+          "tier": 4,
+          "aliases": [
+            "John Argyris"
           ]
         },
         {
-          "name": "Tensairity",
-          "tier": 5
+          "name": "Hetenyi",
+          "tier": 4,
+          "aliases": [
+            "Miklós Hetényi"
+          ],
+          "note": "Beams on Elastic Foundation (1946)."
         },
         {
-          "name": "Corbel arch",
+          "name": "Michell",
           "tier": 5,
           "aliases": [
-            "corbelled arch",
-            "false arch"
+            "A. G. M. Michell"
+          ],
+          "note": "Michell trusses: theoretically minimum-weight layouts."
+        },
+        {
+          "name": "Hrennikoff",
+          "tier": 5,
+          "aliases": [
+            "Alexander Hrennikoff"
           ]
         },
         {
-          "name": "Strut-and-tie model",
+          "name": "Zienkiewicz",
           "tier": 5,
           "aliases": [
-            "strut and tie",
-            "STM"
+            "Olgierd Zienkiewicz"
           ]
         },
         {
-          "name": "Megaframe",
+          "name": "Turner",
           "tier": 5,
           "aliases": [
-            "mega-frame",
-            "superframe"
+            "M. J. Turner"
+          ],
+          "note": "Turner, Clough, Martin and Topp's 1956 stiffness paper launched FEA."
+        },
+        {
+          "name": "Considere",
+          "tier": 5,
+          "aliases": [
+            "Armand Considère"
           ]
         },
         {
-          "name": "Bundled tube",
+          "name": "Koiter",
           "tier": 5,
           "aliases": [
-            "tube structure",
-            "framed tube",
-            "tube-in-tube"
+            "Warner Koiter"
           ]
         }
       ]
     },
     {
-      "id": "ana-stability-buckling-concept-structural-analysis",
+      "id": "ana-matrix-term",
+      "topic": "structural-analysis",
+      "text": "Name a matrix or linear algebra term used in structural analysis",
+      "difficulty": "fe",
+      "fe": [
+        "structural",
+        "math-stats"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Stiffness matrix",
+          "tier": 0,
+          "aliases": [
+            "global stiffness matrix",
+            "K matrix"
+          ]
+        },
+        {
+          "name": "Eigenvalue",
+          "tier": 0
+        },
+        {
+          "name": "Inverse",
+          "tier": 0,
+          "aliases": [
+            "matrix inverse",
+            "inverse matrix"
+          ]
+        },
+        {
+          "name": "Eigenvector",
+          "tier": 1
+        },
+        {
+          "name": "Determinant",
+          "tier": 1,
+          "aliases": [
+            "det"
+          ]
+        },
+        {
+          "name": "Transpose",
+          "tier": 1,
+          "aliases": [
+            "matrix transpose"
+          ]
+        },
+        {
+          "name": "Identity matrix",
+          "tier": 2,
+          "aliases": [
+            "identity"
+          ]
+        },
+        {
+          "name": "Symmetric matrix",
+          "tier": 2,
+          "aliases": [
+            "symmetric"
+          ]
+        },
+        {
+          "name": "Flexibility matrix",
+          "tier": 2
+        },
+        {
+          "name": "Transformation matrix",
+          "tier": 2,
+          "aliases": [
+            "rotation matrix",
+            "direction cosine matrix"
+          ]
+        },
+        {
+          "name": "Gaussian elimination",
+          "tier": 2,
+          "aliases": [
+            "Gauss elimination",
+            "row reduction",
+            "Gauss-Jordan"
+          ]
+        },
+        {
+          "name": "Cramer's rule",
+          "tier": 2,
+          "aliases": [
+            "Cramer"
+          ]
+        },
+        {
+          "name": "Degree of freedom",
+          "tier": 2,
+          "aliases": [
+            "DOF"
+          ]
+        },
+        {
+          "name": "Load vector",
+          "tier": 2,
+          "aliases": [
+            "force vector"
+          ]
+        },
+        {
+          "name": "Displacement vector",
+          "tier": 2,
+          "aliases": [
+            "nodal displacements"
+          ]
+        },
+        {
+          "name": "Member stiffness matrix",
+          "tier": 2,
+          "aliases": [
+            "element stiffness matrix",
+            "local stiffness matrix"
+          ]
+        },
+        {
+          "name": "Singular matrix",
+          "tier": 3,
+          "aliases": [
+            "singular",
+            "non-invertible"
+          ],
+          "note": "A singular stiffness matrix usually means an unstable model."
+        },
+        {
+          "name": "Positive definite",
+          "tier": 3,
+          "note": "A stable structure's reduced stiffness matrix is positive definite."
+        },
+        {
+          "name": "Banded matrix",
+          "tier": 3,
+          "aliases": [
+            "bandwidth",
+            "band matrix",
+            "sparse matrix"
+          ]
+        },
+        {
+          "name": "Assembly",
+          "tier": 3,
+          "aliases": [
+            "direct stiffness assembly",
+            "code numbers"
+          ],
+          "note": "Adding member matrices into the global matrix by matching DOFs."
+        },
+        {
+          "name": "Partitioning",
+          "tier": 3,
+          "aliases": [
+            "partitioned matrix"
+          ],
+          "note": "Splitting K into free and restrained DOFs to solve for displacements and reactions."
+        },
+        {
+          "name": "LU decomposition",
+          "tier": 3,
+          "aliases": [
+            "LU factorization"
+          ]
+        },
+        {
+          "name": "Global coordinates",
+          "tier": 3,
+          "aliases": [
+            "local coordinates",
+            "global axes"
+          ]
+        },
+        {
+          "name": "Mass matrix",
+          "tier": 3,
+          "aliases": [
+            "consistent mass matrix",
+            "lumped mass matrix"
+          ]
+        },
+        {
+          "name": "Characteristic equation",
+          "tier": 3,
+          "aliases": [
+            "characteristic polynomial"
+          ]
+        },
+        {
+          "name": "Cholesky decomposition",
+          "tier": 4,
+          "aliases": [
+            "Cholesky",
+            "Cholesky factorization"
+          ]
+        },
+        {
+          "name": "Gauss-Seidel",
+          "tier": 4
+        },
+        {
+          "name": "Condition number",
+          "tier": 4,
+          "aliases": [
+            "ill-conditioned"
+          ],
+          "note": "Big stiffness contrasts make K ill-conditioned and solutions inaccurate."
+        },
+        {
+          "name": "Static condensation",
+          "tier": 4,
+          "aliases": [
+            "Guyan reduction",
+            "condensation"
+          ],
+          "note": "Eliminating DOFs (often rotations or massless DOFs) from the system."
+        },
+        {
+          "name": "Geometric stiffness matrix",
+          "tier": 4,
+          "aliases": [
+            "stress stiffness matrix",
+            "geometric stiffness"
+          ],
+          "note": "Axial-load term used in P-delta and buckling analysis."
+        },
+        {
+          "name": "Generalized eigenvalue problem",
+          "tier": 4,
+          "aliases": [
+            "K - omega squared M"
+          ],
+          "note": "Solving K phi = omega squared M phi for frequencies and mode shapes."
+        },
+        {
+          "name": "Skyline storage",
+          "tier": 5,
+          "aliases": [
+            "skyline solver",
+            "skyline"
+          ],
+          "note": "Storing only each column below its first nonzero to save memory."
+        },
+        {
+          "name": "Frontal solver",
+          "tier": 5,
+          "aliases": [
+            "frontal method"
+          ]
+        },
+        {
+          "name": "Penalty method",
+          "tier": 5,
+          "note": "Enforcing a support or constraint with a very stiff spring."
+        },
+        {
+          "name": "Lanczos method",
+          "tier": 5,
+          "aliases": [
+            "Lanczos"
+          ],
+          "note": "Efficient iterative eigensolver for large FE models."
+        },
+        {
+          "name": "Subspace iteration",
+          "tier": 5,
+          "note": "Classic iterative eigensolver for the lowest modes."
+        },
+        {
+          "name": "Power iteration",
+          "tier": 5,
+          "aliases": [
+            "power method",
+            "vector iteration"
+          ],
+          "note": "Repeated multiplication converges to the dominant mode."
+        }
+      ]
+    },
+    {
+      "id": "ana-idealization",
+      "topic": "structural-analysis",
+      "text": "Name an assumption or idealization used in structural analysis",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Linear elastic",
+          "tier": 0,
+          "aliases": [
+            "linear elastic behavior",
+            "linear elasticity"
+          ]
+        },
+        {
+          "name": "Small deflections",
+          "tier": 0,
+          "aliases": [
+            "small displacements",
+            "small deformations"
+          ]
+        },
+        {
+          "name": "Pinned joints",
+          "tier": 0,
+          "aliases": [
+            "pin-connected joints",
+            "frictionless pins"
+          ]
+        },
+        {
+          "name": "Rigid joints",
+          "tier": 1,
+          "aliases": [
+            "rigid connections"
+          ]
+        },
+        {
+          "name": "Loads applied at joints",
+          "tier": 1,
+          "aliases": [
+            "joint loads only"
+          ],
+          "note": "Ideal truss assumption that keeps members two-force members."
+        },
+        {
+          "name": "Superposition",
+          "tier": 1,
+          "aliases": [
+            "principle of superposition"
+          ]
+        },
+        {
+          "name": "Rigid diaphragm",
+          "tier": 2,
+          "aliases": [
+            "rigid diaphragm assumption"
+          ]
+        },
+        {
+          "name": "Flexible diaphragm",
+          "tier": 2,
+          "note": "Distributes lateral load by tributary area instead of by relative stiffness."
+        },
+        {
+          "name": "Homogeneous material",
+          "tier": 2,
+          "aliases": [
+            "homogeneous",
+            "isotropic",
+            "homogeneous and isotropic"
+          ]
+        },
+        {
+          "name": "Plane sections remain plane",
+          "tier": 2,
+          "aliases": [
+            "plane sections"
+          ]
+        },
+        {
+          "name": "Tributary area",
+          "tier": 2,
+          "aliases": [
+            "tributary width"
+          ]
+        },
+        {
+          "name": "Fixed base",
+          "tier": 2,
+          "aliases": [
+            "fixed support"
+          ]
+        },
+        {
+          "name": "Pinned base",
+          "tier": 2,
+          "aliases": [
+            "pinned support"
+          ]
+        },
+        {
+          "name": "Uniformly distributed load",
+          "tier": 2,
+          "aliases": [
+            "UDL",
+            "uniform load"
+          ]
+        },
+        {
+          "name": "Point load",
+          "tier": 2,
+          "aliases": [
+            "concentrated load"
+          ]
+        },
+        {
+          "name": "Weightless members",
+          "tier": 2,
+          "aliases": [
+            "neglect self-weight"
+          ]
+        },
+        {
+          "name": "Centerline dimensions",
+          "tier": 3,
+          "aliases": [
+            "centerline model"
+          ],
+          "note": "Members modeled at their centerlines, ignoring joint size."
+        },
+        {
+          "name": "Neglect axial deformation",
+          "tier": 3,
+          "aliases": [
+            "axially rigid members"
+          ],
+          "note": "Common hand-analysis shortcut for frames."
+        },
+        {
+          "name": "Neglect shear deformation",
+          "tier": 3
+        },
+        {
+          "name": "Inflection points at midspan",
+          "tier": 3,
+          "aliases": [
+            "inflection points"
+          ],
+          "note": "Portal method: inflection points at mid-height of columns and midspan of beams."
+        },
+        {
+          "name": "Static loading",
+          "tier": 3,
+          "aliases": [
+            "quasi-static"
+          ]
+        },
+        {
+          "name": "Two-dimensional model",
+          "tier": 3,
+          "aliases": [
+            "2D model",
+            "plane frame",
+            "planar model"
+          ]
+        },
+        {
+          "name": "One-way slab action",
+          "tier": 3,
+          "aliases": [
+            "one-way action"
+          ],
+          "note": "Slabs with a long-to-short side ratio of 2 or more are assumed to span the short way."
+        },
+        {
+          "name": "Cracked section properties",
+          "tier": 3,
+          "aliases": [
+            "effective stiffness",
+            "cracked stiffness"
+          ],
+          "note": "Reduced EI for concrete to account for cracking."
+        },
+        {
+          "name": "Rigid end offsets",
+          "tier": 4,
+          "aliases": [
+            "rigid end zones",
+            "rigid offsets"
+          ],
+          "note": "Treating part of each member inside the joint as rigid."
+        },
+        {
+          "name": "Lumped mass",
+          "tier": 4
+        },
+        {
+          "name": "Member end releases",
+          "tier": 4,
+          "aliases": [
+            "end releases",
+            "releases"
+          ],
+          "note": "Releasing moment at member ends to model simple connections."
+        },
+        {
+          "name": "Elastic-perfectly plastic",
+          "tier": 4,
+          "aliases": [
+            "elastoplastic"
+          ],
+          "note": "Bilinear material with no strain hardening."
+        },
+        {
+          "name": "Winkler foundation",
+          "tier": 4,
+          "aliases": [
+            "Winkler springs",
+            "soil springs",
+            "beam on elastic foundation"
+          ],
+          "note": "Soil modeled as independent springs."
+        },
+        {
+          "name": "Rigid body",
+          "tier": 4
+        },
+        {
+          "name": "Leaning column",
+          "tier": 5,
+          "note": "Gravity-only column that relies on the frame for stability."
+        },
+        {
+          "name": "Rigid-plastic",
+          "tier": 5,
+          "note": "Ignores elastic deformations entirely; used in simple plastic analysis."
+        },
+        {
+          "name": "Kirchhoff plate theory",
+          "tier": 5,
+          "aliases": [
+            "thin plate theory",
+            "Kirchhoff-Love"
+          ],
+          "note": "Plate normals stay normal; transverse shear deformation neglected."
+        },
+        {
+          "name": "Saint-Venant's principle",
+          "tier": 5,
+          "aliases": [
+            "Saint-Venant",
+            "St. Venant"
+          ],
+          "note": "Away from load points, the local load distribution doesn't matter."
+        },
+        {
+          "name": "Semi-rigid connections",
+          "tier": 5,
+          "aliases": [
+            "partially restrained",
+            "PR connections"
+          ],
+          "note": "Connections modeled with finite rotational springs."
+        }
+      ]
+    },
+    {
+      "id": "ana-stability-concept",
       "topic": "structural-analysis",
       "text": "Name a stability or buckling concept from structural analysis",
       "difficulty": "fe",
@@ -2112,10 +3525,7 @@
             "Euler load",
             "critical load",
             "Pcr",
-            "P critical",
             "Euler buckling",
-            "Euler's formula",
-            "Euler formula",
             "buckling load"
           ]
         },
@@ -2150,13 +3560,20 @@
           ]
         },
         {
+          "name": "P-Delta",
+          "tier": 1,
+          "aliases": [
+            "P-delta effect",
+            "P-big delta"
+          ]
+        },
+        {
           "name": "Effective length",
           "tier": 2,
           "aliases": [
+            "KL",
             "effective length factor",
-            "K factor",
-            "K",
-            "KL"
+            "K factor"
           ]
         },
         {
@@ -2172,67 +3589,47 @@
           "tier": 2,
           "aliases": [
             "mode shape",
-            "buckled shape",
-            "buckling mode shape",
-            "buckling modes"
+            "buckled shape"
           ]
         },
         {
           "name": "Second-order analysis",
           "tier": 2,
           "aliases": [
-            "second order analysis",
             "second-order effects",
-            "geometric nonlinearity",
-            "large displacement"
+            "geometric nonlinearity"
           ]
         },
         {
-          "name": "P-Delta",
+          "name": "P-small delta",
           "tier": 2,
           "aliases": [
-            "P-delta effect",
-            "P-Δ",
-            "P delta",
-            "P-delta effects"
-          ]
+            "P-little delta"
+          ],
+          "note": "Member curvature effect, versus P-Δ from story drift."
         },
         {
-          "name": "Imperfections",
+          "name": "Initial imperfections",
           "tier": 2,
           "aliases": [
-            "initial imperfection",
             "imperfection",
-            "initial crookedness",
-            "out-of-straightness"
+            "out-of-straightness",
+            "initial crookedness"
           ]
         },
         {
           "name": "Snap-through",
           "tier": 2,
           "aliases": [
-            "snap through",
             "snap-through buckling"
           ]
         },
         {
-          "name": "Rigid bar and spring model",
+          "name": "Sidesway buckling",
           "tier": 2,
           "aliases": [
-            "rigid bars and springs",
-            "spring mechanism",
-            "mechanism",
-            "bar-spring model",
-            "rigid bar spring"
-          ]
-        },
-        {
-          "name": "Bracing",
-          "tier": 2,
-          "aliases": [
-            "lateral bracing",
-            "braces",
-            "brace"
+            "sway buckling",
+            "sway mode"
           ]
         },
         {
@@ -2241,14 +3638,13 @@
           "aliases": [
             "limit load",
             "limit point instability"
-          ]
+          ],
+          "note": "Peak of the load-deflection path where stiffness drops to zero."
         },
         {
           "name": "Post-buckling",
           "tier": 3,
           "aliases": [
-            "postbuckling",
-            "post buckling",
             "post-buckling behavior"
           ]
         },
@@ -2256,44 +3652,30 @@
           "name": "Imperfection sensitivity",
           "tier": 3,
           "aliases": [
-            "imperfection-sensitive",
-            "imperfection sensitive"
-          ]
-        },
-        {
-          "name": "Total potential energy",
-          "tier": 3,
-          "aliases": [
-            "potential energy",
-            "energy criterion",
-            "stationary potential energy",
-            "energy method"
-          ]
+            "imperfection-sensitive"
+          ],
+          "note": "Some structures, like thin cylinders, buckle far below the ideal load if imperfect."
         },
         {
           "name": "Eigenvalue buckling analysis",
           "tier": 3,
           "aliases": [
             "linear buckling analysis",
-            "eigenvalue problem",
-            "eigenvalue buckling",
-            "buckling analysis"
+            "eigenvalue buckling"
           ]
         },
         {
           "name": "Geometric stiffness",
           "tier": 3,
           "aliases": [
-            "stress stiffening",
-            "geometric stiffness matrix"
+            "stress stiffening"
           ]
         },
         {
           "name": "Tangent modulus theory",
           "tier": 3,
           "aliases": [
-            "tangent modulus",
-            "Engesser"
+            "tangent modulus"
           ]
         },
         {
@@ -2301,25 +3683,24 @@
           "tier": 3,
           "aliases": [
             "load-deflection path",
-            "fundamental path",
             "primary path",
             "secondary path"
           ]
         },
         {
-          "name": "Small-angle approximation",
+          "name": "Rigid bar and spring model",
           "tier": 3,
           "aliases": [
-            "small displacements",
-            "small angle",
-            "linearization"
-          ]
+            "bar and spring model",
+            "rigid bar spring"
+          ],
+          "note": "Classic teaching model for stability concepts."
         },
         {
-          "name": "Ideal bracing stiffness",
+          "name": "Bracing stiffness",
           "tier": 3,
           "aliases": [
-            "bracing stiffness",
+            "ideal bracing stiffness",
             "required bracing stiffness"
           ]
         },
@@ -2328,13 +3709,20 @@
           "tier": 3
         },
         {
+          "name": "Amplification factor",
+          "tier": 3,
+          "aliases": [
+            "moment amplification",
+            "B1",
+            "B2"
+          ]
+        },
+        {
           "name": "Reduced modulus theory",
           "tier": 4,
           "aliases": [
             "reduced modulus",
-            "double modulus",
-            "double modulus theory",
-            "Considère"
+            "double modulus theory"
           ]
         },
         {
@@ -2343,43 +3731,21 @@
           "aliases": [
             "Shanley",
             "Shanley's theory"
-          ]
+          ],
+          "note": "Explained why columns start buckling at the tangent modulus load."
         },
         {
           "name": "Southwell plot",
           "tier": 4,
           "aliases": [
             "Southwell"
-          ]
+          ],
+          "note": "Estimating the critical load from test deflections."
         },
         {
           "name": "Secant formula",
-          "tier": 4
-        },
-        {
-          "name": "Perry-Robertson formula",
           "tier": 4,
-          "aliases": [
-            "Perry-Robertson",
-            "Perry formula"
-          ]
-        },
-        {
-          "name": "Rankine-Gordon formula",
-          "tier": 4,
-          "aliases": [
-            "Rankine-Gordon",
-            "Gordon-Rankine"
-          ]
-        },
-        {
-          "name": "Johnson parabola",
-          "tier": 4,
-          "aliases": [
-            "J.B. Johnson",
-            "Johnson's parabola",
-            "parabolic formula"
-          ]
+          "note": "Eccentrically loaded column formula."
         },
         {
           "name": "Koiter's theory",
@@ -2390,51 +3756,16 @@
           ]
         },
         {
-          "name": "Stability functions",
+          "name": "Notional loads",
+          "tier": 4,
+          "note": "Small lateral loads standing in for initial out-of-plumbness."
+        },
+        {
+          "name": "Energy method",
           "tier": 4,
           "aliases": [
-            "stability function",
-            "Berry functions"
-          ]
-        },
-        {
-          "name": "Dynamic buckling",
-          "tier": 4,
-          "aliases": [
-            "flutter",
-            "divergence"
-          ]
-        },
-        {
-          "name": "Trivial solution",
-          "tier": 4,
-          "aliases": [
-            "trivial equilibrium"
-          ]
-        },
-        {
-          "name": "Catastrophe theory",
-          "tier": 5,
-          "aliases": [
-            "cusp catastrophe"
-          ]
-        },
-        {
-          "name": "Greenhill problem",
-          "tier": 5,
-          "aliases": [
-            "heavy column",
-            "self-weight buckling",
-            "Greenhill"
-          ]
-        },
-        {
-          "name": "Ziegler's paradox",
-          "tier": 5,
-          "aliases": [
-            "Ziegler column",
-            "Beck's column",
-            "follower force"
+            "total potential energy",
+            "energy criterion"
           ]
         },
         {
@@ -2444,21 +3775,35 @@
             "Riks method",
             "Riks",
             "Crisfield"
-          ]
+          ],
+          "note": "Solver that can trace snap-through and snap-back paths."
         },
         {
-          "name": "Lyapunov stability",
+          "name": "Greenhill problem",
           "tier": 5,
           "aliases": [
-            "Lyapunov"
-          ]
+            "self-weight buckling",
+            "Greenhill"
+          ],
+          "note": "Critical height of a column buckling under its own weight."
+        },
+        {
+          "name": "Ziegler's paradox",
+          "tier": 5,
+          "aliases": [
+            "Ziegler column",
+            "Beck's column",
+            "follower force"
+          ],
+          "note": "Nonconservative follower loads cause flutter rather than static buckling."
         },
         {
           "name": "Brazier effect",
           "tier": 5,
           "aliases": [
             "Brazier"
-          ]
+          ],
+          "note": "Ovalization that lowers the bending stiffness of thin tubes."
         },
         {
           "name": "Hopf bifurcation",
@@ -2470,9 +3815,892 @@
       ]
     },
     {
-      "id": "ana-person-structural-mechanics-theorem-method",
+      "id": "ana-fea-term",
       "topic": "structural-analysis",
-      "text": "Name a person with a structural mechanics theorem, method or equation named after them",
+      "text": "Name a finite element type or term from finite element analysis",
+      "difficulty": "practitioner",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Mesh",
+          "tier": 0,
+          "aliases": [
+            "meshing"
+          ]
+        },
+        {
+          "name": "Node",
+          "tier": 0
+        },
+        {
+          "name": "Element",
+          "tier": 0,
+          "aliases": [
+            "finite element"
+          ]
+        },
+        {
+          "name": "Shape function",
+          "tier": 1,
+          "aliases": [
+            "interpolation function"
+          ]
+        },
+        {
+          "name": "Degree of freedom",
+          "tier": 1,
+          "aliases": [
+            "DOF"
+          ]
+        },
+        {
+          "name": "Boundary conditions",
+          "tier": 1,
+          "aliases": [
+            "BCs"
+          ]
+        },
+        {
+          "name": "Mesh refinement",
+          "tier": 2,
+          "aliases": [
+            "h-refinement",
+            "refine the mesh"
+          ]
+        },
+        {
+          "name": "Convergence",
+          "tier": 2,
+          "aliases": [
+            "mesh convergence",
+            "convergence study"
+          ]
+        },
+        {
+          "name": "Shell element",
+          "tier": 2
+        },
+        {
+          "name": "Beam element",
+          "tier": 2,
+          "aliases": [
+            "frame element",
+            "line element"
+          ]
+        },
+        {
+          "name": "Truss element",
+          "tier": 2,
+          "aliases": [
+            "bar element",
+            "link element"
+          ]
+        },
+        {
+          "name": "Solid element",
+          "tier": 2,
+          "aliases": [
+            "brick element",
+            "3D solid"
+          ]
+        },
+        {
+          "name": "Plate element",
+          "tier": 2,
+          "aliases": [
+            "plate bending element"
+          ]
+        },
+        {
+          "name": "Spring element",
+          "tier": 2,
+          "aliases": [
+            "spring support"
+          ]
+        },
+        {
+          "name": "Gauss point",
+          "tier": 3,
+          "aliases": [
+            "integration point",
+            "Gauss quadrature",
+            "Gaussian quadrature"
+          ]
+        },
+        {
+          "name": "Quadrilateral element",
+          "tier": 3,
+          "aliases": [
+            "quad",
+            "Q4"
+          ],
+          "note": "Four-node quadrilateral element."
+        },
+        {
+          "name": "Constant strain triangle",
+          "tier": 3,
+          "aliases": [
+            "CST",
+            "triangular element"
+          ],
+          "note": "Three-node triangle; strain is constant within the element."
+        },
+        {
+          "name": "Tetrahedral element",
+          "tier": 3,
+          "aliases": [
+            "tetrahedron",
+            "tet"
+          ]
+        },
+        {
+          "name": "Hexahedral element",
+          "tier": 3,
+          "aliases": [
+            "hex element",
+            "hexahedron"
+          ]
+        },
+        {
+          "name": "Aspect ratio",
+          "tier": 3,
+          "aliases": [
+            "element aspect ratio"
+          ],
+          "note": "Long skinny elements lose accuracy."
+        },
+        {
+          "name": "Isoparametric element",
+          "tier": 3,
+          "aliases": [
+            "isoparametric"
+          ],
+          "note": "The same shape functions describe geometry and displacement."
+        },
+        {
+          "name": "p-refinement",
+          "tier": 3,
+          "aliases": [
+            "higher-order elements"
+          ],
+          "note": "Improving accuracy by raising polynomial order."
+        },
+        {
+          "name": "Stress singularity",
+          "tier": 3,
+          "aliases": [
+            "singularity"
+          ],
+          "note": "Stresses that keep rising with mesh refinement at sharp corners or point loads."
+        },
+        {
+          "name": "Membrane element",
+          "tier": 3,
+          "aliases": [
+            "plane stress element"
+          ]
+        },
+        {
+          "name": "Shear locking",
+          "tier": 4,
+          "aliases": [
+            "locking"
+          ],
+          "note": "Low-order elements become too stiff in bending."
+        },
+        {
+          "name": "Hourglassing",
+          "tier": 4,
+          "aliases": [
+            "hourglass modes",
+            "zero-energy modes"
+          ],
+          "note": "Spurious zero-stiffness deformation modes in reduced-integration elements."
+        },
+        {
+          "name": "Reduced integration",
+          "tier": 4,
+          "aliases": [
+            "underintegration",
+            "selective reduced integration"
+          ]
+        },
+        {
+          "name": "Jacobian",
+          "tier": 4,
+          "aliases": [
+            "Jacobian matrix",
+            "Jacobian ratio"
+          ]
+        },
+        {
+          "name": "Rigid link",
+          "tier": 4,
+          "aliases": [
+            "rigid elements"
+          ]
+        },
+        {
+          "name": "Patch test",
+          "tier": 4,
+          "note": "A small patch of elements must reproduce constant strain exactly."
+        },
+        {
+          "name": "Submodeling",
+          "tier": 4,
+          "aliases": [
+            "submodel"
+          ],
+          "note": "Refined local model driven by results from the global model."
+        },
+        {
+          "name": "Linear strain triangle",
+          "tier": 4,
+          "aliases": [
+            "LST",
+            "six-node triangle"
+          ]
+        },
+        {
+          "name": "Multipoint constraint",
+          "tier": 4,
+          "aliases": [
+            "MPC",
+            "constraint equations"
+          ]
+        },
+        {
+          "name": "Incompatible modes",
+          "tier": 5,
+          "aliases": [
+            "incompatible mode element"
+          ],
+          "note": "Extra internal displacement modes that cure shear locking."
+        },
+        {
+          "name": "Drilling degree of freedom",
+          "tier": 5,
+          "aliases": [
+            "drilling DOF"
+          ],
+          "note": "In-plane rotation at shell nodes."
+        },
+        {
+          "name": "Serendipity element",
+          "tier": 5,
+          "aliases": [
+            "Q8",
+            "eight-node quadrilateral"
+          ],
+          "note": "Eight-node quad with no center node."
+        },
+        {
+          "name": "Lagrange element",
+          "tier": 5,
+          "aliases": [
+            "Q9",
+            "nine-node quadrilateral"
+          ]
+        },
+        {
+          "name": "Volumetric locking",
+          "tier": 5,
+          "aliases": [
+            "incompressibility locking"
+          ],
+          "note": "Over-stiffness as Poisson's ratio approaches 0.5."
+        },
+        {
+          "name": "Discrete Kirchhoff element",
+          "tier": 5,
+          "aliases": [
+            "DKT",
+            "discrete Kirchhoff triangle"
+          ],
+          "note": "Thin plate element that enforces the Kirchhoff condition at points."
+        }
+      ]
+    },
+    {
+      "id": "ana-plastic-analysis",
+      "topic": "structural-analysis",
+      "text": "Name a term from plastic analysis of structures",
+      "difficulty": "practitioner",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Plastic hinge",
+          "tier": 0
+        },
+        {
+          "name": "Collapse mechanism",
+          "tier": 0,
+          "aliases": [
+            "mechanism",
+            "failure mechanism"
+          ]
+        },
+        {
+          "name": "Plastic moment",
+          "tier": 0,
+          "aliases": [
+            "Mp",
+            "full plastic moment"
+          ]
+        },
+        {
+          "name": "Plastic section modulus",
+          "tier": 1,
+          "aliases": [
+            "Z",
+            "plastic modulus"
+          ]
+        },
+        {
+          "name": "Shape factor",
+          "tier": 1,
+          "aliases": [
+            "Mp/My"
+          ]
+        },
+        {
+          "name": "Collapse load",
+          "tier": 1,
+          "aliases": [
+            "ultimate load",
+            "plastic collapse load"
+          ]
+        },
+        {
+          "name": "Beam mechanism",
+          "tier": 2
+        },
+        {
+          "name": "Sway mechanism",
+          "tier": 2,
+          "aliases": [
+            "panel mechanism",
+            "sidesway mechanism"
+          ]
+        },
+        {
+          "name": "Combined mechanism",
+          "tier": 2
+        },
+        {
+          "name": "Upper bound theorem",
+          "tier": 2,
+          "aliases": [
+            "kinematic theorem"
+          ],
+          "note": "Any assumed mechanism gives a collapse load at or above the true one."
+        },
+        {
+          "name": "Lower bound theorem",
+          "tier": 2,
+          "aliases": [
+            "static theorem"
+          ],
+          "note": "Any safe, statically admissible moment field gives a load at or below the true collapse load."
+        },
+        {
+          "name": "Moment redistribution",
+          "tier": 2,
+          "aliases": [
+            "redistribution"
+          ]
+        },
+        {
+          "name": "Mechanism method",
+          "tier": 2,
+          "aliases": [
+            "kinematic method"
+          ],
+          "note": "Use virtual work on assumed mechanisms and take the lowest load."
+        },
+        {
+          "name": "Statical method",
+          "tier": 2,
+          "aliases": [
+            "equilibrium method"
+          ],
+          "note": "Draw a moment diagram that never exceeds Mp anywhere."
+        },
+        {
+          "name": "Uniqueness theorem",
+          "tier": 3,
+          "aliases": [
+            "uniqueness"
+          ],
+          "note": "A load that satisfies equilibrium, mechanism and yield conditions is the collapse load."
+        },
+        {
+          "name": "Load factor",
+          "tier": 3,
+          "aliases": [
+            "collapse load factor"
+          ]
+        },
+        {
+          "name": "Gable mechanism",
+          "tier": 3,
+          "note": "Mechanism type for pitched-roof portal frames."
+        },
+        {
+          "name": "Joint mechanism",
+          "tier": 3,
+          "aliases": [
+            "joint rotation mechanism"
+          ]
+        },
+        {
+          "name": "Rotation capacity",
+          "tier": 3,
+          "aliases": [
+            "hinge rotation capacity"
+          ],
+          "note": "How far a hinge can rotate before local buckling or fracture."
+        },
+        {
+          "name": "Elastic-perfectly plastic",
+          "tier": 3,
+          "aliases": [
+            "elastoplastic"
+          ]
+        },
+        {
+          "name": "Rigid-plastic",
+          "tier": 3,
+          "aliases": [
+            "rigid plastic analysis"
+          ]
+        },
+        {
+          "name": "Plastic neutral axis",
+          "tier": 3,
+          "aliases": [
+            "PNA"
+          ]
+        },
+        {
+          "name": "Yield line",
+          "tier": 3,
+          "note": "Plastic hinge lines in slabs."
+        },
+        {
+          "name": "Incremental collapse",
+          "tier": 4,
+          "aliases": [
+            "ratcheting"
+          ],
+          "note": "Repeated loads add plastic deformation each cycle."
+        },
+        {
+          "name": "Alternating plasticity",
+          "tier": 4,
+          "note": "Repeated yielding in opposite directions at a point."
+        },
+        {
+          "name": "Shakedown",
+          "tier": 4,
+          "aliases": [
+            "shakedown load"
+          ]
+        },
+        {
+          "name": "Event-to-event analysis",
+          "tier": 4,
+          "aliases": [
+            "hinge-by-hinge analysis",
+            "step-by-step plastic analysis"
+          ],
+          "note": "Track the load as hinges form one at a time."
+        },
+        {
+          "name": "Instantaneous center",
+          "tier": 4,
+          "aliases": [
+            "instant center"
+          ],
+          "note": "Locating mechanism rotations in pitched frames."
+        },
+        {
+          "name": "Reduced plastic moment",
+          "tier": 4,
+          "aliases": [
+            "Mpc",
+            "axial-moment interaction"
+          ],
+          "note": "Axial force lowers the plastic moment capacity."
+        },
+        {
+          "name": "Partial collapse",
+          "tier": 4,
+          "note": "Only part of the frame forms a mechanism at collapse."
+        },
+        {
+          "name": "Merchant-Rankine formula",
+          "tier": 5,
+          "aliases": [
+            "Merchant-Rankine",
+            "Rankine-Merchant"
+          ],
+          "note": "Combines elastic critical and rigid-plastic collapse loads for frames."
+        },
+        {
+          "name": "Plastic hinge length",
+          "tier": 5,
+          "aliases": [
+            "hinge length"
+          ]
+        },
+        {
+          "name": "Spread of plasticity",
+          "tier": 5,
+          "aliases": [
+            "plastic zone",
+            "distributed plasticity"
+          ],
+          "note": "Yielding over a length instead of at a point hinge."
+        },
+        {
+          "name": "Melan's theorem",
+          "tier": 5,
+          "aliases": [
+            "Melan",
+            "static shakedown theorem"
+          ],
+          "note": "Shakedown occurs if a safe time-independent residual stress field exists."
+        },
+        {
+          "name": "Koiter's theorem",
+          "tier": 5,
+          "aliases": [
+            "kinematic shakedown theorem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-model-check",
+      "topic": "structural-analysis",
+      "text": "Name a check you'd make to verify a structural analysis model's results",
+      "difficulty": "practitioner",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Equilibrium check",
+          "tier": 0,
+          "aliases": [
+            "statics check",
+            "sum of reactions",
+            "reactions equal loads"
+          ]
+        },
+        {
+          "name": "Hand calculation",
+          "tier": 0,
+          "aliases": [
+            "hand calc",
+            "independent check"
+          ]
+        },
+        {
+          "name": "Deflected shape",
+          "tier": 0,
+          "aliases": [
+            "deformed shape"
+          ]
+        },
+        {
+          "name": "Units check",
+          "tier": 1,
+          "aliases": [
+            "units"
+          ]
+        },
+        {
+          "name": "Support conditions",
+          "tier": 1,
+          "aliases": [
+            "boundary conditions",
+            "supports"
+          ]
+        },
+        {
+          "name": "Applied loads check",
+          "tier": 1,
+          "aliases": [
+            "load check"
+          ],
+          "note": "Confirm the loads in the model match what you meant to apply."
+        },
+        {
+          "name": "Symmetry check",
+          "tier": 1,
+          "aliases": [
+            "symmetry"
+          ]
+        },
+        {
+          "name": "Mode shapes",
+          "tier": 2
+        },
+        {
+          "name": "Fundamental period",
+          "tier": 2,
+          "aliases": [
+            "period check",
+            "building period"
+          ],
+          "note": "Compare the model's period to the code's approximate period."
+        },
+        {
+          "name": "Drift check",
+          "tier": 2,
+          "aliases": [
+            "story drift",
+            "drift"
+          ]
+        },
+        {
+          "name": "Member releases",
+          "tier": 2,
+          "aliases": [
+            "end releases",
+            "releases"
+          ]
+        },
+        {
+          "name": "Self-weight",
+          "tier": 2,
+          "aliases": [
+            "dead load check"
+          ]
+        },
+        {
+          "name": "Load combinations",
+          "tier": 2,
+          "aliases": [
+            "load combos",
+            "combinations"
+          ]
+        },
+        {
+          "name": "Peer review",
+          "tier": 2,
+          "aliases": [
+            "second set of eyes",
+            "checker"
+          ]
+        },
+        {
+          "name": "Sign convention",
+          "tier": 2
+        },
+        {
+          "name": "Gravity load takedown",
+          "tier": 2,
+          "aliases": [
+            "load takedown",
+            "column load takedown"
+          ],
+          "note": "Hand sum of tributary loads to compare to column reactions."
+        },
+        {
+          "name": "Modal mass participation",
+          "tier": 3,
+          "aliases": [
+            "mass participation",
+            "90 percent mass"
+          ],
+          "note": "Make sure enough modes are included to capture the mass."
+        },
+        {
+          "name": "Base shear comparison",
+          "tier": 3,
+          "aliases": [
+            "base shear scaling",
+            "ELF comparison"
+          ],
+          "note": "Response spectrum results get scaled so base shear meets the code minimum tied to the ELF base shear."
+        },
+        {
+          "name": "Mesh convergence",
+          "tier": 3,
+          "aliases": [
+            "convergence study"
+          ]
+        },
+        {
+          "name": "Instability warnings",
+          "tier": 3,
+          "aliases": [
+            "instabilities",
+            "singularity warning",
+            "zero stiffness"
+          ]
+        },
+        {
+          "name": "Diaphragm assignment",
+          "tier": 3,
+          "aliases": [
+            "diaphragms",
+            "diaphragm assumption"
+          ]
+        },
+        {
+          "name": "Material properties",
+          "tier": 3,
+          "aliases": [
+            "material property check"
+          ]
+        },
+        {
+          "name": "Section properties",
+          "tier": 3,
+          "aliases": [
+            "section property check"
+          ]
+        },
+        {
+          "name": "Story shear distribution",
+          "tier": 3,
+          "aliases": [
+            "story shears"
+          ]
+        },
+        {
+          "name": "Torsion check",
+          "tier": 3,
+          "aliases": [
+            "torsional irregularity",
+            "accidental torsion"
+          ],
+          "note": "Check for unexpected twisting of the building."
+        },
+        {
+          "name": "Insertion points",
+          "tier": 4,
+          "aliases": [
+            "cardinal points",
+            "member offsets"
+          ]
+        },
+        {
+          "name": "Rigid end offsets",
+          "tier": 4,
+          "aliases": [
+            "rigid offsets",
+            "end offsets"
+          ]
+        },
+        {
+          "name": "Cracked section stiffness",
+          "tier": 4,
+          "aliases": [
+            "stiffness modifiers",
+            "cracked properties"
+          ]
+        },
+        {
+          "name": "Disconnected nodes",
+          "tier": 4,
+          "aliases": [
+            "orphan nodes",
+            "unconnected joints"
+          ],
+          "note": "Nodes that look joined but aren't connected."
+        },
+        {
+          "name": "Local axes",
+          "tier": 4,
+          "aliases": [
+            "local axis orientation",
+            "member orientation"
+          ],
+          "note": "Wrong local axes flip strong and weak axis."
+        },
+        {
+          "name": "Duplicate members",
+          "tier": 4,
+          "aliases": [
+            "overlapping elements",
+            "duplicate elements"
+          ]
+        },
+        {
+          "name": "P-delta inclusion",
+          "tier": 4,
+          "aliases": [
+            "P-delta check"
+          ]
+        },
+        {
+          "name": "Rigid body modes",
+          "tier": 4,
+          "aliases": [
+            "zero-frequency modes"
+          ],
+          "note": "Near-zero frequency modes point to a mechanism in the model."
+        },
+        {
+          "name": "Condition number warning",
+          "tier": 5,
+          "aliases": [
+            "ill-conditioning",
+            "ill-conditioned stiffness matrix"
+          ],
+          "note": "Very large stiffness contrasts can corrupt the solution."
+        },
+        {
+          "name": "Strain energy distribution",
+          "tier": 5,
+          "aliases": [
+            "strain energy check"
+          ],
+          "note": "Where the strain energy goes shows which members do the work."
+        },
+        {
+          "name": "Bounding analysis",
+          "tier": 5,
+          "aliases": [
+            "sensitivity study",
+            "upper and lower bound models"
+          ],
+          "note": "Rerun with stiff and soft assumptions to bracket the answer."
+        },
+        {
+          "name": "Unit load test",
+          "tier": 5,
+          "aliases": [
+            "unit load check"
+          ],
+          "note": "Apply a simple known load and compare to closed-form results."
+        },
+        {
+          "name": "Model version comparison",
+          "tier": 5,
+          "aliases": [
+            "compare to previous model",
+            "model comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-seismic-analysis-term",
+      "topic": "structural-analysis",
+      "text": "Name a term or symbol from seismic analysis of buildings",
       "difficulty": "fe",
       "fe": [
         "structural"
@@ -2480,621 +4708,888 @@
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Euler",
+          "name": "Base shear",
           "tier": 0,
           "aliases": [
-            "Leonhard Euler"
+            "V",
+            "seismic base shear"
           ]
         },
         {
-          "name": "Castigliano",
+          "name": "Response spectrum",
           "tier": 0,
           "aliases": [
-            "Alberto Castigliano"
+            "design response spectrum",
+            "design spectrum"
           ]
         },
         {
-          "name": "Mohr",
+          "name": "Story drift",
           "tier": 0,
           "aliases": [
-            "Otto Mohr",
-            "Christian Otto Mohr"
+            "drift",
+            "interstory drift"
           ]
         },
         {
-          "name": "Maxwell",
+          "name": "Fundamental period",
           "tier": 1,
           "aliases": [
-            "James Clerk Maxwell"
+            "period",
+            "approximate period",
+            "Ta",
+            "building period"
           ]
         },
         {
-          "name": "Hardy Cross",
+          "name": "Seismic weight",
           "tier": 1,
           "aliases": [
-            "Cross"
+            "W",
+            "effective seismic weight"
           ]
         },
         {
-          "name": "Hooke",
+          "name": "Response modification coefficient",
           "tier": 1,
           "aliases": [
-            "Robert Hooke"
+            "R",
+            "R factor",
+            "response modification factor"
           ]
         },
         {
-          "name": "Young",
+          "name": "Seismic response coefficient",
           "tier": 2,
           "aliases": [
-            "Thomas Young"
+            "Cs"
           ]
         },
         {
-          "name": "Poisson",
+          "name": "Seismic design category",
           "tier": 2,
           "aliases": [
-            "Simeon Poisson",
-            "Siméon Denis Poisson"
+            "SDC"
           ]
         },
         {
-          "name": "Bernoulli",
+          "name": "Site class",
           "tier": 2,
           "aliases": [
-            "Jacob Bernoulli",
-            "Daniel Bernoulli",
-            "Johann Bernoulli"
+            "site classification"
           ]
         },
         {
-          "name": "Navier",
+          "name": "Importance factor",
           "tier": 2,
           "aliases": [
-            "Claude-Louis Navier"
+            "Ie",
+            "seismic importance factor"
           ]
         },
         {
-          "name": "Betti",
+          "name": "Deflection amplification factor",
           "tier": 2,
           "aliases": [
-            "Enrico Betti"
+            "Cd"
           ]
         },
         {
-          "name": "Timoshenko",
+          "name": "Overstrength factor",
           "tier": 2,
           "aliases": [
-            "Stephen Timoshenko"
+            "omega",
+            "omega zero",
+            "Ω0",
+            "system overstrength"
           ]
         },
         {
-          "name": "Muller-Breslau",
+          "name": "Equivalent lateral force procedure",
           "tier": 2,
           "aliases": [
-            "Müller-Breslau",
-            "Heinrich Muller-Breslau"
+            "ELF",
+            "equivalent lateral force"
           ]
         },
         {
-          "name": "Von Mises",
+          "name": "Spectral acceleration",
           "tier": 2,
           "aliases": [
-            "Richard von Mises",
-            "Mises"
+            "Sa"
           ]
         },
         {
-          "name": "Tresca",
+          "name": "Accidental torsion",
           "tier": 2,
           "aliases": [
-            "Henri Tresca"
-          ]
+            "accidental torsional moment"
+          ],
+          "note": "Center of mass shifted 5% of the building dimension to cover uncertainty."
         },
         {
-          "name": "Clapeyron",
+          "name": "Soft story",
           "tier": 2,
           "aliases": [
-            "Emile Clapeyron",
-            "Émile Clapeyron"
+            "soft storey"
+          ],
+          "note": "A story much less stiff than the one above."
+        },
+        {
+          "name": "SDS",
+          "tier": 3,
+          "aliases": [
+            "design short-period spectral acceleration"
+          ],
+          "note": "Design spectral acceleration at short periods: two-thirds of SMS."
+        },
+        {
+          "name": "SD1",
+          "tier": 3,
+          "aliases": [
+            "design 1-second spectral acceleration"
+          ],
+          "note": "Design spectral acceleration at a 1-second period."
+        },
+        {
+          "name": "Ss",
+          "tier": 3,
+          "aliases": [
+            "mapped short-period spectral acceleration"
+          ],
+          "note": "Mapped MCER spectral acceleration at short periods."
+        },
+        {
+          "name": "S1",
+          "tier": 3,
+          "aliases": [
+            "mapped 1-second spectral acceleration"
+          ],
+          "note": "Mapped MCER spectral acceleration at a 1-second period."
+        },
+        {
+          "name": "Site coefficients",
+          "tier": 3,
+          "aliases": [
+            "Fa",
+            "Fv"
+          ],
+          "note": "Factors that adjust mapped accelerations for the site soil."
+        },
+        {
+          "name": "Redundancy factor",
+          "tier": 3,
+          "aliases": [
+            "rho"
+          ],
+          "note": "1.0 or 1.3 depending on whether losing one element badly weakens the system."
+        },
+        {
+          "name": "Vertical distribution factor",
+          "tier": 3,
+          "aliases": [
+            "Cvx"
+          ],
+          "note": "Splits the base shear among the floor levels."
+        },
+        {
+          "name": "Distribution exponent k",
+          "tier": 3,
+          "aliases": [
+            "k exponent"
+          ],
+          "note": "1 for periods of 0.5 s or less, 2 for 2.5 s or more, interpolated between."
+        },
+        {
+          "name": "Torsional irregularity",
+          "tier": 3,
+          "aliases": [
+            "extreme torsional irregularity"
           ]
         },
         {
-          "name": "Macaulay",
+          "name": "Reentrant corner",
+          "tier": 3,
+          "aliases": [
+            "reentrant corner irregularity"
+          ]
+        },
+        {
+          "name": "Weak story",
+          "tier": 3,
+          "aliases": [
+            "extreme weak story",
+            "weak story irregularity"
+          ]
+        },
+        {
+          "name": "MCER",
+          "tier": 3,
+          "aliases": [
+            "risk-targeted maximum considered earthquake",
+            "maximum considered earthquake",
+            "MCE"
+          ]
+        },
+        {
+          "name": "Stability coefficient",
+          "tier": 4,
+          "aliases": [
+            "theta"
+          ],
+          "note": "ASCE 7 P-delta ratio; below 0.10 P-delta effects can be ignored."
+        },
+        {
+          "name": "Torsional amplification factor",
+          "tier": 4,
+          "aliases": [
+            "Ax"
+          ],
+          "note": "Increases accidental torsion in torsionally irregular buildings."
+        },
+        {
+          "name": "Diaphragm design force",
+          "tier": 4,
+          "aliases": [
+            "Fpx"
+          ]
+        },
+        {
+          "name": "Pounding",
+          "tier": 4,
+          "aliases": [
+            "seismic separation",
+            "building separation"
+          ],
+          "note": "Adjacent buildings colliding; codes require separation."
+        },
+        {
+          "name": "Out-of-plane offset",
+          "tier": 4,
+          "aliases": [
+            "out-of-plane offset irregularity"
+          ]
+        },
+        {
+          "name": "Diaphragm discontinuity",
+          "tier": 4,
+          "aliases": [
+            "diaphragm discontinuity irregularity"
+          ]
+        },
+        {
+          "name": "Performance level",
+          "tier": 4,
+          "aliases": [
+            "immediate occupancy",
+            "life safety",
+            "collapse prevention"
+          ],
+          "note": "Damage targets in performance-based seismic design."
+        },
+        {
+          "name": "Long-period transition period",
+          "tier": 5,
+          "aliases": [
+            "TL"
+          ],
+          "note": "Period where the design spectrum switches to its 1/T-squared branch."
+        },
+        {
+          "name": "Mass irregularity",
+          "tier": 5,
+          "aliases": [
+            "weight irregularity"
+          ],
+          "note": "A story's effective mass over 150% of an adjacent story's."
+        },
+        {
+          "name": "In-plane discontinuity",
+          "tier": 5,
+          "aliases": [
+            "in-plane discontinuity irregularity"
+          ],
+          "note": "A lateral element offset in its own plane, like a shear wall that jogs."
+        },
+        {
+          "name": "Vertical seismic load effect",
+          "tier": 5,
+          "aliases": [
+            "Ev"
+          ],
+          "note": "ASCE 7 takes Ev as 0.2 SDS times the dead load."
+        },
+        {
+          "name": "Near-fault effects",
+          "tier": 5,
+          "aliases": [
+            "near-fault",
+            "pulse-like ground motion",
+            "directivity",
+            "fling step"
+          ],
+          "note": "Velocity pulses close to the rupture that hit long-period structures hard."
+        }
+      ]
+    },
+    {
+      "id": "ana-nonlinearity-source",
+      "topic": "structural-analysis",
+      "text": "Name a source of nonlinear behavior in a structural analysis",
+      "difficulty": "practitioner",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Geometric nonlinearity",
+          "tier": 0,
+          "aliases": [
+            "large displacements",
+            "large deformations",
+            "geometrically nonlinear"
+          ]
+        },
+        {
+          "name": "Material nonlinearity",
+          "tier": 0,
+          "aliases": [
+            "nonlinear material",
+            "material nonlinear"
+          ]
+        },
+        {
+          "name": "Yielding",
+          "tier": 0,
+          "aliases": [
+            "plasticity",
+            "steel yielding"
+          ]
+        },
+        {
+          "name": "P-Delta",
+          "tier": 1,
+          "aliases": [
+            "P-delta effect",
+            "second-order effects"
+          ]
+        },
+        {
+          "name": "Buckling",
+          "tier": 1
+        },
+        {
+          "name": "Concrete cracking",
+          "tier": 1,
+          "aliases": [
+            "cracking"
+          ]
+        },
+        {
+          "name": "Plastic hinges",
+          "tier": 2
+        },
+        {
+          "name": "Tension-only bracing",
           "tier": 2,
           "aliases": [
-            "W. H. Macaulay",
-            "William Macaulay"
+            "tension-only members",
+            "tension only"
           ]
         },
         {
-          "name": "Saint-Venant",
+          "name": "Compression-only supports",
           "tier": 2,
           "aliases": [
-            "Barre de Saint-Venant",
-            "Adhémar Barré de Saint-Venant",
-            "St. Venant"
+            "compression-only",
+            "no-tension supports",
+            "compression-only springs"
           ]
         },
         {
-          "name": "Varignon",
+          "name": "Cable sag",
           "tier": 2,
           "aliases": [
-            "Pierre Varignon"
+            "sagging cable"
           ]
         },
         {
-          "name": "Cauchy",
+          "name": "Gap elements",
+          "tier": 2,
+          "aliases": [
+            "gaps",
+            "gap closure"
+          ]
+        },
+        {
+          "name": "Foundation uplift",
+          "tier": 2,
+          "aliases": [
+            "uplift",
+            "rocking"
+          ]
+        },
+        {
+          "name": "Nonlinear soil springs",
+          "tier": 2,
+          "aliases": [
+            "p-y curves",
+            "soil nonlinearity"
+          ],
+          "note": "Nonlinear p-y, t-z and q-z springs for piles and foundations."
+        },
+        {
+          "name": "Friction",
+          "tier": 2,
+          "aliases": [
+            "sliding friction"
+          ]
+        },
+        {
+          "name": "Concrete crushing",
+          "tier": 2,
+          "aliases": [
+            "crushing"
+          ]
+        },
+        {
+          "name": "Strain hardening",
+          "tier": 2
+        },
+        {
+          "name": "Creep",
+          "tier": 3,
+          "note": "Time-dependent; nonlinear at high stress levels."
+        },
+        {
+          "name": "Bond slip",
           "tier": 3,
           "aliases": [
-            "Augustin-Louis Cauchy"
+            "rebar slip"
           ]
         },
         {
-          "name": "Rayleigh",
+          "name": "Connection slip",
           "tier": 3,
           "aliases": [
-            "Lord Rayleigh",
-            "John William Strutt"
+            "bolt slip"
           ]
         },
         {
-          "name": "Ritz",
+          "name": "Semi-rigid connections",
           "tier": 3,
           "aliases": [
-            "Walter Ritz"
-          ]
+            "partially restrained connections",
+            "PR connections"
+          ],
+          "note": "Nonlinear moment-rotation springs at beam ends."
         },
         {
-          "name": "Galerkin",
+          "name": "Local buckling",
+          "tier": 3
+        },
+        {
+          "name": "Snap-through",
+          "tier": 3
+        },
+        {
+          "name": "Catenary action",
           "tier": 3,
           "aliases": [
-            "Boris Galerkin"
-          ]
+            "membrane action"
+          ],
+          "note": "At large deflections, beams and slabs carry load in tension."
         },
         {
-          "name": "Lagrange",
+          "name": "Large rotations",
+          "tier": 3
+        },
+        {
+          "name": "Staged construction",
           "tier": 3,
           "aliases": [
-            "Joseph-Louis Lagrange"
-          ]
+            "construction sequence"
+          ],
+          "note": "The structural system changes as it's built and loaded."
         },
         {
-          "name": "Menabrea",
+          "name": "Follower loads",
           "tier": 3,
           "aliases": [
-            "Luigi Menabrea"
-          ]
+            "follower force"
+          ],
+          "note": "Loads that turn with the structure as it deforms, like pressure."
         },
         {
-          "name": "Engesser",
-          "tier": 3,
-          "aliases": [
-            "Friedrich Engesser"
-          ]
-        },
-        {
-          "name": "Williot",
-          "tier": 3,
-          "aliases": [
-            "Victor Williot"
-          ]
-        },
-        {
-          "name": "Cremona",
-          "tier": 3,
-          "aliases": [
-            "Luigi Cremona"
-          ]
-        },
-        {
-          "name": "Culmann",
-          "tier": 3,
-          "aliases": [
-            "Karl Culmann"
-          ]
-        },
-        {
-          "name": "Lamé",
-          "tier": 3,
-          "aliases": [
-            "Lame",
-            "Gabriel Lamé"
-          ]
-        },
-        {
-          "name": "Kirchhoff",
-          "tier": 3,
-          "aliases": [
-            "Gustav Kirchhoff"
-          ]
-        },
-        {
-          "name": "Airy",
-          "tier": 3,
-          "aliases": [
-            "George Airy",
-            "George Biddell Airy"
-          ]
-        },
-        {
-          "name": "Prandtl",
-          "tier": 3,
-          "aliases": [
-            "Ludwig Prandtl"
-          ]
-        },
-        {
-          "name": "Maney",
-          "tier": 3,
-          "aliases": [
-            "George Maney",
-            "George A. Maney"
-          ]
-        },
-        {
-          "name": "Kani",
-          "tier": 3,
-          "aliases": [
-            "Gaspar Kani"
-          ]
-        },
-        {
-          "name": "Newmark",
-          "tier": 3,
-          "aliases": [
-            "Nathan Newmark"
-          ]
-        },
-        {
-          "name": "Southwell",
-          "tier": 3,
-          "aliases": [
-            "Richard Southwell"
-          ]
-        },
-        {
-          "name": "Winkler",
-          "tier": 3,
-          "aliases": [
-            "Emil Winkler"
-          ]
-        },
-        {
-          "name": "Coulomb",
-          "tier": 3,
-          "aliases": [
-            "Charles-Augustin de Coulomb"
-          ]
-        },
-        {
-          "name": "Ritter",
-          "tier": 3,
-          "aliases": [
-            "August Ritter"
-          ]
-        },
-        {
-          "name": "Rankine",
-          "tier": 3,
-          "aliases": [
-            "William Rankine",
-            "W. J. M. Rankine"
-          ]
-        },
-        {
-          "name": "Jourawski",
+          "name": "Stress stiffening",
           "tier": 4,
           "aliases": [
-            "Zhuravskii",
-            "D. J. Jourawski",
-            "Dmitrii Zhuravskii"
-          ]
+            "geometric stiffness"
+          ],
+          "note": "Tension raises lateral stiffness, as in cables and membranes."
         },
         {
-          "name": "Bredt",
+          "name": "Cyclic degradation",
           "tier": 4,
           "aliases": [
-            "Rudolf Bredt"
+            "stiffness degradation",
+            "strength degradation"
           ]
         },
         {
-          "name": "Vlasov",
+          "name": "Pinching",
           "tier": 4,
           "aliases": [
-            "Vasily Vlasov"
-          ]
+            "pinched hysteresis"
+          ],
+          "note": "Narrow hysteresis loops in concrete and wood from crack closing and slip."
         },
         {
-          "name": "Mindlin",
+          "name": "Bauschinger effect",
           "tier": 4,
           "aliases": [
-            "Raymond Mindlin"
-          ]
+            "Bauschinger"
+          ],
+          "note": "After yielding one way, steel yields earlier when the load reverses."
         },
         {
-          "name": "Reissner",
+          "name": "Tension stiffening",
+          "tier": 4,
+          "note": "Concrete between cracks still carries some tension."
+        },
+        {
+          "name": "Fracture",
           "tier": 4,
           "aliases": [
-            "Eric Reissner"
+            "weld fracture"
           ]
         },
         {
-          "name": "Love",
+          "name": "Membrane wrinkling",
           "tier": 4,
           "aliases": [
-            "Augustus Love",
-            "A. E. H. Love"
-          ]
+            "wrinkling"
+          ],
+          "note": "Thin membranes can't take compression and wrinkle."
         },
         {
-          "name": "Hencky",
-          "tier": 4,
-          "aliases": [
-            "Heinrich Hencky"
-          ]
-        },
-        {
-          "name": "Westergaard",
-          "tier": 4,
-          "aliases": [
-            "Harald Westergaard"
-          ]
-        },
-        {
-          "name": "Hetényi",
-          "tier": 4,
-          "aliases": [
-            "Hetenyi",
-            "Miklós Hetényi"
-          ]
-        },
-        {
-          "name": "Considère",
-          "tier": 4,
-          "aliases": [
-            "Considere",
-            "Armand Considère"
-          ]
-        },
-        {
-          "name": "Shanley",
-          "tier": 4,
-          "aliases": [
-            "F. R. Shanley"
-          ]
-        },
-        {
-          "name": "Koiter",
-          "tier": 4,
-          "aliases": [
-            "Warner Koiter"
-          ]
-        },
-        {
-          "name": "Wagner",
-          "tier": 4,
-          "aliases": [
-            "Herbert Wagner"
-          ]
-        },
-        {
-          "name": "Melan",
-          "tier": 4,
-          "aliases": [
-            "Ernst Melan",
-            "Joseph Melan"
-          ]
-        },
-        {
-          "name": "Von Karman",
-          "tier": 4,
-          "aliases": [
-            "von Kármán",
-            "Theodore von Karman",
-            "Karman"
-          ]
-        },
-        {
-          "name": "Argyris",
-          "tier": 4,
-          "aliases": [
-            "John Argyris"
-          ]
-        },
-        {
-          "name": "Clough",
-          "tier": 4,
-          "aliases": [
-            "Ray Clough"
-          ]
-        },
-        {
-          "name": "Zienkiewicz",
-          "tier": 4,
-          "aliases": [
-            "Olgierd Zienkiewicz"
-          ]
-        },
-        {
-          "name": "Courant",
-          "tier": 4,
-          "aliases": [
-            "Richard Courant"
-          ]
-        },
-        {
-          "name": "Tetmajer",
-          "tier": 4,
-          "aliases": [
-            "Ludwig von Tetmajer"
-          ]
-        },
-        {
-          "name": "Perry",
-          "tier": 4,
-          "aliases": [
-            "John Perry"
-          ]
-        },
-        {
-          "name": "Johnson",
-          "tier": 4,
-          "aliases": [
-            "J. B. Johnson",
-            "John Butler Johnson"
-          ]
-        },
-        {
-          "name": "Gordon",
-          "tier": 4,
-          "aliases": [
-            "Lewis Gordon"
-          ]
-        },
-        {
-          "name": "Hrennikoff",
+          "name": "Ratcheting",
           "tier": 5,
           "aliases": [
-            "Alexander Hrennikoff"
+            "incremental collapse"
           ]
         },
         {
-          "name": "Stodola",
+          "name": "Strain softening",
           "tier": 5,
           "aliases": [
-            "Aurel Stodola"
+            "softening"
+          ],
+          "note": "Post-peak strength loss that can make results mesh-dependent."
+        },
+        {
+          "name": "Confined concrete",
+          "tier": 5,
+          "aliases": [
+            "confinement effects",
+            "Mander model"
+          ],
+          "note": "Confinement raises concrete strength and strain capacity."
+        },
+        {
+          "name": "Panel zone yielding",
+          "tier": 5,
+          "aliases": [
+            "panel zone"
+          ],
+          "note": "Shear yielding of the column web inside a moment connection."
+        },
+        {
+          "name": "Snap-back",
+          "tier": 5,
+          "note": "Past the limit point, load and displacement both decrease."
+        }
+      ]
+    },
+    {
+      "id": "ana-progressive-collapse",
+      "topic": "structural-analysis",
+      "text": "Name a concept from progressive collapse and structural robustness",
+      "difficulty": "practitioner",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Alternate load path",
+          "tier": 0,
+          "aliases": [
+            "alternate path",
+            "alternative load path",
+            "alternate path method"
           ]
         },
         {
-          "name": "Vianello",
-          "tier": 5,
+          "name": "Redundancy",
+          "tier": 0,
           "aliases": [
-            "Luigi Vianello"
+            "redundant"
           ]
         },
         {
-          "name": "Gerber",
-          "tier": 5,
+          "name": "Progressive collapse",
+          "tier": 0,
           "aliases": [
-            "Heinrich Gerber"
+            "disproportionate collapse"
           ]
         },
         {
-          "name": "Schwedler",
-          "tier": 5,
+          "name": "Tie forces",
+          "tier": 1,
           "aliases": [
-            "Johann Schwedler"
+            "tie force method",
+            "structural ties"
           ]
         },
         {
-          "name": "Wöhler",
-          "tier": 5,
+          "name": "Column removal",
+          "tier": 1,
           "aliases": [
-            "Wohler",
-            "August Wöhler"
+            "notional column removal",
+            "column loss",
+            "missing column"
           ]
         },
         {
-          "name": "Föppl",
-          "tier": 5,
+          "name": "Ductility",
+          "tier": 1,
           "aliases": [
-            "Foppl",
-            "August Föppl"
+            "ductile"
           ]
         },
         {
-          "name": "Clebsch",
-          "tier": 5,
+          "name": "Catenary action",
+          "tier": 2,
           "aliases": [
-            "Alfred Clebsch"
+            "catenary"
+          ],
+          "note": "Beams sag far enough to carry load as tension cables."
+        },
+        {
+          "name": "Continuity",
+          "tier": 2,
+          "aliases": [
+            "continuous reinforcement"
           ]
         },
         {
-          "name": "Fraeijs de Veubeke",
-          "tier": 5,
+          "name": "Key element",
+          "tier": 2,
+          "note": "An element whose loss would cause disproportionate collapse; designed for an extreme load."
+        },
+        {
+          "name": "Robustness",
+          "tier": 2,
           "aliases": [
-            "Veubeke"
+            "structural robustness"
           ]
         },
         {
-          "name": "Washizu",
-          "tier": 5,
+          "name": "Ronan Point",
+          "tier": 2,
+          "note": "1968 London tower partial collapse from a gas explosion that led to robustness rules."
+        },
+        {
+          "name": "Murrah Federal Building",
+          "tier": 2,
           "aliases": [
-            "Kyuichiro Washizu"
+            "Oklahoma City bombing",
+            "Murrah Building"
+          ],
+          "note": "1995 bombing: the blast took out columns under a transfer girder and much of the building fell."
+        },
+        {
+          "name": "Structural integrity reinforcement",
+          "tier": 2,
+          "aliases": [
+            "integrity reinforcement",
+            "integrity steel"
+          ],
+          "note": "ACI 318 continuous bars meant to hold the structure together after local damage."
+        },
+        {
+          "name": "Compartmentalization",
+          "tier": 2,
+          "aliases": [
+            "segmentation"
+          ],
+          "note": "Limits collapse spread by dividing the structure into sections."
+        },
+        {
+          "name": "Enhanced local resistance",
+          "tier": 3,
+          "aliases": [
+            "ELR"
+          ],
+          "note": "UFC requirement for extra capacity in perimeter columns and walls."
+        },
+        {
+          "name": "Dynamic increase factor",
+          "tier": 3,
+          "aliases": [
+            "DIF"
+          ],
+          "note": "Amplifies loads in static analysis to mimic sudden element loss."
+        },
+        {
+          "name": "Load increase factor",
+          "tier": 3,
+          "aliases": [
+            "LIF"
           ]
         },
         {
-          "name": "Hellinger",
-          "tier": 5,
+          "name": "GSA guidelines",
+          "tier": 3,
           "aliases": [
-            "Ernst Hellinger"
+            "GSA",
+            "GSA progressive collapse guidelines"
+          ],
+          "note": "US General Services Administration alternate path guidelines."
+        },
+        {
+          "name": "UFC 4-023-03",
+          "tier": 3,
+          "aliases": [
+            "UFC"
+          ],
+          "note": "DoD Unified Facilities Criteria for resisting progressive collapse."
+        },
+        {
+          "name": "Pancake collapse",
+          "tier": 3,
+          "aliases": [
+            "pancaking"
+          ],
+          "note": "Floors falling onto the floors below."
+        },
+        {
+          "name": "Zipper collapse",
+          "tier": 3,
+          "aliases": [
+            "zipper-type collapse"
+          ],
+          "note": "Redistributed load overloads neighboring elements one after another."
+        },
+        {
+          "name": "Domino collapse",
+          "tier": 3,
+          "aliases": [
+            "domino-type collapse"
+          ],
+          "note": "Toppling elements knock over their neighbors."
+        },
+        {
+          "name": "Vierendeel action",
+          "tier": 3,
+          "note": "Frame action bridging over a lost column through beam-column bending."
+        },
+        {
+          "name": "Compressive membrane action",
+          "tier": 3,
+          "aliases": [
+            "arching action"
+          ],
+          "note": "Restrained slabs arch between supports."
+        },
+        {
+          "name": "Hat truss",
+          "tier": 4,
+          "aliases": [
+            "hanging system"
+          ],
+          "note": "A roof-level truss that can pick up columns below if one fails."
+        },
+        {
+          "name": "Deformation-controlled action",
+          "tier": 4,
+          "aliases": [
+            "deformation controlled"
+          ],
+          "note": "Ductile actions checked by deformation limits."
+        },
+        {
+          "name": "Force-controlled action",
+          "tier": 4,
+          "aliases": [
+            "force controlled"
+          ],
+          "note": "Brittle actions checked against strength."
+        },
+        {
+          "name": "Instability-induced collapse",
+          "tier": 4,
+          "aliases": [
+            "instability collapse"
           ]
         },
         {
-          "name": "Michell",
-          "tier": 5,
+          "name": "Section-type collapse",
+          "tier": 4,
           "aliases": [
-            "Anthony Michell",
-            "A. G. M. Michell"
+            "section collapse"
           ]
         },
         {
-          "name": "Ostenfeld",
-          "tier": 5,
+          "name": "Punching shear propagation",
+          "tier": 4,
           "aliases": [
-            "Asger Ostenfeld"
-          ]
+            "punching shear"
+          ],
+          "note": "One punching failure overloads neighboring flat-plate columns."
         },
         {
-          "name": "Bendixsen",
-          "tier": 5,
+          "name": "Standoff distance",
+          "tier": 4,
           "aliases": [
-            "Axel Bendixsen"
-          ]
+            "standoff"
+          ],
+          "note": "Distance from a blast source; more standoff, lower blast load."
         },
         {
-          "name": "Bow",
+          "name": "Starossek classification",
           "tier": 5,
           "aliases": [
-            "Robert Bow",
-            "R. H. Bow"
-          ]
+            "Starossek"
+          ],
+          "note": "Collapse types: pancake, zipper, domino, section, instability and mixed."
         },
         {
-          "name": "Greenhill",
+          "name": "Champlain Towers South",
           "tier": 5,
           "aliases": [
-            "Alfred George Greenhill"
-          ]
+            "Surfside collapse",
+            "Surfside"
+          ],
+          "note": "2021 condominium collapse in Surfside, Florida."
         },
         {
-          "name": "Ziegler",
+          "name": "Threat-independent design",
           "tier": 5,
           "aliases": [
-            "Hans Ziegler"
-          ]
+            "threat independent"
+          ],
+          "note": "Design for loss of an element regardless of its cause."
         },
         {
-          "name": "Riks",
+          "name": "Sacrificial element",
           "tier": 5,
           "aliases": [
-            "Eduard Riks"
-          ]
-        },
-        {
-          "name": "Lévy",
-          "tier": 5,
-          "aliases": [
-            "Levy",
-            "Maurice Lévy"
-          ]
-        },
-        {
-          "name": "Turner",
-          "tier": 5,
-          "aliases": [
-            "M. J. Turner"
-          ]
+            "fuse element"
+          ],
+          "note": "An element meant to fail first so the rest survives."
         }
       ]
     }

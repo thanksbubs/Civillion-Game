@@ -81,3 +81,18 @@ describe("scoring and sharing", () => {
     expect(heightVerdict(ms, 2800)).toMatch(/Taller than Burj Khalifa/);
   });
 });
+
+describe("tower milestones", async () => {
+  const { milestones } = (await import("../../content/milestones.json")).default as { milestones: Milestone[] };
+  it("are sorted, sourced and end at the tallest building on Earth", () => {
+    const ft = milestones.map((m) => m.ft);
+    expect(ft).toEqual(ft.slice().sort((a, b) => a - b));
+    for (const m of milestones) expect(m.source).toMatch(/^https:\/\//);
+    expect(milestones.at(-1)!.name).toBe("Burj Khalifa");
+    expect(milestones.at(-1)!.ft).toBe(2717);
+  });
+  it("cover the whole scoring range", () => {
+    expect(milestones[0]!.ft).toBeLessThanOrEqual(200);
+    expect(milestones.at(-1)!.ft).toBeLessThanOrEqual(feetFor(MAX_POINTS));
+  });
+});

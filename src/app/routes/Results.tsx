@@ -1,0 +1,155 @@
+import { useEffect, useMemo, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { dateKey, msUntilNextDay } from "../../engine/dates.ts";
+import { FE_AREAS, feAreaReport, feVerdict } from "../../engine/fe.ts";
+import { feetFor, fmtInt, heightVerdict } from "../../engine/scoring.ts";
+import { shareText } from "../../engine/share.ts";
+import { ReviewList, type ReviewItem } from "../components/ReviewList.tsx";
+import { Tower } from "../components/Tower.tsx";
+import { useMediaQuery } from "../hooks/useMediaQuery.ts";
+import { useNow } from "../hooks/useNow.ts";
+import { BACKEND_ENABLED, SITE_URL } from "../lib/config.ts";
+import { MILESTONES, loadPrompts } from "../lib/content.ts";
+import { toReveal, type RevealPrompt } from "../lib/round.ts";
+import { shareOrCopy } from "../lib/share.ts";
+import { storedDailyReveal, useReveals } from "../state/reveals.ts";
+import { useStats } from "../state/stats.ts";
+
+export function Results() {
+  const { id = "" } = useParams();
+  const rec = useStats((s) => s.rounds.find((r) => r.id === id));
+  const mem = useReveals((s) => s.byRound[id]);
+  const [reveal, setReveal] = useState<RevealPrompt[] | null>(() => mem ?? (rec?.mode === "daily" ? storedDailyReveal(rec.dateKey) : null));
+  const [toast, setToast] = useState("");
+  const wide = useMediaQuery("(min-width: 900px)");
+  const now = useNow(1000, rec?.mode === "daily");
+
+  useEffect(() => {
+    if (reveal || !rec) return;
+    loadPrompts(rec.items.map((i) => i.promptId))
+      .then((ps) => setReveal(ps.map(toReveal)))
+      .catch(() => setReveal([]));
+  }, [rec, reveal]);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(""), 2500);
+    return () => clearTimeout(t);
+  }, [toast]);
+
+  const items: ReviewItem[] = useMemo(() => {
+    if (!rec || !reveal?.length) return [];
+    return rec.items.map((it) => ({
+      prompt: reveal.find((p) => p.id === it.promptId)!,
+      yourAnswer: it.answerName,
+      yourTier: it.tier,
+      ...(it.judged ? { judged: true } : {}),
+    })).filter((x) => x.prompt);
+  }, [rec, reveal]);
+
+  if (!rec)
+    return (
+      <div className="card center">
+        <h1>Round not found</h1>
+        <Link to="/" className="btn btn-primary">
+          Home
+        </Link>
+      </div>
+    );
+
+  const ft = feetFor(rec.points);
+  const verdict = heightVerdict(MILESTONES, ft);
+  const title = rec.mode === "daily" ? `Civillion #${rec.dailyNo}` : rec.mode === "fe" ? "Civillion FE Mode" : "Civillion Practice";
+  const share = shareText({ title, tiers: rec.items.map((i) => i.tier), ft, verdict, url: SITE_URL });
+  const answered = rec.items.filter((i) => i.tier != null).length;
+  const fe = rec.mode === "fe" ? feAreaReport(rec.items.map((i) => ({ fe: i.fe, points: i.points, missed: i.tier == null }))) : [];
+  const isToday = rec.mode === "daily" && rec.dateKey === dateKey(now);
+  const left = msUntilNextDay(now);
+  const hms = [Math.floor(left / 3.6e6), Math.floor((left % 3.6e6) / 6e4), Math.floor((left % 6e4) / 1000)].map((n) => String(n).padStart(2, "0")).join(":");
+
+  const onShare = async () => {
+    const r = await shareOrCopy(share);
+    setToast(r === "copied" ? "Result copied. Paste it anywhere!" : r === "shared" ? "Shared!" : "Couldn't share. Select the text above to copy.");
+  };
+
+  return (
+    <div className="stack results">
+      <section className="results-hero" aria-labelledby="res-h">
+        <div className="card results-score">
+          <div className="kicker">{rec.mode === "daily" ? `Daily #${rec.dailyNo} · ${rec.dateKey}` : rec.mode === "fe" ? "FE Exam Mode" : "Practice"}</div>
+          <h1 id="res-h" className="results-ft">
+            {fmtInt(ft)} <span>ft</span>
+          </h1>
+          <p className="results-verdict">{verdict}</p>
+          <p className="muted">
+            {fmtInt(rec.points)} points · {answered} of {rec.items.length} answered
+            {rec.mode === "daily" && !rec.ranked && BACKEND_ENABLED && <> · unranked (played offline)</>}
+          </p>
+          <pre className="share-preview" aria-label="Share preview">
+            {share}
+          </pre>
+          <div className="row">
+            <button className="btn btn-primary btn-lg" onClick={onShare}>
+              Share result
+            </button>
+            {rec.mode === "practice" && (
+              <Link className="btn btn-lg" to="/practice">
+                Play again
+              </Link>
+            )}
+            {rec.mode === "fe" && (
+              <Link className="btn btn-lg" to="/fe">
+                Another FE round
+              </Link>
+            )}
+            <Link className="btn btn-ghost btn-lg" to="/">
+              Home
+            </Link>
+          </div>
+          {isToday && (
+            <p className="small muted" role="timer" aria-live="off">
+              Next daily in <strong className="mono">{hms}</strong>
+            </p>
+          )}
+        </div>
+        <div className="card results-tower">
+          <Tower ft={ft} milestones={MILESTONES} height={wide ? 460 : 300} toppedOut compact={!wide} />
+        </div>
+      </section>
+
+      {rec.mode === "fe" && fe.length > 0 && (
+        <section className="card" aria-labelledby="fe-h">
+          <h2 id="fe-h">FE knowledge areas this round</h2>
+          <p className="muted small">Weak = a miss or low-tier answers. Your running totals are on the Stats page.</p>
+          <ul className="fe-list">
+            {fe
+              .slice()
+              .sort((a, b) => a.points / a.prompts - b.points / b.prompts)
+              .map((a) => {
+                const v = feVerdict(a);
+                return (
+                  <li key={a.area} className={`fe-row fe-${v}`}>
+                    <span>{FE_AREAS.find((x) => x.id === a.area)!.name}</span>
+                    <span className="small muted">
+                      {a.points} pts · {a.prompts - a.misses}/{a.prompts}
+                    </span>
+                    <span className={`fe-v fe-v-${v}`}>{v === "weak" ? "Weak" : v === "strong" ? "Strong" : "OK"}</span>
+                  </li>
+                );
+              })}
+          </ul>
+          <Link to="/stats#fe">See all FE areas</Link>
+        </section>
+      )}
+
+      <section aria-labelledby="rev-h">
+        <h2 id="rev-h">Review: every answer, rarest first</h2>
+        {reveal === null ? <p className="muted">Loading answers…</p> : items.length ? <ReviewList items={items} /> : <p className="muted">Answers aren’t available offline for this round.</p>}
+      </section>
+      {toast && (
+        <div className="toast" role="status">
+          {toast}
+        </div>
+      )}
+    </div>
+  );
+}
