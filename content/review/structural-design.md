@@ -1,0 +1,40 @@
+# Review log: structural-design
+
+Skeptical-PE review of all 20 prompts (every answer, alias and note), December 2026.
+Answers: 696 before, 685 after (12 cut, 1 added); 1 retier, 13 fixes. No prompt text, id, difficulty or addedOn changed; every prompt keeps ≥27 answers and all tiers 0–5 filled.
+
+- **FIX** `des-type-bridge` / "Moon bridge": removed alias "camelback bridge": "camelback" normally means the camelback (Parker-type) truss bridge, so it over-credited a truss answer at tier 4.
+- **RETIER** `des-steel-shape-section-type` / "I-beam" 1→0: the generic name is the single most common thing anyone types for a steel shape.
+- **FIX** `des-steel-shape-section-type` / "Sheet pile section": note no longer says sheet piles are hot-rolled only; many US Z sections are cold-formed.
+- **CUT** `des-masonry-unit-bond-pattern` / "Frog": a recess in a brick, not a masonry unit, bond pattern or brick position.
+- **FIX** `des-type-weld-symbol-process` / "Back weld": removed alias "backing weld": in AWS A3.0 a backing weld is a different weld (made before the groove weld); note clarified.
+- **CUT** `des-concrete-slab-floor-system` / "Precast hollow core with topping": duplicates "Hollow core plank" plus "Topping slab" already in the list.
+- **FIX** `des-concrete-slab-floor-system` / "Steel joist with concrete deck": removed alias "joist slab system", which reads as the one-way concrete joist slab (a different answer).
+- **CUT** `des-term-aci-beam-flexure` / "Kent-Park model": a confined-concrete model for columns and seismic analysis, not a term from ACI flexural design of beams.
+- **CUT** `des-term-aci-beam-flexure` / "Mander model": a confined-concrete model, not a term from ACI flexural design of beams.
+- **FIX** `des-term-aci-beam-flexure` / "Effective moment of inertia": removed alias "Branson equation": ACI 318-19 and later compute Ie with a Bischoff-type expression, so Branson is no longer the ACI term.
+- **FIX** `des-rc-column-design-concept` / "Crossties": removed alias "135-degree hooks" (a hook geometry, not a crosstie).
+- **FIX** `des-rc-column-design-concept` / "Minimum eccentricity": note corrected: the concept is still in ACI 318 via M2,min, not only in older codes.
+- **FIX** `des-limit-state-steel-tension-member` / "Slenderness limit": added note: AISC D1 gives L/r ≤ 300 only as a recommendation.
+- **FIX** `des-limit-state-steel-tension-member` / "Hydrogen embrittlement": note corrected: the galvanizing ban on A490-grade bolts comes from ASTM F3125/RCSC, not AISC 360.
+- **FIX** `des-prestressed-precast-term` / "Ducts": removed alias "sheathing": sheathing is the plastic jacket of unbonded monostrand, a different component from a duct.
+- **CUT** `des-term-aci-beam-shear` / "Modified compression field theory": basis of the AASHTO LRFD general shear method, not a term from ACI shear design.
+- **CUT** `des-term-aci-beam-shear` / "Kani's valley": research background, not a term from ACI shear design.
+- **CUT** `des-term-aci-beam-shear` / "Half phi Vc rule": the minimum-stirrup trigger for nonprestressed beams changed in ACI 318-19 (no longer 0.5φVc), so the answer is edition-dependent and its note out of date.
+- **FIX** `des-term-aci-beam-shear` / "Torsion": removed alias "closed stirrups" (a detailing requirement, not torsion itself).
+- **CUT** `des-lateral-system-steel` / "Tuned mass damper": a motion-control device, not a lateral force-resisting system.
+- **CUT** `des-lateral-system-steel` / "Base isolation": an isolation system that reduces demand; ASCE 7 treats it separately from seismic force-resisting systems.
+- **CUT** `des-lateral-system-steel` / "Supplemental damping": a damping system added to a frame, not itself a lateral force-resisting system.
+- **CUT** `des-lumber-grade-stamp` / "Pressure treated": preservative treatment is shown on a separate treatment tag or quality mark, not as a lumber grade, size category or grade-stamp marking.
+- **CUT** `des-masonry-design-term` / "Empirical design": removed from TMS 402 in the 2022 edition; the prompt names TMS 402/602.
+- **FIX** `des-masonry-design-term` / "Grout lift": removed alias "grout pour": TMS 602 defines pour and lift separately; added "Grout pour" (tier 4) as its own answer.
+- **FIX** `des-lumber-grade-stamp` / "No. 1 and Better": note corrected: it is its own grade with tighter limits, not a mix of No. 1 and Select Structural.
+
+## Sources checked
+Verified on official sites:
+- concrete.org: ACI CODE-318-25 preview (title page and full table of contents: chapter titles, Appendices A–E, 8.9 lift-slab, 9.9 deep beams); ACI 318-25 seminar flyer (318-25 references ACI CODE-440.11 for GFRP bars); 318-99 table of contents (Unified Design Provisions were Appendix B there).
+
+Checked only against secondary sources or professional knowledge (not confirmable on an allowed official site this session):
+- TMS 402-22 deleting the empirical design appendix (search results quoting a STRUCTURE magazine article and a TMS cross-reference list; masonrysociety.org and structuremag.org were not reachable).
+- ACI 318-19 changes to the minimum shear reinforcement trigger and to the Ie expression (Bischoff-type in place of Branson's): from knowledge of the code; the 318-25 preview does not include those sections.
+- AWS A3.0 back weld versus backing weld, RCSC/ASTM F3125 galvanizing limits, AISC 360-22 D1 L/r ≤ 300 recommendation, NDS factor list, lumber grading terms (aisc.org returned 403; awc.org not reachable).

@@ -767,14 +767,6 @@
           "note": "Seismic analysis combining modal responses from a design spectrum."
         },
         {
-          "name": "Empirical design",
-          "tier": 3,
-          "aliases": [
-            "empirical"
-          ],
-          "note": "Rule-based proportioning, long used in masonry design."
-        },
-        {
           "name": "Reliability-based design",
           "tier": 3,
           "aliases": [
@@ -799,16 +791,7 @@
             "yield line theory",
             "yield line analysis"
           ],
-          "note": "Upper-bound plastic analysis of slabs."
-        },
-        {
-          "name": "Displacement-based design",
-          "tier": 4,
-          "aliases": [
-            "direct displacement-based design",
-            "DDBD"
-          ],
-          "note": "Seismic design targeting a displacement instead of a force."
+          "note": "Upper-bound plastic method; behind AISC end-plate and HSS wall-plastification strength equations."
         },
         {
           "name": "Load balancing",
@@ -845,14 +828,6 @@
           "note": "ACI's 2002 switch to strain-based tension/compression-controlled phi factors."
         },
         {
-          "name": "Alternate design method",
-          "tier": 5,
-          "aliases": [
-            "ACI alternate design method"
-          ],
-          "note": "ACI's old working-stress appendix, removed in 2002."
-        },
-        {
           "name": "Lower bound theorem",
           "tier": 5,
           "aliases": [
@@ -860,15 +835,6 @@
             "lower-bound plasticity"
           ],
           "note": "Plasticity theorem behind strut-and-tie and strip methods."
-        },
-        {
-          "name": "Hillerborg strip method",
-          "tier": 5,
-          "aliases": [
-            "strip method",
-            "Hillerborg"
-          ],
-          "note": "Lower-bound slab design that divides loads into strips."
         },
         {
           "name": "Advanced analysis",
@@ -1391,7 +1357,7 @@
             "Subpart Z",
             "hazardous substances"
           ],
-          "note": "Includes silica, asbestos and lead rules for construction."
+          "note": "Includes the construction rules for silica, asbestos and other listed substances."
         },
         {
           "name": "Signs, Signals, and Barricades",
@@ -1459,7 +1425,7 @@
             "Subpart D",
             "health and environmental controls"
           ],
-          "note": "Noise, ventilation, illumination and sanitation."
+          "note": "First aid, noise, ventilation, illumination, sanitation and lead."
         },
         {
           "name": "Helicopters, Hoists, Elevators, and Conveyors",
@@ -1496,7 +1462,7 @@
             "Subpart C",
             "general safety and health"
           ],
-          "note": "Includes training, first aid and competent-person inspections."
+          "note": "Includes safety training and frequent jobsite inspections by competent persons."
         },
         {
           "name": "General Interpretations",
@@ -1743,7 +1709,7 @@
           "aliases": [
             "one-half inch"
           ],
-          "note": "Lift-slab support points must stay within 1/2 in. of level."
+          "note": "Each lift-slab jack must stay within 1/2 in. of the position that keeps the slab level."
         },
         {
           "name": "Concrete buggy handles",
@@ -2265,7 +2231,7 @@
           "aliases": [
             "double cleat ladder"
           ],
-          "note": "Required when a ladder serves 25 or more workers or two-way traffic."
+          "note": "Required when a ladder is the only access for 25 or more workers, or serves two-way traffic."
         },
         {
           "name": "Pan stairs",
@@ -2804,7 +2770,7 @@
         {
           "name": "Erection bridging",
           "tier": 3,
-          "note": "Bridging that must be in place before joists are loaded or walked on."
+          "note": "Bolted diagonal bridging that must be installed before the hoisting cables are released from the joists."
         },
         {
           "name": "Bolted diagonal bridging",
@@ -2812,7 +2778,7 @@
           "aliases": [
             "diagonal bridging"
           ],
-          "note": "Cross bridging bolted to the joists, required on longer joists before release of the hoist line."
+          "note": "Diagonal bridging bolted to the joists; the type required as erection bridging."
         },
         {
           "name": "Decking hole",
@@ -2820,7 +2786,7 @@
           "aliases": [
             "deck opening"
           ],
-          "note": "Gap in decking that must be covered or guarded."
+          "note": "A gap over 2 in. but under 12 in. across; must be covered."
         },
         {
           "name": "Systems-engineered metal building",
@@ -2834,7 +2800,7 @@
         {
           "name": "Headache ball",
           "tier": 3,
-          "note": "Weighted ball above the hook that keeps the load line taut."
+          "note": "A weighted hook used to attach loads to the crane hoist line."
         },
         {
           "name": "Choker",
@@ -2890,12 +2856,12 @@
         {
           "name": "Derrick floor",
           "tier": 5,
-          "note": "An elevated floor of a building where a derrick is erected."
+          "note": "An elevated floor designated to receive hoisted steel before final placement."
         },
         {
           "name": "Permanent floor",
           "tier": 5,
-          "note": "A structurally completed floor with deck attached and concrete placed."
+          "note": "A structurally completed floor at any level, including slab on grade."
         },
         {
           "name": "3,000 square feet unsecured deck",
@@ -3443,7 +3409,7 @@
           "aliases": [
             "unheated"
           ],
-          "note": "Thermal factor of 1.2: no heat to melt snow."
+          "note": "Higher thermal factor: no building heat to melt the snow."
         },
         {
           "name": "Cold ventilated roof",
@@ -4580,14 +4546,6 @@
           "note": "General requirements for rolled structural steel: tolerances and testing."
         },
         {
-          "name": "ASTM A370",
-          "tier": 5,
-          "aliases": [
-            "A370"
-          ],
-          "note": "Test methods for mechanical testing of steel."
-        },
-        {
           "name": "ASTM A123",
           "tier": 5,
           "aliases": [
@@ -5369,12 +5327,13 @@
           "note": "Automated People Mover Standards."
         },
         {
-          "name": "ASCE 84",
+          "name": "ASCE 76",
           "tier": 4,
           "aliases": [
-            "overhead power line loads"
+            "disproportionate collapse",
+            "76"
           ],
-          "note": "Minimum Design Loads for Structures Supporting Overhead Power Lines."
+          "note": "Mitigation of Disproportionate Collapse Potential in Buildings and Other Structures."
         },
         {
           "name": "ASCE 72",
@@ -5439,30 +5398,6 @@
             "physical security of water utilities"
           ],
           "note": "Physical security of water and wastewater/stormwater utilities."
-        },
-        {
-          "name": "ASCE 81",
-          "tier": 5,
-          "aliases": [
-            "prestressed concrete poles"
-          ],
-          "note": "Prestressed concrete pole structures supporting overhead power lines."
-        },
-        {
-          "name": "ASCE 82",
-          "tier": 5,
-          "aliases": [
-            "shake table testing"
-          ],
-          "note": "Shake table testing standard for nonstructural components."
-        },
-        {
-          "name": "ASCE 91",
-          "tier": 5,
-          "aliases": [
-            "pipeline STEPS"
-          ],
-          "note": "Structural testing and evaluation of pipeline systems for earthquakes and geohazards."
         }
       ]
     }

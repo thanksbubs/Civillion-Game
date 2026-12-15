@@ -251,9 +251,6 @@
         {
           "name": "Moon bridge",
           "tier": 4,
-          "aliases": [
-            "camelback bridge"
-          ],
           "note": "A high semicircular arched footbridge from East Asian gardens."
         },
         {
@@ -342,7 +339,7 @@
         },
         {
           "name": "I-beam",
-          "tier": 1,
+          "tier": 0,
           "aliases": [
             "I-section",
             "I shape"
@@ -617,7 +614,7 @@
             "Z pile",
             "PZ section"
           ],
-          "note": "Hot-rolled interlocking sections for retaining walls and cofferdams."
+          "note": "Interlocking hot-rolled or cold-formed sections for retaining walls and cofferdams."
         }
       ]
     },
@@ -1412,14 +1409,6 @@
           "note": "Overfired, dark and distorted brick prized in Arts and Crafts work."
         },
         {
-          "name": "Frog",
-          "tier": 5,
-          "aliases": [
-            "brick frog"
-          ],
-          "note": "The recessed indentation in a brick's bed face."
-        },
-        {
           "name": "Header bond",
           "tier": 5,
           "note": "Every brick laid as a header; used on curved walls."
@@ -2032,10 +2021,7 @@
         {
           "name": "Back weld",
           "tier": 5,
-          "aliases": [
-            "backing weld"
-          ],
-          "note": "Weld bead made on the back of a groove weld."
+          "note": "Bead made on the back side of a groove weld after the groove weld is made."
         },
         {
           "name": "Plasma arc welding",
@@ -2277,18 +2263,9 @@
           "name": "Steel joist with concrete deck",
           "tier": 5,
           "aliases": [
-            "joist and deck",
-            "joist slab system"
+            "joist and deck"
           ],
           "note": "Open-web steel joists supporting a thin concrete slab on form deck."
-        },
-        {
-          "name": "Precast hollow core with topping",
-          "tier": 5,
-          "aliases": [
-            "topped hollow core"
-          ],
-          "note": "Hollow core planks made composite with a cast topping for diaphragm action."
         }
       ]
     },
@@ -2798,8 +2775,7 @@
           "name": "Effective moment of inertia",
           "tier": 4,
           "aliases": [
-            "Ie",
-            "Branson equation"
+            "Ie"
           ],
           "note": "Interpolates between gross and cracked stiffness for deflection."
         },
@@ -2818,22 +2794,6 @@
             "Todeschini"
           ],
           "note": "A concrete stress-strain model used in section analysis."
-        },
-        {
-          "name": "Kent-Park model",
-          "tier": 5,
-          "aliases": [
-            "Kent and Park"
-          ],
-          "note": "Stress-strain model for concrete confined by hoops."
-        },
-        {
-          "name": "Mander model",
-          "tier": 5,
-          "aliases": [
-            "Mander"
-          ],
-          "note": "Widely used model for confined concrete."
         },
         {
           "name": "Plastic hinge",
@@ -2941,8 +2901,7 @@
           "name": "Crossties",
           "tier": 3,
           "aliases": [
-            "cross ties",
-            "135-degree hooks"
+            "cross ties"
           ],
           "note": "Single-leg ties with a 135-degree hook at one end, restraining interior bars."
         },
@@ -3116,7 +3075,7 @@
         {
           "name": "Minimum eccentricity",
           "tier": 5,
-          "note": "Older codes' built-in eccentricity for nominally concentric columns."
+          "note": "ACI keeps it as M2,min = Pu(0.6 + 0.03h) for slender columns; older codes applied it to every column."
         },
         {
           "name": "Second-order analysis",
@@ -3201,7 +3160,8 @@
           "tier": 2,
           "aliases": [
             "L/r of 300"
-          ]
+          ],
+          "note": "AISC suggests, but does not require, L/r ≤ 300 for tension members; a stiffness guide rather than a strength limit state."
         },
         {
           "name": "Bolt tension",
@@ -3335,7 +3295,7 @@
           "aliases": [
             "hydrogen cracking"
           ],
-          "note": "Why AISC bars galvanizing of the highest-strength bolts."
+          "note": "Why ASTM F3125 and RCSC bar hot-dip galvanizing Grade A490 bolts."
         },
         {
           "name": "Low-cycle fatigue",
@@ -3433,10 +3393,7 @@
         },
         {
           "name": "Ducts",
-          "tier": 2,
-          "aliases": [
-            "sheathing"
-          ]
+          "tier": 2
         },
         {
           "name": "Jacking",
@@ -3806,15 +3763,6 @@
           "note": "Governs whether a beam acts by beam action or arch action."
         },
         {
-          "name": "Half phi Vc rule",
-          "tier": 3,
-          "aliases": [
-            "phi Vc/2",
-            "0.5 phi Vc"
-          ],
-          "note": "Below half of φVc, minimum stirrups can be skipped in many members."
-        },
-        {
           "name": "Aggregate interlock",
           "tier": 3,
           "note": "Shear carried by friction across a rough crack."
@@ -3823,8 +3771,7 @@
           "name": "Torsion",
           "tier": 3,
           "aliases": [
-            "Tu",
-            "closed stirrups"
+            "Tu"
           ],
           "note": "Twisting demand needing closed stirrups and added longitudinal bars."
         },
@@ -3875,22 +3822,6 @@
             "stirrup hooks"
           ],
           "note": "Stirrup legs must be hooked around longitudinal bars to develop."
-        },
-        {
-          "name": "Modified compression field theory",
-          "tier": 5,
-          "aliases": [
-            "MCFT"
-          ],
-          "note": "Vecchio and Collins theory behind AASHTO's general shear method."
-        },
-        {
-          "name": "Kani's valley",
-          "tier": 5,
-          "aliases": [
-            "Kani"
-          ],
-          "note": "Kani's plot showing shear strength is lowest around a/d of 2.5."
         },
         {
           "name": "Truss analogy",
@@ -4374,32 +4305,6 @@
             "STMF"
           ],
           "note": "Truss girders with a special segment that yields in a quake."
-        },
-        {
-          "name": "Base isolation",
-          "tier": 3,
-          "aliases": [
-            "seismic isolation",
-            "base isolators"
-          ],
-          "note": "Flexible bearings decouple the building from ground shaking."
-        },
-        {
-          "name": "Supplemental damping",
-          "tier": 4,
-          "aliases": [
-            "viscous dampers",
-            "damped frame"
-          ],
-          "note": "Dampers added to the frame to dissipate energy."
-        },
-        {
-          "name": "Tuned mass damper",
-          "tier": 4,
-          "aliases": [
-            "TMD"
-          ],
-          "note": "A large tuned mass that counters wind sway in tall towers."
         },
         {
           "name": "Controlled rocking frame",
@@ -5029,14 +4934,6 @@
           ]
         },
         {
-          "name": "Pressure treated",
-          "tier": 2,
-          "aliases": [
-            "treated lumber",
-            "PT lumber"
-          ]
-        },
-        {
           "name": "Dimension lumber",
           "tier": 2,
           "aliases": [
@@ -5095,7 +4992,7 @@
             "No. 1 & Btr",
             "1 and better"
           ],
-          "note": "Douglas fir grade combining No. 1 and Select Structural."
+          "note": "Douglas Fir-Larch and Hem-Fir grade with tighter limits than No. 1; values fall between No. 1 and Select Structural."
         },
         {
           "name": "Visually graded",
@@ -5470,20 +5367,14 @@
           "note": "Code value for concrete masonry; 700 f'm for clay."
         },
         {
-          "name": "Empirical design",
-          "tier": 4,
-          "aliases": [
-            "empirical masonry design"
-          ],
-          "note": "Long-standing rule-of-thumb design by height-to-thickness limits."
-        },
-        {
           "name": "Grout lift",
           "tier": 4,
-          "aliases": [
-            "grout pour"
-          ],
           "note": "Height of grout placed at one time within a pour."
+        },
+        {
+          "name": "Grout pour",
+          "tier": 4,
+          "note": "Total height of masonry grouted before more units are laid; a pour may be placed in several lifts."
         },
         {
           "name": "Detailed plain masonry shear wall",
