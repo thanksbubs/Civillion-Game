@@ -43,6 +43,46 @@ function stemmedSet(words: readonly string[]): ReadonlySet<string> {
 export const STOPWORDS: ReadonlySet<string> = new Set(["a", "an", "the", "of", "and", "to"]);
 
 /**
+ * Words that take a letter designator ("Type A soil", "Class A fire", "Grade A", "Plan A"). After one of these,
+ * "a" is the designator, not the article, so it is kept (otherwise "Type A" collapses to "type").
+ */
+export const LABEL_WORDS: ReadonlySet<string> = new Set([
+  "type",
+  "class",
+  "grade",
+  "category",
+  "group",
+  "level",
+  "zone",
+  "schedule",
+  "division",
+  "option",
+  "plan",
+  "table",
+  "appendix",
+  "part",
+  "section",
+  "exposure",
+  "risk",
+  "occupancy",
+  "phase",
+  "tier",
+  "lane",
+  "site",
+  "soil",
+  "series",
+  "mode",
+  "condition",
+  "method",
+  "profile",
+  "unit",
+  "line",
+  "letter",
+  "vitamin",
+  "hepatitis",
+]);
+
+/**
  * Generic category words, dropped for "core" keys in every prompt. Each prompt also treats the content words of
  * its own text as category words (see promptCoreWords), so in "Name a load type" "snow" matches "Snow load", and
  * in "Name a kind of pressure" "gage" matches "Gage pressure" while "pressure" alone earns nothing.
@@ -573,18 +613,19 @@ export function tokens(input: unknown): string[] {
     .trim();
   if (!s) return [];
   const raw = s.split(" ").filter(Boolean);
-  const kept = raw.filter((w) => !STOPWORDS.has(w));
+  const kept = raw.filter((w, i) => !STOPWORDS.has(w) || (w === "a" && i > 0 && LABEL_WORDS.has(raw[i - 1]!)));
   // A lone symbol like "A" (area) is all stopwords: keep it rather than lose the input.
   return (kept.length ? kept : raw).map(stem);
 }
 
-/** Digits, roman numerals and slashes, in order. Fuzzy matching requires equal signatures. */
+/** Digits, roman numerals, single-letter designators and slashes, in order. Fuzzy matching requires equal signatures. */
 export function signature(toks: readonly string[]): string {
   const out: string[] = [];
   for (const t of toks) {
     if (/\d/.test(t)) out.push(t.replace(/\D/g, ""));
     else if (ROMAN.has(t)) out.push(t);
     else if (t === SLASH) out.push("/");
+    else if (t.length === 1) out.push(t); // letter designators: Type A ≠ Type B, P-delta ≠ B-delta
   }
   return out.join(".");
 }

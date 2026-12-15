@@ -137,7 +137,7 @@ describe("typos", () => {
   });
 });
 
-describe("digits, roman numerals and slashes never fuzz", () => {
+describe("digits, roman numerals, letters and slashes never fuzz", () => {
   it("R-22 is not R-32", () => {
     expect(name(match(refrig, "R-23"))).toBe("none");
     expect(name(match(refrig, "R 32"))).toBe("R-32");
@@ -147,6 +147,21 @@ describe("digits, roman numerals and slashes never fuzz", () => {
     expect(name(match(cement, "type ii"))).toBe("Type II");
     expect(name(match(cement, "type vi"))).toBe("none");
     expect(name(match(cement, "type i"))).toBe("Type I");
+  });
+  it("letter designators never fuzz, and Type A is not just 'type'", () => {
+    const trench = mk("Name an excavation or trench safety term", [
+      "Trench box|trench shield;Sloping",
+      "Benching;Shoring",
+      "Type A soil|Type A;Type B soil|Type B",
+      "Type C soil|Type C;Spoil pile",
+      "Competent person;Cave-in",
+      "Stable rock;Fissured soil",
+    ]);
+    expect(name(match(trench, "type a"))).toBe("Type A soil");
+    expect(name(match(trench, "Type B soil"))).toBe("Type B soil");
+    expect(name(match(trench, "type d"))).toBe("none");
+    expect(name(match(trench, "type e soil"))).toBe("none");
+    expect(name(match(trench, "type"))).toBe("vague");
   });
   it("b/t never fuzzes into bolt, bolt never into b/t", () => {
     expect(name(match(bolts, "b/t"))).toBe("Width-thickness ratio");

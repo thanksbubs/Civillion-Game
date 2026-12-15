@@ -49,11 +49,19 @@ describe("keys and signatures", () => {
     const w = promptCoreWords("Name a type of something you would use");
     for (const f of ["name", "type", "something", "use", "would"]) expect(w.has(f)).toBe(false);
   });
-  it("signs digits, roman numerals and slashes", () => {
-    expect(signature(tokens("R-22"))).toBe("22");
+  it("signs digits, roman numerals, letter designators and slashes", () => {
+    expect(signature(tokens("R-22"))).toBe("r.22");
     expect(signature(tokens("Type II cement"))).toBe("ii");
-    expect(signature(tokens("b/t"))).toBe("/");
+    expect(signature(tokens("b/t"))).toBe("b./.t");
     expect(signature(tokens("bolt"))).toBe("");
+    expect(signature(tokens("Type A soil"))).toBe("a");
+    expect(signature(tokens("Type B soil"))).toBe("b");
+  });
+  it("keeps the letter A after a label word but drops the article elsewhere", () => {
+    expect(tokens("Type A soil")).toEqual(["type", "a", "soil"]);
+    expect(tokens("Class A fire")).toEqual(["class", "a", "fire"]);
+    expect(tokens("a type of soil")).toEqual(["type", "soil"]);
+    expect(tokens("A")).toEqual(["a"]);
   });
 });
 
