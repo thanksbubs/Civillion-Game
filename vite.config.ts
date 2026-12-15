@@ -2,10 +2,15 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
+// `npm run build:demo`: a self-contained copy for hosts without SPA rewrites or service workers.
+const demo = process.env.VITE_DEMO === "1";
+
 export default defineConfig({
+  base: demo ? "./" : "/",
   plugins: [
     react(),
     VitePWA({
+      disable: demo,
       registerType: "autoUpdate",
       injectRegister: "script-defer",
       includeAssets: ["icons/*.svg", "icons/*.png"],
@@ -34,5 +39,5 @@ export default defineConfig({
       },
     }),
   ],
-  build: { target: "es2022", sourcemap: true },
+  build: { target: "es2022", sourcemap: !demo, outDir: demo ? "dist-demo" : "dist" },
 });

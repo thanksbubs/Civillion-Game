@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect } from "react";
-import { BrowserRouter, Link, NavLink, Outlet, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, Link, MemoryRouter, NavLink, Outlet, Route, Routes, useLocation } from "react-router-dom";
 import { Icon, Logo } from "./components/Icon.tsx";
 import { useMediaQuery } from "./hooks/useMediaQuery.ts";
 import { Home } from "./routes/Home.tsx";
@@ -17,6 +17,7 @@ const Settings = lazy(() => import("./routes/Settings.tsx").then((m) => ({ defau
 const Leaderboards = lazy(() => import("./routes/Leaderboards.tsx").then((m) => ({ default: m.Leaderboards })));
 const Account = lazy(() => import("./routes/Account.tsx").then((m) => ({ default: m.Account })));
 const Party = lazy(() => import("./routes/Party.tsx").then((m) => ({ default: m.Party })));
+import { DEMO } from "./lib/config.ts";
 import { startSync } from "./lib/sync.ts";
 import { startAccountIfNeeded } from "./state/account.ts";
 import { useSettings } from "./state/settings.ts";
@@ -92,9 +93,12 @@ function Layout() {
   );
 }
 
+// The demo runs inside a sandboxed frame whose address bar the app can't own.
+const Router = DEMO ? MemoryRouter : BrowserRouter;
+
 export function App() {
   return (
-    <BrowserRouter>
+    <Router>
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
@@ -111,7 +115,7 @@ export function App() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+    </Router>
   );
 }
 export default App;

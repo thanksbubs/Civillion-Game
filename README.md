@@ -43,6 +43,7 @@ To run against a backend, copy `.env.example` to `.env.local` and fill it in (se
 | `npm run dev` | Build content, start the Vite dev server |
 | `npm run build` | Build content, typecheck, production build into `dist/` |
 | `npm run preview` | Serve `dist/` on port 4173 |
+| `npm run build:demo` | Self-contained offline demo in `dist-demo/` (relative paths, in-memory routing, no service worker) for static hosts without SPA rewrites; no backend |
 | `npm run size` | Bundle-size budget (initial JS ≤ 130 KB gz, CSS ≤ 15 KB, any lazy chunk ≤ 70 KB); run after `build` |
 | `npm test` | Unit tests (Vitest): engine, matcher sweeps, schedule, server logic, migrations + RLS on PGlite, party controller |
 | `npm run e2e` | Playwright against the built app (desktop + phone): rounds, offline practice, a11y (axe, light + dark), keyboard-only play, same-screen party |

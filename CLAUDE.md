@@ -14,6 +14,7 @@ It must be accurate enough that a PE trusts it, approachable enough that a sopho
 | Content report → `CONTENT_REPORT.md` | `npm run content:report` |
 | Common-word sweep | `npm run content:sweep` |
 | Bundle-size budget (after build) | `npm run size` |
+| Self-contained demo build → `dist-demo/` | `npm run build:demo` (relative paths, `MemoryRouter`, no service worker, no backend) |
 | Everything CI runs | `npm run ci` |
 | Local backend (Postgres + PostgREST + Deno functions, port 54321) | `npm run stack` (needs `DENO_BIN`, `POSTGREST_BIN`, Postgres 16 binaries) |
 | Backend HTTP tests | `npm run test:stack` (same prerequisites; skipped if missing) |

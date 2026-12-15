@@ -20,7 +20,7 @@ const topicCache = new Map<TopicId, Promise<TopicFile>>();
 export function loadTopic(topic: TopicId): Promise<TopicFile> {
   let p = topicCache.get(topic);
   if (!p) {
-    p = fetch(`/content/${topic}.json`).then((r) => {
+    p = fetch(`${import.meta.env.BASE_URL}content/${topic}.json`).then((r) => {
       if (!r.ok) throw new Error(`Couldn't load ${topic} (${r.status})`);
       return r.json() as Promise<TopicFile>;
     });
