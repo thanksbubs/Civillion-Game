@@ -36,4 +36,11 @@ Sources checked:
 ## Curation (after review)
 `eth-contract-element-clause` overlapped `cm-contract-clause-term` on 14 answers. This prompt now covers general contract law and clauses found in most contracts; construction-specific clauses live only in the construction prompt.
 - **FIX** `eth-contract-element-clause`: text reworded to "Name an element of a valid contract or a standard clause found in most contracts".
-- **CUT** `eth-contract-element-clause` / "Differing site conditions", "Retainage", "Pay-when-paid", "Pay-if-paid", "Flow-down clause", "Escalation clause", "No damages for delay", "Consequential damages waiver": construction-specific clauses, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Differing site conditions": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Retainage": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Pay-when-paid": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Pay-if-paid": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Flow-down clause": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Escalation clause": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "No damages for delay": construction-specific clause, kept in `cm-contract-clause-term`.
+- **CUT** `eth-contract-element-clause` / "Consequential damages waiver": construction-specific clause, kept in `cm-contract-clause-term`.
