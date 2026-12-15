@@ -1,0 +1,3530 @@
+{
+  "topic": "statics-dynamics",
+  "prompts": [
+    {
+      "id": "sta-unit-force-mass-engineering",
+      "topic": "statics-dynamics",
+      "text": "Name a unit of force or mass used in engineering",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Newton",
+          "tier": 0,
+          "aliases": [
+            "N"
+          ]
+        },
+        {
+          "name": "Pound",
+          "tier": 0,
+          "aliases": [
+            "pound-force",
+            "lbf",
+            "lb"
+          ]
+        },
+        {
+          "name": "Kip",
+          "tier": 0,
+          "aliases": [
+            "kips",
+            "kilopound"
+          ]
+        },
+        {
+          "name": "Kilonewton",
+          "tier": 1,
+          "aliases": [
+            "kN"
+          ]
+        },
+        {
+          "name": "Slug",
+          "tier": 2
+        },
+        {
+          "name": "Kilogram",
+          "tier": 2,
+          "aliases": [
+            "kg"
+          ]
+        },
+        {
+          "name": "Ton",
+          "tier": 2,
+          "aliases": [
+            "short ton"
+          ]
+        },
+        {
+          "name": "Metric ton",
+          "tier": 2,
+          "aliases": [
+            "tonne"
+          ]
+        },
+        {
+          "name": "Dyne",
+          "tier": 2,
+          "aliases": [
+            "dyn"
+          ]
+        },
+        {
+          "name": "Pound-mass",
+          "tier": 2,
+          "aliases": [
+            "lbm"
+          ]
+        },
+        {
+          "name": "Meganewton",
+          "tier": 2,
+          "aliases": [
+            "MN"
+          ]
+        },
+        {
+          "name": "Ounce",
+          "tier": 2,
+          "aliases": [
+            "ounce-force"
+          ]
+        },
+        {
+          "name": "Kilogram-force",
+          "tier": 3,
+          "aliases": [
+            "kgf",
+            "kilopond",
+            "kp"
+          ]
+        },
+        {
+          "name": "Gram",
+          "tier": 3,
+          "aliases": [
+            "g"
+          ]
+        },
+        {
+          "name": "Poundal",
+          "tier": 3,
+          "aliases": [
+            "pdl"
+          ]
+        },
+        {
+          "name": "Long ton",
+          "tier": 3,
+          "aliases": [
+            "imperial ton"
+          ]
+        },
+        {
+          "name": "Hundredweight",
+          "tier": 3,
+          "aliases": [
+            "cwt"
+          ]
+        },
+        {
+          "name": "Sthene",
+          "tier": 4,
+          "aliases": [
+            "sn"
+          ]
+        },
+        {
+          "name": "Slinch",
+          "tier": 4,
+          "aliases": [
+            "blob",
+            "snail"
+          ]
+        },
+        {
+          "name": "Hyl",
+          "tier": 4,
+          "aliases": [
+            "metric slug",
+            "TME",
+            "par"
+          ]
+        },
+        {
+          "name": "Grain",
+          "tier": 4
+        },
+        {
+          "name": "Stone",
+          "tier": 4
+        },
+        {
+          "name": "Atomic mass unit",
+          "tier": 4,
+          "aliases": [
+            "amu",
+            "dalton"
+          ]
+        },
+        {
+          "name": "Pennyweight",
+          "tier": 5
+        },
+        {
+          "name": "Troy ounce",
+          "tier": 5
+        },
+        {
+          "name": "Carat",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "sta-type-support-connection-statics",
+      "topic": "statics-dynamics",
+      "text": "Name a type of support or connection used in statics",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Pin",
+          "tier": 0,
+          "aliases": [
+            "pinned",
+            "pin support",
+            "pinned support",
+            "hinge",
+            "hinged",
+            "hinge support"
+          ]
+        },
+        {
+          "name": "Roller",
+          "tier": 0,
+          "aliases": [
+            "roller support",
+            "rollers"
+          ]
+        },
+        {
+          "name": "Fixed support",
+          "tier": 0,
+          "aliases": [
+            "fixed",
+            "fixed end",
+            "built-in",
+            "clamped",
+            "fixed connection",
+            "fixed base"
+          ]
+        },
+        {
+          "name": "Rocker",
+          "tier": 1,
+          "aliases": [
+            "rocker support",
+            "rocker bearing"
+          ]
+        },
+        {
+          "name": "Cable",
+          "tier": 1,
+          "aliases": [
+            "rope",
+            "cord",
+            "wire",
+            "string",
+            "cable support"
+          ]
+        },
+        {
+          "name": "Smooth surface",
+          "tier": 2,
+          "aliases": [
+            "frictionless surface",
+            "smooth contact",
+            "smooth support",
+            "smooth"
+          ]
+        },
+        {
+          "name": "Short link",
+          "tier": 2,
+          "aliases": [
+            "link",
+            "two-force link",
+            "link support"
+          ]
+        },
+        {
+          "name": "Ball and socket",
+          "tier": 2,
+          "aliases": [
+            "ball-and-socket",
+            "ball and socket joint"
+          ]
+        },
+        {
+          "name": "Journal bearing",
+          "tier": 2,
+          "aliases": [
+            "journal"
+          ]
+        },
+        {
+          "name": "Thrust bearing",
+          "tier": 2
+        },
+        {
+          "name": "Collar on a smooth rod",
+          "tier": 2,
+          "aliases": [
+            "collar",
+            "smooth collar",
+            "slider",
+            "sliding collar"
+          ]
+        },
+        {
+          "name": "Spring",
+          "tier": 2,
+          "aliases": [
+            "spring support",
+            "elastic support"
+          ]
+        },
+        {
+          "name": "Internal hinge",
+          "tier": 2,
+          "aliases": [
+            "internal pin",
+            "hinge connection"
+          ]
+        },
+        {
+          "name": "Pulley",
+          "tier": 2,
+          "aliases": [
+            "frictionless pulley",
+            "smooth pulley"
+          ]
+        },
+        {
+          "name": "Rough surface",
+          "tier": 3,
+          "aliases": [
+            "surface with friction",
+            "friction surface"
+          ]
+        },
+        {
+          "name": "Pin in a smooth slot",
+          "tier": 3,
+          "aliases": [
+            "pin in slot",
+            "slotted pin",
+            "slot"
+          ]
+        },
+        {
+          "name": "Guided support",
+          "tier": 3,
+          "aliases": [
+            "sleeve",
+            "guided roller",
+            "sliding support",
+            "guide",
+            "fixed-guided"
+          ]
+        },
+        {
+          "name": "Welded connection",
+          "tier": 3,
+          "aliases": [
+            "weld",
+            "welded"
+          ]
+        },
+        {
+          "name": "Bolted connection",
+          "tier": 3,
+          "aliases": [
+            "bolt",
+            "bolts",
+            "bolted"
+          ]
+        },
+        {
+          "name": "Moment connection",
+          "tier": 3,
+          "aliases": [
+            "rigid connection",
+            "rigid joint"
+          ]
+        },
+        {
+          "name": "Gusset plate",
+          "tier": 3,
+          "aliases": [
+            "gusset"
+          ]
+        },
+        {
+          "name": "Base plate",
+          "tier": 3,
+          "aliases": [
+            "column base",
+            "anchor bolts",
+            "anchor bolt"
+          ]
+        },
+        {
+          "name": "Elastomeric bearing",
+          "tier": 3,
+          "aliases": [
+            "bearing pad",
+            "neoprene pad"
+          ]
+        },
+        {
+          "name": "Expansion bearing",
+          "tier": 4,
+          "aliases": [
+            "expansion joint"
+          ]
+        },
+        {
+          "name": "Pot bearing",
+          "tier": 4
+        },
+        {
+          "name": "Universal joint",
+          "tier": 4,
+          "aliases": [
+            "U-joint",
+            "Hooke's joint",
+            "Cardan joint"
+          ]
+        },
+        {
+          "name": "Ball bearing",
+          "tier": 4,
+          "aliases": [
+            "ball bearings"
+          ]
+        },
+        {
+          "name": "Pin-and-hanger",
+          "tier": 4,
+          "aliases": [
+            "pin and hanger",
+            "pin and hanger assembly"
+          ]
+        },
+        {
+          "name": "Clevis",
+          "tier": 4,
+          "aliases": [
+            "clevis pin"
+          ]
+        },
+        {
+          "name": "Eyebar",
+          "tier": 4,
+          "aliases": [
+            "eye bar",
+            "eyebar connection"
+          ]
+        },
+        {
+          "name": "Knife edge",
+          "tier": 4,
+          "aliases": [
+            "knife-edge support"
+          ]
+        },
+        {
+          "name": "Spherical bearing",
+          "tier": 5
+        },
+        {
+          "name": "Sliding bearing",
+          "tier": 5,
+          "aliases": [
+            "PTFE bearing",
+            "Teflon pad",
+            "PTFE slide bearing"
+          ]
+        },
+        {
+          "name": "Lead-rubber bearing",
+          "tier": 5,
+          "aliases": [
+            "base isolator",
+            "seismic isolator",
+            "base isolation"
+          ]
+        },
+        {
+          "name": "Shear key",
+          "tier": 5
+        },
+        {
+          "name": "Gerber hinge",
+          "tier": 5,
+          "aliases": [
+            "Gerber joint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-term-finding-centroid-moment-inertia",
+      "topic": "statics-dynamics",
+      "text": "Name a term from finding a centroid or moment of inertia",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Centroid",
+          "tier": 0,
+          "aliases": [
+            "x bar",
+            "y bar",
+            "centroid location",
+            "centroids"
+          ]
+        },
+        {
+          "name": "Moment of inertia",
+          "tier": 0,
+          "aliases": [
+            "second moment of area",
+            "area moment of inertia",
+            "I",
+            "MOI"
+          ]
+        },
+        {
+          "name": "Parallel axis theorem",
+          "tier": 0,
+          "aliases": [
+            "parallel axis",
+            "transfer formula",
+            "Ad squared",
+            "Ad^2",
+            "I + Ad^2"
+          ]
+        },
+        {
+          "name": "Composite area",
+          "tier": 1,
+          "aliases": [
+            "composite shape",
+            "composite section",
+            "composite body",
+            "composite areas",
+            "composite"
+          ]
+        },
+        {
+          "name": "First moment of area",
+          "tier": 1,
+          "aliases": [
+            "first moment",
+            "Q",
+            "sum of xA",
+            "xA",
+            "statical moment"
+          ]
+        },
+        {
+          "name": "Reference axis",
+          "tier": 2,
+          "aliases": [
+            "datum",
+            "reference point",
+            "origin",
+            "reference line"
+          ]
+        },
+        {
+          "name": "Centroidal moment of inertia",
+          "tier": 2,
+          "aliases": [
+            "I bar",
+            "Ibar",
+            "centroidal axis",
+            "centroidal"
+          ]
+        },
+        {
+          "name": "Radius of gyration",
+          "tier": 2,
+          "aliases": [
+            "k",
+            "r",
+            "gyradius"
+          ]
+        },
+        {
+          "name": "Polar moment of inertia",
+          "tier": 2,
+          "aliases": [
+            "J",
+            "polar moment"
+          ]
+        },
+        {
+          "name": "Center of gravity",
+          "tier": 2,
+          "aliases": [
+            "CG",
+            "center of mass",
+            "COM",
+            "centre of gravity"
+          ]
+        },
+        {
+          "name": "Symmetry",
+          "tier": 2,
+          "aliases": [
+            "axis of symmetry",
+            "line of symmetry",
+            "symmetric"
+          ]
+        },
+        {
+          "name": "Negative area",
+          "tier": 2,
+          "aliases": [
+            "hole",
+            "holes",
+            "cutout",
+            "cut-out",
+            "subtracting area",
+            "subtract"
+          ]
+        },
+        {
+          "name": "Total area",
+          "tier": 2,
+          "aliases": [
+            "area",
+            "sum of areas",
+            "A"
+          ]
+        },
+        {
+          "name": "Product of inertia",
+          "tier": 2,
+          "aliases": [
+            "Ixy"
+          ]
+        },
+        {
+          "name": "Integration",
+          "tier": 2,
+          "aliases": [
+            "dA",
+            "differential element",
+            "integral",
+            "strip method",
+            "differential strip"
+          ]
+        },
+        {
+          "name": "Triangle centroid at h/3",
+          "tier": 2,
+          "aliases": [
+            "h/3",
+            "one third",
+            "1/3 the height"
+          ]
+        },
+        {
+          "name": "bh^3/12",
+          "tier": 2,
+          "aliases": [
+            "bh3/12",
+            "bh cubed over 12",
+            "rectangle moment of inertia"
+          ]
+        },
+        {
+          "name": "Principal axes",
+          "tier": 3,
+          "aliases": [
+            "principal moments of inertia",
+            "principal axis",
+            "principal moment of inertia"
+          ]
+        },
+        {
+          "name": "Mohr's circle for inertia",
+          "tier": 3,
+          "aliases": [
+            "Mohr's circle",
+            "Mohr circle"
+          ]
+        },
+        {
+          "name": "Pappus-Guldinus theorems",
+          "tier": 3,
+          "aliases": [
+            "Pappus",
+            "Guldinus",
+            "theorem of Pappus",
+            "Pappus theorem",
+            "Pappus-Guldinus"
+          ]
+        },
+        {
+          "name": "Mass moment of inertia",
+          "tier": 3,
+          "aliases": [
+            "mass moment"
+          ]
+        },
+        {
+          "name": "Center of pressure",
+          "tier": 3,
+          "aliases": [
+            "centre of pressure"
+          ]
+        },
+        {
+          "name": "Transfer distance",
+          "tier": 3,
+          "aliases": [
+            "d",
+            "distance between axes"
+          ]
+        },
+        {
+          "name": "Built-up section",
+          "tier": 3,
+          "aliases": [
+            "built-up beam",
+            "built up section",
+            "built-up shape"
+          ]
+        },
+        {
+          "name": "Section modulus",
+          "tier": 3,
+          "aliases": [
+            "S"
+          ]
+        },
+        {
+          "name": "Semicircle centroid at 4r/3π",
+          "tier": 3,
+          "aliases": [
+            "4r/3π",
+            "4r/3pi",
+            "4r over 3 pi"
+          ]
+        },
+        {
+          "name": "Centroid of a line",
+          "tier": 3,
+          "aliases": [
+            "line centroid",
+            "centroid of a wire",
+            "wire"
+          ]
+        },
+        {
+          "name": "Centroid of a volume",
+          "tier": 3,
+          "aliases": [
+            "volume centroid",
+            "centroid of a solid"
+          ]
+        },
+        {
+          "name": "Perpendicular axis theorem",
+          "tier": 4,
+          "aliases": [
+            "perpendicular axis",
+            "plane figure theorem"
+          ]
+        },
+        {
+          "name": "Shear center",
+          "tier": 4
+        },
+        {
+          "name": "Inside back cover",
+          "tier": 4,
+          "aliases": [
+            "inside cover",
+            "table of centroids",
+            "centroid table",
+            "properties table"
+          ]
+        },
+        {
+          "name": "Rotated axes",
+          "tier": 4,
+          "aliases": [
+            "rotation of axes",
+            "inclined axes",
+            "rotated axis"
+          ]
+        },
+        {
+          "name": "Thin-walled approximation",
+          "tier": 4,
+          "aliases": [
+            "thin-wall approximation",
+            "neglect t cubed"
+          ]
+        },
+        {
+          "name": "Inertia ellipse",
+          "tier": 5,
+          "aliases": [
+            "ellipse of inertia",
+            "Culmann ellipse"
+          ]
+        },
+        {
+          "name": "Routh's rule",
+          "tier": 5,
+          "aliases": [
+            "Routh"
+          ]
+        },
+        {
+          "name": "Hemisphere centroid at 3r/8",
+          "tier": 5,
+          "aliases": [
+            "3r/8",
+            "3r over 8"
+          ]
+        },
+        {
+          "name": "Cone centroid at h/4",
+          "tier": 5,
+          "aliases": [
+            "h/4",
+            "one quarter of the height"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-member-structure-classification-statics",
+      "topic": "statics-dynamics",
+      "text": "Name a member or structure classification from statics",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Truss",
+          "tier": 0
+        },
+        {
+          "name": "Beam",
+          "tier": 0
+        },
+        {
+          "name": "Frame",
+          "tier": 0
+        },
+        {
+          "name": "Two-force member",
+          "tier": 1,
+          "aliases": [
+            "two force member",
+            "2-force member"
+          ]
+        },
+        {
+          "name": "Machine",
+          "tier": 1,
+          "aliases": [
+            "machines"
+          ]
+        },
+        {
+          "name": "Three-force member",
+          "tier": 2,
+          "aliases": [
+            "three force member",
+            "3-force member"
+          ]
+        },
+        {
+          "name": "Multi-force member",
+          "tier": 2,
+          "aliases": [
+            "multiforce member",
+            "multi force member"
+          ]
+        },
+        {
+          "name": "Cable",
+          "tier": 2,
+          "aliases": [
+            "cables"
+          ]
+        },
+        {
+          "name": "Arch",
+          "tier": 2
+        },
+        {
+          "name": "Cantilever",
+          "tier": 2,
+          "aliases": [
+            "cantilever beam",
+            "cantilevered beam"
+          ]
+        },
+        {
+          "name": "Simply supported beam",
+          "tier": 2,
+          "aliases": [
+            "simply supported",
+            "simple beam",
+            "simple span"
+          ]
+        },
+        {
+          "name": "Overhanging beam",
+          "tier": 2,
+          "aliases": [
+            "overhang",
+            "overhanging",
+            "beam with overhang"
+          ]
+        },
+        {
+          "name": "Space truss",
+          "tier": 2,
+          "aliases": [
+            "3D truss",
+            "space frame",
+            "three-dimensional truss"
+          ]
+        },
+        {
+          "name": "Column",
+          "tier": 2
+        },
+        {
+          "name": "Rigid body",
+          "tier": 2
+        },
+        {
+          "name": "Particle",
+          "tier": 2,
+          "aliases": [
+            "point mass"
+          ]
+        },
+        {
+          "name": "Simple truss",
+          "tier": 3,
+          "aliases": [
+            "basic triangle",
+            "triangular unit"
+          ]
+        },
+        {
+          "name": "Compound truss",
+          "tier": 3
+        },
+        {
+          "name": "Complex truss",
+          "tier": 3
+        },
+        {
+          "name": "Planar truss",
+          "tier": 3,
+          "aliases": [
+            "plane truss",
+            "2D truss"
+          ]
+        },
+        {
+          "name": "Statically determinate",
+          "tier": 3,
+          "aliases": [
+            "determinate"
+          ]
+        },
+        {
+          "name": "Statically indeterminate",
+          "tier": 3,
+          "aliases": [
+            "indeterminate",
+            "redundant"
+          ]
+        },
+        {
+          "name": "Propped cantilever",
+          "tier": 3
+        },
+        {
+          "name": "Fixed-fixed beam",
+          "tier": 3,
+          "aliases": [
+            "fixed beam",
+            "built-in beam",
+            "fixed-ended beam",
+            "fixed end beam"
+          ]
+        },
+        {
+          "name": "Continuous beam",
+          "tier": 3
+        },
+        {
+          "name": "Mechanism",
+          "tier": 3,
+          "aliases": [
+            "unstable structure",
+            "linkage",
+            "four-bar linkage"
+          ]
+        },
+        {
+          "name": "Deformable body",
+          "tier": 3
+        },
+        {
+          "name": "Tie",
+          "tier": 3,
+          "aliases": [
+            "tension member"
+          ]
+        },
+        {
+          "name": "Strut",
+          "tier": 3,
+          "aliases": [
+            "compression member"
+          ]
+        },
+        {
+          "name": "Partially constrained",
+          "tier": 4,
+          "aliases": [
+            "partial constraints",
+            "improperly constrained",
+            "improper constraints"
+          ]
+        },
+        {
+          "name": "Three-hinged arch",
+          "tier": 4,
+          "aliases": [
+            "three hinged arch",
+            "three-hinged frame",
+            "3-hinged arch"
+          ]
+        },
+        {
+          "name": "Funicular",
+          "tier": 4,
+          "aliases": [
+            "catenary",
+            "funicular shape"
+          ]
+        },
+        {
+          "name": "Parabolic cable",
+          "tier": 4,
+          "aliases": [
+            "parabolic"
+          ]
+        },
+        {
+          "name": "Gerber beam",
+          "tier": 4,
+          "aliases": [
+            "hinged cantilever beam"
+          ]
+        },
+        {
+          "name": "Hanger",
+          "tier": 4
+        },
+        {
+          "name": "Tensegrity",
+          "tier": 5
+        },
+        {
+          "name": "Kinematically indeterminate",
+          "tier": 5
+        },
+        {
+          "name": "Overconstrained",
+          "tier": 5,
+          "aliases": [
+            "over-constrained",
+            "over-rigid"
+          ]
+        },
+        {
+          "name": "Cantilever truss",
+          "tier": 5,
+          "aliases": [
+            "cantilever truss bridge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-force-load-draw-free-body",
+      "topic": "statics-dynamics",
+      "text": "Name a force or load you might draw on a free-body diagram",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Weight",
+          "tier": 0,
+          "aliases": [
+            "gravity",
+            "self-weight",
+            "W",
+            "mg",
+            "gravitational force"
+          ]
+        },
+        {
+          "name": "Reaction",
+          "tier": 0,
+          "aliases": [
+            "reaction force",
+            "support reaction",
+            "reactions",
+            "reaction forces"
+          ]
+        },
+        {
+          "name": "Normal force",
+          "tier": 0,
+          "aliases": [
+            "normal",
+            "N"
+          ]
+        },
+        {
+          "name": "Tension",
+          "tier": 0,
+          "aliases": [
+            "tension force",
+            "T",
+            "cable tension"
+          ]
+        },
+        {
+          "name": "Friction",
+          "tier": 1,
+          "aliases": [
+            "friction force",
+            "f",
+            "Ff"
+          ]
+        },
+        {
+          "name": "Point load",
+          "tier": 1,
+          "aliases": [
+            "concentrated load",
+            "concentrated force",
+            "P",
+            "point force"
+          ]
+        },
+        {
+          "name": "Distributed load",
+          "tier": 2,
+          "aliases": [
+            "uniformly distributed load",
+            "UDL",
+            "uniform load",
+            "w(x)"
+          ]
+        },
+        {
+          "name": "Couple moment",
+          "tier": 2,
+          "aliases": [
+            "couple",
+            "applied moment",
+            "moment",
+            "M",
+            "concentrated moment"
+          ]
+        },
+        {
+          "name": "Triangular load",
+          "tier": 2,
+          "aliases": [
+            "linearly varying load",
+            "triangular distributed load",
+            "linear load",
+            "triangular"
+          ]
+        },
+        {
+          "name": "Spring force",
+          "tier": 2,
+          "aliases": [
+            "kx",
+            "spring"
+          ]
+        },
+        {
+          "name": "Compression",
+          "tier": 2,
+          "aliases": [
+            "compressive force",
+            "C"
+          ]
+        },
+        {
+          "name": "Shear force",
+          "tier": 2,
+          "aliases": [
+            "shear",
+            "V"
+          ]
+        },
+        {
+          "name": "Applied force",
+          "tier": 2,
+          "aliases": [
+            "external force",
+            "push",
+            "pull"
+          ]
+        },
+        {
+          "name": "Resultant force",
+          "tier": 2,
+          "aliases": [
+            "resultant",
+            "equivalent point load"
+          ]
+        },
+        {
+          "name": "Trapezoidal load",
+          "tier": 2,
+          "aliases": [
+            "trapezoidal"
+          ]
+        },
+        {
+          "name": "Pressure",
+          "tier": 2,
+          "aliases": [
+            "hydrostatic pressure",
+            "fluid pressure",
+            "water pressure"
+          ]
+        },
+        {
+          "name": "Wind load",
+          "tier": 3,
+          "aliases": [
+            "wind"
+          ]
+        },
+        {
+          "name": "Snow load",
+          "tier": 3,
+          "aliases": [
+            "snow"
+          ]
+        },
+        {
+          "name": "Live load",
+          "tier": 3,
+          "aliases": [
+            "live",
+            "occupancy load"
+          ]
+        },
+        {
+          "name": "Dead load",
+          "tier": 3,
+          "aliases": [
+            "dead"
+          ]
+        },
+        {
+          "name": "Internal force",
+          "tier": 3,
+          "aliases": [
+            "internal forces"
+          ]
+        },
+        {
+          "name": "Bending moment",
+          "tier": 3,
+          "aliases": [
+            "internal moment"
+          ]
+        },
+        {
+          "name": "Axial force",
+          "tier": 3,
+          "aliases": [
+            "axial",
+            "axial load"
+          ]
+        },
+        {
+          "name": "Buoyant force",
+          "tier": 3,
+          "aliases": [
+            "buoyancy"
+          ]
+        },
+        {
+          "name": "Torque",
+          "tier": 3,
+          "aliases": [
+            "twisting moment"
+          ]
+        },
+        {
+          "name": "Contact force",
+          "tier": 3
+        },
+        {
+          "name": "Pin reaction components",
+          "tier": 3,
+          "aliases": [
+            "Ax",
+            "Ay",
+            "reaction components"
+          ]
+        },
+        {
+          "name": "Earth pressure",
+          "tier": 3,
+          "aliases": [
+            "soil pressure",
+            "lateral earth pressure"
+          ]
+        },
+        {
+          "name": "Drag",
+          "tier": 4,
+          "aliases": [
+            "aerodynamic drag",
+            "drag force"
+          ]
+        },
+        {
+          "name": "Lift",
+          "tier": 4,
+          "aliases": [
+            "lift force"
+          ]
+        },
+        {
+          "name": "Seismic load",
+          "tier": 4,
+          "aliases": [
+            "earthquake load",
+            "earthquake",
+            "seismic"
+          ]
+        },
+        {
+          "name": "Thrust",
+          "tier": 4
+        },
+        {
+          "name": "Body force",
+          "tier": 4
+        },
+        {
+          "name": "Line load",
+          "tier": 4,
+          "aliases": [
+            "load per unit length"
+          ]
+        },
+        {
+          "name": "Impact load",
+          "tier": 4,
+          "aliases": [
+            "impact"
+          ]
+        },
+        {
+          "name": "Wrench",
+          "tier": 5,
+          "aliases": [
+            "force and couple wrench"
+          ]
+        },
+        {
+          "name": "Inertial force",
+          "tier": 5,
+          "aliases": [
+            "d'Alembert force",
+            "inertia force"
+          ]
+        },
+        {
+          "name": "Centrifugal force",
+          "tier": 5
+        },
+        {
+          "name": "Magnetic force",
+          "tier": 5
+        },
+        {
+          "name": "Thermal force",
+          "tier": 5,
+          "aliases": [
+            "temperature force"
+          ]
+        },
+        {
+          "name": "Surface traction",
+          "tier": 5,
+          "aliases": [
+            "traction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-term-truss-analysis",
+      "topic": "statics-dynamics",
+      "text": "Name a term from truss analysis",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Method of joints",
+          "tier": 0
+        },
+        {
+          "name": "Method of sections",
+          "tier": 0,
+          "aliases": [
+            "Ritter method"
+          ]
+        },
+        {
+          "name": "Zero-force member",
+          "tier": 0,
+          "aliases": [
+            "zero force member",
+            "zero-force members",
+            "zero force"
+          ]
+        },
+        {
+          "name": "Tension member",
+          "tier": 1,
+          "aliases": [
+            "tension",
+            "T"
+          ]
+        },
+        {
+          "name": "Compression member",
+          "tier": 1,
+          "aliases": [
+            "compression",
+            "C"
+          ]
+        },
+        {
+          "name": "Two-force member",
+          "tier": 2,
+          "aliases": [
+            "two force member"
+          ]
+        },
+        {
+          "name": "Joint",
+          "tier": 2,
+          "aliases": [
+            "node",
+            "pin joint",
+            "pinned joint"
+          ]
+        },
+        {
+          "name": "Free-body diagram",
+          "tier": 2,
+          "aliases": [
+            "FBD",
+            "free body diagram"
+          ]
+        },
+        {
+          "name": "Equilibrium equations",
+          "tier": 2,
+          "aliases": [
+            "equilibrium",
+            "sum of forces",
+            "sum Fx = 0",
+            "sum Fy = 0"
+          ]
+        },
+        {
+          "name": "Member force",
+          "tier": 2,
+          "aliases": [
+            "member forces",
+            "bar force",
+            "internal force"
+          ]
+        },
+        {
+          "name": "Static determinacy",
+          "tier": 2,
+          "aliases": [
+            "determinacy",
+            "m + r = 2j",
+            "statically determinate",
+            "determinate"
+          ]
+        },
+        {
+          "name": "Chord",
+          "tier": 2,
+          "aliases": [
+            "top chord",
+            "bottom chord",
+            "chords"
+          ]
+        },
+        {
+          "name": "Web member",
+          "tier": 2,
+          "aliases": [
+            "web members",
+            "diagonal",
+            "vertical",
+            "diagonals",
+            "verticals"
+          ]
+        },
+        {
+          "name": "Gusset plate",
+          "tier": 2,
+          "aliases": [
+            "gusset"
+          ]
+        },
+        {
+          "name": "Panel point",
+          "tier": 2,
+          "aliases": [
+            "panel",
+            "panel points"
+          ]
+        },
+        {
+          "name": "Section cut",
+          "tier": 2,
+          "aliases": [
+            "cut",
+            "cutting plane"
+          ]
+        },
+        {
+          "name": "Statically indeterminate",
+          "tier": 3,
+          "aliases": [
+            "indeterminate",
+            "redundant member",
+            "redundant"
+          ]
+        },
+        {
+          "name": "Unstable truss",
+          "tier": 3,
+          "aliases": [
+            "unstable",
+            "geometric instability",
+            "mechanism"
+          ]
+        },
+        {
+          "name": "Simple truss",
+          "tier": 3,
+          "aliases": [
+            "basic triangle"
+          ]
+        },
+        {
+          "name": "Compound truss",
+          "tier": 3
+        },
+        {
+          "name": "Complex truss",
+          "tier": 3
+        },
+        {
+          "name": "Space truss",
+          "tier": 3,
+          "aliases": [
+            "3D truss"
+          ]
+        },
+        {
+          "name": "Collinear members",
+          "tier": 3,
+          "aliases": [
+            "collinear"
+          ]
+        },
+        {
+          "name": "Unloaded joint",
+          "tier": 3
+        },
+        {
+          "name": "Sign convention",
+          "tier": 3,
+          "aliases": [
+            "tension positive"
+          ]
+        },
+        {
+          "name": "Slope triangle",
+          "tier": 3,
+          "aliases": [
+            "similar triangles",
+            "3-4-5 triangle",
+            "rise over run"
+          ]
+        },
+        {
+          "name": "Ideal truss assumptions",
+          "tier": 3,
+          "aliases": [
+            "pin-connected",
+            "frictionless pins",
+            "loads at joints only",
+            "pin connected"
+          ]
+        },
+        {
+          "name": "Graphical method",
+          "tier": 4,
+          "aliases": [
+            "Maxwell diagram",
+            "Cremona diagram",
+            "Maxwell-Cremona diagram",
+            "force polygon",
+            "graphic statics"
+          ]
+        },
+        {
+          "name": "Bow's notation",
+          "tier": 4,
+          "aliases": [
+            "Bow notation"
+          ]
+        },
+        {
+          "name": "Influence line",
+          "tier": 4,
+          "aliases": [
+            "influence lines"
+          ]
+        },
+        {
+          "name": "Matrix stiffness method",
+          "tier": 4,
+          "aliases": [
+            "RISA",
+            "SAP2000",
+            "direct stiffness"
+          ]
+        },
+        {
+          "name": "Virtual work",
+          "tier": 4,
+          "aliases": [
+            "unit load method",
+            "truss deflection"
+          ]
+        },
+        {
+          "name": "Secondary stresses",
+          "tier": 4,
+          "aliases": [
+            "secondary moments",
+            "joint rigidity"
+          ]
+        },
+        {
+          "name": "Henneberg's method",
+          "tier": 5,
+          "aliases": [
+            "Henneberg",
+            "substitute member method"
+          ]
+        },
+        {
+          "name": "Williot diagram",
+          "tier": 5,
+          "aliases": [
+            "Williot-Mohr diagram",
+            "Williot"
+          ]
+        },
+        {
+          "name": "Maxwell's rule",
+          "tier": 5,
+          "aliases": [
+            "Maxwell's stability rule",
+            "Maxwell counting rule",
+            "Maxwell's criterion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-vector-operation-trig-rule-geometric",
+      "topic": "statics-dynamics",
+      "text": "Name a vector operation, trig rule or geometric tool for resolving forces",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Components",
+          "tier": 0,
+          "aliases": [
+            "vector components",
+            "rectangular components",
+            "x and y components",
+            "resolving into components",
+            "component"
+          ]
+        },
+        {
+          "name": "Unit vector",
+          "tier": 0,
+          "aliases": [
+            "unit vectors"
+          ]
+        },
+        {
+          "name": "Dot product",
+          "tier": 0,
+          "aliases": [
+            "scalar product"
+          ]
+        },
+        {
+          "name": "Cross product",
+          "tier": 0,
+          "aliases": [
+            "vector product"
+          ]
+        },
+        {
+          "name": "Pythagorean theorem",
+          "tier": 1,
+          "aliases": [
+            "Pythagoras",
+            "Pythagorean",
+            "a^2 + b^2 = c^2"
+          ]
+        },
+        {
+          "name": "Law of sines",
+          "tier": 1,
+          "aliases": [
+            "sine law"
+          ]
+        },
+        {
+          "name": "Law of cosines",
+          "tier": 1,
+          "aliases": [
+            "cosine law"
+          ]
+        },
+        {
+          "name": "Position vector",
+          "tier": 2,
+          "aliases": [
+            "r"
+          ]
+        },
+        {
+          "name": "Magnitude",
+          "tier": 2,
+          "aliases": [
+            "vector magnitude",
+            "length of a vector"
+          ]
+        },
+        {
+          "name": "Direction cosines",
+          "tier": 2,
+          "aliases": [
+            "coordinate direction angles",
+            "direction angles",
+            "alpha beta gamma"
+          ]
+        },
+        {
+          "name": "Parallelogram law",
+          "tier": 2,
+          "aliases": [
+            "parallelogram rule",
+            "parallelogram"
+          ]
+        },
+        {
+          "name": "Triangle rule",
+          "tier": 2,
+          "aliases": [
+            "tip-to-tail",
+            "head-to-tail",
+            "triangle method",
+            "triangle law",
+            "tip to tail"
+          ]
+        },
+        {
+          "name": "Vector addition",
+          "tier": 2,
+          "aliases": [
+            "resultant",
+            "adding vectors",
+            "resultant vector"
+          ]
+        },
+        {
+          "name": "Projection",
+          "tier": 2,
+          "aliases": [
+            "vector projection",
+            "scalar projection",
+            "projection onto a line"
+          ]
+        },
+        {
+          "name": "SOH CAH TOA",
+          "tier": 2,
+          "aliases": [
+            "sine",
+            "cosine",
+            "tangent",
+            "trig",
+            "trigonometry",
+            "sin cos tan"
+          ]
+        },
+        {
+          "name": "Similar triangles",
+          "tier": 2,
+          "aliases": [
+            "slope triangle",
+            "3-4-5 triangle",
+            "rise over run"
+          ]
+        },
+        {
+          "name": "Cartesian vector notation",
+          "tier": 2,
+          "aliases": [
+            "Cartesian vector",
+            "i j k",
+            "Cartesian form"
+          ]
+        },
+        {
+          "name": "Right-hand rule",
+          "tier": 2,
+          "aliases": [
+            "right hand rule"
+          ]
+        },
+        {
+          "name": "Moment as r x F",
+          "tier": 2,
+          "aliases": [
+            "r x F",
+            "r cross F",
+            "cross product moment"
+          ]
+        },
+        {
+          "name": "Scalar triple product",
+          "tier": 3,
+          "aliases": [
+            "triple product",
+            "mixed triple product",
+            "box product"
+          ]
+        },
+        {
+          "name": "Angle between two vectors",
+          "tier": 3,
+          "aliases": [
+            "angle between vectors",
+            "arccos",
+            "inverse cosine"
+          ]
+        },
+        {
+          "name": "Polygon rule",
+          "tier": 3,
+          "aliases": [
+            "force polygon",
+            "polygon of forces",
+            "polygon law"
+          ]
+        },
+        {
+          "name": "Arctangent",
+          "tier": 3,
+          "aliases": [
+            "inverse tangent",
+            "atan",
+            "arctan",
+            "tan inverse"
+          ]
+        },
+        {
+          "name": "Determinant",
+          "tier": 3,
+          "aliases": [
+            "3x3 determinant",
+            "determinants"
+          ]
+        },
+        {
+          "name": "Coordinate transformation",
+          "tier": 3,
+          "aliases": [
+            "rotated axes",
+            "inclined axes",
+            "rotated coordinates"
+          ]
+        },
+        {
+          "name": "Vector subtraction",
+          "tier": 3,
+          "aliases": [
+            "subtracting vectors"
+          ]
+        },
+        {
+          "name": "Angle relationships",
+          "tier": 3,
+          "aliases": [
+            "complementary angles",
+            "supplementary angles",
+            "alternate interior angles",
+            "transversal"
+          ]
+        },
+        {
+          "name": "Free vector",
+          "tier": 3,
+          "aliases": [
+            "sliding vector",
+            "fixed vector"
+          ]
+        },
+        {
+          "name": "Lami's theorem",
+          "tier": 4,
+          "aliases": [
+            "Lami",
+            "Lamis theorem"
+          ]
+        },
+        {
+          "name": "Spherical coordinates",
+          "tier": 4,
+          "aliases": [
+            "azimuth and elevation",
+            "spherical"
+          ]
+        },
+        {
+          "name": "Polar coordinates",
+          "tier": 4,
+          "aliases": [
+            "polar form"
+          ]
+        },
+        {
+          "name": "Normal vector",
+          "tier": 4,
+          "aliases": [
+            "surface normal"
+          ]
+        },
+        {
+          "name": "Small-angle approximation",
+          "tier": 4,
+          "aliases": [
+            "small angle approximation",
+            "small angle"
+          ]
+        },
+        {
+          "name": "Graphical solution",
+          "tier": 4,
+          "aliases": [
+            "scale drawing",
+            "graphical method"
+          ]
+        },
+        {
+          "name": "Levi-Civita symbol",
+          "tier": 5,
+          "aliases": [
+            "permutation symbol",
+            "Levi-Civita"
+          ]
+        },
+        {
+          "name": "Vector triple product",
+          "tier": 5,
+          "aliases": [
+            "BAC-CAB",
+            "bac cab"
+          ]
+        },
+        {
+          "name": "Dyadic product",
+          "tier": 5,
+          "aliases": [
+            "dyad",
+            "dyadic",
+            "outer product"
+          ]
+        },
+        {
+          "name": "Direction ratios",
+          "tier": 5,
+          "aliases": [
+            "direction numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-law-theorem-principle-statics",
+      "topic": "statics-dynamics",
+      "text": "Name a law, theorem or principle used in statics",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Newton's first law",
+          "tier": 0,
+          "aliases": [
+            "first law",
+            "law of inertia",
+            "Newton's 1st law"
+          ]
+        },
+        {
+          "name": "Newton's third law",
+          "tier": 0,
+          "aliases": [
+            "third law",
+            "action-reaction",
+            "action and reaction",
+            "equal and opposite",
+            "Newton's 3rd law"
+          ]
+        },
+        {
+          "name": "Equilibrium",
+          "tier": 0,
+          "aliases": [
+            "static equilibrium",
+            "sum of forces equals zero",
+            "sum of forces = 0",
+            "equilibrium equations"
+          ]
+        },
+        {
+          "name": "Newton's second law",
+          "tier": 1,
+          "aliases": [
+            "second law",
+            "F = ma",
+            "Newton's 2nd law"
+          ]
+        },
+        {
+          "name": "Principle of transmissibility",
+          "tier": 1,
+          "aliases": [
+            "transmissibility"
+          ]
+        },
+        {
+          "name": "Varignon's theorem",
+          "tier": 2,
+          "aliases": [
+            "Varignon",
+            "principle of moments",
+            "Varignon theorem"
+          ]
+        },
+        {
+          "name": "Parallelogram law",
+          "tier": 2,
+          "aliases": [
+            "parallelogram rule",
+            "parallelogram"
+          ]
+        },
+        {
+          "name": "Superposition",
+          "tier": 2,
+          "aliases": [
+            "principle of superposition"
+          ]
+        },
+        {
+          "name": "Newton's law of gravitation",
+          "tier": 2,
+          "aliases": [
+            "law of gravitation",
+            "universal gravitation",
+            "gravity law"
+          ]
+        },
+        {
+          "name": "Hooke's law",
+          "tier": 2,
+          "aliases": [
+            "Hooke"
+          ]
+        },
+        {
+          "name": "Law of the lever",
+          "tier": 2,
+          "aliases": [
+            "lever rule",
+            "lever law",
+            "Archimedes' law of the lever"
+          ]
+        },
+        {
+          "name": "Coulomb's law of friction",
+          "tier": 2,
+          "aliases": [
+            "Coulomb friction",
+            "friction law",
+            "F = μN",
+            "F = mu N",
+            "law of friction"
+          ]
+        },
+        {
+          "name": "Parallel axis theorem",
+          "tier": 2,
+          "aliases": [
+            "parallel axis"
+          ]
+        },
+        {
+          "name": "Pythagorean theorem",
+          "tier": 2,
+          "aliases": [
+            "Pythagoras"
+          ]
+        },
+        {
+          "name": "Lami's theorem",
+          "tier": 3,
+          "aliases": [
+            "Lami"
+          ]
+        },
+        {
+          "name": "Pappus-Guldinus theorems",
+          "tier": 3,
+          "aliases": [
+            "Pappus",
+            "Guldinus",
+            "theorem of Pappus",
+            "Pappus theorem"
+          ]
+        },
+        {
+          "name": "Principle of virtual work",
+          "tier": 3,
+          "aliases": [
+            "virtual work"
+          ]
+        },
+        {
+          "name": "Triangle law",
+          "tier": 3,
+          "aliases": [
+            "triangle rule",
+            "tip-to-tail"
+          ]
+        },
+        {
+          "name": "Polygon law",
+          "tier": 3,
+          "aliases": [
+            "polygon of forces",
+            "force polygon"
+          ]
+        },
+        {
+          "name": "Three-force member principle",
+          "tier": 3,
+          "aliases": [
+            "three-force principle",
+            "three forces must be concurrent",
+            "concurrency"
+          ]
+        },
+        {
+          "name": "Two-force member principle",
+          "tier": 3,
+          "aliases": [
+            "two-force principle",
+            "equal opposite collinear"
+          ]
+        },
+        {
+          "name": "Archimedes' principle",
+          "tier": 3,
+          "aliases": [
+            "buoyancy",
+            "Archimedes principle"
+          ]
+        },
+        {
+          "name": "Pascal's law",
+          "tier": 3,
+          "aliases": [
+            "Pascal"
+          ]
+        },
+        {
+          "name": "Right-hand rule",
+          "tier": 3,
+          "aliases": [
+            "right hand rule"
+          ]
+        },
+        {
+          "name": "Conservation of energy",
+          "tier": 3
+        },
+        {
+          "name": "Stevin's law",
+          "tier": 4,
+          "aliases": [
+            "Stevinus",
+            "Stevin",
+            "wreath of spheres",
+            "inclined plane law"
+          ]
+        },
+        {
+          "name": "Saint-Venant's principle",
+          "tier": 4,
+          "aliases": [
+            "Saint-Venant"
+          ]
+        },
+        {
+          "name": "d'Alembert's principle",
+          "tier": 4,
+          "aliases": [
+            "d'Alembert"
+          ]
+        },
+        {
+          "name": "Capstan equation",
+          "tier": 4,
+          "aliases": [
+            "belt friction",
+            "Euler belt friction",
+            "Euler-Eytelwein"
+          ]
+        },
+        {
+          "name": "Minimum potential energy",
+          "tier": 4,
+          "aliases": [
+            "principle of minimum potential energy"
+          ]
+        },
+        {
+          "name": "Poinsot's theorem",
+          "tier": 5,
+          "aliases": [
+            "Poinsot",
+            "central axis theorem"
+          ]
+        },
+        {
+          "name": "Maxwell's reciprocal theorem",
+          "tier": 5,
+          "aliases": [
+            "Maxwell-Betti",
+            "reciprocal theorem"
+          ]
+        },
+        {
+          "name": "Torricelli's principle",
+          "tier": 5,
+          "aliases": [
+            "Torricelli"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-term-describing-force-moment-force",
+      "topic": "statics-dynamics",
+      "text": "Name a term for describing a force, moment or force system",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Magnitude",
+          "tier": 0
+        },
+        {
+          "name": "Direction",
+          "tier": 0,
+          "aliases": [
+            "angle",
+            "theta",
+            "θ",
+            "orientation"
+          ]
+        },
+        {
+          "name": "Line of action",
+          "tier": 0
+        },
+        {
+          "name": "Point of application",
+          "tier": 0
+        },
+        {
+          "name": "Moment arm",
+          "tier": 1,
+          "aliases": [
+            "perpendicular distance",
+            "lever arm",
+            "d",
+            "moment arm distance"
+          ]
+        },
+        {
+          "name": "Couple",
+          "tier": 1,
+          "aliases": [
+            "couple moment",
+            "pure couple"
+          ]
+        },
+        {
+          "name": "Sense",
+          "tier": 2,
+          "aliases": [
+            "arrowhead"
+          ]
+        },
+        {
+          "name": "Resultant",
+          "tier": 2,
+          "aliases": [
+            "resultant force",
+            "net force"
+          ]
+        },
+        {
+          "name": "Components",
+          "tier": 2,
+          "aliases": [
+            "component",
+            "rectangular components"
+          ]
+        },
+        {
+          "name": "Concurrent forces",
+          "tier": 2,
+          "aliases": [
+            "concurrent",
+            "concurrent force system"
+          ]
+        },
+        {
+          "name": "Coplanar forces",
+          "tier": 2,
+          "aliases": [
+            "coplanar",
+            "coplanar force system"
+          ]
+        },
+        {
+          "name": "Parallel forces",
+          "tier": 2,
+          "aliases": [
+            "parallel force system",
+            "parallel"
+          ]
+        },
+        {
+          "name": "Collinear forces",
+          "tier": 2,
+          "aliases": [
+            "collinear"
+          ]
+        },
+        {
+          "name": "Equivalent force-couple system",
+          "tier": 2,
+          "aliases": [
+            "force-couple system",
+            "equivalent system",
+            "statically equivalent",
+            "equivalent force system"
+          ]
+        },
+        {
+          "name": "Free vector",
+          "tier": 2
+        },
+        {
+          "name": "Sliding vector",
+          "tier": 2
+        },
+        {
+          "name": "Fixed vector",
+          "tier": 2,
+          "aliases": [
+            "bound vector"
+          ]
+        },
+        {
+          "name": "Moment about a point",
+          "tier": 2,
+          "aliases": [
+            "moment about point"
+          ]
+        },
+        {
+          "name": "Moment about an axis",
+          "tier": 2,
+          "aliases": [
+            "moment about axis",
+            "moment about a line"
+          ]
+        },
+        {
+          "name": "Concentrated force",
+          "tier": 2,
+          "aliases": [
+            "point force",
+            "point load"
+          ]
+        },
+        {
+          "name": "Resultant moment",
+          "tier": 3,
+          "aliases": [
+            "resultant couple",
+            "net moment"
+          ]
+        },
+        {
+          "name": "Equilibrant",
+          "tier": 3
+        },
+        {
+          "name": "Non-concurrent forces",
+          "tier": 3,
+          "aliases": [
+            "nonconcurrent",
+            "general force system",
+            "non-concurrent"
+          ]
+        },
+        {
+          "name": "Space force system",
+          "tier": 3,
+          "aliases": [
+            "3D force system",
+            "spatial force system",
+            "three-dimensional forces"
+          ]
+        },
+        {
+          "name": "Distributed force",
+          "tier": 3,
+          "aliases": [
+            "surface force",
+            "body force"
+          ]
+        },
+        {
+          "name": "Torque",
+          "tier": 3
+        },
+        {
+          "name": "Location of the resultant",
+          "tier": 3,
+          "aliases": [
+            "centroid of the loading",
+            "resultant location"
+          ]
+        },
+        {
+          "name": "Wrench",
+          "tier": 4,
+          "aliases": [
+            "screw"
+          ]
+        },
+        {
+          "name": "Central axis",
+          "tier": 4,
+          "aliases": [
+            "axis of the wrench",
+            "wrench axis"
+          ]
+        },
+        {
+          "name": "Coordinate direction angles",
+          "tier": 4,
+          "aliases": [
+            "direction cosines",
+            "direction angles"
+          ]
+        },
+        {
+          "name": "Pitch of the wrench",
+          "tier": 5,
+          "aliases": [
+            "wrench pitch",
+            "pitch"
+          ]
+        },
+        {
+          "name": "Poinsot axis",
+          "tier": 5,
+          "aliases": [
+            "Poinsot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-frame-machine-analyze-statics",
+      "topic": "statics-dynamics",
+      "text": "Name a frame or machine you might analyze in statics",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Pliers",
+          "tier": 0
+        },
+        {
+          "name": "Scissors",
+          "tier": 0
+        },
+        {
+          "name": "Crane",
+          "tier": 0,
+          "aliases": [
+            "construction crane",
+            "tower crane",
+            "jib crane",
+            "crane boom"
+          ]
+        },
+        {
+          "name": "Lever",
+          "tier": 0,
+          "aliases": [
+            "crowbar",
+            "pry bar"
+          ]
+        },
+        {
+          "name": "Pulley system",
+          "tier": 1,
+          "aliases": [
+            "pulley",
+            "pulleys",
+            "block and tackle"
+          ]
+        },
+        {
+          "name": "Car jack",
+          "tier": 1,
+          "aliases": [
+            "scissor jack",
+            "jack",
+            "bottle jack"
+          ]
+        },
+        {
+          "name": "Bolt cutters",
+          "tier": 2,
+          "aliases": [
+            "bolt cutter"
+          ]
+        },
+        {
+          "name": "Wrench",
+          "tier": 2,
+          "aliases": [
+            "spanner",
+            "pipe wrench"
+          ]
+        },
+        {
+          "name": "Tongs",
+          "tier": 2,
+          "aliases": [
+            "lifting tongs",
+            "ice tongs",
+            "kitchen tongs"
+          ]
+        },
+        {
+          "name": "Nutcracker",
+          "tier": 2,
+          "aliases": [
+            "nut cracker"
+          ]
+        },
+        {
+          "name": "Wheelbarrow",
+          "tier": 2,
+          "aliases": [
+            "wheel barrow"
+          ]
+        },
+        {
+          "name": "Excavator",
+          "tier": 2,
+          "aliases": [
+            "backhoe",
+            "excavator arm",
+            "digger",
+            "excavator boom"
+          ]
+        },
+        {
+          "name": "Four-bar linkage",
+          "tier": 2,
+          "aliases": [
+            "linkage",
+            "four bar linkage",
+            "4-bar linkage"
+          ]
+        },
+        {
+          "name": "A-frame",
+          "tier": 2
+        },
+        {
+          "name": "Brake lever",
+          "tier": 2,
+          "aliases": [
+            "hand brake",
+            "bicycle brake",
+            "caliper brake"
+          ]
+        },
+        {
+          "name": "Locking pliers",
+          "tier": 2,
+          "aliases": [
+            "vise grip",
+            "vise-grip",
+            "vice grip",
+            "Vise-Grips"
+          ]
+        },
+        {
+          "name": "Clamp",
+          "tier": 2,
+          "aliases": [
+            "C-clamp",
+            "toggle clamp",
+            "bar clamp"
+          ]
+        },
+        {
+          "name": "Forklift",
+          "tier": 2,
+          "aliases": [
+            "fork lift"
+          ]
+        },
+        {
+          "name": "Front-end loader",
+          "tier": 2,
+          "aliases": [
+            "loader",
+            "bucket loader",
+            "wheel loader"
+          ]
+        },
+        {
+          "name": "Seesaw",
+          "tier": 2,
+          "aliases": [
+            "teeter-totter",
+            "teeter totter"
+          ]
+        },
+        {
+          "name": "Dump truck",
+          "tier": 3,
+          "aliases": [
+            "dump body"
+          ]
+        },
+        {
+          "name": "Bicycle",
+          "tier": 3,
+          "aliases": [
+            "bike"
+          ]
+        },
+        {
+          "name": "Stapler",
+          "tier": 3
+        },
+        {
+          "name": "Nail clippers",
+          "tier": 3,
+          "aliases": [
+            "nail clipper",
+            "toenail clipper"
+          ]
+        },
+        {
+          "name": "Tweezers",
+          "tier": 3
+        },
+        {
+          "name": "Pruning shears",
+          "tier": 3,
+          "aliases": [
+            "loppers",
+            "garden shears",
+            "hedge shears",
+            "shears"
+          ]
+        },
+        {
+          "name": "Scissor lift",
+          "tier": 3,
+          "aliases": [
+            "hydraulic lift",
+            "aerial lift"
+          ]
+        },
+        {
+          "name": "Robotic arm",
+          "tier": 3,
+          "aliases": [
+            "robot arm"
+          ]
+        },
+        {
+          "name": "Folding chair",
+          "tier": 3,
+          "aliases": [
+            "lawn chair",
+            "beach chair"
+          ]
+        },
+        {
+          "name": "Bottle opener",
+          "tier": 3
+        },
+        {
+          "name": "Cherry picker",
+          "tier": 3,
+          "aliases": [
+            "boom lift",
+            "bucket truck"
+          ]
+        },
+        {
+          "name": "Gantry crane",
+          "tier": 3,
+          "aliases": [
+            "overhead crane",
+            "bridge crane"
+          ]
+        },
+        {
+          "name": "Ironing board",
+          "tier": 3
+        },
+        {
+          "name": "Hole punch",
+          "tier": 4
+        },
+        {
+          "name": "Can crusher",
+          "tier": 4
+        },
+        {
+          "name": "Wire strippers",
+          "tier": 4,
+          "aliases": [
+            "wire stripper"
+          ]
+        },
+        {
+          "name": "Tripod",
+          "tier": 4
+        },
+        {
+          "name": "Swing set",
+          "tier": 4
+        },
+        {
+          "name": "Drawbridge",
+          "tier": 4,
+          "aliases": [
+            "bascule bridge",
+            "bascule"
+          ]
+        },
+        {
+          "name": "Trebuchet",
+          "tier": 4,
+          "aliases": [
+            "catapult"
+          ]
+        },
+        {
+          "name": "Hand truck",
+          "tier": 4,
+          "aliases": [
+            "dolly"
+          ]
+        },
+        {
+          "name": "Winged corkscrew",
+          "tier": 4,
+          "aliases": [
+            "corkscrew"
+          ]
+        },
+        {
+          "name": "Derrick",
+          "tier": 4,
+          "aliases": [
+            "derrick crane"
+          ]
+        },
+        {
+          "name": "Umbrella",
+          "tier": 4
+        },
+        {
+          "name": "Easel",
+          "tier": 4
+        },
+        {
+          "name": "Anglepoise lamp",
+          "tier": 5,
+          "aliases": [
+            "desk lamp",
+            "architect lamp",
+            "balanced-arm lamp"
+          ]
+        },
+        {
+          "name": "Windshield wiper",
+          "tier": 5,
+          "aliases": [
+            "wiper"
+          ]
+        },
+        {
+          "name": "Pile driver",
+          "tier": 5
+        },
+        {
+          "name": "Garage door opener",
+          "tier": 5
+        },
+        {
+          "name": "Stepladder",
+          "tier": 5,
+          "aliases": [
+            "step ladder",
+            "folding ladder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-real-world-structure-could-model",
+      "topic": "statics-dynamics",
+      "text": "Name a real-world structure you could model as a truss",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Truss bridge",
+          "tier": 0,
+          "aliases": [
+            "bridge",
+            "railroad bridge",
+            "railway bridge"
+          ]
+        },
+        {
+          "name": "Roof truss",
+          "tier": 0,
+          "aliases": [
+            "roof",
+            "house roof",
+            "roof trusses"
+          ]
+        },
+        {
+          "name": "Transmission tower",
+          "tier": 0,
+          "aliases": [
+            "power line tower",
+            "electrical tower",
+            "pylon",
+            "electricity pylon"
+          ]
+        },
+        {
+          "name": "Crane",
+          "tier": 1,
+          "aliases": [
+            "crane boom",
+            "tower crane",
+            "lattice boom crane",
+            "crane jib",
+            "jib"
+          ]
+        },
+        {
+          "name": "Eiffel Tower",
+          "tier": 1,
+          "aliases": [
+            "Eiffel"
+          ]
+        },
+        {
+          "name": "Radio tower",
+          "tier": 2,
+          "aliases": [
+            "cell tower",
+            "antenna tower",
+            "communications tower",
+            "lattice mast",
+            "broadcast tower",
+            "radio mast"
+          ]
+        },
+        {
+          "name": "Scaffolding",
+          "tier": 2,
+          "aliases": [
+            "scaffold"
+          ]
+        },
+        {
+          "name": "Space frame",
+          "tier": 2,
+          "aliases": [
+            "space frame roof",
+            "stadium roof"
+          ]
+        },
+        {
+          "name": "Sign gantry",
+          "tier": 2,
+          "aliases": [
+            "highway sign structure",
+            "overhead sign structure",
+            "sign bridge"
+          ]
+        },
+        {
+          "name": "Bicycle frame",
+          "tier": 2,
+          "aliases": [
+            "bike frame"
+          ]
+        },
+        {
+          "name": "Geodesic dome",
+          "tier": 2,
+          "aliases": [
+            "Spaceship Earth",
+            "Montreal Biosphere"
+          ]
+        },
+        {
+          "name": "Open-web steel joist",
+          "tier": 2,
+          "aliases": [
+            "bar joist",
+            "steel joist",
+            "joist",
+            "open web joist"
+          ]
+        },
+        {
+          "name": "Pedestrian bridge",
+          "tier": 2,
+          "aliases": [
+            "footbridge",
+            "pedestrian truss bridge"
+          ]
+        },
+        {
+          "name": "Stage truss",
+          "tier": 2,
+          "aliases": [
+            "lighting truss",
+            "concert truss",
+            "box truss"
+          ]
+        },
+        {
+          "name": "Roller coaster",
+          "tier": 2,
+          "aliases": [
+            "roller coaster supports"
+          ]
+        },
+        {
+          "name": "Oil derrick",
+          "tier": 2,
+          "aliases": [
+            "drilling rig",
+            "derrick",
+            "oil rig"
+          ]
+        },
+        {
+          "name": "Billboard",
+          "tier": 2,
+          "aliases": [
+            "billboard frame"
+          ]
+        },
+        {
+          "name": "Bleachers",
+          "tier": 3,
+          "aliases": [
+            "grandstand"
+          ]
+        },
+        {
+          "name": "Ferris wheel",
+          "tier": 3
+        },
+        {
+          "name": "Water tower",
+          "tier": 3,
+          "aliases": [
+            "elevated water tank"
+          ]
+        },
+        {
+          "name": "Covered bridge",
+          "tier": 3
+        },
+        {
+          "name": "Floor truss",
+          "tier": 3,
+          "aliases": [
+            "floor trusses"
+          ]
+        },
+        {
+          "name": "Airplane wing",
+          "tier": 3,
+          "aliases": [
+            "aircraft fuselage",
+            "wing spar",
+            "early airplane"
+          ]
+        },
+        {
+          "name": "Launch tower",
+          "tier": 3,
+          "aliases": [
+            "rocket launch tower",
+            "launch umbilical tower"
+          ]
+        },
+        {
+          "name": "Forth Bridge",
+          "tier": 3,
+          "aliases": [
+            "Firth of Forth bridge"
+          ]
+        },
+        {
+          "name": "Greenhouse frame",
+          "tier": 3,
+          "aliases": [
+            "greenhouse"
+          ]
+        },
+        {
+          "name": "Ski lift tower",
+          "tier": 3,
+          "aliases": [
+            "chairlift tower",
+            "ski lift"
+          ]
+        },
+        {
+          "name": "Gate",
+          "tier": 3,
+          "aliases": [
+            "farm gate",
+            "cross-braced gate"
+          ]
+        },
+        {
+          "name": "International Space Station",
+          "tier": 4,
+          "aliases": [
+            "ISS",
+            "ISS truss",
+            "integrated truss structure"
+          ]
+        },
+        {
+          "name": "Ship-to-shore crane",
+          "tier": 4,
+          "aliases": [
+            "container crane",
+            "STS crane",
+            "gantry crane"
+          ]
+        },
+        {
+          "name": "Stiffening truss",
+          "tier": 4,
+          "aliases": [
+            "Golden Gate stiffening truss",
+            "suspension bridge deck truss"
+          ]
+        },
+        {
+          "name": "Tobin Bridge",
+          "tier": 4,
+          "aliases": [
+            "Mystic River Bridge"
+          ]
+        },
+        {
+          "name": "Quebec Bridge",
+          "tier": 4
+        },
+        {
+          "name": "Radio telescope",
+          "tier": 4,
+          "aliases": [
+            "telescope truss",
+            "Serrurier truss"
+          ]
+        },
+        {
+          "name": "Carport",
+          "tier": 4
+        },
+        {
+          "name": "Wind turbine lattice tower",
+          "tier": 4,
+          "aliases": [
+            "lattice wind tower"
+          ]
+        },
+        {
+          "name": "Box kite",
+          "tier": 5
+        },
+        {
+          "name": "Statue of Liberty frame",
+          "tier": 5,
+          "aliases": [
+            "Statue of Liberty pylon",
+            "Statue of Liberty armature"
+          ]
+        },
+        {
+          "name": "Airship hangar",
+          "tier": 5,
+          "aliases": [
+            "zeppelin hangar",
+            "hangar roof"
+          ]
+        },
+        {
+          "name": "Shukhov tower",
+          "tier": 5,
+          "aliases": [
+            "Shukhov radio tower",
+            "hyperboloid tower"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-fastener-connector-could-hold-built",
+      "topic": "statics-dynamics",
+      "text": "Name a fastener or connector that could hold a built-up beam together",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Nails",
+          "tier": 0,
+          "aliases": [
+            "nail"
+          ]
+        },
+        {
+          "name": "Bolts",
+          "tier": 0,
+          "aliases": [
+            "bolt"
+          ]
+        },
+        {
+          "name": "Screws",
+          "tier": 0,
+          "aliases": [
+            "screw",
+            "wood screws"
+          ]
+        },
+        {
+          "name": "Glue",
+          "tier": 0,
+          "aliases": [
+            "adhesive",
+            "epoxy",
+            "wood glue"
+          ]
+        },
+        {
+          "name": "Welds",
+          "tier": 1,
+          "aliases": [
+            "weld",
+            "welding"
+          ]
+        },
+        {
+          "name": "Rivets",
+          "tier": 1,
+          "aliases": [
+            "rivet"
+          ]
+        },
+        {
+          "name": "Lag screws",
+          "tier": 2,
+          "aliases": [
+            "lag screw",
+            "lag bolts",
+            "lag bolt"
+          ]
+        },
+        {
+          "name": "Shear studs",
+          "tier": 2,
+          "aliases": [
+            "shear stud",
+            "headed studs",
+            "stud connectors",
+            "Nelson studs"
+          ]
+        },
+        {
+          "name": "Structural screws",
+          "tier": 2,
+          "aliases": [
+            "structural screw",
+            "SDS screws",
+            "timber screws"
+          ]
+        },
+        {
+          "name": "Dowels",
+          "tier": 2,
+          "aliases": [
+            "dowel",
+            "wood dowels"
+          ]
+        },
+        {
+          "name": "Threaded rod",
+          "tier": 2,
+          "aliases": [
+            "all-thread",
+            "threaded rods"
+          ]
+        },
+        {
+          "name": "Staples",
+          "tier": 2,
+          "aliases": [
+            "staple"
+          ]
+        },
+        {
+          "name": "Through-bolts",
+          "tier": 2,
+          "aliases": [
+            "through bolts",
+            "carriage bolts",
+            "carriage bolt"
+          ]
+        },
+        {
+          "name": "Split-ring connectors",
+          "tier": 3,
+          "aliases": [
+            "split ring",
+            "split rings",
+            "split-ring"
+          ]
+        },
+        {
+          "name": "Shear plates",
+          "tier": 3,
+          "aliases": [
+            "shear plate connectors",
+            "shear plate"
+          ]
+        },
+        {
+          "name": "Toothed plates",
+          "tier": 3,
+          "aliases": [
+            "toothed plate connector",
+            "bulldog connectors",
+            "bulldog"
+          ]
+        },
+        {
+          "name": "Metal plate connectors",
+          "tier": 3,
+          "aliases": [
+            "truss plates",
+            "gang nails",
+            "gang-nail plates",
+            "nail plates"
+          ]
+        },
+        {
+          "name": "Clinched nails",
+          "tier": 3,
+          "aliases": [
+            "clinched nail"
+          ]
+        },
+        {
+          "name": "Spikes",
+          "tier": 3,
+          "aliases": [
+            "spike",
+            "timber spikes"
+          ]
+        },
+        {
+          "name": "Ring-shank nails",
+          "tier": 3,
+          "aliases": [
+            "ring shank nails",
+            "spiral nails",
+            "annular ring nails"
+          ]
+        },
+        {
+          "name": "Self-drilling screws",
+          "tier": 3,
+          "aliases": [
+            "tek screws",
+            "self-tapping screws"
+          ]
+        },
+        {
+          "name": "Pins",
+          "tier": 3,
+          "aliases": [
+            "pin",
+            "steel pins"
+          ]
+        },
+        {
+          "name": "Glulam rivets",
+          "tier": 4,
+          "aliases": [
+            "timber rivets"
+          ]
+        },
+        {
+          "name": "Steel side plates",
+          "tier": 4,
+          "aliases": [
+            "side plates",
+            "knife plates"
+          ]
+        },
+        {
+          "name": "Blind rivets",
+          "tier": 4,
+          "aliases": [
+            "pop rivets"
+          ]
+        },
+        {
+          "name": "High-strength bolts",
+          "tier": 4,
+          "aliases": [
+            "slip-critical bolts",
+            "tension control bolts",
+            "TC bolts",
+            "A325",
+            "A490"
+          ]
+        },
+        {
+          "name": "Powder-actuated fasteners",
+          "tier": 4,
+          "aliases": [
+            "PAF",
+            "Hilti nails"
+          ]
+        },
+        {
+          "name": "Treenails",
+          "tier": 5,
+          "aliases": [
+            "trunnels",
+            "trenails",
+            "wooden pegs"
+          ]
+        },
+        {
+          "name": "Keys",
+          "tier": 5,
+          "aliases": [
+            "timber keys",
+            "wooden keys",
+            "shear keys"
+          ]
+        },
+        {
+          "name": "Glued-in rods",
+          "tier": 5,
+          "aliases": [
+            "bonded-in rods"
+          ]
+        },
+        {
+          "name": "Self-piercing rivets",
+          "tier": 5
+        },
+        {
+          "name": "Dovetails",
+          "tier": 5,
+          "aliases": [
+            "dovetail",
+            "dovetailing"
+          ]
+        }
+      ]
+    }
+  ]
+}

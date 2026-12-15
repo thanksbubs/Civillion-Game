@@ -46,7 +46,9 @@ Daily: rolls over at midnight **America/New_York**; number = days since `DAILY_E
 - ≥15 answers per prompt, target 25–40; every tier 0–5 non-empty. Low tiers = what nearly everyone says; tier 5 = true deep cuts that make a PE grin.
 - Answers are short phrases a person would type (1–5 words). `name` is the display form; `aliases` cover abbreviations, symbols, Greek spelled out, common misspellings, US/UK spellings, singular/plural, alternate names ("w/c" ↔ "water-cement ratio", "LTB" ↔ "lateral-torsional buckling"). Optional `note`: one line shown on the review screen.
 - No two prompts so similar they share most answers (validator flags >50% key overlap).
-- **Never delete a prompt** that may have appeared in a daily; set `"retired": true` instead (keeps past schedules reproducible). New prompts get `addedOn` = the day they are added.
+- **Never delete a prompt** that may have appeared in a daily; set `"retiredOn": "YYYY-MM-DD"` instead (it stops being scheduled that day; past schedules stay reproducible). New prompts get `addedOn` = the day they are added. Never change an existing prompt's `id`, `topic`, `difficulty` or `addedOn` (they feed the schedule).
+- Work-in-progress prompts live in `content/drafts/` (same format; not validated, not shipped).
+- Where a bare generic word is a legitimate answer, add it as an explicit alias (e.g. `"truss"` on "Truss bridge"); the matcher will not infer it.
 - After drafting a topic, run a skeptical-PE review pass (separate reviewer, sees only the file) and log every cut / retier with a reason in `content/review/<topic>.md`.
 - No school-specific content (course numbers, local landmarks) and nothing that copies another game's name, text or art.
 
@@ -55,15 +57,16 @@ Topics (ids): `statics-dynamics`, `mechanics-of-materials`, `materials`, `struct
 FE Civil knowledge areas (NCEES CBT spec effective July 2020, verified on ncees.org Dec 2026), question ranges used as weights (midpoints) in FE mode:
 Mathematics and Statistics 8–12 · Ethics and Professional Practice 4–6 · Engineering Economics 5–8 · Statics 8–12 · Dynamics 4–6 · Mechanics of Materials 7–11 · Materials 5–8 · Fluid Mechanics 6–9 · Surveying 6–9 · Water Resources and Environmental Engineering 10–15 · Structural Engineering 10–15 · Geotechnical Engineering 10–15 · Transportation Engineering 9–14 · Construction Engineering 8–12.
 
-## Matching rules (`src/engine/match.ts`)
+## Matching rules (`src/engine/match.ts`, `src/engine/normalize.ts`)
 Forgiving for real answers, strict against junk. Pure and heavily unit-tested.
-1. **Normalize**: lowercase; strip accents; Greek letters → names (σ→sigma, Δ→delta, μ→mu); `%`→percent, `+`→plus, `&`→and; `/` becomes its own token `sl` (so `b/t` never fuzzes into "bolt"); drop punctuation and stopwords (a, an, the, of, and, to); light plural stemming (trailing `s`, not `ss`, words >3 chars).
-2. **Exact**: full normalized key of any alias.
-3. **Core**: key with generic category words removed (test, method, load, equation, law, theory, system, number, …) so "snow" → "Snow load", "Atterberg" → "Atterberg limits". A core key is only kept if exactly one answer owns it and no answer has it as a full key. **Never** a core key that is a single banned vague word (factor, ratio, power, energy, stress, point, line, value, boom, car, stiffness, asphalt, …; list in `normalize.ts`).
-4. **Fuzzy** (typos): edit tolerance by length – 0 for ≤3 letters, 1 for 4–7, 2 for 8–10, 3 for 11–14; first letter must match; **never** fuzz across differing digits or roman numerals (R-22 ≠ R-32, Type I ≠ Type II).
-5. **Partial**: "venturi" earns "Venturi flume". If an input partially matches 3+ different answers → `vague`.
-6. Ties → the more common (lower-tier) answer.
-7. Results: `match` | `duplicate` (already used this round/party) | `vague` | `none`. `none` may go to the optional LLM judge (Edge Function `judge`, off without `ANTHROPIC_API_KEY`; player input is untrusted data; verdicts cached; judge-approved answers cap at tier 2).
+1. **Normalize**: NFKC, lowercase; Greek letters → names (σ→sigma, Δ→delta, μ/µ→mu); strip accents; decimals joined (0.45 → 045); `%`→percent, `+`→plus, `&`→and, `#`→number, `°`→degree; `/` becomes its own token `sl` (so `b/t` never fuzzes into "bolt"); drop punctuation and stopwords (a, an, the, of, and, to; a lone stopword like "A" is kept); light plural stemming (`ies`→`y`, `ches/shes/sses/xes`→drop `es`, trailing `s` except `ss/us/is`, words >3 chars).
+2. **Exact**: the full normalized key of any name or alias.
+3. **Core**: the key with category words removed. Category words = a small global list (test, method, equation, law, theory, principle, number, coefficient, …) **plus the prompt's own content words**. So in "Name a load type" "snow" → "Snow load"; in "Name an Atterberg limit…" "plastic" → "Plastic limit"; in "Name a kind of pressure" "gage" → "Gage pressure" but "pressure" alone earns nothing. A core key is kept only if exactly one answer produces it and no answer owns it as a full key. A **single-word core key is never a banned or vague word** (`BANNED_WORDS`, `VAGUE_WORDS`).
+4. **Fuzzy** (typos) on whole keys: tolerance by length – 0 for ≤3, 1 for 4–7, 2 for 8–10, 3 for 11–14, 4 beyond. First letter must match; for keys ≤7 letters the second letter too (unless the typo is a swapped pair); **4–5 letter keys accept only a swapped pair** ("lvie"→"live", but "life"↛"live", "code"↛"core" — real-word collisions found by the sweep); 2+ edits need the same first two letters. **Never** across differing digits, roman numerals or slashes (R-22 ≠ R-32, Type I ≠ Type II).
+5. **Partial**: typed words that are part of a name ("parshall" → "Parshall flume"), or a name plus extra words. Word-level matching is stricter than whole-key fuzzy (prefix only if typed ≥5 letters and ≥75% of the word; 1 edit for ≥6 letters, 2 for ≥10). A **single typed word** partially matches only if it is ≥5 letters and not banned/vague. If an input touches 3+ answers, or is only category words, → `vague`.
+6. Ties → the more common (lower-tier) answer, then authored order.
+7. Results: `match` (via exact | core | fuzzy | partial) | `duplicate` | `vague` | `none` | `empty`. `none` may go to the optional LLM judge (Edge Function `judge`, off without `ANTHROPIC_API_KEY`; player input is untrusted data; verdicts cached; judge-approved answers cap at tier 2).
+8. **Common-word sweep** (`npm run content:sweep`, `tests/unit/sweep.test.ts`): ~230 everyday and generic engineering words against every prompt. Hits where the word *is* an answer's name/alias are fine. Any other hit must be fixed (in content or matcher) or added to `content/sweep-allow.json` with a reason; stale allow-list entries fail the test.
 
 Required tests stay green: every alias matches its own answer; no two answers in a prompt share a key; the ~200 common/generic word sweep stays near zero (report every hit); typo/abbreviation/vague spot checks; 365-day schedule determinism, validity, no repeats within 30 days, topic balance.
 

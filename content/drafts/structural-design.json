@@ -1,0 +1,1401 @@
+{
+  "topic": "structural-design",
+  "prompts": [
+    {
+      "id": "des-standard-us-rebar-size",
+      "topic": "structural-design",
+      "text": "Name a standard US rebar size",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "#4",
+          "tier": 0,
+          "aliases": [
+            "no. 4",
+            "number 4",
+            "4"
+          ]
+        },
+        {
+          "name": "#5",
+          "tier": 0,
+          "aliases": [
+            "no. 5",
+            "number 5",
+            "5"
+          ]
+        },
+        {
+          "name": "#3",
+          "tier": 0,
+          "aliases": [
+            "no. 3",
+            "number 3",
+            "3"
+          ]
+        },
+        {
+          "name": "#6",
+          "tier": 2,
+          "aliases": [
+            "no. 6",
+            "number 6",
+            "6"
+          ]
+        },
+        {
+          "name": "#8",
+          "tier": 2,
+          "aliases": [
+            "no. 8",
+            "number 8",
+            "8"
+          ]
+        },
+        {
+          "name": "#7",
+          "tier": 2,
+          "aliases": [
+            "no. 7",
+            "number 7",
+            "7"
+          ]
+        },
+        {
+          "name": "#9",
+          "tier": 3,
+          "aliases": [
+            "no. 9",
+            "number 9",
+            "9"
+          ]
+        },
+        {
+          "name": "#10",
+          "tier": 3,
+          "aliases": [
+            "no. 10",
+            "number 10",
+            "10"
+          ]
+        },
+        {
+          "name": "#11",
+          "tier": 3,
+          "aliases": [
+            "no. 11",
+            "number 11",
+            "11"
+          ]
+        },
+        {
+          "name": "#14",
+          "tier": 4,
+          "aliases": [
+            "no. 14",
+            "number 14",
+            "14"
+          ]
+        },
+        {
+          "name": "#18",
+          "tier": 4,
+          "aliases": [
+            "no. 18",
+            "number 18",
+            "18"
+          ]
+        },
+        {
+          "name": "#20",
+          "tier": 5,
+          "aliases": [
+            "no. 20",
+            "number 20",
+            "20"
+          ]
+        },
+        {
+          "name": "#2",
+          "tier": 5,
+          "aliases": [
+            "no. 2",
+            "number 2",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-variable-rule-aci-shear-design",
+      "topic": "structural-design",
+      "text": "Name a variable or rule from ACI shear design of beams",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Vc",
+          "tier": 0,
+          "aliases": [
+            "concrete shear strength"
+          ]
+        },
+        {
+          "name": "Vs",
+          "tier": 0,
+          "aliases": [
+            "stirrup shear strength",
+            "steel shear strength"
+          ]
+        },
+        {
+          "name": "Vu",
+          "tier": 0,
+          "aliases": [
+            "factored shear"
+          ]
+        },
+        {
+          "name": "Stirrup spacing",
+          "tier": 1,
+          "aliases": [
+            "s",
+            "spacing"
+          ]
+        },
+        {
+          "name": "Av",
+          "tier": 2,
+          "aliases": [
+            "area of shear reinforcement",
+            "stirrup area"
+          ]
+        },
+        {
+          "name": "Phi = 0.75",
+          "tier": 2,
+          "aliases": [
+            "0.75"
+          ]
+        },
+        {
+          "name": "Web width",
+          "tier": 2,
+          "aliases": [
+            "bw"
+          ]
+        },
+        {
+          "name": "Lambda",
+          "tier": 2,
+          "aliases": [
+            "lightweight factor"
+          ]
+        },
+        {
+          "name": "Minimum shear reinforcement",
+          "tier": 2,
+          "aliases": [
+            "Av,min"
+          ]
+        },
+        {
+          "name": "Maximum spacing",
+          "tier": 2,
+          "aliases": [
+            "d/2",
+            "smax"
+          ]
+        },
+        {
+          "name": "Critical section at d",
+          "tier": 2,
+          "aliases": [
+            "critical section"
+          ]
+        },
+        {
+          "name": "Vn",
+          "tier": 3,
+          "aliases": [
+            "nominal shear strength"
+          ]
+        },
+        {
+          "name": "2 lambda sqrt f'c bw d",
+          "tier": 3,
+          "aliases": [
+            "2 sqrt f'c"
+          ]
+        },
+        {
+          "name": "Longitudinal reinforcement ratio",
+          "tier": 3,
+          "aliases": [
+            "rho w"
+          ]
+        },
+        {
+          "name": "Size effect factor",
+          "tier": 3,
+          "aliases": [
+            "lambda s"
+          ]
+        },
+        {
+          "name": "Axial load effect",
+          "tier": 3,
+          "aliases": [
+            "Nu"
+          ]
+        },
+        {
+          "name": "Shear span-to-depth ratio",
+          "tier": 3,
+          "aliases": [
+            "a/d",
+            "shear span"
+          ]
+        },
+        {
+          "name": "Half phi Vc",
+          "tier": 3,
+          "aliases": [
+            "phi Vc/2"
+          ]
+        },
+        {
+          "name": "Vs limit 8 sqrt f'c bw d",
+          "tier": 4,
+          "aliases": [
+            "8 sqrt f'c",
+            "Vs max"
+          ]
+        },
+        {
+          "name": "Spacing threshold 4 sqrt f'c bw d",
+          "tier": 4,
+          "aliases": [
+            "4 sqrt f'c"
+          ]
+        },
+        {
+          "name": "Inclined stirrups",
+          "tier": 4,
+          "aliases": [
+            "bent-up bars"
+          ]
+        },
+        {
+          "name": "Threshold torsion",
+          "tier": 4,
+          "aliases": [
+            "Tth"
+          ]
+        },
+        {
+          "name": "Shear friction",
+          "tier": 4,
+          "aliases": [
+            "mu"
+          ]
+        },
+        {
+          "name": "Deep beam",
+          "tier": 4
+        },
+        {
+          "name": "Modified compression field theory",
+          "tier": 5,
+          "aliases": [
+            "MCFT"
+          ]
+        },
+        {
+          "name": "Kani's valley",
+          "tier": 5,
+          "aliases": [
+            "Kani"
+          ]
+        },
+        {
+          "name": "Truss analogy",
+          "tier": 5,
+          "aliases": [
+            "Ritter-Morsch truss",
+            "45 degree truss model"
+          ]
+        },
+        {
+          "name": "Variable angle truss",
+          "tier": 5
+        },
+        {
+          "name": "Dowel action",
+          "tier": 5
+        },
+        {
+          "name": "Arch action",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "des-section-property-listed-aisc-manual",
+      "topic": "structural-design",
+      "text": "Name a section property listed in the AISC Manual shape tables",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Area",
+          "tier": 0,
+          "aliases": [
+            "A",
+            "Ag",
+            "gross area"
+          ]
+        },
+        {
+          "name": "Moment of inertia",
+          "tier": 0,
+          "aliases": [
+            "I",
+            "Ix",
+            "Iy"
+          ]
+        },
+        {
+          "name": "Depth",
+          "tier": 0,
+          "aliases": [
+            "d"
+          ]
+        },
+        {
+          "name": "Weight per foot",
+          "tier": 0,
+          "aliases": [
+            "weight",
+            "nominal weight",
+            "lb/ft"
+          ]
+        },
+        {
+          "name": "Plastic section modulus",
+          "tier": 1,
+          "aliases": [
+            "Z",
+            "Zx",
+            "Zy"
+          ]
+        },
+        {
+          "name": "Elastic section modulus",
+          "tier": 2,
+          "aliases": [
+            "S",
+            "Sx",
+            "Sy",
+            "section modulus"
+          ]
+        },
+        {
+          "name": "Radius of gyration",
+          "tier": 2,
+          "aliases": [
+            "r",
+            "rx",
+            "ry"
+          ]
+        },
+        {
+          "name": "Flange width",
+          "tier": 2,
+          "aliases": [
+            "bf"
+          ]
+        },
+        {
+          "name": "Flange thickness",
+          "tier": 2,
+          "aliases": [
+            "tf"
+          ]
+        },
+        {
+          "name": "Web thickness",
+          "tier": 2,
+          "aliases": [
+            "tw"
+          ]
+        },
+        {
+          "name": "Torsional constant",
+          "tier": 2,
+          "aliases": [
+            "J"
+          ]
+        },
+        {
+          "name": "Warping constant",
+          "tier": 2,
+          "aliases": [
+            "Cw"
+          ]
+        },
+        {
+          "name": "rts",
+          "tier": 3,
+          "aliases": [
+            "effective radius of gyration"
+          ]
+        },
+        {
+          "name": "ho",
+          "tier": 3,
+          "aliases": [
+            "h0",
+            "distance between flange centroids"
+          ]
+        },
+        {
+          "name": "Flange slenderness ratio",
+          "tier": 3,
+          "aliases": [
+            "bf/2tf"
+          ]
+        },
+        {
+          "name": "Web slenderness ratio",
+          "tier": 3,
+          "aliases": [
+            "h/tw"
+          ]
+        },
+        {
+          "name": "k distance",
+          "tier": 3,
+          "aliases": [
+            "k",
+            "kdes",
+            "kdet"
+          ]
+        },
+        {
+          "name": "T dimension",
+          "tier": 3,
+          "aliases": [
+            "T",
+            "T distance"
+          ]
+        },
+        {
+          "name": "Workable gage",
+          "tier": 3,
+          "aliases": [
+            "gage",
+            "g"
+          ]
+        },
+        {
+          "name": "Polar radius of gyration",
+          "tier": 4,
+          "aliases": [
+            "ro bar",
+            "ro"
+          ]
+        },
+        {
+          "name": "Flexural constant H",
+          "tier": 4,
+          "aliases": [
+            "H"
+          ]
+        },
+        {
+          "name": "Centroid location x bar",
+          "tier": 4,
+          "aliases": [
+            "x bar"
+          ]
+        },
+        {
+          "name": "Centroid location y bar",
+          "tier": 4,
+          "aliases": [
+            "y bar"
+          ]
+        },
+        {
+          "name": "Normalized warping function",
+          "tier": 4,
+          "aliases": [
+            "Wno"
+          ]
+        },
+        {
+          "name": "Warping statical moment",
+          "tier": 4,
+          "aliases": [
+            "Sw"
+          ]
+        },
+        {
+          "name": "Statical moment",
+          "tier": 4,
+          "aliases": [
+            "Qf",
+            "Qw"
+          ]
+        },
+        {
+          "name": "Shear center",
+          "tier": 4,
+          "aliases": [
+            "eo"
+          ]
+        },
+        {
+          "name": "k1 distance",
+          "tier": 5,
+          "aliases": [
+            "k1"
+          ]
+        },
+        {
+          "name": "Plastic neutral axis",
+          "tier": 5,
+          "aliases": [
+            "PNA",
+            "Yp"
+          ]
+        },
+        {
+          "name": "Torsional bending constant a",
+          "tier": 5,
+          "aliases": [
+            "a"
+          ]
+        },
+        {
+          "name": "Moment of inertia of the compression flange",
+          "tier": 5,
+          "aliases": [
+            "Iyc"
+          ]
+        },
+        {
+          "name": "Slender element reduction factor",
+          "tier": 5,
+          "aliases": [
+            "Qs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-check-limit-state-bolted-connection",
+      "topic": "structural-design",
+      "text": "Name a check or limit state for a bolted connection",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Bolt shear",
+          "tier": 0,
+          "aliases": [
+            "shear rupture of bolts"
+          ]
+        },
+        {
+          "name": "Bearing",
+          "tier": 0,
+          "aliases": [
+            "bearing at bolt holes"
+          ]
+        },
+        {
+          "name": "Tearout",
+          "tier": 1,
+          "aliases": [
+            "bolt tearout"
+          ]
+        },
+        {
+          "name": "Block shear",
+          "tier": 2
+        },
+        {
+          "name": "Slip resistance",
+          "tier": 2,
+          "aliases": [
+            "slip",
+            "slip-critical check"
+          ]
+        },
+        {
+          "name": "Bolt tension",
+          "tier": 2,
+          "aliases": [
+            "tension rupture of bolt",
+            "tensile rupture"
+          ]
+        },
+        {
+          "name": "Combined shear and tension",
+          "tier": 2,
+          "aliases": [
+            "combined tension and shear",
+            "interaction"
+          ]
+        },
+        {
+          "name": "Prying action",
+          "tier": 2,
+          "aliases": [
+            "prying"
+          ]
+        },
+        {
+          "name": "Minimum edge distance",
+          "tier": 2,
+          "aliases": [
+            "edge distance"
+          ]
+        },
+        {
+          "name": "Minimum spacing",
+          "tier": 2,
+          "aliases": [
+            "bolt spacing",
+            "3d spacing"
+          ]
+        },
+        {
+          "name": "Net section rupture of the connected part",
+          "tier": 3,
+          "aliases": [
+            "net section rupture"
+          ]
+        },
+        {
+          "name": "Gross section yielding of the connecting element",
+          "tier": 3,
+          "aliases": [
+            "gross section yielding"
+          ]
+        },
+        {
+          "name": "Shear yielding of the plate",
+          "tier": 3,
+          "aliases": [
+            "shear yielding"
+          ]
+        },
+        {
+          "name": "Shear rupture of the plate",
+          "tier": 3,
+          "aliases": [
+            "shear rupture"
+          ]
+        },
+        {
+          "name": "Eccentric bolt group",
+          "tier": 3,
+          "aliases": [
+            "instantaneous center",
+            "IC method"
+          ]
+        },
+        {
+          "name": "Threads in the shear plane",
+          "tier": 3,
+          "aliases": [
+            "threads included",
+            "N or X"
+          ]
+        },
+        {
+          "name": "Filler plate reduction",
+          "tier": 4,
+          "aliases": [
+            "fillers"
+          ]
+        },
+        {
+          "name": "Long joint reduction",
+          "tier": 4,
+          "aliases": [
+            "joint length reduction"
+          ]
+        },
+        {
+          "name": "Deformation at bolt holes",
+          "tier": 4,
+          "aliases": [
+            "hole deformation"
+          ]
+        },
+        {
+          "name": "Oversized or slotted holes",
+          "tier": 4,
+          "aliases": [
+            "slotted holes",
+            "oversized holes"
+          ]
+        },
+        {
+          "name": "Bolt pretension",
+          "tier": 4,
+          "aliases": [
+            "pretension",
+            "snug-tight",
+            "turn-of-nut"
+          ]
+        },
+        {
+          "name": "Bolt fatigue",
+          "tier": 4
+        },
+        {
+          "name": "Faying surface class",
+          "tier": 5,
+          "aliases": [
+            "Class A surface",
+            "Class B surface"
+          ]
+        },
+        {
+          "name": "Slip multiplier Du",
+          "tier": 5,
+          "aliases": [
+            "Du = 1.13",
+            "Du"
+          ]
+        },
+        {
+          "name": "Hardened washer requirement",
+          "tier": 5,
+          "aliases": [
+            "F436 washers",
+            "hardened washers"
+          ]
+        },
+        {
+          "name": "No galvanizing A490",
+          "tier": 5,
+          "aliases": [
+            "A490 galvanizing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-term-aisc-lateral-torsional-buckling",
+      "topic": "structural-design",
+      "text": "Name a term in the AISC lateral-torsional buckling equations",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Lb",
+          "tier": 0,
+          "aliases": [
+            "unbraced length"
+          ]
+        },
+        {
+          "name": "Cb",
+          "tier": 0,
+          "aliases": [
+            "moment gradient factor",
+            "lateral-torsional buckling modification factor"
+          ]
+        },
+        {
+          "name": "Lp",
+          "tier": 1
+        },
+        {
+          "name": "Lr",
+          "tier": 1
+        },
+        {
+          "name": "Plastic moment",
+          "tier": 2,
+          "aliases": [
+            "Mp",
+            "Fy Zx"
+          ]
+        },
+        {
+          "name": "Zx",
+          "tier": 2
+        },
+        {
+          "name": "Sx",
+          "tier": 2
+        },
+        {
+          "name": "rts",
+          "tier": 2
+        },
+        {
+          "name": "Critical stress",
+          "tier": 2,
+          "aliases": [
+            "Fcr"
+          ]
+        },
+        {
+          "name": "J",
+          "tier": 2
+        },
+        {
+          "name": "ho",
+          "tier": 2,
+          "aliases": [
+            "h0"
+          ]
+        },
+        {
+          "name": "c = 1 for doubly symmetric",
+          "tier": 2,
+          "aliases": [
+            "c"
+          ]
+        },
+        {
+          "name": "Modulus of elasticity",
+          "tier": 2,
+          "aliases": [
+            "E"
+          ]
+        },
+        {
+          "name": "Yield stress",
+          "tier": 2,
+          "aliases": [
+            "Fy"
+          ]
+        },
+        {
+          "name": "0.7 Fy Sx",
+          "tier": 3,
+          "aliases": [
+            "0.7Fy",
+            "Mr"
+          ]
+        },
+        {
+          "name": "Iy",
+          "tier": 3
+        },
+        {
+          "name": "Cw",
+          "tier": 3
+        },
+        {
+          "name": "ry",
+          "tier": 3
+        },
+        {
+          "name": "Mmax",
+          "tier": 3
+        },
+        {
+          "name": "Quarter-point moments",
+          "tier": 3,
+          "aliases": [
+            "MA MB MC",
+            "MA",
+            "MB",
+            "MC"
+          ]
+        },
+        {
+          "name": "Monosymmetry parameter",
+          "tier": 3,
+          "aliases": [
+            "Rm"
+          ]
+        },
+        {
+          "name": "1.76 ry sqrt(E/Fy)",
+          "tier": 4,
+          "aliases": [
+            "1.76"
+          ]
+        },
+        {
+          "name": "1.95 rts",
+          "tier": 4
+        },
+        {
+          "name": "12.5 Mmax over 2.5Mmax+3MA+4MB+3MC",
+          "tier": 4,
+          "aliases": [
+            "12.5 Mmax"
+          ]
+        },
+        {
+          "name": "Flange slenderness limits",
+          "tier": 4,
+          "aliases": [
+            "lambda pf",
+            "lambda rf"
+          ]
+        },
+        {
+          "name": "Web plastification factors",
+          "tier": 4,
+          "aliases": [
+            "Rpc",
+            "Rpt"
+          ]
+        },
+        {
+          "name": "Myc",
+          "tier": 4,
+          "aliases": [
+            "Iyc"
+          ]
+        },
+        {
+          "name": "Slender web factor kc",
+          "tier": 5,
+          "aliases": [
+            "kc"
+          ]
+        },
+        {
+          "name": "aw ratio",
+          "tier": 5,
+          "aliases": [
+            "aw"
+          ]
+        },
+        {
+          "name": "Bending strength reduction factor",
+          "tier": 5,
+          "aliases": [
+            "Rpg"
+          ]
+        },
+        {
+          "name": "FL",
+          "tier": 5
+        },
+        {
+          "name": "Load height effect",
+          "tier": 5,
+          "aliases": [
+            "top flange loading"
+          ]
+        },
+        {
+          "name": "Cantilever Cb of 1.0",
+          "tier": 5,
+          "aliases": [
+            "cantilever Cb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-beam-column-frame-stability-concept",
+      "topic": "structural-design",
+      "text": "Name a beam-column or frame stability concept from AISC Chapters C and H",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Interaction equation",
+          "tier": 0,
+          "aliases": [
+            "H1-1",
+            "H1-1a",
+            "H1-1b"
+          ]
+        },
+        {
+          "name": "P-Delta effects",
+          "tier": 0,
+          "aliases": [
+            "P-Delta",
+            "second-order effects"
+          ]
+        },
+        {
+          "name": "B1",
+          "tier": 1,
+          "aliases": [
+            "B1 factor"
+          ]
+        },
+        {
+          "name": "B2",
+          "tier": 1,
+          "aliases": [
+            "B2 factor"
+          ]
+        },
+        {
+          "name": "Pr/Pc of 0.2",
+          "tier": 2,
+          "aliases": [
+            "0.2 threshold"
+          ]
+        },
+        {
+          "name": "Direct analysis method",
+          "tier": 2,
+          "aliases": [
+            "DAM",
+            "direct analysis"
+          ]
+        },
+        {
+          "name": "Effective length method",
+          "tier": 2,
+          "aliases": [
+            "ELM",
+            "K factor"
+          ]
+        },
+        {
+          "name": "Amplified first-order analysis",
+          "tier": 2,
+          "aliases": [
+            "moment amplification"
+          ]
+        },
+        {
+          "name": "Notional loads",
+          "tier": 2,
+          "aliases": [
+            "notional load"
+          ]
+        },
+        {
+          "name": "Equivalent moment factor",
+          "tier": 2,
+          "aliases": [
+            "Cm"
+          ]
+        },
+        {
+          "name": "P-small delta",
+          "tier": 2,
+          "aliases": [
+            "member effects"
+          ]
+        },
+        {
+          "name": "P-big Delta",
+          "tier": 2,
+          "aliases": [
+            "story effects"
+          ]
+        },
+        {
+          "name": "Stiffness reduction",
+          "tier": 3,
+          "aliases": [
+            "tau b",
+            "0.8EI"
+          ]
+        },
+        {
+          "name": "Story elastic buckling load",
+          "tier": 3,
+          "aliases": [
+            "Pe story",
+            "Pe1"
+          ]
+        },
+        {
+          "name": "Nt and lt analysis",
+          "tier": 3,
+          "aliases": [
+            "nt and lt",
+            "sway and nonsway"
+          ]
+        },
+        {
+          "name": "Alignment chart",
+          "tier": 3,
+          "aliases": [
+            "G factor",
+            "Ga Gb"
+          ]
+        },
+        {
+          "name": "Rm factor",
+          "tier": 3
+        },
+        {
+          "name": "Initial imperfections",
+          "tier": 3,
+          "aliases": [
+            "out-of-plumbness",
+            "L/500"
+          ]
+        },
+        {
+          "name": "Leaning column",
+          "tier": 3,
+          "aliases": [
+            "gravity column"
+          ]
+        },
+        {
+          "name": "First-order analysis method",
+          "tier": 4
+        },
+        {
+          "name": "Rigorous second-order analysis",
+          "tier": 4,
+          "aliases": [
+            "second-order analysis"
+          ]
+        },
+        {
+          "name": "Pmf",
+          "tier": 4,
+          "aliases": [
+            "Pstory"
+          ]
+        },
+        {
+          "name": "Story drift ratio",
+          "tier": 4,
+          "aliases": [
+            "drift ratio"
+          ]
+        },
+        {
+          "name": "Inelastic stiffness reduction factor",
+          "tier": 4,
+          "aliases": [
+            "tau a"
+          ]
+        },
+        {
+          "name": "Biaxial bending",
+          "tier": 4,
+          "aliases": [
+            "Mrx and Mry"
+          ]
+        },
+        {
+          "name": "Lean-on bracing",
+          "tier": 5,
+          "aliases": [
+            "lean-on"
+          ]
+        },
+        {
+          "name": "Story buckling",
+          "tier": 5
+        },
+        {
+          "name": "Yura's bracing method",
+          "tier": 5,
+          "aliases": [
+            "Yura"
+          ]
+        },
+        {
+          "name": "LeMessurier's method",
+          "tier": 5,
+          "aliases": [
+            "LeMessurier"
+          ]
+        },
+        {
+          "name": "Ratio of second-order to first-order drift",
+          "tier": 5,
+          "aliases": [
+            "1.5 drift ratio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-bolt-hole-type-hole-layout",
+      "topic": "structural-design",
+      "text": "Name a bolt hole type or hole layout term in AISC",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Standard hole",
+          "tier": 0,
+          "aliases": [
+            "STD",
+            "standard"
+          ]
+        },
+        {
+          "name": "Oversized hole",
+          "tier": 0,
+          "aliases": [
+            "OVS",
+            "oversized"
+          ]
+        },
+        {
+          "name": "Short-slotted hole",
+          "tier": 2,
+          "aliases": [
+            "SSL",
+            "short slotted"
+          ]
+        },
+        {
+          "name": "Long-slotted hole",
+          "tier": 2,
+          "aliases": [
+            "LSL",
+            "long slotted"
+          ]
+        },
+        {
+          "name": "Net area",
+          "tier": 2,
+          "aliases": [
+            "An"
+          ]
+        },
+        {
+          "name": "Gage",
+          "tier": 2,
+          "aliases": [
+            "gage distance",
+            "g"
+          ]
+        },
+        {
+          "name": "Pitch",
+          "tier": 2,
+          "aliases": [
+            "s"
+          ]
+        },
+        {
+          "name": "Stagger",
+          "tier": 2,
+          "aliases": [
+            "staggered holes"
+          ]
+        },
+        {
+          "name": "Edge distance",
+          "tier": 3,
+          "aliases": [
+            "Le"
+          ]
+        },
+        {
+          "name": "Clear distance",
+          "tier": 3,
+          "aliases": [
+            "lc"
+          ]
+        },
+        {
+          "name": "Bolt spacing",
+          "tier": 3,
+          "aliases": [
+            "spacing"
+          ]
+        },
+        {
+          "name": "Effective net area",
+          "tier": 3,
+          "aliases": [
+            "Ae"
+          ]
+        },
+        {
+          "name": "Net width",
+          "tier": 3,
+          "aliases": [
+            "wn"
+          ]
+        },
+        {
+          "name": "Punched holes",
+          "tier": 4
+        },
+        {
+          "name": "Drilled holes",
+          "tier": 4
+        },
+        {
+          "name": "Sub-punched and reamed",
+          "tier": 4,
+          "aliases": [
+            "sub-punched"
+          ]
+        },
+        {
+          "name": "Thermally cut holes",
+          "tier": 4,
+          "aliases": [
+            "torch-cut holes"
+          ]
+        },
+        {
+          "name": "Hole damage allowance",
+          "tier": 4
+        },
+        {
+          "name": "Slots perpendicular to the load",
+          "tier": 5,
+          "aliases": [
+            "perpendicular slots"
+          ]
+        },
+        {
+          "name": "Slots parallel to the load",
+          "tier": 5,
+          "aliases": [
+            "parallel slots"
+          ]
+        },
+        {
+          "name": "Chain of holes",
+          "tier": 5,
+          "aliases": [
+            "failure path"
+          ]
+        }
+      ]
+    }
+  ]
+}

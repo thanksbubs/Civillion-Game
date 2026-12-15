@@ -1,0 +1,245 @@
+import { describe, expect, it } from "vitest";
+import { leftovers, match, type MatchResult } from "../../src/engine/match.ts";
+import { mk } from "./helpers.ts";
+
+const name = (r: MatchResult) => (r.kind === "match" || r.kind === "duplicate" ? r.answer.name : r.kind);
+
+const fluids = mk("Name a dimensionless number used in fluid mechanics", [
+  "Reynolds number|Re",
+  "Mach number|Ma",
+  "Froude number|Fr;Drag coefficient|Cd",
+  "Euler number|Eu;Weber number|We",
+  "Cauchy number;Prandtl number|Pr",
+  "Bond number|Eotvos number;Knudsen number|Kn",
+]);
+const clay = mk("Name a clay mineral", [
+  "Kaolinite",
+  "Montmorillonite|smectite",
+  "Illite",
+  "Chlorite;Vermiculite",
+  "Halloysite;Attapulgite|palygorskite",
+  "Sepiolite;Allophane",
+]);
+const steel = mk("Name a buckling or stability limit state in steel design", [
+  "Flexural buckling|column buckling;Local buckling",
+  "Lateral-torsional buckling|LTB|lateral torsional buckling",
+  "Torsional buckling;Flange local buckling|FLB",
+  "Web local buckling|WLB;Flexural-torsional buckling|FTB",
+  "Web crippling;Web sidesway buckling",
+  "Distortional buckling;Panel zone shear",
+]);
+const flow = mk("Name a device that measures flow rate", [
+  "Venturi meter|venturi tube",
+  "Orifice meter|orifice plate",
+  "Pitot tube",
+  "Venturi flume;Magnetic flowmeter|mag meter",
+  "Parshall flume;Coriolis flowmeter",
+  "Dall tube;Elbow meter",
+]);
+const concrete = mk("Name a concrete mix design parameter", [
+  "Water-cement ratio|w/c|water cement ratio|w/c ratio",
+  "Slump",
+  "Air content",
+  "Water-cementitious materials ratio|w/cm",
+  "Fineness modulus|FM",
+  "Paste-aggregate ratio",
+]);
+const refrig = mk("Name a refrigerant", ["R-22|HCFC-22", "R-410A", "R-134a", "R-32", "R-1234yf", "R-744|CO2"]);
+const cement = mk("Name a type of portland cement", [
+  "Type I|Type 1|ordinary portland cement",
+  "Type II|Type 2",
+  "Type III|Type 3|high early strength",
+  "Type V|Type 5|sulfate resisting",
+  "Type IV|Type 4|low heat of hydration",
+  "Type IL|portland-limestone cement",
+]);
+const loads = mk("Name a load type in ASCE 7", [
+  "Dead load|D;Live load|L",
+  "Snow load|S;Wind load|W",
+  "Earthquake load|E|seismic load",
+  "Rain load|R;Roof live load|Lr",
+  "Flood load|Fa;Ice load|Di",
+  "Self-straining load|T;Tsunami load",
+]);
+const structural = mk("Name a structural analysis method", [
+  "Moment distribution|Hardy Cross method",
+  "Slope-deflection method",
+  "Stiffness method|direct stiffness method",
+  "Force method|flexibility method",
+  "Stiffness matrix",
+  "Kani's method",
+]);
+const binders = mk("Name a type of asphalt binder or bituminous material", [
+  "Asphalt cement|AC",
+  "Cutback asphalt",
+  "Asphalt emulsion|emulsified asphalt",
+  "Polymer-modified asphalt|PMA",
+  "Rubberized asphalt|asphalt rubber",
+  "Gilsonite|uintaite|natural asphalt",
+]);
+const bolts = mk("Name a bolted-connection term", [
+  "Bolt shear",
+  "Bearing",
+  "Slip-critical",
+  "Edge distance",
+  "Width-thickness ratio|b/t",
+  "Prying action",
+]);
+
+describe("exact and alias matches", () => {
+  it.each([
+    [fluids, "Reynolds number", "Reynolds number"],
+    [fluids, "re", "Reynolds number"],
+    [fluids, "reynolds", "Reynolds number"],
+    [steel, "LTB", "Lateral-torsional buckling"],
+    [steel, "lateral torsional buckling", "Lateral-torsional buckling"],
+    [concrete, "w/c", "Water-cement ratio"],
+    [concrete, "water cement ratio", "Water-cement ratio"],
+    [concrete, "w/cm", "Water-cementitious materials ratio"],
+    [loads, "snow", "Snow load"],
+    [loads, "seismic", "Earthquake load"],
+    [cement, "type 3", "Type III"],
+    [cement, "type iii", "Type III"],
+  ])("%#: %s", (cp, input, expected) => {
+    expect(name(match(cp, input))).toBe(expected);
+  });
+});
+
+describe("typos", () => {
+  it.each([
+    [fluids, "reynlods number", "Reynolds number"],
+    [fluids, "reynods", "Reynolds number"],
+    [clay, "montmorrilonite", "Montmorillonite"],
+    [clay, "kaolonite", "Kaolinite"],
+    [steel, "lateral torsinal bukling", "Lateral-torsional buckling"],
+    [steel, "flexural torsinal buckling", "Flexural-torsional buckling"],
+    [fluids, "prandtl", "Prandtl number"],
+    [fluids, "prandlt number", "Prandtl number"],
+  ])("%#: %s", (cp, input, expected) => {
+    expect(name(match(cp, input))).toBe(expected);
+  });
+  it("requires the first letter on fuzzy matches", () => {
+    expect(name(match(clay, "lllite"))).toBe("none");
+  });
+  it("only accepts swapped letters on 4–5 letter keys", () => {
+    const loads2 = mk("Name a load type", [
+      "Dead load",
+      "Live load",
+      "Snow load",
+      "Wind load",
+      "Flood load",
+      "Ice load",
+    ]);
+    expect(name(match(loads2, "lvie"))).toBe("Live load");
+    expect(name(match(loads2, "life"))).toBe("none");
+    expect(name(match(loads2, "food"))).toBe("none");
+    expect(name(match(loads2, "snwo"))).toBe("Snow load");
+  });
+});
+
+describe("digits, roman numerals and slashes never fuzz", () => {
+  it("R-22 is not R-32", () => {
+    expect(name(match(refrig, "R-23"))).toBe("none");
+    expect(name(match(refrig, "R 32"))).toBe("R-32");
+    expect(name(match(refrig, "r22"))).toBe("R-22");
+  });
+  it("Type I is not Type II", () => {
+    expect(name(match(cement, "type ii"))).toBe("Type II");
+    expect(name(match(cement, "type vi"))).toBe("none");
+    expect(name(match(cement, "type i"))).toBe("Type I");
+  });
+  it("b/t never fuzzes into bolt, bolt never into b/t", () => {
+    expect(name(match(bolts, "b/t"))).toBe("Width-thickness ratio");
+    expect(name(match(bolts, "bolt"))).not.toBe("Width-thickness ratio");
+  });
+});
+
+describe("partial matches", () => {
+  it("earns a multi-word answer from its distinctive word", () => {
+    expect(name(match(flow, "parshall"))).toBe("Parshall flume");
+    expect(name(match(flow, "coriolis"))).toBe("Coriolis flowmeter");
+  });
+  it("prefers the more common answer on ties", () => {
+    // "venturi" partially fits "Venturi meter" (tier 0) and "Venturi flume" (tier 3)
+    expect(name(match(flow, "venturi"))).toBe("Venturi meter");
+  });
+  it("accepts a full name with extra words", () => {
+    expect(name(match(flow, "a parshall flume device"))).toBe("Parshall flume");
+  });
+  it("treats 3+ partial hits, or only the prompt's own category words, as too vague", () => {
+    expect(name(match(flow, "meter"))).toBe("vague"); // Venturi, Orifice and Elbow meter
+    expect(name(match(steel, "buckling"))).toBe("vague"); // the prompt's own word
+    expect(name(match(steel, "web"))).toBe("none"); // too short to partially match
+  });
+  it("uses the prompt's own words as category words", () => {
+    expect(name(match(steel, "local"))).toBe("Local buckling");
+    expect(name(match(steel, "flange local"))).toBe("Flange local buckling");
+  });
+  it("lets a qualified vague word through when typed with its category word", () => {
+    const cement2 = mk("Name a type of portland or blended cement", [
+      "Type I",
+      "Type II",
+      "Type III",
+      "White portland cement",
+      "Type IV",
+      "Type V",
+    ]);
+    expect(name(match(cement2, "white"))).toBe("vague");
+    expect(name(match(cement2, "white cement"))).toBe("White portland cement");
+  });
+});
+
+describe("vague single words never award obscure answers", () => {
+  it("stiffness does not award Stiffness matrix", () => {
+    expect(name(match(structural, "stiffness"))).not.toBe("Stiffness matrix");
+  });
+  it("asphalt does not award Gilsonite", () => {
+    expect(name(match(binders, "asphalt"))).not.toBe("Gilsonite");
+    expect(name(match(binders, "natural asphalt"))).toBe("Gilsonite");
+  });
+  it("generic words return vague or none, never a match", () => {
+    for (const w of [
+      "test",
+      "method",
+      "load",
+      "number",
+      "factor",
+      "ratio",
+      "power",
+      "point",
+      "value",
+      "thing",
+      "stuff",
+    ]) {
+      for (const cp of [fluids, clay, steel, flow, concrete, loads, structural, binders, bolts]) {
+        expect(["vague", "none"]).toContain(match(cp, w).kind);
+      }
+    }
+  });
+});
+
+describe("result kinds", () => {
+  it("reports duplicates", () => {
+    const r = match(fluids, "reynolds", new Set([0]));
+    expect(r.kind).toBe("duplicate");
+  });
+  it("reports empty input", () => {
+    expect(match(fluids, "   ").kind).toBe("empty");
+    expect(match(fluids, "!!!").kind).toBe("empty");
+  });
+  it("reports none for junk", () => {
+    expect(match(fluids, "banana").kind).toBe("none");
+    expect(match(fluids, "asdfgh").kind).toBe("none");
+  });
+});
+
+describe("leftovers", () => {
+  it("lists the rarest and most common unsaid answers, never the same one twice", () => {
+    const { rare, common, total } = leftovers(fluids, new Set([0]), 5);
+    expect(total).toBe(fluids.answers.length - 1);
+    expect(rare[0]!.tier).toBe(5);
+    expect(common[0]!.tier).toBe(1);
+    const both = rare.filter((a) => common.some((c) => c.i === a.i));
+    expect(both).toEqual([]);
+  });
+});

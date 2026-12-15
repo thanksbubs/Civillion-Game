@@ -1,0 +1,317 @@
+{
+  "topic": "statics-dynamics",
+  "prompts": [
+    {
+      "id": "sta-feature-rule-shear-moment-diagrams",
+      "topic": "statics-dynamics",
+      "text": "Name a feature or rule of shear and moment diagrams",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Maximum moment",
+          "tier": 0,
+          "aliases": [
+            "max moment",
+            "peak moment",
+            "maximum bending moment",
+            "max bending moment"
+          ]
+        },
+        {
+          "name": "Zero shear",
+          "tier": 0,
+          "aliases": [
+            "shear equals zero",
+            "shear crosses zero",
+            "zero shear point",
+            "max moment at zero shear"
+          ]
+        },
+        {
+          "name": "Jump",
+          "tier": 0,
+          "aliases": [
+            "jump in shear",
+            "discontinuity",
+            "sudden jump",
+            "step",
+            "vertical jump"
+          ]
+        },
+        {
+          "name": "Area under the shear diagram",
+          "tier": 1,
+          "aliases": [
+            "area under shear diagram",
+            "area under shear",
+            "change in moment equals area under shear"
+          ]
+        },
+        {
+          "name": "Slope of the moment diagram equals shear",
+          "tier": 1,
+          "aliases": [
+            "slope equals shear",
+            "dM/dx = V",
+            "dM/dx = shear",
+            "slope of moment diagram"
+          ]
+        },
+        {
+          "name": "Area under the load diagram",
+          "tier": 2,
+          "aliases": [
+            "area under load",
+            "change in shear equals area under load",
+            "dV/dx = w",
+            "dV/dx = -w",
+            "slope of shear equals load",
+            "slope of shear diagram"
+          ]
+        },
+        {
+          "name": "Parabola",
+          "tier": 2,
+          "aliases": [
+            "parabolic",
+            "parabolic curve",
+            "second degree curve",
+            "second-order curve"
+          ]
+        },
+        {
+          "name": "Straight line",
+          "tier": 2,
+          "aliases": [
+            "linear",
+            "linear segment",
+            "sloped line"
+          ]
+        },
+        {
+          "name": "Constant shear",
+          "tier": 2,
+          "aliases": [
+            "horizontal line",
+            "flat line",
+            "constant"
+          ]
+        },
+        {
+          "name": "Inflection point",
+          "tier": 2,
+          "aliases": [
+            "point of inflection",
+            "contraflexure",
+            "point of contraflexure"
+          ]
+        },
+        {
+          "name": "Positive moment",
+          "tier": 2,
+          "aliases": [
+            "sagging",
+            "sagging moment",
+            "concave up"
+          ]
+        },
+        {
+          "name": "Negative moment",
+          "tier": 2,
+          "aliases": [
+            "hogging",
+            "hogging moment",
+            "concave down"
+          ]
+        },
+        {
+          "name": "Jump in moment from a couple",
+          "tier": 2,
+          "aliases": [
+            "moment jump",
+            "jump in moment",
+            "couple causes a jump"
+          ]
+        },
+        {
+          "name": "Cubic",
+          "tier": 2,
+          "aliases": [
+            "cubic curve",
+            "third degree curve",
+            "cubic parabola"
+          ]
+        },
+        {
+          "name": "Beam sign convention",
+          "tier": 2,
+          "aliases": [
+            "sign convention",
+            "positive shear"
+          ]
+        },
+        {
+          "name": "Zero moment at a pin or roller",
+          "tier": 2,
+          "aliases": [
+            "zero moment at supports",
+            "zero moment at the ends",
+            "moment is zero at pin"
+          ]
+        },
+        {
+          "name": "Free end",
+          "tier": 2,
+          "aliases": [
+            "zero shear and moment at free end",
+            "free end zero"
+          ]
+        },
+        {
+          "name": "Degree increases by one",
+          "tier": 3,
+          "aliases": [
+            "degree goes up by one",
+            "one degree higher"
+          ]
+        },
+        {
+          "name": "Section cut",
+          "tier": 3,
+          "aliases": [
+            "cut the beam",
+            "method of sections",
+            "internal forces at a section"
+          ]
+        },
+        {
+          "name": "Load diagram",
+          "tier": 3,
+          "aliases": [
+            "loading diagram"
+          ]
+        },
+        {
+          "name": "Elastic curve",
+          "tier": 3,
+          "aliases": [
+            "deflected shape",
+            "deflection curve"
+          ]
+        },
+        {
+          "name": "Singularity functions",
+          "tier": 3,
+          "aliases": [
+            "Macaulay brackets",
+            "discontinuity functions",
+            "Macaulay"
+          ]
+        },
+        {
+          "name": "Shear and moment equations",
+          "tier": 3,
+          "aliases": [
+            "V(x)",
+            "M(x)",
+            "shear and moment functions"
+          ]
+        },
+        {
+          "name": "Moment at a fixed support",
+          "tier": 3,
+          "aliases": [
+            "wall moment",
+            "fixed support moment"
+          ]
+        },
+        {
+          "name": "Graphical method",
+          "tier": 3,
+          "aliases": [
+            "area method",
+            "semi-graphical method"
+          ]
+        },
+        {
+          "name": "wL^2/8",
+          "tier": 3,
+          "aliases": [
+            "wl2/8",
+            "wL squared over 8"
+          ]
+        },
+        {
+          "name": "PL/4",
+          "tier": 3,
+          "aliases": [
+            "PL over 4"
+          ]
+        },
+        {
+          "name": "Relative maximum",
+          "tier": 4,
+          "aliases": [
+            "local maximum",
+            "local max"
+          ]
+        },
+        {
+          "name": "Absolute maximum moment",
+          "tier": 4,
+          "aliases": [
+            "absolute maximum",
+            "absolute max moment"
+          ]
+        },
+        {
+          "name": "Kink",
+          "tier": 4,
+          "aliases": [
+            "slope discontinuity",
+            "corner",
+            "sharp corner"
+          ]
+        },
+        {
+          "name": "Area of a parabola",
+          "tier": 4,
+          "aliases": [
+            "2/3 bh",
+            "two thirds base times height",
+            "spandrel area",
+            "1/3 bh"
+          ]
+        },
+        {
+          "name": "Moment envelope",
+          "tier": 5,
+          "aliases": [
+            "bending moment envelope",
+            "envelope"
+          ]
+        },
+        {
+          "name": "Influence line",
+          "tier": 5,
+          "aliases": [
+            "influence lines"
+          ]
+        },
+        {
+          "name": "Funicular polygon",
+          "tier": 5,
+          "aliases": [
+            "funicular",
+            "string polygon"
+          ]
+        }
+      ]
+    }
+  ]
+}

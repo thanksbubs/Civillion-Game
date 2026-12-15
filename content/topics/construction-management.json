@@ -1,0 +1,945 @@
+{
+  "topic": "construction-management",
+  "prompts": [
+    {
+      "id": "cm-construction-contract-type-project-delivery",
+      "topic": "construction-management",
+      "text": "Name a construction contract type or project delivery method",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Design-bid-build",
+          "tier": 0,
+          "aliases": [
+            "DBB"
+          ]
+        },
+        {
+          "name": "Design-build",
+          "tier": 0,
+          "aliases": [
+            "DB"
+          ]
+        },
+        {
+          "name": "Construction manager at risk",
+          "tier": 1,
+          "aliases": [
+            "CMAR",
+            "CM at risk"
+          ]
+        },
+        {
+          "name": "Lump sum",
+          "tier": 2,
+          "aliases": [
+            "stipulated sum",
+            "fixed price"
+          ]
+        },
+        {
+          "name": "Cost plus",
+          "tier": 2,
+          "aliases": [
+            "cost-plus fee",
+            "cost reimbursable"
+          ]
+        },
+        {
+          "name": "Guaranteed maximum price",
+          "tier": 2,
+          "aliases": [
+            "GMP"
+          ]
+        },
+        {
+          "name": "Time and materials",
+          "tier": 2,
+          "aliases": [
+            "T&M"
+          ]
+        },
+        {
+          "name": "Unit price contract",
+          "tier": 2,
+          "aliases": [
+            "unit price"
+          ]
+        },
+        {
+          "name": "Integrated project delivery",
+          "tier": 2,
+          "aliases": [
+            "IPD"
+          ]
+        },
+        {
+          "name": "Agency CM",
+          "tier": 2,
+          "aliases": [
+            "CM agency",
+            "construction manager as advisor"
+          ]
+        },
+        {
+          "name": "Public-private partnership",
+          "tier": 3,
+          "aliases": [
+            "P3",
+            "PPP"
+          ]
+        },
+        {
+          "name": "Design-build-operate-maintain",
+          "tier": 3,
+          "aliases": [
+            "DBOM"
+          ]
+        },
+        {
+          "name": "Progressive design-build",
+          "tier": 3,
+          "aliases": [
+            "progressive DB"
+          ]
+        },
+        {
+          "name": "Job order contracting",
+          "tier": 3,
+          "aliases": [
+            "JOC"
+          ]
+        },
+        {
+          "name": "Bridging",
+          "tier": 3
+        },
+        {
+          "name": "Multiple prime",
+          "tier": 3,
+          "aliases": [
+            "multi-prime"
+          ]
+        },
+        {
+          "name": "Turnkey",
+          "tier": 3,
+          "aliases": [
+            "EPC",
+            "engineering procurement construction"
+          ]
+        },
+        {
+          "name": "Alliance contracting",
+          "tier": 3,
+          "aliases": [
+            "alliancing"
+          ]
+        },
+        {
+          "name": "Build-operate-transfer",
+          "tier": 4,
+          "aliases": [
+            "BOT"
+          ]
+        },
+        {
+          "name": "Design-build-finance-operate-maintain",
+          "tier": 4,
+          "aliases": [
+            "DBFOM"
+          ]
+        },
+        {
+          "name": "Build-own-operate",
+          "tier": 4,
+          "aliases": [
+            "BOO"
+          ]
+        },
+        {
+          "name": "Indefinite delivery indefinite quantity",
+          "tier": 4,
+          "aliases": [
+            "IDIQ"
+          ]
+        },
+        {
+          "name": "Cost plus incentive fee",
+          "tier": 4,
+          "aliases": [
+            "CPIF"
+          ]
+        },
+        {
+          "name": "Cost plus award fee",
+          "tier": 4,
+          "aliases": [
+            "CPAF"
+          ]
+        },
+        {
+          "name": "Target cost contract",
+          "tier": 4,
+          "aliases": [
+            "target cost"
+          ]
+        },
+        {
+          "name": "Early contractor involvement",
+          "tier": 5,
+          "aliases": [
+            "ECI"
+          ]
+        },
+        {
+          "name": "Construction manager/general contractor",
+          "tier": 5,
+          "aliases": [
+            "CM/GC",
+            "CMGC"
+          ]
+        },
+        {
+          "name": "A+B bidding",
+          "tier": 5,
+          "aliases": [
+            "A plus B bidding"
+          ]
+        },
+        {
+          "name": "Lane rental",
+          "tier": 5
+        },
+        {
+          "name": "Best value procurement",
+          "tier": 5,
+          "aliases": [
+            "best value"
+          ]
+        },
+        {
+          "name": "Qualifications-based selection",
+          "tier": 5,
+          "aliases": [
+            "QBS",
+            "Brooks Act"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-document-line-item-construction-bid",
+      "topic": "construction-management",
+      "text": "Name a document or line item in a construction bid or estimate",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Drawings",
+          "tier": 0,
+          "aliases": [
+            "plans",
+            "blueprints"
+          ]
+        },
+        {
+          "name": "Specifications",
+          "tier": 0,
+          "aliases": [
+            "specs"
+          ]
+        },
+        {
+          "name": "Bid form",
+          "tier": 0,
+          "aliases": [
+            "bid",
+            "proposal"
+          ]
+        },
+        {
+          "name": "Quantity takeoff",
+          "tier": 1,
+          "aliases": [
+            "takeoff",
+            "QTO"
+          ]
+        },
+        {
+          "name": "Schedule of values",
+          "tier": 2,
+          "aliases": [
+            "SOV"
+          ]
+        },
+        {
+          "name": "Bid bond",
+          "tier": 2
+        },
+        {
+          "name": "Performance bond",
+          "tier": 2
+        },
+        {
+          "name": "Payment bond",
+          "tier": 2
+        },
+        {
+          "name": "Addendum",
+          "tier": 2,
+          "aliases": [
+            "addenda"
+          ]
+        },
+        {
+          "name": "Request for information",
+          "tier": 2,
+          "aliases": [
+            "RFI"
+          ]
+        },
+        {
+          "name": "Contingency",
+          "tier": 2
+        },
+        {
+          "name": "Overhead and profit",
+          "tier": 2,
+          "aliases": [
+            "overhead",
+            "markup"
+          ]
+        },
+        {
+          "name": "Scope of work",
+          "tier": 2,
+          "aliases": [
+            "scope"
+          ]
+        },
+        {
+          "name": "Unit prices",
+          "tier": 2
+        },
+        {
+          "name": "Bid alternates",
+          "tier": 2,
+          "aliases": [
+            "alternates"
+          ]
+        },
+        {
+          "name": "Allowances",
+          "tier": 2,
+          "aliases": [
+            "allowance"
+          ]
+        },
+        {
+          "name": "Invitation to bid",
+          "tier": 3,
+          "aliases": [
+            "ITB",
+            "request for proposal",
+            "RFP"
+          ]
+        },
+        {
+          "name": "Bid tabulation",
+          "tier": 3,
+          "aliases": [
+            "bid tab",
+            "bid leveling"
+          ]
+        },
+        {
+          "name": "Subcontractor quotes",
+          "tier": 3,
+          "aliases": [
+            "sub bids"
+          ]
+        },
+        {
+          "name": "Exclusions",
+          "tier": 3,
+          "aliases": [
+            "clarifications",
+            "qualifications"
+          ]
+        },
+        {
+          "name": "General conditions",
+          "tier": 3,
+          "aliases": [
+            "general requirements"
+          ]
+        },
+        {
+          "name": "Labor rates",
+          "tier": 3,
+          "aliases": [
+            "crew rates",
+            "productivity rates"
+          ]
+        },
+        {
+          "name": "Escalation",
+          "tier": 3
+        },
+        {
+          "name": "Value engineering",
+          "tier": 3,
+          "aliases": [
+            "VE"
+          ]
+        },
+        {
+          "name": "Instructions to bidders",
+          "tier": 3
+        },
+        {
+          "name": "Pre-bid meeting",
+          "tier": 3,
+          "aliases": [
+            "pre-bid conference"
+          ]
+        },
+        {
+          "name": "Mobilization",
+          "tier": 3
+        },
+        {
+          "name": "CSI MasterFormat",
+          "tier": 3,
+          "aliases": [
+            "MasterFormat"
+          ]
+        },
+        {
+          "name": "Prevailing wage",
+          "tier": 4,
+          "aliases": [
+            "Davis-Bacon wages"
+          ]
+        },
+        {
+          "name": "DBE participation",
+          "tier": 4,
+          "aliases": [
+            "DBE",
+            "MBE",
+            "WBE"
+          ]
+        },
+        {
+          "name": "Builder's risk insurance",
+          "tier": 4,
+          "aliases": [
+            "builder's risk"
+          ]
+        },
+        {
+          "name": "Liquidated damages",
+          "tier": 4,
+          "aliases": [
+            "LDs"
+          ]
+        },
+        {
+          "name": "Retainage",
+          "tier": 4
+        },
+        {
+          "name": "RSMeans",
+          "tier": 4,
+          "aliases": [
+            "RS Means",
+            "cost database"
+          ]
+        },
+        {
+          "name": "Plan holders list",
+          "tier": 4,
+          "aliases": [
+            "plan room"
+          ]
+        },
+        {
+          "name": "Square foot estimate",
+          "tier": 4,
+          "aliases": [
+            "parametric estimate",
+            "order of magnitude"
+          ]
+        },
+        {
+          "name": "UniFormat",
+          "tier": 4,
+          "aliases": [
+            "assemblies estimate"
+          ]
+        },
+        {
+          "name": "Non-collusion affidavit",
+          "tier": 5
+        },
+        {
+          "name": "Subcontractor default insurance",
+          "tier": 5,
+          "aliases": [
+            "SDI"
+          ]
+        },
+        {
+          "name": "Lien waiver",
+          "tier": 5
+        },
+        {
+          "name": "Certified payroll",
+          "tier": 5
+        },
+        {
+          "name": "Buy America",
+          "tier": 5,
+          "aliases": [
+            "Buy American"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-type-construction-drawing-view",
+      "topic": "construction-management",
+      "text": "Name a type of construction drawing or view",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Plan",
+          "tier": 0,
+          "aliases": [
+            "floor plan"
+          ]
+        },
+        {
+          "name": "Elevation",
+          "tier": 0
+        },
+        {
+          "name": "Section",
+          "tier": 0,
+          "aliases": [
+            "cross section"
+          ]
+        },
+        {
+          "name": "Detail",
+          "tier": 1,
+          "aliases": [
+            "details"
+          ]
+        },
+        {
+          "name": "Site plan",
+          "tier": 2
+        },
+        {
+          "name": "Foundation plan",
+          "tier": 2
+        },
+        {
+          "name": "Framing plan",
+          "tier": 2
+        },
+        {
+          "name": "Shop drawings",
+          "tier": 2,
+          "aliases": [
+            "shop drawing"
+          ]
+        },
+        {
+          "name": "As-built drawings",
+          "tier": 2,
+          "aliases": [
+            "as-builts",
+            "record drawings"
+          ]
+        },
+        {
+          "name": "Isometric",
+          "tier": 2,
+          "aliases": [
+            "isometric view"
+          ]
+        },
+        {
+          "name": "Plan and profile",
+          "tier": 2,
+          "aliases": [
+            "profile"
+          ]
+        },
+        {
+          "name": "Roof plan",
+          "tier": 2
+        },
+        {
+          "name": "Schedules",
+          "tier": 2,
+          "aliases": [
+            "schedule"
+          ]
+        },
+        {
+          "name": "Reflected ceiling plan",
+          "tier": 2,
+          "aliases": [
+            "RCP"
+          ]
+        },
+        {
+          "name": "Grading plan",
+          "tier": 3
+        },
+        {
+          "name": "Erection drawings",
+          "tier": 3,
+          "aliases": [
+            "erection plan"
+          ]
+        },
+        {
+          "name": "Rebar placing drawings",
+          "tier": 3,
+          "aliases": [
+            "placing drawings",
+            "bar bending schedule"
+          ]
+        },
+        {
+          "name": "Topographic survey",
+          "tier": 3,
+          "aliases": [
+            "boundary survey",
+            "survey"
+          ]
+        },
+        {
+          "name": "Demolition plan",
+          "tier": 3
+        },
+        {
+          "name": "Utility plan",
+          "tier": 3
+        },
+        {
+          "name": "Erosion and sediment control plan",
+          "tier": 3,
+          "aliases": [
+            "SWPPP"
+          ]
+        },
+        {
+          "name": "MEP drawings",
+          "tier": 3,
+          "aliases": [
+            "mechanical drawings"
+          ]
+        },
+        {
+          "name": "General notes",
+          "tier": 3,
+          "aliases": [
+            "structural general notes"
+          ]
+        },
+        {
+          "name": "Cover sheet",
+          "tier": 3,
+          "aliases": [
+            "title sheet"
+          ]
+        },
+        {
+          "name": "Axonometric",
+          "tier": 4,
+          "aliases": [
+            "oblique projection"
+          ]
+        },
+        {
+          "name": "Exploded view",
+          "tier": 4
+        },
+        {
+          "name": "Wall section",
+          "tier": 4
+        },
+        {
+          "name": "Enlarged plan",
+          "tier": 4
+        },
+        {
+          "name": "BIM coordination drawings",
+          "tier": 4,
+          "aliases": [
+            "coordination drawings",
+            "clash detection"
+          ]
+        },
+        {
+          "name": "Key plan",
+          "tier": 4
+        },
+        {
+          "name": "Keynotes",
+          "tier": 4
+        },
+        {
+          "name": "Traffic control plan",
+          "tier": 4,
+          "aliases": [
+            "maintenance of traffic",
+            "MOT plan",
+            "phasing plan"
+          ]
+        },
+        {
+          "name": "Typical section",
+          "tier": 4
+        },
+        {
+          "name": "Cyanotype blueprint",
+          "tier": 5,
+          "aliases": [
+            "cyanotype"
+          ]
+        },
+        {
+          "name": "Diazo print",
+          "tier": 5,
+          "aliases": [
+            "whiteprint"
+          ]
+        },
+        {
+          "name": "Sepia print",
+          "tier": 5,
+          "aliases": [
+            "sepia"
+          ]
+        },
+        {
+          "name": "Vellum",
+          "tier": 5,
+          "aliases": [
+            "Mylar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-green-building-sustainability-rating-system",
+      "topic": "construction-management",
+      "text": "Name a green building or sustainability rating system or tool",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "LEED",
+          "tier": 0
+        },
+        {
+          "name": "Envision",
+          "tier": 1
+        },
+        {
+          "name": "Energy Star",
+          "tier": 2
+        },
+        {
+          "name": "BREEAM",
+          "tier": 2
+        },
+        {
+          "name": "Passive House",
+          "tier": 2,
+          "aliases": [
+            "Passivhaus",
+            "PHIUS"
+          ]
+        },
+        {
+          "name": "WELL Building Standard",
+          "tier": 2,
+          "aliases": [
+            "WELL"
+          ]
+        },
+        {
+          "name": "Living Building Challenge",
+          "tier": 2,
+          "aliases": [
+            "LBC"
+          ]
+        },
+        {
+          "name": "Green Globes",
+          "tier": 2
+        },
+        {
+          "name": "Net zero energy",
+          "tier": 2,
+          "aliases": [
+            "net zero",
+            "zero energy building"
+          ]
+        },
+        {
+          "name": "Greenroads",
+          "tier": 3
+        },
+        {
+          "name": "FHWA INVEST",
+          "tier": 3,
+          "aliases": [
+            "INVEST"
+          ]
+        },
+        {
+          "name": "SITES",
+          "tier": 3
+        },
+        {
+          "name": "Environmental product declaration",
+          "tier": 3,
+          "aliases": [
+            "EPD"
+          ]
+        },
+        {
+          "name": "Life cycle assessment",
+          "tier": 3,
+          "aliases": [
+            "LCA"
+          ]
+        },
+        {
+          "name": "EC3",
+          "tier": 3,
+          "aliases": [
+            "embodied carbon calculator",
+            "embodied carbon"
+          ]
+        },
+        {
+          "name": "Fitwel",
+          "tier": 3
+        },
+        {
+          "name": "Parksmart",
+          "tier": 3
+        },
+        {
+          "name": "TRUE zero waste",
+          "tier": 3,
+          "aliases": [
+            "TRUE"
+          ]
+        },
+        {
+          "name": "Architecture 2030",
+          "tier": 3,
+          "aliases": [
+            "2030 Challenge"
+          ]
+        },
+        {
+          "name": "CASBEE",
+          "tier": 4
+        },
+        {
+          "name": "Green Star",
+          "tier": 4
+        },
+        {
+          "name": "DGNB",
+          "tier": 4
+        },
+        {
+          "name": "HQE",
+          "tier": 4
+        },
+        {
+          "name": "EDGE",
+          "tier": 4
+        },
+        {
+          "name": "NABERS",
+          "tier": 4
+        },
+        {
+          "name": "BEAM Plus",
+          "tier": 4
+        },
+        {
+          "name": "Green Mark",
+          "tier": 4
+        },
+        {
+          "name": "IgCC",
+          "tier": 4,
+          "aliases": [
+            "International Green Construction Code",
+            "ASHRAE 189.1"
+          ]
+        },
+        {
+          "name": "CEEQUAL",
+          "tier": 4
+        },
+        {
+          "name": "China Three Star",
+          "tier": 5,
+          "aliases": [
+            "Green Building Label"
+          ]
+        },
+        {
+          "name": "Estidama",
+          "tier": 5,
+          "aliases": [
+            "Pearl Rating System"
+          ]
+        },
+        {
+          "name": "Minergie",
+          "tier": 5
+        },
+        {
+          "name": "GRIHA",
+          "tier": 5
+        },
+        {
+          "name": "LOTUS",
+          "tier": 5
+        }
+      ]
+    }
+  ]
+}

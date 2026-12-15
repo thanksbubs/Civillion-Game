@@ -1,0 +1,824 @@
+{
+  "topic": "codes-standards",
+  "prompts": [
+    {
+      "id": "cod-action-element-gets-own-strength",
+      "topic": "codes-standards",
+      "text": "Name an action or element that gets its own strength reduction factor (phi) in ACI 318",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Flexure",
+          "tier": 0,
+          "aliases": [
+            "tension-controlled",
+            "bending"
+          ]
+        },
+        {
+          "name": "Shear",
+          "tier": 0
+        },
+        {
+          "name": "Compression",
+          "tier": 1,
+          "aliases": [
+            "axial compression",
+            "compression-controlled",
+            "columns"
+          ]
+        },
+        {
+          "name": "Torsion",
+          "tier": 2
+        },
+        {
+          "name": "Tied columns",
+          "tier": 2,
+          "aliases": [
+            "tied"
+          ]
+        },
+        {
+          "name": "Spiral columns",
+          "tier": 2,
+          "aliases": [
+            "spiral",
+            "spirally reinforced"
+          ]
+        },
+        {
+          "name": "Bearing",
+          "tier": 2,
+          "aliases": [
+            "bearing on concrete"
+          ]
+        },
+        {
+          "name": "Plain concrete",
+          "tier": 3,
+          "aliases": [
+            "structural plain concrete",
+            "unreinforced concrete"
+          ]
+        },
+        {
+          "name": "Strut-and-tie models",
+          "tier": 3,
+          "aliases": [
+            "strut and tie",
+            "struts and ties"
+          ]
+        },
+        {
+          "name": "Post-tensioned anchorage zones",
+          "tier": 3,
+          "aliases": [
+            "anchorage zones"
+          ]
+        },
+        {
+          "name": "Brackets and corbels",
+          "tier": 3,
+          "aliases": [
+            "corbels",
+            "brackets"
+          ]
+        },
+        {
+          "name": "Anchors",
+          "tier": 4,
+          "aliases": [
+            "anchoring to concrete"
+          ]
+        },
+        {
+          "name": "Beam-column joints",
+          "tier": 4,
+          "aliases": [
+            "joints"
+          ]
+        },
+        {
+          "name": "Seismic shear",
+          "tier": 4,
+          "aliases": [
+            "shear in special moment frames"
+          ]
+        },
+        {
+          "name": "Precast connections",
+          "tier": 4
+        },
+        {
+          "name": "Diaphragms",
+          "tier": 5
+        },
+        {
+          "name": "Pretensioned strand development",
+          "tier": 5,
+          "aliases": [
+            "strand development"
+          ]
+        },
+        {
+          "name": "Coupling beams",
+          "tier": 5
+        },
+        {
+          "name": "Diagonal reinforcement",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "cod-astm-specification-structural-steel-bolts",
+      "topic": "codes-standards",
+      "text": "Name an ASTM specification used for structural steel, bolts or rebar",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "A992",
+          "tier": 0
+        },
+        {
+          "name": "A36",
+          "tier": 0
+        },
+        {
+          "name": "A572",
+          "tier": 1,
+          "aliases": [
+            "A572 Grade 50"
+          ]
+        },
+        {
+          "name": "A500",
+          "tier": 2,
+          "aliases": [
+            "A500 Grade C",
+            "A500 Grade B"
+          ]
+        },
+        {
+          "name": "A325",
+          "tier": 2,
+          "aliases": [
+            "F3125 Grade A325"
+          ]
+        },
+        {
+          "name": "A490",
+          "tier": 2,
+          "aliases": [
+            "F3125 Grade A490"
+          ]
+        },
+        {
+          "name": "A53",
+          "tier": 2,
+          "aliases": [
+            "A53 Grade B"
+          ]
+        },
+        {
+          "name": "A307",
+          "tier": 2
+        },
+        {
+          "name": "A588",
+          "tier": 3
+        },
+        {
+          "name": "A709",
+          "tier": 3
+        },
+        {
+          "name": "A1085",
+          "tier": 3
+        },
+        {
+          "name": "A615",
+          "tier": 3
+        },
+        {
+          "name": "A706",
+          "tier": 3
+        },
+        {
+          "name": "A913",
+          "tier": 3
+        },
+        {
+          "name": "F1852",
+          "tier": 3
+        },
+        {
+          "name": "F3125",
+          "tier": 3
+        },
+        {
+          "name": "A563",
+          "tier": 3
+        },
+        {
+          "name": "F436",
+          "tier": 3
+        },
+        {
+          "name": "A529",
+          "tier": 3
+        },
+        {
+          "name": "A242",
+          "tier": 3
+        },
+        {
+          "name": "A847",
+          "tier": 4
+        },
+        {
+          "name": "A618",
+          "tier": 4
+        },
+        {
+          "name": "A1011",
+          "tier": 4
+        },
+        {
+          "name": "A1008",
+          "tier": 4
+        },
+        {
+          "name": "A653",
+          "tier": 4
+        },
+        {
+          "name": "A123",
+          "tier": 4
+        },
+        {
+          "name": "A153",
+          "tier": 4
+        },
+        {
+          "name": "F1554",
+          "tier": 4
+        },
+        {
+          "name": "A449",
+          "tier": 4
+        },
+        {
+          "name": "A514",
+          "tier": 4
+        },
+        {
+          "name": "A606",
+          "tier": 4
+        },
+        {
+          "name": "F2280",
+          "tier": 4
+        },
+        {
+          "name": "F3148",
+          "tier": 4
+        },
+        {
+          "name": "A416",
+          "tier": 4
+        },
+        {
+          "name": "A1035",
+          "tier": 4
+        },
+        {
+          "name": "A6",
+          "tier": 5
+        },
+        {
+          "name": "A370",
+          "tier": 5
+        },
+        {
+          "name": "A673",
+          "tier": 5
+        },
+        {
+          "name": "A1043",
+          "tier": 5
+        },
+        {
+          "name": "A1066",
+          "tier": 5
+        },
+        {
+          "name": "A108",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "cod-load-type-asce-7-load",
+      "topic": "codes-standards",
+      "text": "Name a load type in ASCE 7 load combinations, by name or symbol",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Dead load",
+          "tier": 0,
+          "aliases": [
+            "D"
+          ]
+        },
+        {
+          "name": "Live load",
+          "tier": 0,
+          "aliases": [
+            "L"
+          ]
+        },
+        {
+          "name": "Snow load",
+          "tier": 1,
+          "aliases": [
+            "S"
+          ]
+        },
+        {
+          "name": "Wind load",
+          "tier": 1,
+          "aliases": [
+            "W"
+          ]
+        },
+        {
+          "name": "Roof live load",
+          "tier": 2,
+          "aliases": [
+            "Lr"
+          ]
+        },
+        {
+          "name": "Rain load",
+          "tier": 2,
+          "aliases": [
+            "R"
+          ]
+        },
+        {
+          "name": "Earthquake load",
+          "tier": 2,
+          "aliases": [
+            "seismic load",
+            "E"
+          ]
+        },
+        {
+          "name": "Lateral earth pressure",
+          "tier": 3,
+          "aliases": [
+            "H",
+            "soil pressure"
+          ]
+        },
+        {
+          "name": "Fluid pressure",
+          "tier": 3,
+          "aliases": [
+            "F",
+            "fluid load"
+          ]
+        },
+        {
+          "name": "Self-straining load",
+          "tier": 3,
+          "aliases": [
+            "T",
+            "temperature load",
+            "thermal"
+          ]
+        },
+        {
+          "name": "Flood load",
+          "tier": 3,
+          "aliases": [
+            "Fa",
+            "flood"
+          ]
+        },
+        {
+          "name": "Ice load",
+          "tier": 4,
+          "aliases": [
+            "Di",
+            "atmospheric ice"
+          ]
+        },
+        {
+          "name": "Wind-on-ice",
+          "tier": 4,
+          "aliases": [
+            "Wi"
+          ]
+        },
+        {
+          "name": "Tsunami load",
+          "tier": 4,
+          "aliases": [
+            "tsunami"
+          ]
+        },
+        {
+          "name": "Horizontal seismic effect",
+          "tier": 4,
+          "aliases": [
+            "Eh"
+          ]
+        },
+        {
+          "name": "Vertical seismic effect",
+          "tier": 4,
+          "aliases": [
+            "Ev"
+          ]
+        },
+        {
+          "name": "Seismic load with overstrength",
+          "tier": 4,
+          "aliases": [
+            "Emh",
+            "omega 0"
+          ]
+        },
+        {
+          "name": "Extraordinary event load",
+          "tier": 5,
+          "aliases": [
+            "Ak",
+            "extraordinary event"
+          ]
+        },
+        {
+          "name": "Ponding load",
+          "tier": 5,
+          "aliases": [
+            "ponding"
+          ]
+        },
+        {
+          "name": "Snow drift",
+          "tier": 5,
+          "aliases": [
+            "drift"
+          ]
+        },
+        {
+          "name": "Impact load",
+          "tier": 5,
+          "aliases": [
+            "impact"
+          ]
+        },
+        {
+          "name": "Construction loads",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "cod-building-code-design-standard-us",
+      "topic": "codes-standards",
+      "text": "Name a building code or design standard used in US practice",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "IBC",
+          "tier": 0,
+          "aliases": [
+            "International Building Code"
+          ]
+        },
+        {
+          "name": "ACI 318",
+          "tier": 0
+        },
+        {
+          "name": "AISC 360",
+          "tier": 0,
+          "aliases": [
+            "AISC Specification",
+            "AISC Manual",
+            "Steel Construction Manual"
+          ]
+        },
+        {
+          "name": "ASCE 7",
+          "tier": 0
+        },
+        {
+          "name": "AASHTO LRFD",
+          "tier": 1,
+          "aliases": [
+            "AASHTO LRFD Bridge Design Specifications"
+          ]
+        },
+        {
+          "name": "NDS",
+          "tier": 2,
+          "aliases": [
+            "National Design Specification for Wood Construction"
+          ]
+        },
+        {
+          "name": "IRC",
+          "tier": 2,
+          "aliases": [
+            "International Residential Code"
+          ]
+        },
+        {
+          "name": "TMS 402",
+          "tier": 2,
+          "aliases": [
+            "masonry code",
+            "ACI 530"
+          ]
+        },
+        {
+          "name": "AWS D1.1",
+          "tier": 2,
+          "aliases": [
+            "structural welding code"
+          ]
+        },
+        {
+          "name": "ACI 301",
+          "tier": 2
+        },
+        {
+          "name": "OSHA 1926",
+          "tier": 2,
+          "aliases": [
+            "OSHA construction standards"
+          ]
+        },
+        {
+          "name": "NFPA 13",
+          "tier": 2,
+          "aliases": [
+            "NFPA 101",
+            "NFPA",
+            "life safety code"
+          ]
+        },
+        {
+          "name": "ADA Standards",
+          "tier": 2,
+          "aliases": [
+            "ADA"
+          ]
+        },
+        {
+          "name": "MUTCD",
+          "tier": 2
+        },
+        {
+          "name": "ACI 350",
+          "tier": 3
+        },
+        {
+          "name": "ACI 117",
+          "tier": 3
+        },
+        {
+          "name": "ACI 347",
+          "tier": 3
+        },
+        {
+          "name": "ACI 315",
+          "tier": 3,
+          "aliases": [
+            "ACI Detailing Manual",
+            "SP-66"
+          ]
+        },
+        {
+          "name": "ACI 562",
+          "tier": 3
+        },
+        {
+          "name": "AISI S100",
+          "tier": 3
+        },
+        {
+          "name": "RCSC Specification",
+          "tier": 3,
+          "aliases": [
+            "RCSC"
+          ]
+        },
+        {
+          "name": "AISC 341",
+          "tier": 3
+        },
+        {
+          "name": "AISC 358",
+          "tier": 3
+        },
+        {
+          "name": "ASCE 41",
+          "tier": 3
+        },
+        {
+          "name": "ASCE 37",
+          "tier": 3
+        },
+        {
+          "name": "AWWA D100",
+          "tier": 3
+        },
+        {
+          "name": "API 650",
+          "tier": 3
+        },
+        {
+          "name": "AREMA Manual",
+          "tier": 3,
+          "aliases": [
+            "AREMA"
+          ]
+        },
+        {
+          "name": "SDI standards",
+          "tier": 3,
+          "aliases": [
+            "SDI"
+          ]
+        },
+        {
+          "name": "SJI specifications",
+          "tier": 3,
+          "aliases": [
+            "SJI"
+          ]
+        },
+        {
+          "name": "ICC-ES evaluation report",
+          "tier": 3,
+          "aliases": [
+            "ESR"
+          ]
+        },
+        {
+          "name": "AWS D1.4",
+          "tier": 4
+        },
+        {
+          "name": "AWS D1.5",
+          "tier": 4
+        },
+        {
+          "name": "ASCE 24",
+          "tier": 4
+        },
+        {
+          "name": "ACI 207",
+          "tier": 4
+        },
+        {
+          "name": "ACI 302",
+          "tier": 4
+        },
+        {
+          "name": "ACI 305",
+          "tier": 4
+        },
+        {
+          "name": "ACI 306",
+          "tier": 4
+        },
+        {
+          "name": "ACI 211",
+          "tier": 4
+        },
+        {
+          "name": "ACI 440",
+          "tier": 4
+        },
+        {
+          "name": "PCI Design Handbook",
+          "tier": 4,
+          "aliases": [
+            "PCI handbook"
+          ]
+        },
+        {
+          "name": "FEMA P-58",
+          "tier": 4,
+          "aliases": [
+            "FEMA P-695"
+          ]
+        },
+        {
+          "name": "ATC-40",
+          "tier": 4
+        },
+        {
+          "name": "IEBC",
+          "tier": 4,
+          "aliases": [
+            "International Existing Building Code"
+          ]
+        },
+        {
+          "name": "IECC",
+          "tier": 4
+        },
+        {
+          "name": "Eurocode",
+          "tier": 4,
+          "aliases": [
+            "EN 1992",
+            "EN 1993"
+          ]
+        },
+        {
+          "name": "CSA A23.3",
+          "tier": 4,
+          "aliases": [
+            "CSA S16"
+          ]
+        },
+        {
+          "name": "National Building Code of Canada",
+          "tier": 4,
+          "aliases": [
+            "NBCC"
+          ]
+        },
+        {
+          "name": "Uniform Building Code",
+          "tier": 4,
+          "aliases": [
+            "UBC"
+          ]
+        },
+        {
+          "name": "NYC Building Code",
+          "tier": 4
+        },
+        {
+          "name": "780 CMR",
+          "tier": 5,
+          "aliases": [
+            "Massachusetts State Building Code"
+          ]
+        },
+        {
+          "name": "AISC 303",
+          "tier": 5,
+          "aliases": [
+            "Code of Standard Practice"
+          ]
+        },
+        {
+          "name": "ASCE 8",
+          "tier": 5
+        },
+        {
+          "name": "ASCE 19",
+          "tier": 5
+        },
+        {
+          "name": "AISC 370",
+          "tier": 5
+        },
+        {
+          "name": "ACI 349",
+          "tier": 5
+        },
+        {
+          "name": "BOCA",
+          "tier": 5
+        },
+        {
+          "name": "Ten State Standards",
+          "tier": 5,
+          "aliases": [
+            "Recommended Standards for Water Works"
+          ]
+        }
+      ]
+    }
+  ]
+}

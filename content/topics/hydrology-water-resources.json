@@ -1,0 +1,560 @@
+{
+  "topic": "hydrology-water-resources",
+  "prompts": [
+    {
+      "id": "hyd-type-dam",
+      "topic": "hydrology-water-resources",
+      "text": "Name a type of dam",
+      "difficulty": "fe",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Gravity dam",
+          "tier": 0,
+          "aliases": [
+            "concrete gravity"
+          ]
+        },
+        {
+          "name": "Arch dam",
+          "tier": 0
+        },
+        {
+          "name": "Earthfill dam",
+          "tier": 0,
+          "aliases": [
+            "earth dam",
+            "embankment dam",
+            "earthen dam"
+          ]
+        },
+        {
+          "name": "Rockfill dam",
+          "tier": 1,
+          "aliases": [
+            "rock-fill dam"
+          ]
+        },
+        {
+          "name": "Buttress dam",
+          "tier": 2
+        },
+        {
+          "name": "Arch-gravity dam",
+          "tier": 2,
+          "aliases": [
+            "arch gravity"
+          ]
+        },
+        {
+          "name": "Roller-compacted concrete dam",
+          "tier": 2,
+          "aliases": [
+            "RCC dam"
+          ]
+        },
+        {
+          "name": "Cofferdam",
+          "tier": 2
+        },
+        {
+          "name": "Tailings dam",
+          "tier": 2
+        },
+        {
+          "name": "Diversion dam",
+          "tier": 2
+        },
+        {
+          "name": "Check dam",
+          "tier": 2
+        },
+        {
+          "name": "Concrete-faced rockfill dam",
+          "tier": 3,
+          "aliases": [
+            "CFRD"
+          ]
+        },
+        {
+          "name": "Multiple-arch dam",
+          "tier": 3,
+          "aliases": [
+            "multiple arch"
+          ]
+        },
+        {
+          "name": "Double-curvature arch dam",
+          "tier": 3,
+          "aliases": [
+            "cupola dam",
+            "dome dam"
+          ]
+        },
+        {
+          "name": "Hydraulic fill dam",
+          "tier": 3
+        },
+        {
+          "name": "Zoned earthfill dam",
+          "tier": 3,
+          "aliases": [
+            "zoned embankment"
+          ]
+        },
+        {
+          "name": "Homogeneous earth dam",
+          "tier": 3,
+          "aliases": [
+            "homogeneous"
+          ]
+        },
+        {
+          "name": "Timber crib dam",
+          "tier": 3,
+          "aliases": [
+            "timber dam",
+            "crib dam"
+          ]
+        },
+        {
+          "name": "Masonry dam",
+          "tier": 3
+        },
+        {
+          "name": "Steel dam",
+          "tier": 3
+        },
+        {
+          "name": "Saddle dam",
+          "tier": 3,
+          "aliases": [
+            "saddle dike"
+          ]
+        },
+        {
+          "name": "Beaver dam",
+          "tier": 3
+        },
+        {
+          "name": "Asphalt-core dam",
+          "tier": 4,
+          "aliases": [
+            "asphalt core rockfill"
+          ]
+        },
+        {
+          "name": "Inflatable dam",
+          "tier": 4,
+          "aliases": [
+            "rubber dam"
+          ]
+        },
+        {
+          "name": "Hardfill dam",
+          "tier": 4,
+          "aliases": [
+            "faced symmetrical hardfill"
+          ]
+        },
+        {
+          "name": "Landslide dam",
+          "tier": 4
+        },
+        {
+          "name": "Moraine dam",
+          "tier": 4,
+          "aliases": [
+            "glacial moraine dam"
+          ]
+        },
+        {
+          "name": "Detention dam",
+          "tier": 4,
+          "aliases": [
+            "dry dam",
+            "flood control dam"
+          ]
+        },
+        {
+          "name": "Upstream tailings dam",
+          "tier": 4
+        },
+        {
+          "name": "Centerline tailings dam",
+          "tier": 4
+        },
+        {
+          "name": "Hollow gravity dam",
+          "tier": 5
+        },
+        {
+          "name": "Gabion dam",
+          "tier": 5
+        },
+        {
+          "name": "Sand dam",
+          "tier": 5
+        },
+        {
+          "name": "Subsurface dam",
+          "tier": 5,
+          "aliases": [
+            "groundwater dam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyd-hydrology-stormwater-term-method-bmp",
+      "topic": "hydrology-water-resources",
+      "text": "Name a hydrology or stormwater term, method or BMP",
+      "difficulty": "fe",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Runoff",
+          "tier": 0,
+          "aliases": [
+            "stormwater runoff"
+          ]
+        },
+        {
+          "name": "Precipitation",
+          "tier": 0,
+          "aliases": [
+            "rainfall"
+          ]
+        },
+        {
+          "name": "Infiltration",
+          "tier": 0
+        },
+        {
+          "name": "Detention pond",
+          "tier": 0,
+          "aliases": [
+            "detention basin"
+          ]
+        },
+        {
+          "name": "Retention pond",
+          "tier": 0,
+          "aliases": [
+            "wet pond"
+          ]
+        },
+        {
+          "name": "Rational method",
+          "tier": 1,
+          "aliases": [
+            "Q = CiA",
+            "rational formula"
+          ]
+        },
+        {
+          "name": "Hydrograph",
+          "tier": 2,
+          "aliases": [
+            "unit hydrograph"
+          ]
+        },
+        {
+          "name": "Watershed",
+          "tier": 2,
+          "aliases": [
+            "drainage basin",
+            "catchment"
+          ]
+        },
+        {
+          "name": "Curve number",
+          "tier": 2,
+          "aliases": [
+            "SCS curve number",
+            "CN"
+          ]
+        },
+        {
+          "name": "Time of concentration",
+          "tier": 2,
+          "aliases": [
+            "Tc"
+          ]
+        },
+        {
+          "name": "Evapotranspiration",
+          "tier": 2,
+          "aliases": [
+            "evaporation"
+          ]
+        },
+        {
+          "name": "Rain garden",
+          "tier": 2,
+          "aliases": [
+            "bioretention"
+          ]
+        },
+        {
+          "name": "Green roof",
+          "tier": 2
+        },
+        {
+          "name": "Permeable pavement",
+          "tier": 2,
+          "aliases": [
+            "porous pavement"
+          ]
+        },
+        {
+          "name": "Bioswale",
+          "tier": 2,
+          "aliases": [
+            "swale",
+            "grass swale"
+          ]
+        },
+        {
+          "name": "Culvert",
+          "tier": 2
+        },
+        {
+          "name": "Catch basin",
+          "tier": 2,
+          "aliases": [
+            "storm drain",
+            "inlet"
+          ]
+        },
+        {
+          "name": "IDF curve",
+          "tier": 2,
+          "aliases": [
+            "intensity-duration-frequency"
+          ]
+        },
+        {
+          "name": "Return period",
+          "tier": 2,
+          "aliases": [
+            "recurrence interval",
+            "100-year storm"
+          ]
+        },
+        {
+          "name": "Peak discharge",
+          "tier": 2,
+          "aliases": [
+            "peak flow"
+          ]
+        },
+        {
+          "name": "Manning's n",
+          "tier": 3,
+          "aliases": [
+            "Manning's equation"
+          ]
+        },
+        {
+          "name": "Hyetograph",
+          "tier": 3
+        },
+        {
+          "name": "Baseflow",
+          "tier": 3
+        },
+        {
+          "name": "Antecedent moisture condition",
+          "tier": 3,
+          "aliases": [
+            "AMC"
+          ]
+        },
+        {
+          "name": "Infiltration trench",
+          "tier": 3,
+          "aliases": [
+            "dry well"
+          ]
+        },
+        {
+          "name": "Constructed wetland",
+          "tier": 3
+        },
+        {
+          "name": "Sediment basin",
+          "tier": 3,
+          "aliases": [
+            "sediment trap"
+          ]
+        },
+        {
+          "name": "Silt fence",
+          "tier": 3
+        },
+        {
+          "name": "Hydrodynamic separator",
+          "tier": 3,
+          "aliases": [
+            "oil-grit separator"
+          ]
+        },
+        {
+          "name": "Level spreader",
+          "tier": 3
+        },
+        {
+          "name": "Detention time",
+          "tier": 3,
+          "aliases": [
+            "residence time"
+          ]
+        },
+        {
+          "name": "Probable maximum precipitation",
+          "tier": 3,
+          "aliases": [
+            "PMP",
+            "probable maximum flood",
+            "PMF"
+          ]
+        },
+        {
+          "name": "Thiessen polygons",
+          "tier": 3,
+          "aliases": [
+            "isohyetal method",
+            "Thiessen"
+          ]
+        },
+        {
+          "name": "Horton's equation",
+          "tier": 4,
+          "aliases": [
+            "Horton infiltration"
+          ]
+        },
+        {
+          "name": "Green-Ampt",
+          "tier": 4,
+          "aliases": [
+            "Green and Ampt"
+          ]
+        },
+        {
+          "name": "Muskingum routing",
+          "tier": 4,
+          "aliases": [
+            "Muskingum"
+          ]
+        },
+        {
+          "name": "Modified Puls",
+          "tier": 4,
+          "aliases": [
+            "level pool routing",
+            "storage indication"
+          ]
+        },
+        {
+          "name": "TR-55",
+          "tier": 4,
+          "aliases": [
+            "SCS TR-55",
+            "TR-20"
+          ]
+        },
+        {
+          "name": "Snyder's unit hydrograph",
+          "tier": 4,
+          "aliases": [
+            "Snyder"
+          ]
+        },
+        {
+          "name": "Clark unit hydrograph",
+          "tier": 4,
+          "aliases": [
+            "Clark"
+          ]
+        },
+        {
+          "name": "HEC-HMS",
+          "tier": 4,
+          "aliases": [
+            "HEC-RAS",
+            "SWMM"
+          ]
+        },
+        {
+          "name": "Underdrain",
+          "tier": 4
+        },
+        {
+          "name": "Rainwater harvesting",
+          "tier": 4,
+          "aliases": [
+            "cistern"
+          ]
+        },
+        {
+          "name": "Kirpich formula",
+          "tier": 5,
+          "aliases": [
+            "Kirpich"
+          ]
+        },
+        {
+          "name": "Nash cascade",
+          "tier": 5
+        },
+        {
+          "name": "Kinematic wave",
+          "tier": 5
+        },
+        {
+          "name": "Philip's equation",
+          "tier": 5,
+          "aliases": [
+            "Philip infiltration"
+          ]
+        },
+        {
+          "name": "Log-Pearson Type III",
+          "tier": 5,
+          "aliases": [
+            "LP3"
+          ]
+        },
+        {
+          "name": "Gumbel distribution",
+          "tier": 5,
+          "aliases": [
+            "Gumbel"
+          ]
+        },
+        {
+          "name": "Weibull plotting position",
+          "tier": 5,
+          "aliases": [
+            "plotting position"
+          ]
+        },
+        {
+          "name": "NOAA Atlas 14",
+          "tier": 5,
+          "aliases": [
+            "Atlas 14"
+          ]
+        }
+      ]
+    }
+  ]
+}

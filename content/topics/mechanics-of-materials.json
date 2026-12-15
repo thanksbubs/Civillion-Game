@@ -1,0 +1,1821 @@
+{
+  "topic": "mechanics-of-materials",
+  "prompts": [
+    {
+      "id": "mom-quantity-could-report-psi-pascals",
+      "topic": "mechanics-of-materials",
+      "text": "Name a quantity you could report in psi or pascals",
+      "difficulty": "fe",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Pressure",
+          "tier": 0
+        },
+        {
+          "name": "Stress",
+          "tier": 0
+        },
+        {
+          "name": "Shear stress",
+          "tier": 1
+        },
+        {
+          "name": "Modulus of elasticity",
+          "tier": 2,
+          "aliases": [
+            "Young's modulus",
+            "E",
+            "elastic modulus"
+          ]
+        },
+        {
+          "name": "Yield strength",
+          "tier": 2,
+          "aliases": [
+            "yield stress",
+            "Fy"
+          ]
+        },
+        {
+          "name": "Compressive strength",
+          "tier": 2,
+          "aliases": [
+            "f'c"
+          ]
+        },
+        {
+          "name": "Ultimate tensile strength",
+          "tier": 2,
+          "aliases": [
+            "tensile strength",
+            "Fu"
+          ]
+        },
+        {
+          "name": "Bulk modulus",
+          "tier": 2
+        },
+        {
+          "name": "Vapor pressure",
+          "tier": 2
+        },
+        {
+          "name": "Atmospheric pressure",
+          "tier": 2
+        },
+        {
+          "name": "Shear modulus",
+          "tier": 3,
+          "aliases": [
+            "modulus of rigidity",
+            "G"
+          ]
+        },
+        {
+          "name": "Bearing pressure",
+          "tier": 3,
+          "aliases": [
+            "bearing capacity"
+          ]
+        },
+        {
+          "name": "Effective stress",
+          "tier": 3
+        },
+        {
+          "name": "Pore water pressure",
+          "tier": 3
+        },
+        {
+          "name": "Modulus of rupture",
+          "tier": 3,
+          "aliases": [
+            "fr"
+          ]
+        },
+        {
+          "name": "Allowable stress",
+          "tier": 3
+        },
+        {
+          "name": "Cohesion",
+          "tier": 3,
+          "aliases": [
+            "c"
+          ]
+        },
+        {
+          "name": "Undrained shear strength",
+          "tier": 3,
+          "aliases": [
+            "Su"
+          ]
+        },
+        {
+          "name": "Preconsolidation pressure",
+          "tier": 3
+        },
+        {
+          "name": "Wind pressure",
+          "tier": 3
+        },
+        {
+          "name": "Dynamic pressure",
+          "tier": 3
+        },
+        {
+          "name": "Constrained modulus",
+          "tier": 4,
+          "aliases": [
+            "oedometer modulus"
+          ]
+        },
+        {
+          "name": "Resilient modulus",
+          "tier": 4,
+          "aliases": [
+            "Mr"
+          ]
+        },
+        {
+          "name": "Critical buckling stress",
+          "tier": 4,
+          "aliases": [
+            "Fcr",
+            "Euler stress"
+          ]
+        },
+        {
+          "name": "Effective prestress",
+          "tier": 4,
+          "aliases": [
+            "fse"
+          ]
+        },
+        {
+          "name": "Splitting tensile strength",
+          "tier": 4,
+          "aliases": [
+            "fct"
+          ]
+        },
+        {
+          "name": "Overburden pressure",
+          "tier": 4,
+          "aliases": [
+            "overburden stress"
+          ]
+        },
+        {
+          "name": "Lateral earth pressure",
+          "tier": 4
+        },
+        {
+          "name": "Osmotic pressure",
+          "tier": 4
+        },
+        {
+          "name": "Stagnation pressure",
+          "tier": 4
+        },
+        {
+          "name": "Bond stress",
+          "tier": 4
+        },
+        {
+          "name": "Strain energy density",
+          "tier": 5,
+          "aliases": [
+            "energy per unit volume"
+          ]
+        },
+        {
+          "name": "Modulus of resilience",
+          "tier": 5
+        },
+        {
+          "name": "Modulus of toughness",
+          "tier": 5
+        },
+        {
+          "name": "Radiation pressure",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "mom-yield-failure-criterion-material",
+      "topic": "mechanics-of-materials",
+      "text": "Name a yield or failure criterion for a material",
+      "difficulty": "fe",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Von Mises",
+          "tier": 0,
+          "aliases": [
+            "von Mises criterion",
+            "Mises",
+            "distortion energy",
+            "maximum distortion energy",
+            "distortion energy theory",
+            "Huber-von Mises-Hencky",
+            "Hencky",
+            "octahedral shear stress",
+            "J2 plasticity",
+            "J2"
+          ]
+        },
+        {
+          "name": "Tresca",
+          "tier": 1,
+          "aliases": [
+            "Tresca criterion",
+            "maximum shear stress",
+            "max shear stress",
+            "maximum shear stress theory",
+            "Guest"
+          ]
+        },
+        {
+          "name": "Rankine",
+          "tier": 2,
+          "aliases": [
+            "maximum normal stress",
+            "max normal stress",
+            "maximum principal stress",
+            "max principal stress"
+          ]
+        },
+        {
+          "name": "Mohr-Coulomb",
+          "tier": 2,
+          "aliases": [
+            "Mohr Coulomb",
+            "Coulomb-Mohr",
+            "Mohr's theory",
+            "Mohr theory"
+          ]
+        },
+        {
+          "name": "Drucker-Prager",
+          "tier": 3,
+          "aliases": [
+            "Drucker Prager"
+          ]
+        },
+        {
+          "name": "Saint-Venant",
+          "tier": 3,
+          "aliases": [
+            "St. Venant",
+            "maximum normal strain",
+            "maximum principal strain",
+            "max strain",
+            "maximum strain"
+          ]
+        },
+        {
+          "name": "Beltrami",
+          "tier": 3,
+          "aliases": [
+            "maximum strain energy",
+            "total strain energy",
+            "Beltrami-Haigh"
+          ]
+        },
+        {
+          "name": "Modified Mohr",
+          "tier": 3,
+          "aliases": [
+            "modified Mohr theory"
+          ]
+        },
+        {
+          "name": "Tsai-Wu",
+          "tier": 4,
+          "aliases": [
+            "Tsai Wu"
+          ]
+        },
+        {
+          "name": "Tsai-Hill",
+          "tier": 4,
+          "aliases": [
+            "Hill",
+            "Hill's criterion",
+            "Hill 1948"
+          ]
+        },
+        {
+          "name": "Hoek-Brown",
+          "tier": 4,
+          "aliases": [
+            "Hoek Brown"
+          ]
+        },
+        {
+          "name": "Griffith",
+          "tier": 4,
+          "aliases": [
+            "Griffith criterion",
+            "Griffith theory"
+          ]
+        },
+        {
+          "name": "Hashin",
+          "tier": 4,
+          "aliases": [
+            "Hashin criterion"
+          ]
+        },
+        {
+          "name": "Cam-Clay",
+          "tier": 4,
+          "aliases": [
+            "Cam clay",
+            "modified Cam-Clay"
+          ]
+        },
+        {
+          "name": "Goodman",
+          "tier": 4,
+          "aliases": [
+            "modified Goodman",
+            "Goodman line",
+            "Goodman diagram"
+          ]
+        },
+        {
+          "name": "Willam-Warnke",
+          "tier": 5,
+          "aliases": [
+            "William-Warnke"
+          ]
+        },
+        {
+          "name": "Ottosen",
+          "tier": 5
+        },
+        {
+          "name": "Bresler-Pister",
+          "tier": 5
+        },
+        {
+          "name": "Lade-Duncan",
+          "tier": 5,
+          "aliases": [
+            "Lade"
+          ]
+        },
+        {
+          "name": "Matsuoka-Nakai",
+          "tier": 5
+        },
+        {
+          "name": "Gurson",
+          "tier": 5,
+          "aliases": [
+            "Gurson-Tvergaard-Needleman",
+            "GTN"
+          ]
+        },
+        {
+          "name": "Puck",
+          "tier": 5
+        },
+        {
+          "name": "Hoffman",
+          "tier": 5
+        },
+        {
+          "name": "Christensen",
+          "tier": 5
+        },
+        {
+          "name": "Johnson-Cook",
+          "tier": 5
+        },
+        {
+          "name": "Hosford",
+          "tier": 5
+        },
+        {
+          "name": "Barlat",
+          "tier": 5
+        },
+        {
+          "name": "Soderberg",
+          "tier": 5,
+          "aliases": [
+            "Soderberg line"
+          ]
+        },
+        {
+          "name": "Gerber",
+          "tier": 5,
+          "aliases": [
+            "Gerber parabola"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mom-term-stress-strain-transformation",
+      "topic": "mechanics-of-materials",
+      "text": "Name a term from stress or strain transformation",
+      "difficulty": "fe",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Principal stress",
+          "tier": 0,
+          "aliases": [
+            "principal stresses",
+            "sigma 1",
+            "sigma 2",
+            "σ1",
+            "σ2"
+          ]
+        },
+        {
+          "name": "Mohr's circle",
+          "tier": 0,
+          "aliases": [
+            "Mohr circle",
+            "Mohrs circle"
+          ]
+        },
+        {
+          "name": "Maximum shear stress",
+          "tier": 0,
+          "aliases": [
+            "max shear stress",
+            "maximum in-plane shear stress",
+            "max shear",
+            "tau max",
+            "τmax"
+          ]
+        },
+        {
+          "name": "Principal angle",
+          "tier": 1,
+          "aliases": [
+            "principal direction",
+            "principal directions",
+            "principal plane",
+            "principal planes",
+            "theta p",
+            "θp"
+          ]
+        },
+        {
+          "name": "Plane stress",
+          "tier": 2
+        },
+        {
+          "name": "Plane strain",
+          "tier": 2
+        },
+        {
+          "name": "Stress element",
+          "tier": 2,
+          "aliases": [
+            "stress block",
+            "rotated element",
+            "stress cube"
+          ]
+        },
+        {
+          "name": "Normal stress",
+          "tier": 2,
+          "aliases": [
+            "sigma",
+            "σ"
+          ]
+        },
+        {
+          "name": "Shear stress",
+          "tier": 2,
+          "aliases": [
+            "tau",
+            "τ"
+          ]
+        },
+        {
+          "name": "Average normal stress",
+          "tier": 2,
+          "aliases": [
+            "center of Mohr's circle",
+            "sigma avg",
+            "σavg",
+            "average stress"
+          ]
+        },
+        {
+          "name": "Radius of Mohr's circle",
+          "tier": 2,
+          "aliases": [
+            "radius",
+            "R"
+          ]
+        },
+        {
+          "name": "Principal strain",
+          "tier": 2,
+          "aliases": [
+            "principal strains"
+          ]
+        },
+        {
+          "name": "Eigenvalue",
+          "tier": 2,
+          "aliases": [
+            "eigenvalues"
+          ]
+        },
+        {
+          "name": "Eigenvector",
+          "tier": 2,
+          "aliases": [
+            "eigenvectors"
+          ]
+        },
+        {
+          "name": "Stress tensor",
+          "tier": 2,
+          "aliases": [
+            "stress matrix",
+            "strain tensor",
+            "strain matrix"
+          ]
+        },
+        {
+          "name": "Pure shear",
+          "tier": 3
+        },
+        {
+          "name": "Uniaxial stress",
+          "tier": 3,
+          "aliases": [
+            "uniaxial",
+            "uniaxial tension"
+          ]
+        },
+        {
+          "name": "Biaxial stress",
+          "tier": 3,
+          "aliases": [
+            "biaxial"
+          ]
+        },
+        {
+          "name": "Triaxial stress",
+          "tier": 3,
+          "aliases": [
+            "triaxial"
+          ]
+        },
+        {
+          "name": "Hydrostatic stress",
+          "tier": 3,
+          "aliases": [
+            "hydrostatic",
+            "mean stress",
+            "spherical stress",
+            "volumetric stress"
+          ]
+        },
+        {
+          "name": "Deviatoric stress",
+          "tier": 3,
+          "aliases": [
+            "deviator",
+            "stress deviator",
+            "deviatoric"
+          ]
+        },
+        {
+          "name": "Absolute maximum shear stress",
+          "tier": 3,
+          "aliases": [
+            "absolute max shear",
+            "out-of-plane shear"
+          ]
+        },
+        {
+          "name": "Strain rosette",
+          "tier": 3,
+          "aliases": [
+            "rosette",
+            "strain gauge rosette",
+            "strain gage rosette"
+          ]
+        },
+        {
+          "name": "Engineering shear strain",
+          "tier": 3,
+          "aliases": [
+            "gamma",
+            "γ",
+            "shear strain"
+          ]
+        },
+        {
+          "name": "Stress invariants",
+          "tier": 3,
+          "aliases": [
+            "invariants",
+            "invariant",
+            "I1",
+            "first invariant"
+          ]
+        },
+        {
+          "name": "Volumetric strain",
+          "tier": 3,
+          "aliases": [
+            "dilatation",
+            "volume change"
+          ]
+        },
+        {
+          "name": "Von Mises stress",
+          "tier": 3,
+          "aliases": [
+            "equivalent stress",
+            "effective stress",
+            "von Mises"
+          ]
+        },
+        {
+          "name": "Pole method",
+          "tier": 4,
+          "aliases": [
+            "origin of planes",
+            "pole of Mohr's circle"
+          ]
+        },
+        {
+          "name": "Octahedral stress",
+          "tier": 4,
+          "aliases": [
+            "octahedral shear stress",
+            "octahedral plane",
+            "octahedral normal stress"
+          ]
+        },
+        {
+          "name": "Cauchy's formula",
+          "tier": 4,
+          "aliases": [
+            "Cauchy stress formula",
+            "traction vector",
+            "traction"
+          ]
+        },
+        {
+          "name": "Characteristic equation",
+          "tier": 4,
+          "aliases": [
+            "characteristic polynomial"
+          ]
+        },
+        {
+          "name": "Rotation matrix",
+          "tier": 4,
+          "aliases": [
+            "transformation matrix",
+            "direction cosines"
+          ]
+        },
+        {
+          "name": "Complementary shear stress",
+          "tier": 4,
+          "aliases": [
+            "equality of cross shears",
+            "symmetry of shear stresses",
+            "complementary shear"
+          ]
+        },
+        {
+          "name": "Generalized Hooke's law",
+          "tier": 4,
+          "aliases": [
+            "generalized Hooke",
+            "constitutive law",
+            "Hooke's law"
+          ]
+        },
+        {
+          "name": "Tensor shear strain",
+          "tier": 4,
+          "aliases": [
+            "epsilon xy",
+            "εxy",
+            "tensorial shear strain"
+          ]
+        },
+        {
+          "name": "Stress trajectories",
+          "tier": 4,
+          "aliases": [
+            "principal stress trajectories",
+            "isostatics"
+          ]
+        },
+        {
+          "name": "Lode angle",
+          "tier": 5,
+          "aliases": [
+            "Lode parameter",
+            "Lode"
+          ]
+        },
+        {
+          "name": "Haigh-Westergaard space",
+          "tier": 5,
+          "aliases": [
+            "Haigh-Westergaard",
+            "pi plane",
+            "π plane",
+            "deviatoric plane"
+          ]
+        },
+        {
+          "name": "Three-dimensional Mohr's circle",
+          "tier": 5,
+          "aliases": [
+            "3D Mohr's circle",
+            "three Mohr's circles",
+            "Mohr's three circles"
+          ]
+        },
+        {
+          "name": "Stress ellipsoid",
+          "tier": 5,
+          "aliases": [
+            "Lame's stress ellipsoid",
+            "Lamé ellipsoid"
+          ]
+        },
+        {
+          "name": "Isoclinics",
+          "tier": 5,
+          "aliases": [
+            "isoclinic lines"
+          ]
+        },
+        {
+          "name": "Photoelasticity",
+          "tier": 5,
+          "aliases": [
+            "photoelastic"
+          ]
+        },
+        {
+          "name": "Cauchy stress quadric",
+          "tier": 5,
+          "aliases": [
+            "stress quadric"
+          ]
+        },
+        {
+          "name": "Second deviatoric invariant",
+          "tier": 5,
+          "aliases": [
+            "J2",
+            "second invariant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mom-something-affects-column-s-buckling",
+      "topic": "mechanics-of-materials",
+      "text": "Name something that affects a column's buckling load",
+      "difficulty": "fe",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Length",
+          "tier": 0,
+          "aliases": [
+            "unbraced length",
+            "column length",
+            "L",
+            "span"
+          ]
+        },
+        {
+          "name": "Moment of inertia",
+          "tier": 0,
+          "aliases": [
+            "I",
+            "second moment of area",
+            "inertia"
+          ]
+        },
+        {
+          "name": "Modulus of elasticity",
+          "tier": 0,
+          "aliases": [
+            "E",
+            "Young's modulus",
+            "elastic modulus",
+            "stiffness",
+            "material stiffness"
+          ]
+        },
+        {
+          "name": "End conditions",
+          "tier": 1,
+          "aliases": [
+            "boundary conditions",
+            "support conditions",
+            "end supports",
+            "end fixity",
+            "end restraint",
+            "supports"
+          ]
+        },
+        {
+          "name": "Effective length factor",
+          "tier": 1,
+          "aliases": [
+            "K",
+            "K factor",
+            "effective length",
+            "KL"
+          ]
+        },
+        {
+          "name": "Bracing",
+          "tier": 2,
+          "aliases": [
+            "lateral bracing",
+            "intermediate bracing",
+            "braced",
+            "lateral supports",
+            "brace"
+          ]
+        },
+        {
+          "name": "Slenderness ratio",
+          "tier": 2,
+          "aliases": [
+            "KL/r",
+            "L/r",
+            "slenderness"
+          ]
+        },
+        {
+          "name": "Radius of gyration",
+          "tier": 2,
+          "aliases": [
+            "r"
+          ]
+        },
+        {
+          "name": "Weak axis",
+          "tier": 2,
+          "aliases": [
+            "axis of buckling",
+            "buckling axis",
+            "minor axis",
+            "weak-axis"
+          ]
+        },
+        {
+          "name": "Cross-section shape",
+          "tier": 2,
+          "aliases": [
+            "section shape",
+            "cross section",
+            "shape"
+          ]
+        },
+        {
+          "name": "Initial imperfections",
+          "tier": 2,
+          "aliases": [
+            "initial crookedness",
+            "out-of-straightness",
+            "imperfection",
+            "crookedness",
+            "initial curvature"
+          ]
+        },
+        {
+          "name": "Load eccentricity",
+          "tier": 2,
+          "aliases": [
+            "eccentricity",
+            "eccentric load",
+            "eccentric loading"
+          ]
+        },
+        {
+          "name": "Residual stresses",
+          "tier": 3,
+          "aliases": [
+            "residual stress"
+          ]
+        },
+        {
+          "name": "Sidesway",
+          "tier": 3,
+          "aliases": [
+            "sway",
+            "sway frame",
+            "sidesway permitted",
+            "unbraced frame",
+            "side sway"
+          ]
+        },
+        {
+          "name": "Rotational restraint",
+          "tier": 3,
+          "aliases": [
+            "rotational spring",
+            "rotational stiffness",
+            "spring stiffness",
+            "springs"
+          ]
+        },
+        {
+          "name": "Cross-sectional area",
+          "tier": 3,
+          "aliases": [
+            "area",
+            "A"
+          ]
+        },
+        {
+          "name": "Yield strength",
+          "tier": 3,
+          "aliases": [
+            "Fy",
+            "yield stress",
+            "material strength"
+          ]
+        },
+        {
+          "name": "Tangent modulus",
+          "tier": 3,
+          "aliases": [
+            "inelastic buckling",
+            "inelasticity",
+            "Et"
+          ]
+        },
+        {
+          "name": "Temperature",
+          "tier": 3,
+          "aliases": [
+            "fire",
+            "heat"
+          ]
+        },
+        {
+          "name": "Material",
+          "tier": 3,
+          "aliases": [
+            "material type",
+            "material properties"
+          ]
+        },
+        {
+          "name": "Shear deformation",
+          "tier": 4,
+          "aliases": [
+            "shear flexibility",
+            "shear stiffness",
+            "Engesser shear correction"
+          ]
+        },
+        {
+          "name": "Applied moment",
+          "tier": 4,
+          "aliases": [
+            "bending moment",
+            "lateral load",
+            "beam-column action",
+            "P-M interaction"
+          ]
+        },
+        {
+          "name": "Leaning columns",
+          "tier": 4,
+          "aliases": [
+            "leaning column",
+            "gravity columns",
+            "lean-on columns"
+          ]
+        },
+        {
+          "name": "Local buckling",
+          "tier": 4,
+          "aliases": [
+            "plate slenderness",
+            "width-thickness ratio",
+            "slender elements"
+          ]
+        },
+        {
+          "name": "Torsional stiffness",
+          "tier": 4,
+          "aliases": [
+            "torsional buckling",
+            "warping stiffness",
+            "J",
+            "Cw"
+          ]
+        },
+        {
+          "name": "Foundation flexibility",
+          "tier": 4,
+          "aliases": [
+            "foundation rotation",
+            "soil-structure interaction",
+            "base fixity"
+          ]
+        },
+        {
+          "name": "Stiffness of connecting beams",
+          "tier": 4,
+          "aliases": [
+            "beam stiffness",
+            "G factor",
+            "alignment chart",
+            "girder stiffness"
+          ]
+        },
+        {
+          "name": "Follower load",
+          "tier": 5,
+          "aliases": [
+            "follower force",
+            "non-conservative load",
+            "load direction"
+          ]
+        },
+        {
+          "name": "Tapered section",
+          "tier": 5,
+          "aliases": [
+            "non-prismatic",
+            "nonprismatic",
+            "taper",
+            "tapering"
+          ]
+        },
+        {
+          "name": "Self-weight",
+          "tier": 5,
+          "aliases": [
+            "self weight",
+            "own weight",
+            "Greenhill"
+          ]
+        },
+        {
+          "name": "Creep",
+          "tier": 5,
+          "aliases": [
+            "creep buckling",
+            "load duration"
+          ]
+        },
+        {
+          "name": "Elastic foundation",
+          "tier": 5,
+          "aliases": [
+            "Winkler foundation",
+            "lateral soil support",
+            "soil support"
+          ]
+        },
+        {
+          "name": "Lacing or batten spacing",
+          "tier": 5,
+          "aliases": [
+            "lacing",
+            "battens",
+            "batten plates",
+            "lacing bars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mom-term-beam-bending-theory",
+      "topic": "mechanics-of-materials",
+      "text": "Name a term from beam bending theory",
+      "difficulty": "fe",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Neutral axis",
+          "tier": 0,
+          "aliases": [
+            "NA",
+            "neutral surface"
+          ]
+        },
+        {
+          "name": "Moment of inertia",
+          "tier": 0,
+          "aliases": [
+            "second moment of area",
+            "I",
+            "area moment of inertia"
+          ]
+        },
+        {
+          "name": "Flexure formula",
+          "tier": 0,
+          "aliases": [
+            "bending stress formula",
+            "My/I",
+            "sigma = My/I",
+            "σ = My/I",
+            "flexural formula",
+            "bending stress"
+          ]
+        },
+        {
+          "name": "Section modulus",
+          "tier": 1,
+          "aliases": [
+            "S",
+            "elastic section modulus",
+            "S = I/c"
+          ]
+        },
+        {
+          "name": "Curvature",
+          "tier": 2,
+          "aliases": [
+            "radius of curvature",
+            "kappa",
+            "κ",
+            "1/rho"
+          ]
+        },
+        {
+          "name": "Plane sections remain plane",
+          "tier": 2,
+          "aliases": [
+            "plane sections",
+            "Navier's hypothesis",
+            "Bernoulli hypothesis",
+            "Navier-Bernoulli hypothesis"
+          ]
+        },
+        {
+          "name": "Euler-Bernoulli beam theory",
+          "tier": 2,
+          "aliases": [
+            "Euler-Bernoulli",
+            "Bernoulli beam",
+            "Euler Bernoulli beam"
+          ]
+        },
+        {
+          "name": "Flexural rigidity",
+          "tier": 2,
+          "aliases": [
+            "EI",
+            "bending stiffness",
+            "flexural stiffness"
+          ]
+        },
+        {
+          "name": "Parallel axis theorem",
+          "tier": 2,
+          "aliases": [
+            "parallel axis"
+          ]
+        },
+        {
+          "name": "Centroid",
+          "tier": 2,
+          "aliases": [
+            "centroidal axis",
+            "centroidal"
+          ]
+        },
+        {
+          "name": "Pure bending",
+          "tier": 2
+        },
+        {
+          "name": "Composite beam",
+          "tier": 2,
+          "aliases": [
+            "composite section",
+            "composite member",
+            "composite"
+          ]
+        },
+        {
+          "name": "Transformed section",
+          "tier": 2,
+          "aliases": [
+            "transformed area",
+            "transformed section method",
+            "transformed"
+          ]
+        },
+        {
+          "name": "Modular ratio",
+          "tier": 2,
+          "aliases": [
+            "n",
+            "n = E1/E2"
+          ]
+        },
+        {
+          "name": "Product of inertia",
+          "tier": 3,
+          "aliases": [
+            "Ixy"
+          ]
+        },
+        {
+          "name": "Principal axes",
+          "tier": 3,
+          "aliases": [
+            "principal axes of inertia",
+            "principal moments of inertia",
+            "principal axis",
+            "principal moment of inertia"
+          ]
+        },
+        {
+          "name": "Unsymmetric bending",
+          "tier": 3,
+          "aliases": [
+            "asymmetric bending",
+            "unsymmetrical bending",
+            "skew bending",
+            "oblique bending"
+          ]
+        },
+        {
+          "name": "Biaxial bending",
+          "tier": 3
+        },
+        {
+          "name": "Timoshenko beam theory",
+          "tier": 3,
+          "aliases": [
+            "Timoshenko beam",
+            "Timoshenko"
+          ]
+        },
+        {
+          "name": "Elastic curve",
+          "tier": 3,
+          "aliases": [
+            "deflected shape",
+            "deflection curve"
+          ]
+        },
+        {
+          "name": "Plastic hinge",
+          "tier": 3,
+          "aliases": [
+            "plastic moment",
+            "Mp"
+          ]
+        },
+        {
+          "name": "Shape factor",
+          "tier": 3,
+          "aliases": [
+            "Z/S"
+          ]
+        },
+        {
+          "name": "Moment-curvature relationship",
+          "tier": 3,
+          "aliases": [
+            "moment curvature",
+            "M = EI kappa",
+            "moment-curvature"
+          ]
+        },
+        {
+          "name": "Linear strain distribution",
+          "tier": 3,
+          "aliases": [
+            "strain distribution",
+            "linear strain"
+          ]
+        },
+        {
+          "name": "Radius of gyration",
+          "tier": 3
+        },
+        {
+          "name": "Inclination of the neutral axis",
+          "tier": 4,
+          "aliases": [
+            "neutral axis angle",
+            "tilted neutral axis",
+            "neutral axis rotation"
+          ]
+        },
+        {
+          "name": "Thermal curvature",
+          "tier": 4,
+          "aliases": [
+            "temperature gradient",
+            "thermal gradient"
+          ]
+        },
+        {
+          "name": "Kern",
+          "tier": 4,
+          "aliases": [
+            "kern of section",
+            "core of section",
+            "middle third",
+            "kern point"
+          ]
+        },
+        {
+          "name": "Shear lag",
+          "tier": 4,
+          "aliases": [
+            "effective width",
+            "effective flange width"
+          ]
+        },
+        {
+          "name": "Anticlastic curvature",
+          "tier": 4,
+          "aliases": [
+            "anticlastic"
+          ]
+        },
+        {
+          "name": "Generalized flexure formula",
+          "tier": 4,
+          "aliases": [
+            "unsymmetric bending formula",
+            "general flexure formula"
+          ]
+        },
+        {
+          "name": "Plastic neutral axis",
+          "tier": 4,
+          "aliases": [
+            "PNA"
+          ]
+        },
+        {
+          "name": "Mohr's circle for inertia",
+          "tier": 4,
+          "aliases": [
+            "Mohr's circle of inertia",
+            "Land's circle",
+            "Mohr circle for moments of inertia"
+          ]
+        },
+        {
+          "name": "Saint-Venant's principle",
+          "tier": 4,
+          "aliases": [
+            "Saint-Venant",
+            "St. Venant's principle"
+          ]
+        },
+        {
+          "name": "Winkler-Bach curved beam theory",
+          "tier": 5,
+          "aliases": [
+            "curved beam theory",
+            "curved beam",
+            "Winkler-Bach"
+          ]
+        },
+        {
+          "name": "Bimoment",
+          "tier": 5,
+          "aliases": [
+            "warping",
+            "Vlasov"
+          ]
+        },
+        {
+          "name": "Elastica",
+          "tier": 5,
+          "aliases": [
+            "Euler's elastica"
+          ]
+        },
+        {
+          "name": "Galileo's cantilever",
+          "tier": 5,
+          "aliases": [
+            "Galileo's beam",
+            "Galileo"
+          ]
+        },
+        {
+          "name": "Kirchhoff-Love plate theory",
+          "tier": 5,
+          "aliases": [
+            "Kirchhoff-Love",
+            "Kirchhoff plate"
+          ]
+        },
+        {
+          "name": "Mindlin plate theory",
+          "tier": 5,
+          "aliases": [
+            "Mindlin-Reissner",
+            "Mindlin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mom-mechanical-property-material",
+      "topic": "mechanics-of-materials",
+      "text": "Name a mechanical property of a material",
+      "difficulty": "fe",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Yield strength",
+          "tier": 0,
+          "aliases": [
+            "yield stress",
+            "yield point",
+            "Fy",
+            "yield"
+          ]
+        },
+        {
+          "name": "Ultimate tensile strength",
+          "tier": 0,
+          "aliases": [
+            "tensile strength",
+            "UTS",
+            "ultimate strength",
+            "Fu",
+            "ultimate stress"
+          ]
+        },
+        {
+          "name": "Modulus of elasticity",
+          "tier": 0,
+          "aliases": [
+            "Young's modulus",
+            "elastic modulus",
+            "E",
+            "stiffness"
+          ]
+        },
+        {
+          "name": "Compressive strength",
+          "tier": 0,
+          "aliases": [
+            "compression strength"
+          ]
+        },
+        {
+          "name": "Ductility",
+          "tier": 1,
+          "aliases": [
+            "percent elongation",
+            "elongation",
+            "elongation at break"
+          ]
+        },
+        {
+          "name": "Toughness",
+          "tier": 1
+        },
+        {
+          "name": "Hardness",
+          "tier": 2,
+          "aliases": [
+            "Brinell",
+            "Rockwell",
+            "Vickers",
+            "Mohs",
+            "Brinell hardness",
+            "Rockwell hardness"
+          ]
+        },
+        {
+          "name": "Poisson's ratio",
+          "tier": 2,
+          "aliases": [
+            "Poisson ratio",
+            "nu",
+            "ν"
+          ]
+        },
+        {
+          "name": "Fatigue strength",
+          "tier": 2,
+          "aliases": [
+            "endurance limit",
+            "fatigue limit",
+            "fatigue"
+          ]
+        },
+        {
+          "name": "Creep",
+          "tier": 2
+        },
+        {
+          "name": "Brittleness",
+          "tier": 2,
+          "aliases": [
+            "brittle"
+          ]
+        },
+        {
+          "name": "Resilience",
+          "tier": 2,
+          "aliases": [
+            "modulus of resilience"
+          ]
+        },
+        {
+          "name": "Shear modulus",
+          "tier": 2,
+          "aliases": [
+            "modulus of rigidity",
+            "G"
+          ]
+        },
+        {
+          "name": "Shear strength",
+          "tier": 2
+        },
+        {
+          "name": "Flexural strength",
+          "tier": 2,
+          "aliases": [
+            "modulus of rupture",
+            "MOR",
+            "bending strength"
+          ]
+        },
+        {
+          "name": "Proportional limit",
+          "tier": 2
+        },
+        {
+          "name": "Elastic limit",
+          "tier": 2
+        },
+        {
+          "name": "Strain hardening",
+          "tier": 2,
+          "aliases": [
+            "work hardening",
+            "strain-hardening"
+          ]
+        },
+        {
+          "name": "Modulus of toughness",
+          "tier": 3
+        },
+        {
+          "name": "Fracture toughness",
+          "tier": 3,
+          "aliases": [
+            "KIC",
+            "K1c",
+            "critical stress intensity factor"
+          ]
+        },
+        {
+          "name": "Impact strength",
+          "tier": 3,
+          "aliases": [
+            "Charpy",
+            "Charpy V-notch",
+            "CVN",
+            "Izod",
+            "impact energy",
+            "impact toughness"
+          ]
+        },
+        {
+          "name": "Bulk modulus",
+          "tier": 3,
+          "aliases": [
+            "K"
+          ]
+        },
+        {
+          "name": "Ductile-to-brittle transition temperature",
+          "tier": 3,
+          "aliases": [
+            "DBTT",
+            "transition temperature",
+            "ductile brittle transition"
+          ]
+        },
+        {
+          "name": "Necking",
+          "tier": 3,
+          "aliases": [
+            "reduction of area",
+            "reduction in area",
+            "percent reduction in area"
+          ]
+        },
+        {
+          "name": "Malleability",
+          "tier": 3,
+          "aliases": [
+            "malleable"
+          ]
+        },
+        {
+          "name": "Stress relaxation",
+          "tier": 3,
+          "aliases": [
+            "relaxation"
+          ]
+        },
+        {
+          "name": "Secant modulus",
+          "tier": 3
+        },
+        {
+          "name": "Tangent modulus",
+          "tier": 3
+        },
+        {
+          "name": "Strain energy density",
+          "tier": 3,
+          "aliases": [
+            "strain energy"
+          ]
+        },
+        {
+          "name": "Strain hardening exponent",
+          "tier": 4,
+          "aliases": [
+            "n value",
+            "work hardening exponent",
+            "n"
+          ]
+        },
+        {
+          "name": "Specific strength",
+          "tier": 4,
+          "aliases": [
+            "strength-to-weight ratio",
+            "strength to weight"
+          ]
+        },
+        {
+          "name": "Specific modulus",
+          "tier": 4,
+          "aliases": [
+            "specific stiffness",
+            "stiffness-to-weight ratio"
+          ]
+        },
+        {
+          "name": "Damping capacity",
+          "tier": 4,
+          "aliases": [
+            "damping",
+            "internal friction"
+          ]
+        },
+        {
+          "name": "Wear resistance",
+          "tier": 4,
+          "aliases": [
+            "abrasion resistance"
+          ]
+        },
+        {
+          "name": "Notch sensitivity",
+          "tier": 4
+        },
+        {
+          "name": "Bauschinger effect",
+          "tier": 4,
+          "aliases": [
+            "Bauschinger"
+          ]
+        },
+        {
+          "name": "Viscoelasticity",
+          "tier": 4,
+          "aliases": [
+            "viscoelastic"
+          ]
+        },
+        {
+          "name": "Upper yield point",
+          "tier": 4,
+          "aliases": [
+            "lower yield point",
+            "yield point elongation",
+            "Luders bands",
+            "Lüders bands"
+          ]
+        },
+        {
+          "name": "Stress intensity factor",
+          "tier": 4,
+          "aliases": [
+            "K1",
+            "KI"
+          ]
+        },
+        {
+          "name": "Creep rupture strength",
+          "tier": 4,
+          "aliases": [
+            "stress rupture",
+            "creep rupture"
+          ]
+        },
+        {
+          "name": "Paris law",
+          "tier": 5,
+          "aliases": [
+            "crack growth rate",
+            "fatigue crack growth"
+          ]
+        },
+        {
+          "name": "J-integral",
+          "tier": 5,
+          "aliases": [
+            "J integral"
+          ]
+        },
+        {
+          "name": "Crack tip opening displacement",
+          "tier": 5,
+          "aliases": [
+            "CTOD"
+          ]
+        },
+        {
+          "name": "Weibull modulus",
+          "tier": 5
+        },
+        {
+          "name": "Superelasticity",
+          "tier": 5,
+          "aliases": [
+            "pseudoelasticity"
+          ]
+        },
+        {
+          "name": "Ratcheting",
+          "tier": 5,
+          "aliases": [
+            "ratchetting"
+          ]
+        },
+        {
+          "name": "Anelasticity",
+          "tier": 5,
+          "aliases": [
+            "anelastic"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "topic": "transportation",
+  "prompts": [
+    {
+      "id": "tra-pavement-type-pavement-layer",
+      "topic": "transportation",
+      "text": "Name a pavement type or pavement layer",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Asphalt",
+          "tier": 0,
+          "aliases": [
+            "flexible pavement",
+            "hot mix asphalt",
+            "HMA"
+          ]
+        },
+        {
+          "name": "Concrete pavement",
+          "tier": 0,
+          "aliases": [
+            "rigid pavement",
+            "PCC pavement"
+          ]
+        },
+        {
+          "name": "Base course",
+          "tier": 0,
+          "aliases": [
+            "base",
+            "aggregate base"
+          ]
+        },
+        {
+          "name": "Subgrade",
+          "tier": 1
+        },
+        {
+          "name": "Subbase",
+          "tier": 2
+        },
+        {
+          "name": "Surface course",
+          "tier": 2,
+          "aliases": [
+            "wearing course"
+          ]
+        },
+        {
+          "name": "Binder course",
+          "tier": 2,
+          "aliases": [
+            "intermediate course"
+          ]
+        },
+        {
+          "name": "Prime coat",
+          "tier": 2
+        },
+        {
+          "name": "Tack coat",
+          "tier": 2
+        },
+        {
+          "name": "Chip seal",
+          "tier": 2,
+          "aliases": [
+            "seal coat"
+          ]
+        },
+        {
+          "name": "Gravel road",
+          "tier": 2,
+          "aliases": [
+            "unpaved road"
+          ]
+        },
+        {
+          "name": "Composite pavement",
+          "tier": 2
+        },
+        {
+          "name": "Porous asphalt",
+          "tier": 2,
+          "aliases": [
+            "pervious pavement"
+          ]
+        },
+        {
+          "name": "Jointed plain concrete pavement",
+          "tier": 3,
+          "aliases": [
+            "JPCP"
+          ]
+        },
+        {
+          "name": "Jointed reinforced concrete pavement",
+          "tier": 3,
+          "aliases": [
+            "JRCP"
+          ]
+        },
+        {
+          "name": "Continuously reinforced concrete pavement",
+          "tier": 3,
+          "aliases": [
+            "CRCP"
+          ]
+        },
+        {
+          "name": "Open-graded friction course",
+          "tier": 3,
+          "aliases": [
+            "OGFC"
+          ]
+        },
+        {
+          "name": "Stone matrix asphalt",
+          "tier": 3,
+          "aliases": [
+            "SMA"
+          ]
+        },
+        {
+          "name": "Warm mix asphalt",
+          "tier": 3,
+          "aliases": [
+            "WMA"
+          ]
+        },
+        {
+          "name": "Cement-treated base",
+          "tier": 3,
+          "aliases": [
+            "CTB"
+          ]
+        },
+        {
+          "name": "Full-depth asphalt",
+          "tier": 3
+        },
+        {
+          "name": "Slurry seal",
+          "tier": 3
+        },
+        {
+          "name": "Microsurfacing",
+          "tier": 3
+        },
+        {
+          "name": "Cold patch",
+          "tier": 3,
+          "aliases": [
+            "cold mix"
+          ]
+        },
+        {
+          "name": "Superpave",
+          "tier": 4
+        },
+        {
+          "name": "Interlocking pavers",
+          "tier": 4,
+          "aliases": [
+            "block pavement",
+            "pavers"
+          ]
+        },
+        {
+          "name": "RCC pavement",
+          "tier": 4,
+          "aliases": [
+            "roller-compacted concrete pavement"
+          ]
+        },
+        {
+          "name": "Whitetopping",
+          "tier": 4,
+          "aliases": [
+            "ultra-thin whitetopping"
+          ]
+        },
+        {
+          "name": "Fog seal",
+          "tier": 4
+        },
+        {
+          "name": "Cape seal",
+          "tier": 4
+        },
+        {
+          "name": "Asphalt-treated permeable base",
+          "tier": 4,
+          "aliases": [
+            "ATPB"
+          ]
+        },
+        {
+          "name": "Reclaimed asphalt pavement",
+          "tier": 4,
+          "aliases": [
+            "RAP"
+          ]
+        },
+        {
+          "name": "Full-depth reclamation",
+          "tier": 4,
+          "aliases": [
+            "FDR"
+          ]
+        },
+        {
+          "name": "Macadam",
+          "tier": 4,
+          "aliases": [
+            "tarmac",
+            "bituminous macadam"
+          ]
+        },
+        {
+          "name": "Telford base",
+          "tier": 5,
+          "aliases": [
+            "Telford"
+          ]
+        },
+        {
+          "name": "Belgian block",
+          "tier": 5,
+          "aliases": [
+            "setts",
+            "cobblestone"
+          ]
+        },
+        {
+          "name": "Corduroy road",
+          "tier": 5
+        },
+        {
+          "name": "Plank road",
+          "tier": 5
+        },
+        {
+          "name": "Otta seal",
+          "tier": 5
+        },
+        {
+          "name": "Brick pavement",
+          "tier": 5
+        },
+        {
+          "name": "Asphalt rubber",
+          "tier": 5,
+          "aliases": [
+            "rubberized asphalt"
+          ]
+        },
+        {
+          "name": "Gussasphalt",
+          "tier": 5,
+          "aliases": [
+            "mastic asphalt"
+          ]
+        },
+        {
+          "name": "Hot in-place recycling",
+          "tier": 5,
+          "aliases": [
+            "HIR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-traffic-control-device-transportation-engineering",
+      "topic": "transportation",
+      "text": "Name a traffic control device or transportation engineering term",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Traffic signal",
+          "tier": 0,
+          "aliases": [
+            "traffic light",
+            "stoplight"
+          ]
+        },
+        {
+          "name": "Stop sign",
+          "tier": 0
+        },
+        {
+          "name": "Roundabout",
+          "tier": 0,
+          "aliases": [
+            "traffic circle"
+          ]
+        },
+        {
+          "name": "Speed limit",
+          "tier": 0
+        },
+        {
+          "name": "Level of service",
+          "tier": 1,
+          "aliases": [
+            "LOS"
+          ]
+        },
+        {
+          "name": "Crosswalk",
+          "tier": 2
+        },
+        {
+          "name": "Rumble strips",
+          "tier": 2
+        },
+        {
+          "name": "Guardrail",
+          "tier": 2,
+          "aliases": [
+            "guide rail"
+          ]
+        },
+        {
+          "name": "Median barrier",
+          "tier": 2,
+          "aliases": [
+            "Jersey barrier",
+            "median"
+          ]
+        },
+        {
+          "name": "Speed hump",
+          "tier": 2,
+          "aliases": [
+            "speed bump"
+          ]
+        },
+        {
+          "name": "Cloverleaf interchange",
+          "tier": 2,
+          "aliases": [
+            "interchange",
+            "cloverleaf"
+          ]
+        },
+        {
+          "name": "Ramp",
+          "tier": 2,
+          "aliases": [
+            "on-ramp",
+            "off-ramp"
+          ]
+        },
+        {
+          "name": "Average daily traffic",
+          "tier": 2,
+          "aliases": [
+            "AADT",
+            "ADT"
+          ]
+        },
+        {
+          "name": "Peak hour factor",
+          "tier": 2,
+          "aliases": [
+            "PHF",
+            "peak hour"
+          ]
+        },
+        {
+          "name": "Stopping sight distance",
+          "tier": 2,
+          "aliases": [
+            "sight distance",
+            "SSD"
+          ]
+        },
+        {
+          "name": "Superelevation",
+          "tier": 2
+        },
+        {
+          "name": "Vertical curve",
+          "tier": 2,
+          "aliases": [
+            "crest curve",
+            "sag curve"
+          ]
+        },
+        {
+          "name": "Horizontal curve",
+          "tier": 2
+        },
+        {
+          "name": "Diverging diamond interchange",
+          "tier": 3,
+          "aliases": [
+            "DDI"
+          ]
+        },
+        {
+          "name": "Single-point urban interchange",
+          "tier": 3,
+          "aliases": [
+            "SPUI"
+          ]
+        },
+        {
+          "name": "HOV lane",
+          "tier": 3,
+          "aliases": [
+            "carpool lane"
+          ]
+        },
+        {
+          "name": "Bus rapid transit",
+          "tier": 3,
+          "aliases": [
+            "BRT"
+          ]
+        },
+        {
+          "name": "Ramp metering",
+          "tier": 3,
+          "aliases": [
+            "ramp meter"
+          ]
+        },
+        {
+          "name": "Chicane",
+          "tier": 3
+        },
+        {
+          "name": "Curb extension",
+          "tier": 3,
+          "aliases": [
+            "bulb-out",
+            "bump-out"
+          ]
+        },
+        {
+          "name": "Road diet",
+          "tier": 3
+        },
+        {
+          "name": "Rectangular rapid flashing beacon",
+          "tier": 3,
+          "aliases": [
+            "RRFB",
+            "pedestrian hybrid beacon",
+            "HAWK"
+          ]
+        },
+        {
+          "name": "Leading pedestrian interval",
+          "tier": 3,
+          "aliases": [
+            "LPI"
+          ]
+        },
+        {
+          "name": "Raised pavement markers",
+          "tier": 3,
+          "aliases": [
+            "Botts' dots",
+            "delineators"
+          ]
+        },
+        {
+          "name": "Clear zone",
+          "tier": 3
+        },
+        {
+          "name": "Impact attenuator",
+          "tier": 3,
+          "aliases": [
+            "crash cushion"
+          ]
+        },
+        {
+          "name": "Cable barrier",
+          "tier": 3
+        },
+        {
+          "name": "Time-space diagram",
+          "tier": 3
+        },
+        {
+          "name": "Gap acceptance",
+          "tier": 3
+        },
+        {
+          "name": "MUTCD",
+          "tier": 4
+        },
+        {
+          "name": "Highway Capacity Manual",
+          "tier": 4,
+          "aliases": [
+            "HCM"
+          ]
+        },
+        {
+          "name": "AASHTO Green Book",
+          "tier": 4,
+          "aliases": [
+            "Green Book"
+          ]
+        },
+        {
+          "name": "Shockwave theory",
+          "tier": 4,
+          "aliases": [
+            "shockwave"
+          ]
+        },
+        {
+          "name": "Greenshields model",
+          "tier": 4,
+          "aliases": [
+            "Greenshields"
+          ]
+        },
+        {
+          "name": "Webster's method",
+          "tier": 4,
+          "aliases": [
+            "Webster's formula",
+            "Webster"
+          ]
+        },
+        {
+          "name": "Saturation flow rate",
+          "tier": 4
+        },
+        {
+          "name": "Critical lane volume",
+          "tier": 4,
+          "aliases": [
+            "CLV"
+          ]
+        },
+        {
+          "name": "Design hour factor",
+          "tier": 4,
+          "aliases": [
+            "K-factor"
+          ]
+        },
+        {
+          "name": "Turbo roundabout",
+          "tier": 4
+        },
+        {
+          "name": "Continuous flow intersection",
+          "tier": 4,
+          "aliases": [
+            "displaced left turn",
+            "CFI"
+          ]
+        },
+        {
+          "name": "Michigan left",
+          "tier": 4,
+          "aliases": [
+            "median U-turn",
+            "RCUT",
+            "superstreet"
+          ]
+        },
+        {
+          "name": "Jughandle",
+          "tier": 4,
+          "aliases": [
+            "jug handle"
+          ]
+        },
+        {
+          "name": "Parclo",
+          "tier": 4,
+          "aliases": [
+            "partial cloverleaf"
+          ]
+        },
+        {
+          "name": "Spiral curve",
+          "tier": 4,
+          "aliases": [
+            "clothoid",
+            "Euler spiral",
+            "transition curve"
+          ]
+        },
+        {
+          "name": "Bowtie intersection",
+          "tier": 5
+        },
+        {
+          "name": "Quadrant roadway intersection",
+          "tier": 5
+        },
+        {
+          "name": "Through-about",
+          "tier": 5,
+          "aliases": [
+            "hamburger roundabout"
+          ]
+        },
+        {
+          "name": "LWR model",
+          "tier": 5,
+          "aliases": [
+            "Lighthill-Whitham-Richards"
+          ]
+        },
+        {
+          "name": "Wardrop equilibrium",
+          "tier": 5,
+          "aliases": [
+            "Wardrop's principles",
+            "user equilibrium"
+          ]
+        },
+        {
+          "name": "Braess's paradox",
+          "tier": 5,
+          "aliases": [
+            "Braess paradox"
+          ]
+        }
+      ]
+    }
+  ]
+}
