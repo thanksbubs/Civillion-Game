@@ -2,10 +2,10 @@
   "topic": "history-famous-structures",
   "prompts": [
     {
-      "id": "his-famous-structural-civil-engineering-failure",
+      "id": "his-famous-failure",
       "topic": "history-famous-structures",
       "text": "Name a famous structural or civil engineering failure",
-      "difficulty": "fe",
+      "difficulty": "intro",
       "fe": [],
       "addedOn": "2026-12-15",
       "answers": [
@@ -14,79 +14,108 @@
           "tier": 0,
           "aliases": [
             "Galloping Gertie",
-            "Tacoma Narrows"
-          ]
+            "Tacoma Narrows",
+            "Tacoma Narrows collapse"
+          ],
+          "note": "1940 suspension bridge destroyed by wind-induced aeroelastic flutter."
         },
         {
           "name": "Hyatt Regency walkway collapse",
           "tier": 0,
           "aliases": [
             "Hyatt Regency",
+            "Kansas City Hyatt",
             "Hyatt",
-            "Kansas City Hyatt"
-          ]
+            "Hyatt Regency collapse"
+          ],
+          "note": "1981, Kansas City: a changed hanger-rod connection doubled the load; 114 killed."
+        },
+        {
+          "name": "I-35W Mississippi River bridge",
+          "tier": 1,
+          "aliases": [
+            "I-35W",
+            "I-35W bridge",
+            "Minneapolis bridge collapse"
+          ],
+          "note": "2007 collapse traced to undersized gusset plates."
+        },
+        {
+          "name": "Champlain Towers South",
+          "tier": 1,
+          "aliases": [
+            "Surfside condo collapse",
+            "Surfside",
+            "Surfside collapse"
+          ],
+          "note": "2021 partial collapse of a condominium in Surfside, Florida."
         },
         {
           "name": "Leaning Tower of Pisa",
           "tier": 1,
           "aliases": [
-            "Pisa"
-          ]
+            "Pisa",
+            "Tower of Pisa"
+          ],
+          "note": "Tilting since construction on soft clay; stabilized by soil extraction in 1990-2001."
         },
         {
-          "name": "I-35W Mississippi River bridge",
-          "tier": 2,
+          "name": "Francis Scott Key Bridge",
+          "tier": 1,
           "aliases": [
-            "I-35W",
-            "I-35W bridge"
-          ]
-        },
-        {
-          "name": "Teton Dam",
-          "tier": 2
+            "Key Bridge",
+            "Baltimore bridge collapse",
+            "Key Bridge collapse"
+          ],
+          "note": "Collapsed in 2024 after a container ship struck a pier."
         },
         {
           "name": "Quebec Bridge",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Quebec Bridge collapse"
+          ],
+          "note": "Collapsed during construction in 1907 and again (center span) in 1916."
         },
         {
           "name": "St. Francis Dam",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Saint Francis Dam"
+          ],
+          "note": "1928 failure of a concrete gravity dam north of Los Angeles."
+        },
+        {
+          "name": "Teton Dam",
+          "tier": 2,
+          "aliases": [
+            "Teton Dam failure"
+          ],
+          "note": "1976 earthfill dam failure in Idaho during first filling."
         },
         {
           "name": "Silver Bridge",
           "tier": 2,
           "aliases": [
-            "Point Pleasant"
-          ]
-        },
-        {
-          "name": "Champlain Towers South",
-          "tier": 2,
-          "aliases": [
-            "Surfside condo",
-            "Surfside"
-          ]
+            "Point Pleasant bridge"
+          ],
+          "note": "1967 eyebar-chain collapse that led to national bridge inspection standards."
         },
         {
           "name": "FIU pedestrian bridge",
           "tier": 2,
           "aliases": [
-            "FIU bridge"
-          ]
-        },
-        {
-          "name": "Big Dig ceiling collapse",
-          "tier": 2,
-          "aliases": [
-            "Big Dig tunnel ceiling"
-          ]
+            "FIU bridge",
+            "FIU bridge collapse"
+          ],
+          "note": "2018 collapse of a concrete truss bridge during construction in Miami."
         },
         {
           "name": "Hurricane Katrina levee failures",
           "tier": 2,
           "aliases": [
             "New Orleans levees",
+            "Katrina levees",
             "17th Street Canal"
           ]
         },
@@ -95,277 +124,244 @@
           "tier": 2,
           "aliases": [
             "South Fork Dam"
-          ]
+          ],
+          "note": "1889 failure of the South Fork Dam in Pennsylvania."
         },
         {
           "name": "Oroville Dam spillway",
           "tier": 2,
           "aliases": [
-            "Oroville"
-          ]
+            "Oroville",
+            "Oroville spillway"
+          ],
+          "note": "2017 spillway failure at the tallest dam in the US."
         },
         {
-          "name": "Citicorp Center",
+          "name": "Big Dig ceiling collapse",
           "tier": 2,
           "aliases": [
-            "Citigroup Center",
-            "601 Lexington"
-          ]
-        },
-        {
-          "name": "Francis Scott Key Bridge",
-          "tier": 2,
-          "aliases": [
-            "Key Bridge",
-            "Baltimore bridge"
-          ]
-        },
-        {
-          "name": "Ronan Point",
-          "tier": 2
+            "Big Dig ceiling",
+            "Big Dig"
+          ],
+          "note": "2006 failure of epoxy-anchored ceiling panels in a Boston tunnel."
         },
         {
           "name": "Tay Bridge",
-          "tier": 2
+          "tier": 3,
+          "aliases": [
+            "Tay Bridge disaster"
+          ],
+          "note": "1879 collapse in a storm, partly due to underestimated wind loads."
+        },
+        {
+          "name": "Ronan Point",
+          "tier": 3,
+          "aliases": [
+            "Ronan Point collapse"
+          ],
+          "note": "1968 gas explosion caused progressive collapse of a London tower block."
         },
         {
           "name": "Vajont Dam",
           "tier": 3,
           "aliases": [
-            "Vajont"
-          ]
+            "Vajont",
+            "Vaiont"
+          ],
+          "note": "1963 landslide into the reservoir overtopped the dam; the arch dam itself survived."
         },
         {
           "name": "Malpasset Dam",
           "tier": 3,
           "aliases": [
             "Malpasset"
-          ]
+          ],
+          "note": "1959 arch dam failure in France caused by foundation rock problems."
         },
         {
           "name": "Sampoong Department Store",
           "tier": 3,
           "aliases": [
             "Sampoong"
-          ]
+          ],
+          "note": "1995 Seoul collapse; punching shear in flat slabs after renovations."
         },
         {
           "name": "Hartford Civic Center roof",
           "tier": 3,
           "aliases": [
             "Hartford Civic Center"
-          ]
+          ],
+          "note": "1978 space-frame roof collapse under snow."
         },
         {
           "name": "Kemper Arena roof",
           "tier": 3,
           "aliases": [
             "Kemper Arena"
-          ]
+          ],
+          "note": "1979 roof collapse in a storm; ponding and bolt fatigue."
         },
         {
           "name": "Rana Plaza",
-          "tier": 3
-        },
-        {
-          "name": "Dee Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Mianus River Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Schoharie Creek Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Baldwin Hills Reservoir",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "Rana Plaza collapse"
+          ],
+          "note": "2013 garment factory collapse in Bangladesh."
         },
         {
           "name": "Ponte Morandi",
           "tier": 3,
           "aliases": [
             "Morandi Bridge",
-            "Genoa bridge"
-          ]
+            "Genoa bridge",
+            "Polcevera Viaduct"
+          ],
+          "note": "2018 collapse of a stay-cable bridge in Genoa, Italy."
+        },
+        {
+          "name": "Mianus River Bridge",
+          "tier": 3,
+          "aliases": [
+            "Mianus"
+          ],
+          "note": "1983 pin-and-hanger failure on I-95 in Connecticut."
+        },
+        {
+          "name": "Schoharie Creek Bridge",
+          "tier": 3,
+          "aliases": [
+            "Schoharie Creek"
+          ],
+          "note": "1987 New York Thruway collapse caused by pier scour."
         },
         {
           "name": "Sunshine Skyway Bridge",
           "tier": 3,
           "aliases": [
             "Sunshine Skyway"
-          ]
+          ],
+          "note": "1980 collapse after a freighter struck a pier in Tampa Bay."
         },
         {
           "name": "L'Ambiance Plaza",
-          "tier": 3
-        },
-        {
-          "name": "Willow Island cooling tower",
           "tier": 3,
-          "aliases": [
-            "Willow Island"
-          ]
+          "note": "1987 lift-slab building collapse during construction in Connecticut."
         },
         {
           "name": "Transcona grain elevator",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
             "Transcona"
-          ]
+          ],
+          "note": "1913 bearing capacity failure; the elevator tilted about 27 degrees."
         },
         {
-          "name": "Aberfan disaster",
-          "tier": 3,
+          "name": "Dee Bridge",
+          "tier": 4,
           "aliases": [
-            "Aberfan"
-          ]
-        },
-        {
-          "name": "Brumadinho dam",
-          "tier": 3,
-          "aliases": [
-            "Brumadinho"
-          ]
-        },
-        {
-          "name": "Mount Polley",
-          "tier": 3
-        },
-        {
-          "name": "Banqiao Dam",
-          "tier": 3,
-          "aliases": [
-            "Banqiao"
-          ]
-        },
-        {
-          "name": "Boston Molasses Flood",
-          "tier": 3,
-          "aliases": [
-            "Great Molasses Flood",
-            "molasses flood"
-          ]
+            "Dee Bridge disaster"
+          ],
+          "note": "1847 failure of a cast iron girder bridge designed by Robert Stephenson."
         },
         {
           "name": "Ashtabula River bridge",
           "tier": 4,
           "aliases": [
             "Ashtabula"
-          ]
+          ],
+          "note": "1876 iron truss railroad bridge collapse in Ohio."
         },
         {
           "name": "Knickerbocker Theatre",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "Knickerbocker"
+          ],
+          "note": "1922 roof collapse under snow in Washington, D.C."
         },
         {
           "name": "West Gate Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Cleddau Bridge",
           "tier": 4,
           "aliases": [
-            "Milford Haven Bridge"
-          ]
-        },
-        {
-          "name": "Second Narrows Bridge",
-          "tier": 4,
-          "aliases": [
-            "Ironworkers Memorial Bridge"
-          ]
+            "West Gate"
+          ],
+          "note": "1970 box girder collapse during construction in Melbourne."
         },
         {
           "name": "Sleipner A platform",
           "tier": 4,
           "aliases": [
             "Sleipner"
-          ]
-        },
-        {
-          "name": "Lotus Riverside",
-          "tier": 4
-        },
-        {
-          "name": "London Millennium Bridge wobble",
-          "tier": 4,
-          "aliases": [
-            "Millennium Bridge",
-            "Wobbly Bridge"
-          ]
-        },
-        {
-          "name": "Hotel New World",
-          "tier": 4
-        },
-        {
-          "name": "Hanshin Expressway",
-          "tier": 4,
-          "aliases": [
-            "Kobe 1995"
-          ]
+          ],
+          "note": "1991 offshore platform sank; flawed finite element analysis of a cell wall."
         },
         {
           "name": "Cypress Street Viaduct",
           "tier": 4,
           "aliases": [
-            "Cypress Freeway"
-          ]
+            "Cypress Freeway",
+            "Cypress Viaduct"
+          ],
+          "note": "Double-deck freeway collapsed in the 1989 Loma Prieta earthquake."
         },
         {
-          "name": "Charles de Gaulle Terminal 2E",
+          "name": "Baldwin Hills Reservoir",
           "tier": 4,
           "aliases": [
-            "CDG Terminal 2E"
-          ]
+            "Baldwin Hills Dam"
+          ],
+          "note": "1963 failure in Los Angeles linked to ground movement under the reservoir."
         },
         {
-          "name": "Skyline Plaza",
-          "tier": 4
-        },
-        {
-          "name": "Austin Dam",
-          "tier": 5
-        },
-        {
-          "name": "Gleno Dam",
-          "tier": 5
+          "name": "Boston Molasses Flood",
+          "tier": 4,
+          "aliases": [
+            "Great Molasses Flood",
+            "molasses flood"
+          ],
+          "note": "1919 rupture of a riveted steel molasses tank."
         },
         {
           "name": "Dale Dyke Dam",
           "tier": 5,
           "aliases": [
             "Great Sheffield Flood"
-          ]
+          ],
+          "note": "1864 earth dam failure in England."
         },
         {
-          "name": "Bouzey Dam",
-          "tier": 5
+          "name": "Gleno Dam",
+          "tier": 5,
+          "aliases": [
+            "Gleno"
+          ],
+          "note": "1923 multiple-arch dam failure in Italy."
         },
         {
           "name": "Kelly Barnes Dam",
           "tier": 5,
           "aliases": [
             "Toccoa Falls"
-          ]
+          ],
+          "note": "1977 earth dam failure in Georgia."
         },
         {
-          "name": "Buffalo Creek flood",
+          "name": "Lotus Riverside",
           "tier": 5,
           "aliases": [
-            "Buffalo Creek"
-          ]
+            "Lotus Riverside collapse"
+          ],
+          "note": "2009 Shanghai apartment block toppled intact after excavation beside it."
         },
         {
-          "name": "Lawn Lake Dam",
-          "tier": 5
-        },
-        {
-          "name": "Kaloko Dam",
-          "tier": 5
+          "name": "Second Narrows Bridge",
+          "tier": 5,
+          "aliases": [
+            "Ironworkers Memorial Bridge"
+          ],
+          "note": "1958 collapse during construction in Vancouver."
         }
       ]
     },
@@ -373,7 +369,7 @@
       "id": "his-famous-bridge",
       "topic": "history-famous-structures",
       "text": "Name a famous bridge",
-      "difficulty": "fe",
+      "difficulty": "intro",
       "fe": [],
       "addedOn": "2026-12-15",
       "answers": [
@@ -381,7 +377,8 @@
           "name": "Golden Gate Bridge",
           "tier": 0,
           "aliases": [
-            "Golden Gate"
+            "Golden Gate",
+            "GGB"
           ]
         },
         {
@@ -390,11 +387,19 @@
         },
         {
           "name": "Tower Bridge",
-          "tier": 0
+          "tier": 1
         },
         {
           "name": "London Bridge",
           "tier": 1
+        },
+        {
+          "name": "Sydney Harbour Bridge",
+          "tier": 1,
+          "aliases": [
+            "Sydney Harbor Bridge",
+            "Coathanger"
+          ]
         },
         {
           "name": "George Washington Bridge",
@@ -407,282 +412,175 @@
           "name": "Verrazzano-Narrows Bridge",
           "tier": 2,
           "aliases": [
-            "Verrazzano"
+            "Verrazzano",
+            "Verrazano-Narrows Bridge",
+            "Verrazano Bridge"
           ]
         },
         {
           "name": "Mackinac Bridge",
           "tier": 2,
           "aliases": [
-            "Mighty Mac"
+            "Mighty Mac",
+            "Mackinac"
           ]
-        },
-        {
-          "name": "Zakim Bridge",
-          "tier": 2,
-          "aliases": [
-            "Leonard P. Zakim Bunker Hill Memorial Bridge",
-            "Zakim"
-          ]
-        },
-        {
-          "name": "Sydney Harbour Bridge",
-          "tier": 2
         },
         {
           "name": "Akashi Kaikyo Bridge",
           "tier": 2,
           "aliases": [
-            "Akashi Kaikyo"
-          ]
+            "Akashi Kaikyo",
+            "Pearl Bridge"
+          ],
+          "note": "Main span 1,991 m; held the suspension span record from 1998 to 2022."
         },
         {
           "name": "Millau Viaduct",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Millau"
+          ]
         },
         {
           "name": "Forth Bridge",
           "tier": 2,
           "aliases": [
-            "Forth Rail Bridge"
-          ]
+            "Forth Rail Bridge",
+            "Forth Railway Bridge"
+          ],
+          "note": "1890 steel cantilever bridge in Scotland."
         },
         {
           "name": "Ponte Vecchio",
           "tier": 2
         },
         {
-          "name": "Rialto Bridge",
-          "tier": 2
-        },
-        {
-          "name": "Charles Bridge",
-          "tier": 2
+          "name": "San Francisco-Oakland Bay Bridge",
+          "tier": 2,
+          "aliases": [
+            "Bay Bridge",
+            "SF Bay Bridge"
+          ]
         },
         {
           "name": "Chesapeake Bay Bridge",
           "tier": 2
         },
         {
-          "name": "San Francisco-Oakland Bay Bridge",
+          "name": "New River Gorge Bridge",
           "tier": 2,
           "aliases": [
-            "Bay Bridge"
+            "New River Gorge"
           ]
         },
         {
-          "name": "New River Gorge Bridge",
-          "tier": 2
-        },
-        {
-          "name": "Sunshine Skyway Bridge",
-          "tier": 2
-        },
-        {
           "name": "Lake Pontchartrain Causeway",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Causeway"
+          ]
+        },
+        {
+          "name": "Rialto Bridge",
+          "tier": 3
+        },
+        {
+          "name": "Charles Bridge",
+          "tier": 3
         },
         {
           "name": "Oresund Bridge",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
-            "Oresund"
+            "Øresund Bridge"
           ]
         },
         {
           "name": "Hong Kong-Zhuhai-Macau Bridge",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "HZMB"
           ]
         },
         {
-          "name": "Hoover Dam Bypass bridge",
-          "tier": 2,
+          "name": "Hoover Dam Bypass Bridge",
+          "tier": 3,
           "aliases": [
-            "Mike O'Callaghan-Pat Tillman Memorial Bridge"
+            "Mike O'Callaghan-Pat Tillman Memorial Bridge",
+            "O'Callaghan-Tillman Bridge"
           ]
-        },
-        {
-          "name": "Tacoma Narrows Bridge",
-          "tier": 2
         },
         {
           "name": "Eads Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Quebec Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Pont du Gard",
-          "tier": 3
-        },
-        {
-          "name": "The Iron Bridge",
           "tier": 3,
-          "aliases": [
-            "Iron Bridge",
-            "Ironbridge"
-          ]
+          "note": "1874 St. Louis arch bridge; first major use of steel in a bridge."
+        },
+        {
+          "name": "Iron Bridge",
+          "tier": 3,
+          "note": "1779, Shropshire: the first major cast-iron bridge."
         },
         {
           "name": "Clifton Suspension Bridge",
-          "tier": 3
+          "tier": 3,
+          "note": "Designed by Isambard Kingdom Brunel; opened 1864."
         },
         {
           "name": "Menai Suspension Bridge",
           "tier": 3,
           "aliases": [
-            "Menai"
-          ]
+            "Menai Bridge"
+          ],
+          "note": "Thomas Telford, 1826."
         },
         {
-          "name": "Britannia Bridge",
-          "tier": 3
+          "name": "Rion-Antirion Bridge",
+          "tier": 3,
+          "aliases": [
+            "Rio-Antirrio Bridge",
+            "Charilaos Trikoupis Bridge"
+          ]
         },
         {
           "name": "Salginatobel Bridge",
           "tier": 3,
           "aliases": [
             "Salginatobel"
-          ]
+          ],
+          "note": "Robert Maillart's 1930 concrete three-hinged arch in Switzerland."
         },
         {
-          "name": "Sunniberg Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Gateshead Millennium Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Rion-Antirion Bridge",
+          "name": "Stari Most",
           "tier": 3,
           "aliases": [
-            "Rio-Antirrio Bridge"
-          ]
-        },
-        {
-          "name": "Tsing Ma Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Russky Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Danyang-Kunshan Grand Bridge",
-          "tier": 3,
-          "aliases": [
-            "Danyang-Kunshan"
+            "Mostar Bridge",
+            "Old Bridge of Mostar"
           ]
         },
         {
           "name": "1915 Canakkale Bridge",
           "tier": 3,
           "aliases": [
+            "Canakkale Bridge",
             "Canakkale"
-          ]
-        },
-        {
-          "name": "Bayonne Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Hell Gate Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Williamsburg Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Manhattan Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Queensboro Bridge",
-          "tier": 3,
-          "aliases": [
-            "59th Street Bridge"
-          ]
-        },
-        {
-          "name": "Longfellow Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Tobin Bridge",
-          "tier": 3,
-          "aliases": [
-            "Mystic River Bridge"
-          ]
-        },
-        {
-          "name": "Royal Gorge Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Stari Most",
-          "tier": 3,
-          "aliases": [
-            "Mostar bridge"
-          ]
-        },
-        {
-          "name": "Khaju Bridge",
-          "tier": 3
-        },
-        {
-          "name": "Pont Neuf",
-          "tier": 3
-        },
-        {
-          "name": "Ponte Sant'Angelo",
-          "tier": 3
-        },
-        {
-          "name": "Alamillo Bridge",
-          "tier": 3,
-          "aliases": [
-            "Puente del Alamillo"
-          ]
+          ],
+          "note": "Opened 2022; longest suspension main span in the world (2,023 m)."
         },
         {
           "name": "Zhaozhou Bridge",
           "tier": 4,
           "aliases": [
             "Anji Bridge"
-          ]
+          ],
+          "note": "Open-spandrel segmental stone arch in China, about 605 AD."
         },
         {
-          "name": "Alcantara Bridge",
+          "name": "Danyang-Kunshan Grand Bridge",
           "tier": 4,
           "aliases": [
-            "Puente de Alcantara"
-          ]
-        },
-        {
-          "name": "Pont Valentre",
-          "tier": 4
-        },
-        {
-          "name": "Garabit Viaduct",
-          "tier": 4
-        },
-        {
-          "name": "Maria Pia Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Forth Road Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Queensferry Crossing",
-          "tier": 4
+            "Danyang-Kunshan"
+          ],
+          "note": "High-speed rail viaduct; the longest bridge in the world."
         },
         {
           "name": "Humber Bridge",
@@ -692,7 +590,8 @@
           "name": "Great Belt Bridge",
           "tier": 4,
           "aliases": [
-            "Storebaelt"
+            "Storebaelt Bridge",
+            "Great Belt East Bridge"
           ]
         },
         {
@@ -703,104 +602,86 @@
           ]
         },
         {
-          "name": "Sutong Bridge",
-          "tier": 4
+          "name": "Garabit Viaduct",
+          "tier": 4,
+          "aliases": [
+            "Garabit"
+          ],
+          "note": "Gustave Eiffel's 1884 wrought iron arch railway viaduct."
+        },
+        {
+          "name": "Sunniberg Bridge",
+          "tier": 4,
+          "aliases": [
+            "Sunniberg"
+          ],
+          "note": "Christian Menn's curved, low-pylon cable-stayed bridge in Switzerland (1998)."
         },
         {
           "name": "Duge Bridge",
           "tier": 4,
           "aliases": [
-            "Beipanjiang Bridge"
-          ]
-        },
-        {
-          "name": "Ganter Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Brotonne Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Natchez Trace Parkway Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Smithfield Street Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Cornish-Windsor Covered Bridge",
-          "tier": 4
+            "Beipanjiang Bridge Duge"
+          ],
+          "note": "Opened 2016 as the world's highest bridge, about 565 m above the river."
         },
         {
           "name": "Bixby Creek Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Hernando de Soto Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Arthur Ravenel Jr. Bridge",
           "tier": 4,
           "aliases": [
-            "Ravenel Bridge"
+            "Bixby Bridge"
           ]
         },
         {
-          "name": "Sundial Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Kintai Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Puente de la Mujer",
-          "tier": 4
+          "name": "Alcantara Bridge",
+          "tier": 5,
+          "aliases": [
+            "Puente de Alcantara"
+          ],
+          "note": "Roman stone arch bridge over the Tagus, about 106 AD."
         },
         {
           "name": "Arkadiko Bridge",
-          "tier": 5
-        },
-        {
-          "name": "Tarr Steps",
-          "tier": 5
-        },
-        {
-          "name": "Puente Nuevo",
-          "tier": 5
-        },
-        {
-          "name": "Rakotzbrucke",
           "tier": 5,
           "aliases": [
-            "Devil's Bridge Kromlau"
-          ]
+            "Arkadiko"
+          ],
+          "note": "Mycenaean corbel-arch bridge in Greece, one of the oldest still in use."
         },
         {
-          "name": "Chaotianmen Bridge",
-          "tier": 5
+          "name": "Maria Pia Bridge",
+          "tier": 5,
+          "aliases": [
+            "Maria Pia"
+          ],
+          "note": "Eiffel's 1877 wrought iron arch in Porto."
         },
         {
-          "name": "Caravan Bridge",
-          "tier": 5
-        },
-        {
-          "name": "Lupu Bridge",
-          "tier": 5
+          "name": "Ganter Bridge",
+          "tier": 5,
+          "aliases": [
+            "Ganter"
+          ],
+          "note": "Christian Menn's 1980 bridge on the Simplon Pass."
         }
       ]
     },
     {
-      "id": "his-famous-structural-engineer-bridge-builder",
+      "id": "his-structural-engineer",
       "topic": "history-famous-structures",
       "text": "Name a famous structural engineer or bridge builder",
       "difficulty": "fe",
       "fe": [],
       "addedOn": "2026-12-15",
       "answers": [
+        {
+          "name": "John Roebling",
+          "tier": 0,
+          "aliases": [
+            "Roebling"
+          ],
+          "note": "Designed the Brooklyn Bridge; pioneer of wire rope suspension bridges."
+        },
         {
           "name": "Gustave Eiffel",
           "tier": 0,
@@ -809,36 +690,34 @@
           ]
         },
         {
-          "name": "John Roebling",
-          "tier": 0,
-          "aliases": [
-            "John A. Roebling",
-            "Roebling"
-          ]
-        },
-        {
           "name": "Fazlur Khan",
           "tier": 1,
           "aliases": [
-            "Fazlur Rahman Khan"
-          ]
+            "Fazlur Rahman Khan",
+            "F. R. Khan",
+            "Khan"
+          ],
+          "note": "Developed tube systems for tall buildings (John Hancock Center, Sears Tower)."
         },
         {
           "name": "Washington Roebling",
-          "tier": 2
+          "tier": 1,
+          "note": "Completed the Brooklyn Bridge after his father's death."
         },
         {
           "name": "Emily Warren Roebling",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "Emily Roebling"
-          ]
+          ],
+          "note": "Managed the Brooklyn Bridge's completion while Washington was ill."
         },
         {
           "name": "Isambard Kingdom Brunel",
           "tier": 2,
           "aliases": [
-            "Brunel"
+            "Brunel",
+            "I. K. Brunel"
           ]
         },
         {
@@ -849,36 +728,22 @@
           ]
         },
         {
-          "name": "John Smeaton",
-          "tier": 2,
-          "aliases": [
-            "Smeaton"
-          ]
-        },
-        {
           "name": "Othmar Ammann",
           "tier": 2,
           "aliases": [
-            "Ammann"
-          ]
+            "Ammann",
+            "O. H. Ammann"
+          ],
+          "note": "George Washington, Bayonne and Verrazzano-Narrows bridges."
         },
         {
           "name": "Joseph Strauss",
           "tier": 2,
           "aliases": [
+            "Joseph B. Strauss",
             "Strauss"
-          ]
-        },
-        {
-          "name": "Charles Ellis",
-          "tier": 2
-        },
-        {
-          "name": "Leon Moisseiff",
-          "tier": 2,
-          "aliases": [
-            "Moisseiff"
-          ]
+          ],
+          "note": "Chief engineer of the Golden Gate Bridge."
         },
         {
           "name": "James Eads",
@@ -892,14 +757,24 @@
           "name": "William LeMessurier",
           "tier": 2,
           "aliases": [
-            "LeMessurier"
-          ]
+            "LeMessurier",
+            "Bill LeMessurier"
+          ],
+          "note": "Citicorp Center structural engineer."
         },
         {
           "name": "Leslie Robertson",
           "tier": 2,
           "aliases": [
             "Les Robertson"
+          ],
+          "note": "Structural engineer of the original World Trade Center towers."
+        },
+        {
+          "name": "Santiago Calatrava",
+          "tier": 2,
+          "aliases": [
+            "Calatrava"
           ]
         },
         {
@@ -910,42 +785,44 @@
           ]
         },
         {
-          "name": "Pier Luigi Nervi",
-          "tier": 2,
-          "aliases": [
-            "Nervi"
-          ]
-        },
-        {
-          "name": "Santiago Calatrava",
-          "tier": 2,
-          "aliases": [
-            "Calatrava"
-          ]
-        },
-        {
-          "name": "Ove Arup",
-          "tier": 2,
-          "aliases": [
-            "Arup"
-          ]
-        },
-        {
           "name": "Hardy Cross",
-          "tier": 2
+          "tier": 2,
+          "note": "Moment distribution method, 1930."
+        },
+        {
+          "name": "John Smeaton",
+          "tier": 3,
+          "aliases": [
+            "Smeaton"
+          ],
+          "note": "Called himself the first \"civil engineer\"; Eddystone Lighthouse."
+        },
+        {
+          "name": "Charles Ellis",
+          "tier": 3,
+          "aliases": [
+            "Charles Alton Ellis"
+          ],
+          "note": "Did much of the Golden Gate Bridge's structural design."
+        },
+        {
+          "name": "Leon Moisseiff",
+          "tier": 3,
+          "aliases": [
+            "Moisseiff"
+          ],
+          "note": "Deflection theory; designer of the first Tacoma Narrows Bridge."
         },
         {
           "name": "Theodore Cooper",
-          "tier": 2,
-          "aliases": [
-            "Cooper"
-          ]
+          "tier": 3,
+          "note": "Consulting engineer on the Quebec Bridge (collapsed 1907)."
         },
         {
-          "name": "William Mulholland",
-          "tier": 2,
+          "name": "Pier Luigi Nervi",
+          "tier": 3,
           "aliases": [
-            "Mulholland"
+            "Nervi"
           ]
         },
         {
@@ -960,74 +837,45 @@
           "tier": 3,
           "aliases": [
             "Candela"
-          ]
+          ],
+          "note": "Thin concrete hyperbolic paraboloid shells in Mexico."
         },
         {
           "name": "Eugene Freyssinet",
           "tier": 3,
           "aliases": [
             "Freyssinet"
-          ]
+          ],
+          "note": "Pioneer of prestressed concrete."
         },
         {
           "name": "T. Y. Lin",
           "tier": 3,
           "aliases": [
             "Tung-Yen Lin"
-          ]
-        },
-        {
-          "name": "Jorg Schlaich",
-          "tier": 3,
-          "aliases": [
-            "Schlaich"
-          ]
-        },
-        {
-          "name": "Christian Menn",
-          "tier": 3,
-          "aliases": [
-            "Menn"
-          ]
-        },
-        {
-          "name": "Heinz Isler",
-          "tier": 3,
-          "aliases": [
-            "Isler"
-          ]
-        },
-        {
-          "name": "Peter Rice",
-          "tier": 3
-        },
-        {
-          "name": "Cecil Balmond",
-          "tier": 3,
-          "aliases": [
-            "Balmond"
-          ]
-        },
-        {
-          "name": "William Le Baron Jenney",
-          "tier": 3,
-          "aliases": [
-            "Jenney"
-          ]
+          ],
+          "note": "Popularized prestressed concrete in the US."
         },
         {
           "name": "Benjamin Baker",
           "tier": 3,
+          "note": "Co-designer of the Forth Bridge with John Fowler."
+        },
+        {
+          "name": "Squire Whipple",
+          "tier": 3,
           "aliases": [
-            "John Fowler"
-          ]
+            "Whipple"
+          ],
+          "note": "Wrote the first rational US treatise on truss analysis (1847)."
         },
         {
           "name": "David Steinman",
           "tier": 3,
           "aliases": [
             "Steinman"
-          ]
+          ],
+          "note": "Mackinac Bridge designer."
         },
         {
           "name": "Ralph Modjeski",
@@ -1038,267 +886,117 @@
         },
         {
           "name": "Gustav Lindenthal",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
             "Lindenthal"
+          ],
+          "note": "Hell Gate and Queensboro bridges."
+        },
+        {
+          "name": "Christian Menn",
+          "tier": 4,
+          "aliases": [
+            "Menn"
           ]
         },
         {
-          "name": "Robert Stephenson",
-          "tier": 3,
+          "name": "Jorg Schlaich",
+          "tier": 4,
           "aliases": [
-            "George Stephenson"
+            "Schlaich"
           ]
         },
         {
-          "name": "Marc Isambard Brunel",
-          "tier": 3,
+          "name": "Heinz Isler",
+          "tier": 4,
           "aliases": [
-            "Marc Brunel"
-          ]
+            "Isler"
+          ],
+          "note": "Swiss engineer of form-found thin concrete shells."
         },
         {
-          "name": "John Rennie",
-          "tier": 3,
-          "aliases": [
-            "Rennie"
-          ]
+          "name": "Peter Rice",
+          "tier": 4,
+          "note": "Sydney Opera House and Centre Pompidou engineer at Arup."
         },
         {
           "name": "Fritz Leonhardt",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
             "Leonhardt"
           ]
         },
         {
-          "name": "Squire Whipple",
-          "tier": 3,
-          "aliases": [
-            "Whipple"
-          ]
-        },
-        {
-          "name": "Ted Zoli",
+          "name": "William Le Baron Jenney",
           "tier": 4,
           "aliases": [
-            "Theodore Zoli"
-          ]
-        },
-        {
-          "name": "Jiri Strasky",
-          "tier": 4,
-          "aliases": [
-            "Strasky"
-          ]
-        },
-        {
-          "name": "Michel Virlogeux",
-          "tier": 4,
-          "aliases": [
-            "Virlogeux"
-          ]
-        },
-        {
-          "name": "Anton Tedesko",
-          "tier": 4,
-          "aliases": [
-            "Tedesko"
-          ]
-        },
-        {
-          "name": "Ellis Chesbrough",
-          "tier": 4,
-          "aliases": [
-            "Chesbrough"
-          ]
-        },
-        {
-          "name": "Fred Severud",
-          "tier": 4,
-          "aliases": [
-            "Severud"
-          ]
-        },
-        {
-          "name": "Mario Salvadori",
-          "tier": 4,
-          "aliases": [
-            "Salvadori"
-          ]
-        },
-        {
-          "name": "Clifford Holland",
-          "tier": 4
-        },
-        {
-          "name": "Ellen Swallow Richards",
-          "tier": 4
-        },
-        {
-          "name": "Elsie Eaves",
-          "tier": 4
-        },
-        {
-          "name": "Thomas Pratt",
-          "tier": 4,
-          "aliases": [
-            "Caleb Pratt"
-          ]
-        },
-        {
-          "name": "William Howe",
-          "tier": 4
-        },
-        {
-          "name": "Ithiel Town",
-          "tier": 4
-        },
-        {
-          "name": "Theodore Burr",
-          "tier": 4
-        },
-        {
-          "name": "Wendel Bollman",
-          "tier": 4,
-          "aliases": [
-            "Bollman"
-          ]
-        },
-        {
-          "name": "Albert Fink",
-          "tier": 4,
-          "aliases": [
-            "Fink"
-          ]
-        },
-        {
-          "name": "Herman Haupt",
-          "tier": 4,
-          "aliases": [
-            "Haupt"
-          ]
-        },
-        {
-          "name": "Octave Chanute",
-          "tier": 4,
-          "aliases": [
-            "Chanute"
-          ]
-        },
-        {
-          "name": "George Ferris",
-          "tier": 4,
-          "aliases": [
-            "George Washington Gale Ferris"
-          ]
-        },
-        {
-          "name": "John B. Jervis",
-          "tier": 4,
-          "aliases": [
-            "Jervis"
-          ]
-        },
-        {
-          "name": "Benjamin Latrobe",
-          "tier": 4,
-          "aliases": [
-            "Latrobe"
-          ]
+            "Jenney"
+          ],
+          "note": "Home Insurance Building (1885), often called the first skyscraper."
         },
         {
           "name": "Vladimir Shukhov",
           "tier": 4,
           "aliases": [
             "Shukhov"
-          ]
+          ],
+          "note": "Hyperboloid lattice towers and gridshells."
         },
         {
-          "name": "John Wolfe Barry",
+          "name": "Fred Severud",
           "tier": 4,
           "aliases": [
-            "Wolfe Barry"
-          ]
+            "Severud"
+          ],
+          "note": "Gateway Arch structural engineer."
         },
         {
-          "name": "Karl Culmann",
-          "tier": 4,
+          "name": "Wendel Bollman",
+          "tier": 5,
           "aliases": [
-            "Culmann"
-          ]
+            "Bollman"
+          ],
+          "note": "Bollman suspension truss (1852)."
         },
         {
-          "name": "Claude-Louis Navier",
-          "tier": 4
-        },
-        {
-          "name": "Vitruvius",
-          "tier": 4
-        },
-        {
-          "name": "Mimar Sinan",
-          "tier": 4,
+          "name": "Ithiel Town",
+          "tier": 5,
           "aliases": [
-            "Sinan"
-          ]
-        },
-        {
-          "name": "Imhotep",
-          "tier": 4
-        },
-        {
-          "name": "Loammi Baldwin",
-          "tier": 5
-        },
-        {
-          "name": "Nora Stanton Blatch Barney",
-          "tier": 5
+            "Town lattice truss"
+          ],
+          "note": "Patented the lattice truss for covered bridges (1820)."
         },
         {
           "name": "Jean-Rodolphe Perronet",
           "tier": 5,
           "aliases": [
             "Perronet"
-          ]
-        },
-        {
-          "name": "Hubert Gautier",
-          "tier": 5
-        },
-        {
-          "name": "Emiland Gauthey",
-          "tier": 5
+          ],
+          "note": "Founder of the Ecole des Ponts et Chaussees."
         },
         {
           "name": "William Arrol",
           "tier": 5,
           "aliases": [
-            "Arrol"
-          ]
-        },
-        {
-          "name": "Li Chun",
-          "tier": 5
+            "Sir William Arrol"
+          ],
+          "note": "Contractor who built the Forth Bridge and Tower Bridge."
         },
         {
           "name": "Apollodorus of Damascus",
           "tier": 5,
           "aliases": [
             "Apollodorus"
-          ]
-        },
-        {
-          "name": "Lu Ban",
-          "tier": 5
+          ],
+          "note": "Built Trajan's Bridge over the Danube."
         }
       ]
     },
     {
-      "id": "his-famous-skyscraper-tall-tower",
+      "id": "his-famous-skyscraper",
       "topic": "history-famous-structures",
       "text": "Name a famous skyscraper or tall tower",
-      "difficulty": "fe",
+      "difficulty": "intro",
       "fe": [],
       "addedOn": "2026-12-15",
       "answers": [
@@ -1311,19 +1009,24 @@
         },
         {
           "name": "Burj Khalifa",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "Burj Dubai"
+          ],
+          "note": "Tallest building in the world since 2010 (828 m)."
         },
         {
           "name": "One World Trade Center",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "Freedom Tower",
-            "1 WTC"
+            "1 WTC",
+            "One WTC"
           ]
         },
         {
           "name": "Willis Tower",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "Sears Tower"
           ]
@@ -1334,6 +1037,10 @@
         },
         {
           "name": "Eiffel Tower",
+          "tier": 2
+        },
+        {
+          "name": "CN Tower",
           "tier": 2
         },
         {
@@ -1352,99 +1059,6 @@
           ]
         },
         {
-          "name": "John Hancock Center",
-          "tier": 2,
-          "aliases": [
-            "875 North Michigan Avenue"
-          ]
-        },
-        {
-          "name": "200 Clarendon",
-          "tier": 2,
-          "aliases": [
-            "John Hancock Tower",
-            "Hancock Tower"
-          ]
-        },
-        {
-          "name": "Prudential Tower",
-          "tier": 2,
-          "aliases": [
-            "the Pru"
-          ]
-        },
-        {
-          "name": "CN Tower",
-          "tier": 2
-        },
-        {
-          "name": "Space Needle",
-          "tier": 2
-        },
-        {
-          "name": "Burj Al Arab",
-          "tier": 2
-        },
-        {
-          "name": "The Shard",
-          "tier": 2,
-          "aliases": [
-            "Shard"
-          ]
-        },
-        {
-          "name": "Merdeka 118",
-          "tier": 2
-        },
-        {
-          "name": "Lotte World Tower",
-          "tier": 2
-        },
-        {
-          "name": "Central Park Tower",
-          "tier": 2
-        },
-        {
-          "name": "One Vanderbilt",
-          "tier": 2
-        },
-        {
-          "name": "432 Park Avenue",
-          "tier": 2
-        },
-        {
-          "name": "Flatiron Building",
-          "tier": 2
-        },
-        {
-          "name": "Woolworth Building",
-          "tier": 2
-        },
-        {
-          "name": "Transamerica Pyramid",
-          "tier": 2
-        },
-        {
-          "name": "30 St Mary Axe",
-          "tier": 2,
-          "aliases": [
-            "the Gherkin",
-            "Gherkin"
-          ]
-        },
-        {
-          "name": "Citicorp Center",
-          "tier": 2,
-          "aliases": [
-            "Citigroup Center",
-            "601 Lexington"
-          ]
-        },
-        {
-          "name": "Salesforce Tower",
-          "tier": 2
-        },
-        {
           "name": "World Trade Center Twin Towers",
           "tier": 2,
           "aliases": [
@@ -1453,76 +1067,79 @@
           ]
         },
         {
-          "name": "Home Insurance Building",
+          "name": "John Hancock Center",
+          "tier": 2,
+          "aliases": [
+            "875 North Michigan Avenue",
+            "Hancock Center"
+          ]
+        },
+        {
+          "name": "Space Needle",
+          "tier": 2
+        },
+        {
+          "name": "The Shard",
+          "tier": 2
+        },
+        {
+          "name": "Burj Al Arab",
+          "tier": 2
+        },
+        {
+          "name": "Transamerica Pyramid",
+          "tier": 2
+        },
+        {
+          "name": "Flatiron Building",
           "tier": 3
+        },
+        {
+          "name": "Woolworth Building",
+          "tier": 3
+        },
+        {
+          "name": "Citicorp Center",
+          "tier": 3,
+          "aliases": [
+            "Citigroup Center",
+            "601 Lexington Avenue",
+            "Citicorp"
+          ]
+        },
+        {
+          "name": "30 St Mary Axe",
+          "tier": 3,
+          "aliases": [
+            "the Gherkin"
+          ]
+        },
+        {
+          "name": "Merdeka 118",
+          "tier": 3
+        },
+        {
+          "name": "Lotte World Tower",
+          "tier": 3
+        },
+        {
+          "name": "Central Park Tower",
+          "tier": 3
+        },
+        {
+          "name": "432 Park Avenue",
+          "tier": 3
+        },
+        {
+          "name": "Home Insurance Building",
+          "tier": 3,
+          "note": "Chicago, 1885: often called the first skyscraper."
         },
         {
           "name": "Jeddah Tower",
           "tier": 3,
           "aliases": [
-            "Kingdom Tower",
-            "JEC Tower"
-          ]
-        },
-        {
-          "name": "Tribune Tower",
-          "tier": 3
-        },
-        {
-          "name": "Wrigley Building",
-          "tier": 3
-        },
-        {
-          "name": "Seagram Building",
-          "tier": 3
-        },
-        {
-          "name": "Lake Point Tower",
-          "tier": 3
-        },
-        {
-          "name": "Aon Center",
-          "tier": 3
-        },
-        {
-          "name": "Bank of America Tower",
-          "tier": 3
-        },
-        {
-          "name": "Hearst Tower",
-          "tier": 3
-        },
-        {
-          "name": "Steinway Tower",
-          "tier": 3,
-          "aliases": [
-            "111 West 57th"
-          ]
-        },
-        {
-          "name": "One57",
-          "tier": 3
-        },
-        {
-          "name": "Shanghai World Financial Center",
-          "tier": 3,
-          "aliases": [
-            "bottle opener"
-          ]
-        },
-        {
-          "name": "Jin Mao Tower",
-          "tier": 3
-        },
-        {
-          "name": "Ping An Finance Center",
-          "tier": 3
-        },
-        {
-          "name": "Abraj Al Bait",
-          "tier": 3,
-          "aliases": [
-            "Makkah Clock Royal Tower"
+            "Kingdom Tower"
           ]
         },
         {
@@ -1530,7 +1147,7 @@
           "tier": 3
         },
         {
-          "name": "Ostankino Tower",
+          "name": "Seagram Building",
           "tier": 3
         },
         {
@@ -1538,200 +1155,80 @@
           "tier": 3
         },
         {
+          "name": "Shanghai World Financial Center",
+          "tier": 4,
+          "aliases": [
+            "SWFC",
+            "bottle opener"
+          ]
+        },
+        {
+          "name": "Jin Mao Tower",
+          "tier": 4
+        },
+        {
+          "name": "Ping An Finance Center",
+          "tier": 4
+        },
+        {
+          "name": "Abraj Al Bait",
+          "tier": 4,
+          "aliases": [
+            "Makkah Royal Clock Tower",
+            "Mecca clock tower"
+          ]
+        },
+        {
+          "name": "Ostankino Tower",
+          "tier": 4
+        },
+        {
           "name": "HSBC Main Building",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
             "HSBC Building"
           ]
         },
         {
-          "name": "International Commerce Centre",
-          "tier": 3,
-          "aliases": [
-            "ICC"
-          ]
-        },
-        {
-          "name": "Lakhta Center",
-          "tier": 3
-        },
-        {
-          "name": "Turning Torso",
-          "tier": 3
-        },
-        {
-          "name": "Torre Glories",
-          "tier": 3,
-          "aliases": [
-            "Torre Agbar"
-          ]
-        },
-        {
-          "name": "Winthrop Center",
-          "tier": 3
-        },
-        {
-          "name": "One Dalton",
-          "tier": 3
+          "name": "Monadnock Building",
+          "tier": 4,
+          "note": "Chicago: its 16-story north half has load-bearing masonry walls up to 6 ft thick."
         },
         {
           "name": "Millennium Tower",
-          "tier": 3,
+          "tier": 4,
           "aliases": [
             "301 Mission"
-          ]
-        },
-        {
-          "name": "Comcast Technology Center",
-          "tier": 3
-        },
-        {
-          "name": "Wilshire Grand Center",
-          "tier": 3
-        },
-        {
-          "name": "U.S. Steel Tower",
-          "tier": 3
-        },
-        {
-          "name": "30 Hudson Yards",
-          "tier": 3
-        },
-        {
-          "name": "Washington Monument",
-          "tier": 3
-        },
-        {
-          "name": "Custom House Tower",
-          "tier": 3
-        },
-        {
-          "name": "Monadnock Building",
-          "tier": 4
+          ],
+          "note": "San Francisco tower known for excessive settlement and tilt."
         },
         {
           "name": "Wainwright Building",
-          "tier": 4
-        },
-        {
-          "name": "Tacoma Building",
-          "tier": 4
+          "tier": 5,
+          "note": "Louis Sullivan's 1891 steel-framed office building in St. Louis."
         },
         {
           "name": "Reliance Building",
-          "tier": 4
-        },
-        {
-          "name": "Equitable Building",
-          "tier": 4
-        },
-        {
-          "name": "Singer Building",
-          "tier": 4
+          "tier": 5
         },
         {
           "name": "Metropolitan Life Tower",
-          "tier": 4,
+          "tier": 5,
           "aliases": [
             "Met Life Tower"
           ]
         },
         {
-          "name": "Bank of America Plaza",
-          "tier": 4
-        },
-        {
-          "name": "Marina City",
-          "tier": 4
-        },
-        {
-          "name": "Guangzhou CTF Finance Centre",
-          "tier": 4,
+          "name": "KVLY-TV mast",
+          "tier": 5,
           "aliases": [
-            "Chow Tai Fook Centre"
+            "KVLY mast"
           ]
-        },
-        {
-          "name": "Tianjin CTF Finance Centre",
-          "tier": 4
-        },
-        {
-          "name": "Goldin Finance 117",
-          "tier": 4,
-          "aliases": [
-            "Tianjin 117"
-          ]
-        },
-        {
-          "name": "Capital Gate",
-          "tier": 4
-        },
-        {
-          "name": "Puerta de Europa",
-          "tier": 4,
-          "aliases": [
-            "Gate of Europe"
-          ]
-        },
-        {
-          "name": "Q1 Tower",
-          "tier": 4
-        },
-        {
-          "name": "Bitexco Financial Tower",
-          "tier": 4
-        },
-        {
-          "name": "Landmark 81",
-          "tier": 4
-        },
-        {
-          "name": "Al Hamra Tower",
-          "tier": 4
-        },
-        {
-          "name": "Tour Montparnasse",
-          "tier": 4
-        },
-        {
-          "name": "Commerzbank Tower",
-          "tier": 4
-        },
-        {
-          "name": "Messeturm",
-          "tier": 4
-        },
-        {
-          "name": "Ingalls Building",
-          "tier": 5
-        },
-        {
-          "name": "Park Row Building",
-          "tier": 5
-        },
-        {
-          "name": "Mole Antonelliana",
-          "tier": 5
-        },
-        {
-          "name": "Philadelphia City Hall",
-          "tier": 5
         },
         {
           "name": "Lincoln Cathedral",
-          "tier": 5
-        },
-        {
-          "name": "Ulm Minster",
-          "tier": 5
-        },
-        {
-          "name": "Warsaw Radio Mast",
-          "tier": 5
-        },
-        {
-          "name": "KVLY-TV mast",
-          "tier": 5
+          "tier": 5,
+          "note": "Its central spire made it the world's tallest building from about 1311 to 1548."
         }
       ]
     },
@@ -1766,7 +1263,18 @@
         },
         {
           "name": "Glen Canyon Dam",
-          "tier": 2
+          "tier": 1,
+          "aliases": [
+            "Glen Canyon"
+          ]
+        },
+        {
+          "name": "Aswan High Dam",
+          "tier": 1,
+          "aliases": [
+            "Aswan Dam",
+            "Aswan"
+          ]
         },
         {
           "name": "Itaipu Dam",
@@ -1776,15 +1284,11 @@
           ]
         },
         {
-          "name": "Aswan High Dam",
+          "name": "Oroville Dam",
           "tier": 2,
           "aliases": [
-            "Aswan"
+            "Oroville"
           ]
-        },
-        {
-          "name": "Oroville Dam",
-          "tier": 2
         },
         {
           "name": "Teton Dam",
@@ -1796,37 +1300,48 @@
         },
         {
           "name": "Kariba Dam",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Kariba"
+          ]
         },
         {
           "name": "Fort Peck Dam",
-          "tier": 2
-        },
-        {
-          "name": "Norris Dam",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Fort Peck"
+          ],
+          "note": "Massive hydraulic-fill embankment dam on the Missouri River (1940)."
         },
         {
           "name": "Bonneville Dam",
           "tier": 2
         },
         {
-          "name": "St. Francis Dam",
-          "tier": 2
-        },
-        {
-          "name": "Vajont Dam",
-          "tier": 2
-        },
-        {
-          "name": "Belo Monte Dam",
-          "tier": 2
+          "name": "Norris Dam",
+          "tier": 2,
+          "note": "The first TVA dam (1936)."
         },
         {
           "name": "Grand Ethiopian Renaissance Dam",
           "tier": 2,
           "aliases": [
-            "GERD"
+            "GERD",
+            "Renaissance Dam"
+          ]
+        },
+        {
+          "name": "St. Francis Dam",
+          "tier": 2,
+          "aliases": [
+            "Saint Francis Dam"
+          ]
+        },
+        {
+          "name": "Vajont Dam",
+          "tier": 3,
+          "aliases": [
+            "Vajont"
           ]
         },
         {
@@ -1834,66 +1349,44 @@
           "tier": 3,
           "aliases": [
             "Grande Dixence"
-          ]
+          ],
+          "note": "Tallest gravity dam in the world (285 m)."
         },
         {
-          "name": "Inguri Dam",
+          "name": "Jinping-I Dam",
           "tier": 3,
           "aliases": [
-            "Enguri Dam"
+            "Jinping I",
+            "Jinping"
           ]
         },
         {
           "name": "Nurek Dam",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "Nurek"
+          ]
         },
         {
           "name": "Rogun Dam",
-          "tier": 3
-        },
-        {
-          "name": "Jinping-I Dam",
-          "tier": 3
-        },
-        {
-          "name": "Xiaowan Dam",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "Rogun"
+          ]
         },
         {
           "name": "Tarbela Dam",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "Tarbela"
+          ]
         },
         {
-          "name": "Mangla Dam",
-          "tier": 3
-        },
-        {
-          "name": "Sardar Sarovar Dam",
-          "tier": 3
-        },
-        {
-          "name": "Bhakra Dam",
-          "tier": 3
-        },
-        {
-          "name": "Tehri Dam",
-          "tier": 3
-        },
-        {
-          "name": "Guri Dam",
-          "tier": 3
-        },
-        {
-          "name": "Tucurui Dam",
-          "tier": 3
-        },
-        {
-          "name": "Kurobe Dam",
-          "tier": 3
-        },
-        {
-          "name": "New Croton Dam",
-          "tier": 3
+          "name": "Belo Monte Dam",
+          "tier": 3,
+          "aliases": [
+            "Belo Monte"
+          ]
         },
         {
           "name": "Theodore Roosevelt Dam",
@@ -1904,168 +1397,140 @@
         },
         {
           "name": "Elephant Butte Dam",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "Elephant Butte"
+          ]
         },
         {
-          "name": "Dworshak Dam",
-          "tier": 3
+          "name": "Guri Dam",
+          "tier": 3,
+          "aliases": [
+            "Guri"
+          ]
         },
         {
-          "name": "Libby Dam",
-          "tier": 3
-        },
-        {
-          "name": "Hungry Horse Dam",
-          "tier": 3
+          "name": "New Croton Dam",
+          "tier": 3,
+          "aliases": [
+            "New Croton"
+          ]
         },
         {
           "name": "Monticello Dam",
-          "tier": 3
-        },
-        {
-          "name": "Gordon Dam",
-          "tier": 3
-        },
-        {
-          "name": "Katse Dam",
-          "tier": 3
-        },
-        {
-          "name": "Kinzua Dam",
-          "tier": 3
-        },
-        {
-          "name": "Conowingo Dam",
-          "tier": 3
-        },
-        {
-          "name": "Folsom Dam",
-          "tier": 3
-        },
-        {
-          "name": "Garrison Dam",
-          "tier": 3
-        },
-        {
-          "name": "Oahe Dam",
-          "tier": 3
-        },
-        {
-          "name": "Mosul Dam",
-          "tier": 3
-        },
-        {
-          "name": "Contra Dam",
           "tier": 3,
           "aliases": [
-            "Verzasca Dam"
-          ]
-        },
-        {
-          "name": "Winsor Dam",
-          "tier": 3,
-          "aliases": [
-            "Quabbin Reservoir dam"
-          ]
-        },
-        {
-          "name": "Banqiao Dam",
-          "tier": 3
-        },
-        {
-          "name": "South Fork Dam",
-          "tier": 3
+            "Glory Hole"
+          ],
+          "note": "Known for its morning-glory (bellmouth) spillway."
         },
         {
           "name": "Daniel-Johnson Dam",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "Manic-5"
+          ],
+          "note": "Largest multiple-arch-buttress dam in the world, in Quebec."
         },
         {
-          "name": "Coolidge Dam",
-          "tier": 4
+          "name": "Inguri Dam",
+          "tier": 4,
+          "aliases": [
+            "Enguri Dam"
+          ]
         },
         {
-          "name": "Bartlett Dam",
-          "tier": 4
-        },
-        {
-          "name": "Mauvoisin Dam",
-          "tier": 4
-        },
-        {
-          "name": "Kolnbrein Dam",
-          "tier": 4
+          "name": "Contra Dam",
+          "tier": 4,
+          "aliases": [
+            "Verzasca Dam"
+          ],
+          "note": "Swiss arch dam famous for its bungee jump."
         },
         {
           "name": "Malpasset Dam",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "Malpasset"
+          ]
         },
         {
-          "name": "Gleno Dam",
-          "tier": 4
+          "name": "Mauvoisin Dam",
+          "tier": 4,
+          "aliases": [
+            "Mauvoisin"
+          ]
         },
         {
-          "name": "Wachusett Dam",
-          "tier": 4
+          "name": "Kolnbrein Dam",
+          "tier": 4,
+          "aliases": [
+            "Kolnbrein"
+          ]
         },
         {
-          "name": "Parker Dam",
-          "tier": 4
+          "name": "Coolidge Dam",
+          "tier": 4,
+          "note": "Multiple-dome dam in Arizona (1928)."
         },
         {
-          "name": "Mohale Dam",
-          "tier": 4
-        },
-        {
-          "name": "Gibe III Dam",
-          "tier": 4
+          "name": "Mosul Dam",
+          "tier": 4,
+          "note": "Iraqi dam on soluble gypsum foundation requiring continuous grouting."
         },
         {
           "name": "Proserpina Dam",
-          "tier": 5
+          "tier": 5,
+          "aliases": [
+            "Proserpina"
+          ],
+          "note": "Roman dam in Spain still in use."
         },
         {
           "name": "Cornalvo Dam",
-          "tier": 5
+          "tier": 5,
+          "aliases": [
+            "Cornalvo"
+          ],
+          "note": "Roman earth dam in Spain."
         },
         {
           "name": "Kallanai Dam",
           "tier": 5,
           "aliases": [
             "Grand Anicut"
-          ]
+          ],
+          "note": "Ancient Chola-era weir on the Kaveri River, India."
         },
         {
           "name": "Marib Dam",
-          "tier": 5
+          "tier": 5,
+          "aliases": [
+            "Great Dam of Marib"
+          ]
         },
         {
           "name": "Sadd el-Kafara",
-          "tier": 5
+          "tier": 5,
+          "note": "Egyptian dam about 2600 BC, among the oldest known."
         },
         {
           "name": "Lake Homs Dam",
-          "tier": 5
-        },
-        {
-          "name": "Almansa Dam",
-          "tier": 5
-        },
-        {
-          "name": "Tibi Dam",
-          "tier": 5
+          "tier": 5,
+          "note": "Roman-era gravity dam in Syria."
         },
         {
           "name": "Jawa Dam",
-          "tier": 5
+          "tier": 5,
+          "note": "Dam in Jordan, about 3000 BC."
         }
       ]
     },
     {
-      "id": "his-ancient-pre-industrial-engineering-marvel",
+      "id": "his-ancient-marvel",
       "topic": "history-famous-structures",
       "text": "Name an ancient or pre-industrial engineering marvel",
-      "difficulty": "fe",
+      "difficulty": "intro",
       "fe": [],
       "addedOn": "2026-12-15",
       "answers": [
@@ -2075,7 +1540,8 @@
           "aliases": [
             "Pyramids of Giza",
             "pyramids",
-            "Great Pyramid"
+            "Great Pyramid",
+            "Egyptian pyramids"
           ]
         },
         {
@@ -2086,23 +1552,27 @@
           ]
         },
         {
-          "name": "Colosseum",
-          "tier": 0,
-          "aliases": [
-            "Roman Colosseum"
-          ]
-        },
-        {
           "name": "Roman aqueducts",
           "tier": 0,
           "aliases": [
-            "aqueducts",
-            "aqueduct"
+            "aqueducts"
+          ]
+        },
+        {
+          "name": "Colosseum",
+          "tier": 1,
+          "aliases": [
+            "Roman Colosseum",
+            "Coliseum"
           ]
         },
         {
           "name": "Pantheon",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "Roman Pantheon"
+          ],
+          "note": "Unreinforced concrete dome, about 126 AD, still the largest of its kind."
         },
         {
           "name": "Stonehenge",
@@ -2141,10 +1611,6 @@
           "tier": 2
         },
         {
-          "name": "Taj Mahal",
-          "tier": 2
-        },
-        {
           "name": "Chichen Itza",
           "tier": 2
         },
@@ -2152,16 +1618,18 @@
           "name": "Lighthouse of Alexandria",
           "tier": 2,
           "aliases": [
-            "Pharos"
+            "Pharos",
+            "Pharos of Alexandria"
           ]
         },
         {
-          "name": "Grand Canal",
-          "tier": 2
-        },
-        {
-          "name": "Leaning Tower of Pisa",
-          "tier": 2
+          "name": "Florence Cathedral dome",
+          "tier": 2,
+          "aliases": [
+            "Brunelleschi's dome",
+            "Duomo",
+            "Brunelleschi"
+          ]
         },
         {
           "name": "Gothic cathedrals",
@@ -2172,31 +1640,25 @@
           ]
         },
         {
-          "name": "Florence Cathedral dome",
-          "tier": 2,
-          "aliases": [
-            "Brunelleschi's dome",
-            "Duomo"
-          ]
-        },
-        {
-          "name": "Dujiangyan irrigation system",
+          "name": "Dujiangyan",
           "tier": 3,
           "aliases": [
-            "Dujiangyan"
-          ]
+            "Dujiangyan irrigation system"
+          ],
+          "note": "Sichuan irrigation system built about 256 BC, still in use."
         },
         {
           "name": "Qanats",
           "tier": 3,
           "aliases": [
-            "qanat",
             "karez"
-          ]
+          ],
+          "note": "Gently sloping underground channels tapping groundwater (Persia)."
         },
         {
           "name": "Cloaca Maxima",
-          "tier": 3
+          "tier": 3,
+          "note": "Ancient Rome's main sewer."
         },
         {
           "name": "Aqueduct of Segovia",
@@ -2214,41 +1676,15 @@
           "tier": 3
         },
         {
-          "name": "Zhaozhou Bridge",
-          "tier": 3
-        },
-        {
           "name": "Tunnel of Eupalinos",
           "tier": 3,
           "aliases": [
             "Eupalinian aqueduct"
-          ]
+          ],
+          "note": "6th-century BC tunnel on Samos dug from both ends."
         },
         {
           "name": "Sacsayhuaman",
-          "tier": 3
-        },
-        {
-          "name": "Moai",
-          "tier": 3,
-          "aliases": [
-            "Easter Island statues"
-          ]
-        },
-        {
-          "name": "Gobekli Tepe",
-          "tier": 3
-        },
-        {
-          "name": "Ziggurat of Ur",
-          "tier": 3
-        },
-        {
-          "name": "Borobudur",
-          "tier": 3
-        },
-        {
-          "name": "Tikal",
           "tier": 3
         },
         {
@@ -2270,20 +1706,14 @@
           "name": "Inca road system",
           "tier": 3,
           "aliases": [
-            "Qhapaq Nan"
+            "Qhapaq Nan",
+            "Inca roads"
           ]
         },
         {
           "name": "Diolkos",
-          "tier": 4
-        },
-        {
-          "name": "Sadd el-Kafara",
-          "tier": 4
-        },
-        {
-          "name": "Jerwan aqueduct",
-          "tier": 4
+          "tier": 4,
+          "note": "Paved trackway for hauling ships across the Isthmus of Corinth."
         },
         {
           "name": "Hezekiah's Tunnel",
@@ -2293,22 +1723,26 @@
           ]
         },
         {
-          "name": "Pont Julien",
-          "tier": 4
-        },
-        {
-          "name": "Alcantara Bridge",
-          "tier": 4
-        },
-        {
-          "name": "Sigiriya",
-          "tier": 4
-        },
-        {
-          "name": "Grand Anicut",
+          "name": "Harbor of Caesarea",
           "tier": 4,
           "aliases": [
-            "Kallanai"
+            "Sebastos",
+            "Caesarea Maritima"
+          ],
+          "note": "Herod's harbor built with Roman hydraulic concrete in the sea."
+        },
+        {
+          "name": "Taq Kasra",
+          "tier": 4,
+          "aliases": [
+            "Arch of Ctesiphon"
+          ]
+        },
+        {
+          "name": "Shushtar Hydraulic System",
+          "tier": 4,
+          "aliases": [
+            "Shushtar"
           ]
         },
         {
@@ -2320,31 +1754,10 @@
           ]
         },
         {
-          "name": "Shushtar Hydraulic System",
-          "tier": 4
-        },
-        {
-          "name": "Taq Kasra",
-          "tier": 4,
-          "aliases": [
-            "Ctesiphon arch"
-          ]
-        },
-        {
-          "name": "Tower of Jericho",
-          "tier": 4
-        },
-        {
-          "name": "Harbor of Caesarea",
-          "tier": 4,
-          "aliases": [
-            "Sebastos"
-          ]
-        },
-        {
           "name": "Mohenjo-daro drainage",
           "tier": 4,
           "aliases": [
+            "Mohenjo-daro",
             "Great Bath"
           ]
         },
@@ -2353,7 +1766,8 @@
           "tier": 5,
           "aliases": [
             "Tomb of Agamemnon"
-          ]
+          ],
+          "note": "Mycenaean corbelled tholos dome."
         },
         {
           "name": "Nan Madol",
@@ -2364,36 +1778,22 @@
           "tier": 5
         },
         {
-          "name": "Monks Mound",
+          "name": "Jerwan aqueduct",
           "tier": 5,
           "aliases": [
-            "Cahokia Mounds"
-          ]
-        },
-        {
-          "name": "Chacoan roads",
-          "tier": 5,
-          "aliases": [
-            "Chaco Canyon roads"
-          ]
-        },
-        {
-          "name": "Kuelap",
-          "tier": 5
+            "Jerwan"
+          ],
+          "note": "Assyrian aqueduct of Sennacherib, about 690 BC."
         },
         {
           "name": "Pyramid of Djoser",
           "tier": 5,
           "aliases": [
-            "step pyramid"
+            "Step Pyramid"
           ]
         },
         {
           "name": "Bent Pyramid",
-          "tier": 5
-        },
-        {
-          "name": "Arkadiko Bridge",
           "tier": 5
         }
       ]
@@ -2416,54 +1816,40 @@
         },
         {
           "name": "Lincoln Tunnel",
-          "tier": 0
+          "tier": 1
         },
         {
           "name": "Holland Tunnel",
-          "tier": 0
-        },
-        {
-          "name": "Big Dig",
           "tier": 1,
-          "aliases": [
-            "Central Artery Tunnel",
-            "O'Neill Tunnel",
-            "Thomas P. O'Neill Jr. Tunnel"
-          ]
+          "note": "1927 Hudson River tunnel; pioneered mechanical ventilation for vehicle tunnels."
         },
         {
           "name": "Gotthard Base Tunnel",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "Gotthard"
-          ]
+          ],
+          "note": "57 km; the world's longest railway tunnel (2016)."
         },
         {
           "name": "Seikan Tunnel",
           "tier": 2
         },
         {
-          "name": "Ted Williams Tunnel",
-          "tier": 2
-        },
-        {
-          "name": "Sumner Tunnel",
-          "tier": 2
-        },
-        {
-          "name": "Callahan Tunnel",
-          "tier": 2
-        },
-        {
-          "name": "Brooklyn-Battery Tunnel",
+          "name": "Big Dig",
           "tier": 2,
           "aliases": [
-            "Hugh L. Carey Tunnel"
+            "Central Artery/Tunnel Project",
+            "O'Neill Tunnel",
+            "Ted Williams Tunnel"
           ]
         },
         {
           "name": "Eisenhower Tunnel",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Eisenhower-Johnson Memorial Tunnel"
+          ]
         },
         {
           "name": "Chesapeake Bay Bridge-Tunnel",
@@ -2475,11 +1861,16 @@
         },
         {
           "name": "Laerdal Tunnel",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Lærdal Tunnel"
+          ],
+          "note": "24.5 km in Norway; the longest road tunnel."
         },
         {
           "name": "Thames Tunnel",
-          "tier": 2
+          "tier": 2,
+          "note": "Brunels, 1843: first tunnel under a navigable river, dug with a tunnelling shield."
         },
         {
           "name": "Simplon Tunnel",
@@ -2490,20 +1881,11 @@
           "tier": 2
         },
         {
-          "name": "Fort McHenry Tunnel",
-          "tier": 2
-        },
-        {
-          "name": "Detroit-Windsor Tunnel",
-          "tier": 2
-        },
-        {
-          "name": "Eurasia Tunnel",
-          "tier": 2
-        },
-        {
-          "name": "Marmaray",
-          "tier": 2
+          "name": "Brooklyn-Battery Tunnel",
+          "tier": 2,
+          "aliases": [
+            "Hugh L. Carey Tunnel"
+          ]
         },
         {
           "name": "Hoosac Tunnel",
@@ -2515,33 +1897,39 @@
           "aliases": [
             "Alaskan Way tunnel",
             "Bertha"
-          ]
+          ],
+          "note": "Seattle tunnel bored by the TBM \"Bertha\"."
         },
         {
           "name": "Lotschberg Base Tunnel",
-          "tier": 3
-        },
-        {
-          "name": "Gotthard Road Tunnel",
-          "tier": 3
-        },
-        {
-          "name": "Frejus Tunnel",
           "tier": 3,
           "aliases": [
-            "Mont Cenis Tunnel"
+            "Lotschberg"
           ]
         },
         {
-          "name": "Arlberg Tunnel",
+          "name": "Frejus Rail Tunnel",
+          "tier": 3,
+          "aliases": [
+            "Mont Cenis Tunnel",
+            "Frejus Tunnel"
+          ],
+          "note": "1871 Alpine rail tunnel."
+        },
+        {
+          "name": "Detroit-Windsor Tunnel",
           "tier": 3
         },
         {
-          "name": "Qinling Zhongnan Shan Tunnel",
+          "name": "Fort McHenry Tunnel",
           "tier": 3
         },
         {
-          "name": "Kanmon Tunnel",
+          "name": "Marmaray",
+          "tier": 3
+        },
+        {
+          "name": "Eurasia Tunnel",
           "tier": 3
         },
         {
@@ -2553,53 +1941,41 @@
         },
         {
           "name": "Tokyo Bay Aqua-Line",
-          "tier": 3
-        },
-        {
-          "name": "Guadarrama Tunnel",
-          "tier": 3
-        },
-        {
-          "name": "Tunnel of Eupalinos",
-          "tier": 3
-        },
-        {
-          "name": "Mersey Railway Tunnel",
-          "tier": 3
-        },
-        {
-          "name": "Hong Kong-Zhuhai-Macau tunnel",
           "tier": 3,
           "aliases": [
-            "HZMB tunnel"
+            "Aqua-Line"
           ]
         },
         {
-          "name": "Delaware Aqueduct",
-          "tier": 4
+          "name": "Gotthard Road Tunnel",
+          "tier": 3
         },
         {
           "name": "Moffat Tunnel",
+          "tier": 3
+        },
+        {
+          "name": "Delaware Aqueduct",
+          "tier": 4,
+          "note": "137 km water-supply tunnel for New York City."
+        },
+        {
+          "name": "Arlberg Tunnel",
           "tier": 4
         },
         {
-          "name": "Cascade Tunnel",
-          "tier": 4
+          "name": "Qinling Zhongnanshan Tunnel",
+          "tier": 4,
+          "aliases": [
+            "Zhongnanshan Tunnel"
+          ]
         },
         {
-          "name": "Box Tunnel",
+          "name": "Kanmon Tunnel",
           "tier": 4
         },
         {
           "name": "Severn Tunnel",
-          "tier": 4
-        },
-        {
-          "name": "Fehmarnbelt Tunnel",
-          "tier": 4
-        },
-        {
-          "name": "Brenner Base Tunnel",
           "tier": 4
         },
         {
@@ -2613,39 +1989,59 @@
           "name": "Chicago Deep Tunnel",
           "tier": 4,
           "aliases": [
-            "TARP"
-          ]
+            "TARP",
+            "Deep Tunnel"
+          ],
+          "note": "Tunnel and Reservoir Plan for combined sewer overflows."
         },
         {
-          "name": "Mount Macdonald Tunnel",
+          "name": "Brenner Base Tunnel",
           "tier": 4
         },
         {
-          "name": "Rove Tunnel",
+          "name": "Fehmarnbelt Tunnel",
+          "tier": 4,
+          "note": "Immersed tube tunnel under construction between Denmark and Germany."
+        },
+        {
+          "name": "Mersey Railway Tunnel",
           "tier": 5
+        },
+        {
+          "name": "Rove Tunnel",
+          "tier": 5,
+          "note": "French canal tunnel, once the largest canal tunnel in the world."
         },
         {
           "name": "Malpas Tunnel",
-          "tier": 5
-        },
-        {
-          "name": "Sapperton Canal Tunnel",
-          "tier": 5
+          "tier": 5,
+          "note": "1679 Canal du Midi tunnel, the first canal tunnel."
         },
         {
           "name": "Standedge Tunnel",
           "tier": 5
         },
         {
-          "name": "Deer Island outfall tunnel",
+          "name": "Sapperton Canal Tunnel",
           "tier": 5,
           "aliases": [
-            "Boston Harbor outfall tunnel"
+            "Sapperton Tunnel"
           ]
         },
         {
-          "name": "MetroWest Water Supply Tunnel",
-          "tier": 5
+          "name": "Hudson and Manhattan tunnels",
+          "tier": 5,
+          "aliases": [
+            "PATH tunnels",
+            "Hudson Tubes"
+          ]
+        },
+        {
+          "name": "Blue Ridge Tunnel",
+          "tier": 5,
+          "aliases": [
+            "Crozet's Blue Ridge Tunnel"
+          ]
         }
       ]
     },
@@ -2671,7 +2067,7 @@
         },
         {
           "name": "Sydney Opera House",
-          "tier": 2
+          "tier": 1
         },
         {
           "name": "Fallingwater",
@@ -2682,11 +2078,11 @@
           "tier": 2
         },
         {
-          "name": "Salk Institute",
+          "name": "Three Gorges Dam",
           "tier": 2
         },
         {
-          "name": "Three Gorges Dam",
+          "name": "Salk Institute",
           "tier": 2
         },
         {
@@ -2694,16 +2090,11 @@
           "tier": 2
         },
         {
-          "name": "Boston City Hall",
-          "tier": 2
-        },
-        {
-          "name": "Kimbell Art Museum",
-          "tier": 2
-        },
-        {
           "name": "TWA Flight Center",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "TWA terminal"
+          ]
         },
         {
           "name": "Dulles Airport terminal",
@@ -2717,31 +2108,20 @@
           "tier": 2
         },
         {
-          "name": "Unite d'Habitation",
+          "name": "Kimbell Art Museum",
           "tier": 2
         },
         {
+          "name": "Unite d'Habitation",
+          "tier": 3
+        },
+        {
           "name": "Notre-Dame du Haut",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
-            "Ronchamp chapel"
+            "Ronchamp chapel",
+            "Ronchamp"
           ]
-        },
-        {
-          "name": "Panama Canal locks",
-          "tier": 3
-        },
-        {
-          "name": "Petronas Towers",
-          "tier": 3
-        },
-        {
-          "name": "Marina City",
-          "tier": 3
-        },
-        {
-          "name": "Geisel Library",
-          "tier": 3
         },
         {
           "name": "Cathedral of Brasilia",
@@ -2757,10 +2137,19 @@
         },
         {
           "name": "Unity Temple",
+          "tier": 3,
+          "note": "Frank Lloyd Wright, 1908: early monolithic exposed concrete."
+        },
+        {
+          "name": "Marina City",
           "tier": 3
         },
         {
-          "name": "Itaipu Dam",
+          "name": "Geisel Library",
+          "tier": 3
+        },
+        {
+          "name": "Panama Canal locks",
           "tier": 3
         },
         {
@@ -2768,8 +2157,17 @@
           "tier": 3
         },
         {
+          "name": "Itaipu Dam",
+          "tier": 3
+        },
+        {
+          "name": "Petronas Towers",
+          "tier": 3
+        },
+        {
           "name": "Ingalls Building",
-          "tier": 4
+          "tier": 4,
+          "note": "Cincinnati, 1903: the first reinforced concrete skyscraper."
         },
         {
           "name": "Barbican Estate",
@@ -2777,7 +2175,10 @@
         },
         {
           "name": "National Assembly of Bangladesh",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "Jatiya Sangsad Bhaban"
+          ]
         },
         {
           "name": "Pirelli Tower",
@@ -2785,7 +2186,8 @@
         },
         {
           "name": "Los Manantiales",
-          "tier": 4
+          "tier": 4,
+          "note": "Felix Candela's hyperbolic paraboloid shell restaurant in Mexico City."
         },
         {
           "name": "L'Oceanografic",
@@ -2793,57 +2195,61 @@
         },
         {
           "name": "Zarzuela Hippodrome",
-          "tier": 4
-        },
-        {
-          "name": "Kresge Auditorium",
-          "tier": 4
+          "tier": 4,
+          "note": "Eduardo Torroja's thin cantilevered shell grandstand roofs."
         },
         {
           "name": "Trellick Tower",
           "tier": 4
         },
         {
+          "name": "Glenfinnan Viaduct",
+          "tier": 4,
+          "note": "1898 Scottish railway viaduct of unreinforced mass concrete."
+        },
+        {
           "name": "Alvord Lake Bridge",
-          "tier": 5
+          "tier": 5,
+          "note": "1889, San Francisco: the first reinforced concrete bridge in the US."
         },
         {
           "name": "William Ward House",
           "tier": 5,
           "aliases": [
             "Ward House"
-          ]
+          ],
+          "note": "1876: the first reinforced concrete house in the US."
         },
         {
           "name": "Coignet house",
-          "tier": 5
+          "tier": 5,
+          "aliases": [
+            "Maison Coignet"
+          ]
         },
         {
           "name": "Lambot's boat",
           "tier": 5,
-          "aliases": [
-            "Lambot boat"
-          ]
+          "note": "1848 ferrocement boat, an early reinforced concrete object."
         },
         {
-          "name": "Harbor of Caesarea",
+          "name": "Jahrhunderthalle",
           "tier": 5,
           "aliases": [
-            "Sebastos"
-          ]
-        },
-        {
-          "name": "Concrete canoe",
-          "tier": 5
+            "Centennial Hall"
+          ],
+          "note": "1913 reinforced concrete dome in Wroclaw."
         }
       ]
     },
     {
-      "id": "his-pioneer-cement-reinforced-concrete",
+      "id": "his-concrete-pioneer",
       "topic": "history-famous-structures",
       "text": "Name a pioneer of cement or reinforced concrete",
-      "difficulty": "fe",
-      "fe": [],
+      "difficulty": "practitioner",
+      "fe": [
+        "materials"
+      ],
       "addedOn": "2026-12-15",
       "answers": [
         {
@@ -2851,41 +2257,48 @@
           "tier": 0,
           "aliases": [
             "Aspdin"
-          ]
+          ],
+          "note": "Patented portland cement in 1824."
         },
         {
           "name": "Joseph Monier",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "Monier"
-          ]
+          ],
+          "note": "French gardener who patented reinforced concrete planters (1867)."
+        },
+        {
+          "name": "John Smeaton",
+          "tier": 1,
+          "aliases": [
+            "Smeaton"
+          ],
+          "note": "Studied hydraulic lime for the Eddystone Lighthouse."
         },
         {
           "name": "Charles Whitney",
           "tier": 1,
           "aliases": [
-            "Whitney"
-          ]
+            "Whitney",
+            "Whitney stress block"
+          ],
+          "note": "Equivalent rectangular stress block for concrete flexure."
+        },
+        {
+          "name": "Duff Abrams",
+          "tier": 1,
+          "aliases": [
+            "Abrams",
+            "Abrams' law"
+          ],
+          "note": "Water-cement ratio law (1918)."
         },
         {
           "name": "Francois Hennebique",
           "tier": 2,
           "aliases": [
             "Hennebique"
-          ]
-        },
-        {
-          "name": "John Smeaton",
-          "tier": 2,
-          "aliases": [
-            "Smeaton"
-          ]
-        },
-        {
-          "name": "Duff Abrams",
-          "tier": 2,
-          "aliases": [
-            "Abrams"
           ]
         },
         {
@@ -2910,18 +2323,25 @@
           ]
         },
         {
+          "name": "Vitruvius",
+          "tier": 3,
+          "note": "Roman author who described lime and pozzolana mortars."
+        },
+        {
           "name": "Louis Vicat",
           "tier": 3,
           "aliases": [
             "Vicat"
-          ]
+          ],
+          "note": "Explained hydraulic lime; namesake of the Vicat needle."
         },
         {
           "name": "Ernest Ransome",
           "tier": 3,
           "aliases": [
             "Ransome"
-          ]
+          ],
+          "note": "Twisted reinforcing bar; built the Alvord Lake Bridge."
         },
         {
           "name": "Joseph-Louis Lambot",
@@ -2949,35 +2369,32 @@
           "tier": 3,
           "aliases": [
             "Edison"
-          ]
+          ],
+          "note": "Rotary cement kilns and cast concrete houses."
         },
         {
           "name": "C. A. P. Turner",
           "tier": 3,
           "aliases": [
             "Claude Turner"
-          ]
+          ],
+          "note": "US flat slab (mushroom column) system."
         },
         {
           "name": "Julius Kahn",
           "tier": 3,
           "aliases": [
             "Kahn"
-          ]
+          ],
+          "note": "Kahn trussed bar reinforcing system."
         },
         {
           "name": "Eivind Hognestad",
           "tier": 3,
           "aliases": [
             "Hognestad"
-          ]
-        },
-        {
-          "name": "Arthur Talbot",
-          "tier": 3,
-          "aliases": [
-            "Talbot"
-          ]
+          ],
+          "note": "Hognestad parabolic stress-strain curve."
         },
         {
           "name": "Felix Candela",
@@ -2994,25 +2411,32 @@
           ]
         },
         {
+          "name": "T. Y. Lin",
+          "tier": 3,
+          "aliases": [
+            "Tung-Yen Lin"
+          ]
+        },
+        {
           "name": "Thaddeus Hyatt",
           "tier": 4,
           "aliases": [
             "Hyatt"
-          ]
+          ],
+          "note": "American who tested reinforced concrete beams in the 1870s."
         },
         {
           "name": "William Wilkinson",
           "tier": 4,
-          "aliases": [
-            "Wilkinson"
-          ]
+          "note": "Patented reinforced concrete construction in England (1854)."
         },
         {
           "name": "Isaac Charles Johnson",
           "tier": 4,
           "aliases": [
             "Isaac Johnson"
-          ]
+          ],
+          "note": "Developed modern high-temperature portland cement."
         },
         {
           "name": "Henri Le Chatelier",
@@ -3022,17 +2446,10 @@
           ]
         },
         {
-          "name": "Hubert Rusch",
-          "tier": 4,
-          "aliases": [
-            "Rusch"
-          ]
-        },
-        {
           "name": "Emil Morsch",
           "tier": 4,
           "aliases": [
-            "Morsch"
+            "Mörsch"
           ]
         },
         {
@@ -3040,27 +2457,14 @@
           "tier": 4,
           "aliases": [
             "Ritter"
-          ]
+          ],
+          "note": "Truss analogy for shear in reinforced concrete beams."
         },
         {
           "name": "Gustav Adolf Wayss",
           "tier": 4,
           "aliases": [
             "Wayss"
-          ]
-        },
-        {
-          "name": "Mathias Koenen",
-          "tier": 4,
-          "aliases": [
-            "Koenen"
-          ]
-        },
-        {
-          "name": "T. Y. Lin",
-          "tier": 4,
-          "aliases": [
-            "Tung-Yen Lin"
           ]
         },
         {
@@ -3071,12 +2475,31 @@
           ]
         },
         {
-          "name": "Vitruvius",
-          "tier": 4
+          "name": "Arthur Talbot",
+          "tier": 4,
+          "aliases": [
+            "Talbot"
+          ]
+        },
+        {
+          "name": "William Ward",
+          "tier": 4,
+          "aliases": [
+            "William E. Ward"
+          ],
+          "note": "Built the first reinforced concrete house in the US (1876)."
+        },
+        {
+          "name": "Mathias Koenen",
+          "tier": 5,
+          "aliases": [
+            "Koenen"
+          ]
         },
         {
           "name": "James Parker",
-          "tier": 5
+          "tier": 5,
+          "note": "Patented \"Roman cement\" in 1796."
         },
         {
           "name": "Paul Cottancin",
@@ -3093,13 +2516,20 @@
           ]
         },
         {
+          "name": "Hubert Rusch",
+          "tier": 5,
+          "aliases": [
+            "Rüsch"
+          ]
+        },
+        {
           "name": "Edmond Coignet",
           "tier": 5
         }
       ]
     },
     {
-      "id": "his-famous-canal-inland-waterway-project",
+      "id": "his-famous-canal",
       "topic": "history-famous-structures",
       "text": "Name a famous canal or inland waterway project",
       "difficulty": "fe",
@@ -3116,26 +2546,29 @@
         },
         {
           "name": "Erie Canal",
-          "tier": 0
-        },
-        {
-          "name": "Grand Canal",
           "tier": 1
         },
         {
-          "name": "Cape Cod Canal",
-          "tier": 2
+          "name": "Grand Canal",
+          "tier": 1,
+          "aliases": [
+            "Beijing-Hangzhou Grand Canal"
+          ]
+        },
+        {
+          "name": "St. Lawrence Seaway",
+          "tier": 2,
+          "aliases": [
+            "Saint Lawrence Seaway"
+          ]
         },
         {
           "name": "Chicago Sanitary and Ship Canal",
           "tier": 2,
           "aliases": [
             "Chicago River reversal"
-          ]
-        },
-        {
-          "name": "St. Lawrence Seaway",
-          "tier": 2
+          ],
+          "note": "Reversed the flow of the Chicago River (1900)."
         },
         {
           "name": "Corinth Canal",
@@ -3143,6 +2576,10 @@
         },
         {
           "name": "Kiel Canal",
+          "tier": 2
+        },
+        {
+          "name": "Cape Cod Canal",
           "tier": 2
         },
         {
@@ -3158,39 +2595,26 @@
           "tier": 2
         },
         {
-          "name": "Chesapeake and Delaware Canal",
+          "name": "Intracoastal Waterway",
           "tier": 2,
+          "aliases": [
+            "Gulf Intracoastal Waterway",
+            "Atlantic Intracoastal Waterway",
+            "ICW"
+          ]
+        },
+        {
+          "name": "Chesapeake and Delaware Canal",
+          "tier": 3,
           "aliases": [
             "C&D Canal"
           ]
         },
         {
-          "name": "Intracoastal Waterway",
-          "tier": 2,
-          "aliases": [
-            "Gulf Intracoastal Waterway"
-          ]
-        },
-        {
-          "name": "Delaware and Raritan Canal",
+          "name": "Chesapeake and Ohio Canal",
           "tier": 3,
           "aliases": [
-            "D&R Canal"
-          ]
-        },
-        {
-          "name": "Middlesex Canal",
-          "tier": 3
-        },
-        {
-          "name": "Love Canal",
-          "tier": 3
-        },
-        {
-          "name": "Tennessee-Tombigbee Waterway",
-          "tier": 3,
-          "aliases": [
-            "Tenn-Tom"
+            "C&O Canal"
           ]
         },
         {
@@ -3201,10 +2625,10 @@
           ]
         },
         {
-          "name": "Chesapeake and Ohio Canal",
+          "name": "Tennessee-Tombigbee Waterway",
           "tier": 3,
           "aliases": [
-            "C&O Canal"
+            "Tenn-Tom"
           ]
         },
         {
@@ -3221,18 +2645,25 @@
         },
         {
           "name": "Falkirk Wheel",
-          "tier": 3
+          "tier": 3,
+          "note": "Rotating boat lift in Scotland (2002)."
+        },
+        {
+          "name": "Delaware and Raritan Canal",
+          "tier": 3,
+          "aliases": [
+            "D&R Canal"
+          ]
+        },
+        {
+          "name": "Love Canal",
+          "tier": 4,
+          "note": "An abandoned canal later used as a chemical waste dump."
         },
         {
           "name": "Morris Canal",
-          "tier": 4
-        },
-        {
-          "name": "Mississippi River Gulf Outlet",
           "tier": 4,
-          "aliases": [
-            "MRGO"
-          ]
+          "note": "Used inclined planes to climb hills."
         },
         {
           "name": "Gota Canal",
@@ -3243,16 +2674,9 @@
           "tier": 4
         },
         {
-          "name": "White Sea-Baltic Canal",
-          "tier": 4
-        },
-        {
-          "name": "Volga-Don Canal",
-          "tier": 4
-        },
-        {
           "name": "Pontcysyllte Aqueduct",
-          "tier": 4
+          "tier": 4,
+          "note": "Telford's 1805 cast-iron navigable aqueduct in Wales."
         },
         {
           "name": "Anderton Boat Lift",
@@ -3263,11 +2687,15 @@
           "tier": 4
         },
         {
-          "name": "Blackstone Canal",
+          "name": "Dismal Swamp Canal",
           "tier": 4
         },
         {
-          "name": "Dismal Swamp Canal",
+          "name": "Bridgewater Canal",
+          "tier": 4
+        },
+        {
+          "name": "White Sea-Baltic Canal",
           "tier": 4
         },
         {
@@ -3275,31 +2703,18 @@
           "tier": 4
         },
         {
-          "name": "Trent-Severn Waterway",
+          "name": "Mississippi River Gulf Outlet",
           "tier": 4,
           "aliases": [
-            "Peterborough Lift Lock"
+            "MRGO"
           ]
         },
         {
-          "name": "Bridgewater Canal",
-          "tier": 4
-        },
-        {
           "name": "Strepy-Thieu boat lift",
-          "tier": 5
-        },
-        {
-          "name": "Augusta Canal",
-          "tier": 5
-        },
-        {
-          "name": "Mahmoudiyah Canal",
-          "tier": 5
-        },
-        {
-          "name": "Xerxes Canal",
-          "tier": 5
+          "tier": 5,
+          "aliases": [
+            "Strépy-Thieu"
+          ]
         },
         {
           "name": "Canal of the Pharaohs",
@@ -3309,7 +2724,2235 @@
           ]
         },
         {
+          "name": "Xerxes Canal",
+          "tier": 5
+        },
+        {
           "name": "Fossdyke",
+          "tier": 5,
+          "note": "Roman-era canal in England, still navigable."
+        },
+        {
+          "name": "Middlesex Canal",
+          "tier": 5
+        },
+        {
+          "name": "Trent-Severn Waterway",
+          "tier": 5,
+          "aliases": [
+            "Peterborough Lift Lock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "his-famous-dome",
+      "topic": "history-famous-structures",
+      "text": "Name a famous dome",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Pantheon",
+          "tier": 0
+        },
+        {
+          "name": "US Capitol dome",
+          "tier": 0,
+          "aliases": [
+            "Capitol dome",
+            "United States Capitol",
+            "US Capitol"
+          ]
+        },
+        {
+          "name": "St. Peter's Basilica",
+          "tier": 1,
+          "aliases": [
+            "St Peter's",
+            "Saint Peter's"
+          ]
+        },
+        {
+          "name": "Florence Cathedral",
+          "tier": 1,
+          "aliases": [
+            "Brunelleschi's dome",
+            "Duomo",
+            "Santa Maria del Fiore"
+          ]
+        },
+        {
+          "name": "Hagia Sophia",
+          "tier": 1
+        },
+        {
+          "name": "Taj Mahal",
+          "tier": 1
+        },
+        {
+          "name": "St Paul's Cathedral",
+          "tier": 2,
+          "aliases": [
+            "St. Paul's",
+            "Saint Paul's Cathedral"
+          ]
+        },
+        {
+          "name": "Astrodome",
+          "tier": 2,
+          "aliases": [
+            "Houston Astrodome"
+          ]
+        },
+        {
+          "name": "Superdome",
+          "tier": 2,
+          "aliases": [
+            "Caesars Superdome",
+            "Louisiana Superdome"
+          ]
+        },
+        {
+          "name": "Dome of the Rock",
+          "tier": 2
+        },
+        {
+          "name": "Reichstag dome",
+          "tier": 2,
+          "aliases": [
+            "Reichstag"
+          ]
+        },
+        {
+          "name": "Millennium Dome",
+          "tier": 2,
+          "aliases": [
+            "O2 Arena",
+            "The O2"
+          ],
+          "note": "A cable-supported fabric roof rather than a true dome."
+        },
+        {
+          "name": "Tokyo Dome",
+          "tier": 2,
+          "note": "Air-supported fabric roof."
+        },
+        {
+          "name": "Les Invalides",
+          "tier": 2,
+          "aliases": [
+            "Dome des Invalides"
+          ]
+        },
+        {
+          "name": "Montreal Biosphere",
+          "tier": 3,
+          "aliases": [
+            "Biosphere"
+          ],
+          "note": "Buckminster Fuller's geodesic dome for Expo 67."
+        },
+        {
+          "name": "Eden Project",
+          "tier": 3
+        },
+        {
+          "name": "Gol Gumbaz",
+          "tier": 3
+        },
+        {
+          "name": "Blue Mosque",
+          "tier": 3,
+          "aliases": [
+            "Sultan Ahmed Mosque"
+          ]
+        },
+        {
+          "name": "Suleymaniye Mosque",
+          "tier": 3
+        },
+        {
+          "name": "Pantheon, Paris",
+          "tier": 3
+        },
+        {
+          "name": "Palazzetto dello Sport",
+          "tier": 3
+        },
+        {
+          "name": "Kingdome",
+          "tier": 3
+        },
+        {
+          "name": "Georgia Dome",
+          "tier": 3,
+          "note": "Cable-supported dome by Weidlinger Associates (1992-2017)."
+        },
+        {
+          "name": "Tacoma Dome",
+          "tier": 3
+        },
+        {
+          "name": "Jahrhunderthalle",
+          "tier": 4,
+          "aliases": [
+            "Centennial Hall"
+          ]
+        },
+        {
+          "name": "Metrodome",
+          "tier": 4,
+          "aliases": [
+            "Hubert H. Humphrey Metrodome"
+          ],
+          "note": "Air-supported roof that deflated under snow in 2010."
+        },
+        {
+          "name": "St. Isaac's Cathedral",
+          "tier": 4,
+          "aliases": [
+            "Saint Isaac's Cathedral"
+          ]
+        },
+        {
+          "name": "Spaceship Earth",
+          "tier": 4,
+          "aliases": [
+            "Epcot ball"
+          ]
+        },
+        {
+          "name": "Climatron",
+          "tier": 5,
+          "note": "1960 geodesic dome greenhouse in St. Louis."
+        },
+        {
+          "name": "Superior Dome",
+          "tier": 5,
+          "note": "Marquette, Michigan: listed as the largest wooden dome in the world."
+        },
+        {
+          "name": "Dome of Soltaniyeh",
+          "tier": 5,
+          "aliases": [
+            "Soltaniyeh"
+          ]
+        },
+        {
+          "name": "Treasury of Atreus",
+          "tier": 5
+        },
+        {
+          "name": "Great Stupa at Sanchi",
+          "tier": 5,
+          "aliases": [
+            "Sanchi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "his-famous-stadium",
+      "topic": "history-famous-structures",
+      "text": "Name a famous stadium or sports arena",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Colosseum",
+          "tier": 0,
+          "aliases": [
+            "Coliseum"
+          ]
+        },
+        {
+          "name": "Yankee Stadium",
+          "tier": 0
+        },
+        {
+          "name": "Wembley Stadium",
+          "tier": 1,
+          "aliases": [
+            "Wembley"
+          ]
+        },
+        {
+          "name": "Madison Square Garden",
+          "tier": 1,
+          "aliases": [
+            "MSG"
+          ]
+        },
+        {
+          "name": "AT&T Stadium",
+          "tier": 1,
+          "aliases": [
+            "Cowboys Stadium",
+            "Jerry World"
+          ]
+        },
+        {
+          "name": "Astrodome",
+          "tier": 1
+        },
+        {
+          "name": "Superdome",
+          "tier": 2
+        },
+        {
+          "name": "Beijing National Stadium",
+          "tier": 2,
+          "aliases": [
+            "Bird's Nest"
+          ]
+        },
+        {
+          "name": "Mercedes-Benz Stadium",
+          "tier": 2
+        },
+        {
+          "name": "SoFi Stadium",
+          "tier": 2,
+          "aliases": [
+            "SoFi"
+          ]
+        },
+        {
+          "name": "Rose Bowl",
+          "tier": 2
+        },
+        {
+          "name": "Wrigley Field",
+          "tier": 2
+        },
+        {
+          "name": "Fenway Park",
+          "tier": 2
+        },
+        {
+          "name": "Maracana",
+          "tier": 2,
+          "aliases": [
+            "Maracana Stadium"
+          ]
+        },
+        {
+          "name": "Camp Nou",
+          "tier": 2
+        },
+        {
+          "name": "Allianz Arena",
+          "tier": 2
+        },
+        {
+          "name": "Munich Olympic Stadium",
+          "tier": 3,
+          "aliases": [
+            "Olympiastadion Munich"
+          ],
+          "note": "1972 cable-net roof by Frei Otto and Behnisch."
+        },
+        {
+          "name": "Olympic Stadium Montreal",
+          "tier": 3,
+          "aliases": [
+            "Big O"
+          ]
+        },
+        {
+          "name": "Tokyo Dome",
+          "tier": 3
+        },
+        {
+          "name": "Metrodome",
+          "tier": 3
+        },
+        {
+          "name": "Kingdome",
+          "tier": 3
+        },
+        {
+          "name": "Georgia Dome",
+          "tier": 3
+        },
+        {
+          "name": "Circus Maximus",
+          "tier": 3
+        },
+        {
+          "name": "Panathenaic Stadium",
+          "tier": 3
+        },
+        {
+          "name": "Yoyogi National Gymnasium",
+          "tier": 3,
+          "aliases": [
+            "Yoyogi"
+          ],
+          "note": "Kenzo Tange and Yoshikatsu Tsuboi's 1964 suspension roof."
+        },
+        {
+          "name": "BC Place, Vancouver",
+          "tier": 3
+        },
+        {
+          "name": "Estadio Azteca",
+          "tier": 3,
+          "aliases": [
+            "Azteca"
+          ]
+        },
+        {
+          "name": "Dorton Arena",
+          "tier": 4,
+          "note": "Raleigh, 1952: saddle-shaped cable-net roof between two parabolic arches."
+        },
+        {
+          "name": "Silverdome",
+          "tier": 4,
+          "aliases": [
+            "Pontiac Silverdome"
+          ]
+        },
+        {
+          "name": "Arena di Verona",
+          "tier": 4,
+          "aliases": [
+            "Verona Arena"
+          ]
+        },
+        {
+          "name": "Stade de France",
+          "tier": 4
+        },
+        {
+          "name": "Utica Memorial Auditorium",
+          "tier": 4,
+          "note": "1960: first pre-stressed dual cable roof, by Lev Zetlin."
+        },
+        {
+          "name": "Seoul Olympic Gymnastics Arena",
+          "tier": 5,
+          "note": "1986: the first cable dome, by David Geiger."
+        },
+        {
+          "name": "Tottenham Hotspur Stadium",
+          "tier": 5,
+          "note": "Has a retractable grass pitch over an artificial one."
+        },
+        {
+          "name": "Boardwalk Hall",
+          "tier": 5,
+          "aliases": [
+            "Atlantic City Convention Hall"
+          ],
+          "note": "1929 long-span steel truss hall; ASCE landmark."
+        },
+        {
+          "name": "Stadium of Domitian",
+          "tier": 5,
+          "aliases": [
+            "Piazza Navona"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "his-aqueduct-water-supply",
+      "topic": "history-famous-structures",
+      "text": "Name a famous aqueduct or water-supply project",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Roman aqueducts",
+          "tier": 0
+        },
+        {
+          "name": "Pont du Gard",
+          "tier": 0
+        },
+        {
+          "name": "Aqueduct of Segovia",
+          "tier": 1,
+          "aliases": [
+            "Segovia aqueduct"
+          ]
+        },
+        {
+          "name": "California Aqueduct",
+          "tier": 1,
+          "aliases": [
+            "State Water Project",
+            "California State Water Project"
+          ]
+        },
+        {
+          "name": "Los Angeles Aqueduct",
+          "tier": 1,
+          "aliases": [
+            "LA Aqueduct",
+            "Owens Valley aqueduct"
+          ],
+          "note": "William Mulholland's 1913 aqueduct from the Owens Valley."
+        },
+        {
+          "name": "Colorado River Aqueduct",
+          "tier": 2
+        },
+        {
+          "name": "Central Arizona Project",
+          "tier": 2,
+          "aliases": [
+            "CAP"
+          ]
+        },
+        {
+          "name": "Hetch Hetchy Aqueduct",
+          "tier": 2,
+          "aliases": [
+            "Hetch Hetchy"
+          ]
+        },
+        {
+          "name": "Croton Aqueduct",
+          "tier": 2,
+          "aliases": [
+            "Old Croton Aqueduct",
+            "Croton water supply"
+          ]
+        },
+        {
+          "name": "Catskill Aqueduct",
+          "tier": 2
+        },
+        {
+          "name": "Delaware Aqueduct",
+          "tier": 2
+        },
+        {
+          "name": "Aqua Appia",
+          "tier": 2,
+          "note": "Rome's first aqueduct, 312 BC."
+        },
+        {
+          "name": "Aqua Claudia",
+          "tier": 2
+        },
+        {
+          "name": "Qanats",
+          "tier": 2,
+          "aliases": [
+            "karez"
+          ]
+        },
+        {
+          "name": "South-North Water Transfer Project",
+          "tier": 2,
+          "aliases": [
+            "South-North Water Diversion"
+          ]
+        },
+        {
+          "name": "Valens Aqueduct",
+          "tier": 3,
+          "aliases": [
+            "Aqueduct of Valens"
+          ]
+        },
+        {
+          "name": "Aqua Marcia",
+          "tier": 3
+        },
+        {
+          "name": "Aqua Virgo",
+          "tier": 3,
+          "aliases": [
+            "Aqua Vergine"
+          ],
+          "note": "Still feeds the Trevi Fountain."
+        },
+        {
+          "name": "Great Man-Made River",
+          "tier": 3,
+          "note": "Libyan pipeline network carrying fossil groundwater."
+        },
+        {
+          "name": "Snowy Mountains Scheme",
+          "tier": 3,
+          "aliases": [
+            "Snowy Hydro"
+          ]
+        },
+        {
+          "name": "Pontcysyllte Aqueduct",
+          "tier": 3
+        },
+        {
+          "name": "High Bridge",
+          "tier": 3,
+          "aliases": [
+            "High Bridge New York"
+          ],
+          "note": "1848 bridge carrying the Croton Aqueduct over the Harlem River."
+        },
+        {
+          "name": "Central Valley Project",
+          "tier": 3
+        },
+        {
+          "name": "Colorado-Big Thompson Project",
+          "tier": 3,
+          "aliases": [
+            "C-BT"
+          ]
+        },
+        {
+          "name": "Goldfields Water Supply Scheme",
+          "tier": 3,
+          "aliases": [
+            "Goldfields pipeline"
+          ],
+          "note": "C. Y. O'Connor's 1903 pipeline in Western Australia."
+        },
+        {
+          "name": "Chicago water cribs",
+          "tier": 4,
+          "aliases": [
+            "Chesbrough water system",
+            "Chicago lake tunnel"
+          ],
+          "note": "Ellis Chesbrough's offshore intake cribs and lake tunnels."
+        },
+        {
+          "name": "Eifel Aqueduct",
+          "tier": 4
+        },
+        {
+          "name": "Zaghouan Aqueduct",
+          "tier": 4,
+          "aliases": [
+            "Carthage aqueduct"
+          ]
+        },
+        {
+          "name": "Aqueduct of Padre Tembleque",
+          "tier": 4,
+          "aliases": [
+            "Tembleque Aqueduct"
+          ]
+        },
+        {
+          "name": "Queretaro Aqueduct",
+          "tier": 4,
+          "aliases": [
+            "Acueducto de Queretaro"
+          ]
+        },
+        {
+          "name": "Aguas Livres Aqueduct",
+          "tier": 4,
+          "aliases": [
+            "Lisbon aqueduct"
+          ]
+        },
+        {
+          "name": "Cabin John Aqueduct",
+          "tier": 4,
+          "aliases": [
+            "Cabin John Bridge",
+            "Washington Aqueduct"
+          ]
+        },
+        {
+          "name": "Tunnel of Eupalinos",
+          "tier": 4
+        },
+        {
+          "name": "Jerwan aqueduct",
+          "tier": 5
+        },
+        {
+          "name": "Hezekiah's Tunnel",
+          "tier": 5
+        },
+        {
+          "name": "Aqua Augusta",
+          "tier": 5,
+          "aliases": [
+            "Serino aqueduct"
+          ]
+        },
+        {
+          "name": "New River",
+          "tier": 5,
+          "aliases": [
+            "New River London"
+          ],
+          "note": "1613 artificial river bringing water to London."
+        },
+        {
+          "name": "Marlette Lake Water System",
+          "tier": 5,
+          "note": "Siphon supplying Virginia City, Nevada (1873); ASCE landmark."
+        },
+        {
+          "name": "Acequias of San Antonio",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "his-asce-landmark",
+      "topic": "history-famous-structures",
+      "text": "Name an ASCE Historic Civil Engineering Landmark",
+      "difficulty": "practitioner",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Brooklyn Bridge",
+          "tier": 0
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": 0,
+          "aliases": [
+            "Golden Gate"
+          ]
+        },
+        {
+          "name": "Hoover Dam",
+          "tier": 0
+        },
+        {
+          "name": "Panama Canal",
+          "tier": 1
+        },
+        {
+          "name": "Erie Canal",
+          "tier": 1
+        },
+        {
+          "name": "Eiffel Tower",
+          "tier": 1
+        },
+        {
+          "name": "Statue of Liberty",
+          "tier": 1
+        },
+        {
+          "name": "Transcontinental Railroad",
+          "tier": 2,
+          "aliases": [
+            "Joining of the Rails",
+            "Golden Spike",
+            "Central Pacific Railroad"
+          ]
+        },
+        {
+          "name": "Washington Monument",
+          "tier": 2
+        },
+        {
+          "name": "Mackinac Bridge",
+          "tier": 2
+        },
+        {
+          "name": "Grand Coulee Dam",
+          "tier": 2
+        },
+        {
+          "name": "Sydney Harbour Bridge",
+          "tier": 2,
+          "aliases": [
+            "Sydney Harbor Bridge"
+          ]
+        },
+        {
+          "name": "Sydney Opera House",
+          "tier": 2
+        },
+        {
+          "name": "Suez Canal",
+          "tier": 2
+        },
+        {
+          "name": "Holland Tunnel",
+          "tier": 2
+        },
+        {
+          "name": "George Washington Bridge",
+          "tier": 2,
+          "aliases": [
+            "GWB"
+          ]
+        },
+        {
+          "name": "Eads Bridge",
+          "tier": 2
+        },
+        {
+          "name": "Machu Picchu",
+          "tier": 3
+        },
+        {
+          "name": "Hagia Sophia",
+          "tier": 3
+        },
+        {
+          "name": "Tacoma Narrows Bridges",
+          "tier": 3,
+          "aliases": [
+            "Tacoma Narrows"
+          ]
+        },
+        {
+          "name": "Reversal of the Chicago River",
+          "tier": 3,
+          "aliases": [
+            "Chicago River reversal"
+          ]
+        },
+        {
+          "name": "Thames Tunnel",
+          "tier": 3
+        },
+        {
+          "name": "National Road",
+          "tier": 3,
+          "aliases": [
+            "Cumberland Road"
+          ]
+        },
+        {
+          "name": "Pennsylvania Turnpike",
+          "tier": 3
+        },
+        {
+          "name": "Alaska Highway",
+          "tier": 3
+        },
+        {
+          "name": "Lake Pontchartrain Causeway",
+          "tier": 3
+        },
+        {
+          "name": "Zhaozhou Bridge",
+          "tier": 3
+        },
+        {
+          "name": "NASA Vehicle Assembly Building",
+          "tier": 3,
+          "aliases": [
+            "Vehicle Assembly Building",
+            "VAB"
+          ]
+        },
+        {
+          "name": "Galveston Seawall",
+          "tier": 4,
+          "aliases": [
+            "Galveston Seawall and Grade Raising"
+          ]
+        },
+        {
+          "name": "Mount Washington Cog Railway",
+          "tier": 4
+        },
+        {
+          "name": "Hoosac Tunnel",
+          "tier": 4
+        },
+        {
+          "name": "Starrucca Viaduct",
+          "tier": 4
+        },
+        {
+          "name": "Horseshoe Curve",
+          "tier": 4
+        },
+        {
+          "name": "Going-to-the-Sun Road",
+          "tier": 4
+        },
+        {
+          "name": "Eddystone Lighthouse",
+          "tier": 4
+        },
+        {
+          "name": "Banaue Rice Terraces",
+          "tier": 4
+        },
+        {
+          "name": "Silver Bridge collapse",
+          "tier": 4,
+          "aliases": [
+            "Silver Bridge"
+          ],
+          "note": "Recognized for prompting national bridge inspection standards."
+        },
+        {
+          "name": "Ellicott's Stone",
+          "tier": 5,
+          "note": "1799 boundary marker for the US-Spanish Florida line."
+        },
+        {
+          "name": "Embudo Stream Gauging Station",
+          "tier": 5,
+          "aliases": [
+            "Embudo"
+          ],
+          "note": "First USGS stream gauging station (1889), in New Mexico."
+        },
+        {
+          "name": "Pelton Impulse Water Wheel",
+          "tier": 5,
+          "aliases": [
+            "Pelton wheel"
+          ]
+        },
+        {
+          "name": "Mississippi River Basin Model",
+          "tier": 5,
+          "note": "Huge outdoor hydraulic model built by the Corps of Engineers."
+        },
+        {
+          "name": "First Concrete Pavement",
+          "tier": 5,
+          "aliases": [
+            "Woodward Avenue"
+          ],
+          "note": "Detroit's Woodward Avenue, 1909: the first mile of concrete road."
+        }
+      ]
+    },
+    {
+      "id": "his-famous-railway",
+      "topic": "history-famous-structures",
+      "text": "Name a famous railway or railroad engineering feat",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Transcontinental Railroad",
+          "tier": 0,
+          "aliases": [
+            "First Transcontinental Railroad",
+            "Pacific Railroad"
+          ]
+        },
+        {
+          "name": "Trans-Siberian Railway",
+          "tier": 1,
+          "aliases": [
+            "Trans-Siberian"
+          ]
+        },
+        {
+          "name": "Shinkansen",
+          "tier": 1,
+          "aliases": [
+            "bullet train",
+            "Tokaido Shinkansen"
+          ]
+        },
+        {
+          "name": "London Underground",
+          "tier": 1,
+          "aliases": [
+            "the Tube",
+            "Metropolitan Railway"
+          ],
+          "note": "The Metropolitan Railway (1863) was the world's first underground railway."
+        },
+        {
+          "name": "Canadian Pacific Railway",
+          "tier": 2,
+          "aliases": [
+            "CPR",
+            "Canadian Pacific"
+          ]
+        },
+        {
+          "name": "Panama Railroad",
+          "tier": 2,
+          "aliases": [
+            "Panama Railway"
+          ]
+        },
+        {
+          "name": "Liverpool and Manchester Railway",
+          "tier": 2,
+          "note": "1830: first intercity railway run entirely by steam locomotives."
+        },
+        {
+          "name": "Stockton and Darlington Railway",
+          "tier": 2
+        },
+        {
+          "name": "Baltimore and Ohio Railroad",
+          "tier": 2,
+          "aliases": [
+            "B&O Railroad",
+            "B&O"
+          ]
+        },
+        {
+          "name": "Horseshoe Curve",
+          "tier": 2
+        },
+        {
+          "name": "Qinghai-Tibet Railway",
+          "tier": 2,
+          "aliases": [
+            "Qingzang railway"
+          ]
+        },
+        {
+          "name": "TGV",
+          "tier": 2
+        },
+        {
+          "name": "New York City Subway",
+          "tier": 2,
+          "aliases": [
+            "NYC subway"
+          ]
+        },
+        {
+          "name": "Darjeeling Himalayan Railway",
+          "tier": 3,
+          "aliases": [
+            "Darjeeling"
+          ]
+        },
+        {
+          "name": "Tehachapi Loop",
+          "tier": 3
+        },
+        {
+          "name": "Overseas Railroad",
+          "tier": 3,
+          "aliases": [
+            "Key West Extension",
+            "Flagler's railroad"
+          ]
+        },
+        {
+          "name": "Semmering Railway",
+          "tier": 3,
+          "note": "1854 Austrian mountain railway; a UNESCO World Heritage Site."
+        },
+        {
+          "name": "Spiral Tunnels",
+          "tier": 3,
+          "aliases": [
+            "Kicking Horse spiral tunnels"
+          ]
+        },
+        {
+          "name": "Mount Washington Cog Railway",
+          "tier": 3,
+          "note": "1869: the first mountain-climbing cog railway."
+        },
+        {
+          "name": "Pikes Peak Cog Railway",
+          "tier": 3,
+          "aliases": [
+            "Manitou and Pikes Peak Railway"
+          ]
+        },
+        {
+          "name": "Jungfrau Railway",
+          "tier": 3,
+          "aliases": [
+            "Jungfraubahn"
+          ]
+        },
+        {
+          "name": "Landwasser Viaduct",
+          "tier": 3
+        },
+        {
+          "name": "Glenfinnan Viaduct",
+          "tier": 3
+        },
+        {
+          "name": "Rhaetian Railway",
+          "tier": 3,
+          "aliases": [
+            "Albula Railway",
+            "Bernina Railway"
+          ]
+        },
+        {
+          "name": "Lucin Cutoff",
+          "tier": 3
+        },
+        {
+          "name": "Great Western Railway",
+          "tier": 3
+        },
+        {
+          "name": "Hejaz Railway",
+          "tier": 4
+        },
+        {
+          "name": "Starrucca Viaduct",
+          "tier": 4
+        },
+        {
+          "name": "Thomas Viaduct",
+          "tier": 4
+        },
+        {
+          "name": "Cumbres and Toltec Scenic Railroad",
+          "tier": 4,
+          "aliases": [
+            "Cumbres and Toltec"
+          ]
+        },
+        {
+          "name": "Durango and Silverton",
+          "tier": 4,
+          "aliases": [
+            "Durango and Silverton Narrow Gauge Railroad"
+          ]
+        },
+        {
+          "name": "White Pass and Yukon Route",
+          "tier": 4
+        },
+        {
+          "name": "Kalka-Shimla Railway",
+          "tier": 4
+        },
+        {
+          "name": "Uganda Railway",
+          "tier": 4,
+          "aliases": [
+            "Lunatic Express"
+          ]
+        },
+        {
+          "name": "Allegheny Portage Railroad",
+          "tier": 4
+        },
+        {
+          "name": "Granite Railway",
+          "tier": 5,
+          "note": "1826 Massachusetts quarry line, often called the first commercial railroad in the US."
+        },
+        {
+          "name": "Charleston-Hamburg Railroad",
+          "tier": 5,
+          "aliases": [
+            "South Carolina Canal and Rail Road"
+          ]
+        },
+        {
+          "name": "Kinzua Viaduct",
+          "tier": 5
+        },
+        {
+          "name": "Tunkhannock Viaduct",
+          "tier": 5,
+          "note": "1915 reinforced concrete viaduct in Pennsylvania."
+        },
+        {
+          "name": "Carrollton Viaduct",
+          "tier": 5,
+          "note": "1829 B&O stone arch bridge, the oldest railroad bridge in continuous use in the US."
+        },
+        {
+          "name": "Central Railway of Peru",
+          "tier": 5,
+          "aliases": [
+            "Ferrocarril Central Andino"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "his-famous-road-highway",
+      "topic": "history-famous-structures",
+      "text": "Name a famous highway, road or interchange",
+      "difficulty": "fe",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Interstate Highway System",
+          "tier": 0,
+          "aliases": [
+            "Interstate system",
+            "Eisenhower Interstate System",
+            "interstates"
+          ]
+        },
+        {
+          "name": "Route 66",
+          "tier": 0,
+          "aliases": [
+            "US Route 66",
+            "Mother Road"
+          ]
+        },
+        {
+          "name": "Appian Way",
+          "tier": 1,
+          "aliases": [
+            "Via Appia"
+          ]
+        },
+        {
+          "name": "Autobahn",
+          "tier": 1,
+          "aliases": [
+            "German Autobahn"
+          ]
+        },
+        {
+          "name": "Pan-American Highway",
+          "tier": 1
+        },
+        {
+          "name": "Pacific Coast Highway",
+          "tier": 1,
+          "aliases": [
+            "PCH",
+            "California State Route 1"
+          ]
+        },
+        {
+          "name": "Pennsylvania Turnpike",
+          "tier": 2,
+          "note": "Opened 1940; the first long-distance limited-access highway in the US."
+        },
+        {
+          "name": "Lincoln Highway",
+          "tier": 2,
+          "note": "1913: an early transcontinental road across the US."
+        },
+        {
+          "name": "Alaska Highway",
+          "tier": 2,
+          "aliases": [
+            "Alcan Highway",
+            "ALCAN"
+          ]
+        },
+        {
+          "name": "Trans-Canada Highway",
+          "tier": 2
+        },
+        {
+          "name": "Blue Ridge Parkway",
+          "tier": 2
+        },
+        {
+          "name": "Going-to-the-Sun Road",
+          "tier": 2
+        },
+        {
+          "name": "Overseas Highway",
+          "tier": 2
+        },
+        {
+          "name": "Silk Road",
+          "tier": 2
+        },
+        {
+          "name": "Lombard Street",
+          "tier": 2
+        },
+        {
+          "name": "National Road",
+          "tier": 3,
+          "aliases": [
+            "Cumberland Road"
+          ],
+          "note": "The first major highway built by the US federal government."
+        },
+        {
+          "name": "Bronx River Parkway",
+          "tier": 3
+        },
+        {
+          "name": "Merritt Parkway",
+          "tier": 3
+        },
+        {
+          "name": "Arroyo Seco Parkway",
+          "tier": 3,
+          "aliases": [
+            "Pasadena Freeway"
+          ],
+          "note": "1940: the first freeway in the western US."
+        },
+        {
+          "name": "Natchez Trace Parkway",
+          "tier": 3,
+          "aliases": [
+            "Natchez Trace"
+          ]
+        },
+        {
+          "name": "Judge Harry Pregerson Interchange",
+          "tier": 3,
+          "aliases": [
+            "Pregerson Interchange"
+          ]
+        },
+        {
+          "name": "Spaghetti Junction",
+          "tier": 3,
+          "aliases": [
+            "Gravelly Hill Interchange"
+          ]
+        },
+        {
+          "name": "Karakoram Highway",
+          "tier": 3
+        },
+        {
+          "name": "Grand Trunk Road",
+          "tier": 3
+        },
+        {
+          "name": "Inca road system",
+          "tier": 3,
+          "aliases": [
+            "Qhapaq Nan",
+            "Inca roads"
+          ]
+        },
+        {
+          "name": "Columbia River Highway",
+          "tier": 3,
+          "aliases": [
+            "Historic Columbia River Highway"
+          ]
+        },
+        {
+          "name": "Atlantic Ocean Road",
+          "tier": 3
+        },
+        {
+          "name": "Transfagarasan",
+          "tier": 3
+        },
+        {
+          "name": "Stelvio Pass",
+          "tier": 3
+        },
+        {
+          "name": "Royal Road",
+          "tier": 4,
+          "aliases": [
+            "Persian Royal Road"
+          ]
+        },
+        {
+          "name": "El Camino Real",
+          "tier": 4
+        },
+        {
+          "name": "Mullan Road",
+          "tier": 4
+        },
+        {
+          "name": "Long Island Motor Parkway",
+          "tier": 4,
+          "aliases": [
+            "Vanderbilt Motor Parkway"
+          ]
+        },
+        {
+          "name": "High Five Interchange",
+          "tier": 4
+        },
+        {
+          "name": "Trollstigen",
+          "tier": 4
+        },
+        {
+          "name": "Woodward Avenue",
+          "tier": 4,
+          "note": "Site of the first mile of concrete road pavement (Detroit, 1909)."
+        },
+        {
+          "name": "Great Ocean Road",
+          "tier": 4
+        },
+        {
+          "name": "Via Domitia",
+          "tier": 5
+        },
+        {
+          "name": "Boston Post Road",
+          "tier": 5
+        },
+        {
+          "name": "Dixie Highway",
+          "tier": 5
+        },
+        {
+          "name": "Sweet Track",
+          "tier": 5,
+          "note": "Neolithic timber causeway in England, about 3800 BC."
+        }
+      ]
+    },
+    {
+      "id": "his-1930s-us-project",
+      "topic": "history-famous-structures",
+      "text": "Name a major US civil engineering project built in the 1930s",
+      "difficulty": "practitioner",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Hoover Dam",
+          "tier": 0,
+          "aliases": [
+            "Boulder Dam"
+          ]
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": 0,
+          "aliases": [
+            "Golden Gate"
+          ]
+        },
+        {
+          "name": "Empire State Building",
+          "tier": 1,
+          "aliases": [
+            "Empire State"
+          ]
+        },
+        {
+          "name": "Grand Coulee Dam",
+          "tier": 1,
+          "aliases": [
+            "Grand Coulee"
+          ]
+        },
+        {
+          "name": "Tennessee Valley Authority",
+          "tier": 1,
+          "aliases": [
+            "TVA"
+          ]
+        },
+        {
+          "name": "San Francisco-Oakland Bay Bridge",
+          "tier": 1,
+          "aliases": [
+            "Bay Bridge"
+          ]
+        },
+        {
+          "name": "George Washington Bridge",
+          "tier": 2,
+          "aliases": [
+            "GWB"
+          ]
+        },
+        {
+          "name": "Chrysler Building",
+          "tier": 2
+        },
+        {
+          "name": "Lincoln Tunnel",
+          "tier": 2
+        },
+        {
+          "name": "Bonneville Dam",
+          "tier": 2
+        },
+        {
+          "name": "Fort Peck Dam",
+          "tier": 2
+        },
+        {
+          "name": "Norris Dam",
+          "tier": 2
+        },
+        {
+          "name": "Blue Ridge Parkway",
+          "tier": 2
+        },
+        {
+          "name": "Rockefeller Center",
+          "tier": 2
+        },
+        {
+          "name": "Triborough Bridge",
+          "tier": 2,
+          "aliases": [
+            "RFK Bridge"
+          ]
+        },
+        {
+          "name": "Pennsylvania Turnpike",
+          "tier": 2
+        },
+        {
+          "name": "Tacoma Narrows Bridge",
+          "tier": 2,
+          "aliases": [
+            "Galloping Gertie"
+          ]
+        },
+        {
+          "name": "Colorado River Aqueduct",
+          "tier": 3
+        },
+        {
+          "name": "Bayonne Bridge",
+          "tier": 3
+        },
+        {
+          "name": "Shasta Dam",
+          "tier": 3
+        },
+        {
+          "name": "All-American Canal",
+          "tier": 3
+        },
+        {
+          "name": "Overseas Highway",
+          "tier": 3
+        },
+        {
+          "name": "Merritt Parkway",
+          "tier": 3
+        },
+        {
+          "name": "Arroyo Seco Parkway",
+          "tier": 3,
+          "aliases": [
+            "Pasadena Freeway"
+          ]
+        },
+        {
+          "name": "Central Valley Project",
+          "tier": 3
+        },
+        {
+          "name": "Going-to-the-Sun Road",
+          "tier": 3
+        },
+        {
+          "name": "Parker Dam",
+          "tier": 3
+        },
+        {
+          "name": "Henry Hudson Bridge",
+          "tier": 4
+        },
+        {
+          "name": "Bronx-Whitestone Bridge",
+          "tier": 4,
+          "aliases": [
+            "Whitestone Bridge"
+          ]
+        },
+        {
+          "name": "LaGuardia Airport",
+          "tier": 4
+        },
+        {
+          "name": "Skyline Drive",
+          "tier": 4
+        },
+        {
+          "name": "Hetch Hetchy Aqueduct",
+          "tier": 4,
+          "aliases": [
+            "Hetch Hetchy"
+          ]
+        },
+        {
+          "name": "Wheeler Dam",
+          "tier": 4
+        },
+        {
+          "name": "Owyhee Dam",
+          "tier": 5,
+          "note": "1932 concrete arch-gravity dam in Oregon, briefly the tallest dam in the world."
+        },
+        {
+          "name": "Queens-Midtown Tunnel",
+          "tier": 5
+        },
+        {
+          "name": "Pickwick Landing Dam",
+          "tier": 5
+        },
+        {
+          "name": "Conchas Dam",
+          "tier": 5
+        },
+        {
+          "name": "Imperial Dam",
+          "tier": 5
+        },
+        {
+          "name": "Waldo-Hancock Bridge",
+          "tier": 5,
+          "note": "Steinman's 1931 suspension bridge in Maine; ASCE landmark."
+        },
+        {
+          "name": "St. Johns Bridge",
+          "tier": 5,
+          "note": "1931 steel suspension bridge in Portland, Oregon."
+        }
+      ]
+    },
+    {
+      "id": "his-coastal-flood-work",
+      "topic": "history-famous-structures",
+      "text": "Name a famous coastal, harbor or flood-protection work",
+      "difficulty": "practitioner",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Delta Works",
+          "tier": 0,
+          "aliases": [
+            "Deltawerken",
+            "North Sea Protection Works"
+          ],
+          "note": "Dutch storm surge protection; one of ASCE's Seven Wonders of the Modern World."
+        },
+        {
+          "name": "Thames Barrier",
+          "tier": 0
+        },
+        {
+          "name": "MOSE",
+          "tier": 1,
+          "aliases": [
+            "MOSE barrier",
+            "Venice flood barrier"
+          ]
+        },
+        {
+          "name": "Palm Jumeirah",
+          "tier": 1,
+          "aliases": [
+            "Palm Islands",
+            "The Palm"
+          ]
+        },
+        {
+          "name": "Galveston Seawall",
+          "tier": 1,
+          "note": "Built after the 1900 hurricane, along with raising the city's grade."
+        },
+        {
+          "name": "Afsluitdijk",
+          "tier": 2,
+          "note": "1932 enclosure dam closing off the Zuiderzee."
+        },
+        {
+          "name": "Zuiderzee Works",
+          "tier": 2
+        },
+        {
+          "name": "Oosterscheldekering",
+          "tier": 2,
+          "aliases": [
+            "Eastern Scheldt storm surge barrier",
+            "Oosterschelde barrier"
+          ]
+        },
+        {
+          "name": "Maeslantkering",
+          "tier": 2,
+          "aliases": [
+            "Maeslant Barrier"
+          ],
+          "note": "Storm surge barrier with two huge swinging arms near Rotterdam."
+        },
+        {
+          "name": "Kansai International Airport",
+          "tier": 2,
+          "aliases": [
+            "Kansai Airport"
+          ],
+          "note": "Built on an artificial island that continues to settle."
+        },
+        {
+          "name": "Hong Kong International Airport",
+          "tier": 2,
+          "aliases": [
+            "Chek Lap Kok"
+          ]
+        },
+        {
+          "name": "Mulberry harbours",
+          "tier": 2,
+          "aliases": [
+            "Mulberry harbor",
+            "Mulberry"
+          ]
+        },
+        {
+          "name": "Lake Borgne Surge Barrier",
+          "tier": 2,
+          "aliases": [
+            "IHNC Lake Borgne Surge Barrier",
+            "Great Wall of Louisiana"
+          ]
+        },
+        {
+          "name": "Old River Control Structure",
+          "tier": 2,
+          "aliases": [
+            "Old River Control"
+          ]
+        },
+        {
+          "name": "Bonnet Carre Spillway",
+          "tier": 2
+        },
+        {
+          "name": "Eddystone Lighthouse",
+          "tier": 3,
+          "aliases": [
+            "Smeaton's Tower"
+          ]
+        },
+        {
+          "name": "Bell Rock Lighthouse",
+          "tier": 3
+        },
+        {
+          "name": "Harbor of Caesarea",
+          "tier": 3,
+          "aliases": [
+            "Sebastos"
+          ]
+        },
+        {
+          "name": "Plymouth Breakwater",
+          "tier": 3
+        },
+        {
+          "name": "Mississippi River and Tributaries Project",
+          "tier": 3,
+          "aliases": [
+            "MR&T Project"
+          ]
+        },
+        {
+          "name": "South Pass jetties",
+          "tier": 3,
+          "aliases": [
+            "Eads South Pass jetties"
+          ],
+          "note": "James Eads' jetties that self-scoured the Mississippi's mouth (1879)."
+        },
+        {
+          "name": "Cape Hatteras Lighthouse",
+          "tier": 3,
+          "note": "Moved about 2,900 ft inland in 1999."
+        },
+        {
+          "name": "G-Cans",
+          "tier": 3,
+          "aliases": [
+            "Metropolitan Area Outer Underground Discharge Channel"
+          ],
+          "note": "Tokyo's giant underground flood diversion tunnels and tank."
+        },
+        {
+          "name": "Saemangeum Seawall",
+          "tier": 4,
+          "aliases": [
+            "Saemangeum"
+          ]
+        },
+        {
+          "name": "Thames Embankment",
+          "tier": 4,
+          "aliases": [
+            "Victoria Embankment"
+          ]
+        },
+        {
+          "name": "Minot's Ledge Lighthouse",
+          "tier": 4,
+          "aliases": [
+            "Minots Ledge"
+          ]
+        },
+        {
+          "name": "Saint Petersburg Dam",
+          "tier": 4,
+          "aliases": [
+            "Saint Petersburg Flood Prevention Facility"
+          ]
+        },
+        {
+          "name": "Morganza Spillway",
+          "tier": 4
+        },
+        {
+          "name": "Flevoland",
+          "tier": 4,
+          "aliases": [
+            "Flevopolder"
+          ],
+          "note": "Reclaimed polder, the largest artificial island in the world."
+        },
+        {
+          "name": "Ramspol storm surge barrier",
+          "tier": 5,
+          "aliases": [
+            "Ramspol"
+          ],
+          "note": "Inflatable rubber storm surge barrier in the Netherlands."
+        },
+        {
+          "name": "Hartelkering",
+          "tier": 5,
+          "aliases": [
+            "Hartel barrier"
+          ]
+        },
+        {
+          "name": "Cherbourg breakwater",
+          "tier": 5,
+          "aliases": [
+            "Cherbourg harbour"
+          ]
+        },
+        {
+          "name": "Lothal dockyard",
+          "tier": 5,
+          "aliases": [
+            "Lothal"
+          ],
+          "note": "Indus Valley tidal dock, about 2400 BC."
+        },
+        {
+          "name": "Peberholm",
+          "tier": 5,
+          "note": "Artificial island built for the Oresund link."
+        }
+      ]
+    },
+    {
+      "id": "his-seven-wonders",
+      "topic": "history-famous-structures",
+      "text": "Name a wonder from a Seven Wonders list (ancient, New7Wonders, ASCE modern or BBC industrial)",
+      "difficulty": "intro",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Great Pyramid of Giza",
+          "tier": 0,
+          "aliases": [
+            "Pyramids of Giza",
+            "Great Pyramid",
+            "pyramids",
+            "Giza"
+          ]
+        },
+        {
+          "name": "Great Wall of China",
+          "tier": 0,
+          "aliases": [
+            "Great Wall"
+          ]
+        },
+        {
+          "name": "Colosseum",
+          "tier": 1,
+          "aliases": [
+            "Coliseum"
+          ]
+        },
+        {
+          "name": "Taj Mahal",
+          "tier": 1
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": 1,
+          "aliases": [
+            "Golden Gate"
+          ],
+          "note": "ASCE Seven Wonders of the Modern World (1994)."
+        },
+        {
+          "name": "Hanging Gardens of Babylon",
+          "tier": 1,
+          "aliases": [
+            "Hanging Gardens"
+          ]
+        },
+        {
+          "name": "Colossus of Rhodes",
+          "tier": 2,
+          "aliases": [
+            "Colossus"
+          ]
+        },
+        {
+          "name": "Machu Picchu",
+          "tier": 2
+        },
+        {
+          "name": "Petra",
+          "tier": 2
+        },
+        {
+          "name": "Chichen Itza",
+          "tier": 2
+        },
+        {
+          "name": "Christ the Redeemer",
+          "tier": 2
+        },
+        {
+          "name": "Lighthouse of Alexandria",
+          "tier": 2,
+          "aliases": [
+            "Pharos of Alexandria",
+            "Pharos"
+          ]
+        },
+        {
+          "name": "Panama Canal",
+          "tier": 2,
+          "note": "On both ASCE's modern list and the BBC's industrial list."
+        },
+        {
+          "name": "Empire State Building",
+          "tier": 2,
+          "aliases": [
+            "Empire State"
+          ],
+          "note": "ASCE Seven Wonders of the Modern World."
+        },
+        {
+          "name": "Temple of Artemis",
+          "tier": 3
+        },
+        {
+          "name": "Statue of Zeus at Olympia",
+          "tier": 3,
+          "aliases": [
+            "Statue of Zeus"
+          ]
+        },
+        {
+          "name": "Mausoleum at Halicarnassus",
+          "tier": 3,
+          "aliases": [
+            "Mausoleum of Halicarnassus"
+          ]
+        },
+        {
+          "name": "Channel Tunnel",
+          "tier": 3,
+          "aliases": [
+            "Chunnel"
+          ],
+          "note": "ASCE Seven Wonders of the Modern World."
+        },
+        {
+          "name": "Brooklyn Bridge",
+          "tier": 3,
+          "note": "BBC Seven Wonders of the Industrial World."
+        },
+        {
+          "name": "Hoover Dam",
+          "tier": 3,
+          "note": "BBC Seven Wonders of the Industrial World."
+        },
+        {
+          "name": "CN Tower",
+          "tier": 4,
+          "note": "ASCE Seven Wonders of the Modern World."
+        },
+        {
+          "name": "Itaipu Dam",
+          "tier": 4,
+          "aliases": [
+            "Itaipu"
+          ],
+          "note": "ASCE Seven Wonders of the Modern World."
+        },
+        {
+          "name": "Delta Works",
+          "tier": 4,
+          "aliases": [
+            "North Sea Protection Works",
+            "Zuiderzee Works"
+          ],
+          "note": "ASCE's \"Netherlands North Sea Protection Works\"."
+        },
+        {
+          "name": "Transcontinental Railroad",
+          "tier": 4,
+          "aliases": [
+            "First Transcontinental Railroad"
+          ],
+          "note": "BBC Seven Wonders of the Industrial World."
+        },
+        {
+          "name": "London sewer system",
+          "tier": 5,
+          "aliases": [
+            "London sewers",
+            "Bazalgette"
+          ],
+          "note": "Joseph Bazalgette's sewers; BBC Seven Wonders of the Industrial World."
+        },
+        {
+          "name": "Bell Rock Lighthouse",
+          "tier": 5,
+          "note": "BBC Seven Wonders of the Industrial World."
+        },
+        {
+          "name": "SS Great Eastern",
+          "tier": 5,
+          "aliases": [
+            "Great Eastern"
+          ],
+          "note": "Brunel's giant iron steamship; BBC Seven Wonders of the Industrial World."
+        }
+      ]
+    },
+    {
+      "id": "his-iron-steel-landmark",
+      "topic": "history-famous-structures",
+      "text": "Name a landmark iron or steel structure",
+      "difficulty": "practitioner",
+      "fe": [],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Eiffel Tower",
+          "tier": 0
+        },
+        {
+          "name": "Gateway Arch",
+          "tier": 0,
+          "aliases": [
+            "St. Louis Arch"
+          ]
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": 1,
+          "aliases": [
+            "Golden Gate"
+          ]
+        },
+        {
+          "name": "Empire State Building",
+          "tier": 1,
+          "aliases": [
+            "Empire State"
+          ]
+        },
+        {
+          "name": "Iron Bridge",
+          "tier": 1
+        },
+        {
+          "name": "Crystal Palace",
+          "tier": 1,
+          "note": "Paxton's 1851 prefabricated cast iron and glass exhibition hall."
+        },
+        {
+          "name": "Forth Bridge",
+          "tier": 2,
+          "aliases": [
+            "Forth Rail Bridge"
+          ]
+        },
+        {
+          "name": "Statue of Liberty",
+          "tier": 2,
+          "note": "Its internal iron framework was engineered by Gustave Eiffel's firm."
+        },
+        {
+          "name": "Sydney Harbour Bridge",
+          "tier": 2,
+          "aliases": [
+            "Sydney Harbor Bridge"
+          ]
+        },
+        {
+          "name": "Eads Bridge",
+          "tier": 2
+        },
+        {
+          "name": "Home Insurance Building",
+          "tier": 2
+        },
+        {
+          "name": "Chrysler Building",
+          "tier": 2
+        },
+        {
+          "name": "Willis Tower",
+          "tier": 2,
+          "aliases": [
+            "Sears Tower"
+          ],
+          "note": "Steel bundled-tube structure."
+        },
+        {
+          "name": "Bird's Nest",
+          "tier": 2,
+          "aliases": [
+            "Beijing National Stadium"
+          ]
+        },
+        {
+          "name": "Space Needle",
+          "tier": 2
+        },
+        {
+          "name": "Tokyo Tower",
+          "tier": 3
+        },
+        {
+          "name": "Atomium",
+          "tier": 3
+        },
+        {
+          "name": "Galerie des machines",
+          "tier": 3,
+          "note": "1889 Paris exhibition hall with three-hinged iron arches spanning about 115 m."
+        },
+        {
+          "name": "Shukhov Tower",
+          "tier": 3,
+          "aliases": [
+            "Shabolovka Tower"
+          ],
+          "note": "Hyperboloid steel lattice radio tower in Moscow (1922)."
+        },
+        {
+          "name": "Blackpool Tower",
+          "tier": 3
+        },
+        {
+          "name": "Unisphere",
+          "tier": 3
+        },
+        {
+          "name": "Kew Palm House",
+          "tier": 3,
+          "aliases": [
+            "Palm House"
+          ]
+        },
+        {
+          "name": "Garabit Viaduct",
+          "tier": 3
+        },
+        {
+          "name": "Centre Pompidou",
+          "tier": 3,
+          "aliases": [
+            "Pompidou Centre"
+          ]
+        },
+        {
+          "name": "Quebec Bridge",
+          "tier": 3
+        },
+        {
+          "name": "Original Ferris Wheel",
+          "tier": 4,
+          "aliases": [
+            "1893 Ferris Wheel"
+          ],
+          "note": "George Ferris's wheel for the 1893 Chicago World's Fair."
+        },
+        {
+          "name": "Hell Gate Bridge",
+          "tier": 4
+        },
+        {
+          "name": "Crown Hall",
+          "tier": 4,
+          "aliases": [
+            "S. R. Crown Hall"
+          ]
+        },
+        {
+          "name": "Farnsworth House",
+          "tier": 4
+        },
+        {
+          "name": "London Eye",
+          "tier": 4
+        },
+        {
+          "name": "Paddington station",
+          "tier": 4,
+          "aliases": [
+            "Paddington"
+          ]
+        },
+        {
+          "name": "St Pancras station",
+          "tier": 4,
+          "aliases": [
+            "St Pancras"
+          ]
+        },
+        {
+          "name": "Victoria Falls Bridge",
+          "tier": 4
+        },
+        {
+          "name": "Hearst Tower",
+          "tier": 4,
+          "note": "Steel diagrid tower in New York (2006)."
+        },
+        {
+          "name": "Ditherington Flax Mill",
+          "tier": 5,
+          "note": "1797, Shrewsbury: the first iron-framed building."
+        },
+        {
+          "name": "Dunlap's Creek Bridge",
+          "tier": 5,
+          "note": "1839: the first cast-iron bridge in the US."
+        },
+        {
+          "name": "Goodyear Airdock",
+          "tier": 5
+        },
+        {
+          "name": "Bollman Truss Bridge",
+          "tier": 5
+        },
+        {
+          "name": "Reliance Building",
           "tier": 5
         }
       ]

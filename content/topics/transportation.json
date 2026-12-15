@@ -336,15 +336,6 @@
           "note": "Pourable, void-free asphalt used on steel bridge decks."
         },
         {
-          "name": "Geocell base",
-          "tier": 5,
-          "aliases": [
-            "geocell",
-            "cellular confinement"
-          ],
-          "note": "Honeycomb geosynthetic that confines granular base."
-        },
-        {
           "name": "Prestressed concrete pavement",
           "tier": 5,
           "aliases": [
@@ -679,14 +670,6 @@
             "red colored pavement"
           ],
           "note": "Red pavement for transit lanes, added in the 2023 MUTCD."
-        },
-        {
-          "name": "Word marking",
-          "tier": 5,
-          "aliases": [
-            "symbol markings"
-          ],
-          "note": "Pavement text such as STOP AHEAD or ONLY."
         },
         {
           "name": "Gore markings",
@@ -1197,15 +1180,6 @@
             "tree planting"
           ],
           "note": "Vertical edge elements that make drivers slow down."
-        },
-        {
-          "name": "Woonerf",
-          "tier": 4,
-          "aliases": [
-            "living street",
-            "shared street"
-          ],
-          "note": "Street shared by pedestrians, cyclists and slow vehicles."
         },
         {
           "name": "Modal filter",
@@ -2193,11 +2167,6 @@
           "tier": 2
         },
         {
-          "name": "Clearance lost time",
-          "tier": 2,
-          "note": "Part of yellow and all-red not used by vehicles."
-        },
-        {
           "name": "Effective green time",
           "tier": 2,
           "aliases": [
@@ -2212,10 +2181,6 @@
             "saturation flow",
             "s"
           ]
-        },
-        {
-          "name": "Saturation headway",
-          "tier": 2
         },
         {
           "name": "Offset",
@@ -2274,13 +2239,6 @@
             "flashing don't walk",
             "FDW",
             "ped clearance"
-          ]
-        },
-        {
-          "name": "Walk interval",
-          "tier": 2,
-          "aliases": [
-            "walk"
           ]
         },
         {
@@ -2374,20 +2332,6 @@
           "note": "Green added per detector actuation."
         },
         {
-          "name": "Minimum green",
-          "tier": 3,
-          "aliases": [
-            "min green"
-          ]
-        },
-        {
-          "name": "Maximum green",
-          "tier": 3,
-          "aliases": [
-            "max green"
-          ]
-        },
-        {
           "name": "Dilemma zone",
           "tier": 3,
           "aliases": [
@@ -2476,14 +2420,6 @@
             "added initial"
           ],
           "note": "Actuated features that shrink the gap or add initial green."
-        },
-        {
-          "name": "Overlap",
-          "tier": 5,
-          "aliases": [
-            "overlap phase"
-          ],
-          "note": "Signal output tied to two or more phases."
         },
         {
           "name": "Double cycling",
@@ -2693,9 +2629,6 @@
         {
           "name": "Rate of change of grade",
           "tier": 3,
-          "aliases": [
-            "r"
-          ],
           "note": "(g2 - g1)/L, constant along a parabolic curve."
         },
         {
@@ -2784,6 +2717,7 @@
           "name": "TS point",
           "tier": 4,
           "aliases": [
+            "TS",
             "tangent to spiral"
           ],
           "note": "Where the spiral leaves the tangent."
@@ -2792,7 +2726,7 @@
           "name": "SC point",
           "tier": 4,
           "aliases": [
-            "spiral to curve"
+            "SC"
           ],
           "note": "Where the spiral meets the circular curve."
         },
@@ -2813,7 +2747,7 @@
           "name": "CS point",
           "tier": 5,
           "aliases": [
-            "curve to spiral"
+            "CS"
           ],
           "note": "Where the circular curve meets the exit spiral."
         },
@@ -2821,7 +2755,7 @@
           "name": "ST point",
           "tier": 5,
           "aliases": [
-            "spiral to tangent"
+            "ST"
           ],
           "note": "Where the exit spiral meets the forward tangent."
         }
@@ -3317,14 +3251,6 @@
           "note": "Shoulder settles below the lane edge."
         },
         {
-          "name": "Patch deterioration",
-          "tier": 3,
-          "aliases": [
-            "patch failure"
-          ],
-          "note": "Distress in a previously patched area."
-        },
-        {
           "name": "Popouts",
           "tier": 3,
           "note": "Small pieces breaking out of a concrete surface."
@@ -3344,16 +3270,6 @@
             "moisture damage"
           ],
           "note": "Loss of bond between asphalt binder and aggregate."
-        },
-        {
-          "name": "Roughness",
-          "tier": 3,
-          "aliases": [
-            "IRI",
-            "international roughness index",
-            "ride quality"
-          ],
-          "note": "Ride quality, usually reported as IRI in in./mile."
         },
         {
           "name": "Lane-to-shoulder separation",
@@ -3400,15 +3316,6 @@
             "ASR"
           ],
           "note": "Expansive gel from reactive aggregate cracks concrete."
-        },
-        {
-          "name": "Bumps and sags",
-          "tier": 4,
-          "aliases": [
-            "bump",
-            "sag"
-          ],
-          "note": "Small upward or downward displacements (PCI distress)."
         },
         {
           "name": "Weathering",
@@ -3517,13 +3424,6 @@
           "aliases": [
             "p0",
             "po"
-          ]
-        },
-        {
-          "name": "Change in serviceability",
-          "tier": 2,
-          "aliases": [
-            "delta PSI"
           ]
         },
         {
@@ -3786,15 +3686,6 @@
             "Enhanced Integrated Climatic Model"
           ],
           "note": "MEPDG climate model for temperature and moisture."
-        },
-        {
-          "name": "Frost penetration depth",
-          "tier": 5,
-          "aliases": [
-            "frost depth",
-            "frost penetration"
-          ],
-          "note": "Depth of freezing, which drives frost-protection design."
         }
       ]
     },
@@ -4295,15 +4186,6 @@
           "note": "Trip rates by household category, such as size and autos owned."
         },
         {
-          "name": "Regression model",
-          "tier": 3,
-          "aliases": [
-            "linear regression",
-            "regression analysis"
-          ],
-          "note": "Trips predicted from zonal variables."
-        },
-        {
           "name": "Centroid connector",
           "tier": 3,
           "aliases": [
@@ -4348,14 +4230,6 @@
             "link performance function"
           ],
           "note": "t = t0[1 + 0.15(v/c)^4] from the Bureau of Public Roads."
-        },
-        {
-          "name": "Metropolitan planning organization",
-          "tier": 3,
-          "aliases": [
-            "MPO"
-          ],
-          "note": "Agency running regional planning and models."
         },
         {
           "name": "Incremental assignment",
@@ -4424,25 +4298,6 @@
             "value of travel time"
           ],
           "note": "Dollar value travelers place on saved time."
-        },
-        {
-          "name": "Trip chaining",
-          "tier": 4,
-          "aliases": [
-            "trip chain",
-            "tour"
-          ],
-          "note": "Linking several stops in one journey."
-        },
-        {
-          "name": "Long-range transportation plan",
-          "tier": 4,
-          "aliases": [
-            "LRTP",
-            "metropolitan transportation plan",
-            "MTP"
-          ],
-          "note": "20+ year regional plan."
         },
         {
           "name": "Intervening opportunities model",
@@ -4806,13 +4661,6 @@
           ]
         },
         {
-          "name": "Fatal crash",
-          "tier": 1,
-          "aliases": [
-            "fatality"
-          ]
-        },
-        {
           "name": "Property damage only",
           "tier": 1,
           "aliases": [
@@ -4888,13 +4736,6 @@
           "tier": 2,
           "aliases": [
             "before and after"
-          ]
-        },
-        {
-          "name": "Rollover crash",
-          "tier": 2,
-          "aliases": [
-            "rollover"
           ]
         },
         {
@@ -4977,14 +4818,6 @@
           "note": "Pedestrians, cyclists and others outside a vehicle."
         },
         {
-          "name": "Fixed-object crash",
-          "tier": 3,
-          "aliases": [
-            "hit fixed object"
-          ],
-          "note": "Vehicle strikes a pole, tree or other roadside object."
-        },
-        {
           "name": "Systemic safety",
           "tier": 4,
           "aliases": [
@@ -5035,11 +4868,6 @@
           "note": "NHTSA census of fatal crashes."
         },
         {
-          "name": "CMF Clearinghouse",
-          "tier": 4,
-          "note": "Online database of crash modification factors."
-        },
-        {
           "name": "Critical crash rate",
           "tier": 4,
           "aliases": [
@@ -5083,14 +4911,6 @@
             "sliding window"
           ],
           "note": "Network screening along a segment using a moving window."
-        },
-        {
-          "name": "Peak searching method",
-          "tier": 5,
-          "aliases": [
-            "peak searching"
-          ],
-          "note": "Network screening that expands windows to find the riskiest spot."
         },
         {
           "name": "Excess expected crashes",
@@ -5737,19 +5557,6 @@
           ]
         },
         {
-          "name": "Control tower",
-          "tier": 1,
-          "aliases": [
-            "ATCT",
-            "air traffic control tower",
-            "tower"
-          ]
-        },
-        {
-          "name": "Hangar",
-          "tier": 1
-        },
-        {
           "name": "Runway lights",
           "tier": 1,
           "aliases": [
@@ -5825,14 +5632,6 @@
             "instrument landing system",
             "localizer",
             "glide slope"
-          ]
-        },
-        {
-          "name": "Taxiway edge lights",
-          "tier": 2,
-          "aliases": [
-            "blue taxiway lights",
-            "taxiway lights"
           ]
         },
         {
@@ -5987,14 +5786,6 @@
           "note": "Reported pavement strength; ICAO's ACR-PCR method replaced ACN-PCN in 2024."
         },
         {
-          "name": "Deicing pad",
-          "tier": 4,
-          "aliases": [
-            "deicing apron",
-            "deicing facility"
-          ]
-        },
-        {
           "name": "Jet blast deflector",
           "tier": 4,
           "aliases": [
@@ -6010,15 +5801,6 @@
             "saw-cut grooves"
           ],
           "note": "Transverse grooves for drainage and wet friction."
-        },
-        {
-          "name": "Run-up area",
-          "tier": 4,
-          "aliases": [
-            "holding bay",
-            "holding apron"
-          ],
-          "note": "Pad near the runway end for engine checks."
         },
         {
           "name": "Obstacle free zone",
@@ -6059,14 +5841,6 @@
             "FAA pavement design software"
           ],
           "note": "FAA's layered elastic and 3D finite element airport pavement design program."
-        },
-        {
-          "name": "Runway distance remaining signs",
-          "tier": 5,
-          "aliases": [
-            "distance remaining signs"
-          ],
-          "note": "Black signs with white numbers counting down thousands of feet."
         },
         {
           "name": "Blast pad chevrons",
@@ -6129,8 +5903,7 @@
           "tier": 1,
           "aliases": [
             "railroad switch",
-            "switch points",
-            "points"
+            "switch points"
           ]
         },
         {
@@ -6346,20 +6119,6 @@
           "name": "Closure rail",
           "tier": 4,
           "note": "Rails between the switch heel and the frog."
-        },
-        {
-          "name": "Grade crossing panel",
-          "tier": 4,
-          "aliases": [
-            "crossing panel",
-            "rubber crossing surface"
-          ],
-          "note": "Road surface panels where a highway crosses the track."
-        },
-        {
-          "name": "Switch heater",
-          "tier": 4,
-          "note": "Keeps snow and ice out of the switch points."
         },
         {
           "name": "Heel block",
