@@ -3,13 +3,15 @@
 Civillion has two parts:
 
 - **The web app** is a static Vite PWA. Host it on Vercel or any static host. It works with no backend at all: practice, FE mode and an unranked daily all run in the browser.
-- **The backend** is a Supabase project. It holds accounts, server-scored dailies, leaderboards, private groups, stat sync and the optional AI judge. It consists of SQL migrations in `supabase/migrations/` (with Row Level Security on every table) and three Edge Functions:
+- **The backend** is a Supabase project. It holds accounts, server-scored dailies, leaderboards, private groups, stat sync, online Hard Hat Party rooms and the optional AI judge. It consists of SQL migrations in `supabase/migrations/` (with Row Level Security on every table) and three Edge Functions:
 
   | Function | What it does |
   | --- | --- |
   | `daily` | Starts a daily, scores each guess on the server and saves the result. Reveals the answers only after the round ends. |
   | `judge` | Optional. Asks Claude about answers that aren't on the list. Off unless a key is set. |
   | `account` | Deletes the caller's account and all of their data. |
+
+Online party rooms need no tables or functions: they run on Supabase **Realtime** public channels named `party:<CODE>` (broadcast for game state, presence for who's in the room). The host's browser runs the game; everyone else sends their moves. Same-screen parties never touch the backend.
 
 Allow about 45 minutes the first time. Dashboard menu names change from time to time. If one of the paths below doesn't match exactly, look for the setting by its name.
 
@@ -66,6 +68,8 @@ Under **Authentication** in the dashboard:
 3. Create **Credentials → OAuth client ID** with type **Web application**. Set **Authorized JavaScript origins** to your site URL and **Authorized redirect URIs** to `https://<your-project-ref>.supabase.co/auth/v1/callback`.
 4. Paste the client ID and secret into Supabase under **Authentication → Sign In / Providers → Google**, and enable it.
 
+**Realtime (for online party rooms)**: under **Realtime → Settings**, leave public channels allowed (if your project shows an option to allow only private channels, keep it off). Nothing else is needed. Rooms are public channels, so anyone who knows a live room's 4-letter code can join or watch it. That's fine for a party game, but it means rooms aren't private.
+
 > `supabase/config.toml` holds the same auth settings for local development. `npx supabase config diff` and `npx supabase config push` can copy them to the hosted project. If you use them, **first edit `site_url` and `additional_redirect_urls`**, which point at localhost, and read the diff before confirming.
 
 ## 4. Set the function secrets
@@ -115,16 +119,17 @@ Use a private window on the production URL.
 5. Reload mid-round. The daily resumes on the same prompt with the server's clock.
 6. If the judge is on, type a valid answer that isn't on the list. Watch for it under **Edge Functions → judge → Logs**. Each verdict is stored in the `judge_cache` table.
 7. **Account → Delete account**: the user disappears from **Authentication → Users**, and their rows are gone.
+8. **Party → Online room**: create a room on one device and join it by code on another. Play a turn each and let a timer run out. Both screens show the lost-hard-hat screen, and the second device's Skip counts as "ready".
 
 ## 8. Running it
 - **New content**: add prompts with `addedOn` set to **tomorrow (Eastern) or later**, and set `retiredOn` the same way. A date of today would reshuffle today's daily for anyone who hasn't played it yet. Then run `npm run content:validate`, push to GitHub (Vercel redeploys), and run `npm run functions:deploy`.
 - **Reviewing the judge**: `judge_cache` lists every unlisted answer players tried, with the verdict, a tier and a reason. Use it as a queue for content additions. Set `reviewed = true` once you've handled a row.
-- **Costs**: the free Supabase tier covers a small launch. Each daily player makes roughly 10–20 function calls. The judge's spend is capped by the two daily limits above.
+- **Costs**: the free Supabase tier covers a small launch. Each daily player makes roughly 10–20 function calls. Every open party tab holds one Realtime connection, and each move is a few small messages. Check your plan's Realtime connection and message limits if parties get popular. The judge's spend is capped by the two daily limits above.
 - **Backups**: daily results are the only data you can't regenerate. Supabase's paid plans include daily backups.
 
 ## Local backend (optional)
 - **Official route** (needs Docker): `npx supabase start`, then `npm run content:build` and `npx supabase functions serve`. Point `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` at the values it prints.
-- **Docker-free stack**, used by the tests: `npm run stack`. It starts Postgres 16, PostgREST, the Deno functions and a small auth stand-in on port 54321. It needs the Postgres 16 server binaries plus `DENO_BIN` and `POSTGREST_BIN` pointing at Deno 2 and PostgREST 12 executables.
+- **Docker-free stack**, used by the tests: `npm run stack`. It starts Postgres 16, PostgREST, the Deno functions, a small auth stand-in and a Realtime stand-in (broadcast + presence, enough for party rooms) on port 54321. It needs the Postgres 16 server binaries plus `DENO_BIN` and `POSTGREST_BIN` pointing at Deno 2 and PostgREST 12 executables.
   - `npm run test:stack` runs the HTTP tests.
   - `npm run e2e:backend` runs the online Playwright suite.
 

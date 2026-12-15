@@ -43,5 +43,32 @@ export async function next(page: Page) {
 /** axe WCAG 2.1 AA audit of the current page; fails with the list of violations. */
 export async function audit(page: Page) {
   const r = await new AxeBuilder({ page: page as unknown as ConstructorParameters<typeof AxeBuilder>[0]["page"] }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
-  expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
+  expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => `${n.target.join(" ")} ${n.html.slice(0, 160)}`).join(", ")}`)).toEqual([]);
+}
+
+/** The party prompt on screen, with its full answer list. */
+export async function partyPrompt(page: Page): Promise<P> {
+  const h = page.locator("#party-prompt");
+  await expect(h).not.toHaveText("Loading…");
+  const text = (await h.textContent())!.trim();
+  const p = BY_TEXT.get(text);
+  if (!p) throw new Error(`prompt not in bundles: ${text}`);
+  return p;
+}
+
+/** Answers already said in the current party prompt. */
+export async function partySaid(page: Page): Promise<string[]> {
+  return page.locator(".said-list li > span:first-child").allTextContents();
+}
+
+/** Type a valid answer nobody has said yet and wait for the turn to pass. */
+export async function partyAnswer(page: Page): Promise<A> {
+  const p = await partyPrompt(page);
+  const said = new Set(await partySaid(page));
+  const a = p.answers.find((x) => !said.has(x.name))!;
+  const before = said.size;
+  await page.locator("#party-answer").fill(a.name);
+  await page.locator("#party-answer").press("Enter");
+  await expect(page.locator(".said-list li")).toHaveCount(before + 1);
+  return a;
 }

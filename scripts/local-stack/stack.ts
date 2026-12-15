@@ -1,7 +1,7 @@
 /**
  * A local, self-contained stand-in for a Supabase project, for integration tests and offline dev:
  *   Postgres (our migrations, real RLS)  +  PostgREST  +  the Deno Edge Functions  +  a small gateway that
- *   serves /rest/v1, /functions/v1 and a minimal /auth/v1 (anonymous, email+password, refresh, magic-link stub).
+ *   serves /rest/v1, /functions/v1, /realtime/v1 (broadcast + presence) and a minimal /auth/v1 (anonymous, email+password, refresh, magic-link stub).
  *
  * Needs on the machine: Postgres server binaries (PG_BIN, default: newest /usr/lib/postgresql/<v>/bin),
  * PostgREST (POSTGREST_BIN or `postgrest` on PATH) and Deno (DENO_BIN or `deno` on PATH).
@@ -14,6 +14,7 @@ import { createHmac, createHash, randomBytes, randomUUID } from "node:crypto";
 import { chownSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createServer, request as httpRequest, type IncomingMessage, type Server, type ServerResponse } from "node:http";
 import { createServer as netServer } from "node:net";
+import { attachRealtime, type RealtimeServer } from "./realtime.ts";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import postgres from "postgres";
@@ -148,7 +149,9 @@ export async function startStack(opts: StackOptions = {}): Promise<Stack> {
 
   let sql: postgres.Sql | null = null;
   let gateway: Server | null = null;
+  let realtime: RealtimeServer | null = null;
   const stop = async () => {
+    realtime?.close();
     await new Promise<void>((r) => (gateway ? gateway.close(() => r()) : r()));
     gateway?.closeAllConnections();
     await sql?.end({ timeout: 2 }).catch(() => {});
@@ -396,6 +399,7 @@ export async function startStack(opts: StackOptions = {}): Promise<Stack> {
       if (u.pathname === "/stack/magic-links") return send(res, 200, magicLinks);
       send(res, 404, { message: "not found" });
     });
+    realtime = attachRealtime(gateway);
     await new Promise<void>((r) => gateway!.listen(gwPort, "127.0.0.1", r));
     log(`gateway on ${url}`);
     return { url, anonKey, serviceKey, sql, magicLinks, stop };

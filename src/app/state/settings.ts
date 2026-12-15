@@ -14,6 +14,8 @@ interface SettingsState {
   motion: MotionPref;
   practiceTopics: TopicSelection;
   partyTopics: TopicSelection;
+  partyLives: number;
+  partyTurnSeconds: number;
   playerName: string;
   seenHowTo: boolean;
   set: (patch: Partial<Omit<SettingsState, "set">>) => void;
@@ -27,6 +29,8 @@ export const useSettings = create<SettingsState>()(
       motion: "system",
       practiceTopics: null,
       partyTopics: null,
+      partyLives: 3,
+      partyTurnSeconds: 25,
       playerName: "",
       seenHowTo: false,
       set: (patch) => set(patch),

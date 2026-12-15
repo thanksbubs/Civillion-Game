@@ -54,8 +54,10 @@ export function HowTo() {
         </dd>
         <dt>Hard Hat Party</dt>
         <dd>
-          Players take turns naming answers to one prompt. Run out of time and you lose a hard hat; lose all three and
-          you’re off site. Play on one device or online with a four-letter room code.
+          Players take turns naming answers to one prompt; an answer someone already gave doesn’t count. Run out of time
+          and you lose a hard hat; lose them all (three by default) and you’re off site. Each lost hat shows the rarest and
+          most common answers nobody found. Play on one device or online with a four-letter room code; in a room the
+          host’s Skip moves everyone on, and everyone else’s Skip counts as “ready”.
         </dd>
       </dl>
 

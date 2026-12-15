@@ -29,7 +29,8 @@ Playwright is pinned to the version preinstalled in the cloud container (`@playw
 - `scripts/` – validator, content build, report, sweep, old-bank import.
 - `src/server/` – pure TS server logic (daily scoring session, judge guard/prompt/verdict parsing, stores). Shared with Edge Functions like the engine; unit-tested with an in-memory store.
 - `supabase/` – SQL migrations (RLS on every table; leaderboards and groups are SQL functions) and Deno Edge Functions (`daily`, `judge`, `account`). `_shared/http.ts` is hand-written; the rest of `_shared/` is generated.
-- `scripts/local-stack/` – Docker-free local Supabase stand-in used by stack tests and online e2e.
+- `src/app/party/` – Hard Hat Party: `controller.ts` (runs the engine's party reducer for same-screen play, or an online room where the host's tab is authoritative; intents in, full state out; host takeover and reload-resume), transports (`realtimeTransport.ts` = Supabase Realtime broadcast + presence on `party:<CODE>`; `memoryTransport.ts` for unit tests), screens in `PartyGame.tsx`. Party prompts use the public practice bundles; matching happens in the answering player's browser.
+- `scripts/local-stack/` – Docker-free local Supabase stand-in used by stack tests and online e2e (incl. `realtime.ts`, a Phoenix-protocol Realtime stand-in so the real supabase-js client runs in tests).
 - `tests/unit/db/` – migrations + RLS tested on PGlite. `tests/stack/` – HTTP tests against the local stack.
 - `tests/unit/` – vitest. `tests/e2e/` – Playwright.
 - Generated, never edited or committed: `src/generated/`, `public/content/`, `supabase/functions/_shared/{engine,server,content.json}`.
@@ -44,7 +45,7 @@ Tiers (ranked by how OBSCURE an answer is for the target audience, not by import
 | 3 | Mid-Level Engineer | 60 | 🟦 |
 | 4 | Professional Engineer | 85 | 🟪 |
 | 5 | Principal Engineer | 100 | 🟧 |
-Miss = ⬛. 7 prompts/round, 25 s/prompt, 4 ft/pt. Party: 3 lives (hard hats), 7 s skippable interstitial.
+Miss = ⬛. 7 prompts/round, 25 s/prompt, 4 ft/pt. Party: 3 lives (hard hats, 1–5 selectable), 25 s turns (15/25/40), 7 s skippable interstitial; online answers get 600 ms network grace; a missing host is replaced after 4 s, a missing player dropped after 20 s.
 Daily: rolls over at midnight **America/New_York**; number = days since `DAILY_EPOCH` + 1; no prompt repeats within 30 days; no two prompts from one topic in a day; difficulty mix 2 intro / 4 FE / 1 practitioner, ordered easy → hard.
 
 ## Content rules (non-negotiable)

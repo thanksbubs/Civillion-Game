@@ -1,21 +1,7 @@
 import { useSettings, type MotionPref, type ThemePref } from "../state/settings.ts";
 import { playTier } from "../lib/sound.ts";
 import { pushDisplayName } from "../lib/sync.ts";
-
-function Seg<T extends string>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
-  return (
-    <fieldset className="setting">
-      <legend>{label}</legend>
-      <div className="seg" role="radiogroup" aria-label={label}>
-        {options.map(([v, text]) => (
-          <button key={v} type="button" role="radio" aria-checked={value === v} onClick={() => onChange(v)}>
-            {text}
-          </button>
-        ))}
-      </div>
-    </fieldset>
-  );
-}
+import { Seg } from "../components/Seg.tsx";
 
 export function Settings() {
   const s = useSettings();
