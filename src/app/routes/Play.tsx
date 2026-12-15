@@ -8,7 +8,7 @@ import { resolveTopics } from "../components/TopicPicker.tsx";
 import { DAILY_EPOCH } from "../lib/config.ts";
 import { PROMPT_INDEX, dailyPromptMetas, loadPrompts, topicsWithContent } from "../lib/content.ts";
 import { dailyBackend, localJudge } from "../lib/daily.ts";
-import { localBackend } from "../lib/round.ts";
+import { lazyLocalBackend } from "../lib/round.ts";
 import { useSettings } from "../state/settings.ts";
 import { dailyRecord, useStats } from "../state/stats.ts";
 import { RoundScreen } from "./RoundScreen.tsx";
@@ -35,13 +35,13 @@ export function PlayDaily() {
 export function PlayPractice() {
   const sel = useSettings((s) => s.practiceTopics);
   const recent = useStats((s) => s.recent);
-  const [ids] = useState(() => {
+  const [metas] = useState(() => {
     const topics = resolveTopics(sel, topicsWithContent());
     if (!topics.length) return [];
-    return pickPracticeRound(PROMPT_INDEX, topics, PROMPTS_PER_ROUND, Math.random, new Set(recent)).map((p) => p.id);
+    return pickPracticeRound(PROMPT_INDEX, topics, PROMPTS_PER_ROUND, Math.random, new Set(recent));
   });
-  const load = useCallback(async () => localBackend(await loadPrompts(ids), localJudge()), [ids]);
-  if (!ids.length)
+  const load = useCallback(async () => lazyLocalBackend(metas, () => loadPrompts(metas.map((m) => m.id)), localJudge()), [metas]);
+  if (!metas.length)
     return (
       <div className="card center">
         <h1>Pick at least one topic</h1>
@@ -55,7 +55,7 @@ export function PlayPractice() {
 
 export function PlayFe() {
   const recent = useStats((s) => s.recent);
-  const [ids] = useState(() => pickFeRound(PROMPT_INDEX, PROMPTS_PER_ROUND, Math.random, new Set(recent)).map((p) => p.id));
-  const load = useCallback(async () => localBackend(await loadPrompts(ids), localJudge()), [ids]);
+  const [metas] = useState(() => pickFeRound(PROMPT_INDEX, PROMPTS_PER_ROUND, Math.random, new Set(recent)));
+  const load = useCallback(async () => lazyLocalBackend(metas, () => loadPrompts(metas.map((m) => m.id)), localJudge()), [metas]);
   return <RoundScreen mode="fe" title="FE Exam Mode" load={load} dateKey={dateKey()} />;
 }

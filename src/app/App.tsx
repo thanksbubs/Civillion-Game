@@ -1,17 +1,22 @@
-import { useEffect } from "react";
+import { Suspense, lazy, useEffect } from "react";
 import { BrowserRouter, Link, NavLink, Outlet, Route, Routes, useLocation } from "react-router-dom";
 import { Icon, Logo } from "./components/Icon.tsx";
 import { useMediaQuery } from "./hooks/useMediaQuery.ts";
-import { HowTo } from "./routes/HowTo.tsx";
 import { Home } from "./routes/Home.tsx";
-import { Party } from "./routes/Party.tsx";
-import { Account } from "./routes/Account.tsx";
-import { Leaderboards } from "./routes/Leaderboards.tsx";
 import { NotFound } from "./routes/Placeholder.tsx";
-import { PlayDaily, PlayFe, PlayPractice } from "./routes/Play.tsx";
-import { Results } from "./routes/Results.tsx";
-import { Settings } from "./routes/Settings.tsx";
-import { Stats } from "./routes/Stats.tsx";
+
+// Home ships in the first bundle; every other screen loads on demand (and is precached by the service worker).
+const play = () => import("./routes/Play.tsx");
+const PlayDaily = lazy(() => play().then((m) => ({ default: m.PlayDaily })));
+const PlayPractice = lazy(() => play().then((m) => ({ default: m.PlayPractice })));
+const PlayFe = lazy(() => play().then((m) => ({ default: m.PlayFe })));
+const Results = lazy(() => import("./routes/Results.tsx").then((m) => ({ default: m.Results })));
+const Stats = lazy(() => import("./routes/Stats.tsx").then((m) => ({ default: m.Stats })));
+const HowTo = lazy(() => import("./routes/HowTo.tsx").then((m) => ({ default: m.HowTo })));
+const Settings = lazy(() => import("./routes/Settings.tsx").then((m) => ({ default: m.Settings })));
+const Leaderboards = lazy(() => import("./routes/Leaderboards.tsx").then((m) => ({ default: m.Leaderboards })));
+const Account = lazy(() => import("./routes/Account.tsx").then((m) => ({ default: m.Account })));
+const Party = lazy(() => import("./routes/Party.tsx").then((m) => ({ default: m.Party })));
 import { startSync } from "./lib/sync.ts";
 import { startAccountIfNeeded } from "./state/account.ts";
 import { useSettings } from "./state/settings.ts";
@@ -79,7 +84,9 @@ function Layout() {
         </div>
       </header>
       <main id="main" tabIndex={-1} className={playing ? "wrap main-play" : "wrap"}>
-        <Outlet />
+        <Suspense fallback={<p className="route-loading" role="status" aria-live="polite" />}>
+          <Outlet />
+        </Suspense>
       </main>
     </div>
   );

@@ -3,7 +3,7 @@
  * - locally (practice, FE, party, offline/unranked daily): matching against loaded topic bundles
  * - server-scored (ranked daily, Phase 4): answers never reach the client before finish()
  */
-import type { Prompt, Tier } from "../../engine/types.ts";
+import type { Prompt, PromptMeta, Tier } from "../../engine/types.ts";
 import { match } from "../../engine/match.ts";
 import { compiled } from "./content.ts";
 
@@ -69,5 +69,25 @@ export function localBackend(prompts: Prompt[], judge?: LocalJudge): RoundBacken
     },
     miss: async () => {},
     finish: async () => prompts.map(toReveal),
+  };
+}
+
+/**
+ * Like localBackend, but the round starts at once from the built-in prompt index (texts only) while the
+ * answer bundles download in the background; guesses wait for them. Keeps the prompt on screen fast.
+ */
+export function lazyLocalBackend(metas: PromptMeta[], load: () => Promise<Prompt[]>, judge?: LocalJudge): RoundBackend {
+  let inner: Promise<RoundBackend> | null = null;
+  const ready = () => (inner ??= load().then((ps) => localBackend(ps, judge)));
+  return {
+    ranked: false,
+    start: async () => {
+      void ready().catch(() => (inner = null)); // retried on the first guess
+      return { prompts: metas.map((m) => ({ id: m.id, text: m.text, topic: m.topic, fe: m.fe, difficulty: m.difficulty })) };
+    },
+    open: async () => {},
+    guess: async (i, text) => (await ready()).guess(i, text),
+    miss: async () => {},
+    finish: async () => (await ready()).finish(),
   };
 }

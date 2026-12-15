@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "autoUpdate",
-      injectRegister: "auto",
+      injectRegister: "script-defer",
       includeAssets: ["icons/*.svg", "icons/*.png"],
       manifest: {
         name: "Civillion",
@@ -27,6 +27,10 @@ export default defineConfig({
         // Practice mode works offline: the shell and every topic bundle are precached.
         globPatterns: ["**/*.{js,css,html,svg,png,woff2}", "content/*.json"],
         navigateFallback: "/index.html",
+        // Take over the open page on first install so practice is offline-ready without a reload.
+        // (vite-plugin-pwa only sets these itself when injectRegister is "auto".)
+        clientsClaim: true,
+        skipWaiting: true,
       },
     }),
   ],

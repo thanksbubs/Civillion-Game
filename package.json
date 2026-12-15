@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "npm run content:build && vite",
     "build": "npm run content:build && tsc --noEmit -p tsconfig.json && vite build",
+    "size": "tsx scripts/size-budget.ts",
     "preview": "vite preview --port 4173 --strictPort",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "lint": "eslint .",
@@ -25,7 +26,7 @@
     "stack": "npm run content:build && tsx scripts/local-stack/stack.ts",
     "test:stack": "npm run content:build && vitest run -c vitest.stack.config.ts",
     "functions:deploy": "npm run content:build && npx --yes supabase functions deploy daily judge account --use-api --no-verify-jwt",
-    "ci": "npm run content:validate && npm run typecheck && npm run lint && npm test && npm run build && npm run e2e"
+    "ci": "npm run content:validate && npm run typecheck && npm run lint && npm test && npm run build && npm run size && npm run e2e"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",

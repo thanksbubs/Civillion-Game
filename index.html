@@ -7,10 +7,31 @@
     <meta name="theme-color" content="#f3f0e8" />
     <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Set the theme before first paint (mirrors useAppearance in App.tsx) so dark-mode users never see a light flash.
+      try {
+        var t = (JSON.parse(localStorage.getItem("civillion:settings") || "{}").state || {}).theme;
+        var d = t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = d ? "dark" : "light";
+      } catch (e) {}
+    </script>
     <title>Civillion</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!-- static shell, replaced when the app mounts; keeps first paint off the JS critical path -->
+      <div class="app">
+        <header class="site-header">
+          <div class="wrap">
+            <a href="/" class="brand" aria-label="Civillion home">
+              <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="9" fill="var(--ink)" /><rect x="13" y="16" width="14" height="19" fill="var(--accent)" /><g fill="var(--ink)"><rect x="15.5" y="19" width="3" height="3" /><rect x="21.5" y="19" width="3" height="3" /><rect x="15.5" y="25" width="3" height="3" /><rect x="21.5" y="25" width="3" height="3" /></g><path d="M9 14a11 9 0 0 1 22 0z" fill="var(--orange)" /><rect x="7" y="13" width="26" height="3" rx="1.5" fill="var(--orange)" /><rect x="18.5" y="5" width="3" height="5" rx="1" fill="var(--accent)" /></svg>
+              <span class="brand-word">Civil<b>lion</b></span>
+            </a>
+          </div>
+        </header>
+        <main class="wrap"><p class="route-loading"></p><noscript><p>Civillion needs JavaScript turned on to play.</p></noscript></main>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
