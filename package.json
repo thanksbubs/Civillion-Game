@@ -1,0 +1,57 @@
+{
+  "name": "civillion",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Civillion: a daily 'Name a ___' rarity game for civil engineers.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run content:build && vite",
+    "build": "npm run content:build && tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test --trace off",
+    "content:validate": "tsx scripts/validate-content.ts",
+    "content:build": "tsx scripts/build-content.ts",
+    "content:report": "tsx scripts/content-report.ts",
+    "content:sweep": "tsx scripts/sweep.ts",
+    "ci": "npm run content:validate && npm run typecheck && npm run lint && npm test && npm run build && npm run e2e"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "1.63.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "ws": "^8.23.2",
+    "zod": "^4.6.7"
+  }
+}
