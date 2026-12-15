@@ -26,8 +26,15 @@
           ]
         },
         {
-          "name": "ITE",
+          "name": "ACI",
           "tier": 1,
+          "aliases": [
+            "American Concrete Institute"
+          ]
+        },
+        {
+          "name": "ITE",
+          "tier": 2,
           "aliases": [
             "Institute of Transportation Engineers"
           ]
@@ -37,13 +44,6 @@
           "tier": 2,
           "aliases": [
             "American Institute of Steel Construction"
-          ]
-        },
-        {
-          "name": "ACI",
-          "tier": 2,
-          "aliases": [
-            "American Concrete Institute"
           ]
         },
         {
@@ -371,7 +371,10 @@
         {
           "name": "P.Eng.",
           "tier": 2,
-          "note": "The Canadian professional engineer license."
+          "note": "The Canadian professional engineer license.",
+          "aliases": [
+            "PEng"
+          ]
         },
         {
           "name": "LEED Green Associate",
@@ -773,7 +776,7 @@
             "judgment overruled",
             "management override"
           ],
-          "note": "NSPE requires notifying the client or authority when an overruled judgment endangers life."
+          "note": "NSPE II.1.a: if overruled where life or property is endangered, notify the employer or client and other appropriate authority."
         },
         {
           "name": "Informed consent",
@@ -1236,6 +1239,15 @@
           ]
         },
         {
+          "name": "US Army Corps of Engineers",
+          "tier": 3,
+          "aliases": [
+            "USACE",
+            "Army Corps",
+            "Corps of Engineers"
+          ]
+        },
+        {
           "name": "Future generations",
           "tier": 4
         },
@@ -1274,15 +1286,6 @@
           "aliases": [
             "underserved communities",
             "environmental justice communities"
-          ]
-        },
-        {
-          "name": "US Army Corps of Engineers",
-          "tier": 5,
-          "aliases": [
-            "USACE",
-            "Army Corps",
-            "Corps of Engineers"
           ]
         },
         {
@@ -1564,7 +1567,8 @@
           "aliases": [
             "no misleading advertising",
             "no false advertising"
-          ]
+          ],
+          "note": "II.5.a: brochures and other solicitation materials shall not misrepresent pertinent facts."
         },
         {
           "name": "Avoid fraudulent ventures",
@@ -1574,6 +1578,17 @@
             "dishonest enterprises"
           ],
           "note": "Don't let your name be associated with firms believed to be engaged in fraud."
+        },
+        {
+          "name": "Treat all with dignity",
+          "tier": 4,
+          "aliases": [
+            "nondiscrimination",
+            "no discrimination",
+            "treat all persons with dignity",
+            "dignity and respect"
+          ],
+          "note": "III.1.f: treat all persons with dignity, respect, fairness and without discrimination."
         },
         {
           "name": "Notify before reviewing work",
@@ -2381,12 +2396,7 @@
         {
           "name": "Statute of frauds",
           "tier": 5,
-          "note": "Requires certain contracts to be in writing to be enforceable."
-        },
-        {
-          "name": "Parol evidence rule",
-          "tier": 5,
-          "note": "Bars prior or side agreements from contradicting a final written contract."
+          "note": "Requires certain contracts to be in writing to be enforceable (the writing requirement)."
         },
         {
           "name": "Pay-if-paid",
@@ -3281,9 +3291,10 @@
           "name": "Engineer's decision",
           "tier": 5,
           "aliases": [
-            "decision of the engineer"
+            "decision of the engineer",
+            "Engineer's determination"
           ],
-          "note": "Under EJCDC and FIDIC forms, the engineer makes the first-step decision."
+          "note": "Under FIDIC forms, the Engineer's determination is the first step on a claim."
         },
         {
           "name": "Private judging",
@@ -3300,13 +3311,6 @@
             "final offer arbitration"
           ],
           "note": "Arbitrator must pick one side's final number."
-        },
-        {
-          "name": "Ombudsman",
-          "tier": 5,
-          "aliases": [
-            "ombuds"
-          ]
         }
       ]
     },
@@ -3343,8 +3347,11 @@
           "aliases": [
             "SE",
             "Structural Engineering exam",
-            "16-hour SE"
-          ]
+            "16-hour SE",
+            "PE Structural",
+            "PE Structural exam"
+          ],
+          "note": "NCEES now calls it the PE Structural exam: vertical and lateral components."
         },
         {
           "name": "FE Civil",
@@ -3534,7 +3541,7 @@
           "aliases": [
             "Public Land Survey System exam"
           ],
-          "note": "New NCEES exam on the Public Land Survey System, first offered October 2027."
+          "note": "Public Land Survey System exam for surveyors; first administered September 29, 2027."
         }
       ]
     },
@@ -4209,12 +4216,25 @@
           ]
         },
         {
-          "name": "Professional society journal reading",
+          "name": "Writing licensing exam items",
           "tier": 5,
           "aliases": [
-            "reading technical journals"
+            "writing exam questions",
+            "exam item writing",
+            "item writing",
+            "writing PE exam questions"
           ],
-          "note": "Accepted as self-study by some boards, within limits."
+          "note": "NCEES Model Rules count authoring accepted licensing exam items as a qualifying activity."
+        },
+        {
+          "name": "K-12 outreach",
+          "tier": 5,
+          "aliases": [
+            "educational outreach",
+            "STEM outreach",
+            "school outreach"
+          ],
+          "note": "NCEES Model Rules: outreach to students about licensure or the profession, 1 PDH/hour, max 3 PDH."
         }
       ]
     },
