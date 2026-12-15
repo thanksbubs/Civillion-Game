@@ -9,3 +9,4 @@ export * from "./schedule.ts";
 export * from "./fe.ts";
 export * from "./party.ts";
 export * from "./share.ts";
+export * from "./protocol.ts";

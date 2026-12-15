@@ -3,33 +3,12 @@
  * - locally (practice, FE, party, offline/unranked daily): matching against loaded topic bundles
  * - server-scored (ranked daily, Phase 4): answers never reach the client before finish()
  */
-import type { Difficulty, FeArea, Prompt, Tier, TopicId } from "../../engine/types.ts";
+import type { Prompt } from "../../engine/types.ts";
 import { match } from "../../engine/match.ts";
 import { compiled } from "./content.ts";
 
-export interface RoundPrompt {
-  id: string;
-  text: string;
-  topic: TopicId;
-  fe: FeArea[];
-  difficulty: Difficulty;
-}
-
-export type GuessResult =
-  | { kind: "match"; name: string; tier: Tier; judged?: boolean }
-  | { kind: "none" | "vague" | "duplicate" | "empty" | "closed" };
-
-export interface RevealAnswer {
-  name: string;
-  tier: Tier;
-  note?: string;
-}
-export interface RevealPrompt {
-  id: string;
-  text: string;
-  topic: TopicId;
-  answers: RevealAnswer[];
-}
+export type { GuessResult, RevealAnswer, RevealPrompt, RoundPrompt } from "../../engine/protocol.ts";
+import type { GuessResult, RevealPrompt, RoundPrompt } from "../../engine/protocol.ts";
 
 export interface RoundBackend {
   ranked: boolean;

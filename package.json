@@ -21,6 +21,8 @@
     "content:build": "tsx scripts/build-content.ts",
     "content:report": "tsx scripts/content-report.ts",
     "content:sweep": "tsx scripts/sweep.ts",
+    "stack": "npm run content:build && tsx scripts/local-stack/stack.ts",
+    "test:stack": "npm run content:build && vitest run -c vitest.stack.config.ts",
     "ci": "npm run content:validate && npm run typecheck && npm run lint && npm test && npm run build && npm run e2e"
   },
   "dependencies": {
@@ -32,6 +34,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@electric-sql/pglite": "^0.6.3",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "1.63.0",
     "@testing-library/react": "^16.3.3",
@@ -44,6 +47,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.0",
     "jsdom": "^31.3.0",
+    "postgres": "^3.4.11",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",

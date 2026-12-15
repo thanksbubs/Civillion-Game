@@ -3,7 +3,7 @@
  * - public/content/<topic>.json      full prompts per topic (lazy-loaded; precached for offline practice)
  * - src/generated/prompt-index.json  metadata only, no answers (daily schedule, pickers)
  * - src/generated/content-meta.json  fingerprint + counts
- * - supabase/functions/_shared/      engine copy + full content for server-side daily scoring
+ * - supabase/functions/_shared/      engine + server core copies, full content for server-side daily scoring
  */
 import { cpSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -42,12 +42,14 @@ const meta = {
 };
 writeFileSync(join(gen, "content-meta.json"), JSON.stringify(meta, null, 2));
 
-// Edge Functions get the same engine and the full bank (server-side daily scoring).
-const engDst = join(fnShared, "engine");
-rmSync(engDst, { recursive: true, force: true });
-mkdirSync(engDst, { recursive: true });
-for (const f of readdirSync(join(ROOT, "src/engine")))
-  if (f.endsWith(".ts")) cpSync(join(ROOT, "src/engine", f), join(engDst, f));
+// Edge Functions get the same engine, the server core and the full bank (server-side daily scoring).
+for (const dir of ["engine", "server"]) {
+  const dst = join(fnShared, dir);
+  rmSync(dst, { recursive: true, force: true });
+  mkdirSync(dst, { recursive: true });
+  for (const f of readdirSync(join(ROOT, "src", dir)))
+    if (f.endsWith(".ts")) cpSync(join(ROOT, "src", dir, f), join(dst, f));
+}
 writeFileSync(join(fnShared, "content.json"), JSON.stringify({ fingerprint, prompts }));
 
 console.log(
