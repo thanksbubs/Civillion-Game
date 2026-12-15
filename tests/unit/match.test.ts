@@ -233,6 +233,27 @@ describe("vague single words never award obscure answers", () => {
   });
 });
 
+describe("people", () => {
+  const people = mk("Name a famous structural engineer", [
+    "John Roebling|Roebling;Gustave Eiffel|Eiffel",
+    "Fazlur Khan|Khan;Othmar Ammann|Ammann",
+    "Thomas Telford|Telford;Robert Maillart|Maillart",
+    "William Arrol|Arrol;Benjamin Baker|Baker",
+    "Joseph Strauss|Strauss;James Eads|Eads",
+    "Leon Moisseiff|Moisseiff;Pier Luigi Nervi|Nervi",
+  ]);
+  it("a first name alone never scores a person", () => {
+    for (const first of ["william", "thomas", "robert", "joseph", "benjamin", "gustave", "williams"])
+      expect(name(match(people, first))).not.toMatch(/^[A-Z]/);
+  });
+  it("surnames and full names still score", () => {
+    expect(name(match(people, "telford"))).toBe("Thomas Telford");
+    expect(name(match(people, "william arrol"))).toBe("William Arrol");
+    expect(name(match(people, "maillard"))).toBe("Robert Maillart");
+    expect(name(match(people, "gustave eifel"))).toBe("Gustave Eiffel");
+  });
+});
+
 describe("result kinds", () => {
   it("reports duplicates", () => {
     const r = match(fluids, "reynolds", new Set([0]));

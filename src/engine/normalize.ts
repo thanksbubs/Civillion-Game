@@ -296,6 +296,40 @@ export const BANNED_WORDS: ReadonlySet<string> = stemmedSet([
  * legitimate answer ("truss" for "Truss bridge"). "asphalt" can never earn a deep cut like "Gilsonite".
  */
 export const VAGUE_WORDS: ReadonlySet<string> = stemmedSet([
+  // Common given names: typed alone they could mean anyone ("william" is not William Froude or William Arrol).
+  // Eponyms (Francis turbine, Charles's law, the henry) are deliberately not listed.
+  "william",
+  "robert",
+  "john",
+  "james",
+  "george",
+  "joseph",
+  "richard",
+  "edward",
+  "david",
+  "michael",
+  "peter",
+  "frank",
+  "frederick",
+  "arthur",
+  "albert",
+  "alfred",
+  "walter",
+  "ellen",
+  "emily",
+  "elizabeth",
+  "benjamin",
+  "daniel",
+  "samuel",
+  "nicholas",
+  "stephen",
+  "gustave",
+  "wilhelm",
+  "heinrich",
+  "johann",
+  "jacques",
+  "thomas",
+  "louis",
   "asphalt",
   "concrete",
   "steel",
@@ -588,7 +622,9 @@ export const SLASH = "sl";
 export function stem(w: string): string {
   if (w.length > 4 && w.endsWith("ies")) return w.slice(0, -3) + "y";
   if (w.length > 4 && /(?:ches|shes|sses|xes|zes)$/.test(w)) return w.slice(0, -2);
-  if (w.length > 3 && w.endsWith("s") && !/(?:ss|us|is)$/.test(w)) return w.slice(0, -1);
+  // Vowel-less words are acronyms (NRCS, HCMS): their final S is a letter, not a plural.
+  if (w.length > 3 && w.endsWith("s") && !/(?:ss|us|is)$/.test(w) && /[aeiouy]/.test(w.slice(0, -1)))
+    return w.slice(0, -1);
   return w;
 }
 

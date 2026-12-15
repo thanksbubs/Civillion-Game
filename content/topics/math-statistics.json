@@ -524,20 +524,6 @@
           ]
         },
         {
-          "name": "Lebesgue integral",
-          "tier": 5,
-          "aliases": [
-            "Lebesgue integration"
-          ]
-        },
-        {
-          "name": "Darboux sum",
-          "tier": 5,
-          "aliases": [
-            "Darboux integral"
-          ]
-        },
-        {
           "name": "Cauchy principal value",
           "tier": 5,
           "aliases": [
@@ -1276,9 +1262,7 @@
         {
           "name": "Odds",
           "tier": 2,
-          "aliases": [
-            "odds ratio"
-          ]
+          "aliases": []
         },
         {
           "name": "Probability density function",
@@ -1419,13 +1403,6 @@
           "tier": 5,
           "aliases": [
             "Stirling's formula"
-          ]
-        },
-        {
-          "name": "Borel-Cantelli lemma",
-          "tier": 5,
-          "aliases": [
-            "Borel-Cantelli"
           ]
         }
       ]
@@ -1727,19 +1704,14 @@
           "note": "Circular distribution, e.g. for wind or wave directions."
         },
         {
-          "name": "Zipf distribution",
+          "name": "Generalized logistic distribution",
           "tier": 5,
           "aliases": [
-            "Zipf",
-            "Zipf's law"
-          ]
-        },
-        {
-          "name": "Kumaraswamy distribution",
-          "tier": 5,
-          "aliases": [
-            "Kumaraswamy"
-          ]
+            "generalised logistic",
+            "GLO",
+            "generalized logistic"
+          ],
+          "note": "Default distribution for annual-maximum floods in the UK Flood Estimation Handbook."
         }
       ]
     },
@@ -2016,11 +1988,12 @@
           ]
         },
         {
-          "name": "Kuiper's test",
+          "name": "Pettitt test",
           "tier": 5,
           "aliases": [
-            "Kuiper"
-          ]
+            "Pettitt"
+          ],
+          "note": "Rank-based test for a single change point; widely run on streamflow records."
         }
       ]
     },
@@ -2248,13 +2221,6 @@
           "tier": 4,
           "aliases": [
             "serial correlation"
-          ]
-        },
-        {
-          "name": "Logistic regression",
-          "tier": 4,
-          "aliases": [
-            "logit regression"
           ]
         },
         {
@@ -2555,26 +2521,10 @@
           ]
         },
         {
-          "name": "Cramér-Rao bound",
-          "tier": 5,
-          "aliases": [
-            "Cramer-Rao lower bound",
-            "Cramer-Rao",
-            "CRLB"
-          ]
-        },
-        {
           "name": "Neyman-Pearson lemma",
           "tier": 5,
           "aliases": [
             "Neyman-Pearson fundamental lemma"
-          ]
-        },
-        {
-          "name": "Fisher information",
-          "tier": 5,
-          "aliases": [
-            "information matrix"
           ]
         },
         {
@@ -2590,13 +2540,6 @@
           "tier": 5,
           "aliases": [
             "jackknife resampling"
-          ]
-        },
-        {
-          "name": "Sufficient statistic",
-          "tier": 5,
-          "aliases": [
-            "sufficiency"
           ]
         }
       ]
@@ -2854,8 +2797,12 @@
           ]
         },
         {
-          "name": "Airy equation",
-          "tier": 5
+          "name": "Biharmonic equation",
+          "tier": 4,
+          "aliases": [
+            "biharmonic"
+          ],
+          "note": "∇⁴w = q/D governs thin-plate bending; ∇⁴φ = 0 governs the Airy stress function in 2D elasticity."
         },
         {
           "name": "Mathieu equation",
@@ -2940,6 +2887,15 @@
           "aliases": [
             "lower triangular"
           ]
+        },
+        {
+          "name": "Stiffness matrix",
+          "tier": 1,
+          "aliases": [
+            "global stiffness matrix",
+            "K matrix"
+          ],
+          "note": "Symmetric, banded and (once supported) positive definite."
         },
         {
           "name": "Singular matrix",
@@ -3062,9 +3018,7 @@
         {
           "name": "Block diagonal matrix",
           "tier": 3,
-          "aliases": [
-            "block matrix"
-          ]
+          "aliases": []
         },
         {
           "name": "Diagonally dominant matrix",
@@ -3072,6 +3026,14 @@
           "aliases": [
             "diagonally dominant"
           ]
+        },
+        {
+          "name": "Flexibility matrix",
+          "tier": 3,
+          "aliases": [
+            "compliance matrix"
+          ],
+          "note": "Inverse of the stiffness matrix; the basis of the force (flexibility) method."
         },
         {
           "name": "Vandermonde matrix",
@@ -3284,8 +3246,7 @@
           "name": "Vector projection",
           "tier": 2,
           "aliases": [
-            "projection",
-            "scalar projection"
+            "projection"
           ]
         },
         {
@@ -3370,6 +3331,13 @@
           ]
         },
         {
+          "name": "Scalar projection",
+          "tier": 3,
+          "aliases": [
+            "scalar component"
+          ]
+        },
+        {
           "name": "Helmholtz decomposition",
           "tier": 4,
           "aliases": [
@@ -3437,22 +3405,8 @@
           ]
         },
         {
-          "name": "d'Alembertian",
-          "tier": 5,
-          "aliases": [
-            "d'Alembert operator"
-          ]
-        },
-        {
           "name": "Lagrange's identity",
           "tier": 5
-        },
-        {
-          "name": "Wedge product",
-          "tier": 5,
-          "aliases": [
-            "exterior product"
-          ]
         }
       ]
     },
@@ -3689,20 +3643,6 @@
           ]
         },
         {
-          "name": "Dirichlet series",
-          "tier": 4,
-          "aliases": [
-            "Dirichlet"
-          ]
-        },
-        {
-          "name": "Puiseux series",
-          "tier": 5,
-          "aliases": [
-            "Puiseux"
-          ]
-        },
-        {
           "name": "Neumann series",
           "tier": 5,
           "aliases": [
@@ -3722,21 +3662,6 @@
           "aliases": [
             "Hadamard transform"
           ]
-        },
-        {
-          "name": "Stieltjes transform",
-          "tier": 5,
-          "aliases": [
-            "Stieltjes"
-          ]
-        },
-        {
-          "name": "Grandi's series",
-          "tier": 5,
-          "aliases": [
-            "Grandi"
-          ],
-          "note": "1 − 1 + 1 − 1 + …, the classic divergent series."
         }
       ]
     },
@@ -3956,7 +3881,6 @@
           "name": "Dormand-Prince",
           "tier": 4,
           "aliases": [
-            "RK45",
             "ode45"
           ],
           "note": "The embedded Runge-Kutta pair behind MATLAB's ode45."
@@ -4041,13 +3965,6 @@
           "tier": 5,
           "aliases": [
             "Rosenbrock"
-          ]
-        },
-        {
-          "name": "Tanh-sinh quadrature",
-          "tier": 5,
-          "aliases": [
-            "double exponential quadrature"
           ]
         }
       ]
@@ -4259,10 +4176,6 @@
           "note": "Conformal map that turns circles into airfoil shapes."
         },
         {
-          "name": "Gaussian integer",
-          "tier": 4
-        },
-        {
           "name": "Riemann sphere",
           "tier": 5,
           "aliases": [
@@ -4289,13 +4202,6 @@
           "tier": 5,
           "aliases": [
             "principle of the argument"
-          ]
-        },
-        {
-          "name": "Rouché's theorem",
-          "tier": 5,
-          "aliases": [
-            "Rouche"
           ]
         }
       ]
@@ -4555,9 +4461,7 @@
           "name": "Sobol sequence",
           "tier": 5,
           "aliases": [
-            "Sobol sampling",
-            "quasi-random sequence",
-            "quasi-Monte Carlo"
+            "Sobol sampling"
           ]
         },
         {
@@ -4872,13 +4776,6 @@
           ]
         },
         {
-          "name": "ITP method",
-          "tier": 5,
-          "aliases": [
-            "interpolate truncate and project"
-          ]
-        },
-        {
           "name": "Durand-Kerner method",
           "tier": 5,
           "aliases": [
@@ -5156,6 +5053,14 @@
           "aliases": [
             "probabilistic seismic hazard analysis"
           ]
+        },
+        {
+          "name": "Turkstra's rule",
+          "tier": 4,
+          "aliases": [
+            "Turkstra"
+          ],
+          "note": "Check each load at its lifetime max with the others at point-in-time values; the idea behind LRFD combinations."
         },
         {
           "name": "Ditlevsen bounds",
@@ -5444,6 +5349,14 @@
           ]
         },
         {
+          "name": "Percent within limits",
+          "tier": 4,
+          "aliases": [
+            "PWL"
+          ],
+          "note": "Statistical lot-acceptance measure in highway QA specs (AASHTO R 9); pay factors are tied to it."
+        },
+        {
           "name": "Hotelling T-squared chart",
           "tier": 5,
           "aliases": [
@@ -5556,7 +5469,7 @@
         },
         {
           "name": "Bernoulli",
-          "tier": 2,
+          "tier": 1,
           "aliases": [
             "Daniel Bernoulli",
             "Jacob Bernoulli"

@@ -74,7 +74,11 @@
           "aliases": [
             "compactor",
             "steamroller",
-            "drum roller"
+            "drum roller",
+            "vibratory roller",
+            "sheepsfoot roller",
+            "padfoot roller",
+            "smooth drum roller"
           ]
         },
         {
@@ -366,9 +370,7 @@
           "name": "Safety glasses",
           "tier": 0,
           "aliases": [
-            "goggles",
-            "eye protection",
-            "safety goggles"
+            "eye protection"
           ]
         },
         {
@@ -393,6 +395,13 @@
           "aliases": [
             "ear plugs",
             "earmuffs"
+          ]
+        },
+        {
+          "name": "Safety goggles",
+          "tier": 1,
+          "aliases": [
+            "goggles"
           ]
         },
         {
@@ -479,6 +488,13 @@
           "aliases": [
             "LOTO",
             "lockout tagout"
+          ]
+        },
+        {
+          "name": "Trench box",
+          "tier": 2,
+          "aliases": [
+            "trench shield"
           ]
         },
         {
@@ -612,8 +628,6 @@
           "name": "Sidewalk shed",
           "tier": 4,
           "aliases": [
-            "debris netting",
-            "catch platform",
             "overhead protection"
           ]
         },
@@ -1267,10 +1281,7 @@
       "answers": [
         {
           "name": "Shackle",
-          "tier": 0,
-          "aliases": [
-            "clevis"
-          ]
+          "tier": 0
         },
         {
           "name": "Sling",
@@ -1466,6 +1477,14 @@
           ]
         },
         {
+          "name": "Clevis",
+          "tier": 3,
+          "aliases": [
+            "clevis link",
+            "clevis hook"
+          ]
+        },
+        {
           "name": "Equalizer beam",
           "tier": 4,
           "aliases": [
@@ -1616,6 +1635,14 @@
           ]
         },
         {
+          "name": "Competent person",
+          "tier": 1,
+          "aliases": [
+            "OSHA competent person"
+          ],
+          "note": "Person who can identify trench hazards and has authority to correct them (1926.650(b)); does the daily inspections."
+        },
+        {
           "name": "Hydraulic shoring",
           "tier": 2,
           "aliases": [
@@ -1750,7 +1777,7 @@
             "5 ft",
             "five feet"
           ],
-          "note": "Protective systems are required at 5 ft deep unless in stable rock."
+          "note": "Protective systems are required at 5 ft deep unless in stable rock (OSHA 1926.652(a)(1))."
         },
         {
           "name": "Fissured soil",
@@ -1779,7 +1806,6 @@
           "name": "Plasticity test",
           "tier": 4,
           "aliases": [
-            "ribbon test",
             "thread test",
             "plasticity"
           ]
@@ -1837,6 +1863,27 @@
             "1926.651",
             "1926.652"
           ]
+        },
+        {
+          "name": "Twenty-foot rule",
+          "tier": 4,
+          "aliases": [
+            "20-foot rule",
+            "20 feet",
+            "20 ft",
+            "twenty feet"
+          ],
+          "note": "Excavations over 20 ft deep need a protective system designed by a registered PE (or PE-approved tabulated data)."
+        },
+        {
+          "name": "Unconfined compressive strength",
+          "tier": 4,
+          "aliases": [
+            "UCS",
+            "qu",
+            "unconfined strength"
+          ],
+          "note": "Soil classification: Type A at least 1.5 tsf, Type C 0.5 tsf or less (Subpart P App. A)."
         },
         {
           "name": "Shearvane",
@@ -1946,6 +1993,14 @@
           ]
         },
         {
+          "name": "Framer",
+          "tier": 1,
+          "aliases": [
+            "framing carpenter",
+            "framing"
+          ]
+        },
+        {
           "name": "Cement mason",
           "tier": 2,
           "aliases": [
@@ -2027,6 +2082,15 @@
           "tier": 2,
           "aliases": [
             "teamster"
+          ]
+        },
+        {
+          "name": "HVAC technician",
+          "tier": 2,
+          "aliases": [
+            "HVAC tech",
+            "HVAC mechanic",
+            "HVAC installer"
           ]
         },
         {
@@ -2481,9 +2545,6 @@
         {
           "name": "Yellow iron",
           "tier": 1,
-          "aliases": [
-            "iron"
-          ],
           "note": "Heavy equipment."
         },
         {
@@ -2558,6 +2619,11 @@
           "note": "A boom lift or small crane."
         },
         {
+          "name": "Brain bucket",
+          "tier": 2,
+          "note": "A hard hat."
+        },
+        {
           "name": "Jitterbug",
           "tier": 3,
           "aliases": [
@@ -2620,9 +2686,6 @@
         {
           "name": "Hoe ram",
           "tier": 3,
-          "aliases": [
-            "hoe pack"
-          ],
           "note": "Hydraulic breaker hammer on an excavator."
         },
         {
@@ -2636,7 +2699,16 @@
         {
           "name": "Stick",
           "tier": 3,
-          "note": "A full length of pipe, conduit or rebar, often 20 ft."
+          "note": "A full length of pipe, conduit or rebar as delivered."
+        },
+        {
+          "name": "Muck",
+          "tier": 3,
+          "aliases": [
+            "mucking",
+            "muck out"
+          ],
+          "note": "Excavated dirt and rock, especially from a tunnel or shaft."
         },
         {
           "name": "Dutchman",
@@ -2783,9 +2855,33 @@
           "name": "Impact driver",
           "tier": 1,
           "aliases": [
-            "impact",
-            "impact wrench"
+            "impact"
           ]
+        },
+        {
+          "name": "Trowel",
+          "tier": 1,
+          "aliases": [
+            "finishing trowel",
+            "mason's trowel",
+            "margin trowel"
+          ]
+        },
+        {
+          "name": "Screwdriver",
+          "tier": 1
+        },
+        {
+          "name": "Adjustable wrench",
+          "tier": 1,
+          "aliases": [
+            "wrench",
+            "crescent wrench"
+          ]
+        },
+        {
+          "name": "Wheelbarrow",
+          "tier": 1
         },
         {
           "name": "Reciprocating saw",
@@ -2855,6 +2951,17 @@
           ]
         },
         {
+          "name": "Impact wrench",
+          "tier": 2,
+          "aliases": [
+            "impact gun"
+          ]
+        },
+        {
+          "name": "Hammer drill",
+          "tier": 2
+        },
+        {
           "name": "Rotary hammer",
           "tier": 3,
           "aliases": [
@@ -2862,8 +2969,7 @@
             "SDS drill",
             "SDS-plus",
             "SDS-max",
-            "rotohammer",
-            "hammer drill"
+            "rotohammer"
           ]
         },
         {
@@ -2943,6 +3049,15 @@
             "stinger",
             "vibrator",
             "pencil vibrator"
+          ]
+        },
+        {
+          "name": "Bull float",
+          "tier": 3,
+          "aliases": [
+            "float",
+            "mag float",
+            "magnesium float"
           ]
         },
         {
@@ -3198,14 +3313,6 @@
           ]
         },
         {
-          "name": "Concrete bucket",
-          "tier": 2,
-          "aliases": [
-            "bucket",
-            "crane bucket"
-          ]
-        },
-        {
           "name": "Priming",
           "tier": 3,
           "aliases": [
@@ -3273,14 +3380,6 @@
           "aliases": [
             "sweep",
             "bend"
-          ]
-        },
-        {
-          "name": "Buggy",
-          "tier": 3,
-          "aliases": [
-            "Georgia buggy",
-            "power buggy"
           ]
         },
         {
@@ -3367,8 +3466,7 @@
           "name": "Wear plate",
           "tier": 5,
           "aliases": [
-            "spectacle plate",
-            "wear ring"
+            "spectacle plate"
           ],
           "note": "Hardened plate the S-tube seals against at the pumping cylinders."
         },
@@ -3377,9 +3475,13 @@
           "tier": 5,
           "aliases": [
             "pumping cylinders",
-            "delivery cylinders",
-            "concrete cylinders"
+            "delivery cylinders"
           ]
+        },
+        {
+          "name": "Rock valve",
+          "tier": 5,
+          "note": "Schwing's gate-style valve, the main alternative to the S-tube."
         }
       ]
     },
@@ -3528,6 +3630,13 @@
           ]
         },
         {
+          "name": "Fire",
+          "tier": 2,
+          "aliases": [
+            "fire hazard"
+          ]
+        },
+        {
           "name": "Swing radius",
           "tier": 3,
           "aliases": [
@@ -3620,6 +3729,13 @@
           ]
         },
         {
+          "name": "Drowning",
+          "tier": 3,
+          "aliases": [
+            "work over water"
+          ]
+        },
+        {
           "name": "Hydrogen sulfide",
           "tier": 4,
           "aliases": [
@@ -3675,7 +3791,7 @@
             "chromium VI",
             "hex chrome"
           ],
-          "note": "From welding stainless steel and cutting chrome-treated steel; OSHA 1926.1126."
+          "note": "From welding or cutting stainless and chrome-treated steel; also in wet portland cement (OSHA 1926.1126)."
         },
         {
           "name": "Valley fever",
@@ -3870,13 +3986,6 @@
           ]
         },
         {
-          "name": "Cut sheet",
-          "tier": 3,
-          "aliases": [
-            "grade sheet"
-          ]
-        },
-        {
           "name": "Toe of slope",
           "tier": 3,
           "aliases": [
@@ -3888,14 +3997,18 @@
           "name": "Point of curvature",
           "tier": 3,
           "aliases": [
-            "PC"
+            "PC",
+            "BC",
+            "beginning of curve"
           ]
         },
         {
           "name": "Point of tangency",
           "tier": 3,
           "aliases": [
-            "PT"
+            "PT",
+            "EC",
+            "end of curve"
           ]
         },
         {
@@ -3914,15 +4027,6 @@
             "FL",
             "invert",
             "INV"
-          ]
-        },
-        {
-          "name": "Machine control",
-          "tier": 3,
-          "aliases": [
-            "GPS machine control",
-            "stakeless grading",
-            "3D machine control"
           ]
         },
         {
@@ -3969,7 +4073,6 @@
           "name": "Back of curb",
           "tier": 4,
           "aliases": [
-            "BC",
             "BOC"
           ]
         },
@@ -4608,8 +4711,7 @@
           "name": "Excavation permit",
           "tier": 4,
           "aliases": [
-            "dig permit",
-            "trench permit"
+            "dig permit"
           ]
         },
         {
@@ -4858,6 +4960,10 @@
           ]
         },
         {
+          "name": "Step stool",
+          "tier": 3
+        },
+        {
           "name": "Pole scaffold",
           "tier": 4,
           "aliases": [
@@ -4932,7 +5038,7 @@
         {
           "name": "Lean-to scaffold",
           "tier": 5,
-          "note": "A supported scaffold leaning against a structure: prohibited by OSHA."
+          "note": "A supported scaffold kept up by leaning it against a structure: prohibited by OSHA 1926.451(f)(2)."
         },
         {
           "name": "Tank builders' scaffold",
@@ -4957,6 +5063,23 @@
           "aliases": [
             "multi-level suspension scaffold"
           ]
+        },
+        {
+          "name": "Extension trestle ladder",
+          "tier": 5,
+          "aliases": [
+            "trestle ladder"
+          ]
+        },
+        {
+          "name": "Form scaffold",
+          "tier": 5,
+          "note": "Platform on brackets attached to formwork (OSHA 1926.450)."
+        },
+        {
+          "name": "Repair bracket scaffold",
+          "tier": 5,
+          "note": "Brackets held around a chimney, stack or tank by wire ropes."
         }
       ]
     },
@@ -5109,12 +5232,13 @@
           ]
         },
         {
-          "name": "Material hoist",
+          "name": "Construction hoist",
           "tier": 2,
           "aliases": [
             "personnel hoist",
             "buck hoist",
-            "construction elevator"
+            "construction elevator",
+            "material hoist"
           ]
         },
         {
@@ -5131,6 +5255,13 @@
             "fire department access",
             "emergency access",
             "fire access road"
+          ]
+        },
+        {
+          "name": "Property line",
+          "tier": 2,
+          "aliases": [
+            "lot line"
           ]
         },
         {
@@ -5275,6 +5406,25 @@
           ]
         },
         {
+          "name": "Power line clearance zone",
+          "tier": 4,
+          "aliases": [
+            "power line clearance",
+            "overhead power lines",
+            "power lines"
+          ],
+          "note": "Overhead lines and the crane clearance around them (OSHA 1926.1408)."
+        },
+        {
+          "name": "Truck queuing area",
+          "tier": 4,
+          "aliases": [
+            "truck queue",
+            "truck staging",
+            "queuing lane"
+          ]
+        },
+        {
           "name": "Utility tie-ins",
           "tier": 5,
           "aliases": [
@@ -5283,12 +5433,21 @@
           ]
         },
         {
-          "name": "Hoist runback?",
-          "tier": 5
+          "name": "Crane assembly area",
+          "tier": 5,
+          "aliases": [
+            "boom assembly area",
+            "crane erection area"
+          ],
+          "note": "Space to assemble a crawler crane's boom and counterweights."
         },
         {
-          "name": "Laydown sequencing",
-          "tier": 5
+          "name": "Inlet protection",
+          "tier": 5,
+          "aliases": [
+            "storm inlet protection",
+            "inlet filters"
+          ]
         }
       ]
     },
@@ -5416,6 +5575,31 @@
           ]
         },
         {
+          "name": "High-strength bolt",
+          "tier": 2,
+          "aliases": [
+            "structural bolt",
+            "A325",
+            "A490",
+            "F3125"
+          ],
+          "note": "ASTM F3125 now covers Grades A325 and A490."
+        },
+        {
+          "name": "Threaded rod",
+          "tier": 2,
+          "aliases": [
+            "all thread"
+          ]
+        },
+        {
+          "name": "Staple",
+          "tier": 2,
+          "aliases": [
+            "crown staple"
+          ]
+        },
+        {
           "name": "Headed stud",
           "tier": 3,
           "aliases": [
@@ -5538,13 +5722,6 @@
           ]
         },
         {
-          "name": "Rock bolt",
-          "tier": 4,
-          "aliases": [
-            "rock anchor"
-          ]
-        },
-        {
           "name": "Strike anchor",
           "tier": 4
         },
@@ -5649,6 +5826,13 @@
           ]
         },
         {
+          "name": "Sledgehammer",
+          "tier": 1,
+          "aliases": [
+            "sledge"
+          ]
+        },
+        {
           "name": "High-reach excavator",
           "tier": 2,
           "aliases": [
@@ -5727,11 +5911,10 @@
           ]
         },
         {
-          "name": "Asbestos abatement",
+          "name": "Manual demolition",
           "tier": 2,
           "aliases": [
-            "abatement",
-            "hazmat abatement"
+            "demolition by hand"
           ]
         },
         {
@@ -5782,15 +5965,6 @@
           ]
         },
         {
-          "name": "Hazardous materials inspection",
-          "tier": 3,
-          "aliases": [
-            "hazmat survey",
-            "asbestos survey",
-            "asbestos inspection"
-          ]
-        },
-        {
           "name": "Dismantling",
           "tier": 3,
           "aliases": [
@@ -5805,6 +5979,16 @@
             "trash chute"
           ],
           "note": "OSHA 1926.852 covers chutes for dropping debris."
+        },
+        {
+          "name": "Mobile crusher",
+          "tier": 3,
+          "aliases": [
+            "jaw crusher",
+            "crushing plant",
+            "portable crusher"
+          ],
+          "note": "Crushes demolition concrete on site for reuse as aggregate."
         },
         {
           "name": "Hydraulic splitter",
@@ -5836,14 +6020,6 @@
             "waterjet cutting",
             "water jet"
           ]
-        },
-        {
-          "name": "Engineering survey",
-          "tier": 4,
-          "aliases": [
-            "pre-demolition engineering survey"
-          ],
-          "note": "OSHA 1926.850(a) requires one by a competent person before demolition starts."
         },
         {
           "name": "Pre-weakening",
@@ -6025,6 +6201,14 @@
           ]
         },
         {
+          "name": "Zoning permit",
+          "tier": 2,
+          "aliases": [
+            "zoning approval",
+            "zoning"
+          ]
+        },
+        {
           "name": "Underground plumbing inspection",
           "tier": 3,
           "aliases": [
@@ -6102,6 +6286,10 @@
             "oversize/overweight permit",
             "OS/OW permit"
           ]
+        },
+        {
+          "name": "Tree removal permit",
+          "tier": 3
         },
         {
           "name": "Hydrant use permit",

@@ -632,9 +632,6 @@
         {
           "name": "Enhanced coagulation",
           "tier": 5,
-          "aliases": [
-            "enhanced softening"
-          ],
           "note": "Higher coagulant dose to remove TOC, required to limit DBP precursors."
         },
         {
@@ -915,9 +912,7 @@
           "name": "UV254",
           "tier": 4,
           "aliases": [
-            "UV absorbance",
-            "SUVA",
-            "specific UV absorbance"
+            "UV absorbance"
           ],
           "note": "UV absorbance at 254 nm, an index of aromatic organic matter."
         },
@@ -980,6 +975,14 @@
             "SDI"
           ],
           "note": "Fouling potential of RO feed water, from timed filter pluggage."
+        },
+        {
+          "name": "Specific UV absorbance",
+          "tier": 5,
+          "aliases": [
+            "SUVA"
+          ],
+          "note": "UV254 divided by DOC; high values flag humic, DBP-forming organic matter."
         }
       ]
     },
@@ -1051,7 +1054,8 @@
           "tier": 1,
           "aliases": [
             "CO2"
-          ]
+          ],
+          "note": "Greenhouse gas; the Supreme Court held in 2007 that GHGs are air pollutants under the Clean Air Act."
         },
         {
           "name": "Volatile organic compounds",
@@ -1693,10 +1697,6 @@
           ]
         },
         {
-          "name": "Septic tank",
-          "tier": 2
-        },
-        {
           "name": "Membrane bioreactor",
           "tier": 3,
           "aliases": [
@@ -1769,8 +1769,7 @@
           "tier": 3,
           "aliases": [
             "cascade aeration",
-            "reaeration",
-            "step aeration cascade"
+            "reaeration"
           ],
           "note": "Raises effluent DO before discharge."
         },
@@ -1825,8 +1824,7 @@
           "name": "Biological aerated filter",
           "tier": 4,
           "aliases": [
-            "BAF",
-            "biologically active filter"
+            "BAF"
           ],
           "note": "Submerged media bed with aeration; filters and treats at once."
         },
@@ -1869,7 +1867,7 @@
             "deep shaft",
             "Vertreat"
           ],
-          "note": "Shaft often 100 m or more deep; high pressure boosts oxygen transfer."
+          "note": "Very deep vertical shaft; the high hydrostatic pressure boosts oxygen transfer."
         },
         {
           "name": "Intermittent sand filter",
@@ -2341,8 +2339,7 @@
           "tier": 3,
           "aliases": [
             "phosphoric acid",
-            "zinc orthophosphate",
-            "corrosion inhibitor"
+            "zinc orthophosphate"
           ],
           "note": "Builds a scale that limits lead and copper release."
         },
@@ -2806,7 +2803,7 @@
     {
       "id": "env-environmental-law-regulation",
       "topic": "environmental",
-      "text": "Name a US environmental law, regulation or permit program",
+      "text": "Name a US environmental law, regulation, permit, or required plan or study",
       "difficulty": "fe",
       "fe": [
         "water-resources-environmental"
@@ -2924,7 +2921,7 @@
             "LCRI",
             "Lead and Copper Rule Revisions"
           ],
-          "note": "1991 SDWA rule on corrosion control and lead service lines; revised 2021 and 2024."
+          "note": "1991 SDWA rule on corrosion control and lead service lines; revisions issued in 2021 (LCRR) and 2024 (LCRI)."
         },
         {
           "name": "Surface Water Treatment Rule",
@@ -3138,14 +3135,15 @@
           "note": "SDWA program permitting injection wells, Classes I to VI."
         },
         {
-          "name": "Prevention of Significant Deterioration",
+          "name": "New Source Review",
           "tier": 5,
           "aliases": [
+            "NSR",
+            "Prevention of Significant Deterioration",
             "PSD",
-            "New Source Review",
-            "NSR"
+            "PSD permit"
           ],
-          "note": "Preconstruction air permitting in areas meeting the NAAQS."
+          "note": "Clean Air Act preconstruction permits: PSD in attainment areas, nonattainment NSR elsewhere."
         }
       ]
     },
@@ -3395,8 +3393,7 @@
           "name": "Bacteroides",
           "tier": 5,
           "aliases": [
-            "HF183",
-            "microbial source tracking"
+            "HF183"
           ],
           "note": "Human-specific marker used to trace sewage contamination."
         },
@@ -3605,8 +3602,7 @@
           "name": "Mixing equation",
           "tier": 3,
           "aliases": [
-            "mass balance",
-            "mixing zone"
+            "mass balance"
           ],
           "note": "Flow-weighted blend of upstream and wastewater concentrations."
         },
@@ -4583,15 +4579,6 @@
           ]
         },
         {
-          "name": "Construction site sediment",
-          "tier": 3,
-          "aliases": [
-            "construction runoff",
-            "erosion"
-          ],
-          "note": "Exposed soil on active sites yields far more sediment than stable land."
-        },
-        {
           "name": "6PPD-quinone",
           "tier": 4,
           "aliases": [
@@ -5118,7 +5105,7 @@
           "aliases": [
             "Gordonia"
           ],
-          "note": "Mycolata filament behind stable brown foam."
+          "note": "Formerly Nocardia amarae; mycolata filament behind stable brown foam."
         },
         {
           "name": "Type 1701",

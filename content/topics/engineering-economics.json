@@ -148,13 +148,6 @@
           ]
         },
         {
-          "name": "Sensitivity analysis",
-          "tier": 3,
-          "aliases": [
-            "sensitivity"
-          ]
-        },
-        {
           "name": "Cost-effectiveness analysis",
           "tier": 3,
           "aliases": [
@@ -216,13 +209,6 @@
             "weighted scoring",
             "weighted scoring model",
             "weighted sum model"
-          ]
-        },
-        {
-          "name": "Monte Carlo simulation",
-          "tier": 4,
-          "aliases": [
-            "Monte Carlo"
           ]
         },
         {
@@ -1019,7 +1005,6 @@
           "name": "Loan term",
           "tier": 1,
           "aliases": [
-            "term",
             "length of loan"
           ]
         },
@@ -1035,8 +1020,7 @@
           "name": "Collateral",
           "tier": 2,
           "aliases": [
-            "security",
-            "secured loan"
+            "security"
           ]
         },
         {
@@ -1091,6 +1075,13 @@
           "tier": 2,
           "aliases": [
             "foreclose"
+          ]
+        },
+        {
+          "name": "Secured loan",
+          "tier": 2,
+          "aliases": [
+            "secured debt"
           ]
         },
         {
@@ -1178,7 +1169,7 @@
         },
         {
           "name": "Closing costs",
-          "tier": 4,
+          "tier": 3,
           "aliases": [
             "settlement costs"
           ]
@@ -1453,14 +1444,6 @@
             "m",
             "compounding frequency",
             "compounding periods per year"
-          ]
-        },
-        {
-          "name": "Linear interpolation",
-          "tier": 3,
-          "aliases": [
-            "interpolation",
-            "interpolating between tables"
           ]
         },
         {
@@ -2052,7 +2035,7 @@
         },
         {
           "name": "Treasury bill rate",
-          "tier": 5,
+          "tier": 4,
           "aliases": [
             "T-bill rate"
           ]
@@ -3448,7 +3431,10 @@
         },
         {
           "name": "Opportunity cost",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "opportunity cost approach"
+          ]
         },
         {
           "name": "Trade-in value",
@@ -4123,7 +4109,7 @@
         },
         {
           "name": "Green bonds",
-          "tier": 5
+          "tier": 4
         },
         {
           "name": "Asset recycling",
@@ -4415,8 +4401,7 @@
           "name": "Net debt to EBITDA",
           "tier": 5,
           "aliases": [
-            "net debt/EBITDA",
-            "leverage ratio"
+            "net debt/EBITDA"
           ]
         }
       ]
@@ -4789,9 +4774,7 @@
         {
           "name": "Evaluation phase",
           "tier": 2,
-          "aliases": [
-            "analysis phase"
-          ]
+          "aliases": []
         },
         {
           "name": "Development phase",
@@ -4887,13 +4870,12 @@
           "note": "Value = function (or worth) divided by cost."
         },
         {
-          "name": "Lawrence Miles",
-          "tier": 4,
+          "name": "Value analysis",
+          "tier": 3,
           "aliases": [
-            "Miles",
-            "Larry Miles"
+            "VA"
           ],
-          "note": "GE engineer who developed value analysis in the 1940s."
+          "note": "Lawrence Miles's original name for the method, developed at GE in the 1940s."
         },
         {
           "name": "Target costing",
@@ -4972,7 +4954,7 @@
     {
       "id": "eco-risk-uncertainty-technique",
       "topic": "engineering-economics",
-      "text": "Name a technique for analyzing risk or uncertainty in an economic study",
+      "text": "Name a technique or measure for analyzing risk or uncertainty in an economic study",
       "difficulty": "practitioner",
       "fe": [
         "economics"
@@ -5042,10 +5024,6 @@
           ]
         },
         {
-          "name": "Probability distribution",
-          "tier": 2
-        },
-        {
           "name": "Standard deviation",
           "tier": 2,
           "aliases": [
@@ -5104,9 +5082,7 @@
         {
           "name": "Variance",
           "tier": 3,
-          "aliases": [
-            "variance analysis"
-          ]
+          "aliases": []
         },
         {
           "name": "Latin hypercube sampling",

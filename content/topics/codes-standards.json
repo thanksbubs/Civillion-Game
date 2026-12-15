@@ -1230,10 +1230,10 @@
           "note": "Issued the 2010 ADA Standards for Accessible Design."
         },
         {
-          "name": "NRCS",
+          "name": "Natural Resources Conservation Service",
           "tier": 4,
           "aliases": [
-            "Natural Resources Conservation Service"
+            "USDA NRCS"
           ],
           "note": "Conservation practice standards for small dams, ponds and terraces."
         },
@@ -1423,11 +1423,12 @@
           "note": "Rules for blasters, storage and firing."
         },
         {
-          "name": "Materials Handling, Storage, Use and Disposal",
+          "name": "Materials Handling and Storage",
           "tier": 3,
           "aliases": [
             "Subpart H",
-            "materials handling"
+            "materials handling",
+            "materials handling storage use disposal"
           ],
           "note": "Storage, rigging equipment and waste disposal."
         },
@@ -1516,301 +1517,869 @@
       ]
     },
     {
-      "id": "cod-osha-excavation-term",
+      "id": "cod-osha-concrete-masonry-rule",
       "topic": "codes-standards",
-      "text": "Name a term or rule from OSHA's excavation standard (Subpart P)",
+      "text": "Name a rule or hazard control from OSHA's concrete and masonry standard (Subpart Q)",
       "difficulty": "fe",
       "fe": [
-        "construction",
-        "geotechnical"
+        "construction"
       ],
       "addedOn": "2026-12-15",
       "answers": [
         {
-          "name": "Trench box",
+          "name": "Rebar impalement protection",
           "tier": 0,
           "aliases": [
-            "trench shield",
-            "shield"
+            "rebar caps",
+            "mushroom caps",
+            "impalement protection",
+            "protruding rebar"
           ]
         },
         {
-          "name": "Sloping",
+          "name": "Formwork design",
           "tier": 0,
           "aliases": [
-            "slope",
-            "sloping system"
+            "formwork",
+            "forms"
           ]
         },
         {
           "name": "Shoring",
-          "tier": 0
+          "tier": 1,
+          "aliases": [
+            "shores"
+          ]
         },
         {
-          "name": "Competent person",
+          "name": "Reshoring",
+          "tier": 1,
+          "aliases": [
+            "reshores"
+          ]
+        },
+        {
+          "name": "Limited access zone",
+          "tier": 1,
+          "aliases": [
+            "masonry limited access zone"
+          ]
+        },
+        {
+          "name": "Masonry wall bracing",
+          "tier": 1,
+          "aliases": [
+            "wall bracing",
+            "brace walls over 8 feet"
+          ]
+        },
+        {
+          "name": "No riding concrete buckets",
+          "tier": 2,
+          "aliases": [
+            "riding concrete buckets"
+          ]
+        },
+        {
+          "name": "No one behind the jack",
+          "tier": 2,
+          "aliases": [
+            "post-tensioning",
+            "behind the jack"
+          ]
+        },
+        {
+          "name": "Construction loads",
+          "tier": 2
+        },
+        {
+          "name": "Lockout/tagout",
+          "tier": 2,
+          "aliases": [
+            "lockout tagout",
+            "LOTO"
+          ]
+        },
+        {
+          "name": "Form removal by strength",
+          "tier": 2,
+          "aliases": [
+            "stripping forms",
+            "form removal",
+            "cylinder tests before stripping"
+          ]
+        },
+        {
+          "name": "Shoring inspection",
+          "tier": 2,
+          "aliases": [
+            "inspect shoring"
+          ]
+        },
+        {
+          "name": "Precast temporary support",
+          "tier": 2,
+          "aliases": [
+            "temporary bracing of precast",
+            "tilt-up panel bracing"
+          ]
+        },
+        {
+          "name": "Working under loads",
+          "tier": 2,
+          "aliases": [
+            "no one under buckets"
+          ]
+        },
+        {
+          "name": "Tilt-up lifting inserts",
+          "tier": 3,
+          "aliases": [
+            "2 times the load"
+          ],
+          "note": "Inserts in tilt-up panels must hold 2 times the maximum intended load."
+        },
+        {
+          "name": "Lifting hardware",
+          "tier": 3,
+          "aliases": [
+            "5 times the load"
+          ],
+          "note": "Precast lifting hardware must hold 5 times the maximum intended load."
+        },
+        {
+          "name": "Concrete pump pipe supports",
+          "tier": 3,
+          "aliases": [
+            "concrete pumping",
+            "100 percent overload"
+          ],
+          "note": "Pump discharge pipe supports are designed for 100% overload."
+        },
+        {
+          "name": "Bucket safety latches",
+          "tier": 3,
+          "aliases": [
+            "bucket latch"
+          ],
+          "note": "Hydraulic or pneumatic bucket gates need positive latches against accidental dumping."
+        },
+        {
+          "name": "Power trowel dead-man switch",
+          "tier": 3,
+          "aliases": [
+            "power trowel",
+            "trowel switch"
+          ],
+          "note": "Power cuts off when the operator's hands leave the handles."
+        },
+        {
+          "name": "Masonry saw guard",
+          "tier": 3,
+          "aliases": [
+            "masonry saw"
+          ],
+          "note": "Semicircular blade guard that retains blade fragments."
+        },
+        {
+          "name": "Bulk cement storage",
+          "tier": 3,
+          "aliases": [
+            "cement silo"
+          ],
+          "note": "No entry until the ejection system is shut down, locked out and tagged."
+        },
+        {
+          "name": "Lift-slab operations",
+          "tier": 3,
+          "aliases": [
+            "lift slab"
+          ],
+          "note": "Designed and planned by a registered professional engineer experienced in lift-slab."
+        },
+        {
+          "name": "Vertical slip forms",
+          "tier": 3,
+          "aliases": [
+            "slip form"
+          ],
+          "note": "Jacked forms with designed climbing rods and a safe lift rate."
+        },
+        {
+          "name": "Formwork drawings on site",
+          "tier": 3,
+          "aliases": [
+            "shoring drawings on site"
+          ],
+          "note": "Formwork, shoring and jack layout drawings must be at the jobsite."
+        },
+        {
+          "name": "Head and face protection",
+          "tier": 3,
+          "aliases": [
+            "shotcrete face protection"
+          ],
+          "note": "Required when spraying cement, sand and water through a pneumatic hose."
+        },
+        {
+          "name": "Precast lifting inserts",
+          "tier": 4,
+          "aliases": [
+            "4 times the load"
+          ],
+          "note": "Non-tilt-up precast inserts must hold 4 times the maximum intended load."
+        },
+        {
+          "name": "Lift-slab jack capacity",
+          "tier": 4,
+          "aliases": [
+            "2.5 times the load"
+          ],
+          "note": "Jacks must handle at least 2.5 times the load being lifted."
+        },
+        {
+          "name": "Half-inch lift tolerance",
+          "tier": 4,
+          "aliases": [
+            "one-half inch"
+          ],
+          "note": "Lift-slab support points must stay within 1/2 in. of level."
+        },
+        {
+          "name": "Concrete buggy handles",
+          "tier": 4,
+          "aliases": [
+            "buggy handles"
+          ],
+          "note": "Handles can't extend beyond the wheels on either side."
+        },
+        {
+          "name": "Tremie sections secured",
+          "tier": 4,
+          "aliases": [
+            "tremie"
+          ],
+          "note": "Tremie sections are tied with wire rope in addition to couplings."
+        },
+        {
+          "name": "Insulated bull float handles",
+          "tier": 4,
+          "aliases": [
+            "bull float"
+          ],
+          "note": "Nonconductive handles where they might touch energized lines."
+        },
+        {
+          "name": "Mixer skip guardrails",
+          "tier": 4,
+          "aliases": [
+            "concrete mixer"
+          ],
+          "note": "Mixers with 1 cy or larger skips need guardrails and a skip-clearing device."
+        },
+        {
+          "name": "Wire mesh recoil",
+          "tier": 4,
+          "aliases": [
+            "mesh recoil"
+          ],
+          "note": "Secure roll ends so unrolled welded wire mesh can't spring back."
+        },
+        {
+          "name": "Tiered single post shores",
+          "tier": 5,
+          "aliases": [
+            "tiered shores"
+          ],
+          "note": "Stacked shores need a qualified designer and structural engineer inspection."
+        },
+        {
+          "name": "Slip form holding devices",
+          "tier": 5,
+          "aliases": [
+            "mechanical dogs"
+          ],
+          "note": "Jacks need automatic holding devices if power or lifting fails."
+        },
+        {
+          "name": "Lift-slab wedges secured",
+          "tier": 5,
+          "aliases": [
+            "tack welded wedges"
+          ],
+          "note": "Wedges must be secured before lifting rods are released."
+        },
+        {
+          "name": "Vertical rebar support",
+          "tier": 5,
+          "aliases": [
+            "rebar column support",
+            "rebar cage bracing"
+          ],
+          "note": "Rebar for walls, piers and columns must be supported against collapse."
+        }
+      ]
+    },
+    {
+      "id": "cod-aci318-chapter-topic",
+      "topic": "codes-standards",
+      "text": "Name a chapter or appendix topic of the ACI 318 concrete code",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "Beams",
+          "tier": 0,
+          "aliases": [
+            "Chapter 9"
+          ]
+        },
+        {
+          "name": "Columns",
+          "tier": 0,
+          "aliases": [
+            "Chapter 10"
+          ]
+        },
+        {
+          "name": "Two-way slabs",
+          "tier": 0,
+          "aliases": [
+            "Chapter 8"
+          ]
+        },
+        {
+          "name": "One-way slabs",
+          "tier": 1,
+          "aliases": [
+            "Chapter 7"
+          ]
+        },
+        {
+          "name": "Walls",
+          "tier": 1,
+          "aliases": [
+            "Chapter 11"
+          ]
+        },
+        {
+          "name": "Foundations",
+          "tier": 1,
+          "aliases": [
+            "Chapter 13",
+            "footings"
+          ]
+        },
+        {
+          "name": "Loads",
+          "tier": 1,
+          "aliases": [
+            "Chapter 5"
+          ]
+        },
+        {
+          "name": "Earthquake-resistant structures",
+          "tier": 2,
+          "aliases": [
+            "Chapter 18",
+            "seismic design",
+            "earthquake"
+          ]
+        },
+        {
+          "name": "Strength reduction factors",
+          "tier": 2,
+          "aliases": [
+            "Chapter 21",
+            "phi factors"
+          ]
+        },
+        {
+          "name": "Reinforcement details",
+          "tier": 2,
+          "aliases": [
+            "Chapter 25",
+            "detailing",
+            "development and splices"
+          ]
+        },
+        {
+          "name": "Serviceability",
+          "tier": 2,
+          "aliases": [
+            "Chapter 24",
+            "deflections"
+          ]
+        },
+        {
+          "name": "Anchoring to concrete",
+          "tier": 2,
+          "aliases": [
+            "Chapter 17",
+            "anchors",
+            "anchorage to concrete"
+          ]
+        },
+        {
+          "name": "Strut-and-tie method",
+          "tier": 2,
+          "aliases": [
+            "Chapter 23",
+            "strut and tie"
+          ]
+        },
+        {
+          "name": "Diaphragms",
+          "tier": 2,
+          "aliases": [
+            "Chapter 12"
+          ]
+        },
+        {
+          "name": "Structural analysis",
+          "tier": 2,
+          "aliases": [
+            "Chapter 6",
+            "analysis"
+          ]
+        },
+        {
+          "name": "Plain concrete",
+          "tier": 2,
+          "aliases": [
+            "Chapter 14",
+            "structural plain concrete"
+          ]
+        },
+        {
+          "name": "Sectional strength",
+          "tier": 3,
+          "aliases": [
+            "Chapter 22"
+          ],
+          "note": "Flexural, axial, shear, torsion and bearing strength equations."
+        },
+        {
+          "name": "Cast-in-place joints",
+          "tier": 3,
+          "aliases": [
+            "Chapter 15",
+            "beam-column joints",
+            "slab-column joints"
+          ],
+          "note": "Beam-column and slab-column joints; retitled in ACI 318-25."
+        },
+        {
+          "name": "Connections between members",
+          "tier": 3,
+          "aliases": [
+            "Chapter 16",
+            "precast connections"
+          ],
+          "note": "Force transfer between members, including precast and corbels."
+        },
+        {
+          "name": "Durability requirements",
+          "tier": 3,
+          "aliases": [
+            "Chapter 19",
+            "exposure categories",
+            "concrete design and durability"
+          ],
+          "note": "Concrete properties, exposure categories and durability limits."
+        },
+        {
+          "name": "Steel reinforcement properties",
+          "tier": 3,
+          "aliases": [
+            "Chapter 20",
+            "reinforcement properties",
+            "embedments"
+          ],
+          "note": "Rebar, strand and embedment properties, durability and cover."
+        },
+        {
+          "name": "Strength evaluation of existing structures",
+          "tier": 3,
+          "aliases": [
+            "Chapter 27",
+            "load testing",
+            "strength evaluation"
+          ],
+          "note": "Evaluating existing concrete by analysis or load test."
+        },
+        {
+          "name": "Construction documents and inspection",
+          "tier": 3,
+          "aliases": [
+            "Chapter 26",
+            "inspection",
+            "construction documents"
+          ],
+          "note": "What the engineer must put on the documents and what gets inspected."
+        },
+        {
+          "name": "Structural system requirements",
+          "tier": 3,
+          "aliases": [
+            "Chapter 4",
+            "structural systems"
+          ],
+          "note": "Load paths, materials and design criteria for the whole system."
+        },
+        {
+          "name": "Notation and terminology",
+          "tier": 4,
+          "aliases": [
+            "Chapter 2",
+            "definitions",
+            "notation"
+          ],
+          "note": "Symbols and defined terms."
+        },
+        {
+          "name": "Referenced standards",
+          "tier": 4,
+          "aliases": [
+            "Chapter 3"
+          ],
+          "note": "ASTM, AWS and other standards the code adopts."
+        },
+        {
+          "name": "General",
+          "tier": 4,
+          "aliases": [
+            "Chapter 1",
+            "scope"
+          ],
+          "note": "Scope, jurisdiction and the licensed design professional's role."
+        },
+        {
+          "name": "Nonlinear response history analysis",
+          "tier": 4,
+          "aliases": [
+            "NLRHA appendix",
+            "design verification"
+          ],
+          "note": "Appendix on verifying seismic designs with nonlinear dynamic analysis."
+        },
+        {
+          "name": "Steel reinforcement information",
+          "tier": 4,
+          "aliases": [
+            "bar sizes appendix"
+          ],
+          "note": "Appendix with bar sizes, areas and weights."
+        },
+        {
+          "name": "Performance-based wind design",
+          "tier": 5,
+          "aliases": [
+            "wind design appendix"
+          ],
+          "note": "Appendix added in ACI 318-25."
+        },
+        {
+          "name": "Sustainability and resilience",
+          "tier": 5,
+          "aliases": [
+            "sustainability"
+          ],
+          "note": "Appendix added in ACI 318-25."
+        },
+        {
+          "name": "Equivalence of units",
+          "tier": 5,
+          "aliases": [
+            "SI equivalence",
+            "metric equivalence"
+          ],
+          "note": "Appendix giving SI and MKS versions of non-homogeneous equations."
+        }
+      ]
+    },
+    {
+      "id": "cod-osha-stairway-ladder-rule",
+      "topic": "codes-standards",
+      "text": "Name a rule from OSHA's stairways and ladders standard (Subpart X)",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-15",
+      "answers": [
+        {
+          "name": "3-foot ladder extension",
+          "tier": 0,
+          "aliases": [
+            "3 feet above landing",
+            "three feet above landing",
+            "3 feet"
+          ]
+        },
+        {
+          "name": "4-to-1 ladder angle",
+          "tier": 0,
+          "aliases": [
+            "4 to 1",
+            "one-quarter working length"
+          ]
+        },
+        {
+          "name": "19-inch break in elevation",
+          "tier": 1,
+          "aliases": [
+            "19 inches"
+          ]
+        },
+        {
+          "name": "No standing on top step",
+          "tier": 1,
+          "aliases": [
+            "top step",
+            "top cap"
+          ]
+        },
+        {
+          "name": "Competent person inspection",
+          "tier": 1,
+          "aliases": [
+            "ladder inspection"
+          ]
+        },
+        {
+          "name": "Handrail",
           "tier": 1
         },
         {
-          "name": "Benching",
-          "tier": 1,
+          "name": "Stairrail",
+          "tier": 2,
           "aliases": [
-            "benching system"
+            "36-inch stairrail"
           ]
         },
         {
-          "name": "Type A soil",
-          "tier": 1,
+          "name": "10-to-14-inch rung spacing",
+          "tier": 2,
           "aliases": [
-            "Type A"
+            "rung spacing",
+            "10 to 14 inches"
           ]
         },
         {
-          "name": "Type B soil",
-          "tier": 1,
+          "name": "Nonconductive side rails",
+          "tier": 2,
           "aliases": [
-            "Type B"
+            "nonconductive ladder",
+            "fiberglass ladder"
           ]
         },
         {
-          "name": "Type C soil",
-          "tier": 1,
+          "name": "Stepladder spreader",
+          "tier": 2,
           "aliases": [
-            "Type C"
+            "metal spreader",
+            "spreader"
           ]
         },
         {
-          "name": "Stable rock",
+          "name": "Four times maximum load",
+          "tier": 2,
+          "aliases": [
+            "4 times the load"
+          ]
+        },
+        {
+          "name": "Four risers or 30 inches",
+          "tier": 2,
+          "aliases": [
+            "4 risers",
+            "30 inches of rise"
+          ]
+        },
+        {
+          "name": "24-foot fixed ladder rule",
+          "tier": 2,
+          "aliases": [
+            "24 feet",
+            "fixed ladder fall protection"
+          ]
+        },
+        {
+          "name": "Ladder safety device",
           "tier": 2
         },
         {
-          "name": "Cave-in",
+          "name": "Ladder training",
           "tier": 2,
           "aliases": [
-            "collapse"
+            "training"
           ]
         },
         {
-          "name": "Protective system",
-          "tier": 2
-        },
-        {
-          "name": "5-foot depth rule",
-          "tier": 2,
-          "aliases": [
-            "5 feet",
-            "five feet"
-          ]
-        },
-        {
-          "name": "Spoil pile setback",
-          "tier": 2,
-          "aliases": [
-            "2 feet from edge",
-            "spoil pile"
-          ]
-        },
-        {
-          "name": "Ladder within 25 feet",
-          "tier": 2,
-          "aliases": [
-            "means of egress",
-            "25 feet of lateral travel"
-          ]
-        },
-        {
-          "name": "Registered Professional Engineer",
-          "tier": 2,
-          "aliases": [
-            "RPE",
-            "20-foot depth rule"
-          ]
-        },
-        {
-          "name": "Tabulated data",
-          "tier": 2,
-          "aliases": [
-            "manufacturer's tabulated data"
-          ]
-        },
-        {
-          "name": "Daily inspection",
-          "tier": 2,
-          "aliases": [
-            "inspection after rain"
-          ]
-        },
-        {
-          "name": "Aluminum hydraulic shoring",
+          "name": "200-pound handrail force",
           "tier": 3,
           "aliases": [
-            "hydraulic shoring"
+            "200 pounds"
           ],
-          "note": "Prefabricated aluminum struts with hydraulic cylinders; Appendix D."
+          "note": "Handrails and stairrail top rails must take 200 lb near the top edge."
         },
         {
-          "name": "Timber shoring",
-          "tier": 3,
-          "note": "Wood uprights, wales and cross braces sized from Appendix C tables."
-        },
-        {
-          "name": "Hazardous atmosphere testing",
+          "name": "30-to-50-degree stair angle",
           "tier": 3,
           "aliases": [
-            "atmospheric testing",
-            "hazardous atmosphere"
+            "30 to 50 degrees"
           ],
-          "note": "Required before entry into excavations over 4 ft where low oxygen or gases may exist."
+          "note": "Stairs are installed between 30 and 50 degrees from horizontal."
         },
         {
-          "name": "Unconfined compressive strength",
+          "name": "Landing every 12 feet",
           "tier": 3,
           "aliases": [
-            "qu",
-            "1.5 tsf"
+            "12 feet of rise"
           ],
-          "note": "Type A cohesive soil has qu of 1.5 tsf or more; Type C is 0.5 tsf or less."
+          "note": "Temporary stairs need a landing at every 12 ft or less of rise."
         },
         {
-          "name": "Thumb penetration test",
+          "name": "30-to-37-inch handrail height",
           "tier": 3,
           "aliases": [
-            "thumb test"
+            "30 to 37 inches"
           ],
-          "note": "Manual estimate of unconfined compressive strength."
+          "note": "Handrail height range on construction stairways."
         },
         {
-          "name": "Pocket penetrometer",
+          "name": "Single point of access",
           "tier": 3,
           "aliases": [
-            "penetrometer"
+            "second point of access"
           ],
-          "note": "Handheld device for estimating unconfined compressive strength."
+          "note": "A lone access point must stay clear, or a second one must be provided."
         },
         {
-          "name": "Uprights",
-          "tier": 3,
-          "note": "Vertical members of a support system against the trench face."
-        },
-        {
-          "name": "Wales",
+          "name": "Double-cleated ladder",
           "tier": 3,
           "aliases": [
-            "walers"
+            "double cleat ladder"
           ],
-          "note": "Horizontal members that take load from uprights or sheeting."
+          "note": "Required when a ladder serves 25 or more workers or two-way traffic."
         },
         {
-          "name": "Cross braces",
+          "name": "Pan stairs",
           "tier": 3,
           "aliases": [
-            "struts"
+            "unfilled pan stairs"
           ],
-          "note": "Horizontal members spanning the trench between wales or uprights."
+          "note": "No walking on unfilled metal pans without temporary treads."
         },
         {
-          "name": "Sheeting",
-          "tier": 3,
-          "note": "Members held tight against the face of the excavation by the support system."
-        },
-        {
-          "name": "Underground utility locate",
+          "name": "Temporary spiral stairways",
           "tier": 3,
           "aliases": [
-            "call before you dig",
-            "utility locates",
-            "811"
+            "spiral stairway"
           ],
-          "note": "Utilities must be located before excavating."
+          "note": "Spiral stairs that won't be permanent can't be used."
         },
         {
-          "name": "Fissured soil",
+          "name": "Cage or well",
+          "tier": 3,
+          "aliases": [
+            "ladder cage",
+            "cage"
+          ],
+          "note": "One option for fixed ladders 24 ft or more."
+        },
+        {
+          "name": "Quarter-inch riser variation",
           "tier": 4,
           "aliases": [
-            "fissured"
+            "1/4 inch variation"
           ],
-          "note": "Soil that breaks along definite planes; can't be classed Type A."
+          "note": "Riser and tread variation limit within a stairway system."
         },
         {
-          "name": "Layered system",
+          "name": "250-pound rung load",
           "tier": 4,
           "aliases": [
-            "layered soils"
+            "250 pounds"
           ],
-          "note": "Layers dipping into the excavation at 4H:1V or steeper drop the class."
+          "note": "Each fixed ladder rung takes a 250 lb concentrated load."
         },
         {
-          "name": "Plasticity test",
+          "name": "11.5-inch rail spacing",
           "tier": 4,
           "aliases": [
-            "thread test",
-            "1/8-inch thread"
+            "11 1/2 inches"
           ],
-          "note": "Roll a 1/8-inch thread; cohesive soil holds 2 inches without tearing."
+          "note": "Minimum clear width between portable ladder side rails."
         },
         {
-          "name": "Dry strength test",
+          "name": "42-inch rail extension",
           "tier": 4,
           "aliases": [
-            "dry strength"
+            "42 inches"
           ],
-          "note": "Dry clumps that resist breaking suggest clay content."
+          "note": "Fixed ladder side rails extend 42 in. above the landing."
         },
         {
-          "name": "Kickout",
-          "tier": 4,
-          "note": "Accidental release or failure of a shore or brace."
-        },
-        {
-          "name": "Bell-bottom pier hole",
+          "name": "7-inch rung clearance",
           "tier": 4,
           "aliases": [
-            "belled pier hole"
+            "7 inches behind rungs"
           ],
-          "note": "Shaft with a belled base; workers need a shaft-type protective system."
+          "note": "Minimum clearance behind fixed ladder rungs."
         },
         {
-          "name": "Structural ramp",
+          "name": "3-inch handrail clearance",
           "tier": 4,
-          "note": "A ramp built of steel or wood, designed by a competent person."
+          "aliases": [
+            "3 inches clearance"
+          ],
+          "note": "Temporary handrails need 3 in. of clearance from walls."
         },
         {
-          "name": "Short-term Type A slope",
+          "name": "Type 1A ladder 3.3 times",
           "tier": 5,
           "aliases": [
-            "1/2:1 slope",
-            "half to one"
+            "3.3 times the load"
           ],
-          "note": "1/2H:1V allowed in Type A soil for excavations 12 ft deep or less, open 24 hours or less."
+          "note": "Extra-heavy-duty ladders need only 3.3 times the maximum load."
         },
         {
-          "name": "Submerged soil",
+          "name": "150-foot rest platforms",
           "tier": 5,
           "aliases": [
-            "freely seeping soil"
+            "rest platform"
           ],
-          "note": "Soil underwater or freely seeping is classed Type C."
+          "note": "Rest platforms with self-retracting lifelines at intervals of 150 ft or less."
         },
         {
-          "name": "Cemented soil",
+          "name": "50-foot ladder sections",
           "tier": 5,
           "aliases": [
-            "caliche",
-            "hardpan"
+            "50 feet"
           ],
-          "note": "Soil bonded by a chemical agent like calcium carbonate; can be Type A."
+          "note": "Caged fixed ladders run in sections of 50 ft or less with landings."
         },
         {
-          "name": "Drying test",
-          "tier": 5,
-          "note": "Drying a sample shows whether it's fissured, unfissured cohesive, or granular."
-        },
-        {
-          "name": "Hand-operated shearvane",
+          "name": "Step-across 7 to 12 inches",
           "tier": 5,
           "aliases": [
-            "shear vane"
+            "step-across distance"
           ],
-          "note": "Handheld vane test for estimating soil strength."
+          "note": "Step-across distance at a fixed ladder's access point."
+        },
+        {
+          "name": "One-eighth working length",
+          "tier": 5,
+          "aliases": [
+            "1/8 working length",
+            "8 to 1"
+          ],
+          "note": "Setup angle for job-made wood ladders with spliced rails."
         }
       ]
     },
@@ -1933,6 +2502,11 @@
             "anchor point",
             "tie-off point"
           ]
+        },
+        {
+          "name": "Competent person",
+          "tier": 2,
+          "note": "Trains workers in fall hazards and serves as the safety monitor."
         },
         {
           "name": "42-inch top rail",
@@ -2080,246 +2654,6 @@
       ]
     },
     {
-      "id": "cod-osha-scaffold-type",
-      "topic": "codes-standards",
-      "text": "Name a type of scaffold covered by OSHA's construction scaffold rules",
-      "difficulty": "fe",
-      "fe": [
-        "construction"
-      ],
-      "addedOn": "2026-12-15",
-      "answers": [
-        {
-          "name": "Supported scaffold",
-          "tier": 0,
-          "aliases": [
-            "supported scaffolding"
-          ]
-        },
-        {
-          "name": "Suspension scaffold",
-          "tier": 0,
-          "aliases": [
-            "suspended scaffold"
-          ]
-        },
-        {
-          "name": "Mobile scaffold",
-          "tier": 1,
-          "aliases": [
-            "rolling scaffold",
-            "baker scaffold"
-          ]
-        },
-        {
-          "name": "Tube and coupler scaffold",
-          "tier": 1,
-          "aliases": [
-            "tube and clamp"
-          ]
-        },
-        {
-          "name": "Fabricated frame scaffold",
-          "tier": 1,
-          "aliases": [
-            "frame scaffold",
-            "tubular welded frame scaffold"
-          ]
-        },
-        {
-          "name": "Pump jack scaffold",
-          "tier": 2,
-          "aliases": [
-            "pump jack"
-          ]
-        },
-        {
-          "name": "Two-point suspension scaffold",
-          "tier": 2,
-          "aliases": [
-            "swing stage",
-            "two-point adjustable suspension"
-          ]
-        },
-        {
-          "name": "Single-point suspension scaffold",
-          "tier": 2,
-          "aliases": [
-            "single-point adjustable suspension"
-          ]
-        },
-        {
-          "name": "Ladder jack scaffold",
-          "tier": 2,
-          "aliases": [
-            "ladder jack"
-          ]
-        },
-        {
-          "name": "Aerial lift",
-          "tier": 2,
-          "aliases": [
-            "boom lift",
-            "bucket truck",
-            "scissor lift"
-          ]
-        },
-        {
-          "name": "Boatswains' chair",
-          "tier": 2,
-          "aliases": [
-            "bosun's chair"
-          ]
-        },
-        {
-          "name": "Pole scaffold",
-          "tier": 2,
-          "aliases": [
-            "pole"
-          ]
-        },
-        {
-          "name": "Roof bracket scaffold",
-          "tier": 2,
-          "aliases": [
-            "roof bracket",
-            "roof jacks"
-          ]
-        },
-        {
-          "name": "Stilts",
-          "tier": 2
-        },
-        {
-          "name": "Outrigger scaffold",
-          "tier": 3,
-          "aliases": [
-            "outrigger"
-          ],
-          "note": "Platform on outriggers (thrustouts) cantilevered from the building."
-        },
-        {
-          "name": "Multi-point suspension scaffold",
-          "tier": 3,
-          "aliases": [
-            "multi-point adjustable suspension"
-          ],
-          "note": "Suspended from more than two points, like for stonesetters or masons."
-        },
-        {
-          "name": "Horse scaffold",
-          "tier": 3,
-          "aliases": [
-            "horses"
-          ],
-          "note": "Platform on sawhorse-type supports."
-        },
-        {
-          "name": "Carpenters' bracket scaffold",
-          "tier": 3,
-          "aliases": [
-            "carpenter's bracket"
-          ],
-          "note": "Platform on wood or metal brackets attached to the wall."
-        },
-        {
-          "name": "Form scaffold",
-          "tier": 3,
-          "note": "Platform on brackets attached to concrete formwork."
-        },
-        {
-          "name": "Window jack scaffold",
-          "tier": 3,
-          "aliases": [
-            "window jack"
-          ],
-          "note": "Platform on a bracket projecting through a window opening."
-        },
-        {
-          "name": "Bricklayers' square scaffold",
-          "tier": 3,
-          "aliases": [
-            "bricklayers square",
-            "squares"
-          ],
-          "note": "Platform on framed wood squares."
-        },
-        {
-          "name": "Step ladder scaffold",
-          "tier": 3,
-          "aliases": [
-            "platform ladder scaffold",
-            "trestle ladder scaffold"
-          ],
-          "note": "Platform resting on the rungs of step, platform or trestle ladders."
-        },
-        {
-          "name": "Large area scaffold",
-          "tier": 3,
-          "aliases": [
-            "plasterers' scaffold",
-            "decorators' scaffold"
-          ],
-          "note": "A pole, frame or tube-and-coupler system covering nearly a whole room."
-        },
-        {
-          "name": "Catenary scaffold",
-          "tier": 4,
-          "note": "Platform supported by two horizontal parallel ropes."
-        },
-        {
-          "name": "Interior hung scaffold",
-          "tier": 4,
-          "note": "Suspended from the ceiling or roof structure."
-        },
-        {
-          "name": "Needle beam scaffold",
-          "tier": 4,
-          "aliases": [
-            "needle beam"
-          ],
-          "note": "Platform on two horizontal beams hung from ropes."
-        },
-        {
-          "name": "Float scaffold",
-          "tier": 4,
-          "aliases": [
-            "ship scaffold"
-          ],
-          "note": "Braced platform resting on two parallel bearers hung by ropes."
-        },
-        {
-          "name": "Multi-level suspended scaffold",
-          "tier": 4,
-          "note": "Two-point or multi-point scaffold with several platforms at different levels."
-        },
-        {
-          "name": "Crawling board",
-          "tier": 4,
-          "aliases": [
-            "chicken ladder"
-          ],
-          "note": "Board with cleats used on roofs; covered as a scaffold type."
-        },
-        {
-          "name": "Repair bracket scaffold",
-          "tier": 5,
-          "aliases": [
-            "repair bracket"
-          ],
-          "note": "Brackets secured around chimneys, stacks and tanks."
-        },
-        {
-          "name": "Stonesetters' scaffold",
-          "tier": 5,
-          "aliases": [
-            "stonesetters multi-point"
-          ],
-          "note": "A multi-point adjustable suspension scaffold for setting stone."
-        }
-      ]
-    },
-    {
       "id": "cod-osha-steel-erection-term",
       "topic": "codes-standards",
       "text": "Name a term or rule from OSHA's steel erection standard (Subpart R)",
@@ -2408,6 +2742,21 @@
         {
           "name": "Qualified person",
           "tier": 2
+        },
+        {
+          "name": "Personal fall arrest system",
+          "tier": 2,
+          "aliases": [
+            "PFAS"
+          ]
+        },
+        {
+          "name": "Positioning device system",
+          "tier": 3,
+          "aliases": [
+            "positioning device"
+          ],
+          "note": "Allowed for connectors working over 15 ft and up to 30 ft."
         },
         {
           "name": "Critical lift",
@@ -2571,314 +2920,6 @@
             "joist construction load"
           ],
           "note": "Limits on loads placed on joists before bridging and decking."
-        }
-      ]
-    },
-    {
-      "id": "cod-asce7-seismic-term",
-      "topic": "codes-standards",
-      "text": "Name a seismic design term or coefficient from ASCE 7",
-      "difficulty": "fe",
-      "fe": [
-        "structural"
-      ],
-      "addedOn": "2026-12-15",
-      "answers": [
-        {
-          "name": "Response modification coefficient",
-          "tier": 0,
-          "aliases": [
-            "R",
-            "R factor",
-            "response modification factor"
-          ]
-        },
-        {
-          "name": "Base shear",
-          "tier": 0,
-          "aliases": [
-            "V",
-            "seismic base shear"
-          ]
-        },
-        {
-          "name": "Seismic design category",
-          "tier": 1,
-          "aliases": [
-            "SDC"
-          ]
-        },
-        {
-          "name": "Site class",
-          "tier": 1
-        },
-        {
-          "name": "Risk category",
-          "tier": 1
-        },
-        {
-          "name": "Importance factor",
-          "tier": 1,
-          "aliases": [
-            "Ie",
-            "seismic importance factor"
-          ]
-        },
-        {
-          "name": "Overstrength factor",
-          "tier": 2,
-          "aliases": [
-            "omega 0",
-            "overstrength"
-          ]
-        },
-        {
-          "name": "Deflection amplification factor",
-          "tier": 2,
-          "aliases": [
-            "Cd"
-          ]
-        },
-        {
-          "name": "Seismic response coefficient",
-          "tier": 2,
-          "aliases": [
-            "Cs"
-          ]
-        },
-        {
-          "name": "Effective seismic weight",
-          "tier": 2,
-          "aliases": [
-            "W",
-            "seismic weight"
-          ]
-        },
-        {
-          "name": "Fundamental period",
-          "tier": 2,
-          "aliases": [
-            "T",
-            "natural period"
-          ]
-        },
-        {
-          "name": "SDS",
-          "tier": 2,
-          "aliases": [
-            "short-period design acceleration"
-          ]
-        },
-        {
-          "name": "SD1",
-          "tier": 2,
-          "aliases": [
-            "one-second design acceleration"
-          ]
-        },
-        {
-          "name": "Story drift",
-          "tier": 2,
-          "aliases": [
-            "drift",
-            "interstory drift"
-          ]
-        },
-        {
-          "name": "Equivalent lateral force procedure",
-          "tier": 2,
-          "aliases": [
-            "ELF",
-            "equivalent lateral force"
-          ]
-        },
-        {
-          "name": "Approximate period",
-          "tier": 3,
-          "aliases": [
-            "Ta"
-          ],
-          "note": "Ta = Ct hn^x, from building height and system type."
-        },
-        {
-          "name": "Redundancy factor",
-          "tier": 3,
-          "aliases": [
-            "rho"
-          ],
-          "note": "1.0 or 1.3 on seismic forces depending on how redundant the system is."
-        },
-        {
-          "name": "Allowable story drift",
-          "tier": 3,
-          "aliases": [
-            "drift limit",
-            "delta a"
-          ],
-          "note": "Drift limit set by risk category and system, such as 0.020 hsx."
-        },
-        {
-          "name": "Torsional irregularity",
-          "tier": 3,
-          "note": "Horizontal irregularity where edge drift greatly exceeds the average."
-        },
-        {
-          "name": "Soft story",
-          "tier": 3,
-          "aliases": [
-            "soft story irregularity",
-            "stiffness irregularity"
-          ],
-          "note": "Vertical irregularity: a story much less stiff than the one above."
-        },
-        {
-          "name": "Weak story",
-          "tier": 3,
-          "aliases": [
-            "weak story irregularity"
-          ],
-          "note": "Vertical irregularity: a story much weaker than the one above."
-        },
-        {
-          "name": "Accidental torsion",
-          "tier": 3,
-          "aliases": [
-            "5 percent eccentricity"
-          ],
-          "note": "Mass shifted 5% of the plan dimension to cover uncertainty."
-        },
-        {
-          "name": "Modal response spectrum analysis",
-          "tier": 3,
-          "aliases": [
-            "response spectrum analysis",
-            "RSA"
-          ],
-          "note": "Analysis combining modal responses from the design spectrum."
-        },
-        {
-          "name": "MCER",
-          "tier": 3,
-          "aliases": [
-            "risk-targeted maximum considered earthquake",
-            "MCE"
-          ],
-          "note": "Mapped ground motion; design values are two-thirds of it."
-        },
-        {
-          "name": "SS and S1",
-          "tier": 3,
-          "aliases": [
-            "SS",
-            "S1",
-            "mapped spectral accelerations"
-          ],
-          "note": "Mapped MCER spectral accelerations at short periods and at 1 second."
-        },
-        {
-          "name": "Seismic force-resisting system",
-          "tier": 3,
-          "aliases": [
-            "SFRS"
-          ],
-          "note": "The part of the structure designed to resist seismic forces."
-        },
-        {
-          "name": "Long-period transition period",
-          "tier": 4,
-          "aliases": [
-            "TL"
-          ],
-          "note": "Period beyond which the design spectrum falls off as 1/T²."
-        },
-        {
-          "name": "Vertical distribution factor",
-          "tier": 4,
-          "aliases": [
-            "Cvx"
-          ],
-          "note": "Distributes base shear up the building height."
-        },
-        {
-          "name": "Distribution exponent k",
-          "tier": 4,
-          "aliases": [
-            "k exponent"
-          ],
-          "note": "Exponent from 1 to 2 that skews force upward for longer periods."
-        },
-        {
-          "name": "Stability coefficient",
-          "tier": 4,
-          "aliases": [
-            "theta"
-          ],
-          "note": "Measures P-delta effects in each story."
-        },
-        {
-          "name": "Upper limit coefficient",
-          "tier": 4,
-          "aliases": [
-            "Cu"
-          ],
-          "note": "Caps how much longer a computed period can be than Ta."
-        },
-        {
-          "name": "Diaphragm design force",
-          "tier": 4,
-          "aliases": [
-            "Fpx"
-          ],
-          "note": "Floor-level force for designing diaphragms."
-        },
-        {
-          "name": "Collector elements",
-          "tier": 4,
-          "aliases": [
-            "collectors",
-            "drag struts"
-          ],
-          "note": "Members carrying diaphragm forces to vertical elements; often need Ω0."
-        },
-        {
-          "name": "Nonstructural components",
-          "tier": 4,
-          "aliases": [
-            "Fp",
-            "component force"
-          ],
-          "note": "Architectural, mechanical and electrical items designed for their own seismic force."
-        },
-        {
-          "name": "Shear wave velocity",
-          "tier": 5,
-          "aliases": [
-            "vs30",
-            "vs"
-          ],
-          "note": "Average in the top 100 ft (30 m) sets the site class."
-        },
-        {
-          "name": "Nonlinear response history analysis",
-          "tier": 5,
-          "aliases": [
-            "NLRHA",
-            "response history analysis"
-          ],
-          "note": "Analysis with scaled ground motion records and inelastic models."
-        },
-        {
-          "name": "Extreme torsional irregularity",
-          "tier": 5,
-          "note": "A higher torsional ratio that's prohibited in Seismic Design Categories E and F."
-        },
-        {
-          "name": "Out-of-plane offset",
-          "tier": 5,
-          "aliases": [
-            "out-of-plane offset irregularity"
-          ],
-          "note": "Horizontal irregularity where a lateral element shifts out of plane between stories."
         }
       ]
     },
@@ -3665,11 +3706,12 @@
           "note": "Design using elastic or inelastic analysis that models stability directly."
         },
         {
-          "name": "Alternative methods of design for stability",
+          "name": "Alternative stability design methods",
           "tier": 5,
           "aliases": [
             "Appendix 7",
-            "effective length method"
+            "effective length method",
+            "alternative methods of design for stability"
           ],
           "note": "Effective length and first-order analysis methods."
         },

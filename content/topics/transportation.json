@@ -500,7 +500,7 @@
             "HAWK",
             "HAWK signal"
           ],
-          "note": "Dark until a pedestrian pushes the button; then yellow, red, flashing red."
+          "note": "Dark until activated; then flashing yellow, steady yellow, steady red, then alternating flashing red."
         },
         {
           "name": "Raised pavement marker",
@@ -895,7 +895,7 @@
           "aliases": [
             "LVR"
           ],
-          "note": "AASHTO: roads with ADT of 2,000 or less."
+          "note": "AASHTO's low-volume road guidelines cover local and minor collector roads with ADT of 2,000 or less."
         },
         {
           "name": "National Highway System",
@@ -956,7 +956,8 @@
       "answers": [
         {
           "name": "Speed bump",
-          "tier": 0
+          "tier": 0,
+          "note": "Abrupt 3-6 in. bump meant for parking lots; the speed hump is the public-street version."
         },
         {
           "name": "Speed hump",
@@ -1731,7 +1732,7 @@
         {
           "name": "Clearance",
           "tier": 5,
-          "note": "Gap measured from rear bumper to front bumper, in time or distance."
+          "note": "Spacing minus vehicle length: rear bumper of the leader to front bumper of the follower."
         },
         {
           "name": "Travel time index",
@@ -2321,9 +2322,10 @@
           "name": "Dilemma zone",
           "tier": 3,
           "aliases": [
-            "option zone"
+            "option zone",
+            "indecision zone"
           ],
-          "note": "Area where a driver can neither stop nor clear the intersection at onset of yellow."
+          "note": "Approach zone at yellow onset where a driver cannot comfortably stop or clear, or hesitates between the two."
         },
         {
           "name": "Preemption",
@@ -2626,7 +2628,7 @@
             "clothoid",
             "Euler spiral"
           ],
-          "note": "Curve whose radius changes linearly with length."
+          "note": "Transition curve whose curvature (1/R) changes linearly with length."
         },
         {
           "name": "Compound curve",
@@ -5326,8 +5328,7 @@
           "name": "Fastest path",
           "tier": 2,
           "aliases": [
-            "fastest path radius",
-            "R1 radius"
+            "fastest path radius"
           ]
         },
         {
@@ -5463,12 +5464,25 @@
           "note": "Entering drivers must see circulating traffic to their left."
         },
         {
-          "name": "Circulating speed",
+          "name": "Entry path radius",
+          "tier": 4,
+          "aliases": [
+            "R1",
+            "R1 radius",
+            "entry radius R1"
+          ],
+          "note": "Fastest-path radius on entry; sets the design entry speed."
+        },
+        {
+          "name": "Circulating path radius",
           "tier": 5,
           "aliases": [
-            "R2"
+            "R2",
+            "R2 radius",
+            "circulating speed",
+            "circulating radius"
           ],
-          "note": "Fastest-path speed around the central island."
+          "note": "Fastest-path radius around the central island; sets the circulating speed."
         },
         {
           "name": "Exit path radius",
@@ -5599,8 +5613,7 @@
           "name": "PAPI",
           "tier": 2,
           "aliases": [
-            "precision approach path indicator",
-            "VASI"
+            "precision approach path indicator"
           ]
         },
         {
@@ -5713,6 +5726,15 @@
           "name": "Taxilane",
           "tier": 3,
           "note": "Taxi route on an apron giving access to gates or hangars."
+        },
+        {
+          "name": "VASI",
+          "tier": 3,
+          "aliases": [
+            "visual approach slope indicator",
+            "VASIS"
+          ],
+          "note": "Older two- or three-bar glide slope lights, largely replaced by PAPI."
         },
         {
           "name": "Declared distances",
@@ -6030,16 +6052,6 @@
             "contact rail"
           ],
           "note": "Powered rail beside the track for electric trains."
-        },
-        {
-          "name": "Catenary",
-          "tier": 3,
-          "aliases": [
-            "overhead catenary",
-            "overhead contact system",
-            "OCS"
-          ],
-          "note": "Overhead wire system for electric trains."
         },
         {
           "name": "Switch machine",

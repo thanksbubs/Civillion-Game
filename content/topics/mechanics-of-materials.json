@@ -430,14 +430,14 @@
         },
         {
           "name": "Elasticity",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "elastic"
           ]
         },
         {
           "name": "Plasticity",
-          "tier": 3,
+          "tier": 2,
           "aliases": [
             "plastic"
           ]
@@ -679,7 +679,7 @@
         },
         {
           "name": "Hertzian contact stress",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "Hertzian stress",
             "Hertz stress",
@@ -1255,10 +1255,9 @@
           "name": "Drop-weight tear test",
           "tier": 3,
           "aliases": [
-            "DWTT",
-            "drop weight test",
-            "Pellini drop weight"
-          ]
+            "DWTT"
+          ],
+          "note": "Battelle pipeline test (ASTM E436): percent shear area on full-thickness notched bars vs. temperature."
         },
         {
           "name": "Durometer test",
@@ -1337,6 +1336,17 @@
           "note": "Squash a tube section flat and inspect for cracks."
         },
         {
+          "name": "Pellini drop-weight test",
+          "tier": 4,
+          "aliases": [
+            "Pellini test",
+            "Pellini",
+            "NDT drop-weight test",
+            "nil-ductility transition test"
+          ],
+          "note": "ASTM E208: a weld-bead specimen finds the nil-ductility transition (NDT) temperature."
+        },
+        {
           "name": "Taylor impact test",
           "tier": 5,
           "aliases": [
@@ -1348,8 +1358,7 @@
           "tier": 5,
           "aliases": [
             "Erichsen",
-            "cupping test",
-            "Olsen cup test"
+            "cupping test"
           ],
           "note": "Sheet-metal formability test: punch a dome until it cracks."
         },
@@ -1449,7 +1458,7 @@
         },
         {
           "name": "Modified Mohr",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "modified Mohr theory"
           ],
@@ -1457,7 +1466,7 @@
         },
         {
           "name": "Drucker-Prager",
-          "tier": 2,
+          "tier": 3,
           "note": "Smooth-cone version of Mohr-Coulomb, common in soil and concrete models."
         },
         {
@@ -3177,8 +3186,7 @@
           "name": "Stepped shaft",
           "tier": 2,
           "aliases": [
-            "compound shaft",
-            "composite shaft"
+            "compound shaft"
           ]
         },
         {
@@ -3331,7 +3339,7 @@
           "aliases": [
             "Coulomb torsion balance"
           ],
-          "note": "Coulomb's 1784 twisted-wire instrument for measuring tiny forces."
+          "note": "Coulomb's twisted-wire instrument (1777) for measuring tiny forces."
         },
         {
           "name": "Semi-inverse method",
@@ -3699,7 +3707,7 @@
         },
         {
           "name": "Lamé's first parameter",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "Lamé constant",
             "lambda"
@@ -3730,7 +3738,7 @@
         },
         {
           "name": "Constrained modulus",
-          "tier": 2,
+          "tier": 3,
           "aliases": [
             "oedometer modulus",
             "P-wave modulus",
@@ -3753,11 +3761,11 @@
         },
         {
           "name": "Chord modulus",
-          "tier": 2
+          "tier": 3
         },
         {
           "name": "Initial tangent modulus",
-          "tier": 2
+          "tier": 3
         },
         {
           "name": "Compliance",
@@ -3927,9 +3935,10 @@
           ]
         },
         {
-          "name": "Mean radius",
+          "name": "Vessel radius",
           "tier": 1,
           "aliases": [
+            "mean radius",
             "inner radius",
             "radius"
           ]
@@ -4221,11 +4230,11 @@
         },
         {
           "name": "Weld toe",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Keyway",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "key seat"
           ]
@@ -4332,9 +4341,7 @@
           "name": "Lack of fusion",
           "tier": 3,
           "aliases": [
-            "incomplete fusion",
-            "incomplete penetration",
-            "lack of penetration"
+            "incomplete fusion"
           ]
         },
         {
@@ -4359,6 +4366,17 @@
             "lubrication hole",
             "cross hole"
           ]
+        },
+        {
+          "name": "Incomplete joint penetration",
+          "tier": 3,
+          "aliases": [
+            "incomplete penetration",
+            "lack of penetration",
+            "IJP",
+            "incomplete root penetration"
+          ],
+          "note": "An unfused weld root acts as a built-in crack-like notch."
         },
         {
           "name": "Stamped markings",
@@ -5260,8 +5278,7 @@
           "tier": 5,
           "aliases": [
             "LPB",
-            "burnishing",
-            "deep rolling"
+            "burnishing"
           ]
         },
         {
@@ -5496,8 +5513,7 @@
           "tier": 4,
           "aliases": [
             "ledger beam",
-            "L-beam",
-            "inverted-T beam"
+            "L-beam"
           ],
           "note": "Precast ledger beams carry eccentric bearing loads that twist them."
         },
@@ -5510,6 +5526,11 @@
           ]
         },
         {
+          "name": "Wind turbine blade",
+          "tier": 4,
+          "note": "Flapwise and edgewise bending plus torsion and centrifugal tension."
+        },
+        {
           "name": "Helicopter rotor blade",
           "tier": 5,
           "aliases": [
@@ -5520,7 +5541,7 @@
           "name": "Propeller blade",
           "tier": 5,
           "aliases": [
-            "wind turbine blade"
+            "propeller"
           ]
         }
       ]

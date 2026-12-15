@@ -57,6 +57,11 @@ describe("keys and signatures", () => {
     expect(signature(tokens("Type A soil"))).toBe("a");
     expect(signature(tokens("Type B soil"))).toBe("b");
   });
+  it("does not strip the S off vowel-less acronyms", () => {
+    expect(tokens("NRCS")).toEqual(["nrcs"]);
+    expect(tokens("NRC")).toEqual(["nrc"]);
+    expect(tokens("beams")).toEqual(["beam"]);
+  });
   it("keeps the letter A after a label word but drops the article elsewhere", () => {
     expect(tokens("Type A soil")).toEqual(["type", "a", "soil"]);
     expect(tokens("Class A fire")).toEqual(["class", "a", "fire"]);

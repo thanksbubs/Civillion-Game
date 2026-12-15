@@ -41,7 +41,9 @@
             "stipulated sum",
             "fixed price",
             "lump sum contract",
-            "fixed-price contract"
+            "fixed-price contract",
+            "firm fixed price",
+            "FFP"
           ]
         },
         {
@@ -189,12 +191,19 @@
           "note": "The name many state DOTs use for CMAR-style delivery."
         },
         {
+          "name": "Cost plus fixed fee",
+          "tier": 3,
+          "aliases": [
+            "CPFF"
+          ]
+        },
+        {
           "name": "Bridging",
           "tier": 4,
           "aliases": [
             "bridging design-build"
           ],
-          "note": "The owner's consultant designs to about 30%, then a design-builder finishes and builds it."
+          "note": "The owner's consultant designs to roughly 30%, then a design-builder completes the design and builds it."
         },
         {
           "name": "Build-operate-transfer",
@@ -290,7 +299,7 @@
         },
         {
           "name": "Design-build-operate",
-          "tier": 5,
+          "tier": 4,
           "aliases": [
             "DBO"
           ]
@@ -402,6 +411,13 @@
           "tier": 2,
           "aliases": [
             "owner's estimate"
+          ]
+        },
+        {
+          "name": "Notice to proceed",
+          "tier": 2,
+          "aliases": [
+            "NTP"
           ]
         },
         {
@@ -554,7 +570,8 @@
             "Buy American",
             "BABA",
             "Build America Buy America"
-          ]
+          ],
+          "note": "Domestic-content certification on federal-aid (Buy America/BABA) or federal (Buy American Act) bids."
         },
         {
           "name": "Debarment certification",
@@ -627,6 +644,20 @@
         {
           "name": "Contingency",
           "tier": 1
+        },
+        {
+          "name": "Direct cost",
+          "tier": 1,
+          "aliases": [
+            "direct"
+          ]
+        },
+        {
+          "name": "Indirect cost",
+          "tier": 1,
+          "aliases": [
+            "indirects"
+          ]
         },
         {
           "name": "Field overhead",
@@ -897,7 +928,8 @@
           "name": "Critical path",
           "tier": 0,
           "aliases": [
-            "critical activity"
+            "critical activity",
+            "longest path"
           ]
         },
         {
@@ -1070,7 +1102,7 @@
           "aliases": [
             "independent slack"
           ],
-          "note": "Float available no matter how early or late the activity's neighbors run."
+          "note": "Float left even if predecessors finish late and successors start early."
         },
         {
           "name": "Interfering float",
@@ -1257,7 +1289,10 @@
           "aliases": [
             "lookahead",
             "three-week lookahead",
-            "3-week lookahead"
+            "3-week lookahead",
+            "two-week lookahead",
+            "2-week lookahead",
+            "six-week lookahead"
           ]
         },
         {
@@ -1311,7 +1346,10 @@
           "aliases": [
             "network schedule",
             "logic network",
-            "logic diagram"
+            "logic diagram",
+            "precedence diagram",
+            "PDM",
+            "precedence diagramming method"
           ]
         },
         {
@@ -1337,8 +1375,7 @@
             "linear scheduling",
             "LSM",
             "time-distance diagram",
-            "time-location chart",
-            "march chart"
+            "time-location chart"
           ],
           "note": "Location vs. time chart for linear jobs like highways, pipelines and tunnels."
         },
@@ -1397,6 +1434,16 @@
           "aliases": [
             "IMS"
           ]
+        },
+        {
+          "name": "Takt planning",
+          "tier": 3,
+          "aliases": [
+            "takt time planning",
+            "takt scheduling",
+            "takt"
+          ],
+          "note": "Sets a fixed work rhythm so trades move zone to zone at the same pace."
         },
         {
           "name": "Short-interval schedule",
@@ -1856,6 +1903,14 @@
           "note": "Owner payment is a condition precedent to paying the sub; unenforceable in some states."
         },
         {
+          "name": "Changes clause",
+          "tier": 2,
+          "aliases": [
+            "changes provision"
+          ],
+          "note": "Gives the owner the right to order changes within the general scope (e.g. FAR 52.243-4)."
+        },
+        {
           "name": "No-damages-for-delay",
           "tier": 3,
           "aliases": [
@@ -1930,6 +1985,14 @@
           "tier": 3,
           "aliases": [
             "suspension of work"
+          ]
+        },
+        {
+          "name": "Prompt payment clause",
+          "tier": 3,
+          "aliases": [
+            "prompt payment",
+            "prompt pay"
           ]
         },
         {
@@ -2255,10 +2318,7 @@
         },
         {
           "name": "Contractor's professional liability",
-          "tier": 5,
-          "aliases": [
-            "CPrL"
-          ]
+          "tier": 5
         },
         {
           "name": "Wage and welfare bond",
@@ -2402,9 +2462,6 @@
         {
           "name": "Field order",
           "tier": 2,
-          "aliases": [
-            "field directive"
-          ],
           "note": "A written minor change with no cost or time impact."
         },
         {
@@ -2432,6 +2489,14 @@
           "tier": 2,
           "aliases": [
             "operation and maintenance manuals"
+          ]
+        },
+        {
+          "name": "Lien waiver",
+          "tier": 2,
+          "aliases": [
+            "lien release",
+            "waiver of lien"
           ]
         },
         {
@@ -2526,8 +2591,7 @@
           "name": "Commissioning report",
           "tier": 4,
           "aliases": [
-            "Cx report",
-            "commissioning plan"
+            "Cx report"
           ]
         },
         {
@@ -2556,6 +2620,13 @@
             "pour sign-off",
             "pre-pour checklist",
             "pour release"
+          ]
+        },
+        {
+          "name": "Commissioning plan",
+          "tier": 4,
+          "aliases": [
+            "Cx plan"
           ]
         },
         {
@@ -2858,10 +2929,7 @@
         {
           "name": "Neat line",
           "tier": 5,
-          "aliases": [
-            "pay line"
-          ],
-          "note": "The limit that pay quantities are measured to, regardless of overbreak."
+          "note": "The design outline of an excavation or structure; pay quantities are often measured to it, not to overbreak."
         }
       ]
     },
@@ -2995,6 +3063,15 @@
           ]
         },
         {
+          "name": "Owning and operating cost",
+          "tier": 2,
+          "aliases": [
+            "O&O cost",
+            "O&O",
+            "owning and operating"
+          ]
+        },
+        {
           "name": "Drawbar pull",
           "tier": 3,
           "aliases": [
@@ -3015,8 +3092,7 @@
           "name": "Effective grade",
           "tier": 3,
           "aliases": [
-            "equivalent grade",
-            "total resistance"
+            "equivalent grade"
           ],
           "note": "Rolling plus grade resistance expressed as a percent grade."
         },
@@ -3063,6 +3139,11 @@
           "aliases": [
             "dumping time"
           ]
+        },
+        {
+          "name": "Total resistance",
+          "tier": 3,
+          "note": "Rolling plus grade resistance, in pounds; must not exceed usable rimpull or drawbar pull."
         },
         {
           "name": "Match factor",
@@ -3116,7 +3197,6 @@
           "tier": 4,
           "aliases": [
             "standby",
-            "idle time",
             "standby time"
           ]
         },
@@ -3325,13 +3405,14 @@
           ]
         },
         {
-          "name": "Material hoist",
+          "name": "Construction hoist",
           "tier": 3,
           "aliases": [
             "personnel hoist",
             "construction elevator",
             "buck hoist",
-            "man hoist"
+            "man hoist",
+            "material hoist"
           ]
         },
         {
@@ -3445,9 +3526,6 @@
         {
           "name": "Launching nose",
           "tier": 5,
-          "aliases": [
-            "launching girder"
-          ],
           "note": "Light steel extension on the front of an incrementally launched girder."
         },
         {
@@ -3508,6 +3586,23 @@
         {
           "name": "Site plan",
           "tier": 1
+        },
+        {
+          "name": "Structural drawings",
+          "tier": 1,
+          "aliases": [
+            "structural plans",
+            "structurals",
+            "structural sheets"
+          ]
+        },
+        {
+          "name": "Architectural drawings",
+          "tier": 1,
+          "aliases": [
+            "architectural plans",
+            "architecturals"
+          ]
         },
         {
           "name": "Shop drawings",
@@ -3580,7 +3675,6 @@
           "tier": 3,
           "aliases": [
             "placing drawings",
-            "bar bending schedule",
             "rebar shop drawings"
           ]
         },
@@ -3647,17 +3741,25 @@
         },
         {
           "name": "Perspective",
-          "tier": 4,
+          "tier": 3,
           "aliases": [
             "perspective view"
           ]
         },
         {
           "name": "Orthographic projection",
-          "tier": 4,
+          "tier": 3,
           "aliases": [
             "orthographic",
             "orthographic view"
+          ]
+        },
+        {
+          "name": "Drainage plan",
+          "tier": 3,
+          "aliases": [
+            "storm drain plan",
+            "storm drainage plan"
           ]
         },
         {
@@ -3909,7 +4011,6 @@
           "name": "TRUE zero waste",
           "tier": 5,
           "aliases": [
-            "TRUE",
             "TRUE certification"
           ]
         },
@@ -4089,6 +4190,14 @@
           "tier": 2
         },
         {
+          "name": "Surveyor",
+          "tier": 2,
+          "aliases": [
+            "land surveyor",
+            "survey crew"
+          ]
+        },
+        {
           "name": "Special inspector",
           "tier": 3,
           "aliases": [
@@ -4221,7 +4330,8 @@
           "name": "Contracting officer",
           "tier": 4,
           "aliases": [
-            "KO"
+            "KO",
+            "CO"
           ],
           "note": "The only person who can bind the federal government to a contract or change."
         },
@@ -4718,6 +4828,16 @@
           "aliases": [
             "REA"
           ]
+        },
+        {
+          "name": "Extended general conditions",
+          "tier": 3,
+          "aliases": [
+            "extended field overhead",
+            "extended overhead",
+            "extended jobsite overhead"
+          ],
+          "note": "Time-related site costs claimed for a compensable delay."
         },
         {
           "name": "Modified total cost",
@@ -5374,6 +5494,15 @@
           "note": "Visual programming add-in for Revit."
         },
         {
+          "name": "OpenRoads",
+          "tier": 4,
+          "aliases": [
+            "OpenRoads Designer",
+            "ORD"
+          ],
+          "note": "Bentley's civil design and modeling software, standard at many DOTs."
+        },
+        {
           "name": "Workflow clash",
           "tier": 5,
           "aliases": [
@@ -5739,6 +5868,28 @@
             "48",
             "div 48"
           ]
+        },
+        {
+          "name": "Process Heating and Cooling",
+          "tier": 5,
+          "aliases": [
+            "division 42",
+            "42",
+            "div 42",
+            "process heating",
+            "process heating cooling and drying"
+          ],
+          "note": "Full title: Process Heating, Cooling, and Drying Equipment."
+        },
+        {
+          "name": "Process Gas and Liquid Handling",
+          "tier": 5,
+          "aliases": [
+            "division 43",
+            "43",
+            "div 43"
+          ],
+          "note": "Full title: Process Gas and Liquid Handling, Purification and Storage Equipment."
         }
       ]
     }
