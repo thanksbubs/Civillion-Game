@@ -13,12 +13,12 @@ function Strength({ label, a, verdict }: { label: string; a: Accuracy; verdict?:
   const avg = a.played ? Math.round(a.points / a.played) : 0;
   return (
     <li className="strength">
-      <div className="spread">
-        <span>{label}</span>
+      <div className="strength-head">
+        <span className="strength-name">{label}</span>
         <span className="small muted">
           {pct}% answered · {avg} avg pts · {a.played} played
-          {verdict && <span className={`fe-v fe-v-${verdict}`}>{verdict}</span>}
         </span>
+        {verdict && <span className={`fe-v fe-v-${verdict}`}>{verdict}</span>}
       </div>
       <div className="bar" role="img" aria-label={`${label}: ${pct}% answered, average ${avg} points`}>
         <span style={{ width: `${Math.min(100, avg)}%` }} />

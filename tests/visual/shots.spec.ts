@@ -22,10 +22,13 @@ test("home, how to play, settings, 404", async ({ page }) => {
   await shot(page, "01-home-first-visit");
   await shot(page, "01b-home-first-visit-full", true);
   await page.goto("/how-to-play");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "30-howto", true);
   await page.goto("/settings");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "31-settings", true);
   await page.goto("/nowhere");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "32-not-found");
 });
 
@@ -53,6 +56,7 @@ test("play states and results", async ({ page }) => {
   await shot(page, "17-results-practice");
   await shot(page, "17b-results-practice-full", true);
   await page.goto("/stats");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "21-stats-populated", true);
   await page.goto("/");
   await shot(page, "02-home-returning");
@@ -74,6 +78,7 @@ test("FE mode and party setup", async ({ page }) => {
   await currentPrompt(page);
   await shot(page, "41-fe-play");
   await page.goto("/party");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "50-party-setup", true);
 });
 

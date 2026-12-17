@@ -754,11 +754,14 @@ select.input {
   display: grid;
   gap: var(--s1);
 }
-.readout-label,
-.stat .k {
+.readout-label {
   font-size: var(--fs-1);
   font-weight: 700;
   color: var(--ink-3);
+}
+.stat .k {
+  font-size: var(--fs-2);
+  color: var(--ink-2);
 }
 .readout-value,
 .stat .v {
@@ -1467,6 +1470,23 @@ main:focus {
   display: flex;
   flex-direction: column;
   gap: var(--s1);
+}
+.strengths + p {
+  margin-top: var(--s4);
+}
+.strength-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 var(--s2);
+  align-items: center;
+}
+.strength-head .small {
+  grid-column: 1;
+}
+.strength-head .fe-v {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin-left: 0;
 }
 .history li {
   display: flex;
