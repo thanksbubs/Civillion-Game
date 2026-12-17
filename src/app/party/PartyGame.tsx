@@ -12,7 +12,7 @@ import { TierBadge } from "../components/TierBadge.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { compiled, loadPrompts } from "../lib/content.ts";
-import { playTick } from "../lib/sound.ts";
+import { playLoseLife, playTick } from "../lib/sound.ts";
 import type { PartyController } from "./controller.ts";
 
 const FEEDBACK = {
@@ -321,7 +321,10 @@ function LostLife({
   const total = s.settings.interstitialSeconds * 1000;
   const left = Math.max(0, s.interstitialEndsAt - roomNow);
   const btn = useRef<HTMLButtonElement>(null);
-  useEffect(() => btn.current?.focus(), []);
+  useEffect(() => {
+    btn.current?.focus();
+    playLoseLife();
+  }, []);
   const voters = alivePlayers(s).filter((p) => p.id !== s.hostId);
   const iVoted = !!ctrl.me && s.ready.includes(ctrl.me.id);
   const canVote = ctrl.isHost || (!!ctrl.me && voters.some((p) => p.id === ctrl.me!.id));

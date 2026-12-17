@@ -99,6 +99,30 @@ export function lintUndefined(sources: { file: string; src: string }[]): Finding
   return found;
 }
 
+/** Tokens kept although nothing uses them yet, with the reason. */
+const UNUSED_TOKEN_ALLOW: Record<string, string> = {
+  "--e1": "the lower step of the two-step elevation scale",
+};
+
+/** Every custom property declared in tokens.css must be used somewhere (a var() in src or index.html). */
+export function lintUnusedTokens(sources: { file: string; src: string }[]): Finding[] {
+  const tokens = sources.find((x) => x.file === TOKENS_FILE);
+  if (!tokens) return [];
+  const used = new Set<string>();
+  for (const { src } of sources) for (const m of src.matchAll(/var\((--[\w-]+)/g)) if (m[1]) used.add(m[1]);
+  const found: Finding[] = [];
+  const seen = new Set<string>();
+  tokens.src.split("\n").forEach((line, i) => {
+    const m = /^\s*(--[\w-]+)\s*:/.exec(line);
+    const name = m?.[1];
+    if (!name || seen.has(name)) return;
+    seen.add(name);
+    if (!used.has(name) && !UNUSED_TOKEN_ALLOW[name])
+      found.push({ file: TOKENS_FILE, line: i + 1, rule: `unused token ${name}`, text: line.trim() });
+  });
+  return found;
+}
+
 export function lintAll(root = process.cwd()): Finding[] {
   const files = walk(join(root, "src"))
     .map((p) => relative(root, p).split("\\").join("/"))
@@ -110,6 +134,7 @@ export function lintAll(root = process.cwd()): Finding[] {
     if (f.endsWith(".tsx")) found.push(...lintTsx(f, src));
   }
   found.push(...lintUndefined(sources));
+  found.push(...lintUnusedTokens(sources));
   return found;
 }
 

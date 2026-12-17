@@ -57,6 +57,46 @@ for (const theme of ["light", "dark"] as const) {
   });
 }
 
+for (const theme of ["light", "dark"] as const) {
+  test(`axe: wrong-answer feedback, returning home, leaderboards, account, party interstitial and game over (${theme})`, async ({
+    page,
+  }) => {
+    await page.clock.install();
+    await useTheme(page, theme);
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/practice");
+    await currentPrompt(page);
+    await page.locator("#answer").fill("banana");
+    await page.locator("#answer").press("Enter");
+    await expect(page.locator("#feedback")).toHaveText(/Not on our list/);
+    await audit(page);
+    for (let i = 0; i < 7; i++) {
+      await answer(page, i % 6);
+      await next(page);
+    }
+    await expect(page).toHaveURL(/results/);
+    await page.goto("/");
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await audit(page);
+    for (const path of ["/leaderboards", "/account"]) {
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await audit(page);
+    }
+    await page.goto("/party");
+    await page.getByRole("radiogroup", { name: "Hard hats each" }).getByRole("radio", { name: "1" }).click();
+    await page.getByRole("button", { name: "Start the party" }).click();
+    await partyPrompt(page);
+    await page.clock.fastForward(26_000);
+    await expect(page.getByTestId("left-rare")).toBeVisible();
+    await audit(page);
+    await page.clock.fastForward(7_500);
+    await page.clock.fastForward(26_000);
+    await expect(page.getByRole("button", { name: "Rematch" })).toBeVisible();
+    await audit(page);
+  });
+}
+
 test("keyboard-only party: Tab to start, answer with Enter, skip the leftovers screen", async ({ page }) => {
   await page.clock.install();
   await page.emulateMedia({ reducedMotion: "reduce" });

@@ -149,20 +149,33 @@ npm run test:stack && npm run e2e:backend
 
 Without those binaries the stack tests skip themselves.
 
+## Design
+
+Direction "Topping out": the game is played on a city construction site at dusk (dark, the default) or first light (light). The record of the redesign is in `docs/redesign-audit.md` (audit and outcome) and `docs/style-tile/` (direction and style tile).
+
+- **One stage.** Play is a full-bleed scene: the question box sits in the middle over a dimmed skyline. When you answer, the box lifts away, the city comes up to full strength, your tower rises floor by floor beside landmark datum lines, and the reveal board appears next to the new top floor. Results and Home use the same scene.
+- **The scene** (`src/app/components/Scene.tsx`) is one SVG drawn from tokens: a three-layer skyline with lit windows, a curtain-wall tower on a podium, a climbing tower crane, landmark datums and birds once you pass 300 ft. `useSceneLayout` is its camera.
+- **Motion** has a job: floors go up a floor at a time as their lights come on, the crane trolley runs while they rise, points count up, the sky deepens with each prompt, and Results tops out (crane off, spire on). Ambient life is slow: drifting clouds, flickering skyline windows, blinking obstruction lights, wheeling birds. Reduced motion (system setting or Settings → Motion) stops all of it.
+- **Tokens.** `src/styles/tokens.css` is the only place with raw colours, px, durations and easing curves: a 4 px spacing scale, 8 type sizes, 3 radii, 2 elevations, tier colours with contrast-checked inks. `npm run lint:css` enforces that, fails on undefined or unused tokens, and keeps sizes, radii, shadows and tracking on their scales.
+- **Type.** Archivo (display, numerals with tabular figures) and Atkinson Hyperlegible Next (text), self-hosted with size-adjusted fallbacks so fonts don't shift the layout.
+- **Components** live in `src/app/components/` (buttons, fields, toggles, segmented controls, tabs, panels, list rows, readouts, tier badges with a rank mark so tiers never rely on colour alone, timer, progress pips, sheets, toasts). `/kit` shows every component and state; it is unlinked and axe-checked in e2e.
+- **Screenshots.** `npm run build && npm run shots` writes every key screen and state at 390 and 1280 px, light and dark, plus mid-build and topping-out frames, to `screenshots/after/` (gitignored).
+
 ## Performance and accessibility
 
-- Initial JS is about 109 KB gzipped. Every screen except Home loads on demand, supabase-js (about 55 KB) loads only when needed, topic bundles load only for the topics a round uses, and `npm run size` enforces the budget in CI.
+- Initial JS is about 114 KB gzipped and initial CSS about 9 KB. Every screen except Home loads on demand, supabase-js (about 55 KB) loads only when needed, topic bundles load only for the topics a round uses, and `npm run size` enforces the budget in CI.
 - A static header shell in `index.html` paints before the JavaScript arrives, and an inline script applies the saved theme before first paint.
-- Lighthouse, mobile, local production build:
+- Lighthouse 13, mobile (simulated throttling), local production build, December 2026:
 
-  | Page | Throttling | Performance | First paint | Largest paint |
-  | --- | --- | ---: | ---: | ---: |
-  | Home | simulated | 99 | 0.8 s | 2.0 s |
-  | Home | DevTools | 98 | 1.4 s | 2.2 s |
-  | Practice and party | DevTools | 95 | 1.4 s | 2.8 s |
+  | Page | Performance | Accessibility | Best practices | SEO | First paint | Largest paint |
+  | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+  | Home | 99 | 100 | 100 | 100 | 0.8 s | 2.1 s |
+  | Practice / Daily (play) | 97 | 100 | 100 | 100 | 0.8 s | 2.7 s |
+  | Hard Hat Party | 97 | 100 | 100 | 100 | 0.8 s | 2.6 s |
+  | Leaderboards, Stats, Settings, How to play, Account | 98 | 100 | 100 | 100 | 0.8 s | 2.3–2.5 s |
 
-  Accessibility and best-practices scores are 100. Repeat visits are served from the service worker.
-- WCAG 2.1 AA is checked with axe on every screen in light and dark. Keyboard-only play is covered by e2e tests (a solo round and a party). The app uses `aria-live` feedback, visible focus, 44 px targets and honors `prefers-reduced-motion`.
+  Repeat visits are served from the service worker. With motion on, the idle play screen uses about 8 % of the main thread (2 % with reduced motion).
+- WCAG 2.1 AA is checked with axe on every screen and state in light and dark at 390 and 1280 px: Home (first visit and returning), play (answering, wrong answer, every high tier's reveal), results (practice, daily, FE), Stats, Leaderboards, Account, How to play, Settings, 404, the same-screen party (setup, turn, lost hard hat, game over), the kit and its sheet. The online party, signed-in leaderboards and groups are axe-checked against the local backend (`npm run e2e:backend`). Keyboard-only play is covered by e2e tests (a solo round and a party). The app uses `aria-live` feedback, visible focus, 44 px targets and honours reduced motion; an e2e test checks that nothing keeps animating when it is on.
 
 ## Contributing with Claude Code
 

@@ -137,3 +137,41 @@ From your answers:
 ## 8. Originality note
 
 Your direction (bank in the middle over the scene; answer → the bank clears → the building rises; ambient life) is a layout and interaction idea, which is fine to use. The redesign must not borrow Krillion's look. That means no ocean or creature motifs and nothing resembling its art or palette. Civillion's world is a city construction site rising into the sky.
+
+## 9. Outcome (Phases 3–7, December 2026)
+
+| Audit item | Where it stands |
+| --- | --- |
+| 1. Rounded cards everywhere, cards in cards | Play, Results and Home are full-bleed scenes with one elevated surface (the question box or the reveal board). Review is a ranked list, not cards. Settings, Account, Stats and the party still use one panel per screen (see the list below). |
+| 2. Game and reward separated | Fixed. One stage: the box sits over the dimmed scene and the tower rises behind it on every screen size, including with the keyboard open. |
+| 3. SaaS hero | Replaced by today's site: the daily over the skyline, then plain mode rows. |
+| 4. Tracked-caps labels | Gone. One tracking token for the few small labels that remain. |
+| 5. Pills everywhere | Topic and difficulty are plain text; tier badges keep a rank mark so tiers don't rely on colour. |
+| 6. Icon on every heading | Removed from headings; icons stay in the nav and buttons only. |
+| 7. Clip-art tower | Redrawn: curtain wall on a podium, exposed steel at the top, climbing crane, three-layer skyline, landmark datums, crown and spire when topped out. |
+| 8. No life in the scene | Floors rise one at a time with lights flashing on, crane trolley runs, points count up, the sky deepens per prompt, Results tops out; ambient clouds, windows, beacons and birds. All off under reduced motion. |
+| 9. Exclamation marks | None left in the copy. |
+| 10. Blueprint wallpaper and hazard stripe | Removed. |
+| 11. System font for body text | Atkinson Hyperlegible Next for text, Archivo for display and numerals, self-hosted with metric-matched fallbacks. |
+| 12. Flat hierarchy on data screens | Results leads with the height, then the review ranked rarest first. Stats sorts topics by average points and marks FE areas Strong or Weak, but it is still three stacked panels of bar rows (see below). |
+| §3 inconsistency counts | Font sizes 32 → 8, radii 10 → 3, shadows → 2, letter-spacing → 1 token; 0 raw px, colours or durations outside `tokens.css`, enforced by `npm run lint:css` (which also fails on undefined and unused tokens). |
+| §4 party seat wrap bug | Fixed. |
+| §5 tests selecting by class | Moved to roles, labels and `data-testid`. |
+| §5 dead CSS | Removed, along with 16 unused tokens and an unused engine barrel file. |
+
+Bugs found along the way and fixed: a Next click landing together with the reveal's auto-advance could skip a prompt (`useRound.next` now ignores the second call); the lost-life sound was written but never played; `robots.txt` was missing, so crawlers got the app shell.
+
+Final checks (Phase 7): axe WCAG 2.1 AA 0 violations on every screen and state in both themes at 390 and 1280 px; axe best-practice rules 0; Lighthouse mobile performance 97–99, accessibility, best practices and SEO 100 on every route; initial JS 113.7 KB of a 130 KB budget.
+
+### What a picky designer would still change
+
+1. **Home on a phone**: the scene band is short (about 350 px) and the daily panel covers most of it, so the site barely reads. The tower should own the top half, with the daily as a slimmer strip.
+2. **Settings, Account and Stats** are still a heading over one or more panels; Stats has no summary of where to study next, and its Reset link sits oddly indented under Recent rounds. They work and pass every check, but they don't belong to the world yet (a site-office feel: drawings, a title block, a revision table).
+3. **Party is a single tall panel** with no scene. The interstitial and game over could use the same stage and tower as solo play, one tower per player.
+4. **Very tall towers** (about 1,500 ft and up) shrink the curtain wall into horizontal stripes. It needs setbacks and a coarser bay rhythm at small scales.
+5. **During the Results topping-out** the crane jib briefly crosses a landmark label.
+6. **Two counting rhythms**: the HUD height steps a floor (13 ft) at a time while the board's points count smoothly.
+7. **Light mode is quieter**: no stars, no deepening sky and no window flicker by design, so first light has less life than dusk. A low sun and long shadows would give it its own motion.
+8. **Tier badges** meet AA but not AAA contrast (orange and yellow especially).
+9. **Largest paint on play is 2.7 s** on simulated mobile, because the prompt waits for JavaScript and the topic bundle. A static stage skeleton in `index.html` would bring it under 2 s.
+10. **The display-name field** in Settings is an empty box with no hint of where the name shows up until you read the label closely.

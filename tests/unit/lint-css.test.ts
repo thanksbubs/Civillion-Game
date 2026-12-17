@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { lintAll, lintCss, lintTsx, lintUndefined } from "../../scripts/lint-css.ts";
+import { lintAll, lintCss, lintTsx, lintUndefined, lintUnusedTokens } from "../../scripts/lint-css.ts";
 
 describe("design-token lint", () => {
   it("the codebase is clean", () => {
@@ -51,5 +51,13 @@ describe("design-token lint", () => {
       { file: "a.css", src: ".a { color: var(--ink); background: var(--nope); }" },
     ]);
     expect(found.map((f) => f.rule)).toEqual(["undefined token --nope"]);
+  });
+
+  it("flags tokens nothing uses", () => {
+    const found = lintUnusedTokens([
+      { file: "src/styles/tokens.css", src: ":root {\n  --ink: #000;\n  --old: #111;\n}\n[data-theme] {\n  --old: #222;\n}" },
+      { file: "a.css", src: ".a { color: var(--ink); }" },
+    ]);
+    expect(found.map((f) => f.rule)).toEqual(["unused token --old"]);
   });
 });
