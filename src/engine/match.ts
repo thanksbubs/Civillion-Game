@@ -118,6 +118,8 @@ export function wordEq(x: string, y: string): boolean {
   return d <= t && (d <= 1 || x[1] === y[1]);
 }
 
+const hasDigit = (w: string): boolean => /\d/.test(w);
+
 /**
  * How well typed words fit one answer's words: 0 = no fit.
  * Typed words that are part of the name ("venturi" → "Venturi flume") score used/len; a full name buried in
@@ -222,9 +224,16 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
   if (ki.full.length < 4) return { kind: "none" };
   const hits: { a: CompiledAnswer; sc: number }[] = [];
   let related = false;
+  const iNum = iw.filter(hasDigit);
   let touched = 0; // answers containing the lone typed word at all, even below the partial threshold
   for (const a of cp.answers) {
     if (lone !== null && a.toks.some((aw) => aw.some((y) => wordEq(lone, y)))) touched++;
+    // Numbers must agree across the answer's name and aliases: "ACI 302" is not part of "ACI 318" (alias "ACI"),
+    // though "ACI 318-19" is.
+    if (iNum.length) {
+      const aNum = a.toks.flatMap((aw) => aw.filter(hasDigit));
+      if (aNum.length && !iNum.some((x) => aNum.includes(x))) continue;
+    }
     let sc = 0;
     for (const aw of a.toks) sc = Math.max(sc, partialScore(iw, aw));
     if (sc <= 0) continue;

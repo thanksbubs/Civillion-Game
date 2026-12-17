@@ -649,7 +649,12 @@ export function tokens(input: unknown): string[] {
     .trim();
   if (!s) return [];
   const raw = s.split(" ").filter(Boolean);
-  const kept = raw.filter((w, i) => !STOPWORDS.has(w) || (w === "a" && i > 0 && LABEL_WORDS.has(raw[i - 1]!)));
+  // "a" is kept as a designator after a label word ("Type A") and as a symbol beside a slash ("P/A", "A/F").
+  const kept = raw.filter(
+    (w, i) =>
+      !STOPWORDS.has(w) ||
+      (w === "a" && ((i > 0 && (LABEL_WORDS.has(raw[i - 1]!) || raw[i - 1] === SLASH)) || raw[i + 1] === SLASH)),
+  );
   // A lone symbol like "A" (area) is all stopwords: keep it rather than lose the input.
   return (kept.length ? kept : raw).map(stem);
 }

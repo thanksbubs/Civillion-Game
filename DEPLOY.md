@@ -17,6 +17,14 @@ Allow about 45 minutes the first time. Dashboard menu names change from time to 
 
 ---
 
+## Fastest launch: the web app only (about 10 minutes)
+You can ship the game first and add the backend later. Without Supabase every mode works (Daily, Practice, FE Exam, same-screen Hard Hat Party), the daily is scored in the browser and marked unranked, and Leaderboards, accounts and online party rooms explain that they need a server.
+1. Pick the launch date (step 1 below).
+2. In Vercel: **Add New → Project →** import the GitHub repo. Set **Node.js Version** to 22. Add one environment variable, `VITE_DAILY_EPOCH`, plus `VITE_SITE_URL` once you know the domain. Deploy.
+3. Play a round on the production URL, then reload with the network off (DevTools → Network → Offline): practice still works from the service worker.
+
+When you add the backend later, do steps 2–7 and add the two `VITE_SUPABASE_*` variables. The launch date must stay the same.
+
 ## 0. Prerequisites
 - Node 22 and npm. Run `npm ci` in the repo.
 - A Supabase account (https://supabase.com) and a Vercel account linked to the GitHub repo.
@@ -28,7 +36,7 @@ Choose the date of **Daily #1** (America/New_York), for example `2027-01-11`. It
 - `DAILY_EPOCH`, a function secret;
 - `VITE_DAILY_EPOCH`, a Vercel variable.
 
-The two values must match, and **you can never change them after launch**. The daily number and the 7-prompt schedule are both computed from this date.
+The two values must match, and **you can never change them after launch**. The daily number and the 7-prompt schedule are both computed from this date. Pick **today or a later date**, and never one before **2026-12-15**: the schedule only draws prompts whose `addedOn` is on or before each day, and the first prompts were added on 2026-12-15.
 
 ## 2. Create the Supabase project
 1. In the Supabase dashboard, create a new project. Pick a region near your players (us-east for a US audience) and save the database password in your password manager.

@@ -26,10 +26,12 @@
     "content:build": "tsx scripts/build-content.ts",
     "content:report": "tsx scripts/content-report.ts",
     "content:sweep": "tsx scripts/sweep.ts",
+    "content:try": "tsx scripts/try-answers.ts",
+    "content:diff": "tsx scripts/content-diff.ts",
     "stack": "npm run content:build && tsx scripts/local-stack/stack.ts",
     "test:stack": "npm run content:build && vitest run -c vitest.stack.config.ts",
     "functions:deploy": "npm run content:build && npx --yes supabase functions deploy daily judge account --use-api --no-verify-jwt",
-    "ci": "npm run content:validate && npm run typecheck && npm run lint && npm test && npm run build && npm run size && npm run e2e"
+    "ci": "npm run content:validate && npm run content:build && npm run typecheck && npm run lint && npm test && npm run build && npm run size && npm run e2e"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",

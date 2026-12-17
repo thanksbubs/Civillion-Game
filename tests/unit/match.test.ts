@@ -163,6 +163,20 @@ describe("digits, roman numerals, letters and slashes never fuzz", () => {
     expect(name(match(trench, "type e soil"))).toBe("none");
     expect(name(match(trench, "type"))).toBe("vague");
   });
+  it("a partial match never crosses a different number", () => {
+    const codes = mk("Name a US building code or design standard", [
+      "ACI 318|ACI;AISC 360|AISC",
+      "ASCE 7;IBC|International Building Code",
+      "NDS;TMS 402",
+      "AASHTO LRFD;ACI 301",
+      "AWS D1.1;MUTCD",
+      "ACI 117;NFPA 5000",
+    ]);
+    expect(name(match(codes, "ACI 318-19"))).toBe("ACI 318");
+    expect(name(match(codes, "aci 301"))).toBe("ACI 301");
+    expect(name(match(codes, "ACI 999"))).toBe("none");
+    expect(name(match(codes, "AISC 341"))).toBe("none");
+  });
   it("b/t never fuzzes into bolt, bolt never into b/t", () => {
     expect(name(match(bolts, "b/t"))).toBe("Width-thickness ratio");
     expect(name(match(bolts, "bolt"))).not.toBe("Width-thickness ratio");

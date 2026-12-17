@@ -9,7 +9,7 @@ import { TopicFileSchema } from "./schema.ts";
 
 export const MIN_ANSWERS = 15;
 export const TARGET_MIN = 25;
-export const TARGET_MAX = 40;
+export const TARGET_MAX = 60;
 export const MAX_NAME_WORDS = 5;
 export const MAX_ALIAS_WORDS = 6;
 export const NEAR_DUP_OVERLAP = 0.5;

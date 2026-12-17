@@ -68,6 +68,11 @@ describe("keys and signatures", () => {
     expect(tokens("a type of soil")).toEqual(["type", "soil"]);
     expect(tokens("A")).toEqual(["a"]);
   });
+  it("keeps the letter A beside a slash, so interest-factor notation stays distinct", () => {
+    expect(tokens("P/A")).toEqual(["p", "sl", "a"]);
+    expect(tokens("A/F")).toEqual(["a", "sl", "f"]);
+    expect(signature(tokens("(P/A, g, i, n)"))).not.toBe(signature(tokens("(P/G, i, n)")));
+  });
 });
 
 describe("edit distance", () => {

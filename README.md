@@ -53,6 +53,8 @@ To run against a backend, copy `.env.example` to `.env.local` and fill it in (se
 | `npm run content:build` | Build `public/content/*.json`, the prompt index and the Edge Function copies |
 | `npm run content:report` | Regenerate `CONTENT_REPORT.md` |
 | `npm run content:sweep` | Run ~230 common/generic words against every prompt and report accidental matches |
+| `npm run content:try -- <id> "input" …` | Show how the real matcher scores inputs against one prompt (`--file` for a list, `--misses` for only the misses) |
+| `npm run content:diff -- [ref]` | List answers and aliases added since a git ref; fails if an existing prompt, answer, tier or alias changed |
 | `npm run stack` | Start the local backend on port 54321 |
 | `npm run functions:deploy` | Deploy the Edge Functions (see `DEPLOY.md`) |
 | `npm run ci` | Everything CI runs, in order |
@@ -118,7 +120,7 @@ Prompts live in `content/topics/<topic>.json`:
 
 The short version (full guide: `content/AUTHORING.md`; rules: `CLAUDE.md`):
 - Accuracy first: leave out anything you can't stand behind. Check code- and exam-tied facts against the official source.
-- At least 15 answers (target 25–40), every tier 0–5 used. Tiers rank how **obscure** an answer is, not how important.
+- At least 15 answers (target 25–60), every tier 0–5 used. Tiers rank how **obscure** an answer is, not how important.
 - Aliases cover abbreviations, symbols, spellings and alternate names.
 - New prompts get `addedOn` of tomorrow (America/New_York) or later. Never delete or re-id a prompt that may have run in a daily; set `retiredOn` instead.
 - Run `npm run content:validate` and `npm run content:sweep`, log the review in `content/review/<topic>.md`, then `npm run content:report`.
