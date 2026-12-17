@@ -45,6 +45,7 @@ export function useRound(
   const finished = useRef(false);
   const finishRef = useRef<() => Promise<void>>(async () => {});
   const fbN = useRef(0);
+  const advancing = useRef(false);
   const st = useRef({ status, idx, deadline, outcomes, prompts });
   const onFinishRef = useRef(onFinish);
   useLayoutEffect(() => {
@@ -65,6 +66,7 @@ export function useRound(
     }
     setDeadline(Date.now() + ms);
     setStatus("playing");
+    advancing.current = false;
   }, []);
 
   // Start
@@ -122,7 +124,10 @@ export function useRound(
     if (advanceTimer.current) clearTimeout(advanceTimer.current);
     advanceTimer.current = null;
     const { idx: i, prompts: ps, status: s } = st.current;
-    if (s !== "revealing") return;
+    // The auto-advance timer and a Next click can land together while the next prompt is still
+    // opening (status is still "revealing" then); the second call must not skip a prompt.
+    if (s !== "revealing" || advancing.current) return;
+    advancing.current = true;
     if (i + 1 < ps.length) void openPrompt(i + 1);
     else void finish();
   }, [openPrompt, finish]);

@@ -134,3 +134,24 @@ test("same-screen party", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Rematch" })).toBeVisible();
   await shot(page, "53-party-game-over", true);
 });
+
+test.describe("motion frames", () => {
+  test.use({ reducedMotion: "no-preference" });
+  test("building and topping out", async ({ page }) => {
+    await page.goto("/practice");
+    await currentPrompt(page);
+    await answer(page, 5);
+    await page.waitForTimeout(300);
+    await shot(page, "13b-play-building");
+    for (let i = 0; i < 6; i++) {
+      await next(page);
+      await answer(page, 3);
+    }
+    await next(page);
+    await expect(page.getByLabel("Share preview")).toBeVisible();
+    await page.waitForTimeout(400);
+    await shot(page, "18-results-topping-out");
+    await page.waitForTimeout(2000);
+    await shot(page, "18b-results-topped-out");
+  });
+});

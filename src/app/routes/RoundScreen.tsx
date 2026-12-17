@@ -5,6 +5,7 @@ import { topicInfo } from "../../engine/topics.ts";
 import { Pips } from "../components/Pips.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { TierBadge } from "../components/TierBadge.tsx";
+import { useTween } from "../hooks/useTween.ts";
 import { Scene, useSceneLayout, useSize, type SceneMode } from "../components/Scene.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
@@ -189,6 +190,11 @@ export function RoundScreen({
     } as CSSProperties;
     panel = (
       <>
+        {/* the question box lifts away as the floors go up */}
+        <div className="qbox qbox-out" aria-hidden="true" inert>
+          <p className="qbox-meta">{topicInfo(prompt.topic).name}</p>
+          <p className="prompt-text">{prompt.text}</p>
+        </div>
         <section
           className={`board ${t != null ? `tier-${t}` : "board-miss"}`}
           style={boardStyle}
@@ -200,7 +206,7 @@ export function RoundScreen({
           </h1>
           {outcome && t != null && tierInfo ? (
             <>
-              <div className="board-pts">+{tierInfo.points}</div>
+              <CountUp className="board-pts" to={tierInfo.points} prefix="+" />
               <TierBadge tier={t} showPoints={false} />
               <p className="board-ans" data-testid="reveal-answer">
                 <strong>{outcome.name}</strong>
@@ -236,7 +242,7 @@ export function RoundScreen({
       data-status={r.status}
       style={stageStyle}
     >
-      <Scene layout={layout} milestones={MILESTONES} mode={phase} />
+      <Scene layout={layout} milestones={MILESTONES} mode={phase} dusk={total > 1 ? r.idx / (total - 1) : 0} />
       <div className="hud" ref={hud}>
         <div className="hud-row">
           <div className="hud-where">
@@ -247,7 +253,7 @@ export function RoundScreen({
           </div>
           <div className="hud-height" aria-label={`${fmtInt(towerFt)} feet, ${fmtInt(r.points)} points`}>
             <span className="hud-ft">
-              {fmtInt(towerFt)}
+              {fmtInt(layout.shownFt)}
               <small>ft</small>
             </span>
             <span className="hud-pts">{fmtInt(r.points)} pts</span>
@@ -256,6 +262,17 @@ export function RoundScreen({
         <Pips results={r.outcomes.map((o) => (o ? o.tier : undefined))} current={r.idx} total={total} />
       </div>
       {panel}
+    </div>
+  );
+}
+
+/** A number that counts up from zero when it appears (instant under reduced motion). */
+function CountUp({ to, prefix = "", className }: { to: number; prefix?: string; className?: string }) {
+  const v = useTween(to, 400, 0);
+  return (
+    <div className={className}>
+      {prefix}
+      {fmtInt(Math.round(v))}
     </div>
   );
 }

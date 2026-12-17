@@ -127,9 +127,16 @@
   --dur-tick: 100ms; /* timer bar steps */
   --dur-pulse: 1s; /* urgent timer */
   --dur-none: 0.001ms; /* reduced motion */
+  --dur-build: 1.1s; /* floors rising after an answer */
+  --dur-blink: 1.6s; /* obstruction lights */
+  --dur-flap: 0.45s; /* bird wingbeat */
+  --dur-wheel: 14s; /* birds wheeling past */
+  --dur-flicker: 9s; /* skyline windows */
+  --dur-drift: 90s; /* clouds */
   --ease-ui: cubic-bezier(0.2, 0.7, 0.2, 1);
   --ease-build: cubic-bezier(0.65, 0, 0.35, 1);
   --ease-pop: cubic-bezier(0.2, 1.4, 0.4, 1);
+  --ease-step: steps(1, end); /* on/off lights */
 
   /* ---------- neutral ramp: cool, slightly blue (hue ~214) ---------- */
   --n-0: #ffffff;

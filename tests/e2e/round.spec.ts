@@ -136,3 +136,26 @@ test("settings: theme and reduced motion apply to the document", async ({ page }
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
+
+test("the scene moves by default and stands still under reduced motion", async ({ page }) => {
+  const running = () =>
+    page.evaluate(
+      () =>
+        document
+          .getAnimations()
+          .filter((a) => a.playState === "running" && a.effect?.getComputedTiming().iterations === Infinity).length,
+    );
+  await page.goto("/practice");
+  await currentPrompt(page);
+  expect(await running()).toBeGreaterThan(0); // clouds, beacons, skyline windows
+  await page.goto("/settings");
+  await page.getByRole("radiogroup", { name: "Motion" }).getByRole("radio", { name: "Reduced" }).click();
+  await page.goto("/practice");
+  await currentPrompt(page);
+  expect(await running()).toBe(0);
+  await answer(page, 5);
+  // the tower is already at its new height: nothing is left animating
+  await expect
+    .poll(() => page.evaluate(() => document.getAnimations().filter((a) => a.playState === "running").length))
+    .toBe(0);
+});

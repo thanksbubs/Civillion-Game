@@ -1,4 +1,4 @@
-import { memo, useId, useLayoutEffect, useMemo, useState, type RefObject } from "react";
+import { memo, useId, useLayoutEffect, useMemo, useState, type CSSProperties, type RefObject } from "react";
 import { type Milestone, fmtInt, milestoneNext, milestonePassed } from "../../engine/scoring.ts";
 import { useTween } from "../hooks/useTween.ts";
 
@@ -6,6 +6,11 @@ import { useTween } from "../hooks/useTween.ts";
  * The play scene: a dusk skyline with the player's tower in the centre, a climbing tower crane,
  * landmark datum lines and, once the tower is tall, a few birds. Drawn as one SVG behind the UI.
  * All colours come from tokens (src/styles/tokens.css), so light mode is the same drawing at first light.
+ *
+ * Motion (global.css, "scene motion"): new height goes up a floor at a time with each new floor
+ * flashing as its lights come on, the crane trolley runs out and back while floors rise, obstruction
+ * lights blink, clouds drift, skyline windows flicker and birds wheel past tall towers. Reduced motion
+ * turns all of it off and the tower appears at its new height in one step.
  */
 
 export const FLOOR_FT = 13;
@@ -31,6 +36,8 @@ export interface SceneLayout {
   /** space reserved at the top for the HUD */
   topInset: number;
   narrow: boolean;
+  /** floors are still going up */
+  rising: boolean;
 }
 
 /** Measures an element's content box. */
@@ -64,6 +71,8 @@ export function useSceneLayout(
   topInset: number,
   /** horizontal position of the tower, as a fraction of the width */
   cx = 0.5,
+  /** build the tower up from the ground on first render (the Results topping-out) */
+  rise = false,
 ): SceneLayout {
   const { w, h } = size;
   const narrow = w < 600;
@@ -74,7 +83,10 @@ export function useSceneLayout(
   const fill = mode === "build" && narrow ? 0.5 : mode === "answer" ? 0.7 : 0.82;
   const viewTarget = Math.max(ft / fill, (next?.ft ?? 0) * 1.04, 260);
   const view = useTween(viewTarget, 1100);
-  const shownFt = useTween(ft, 1100);
+  const tweenFt = useTween(ft, rise ? 1800 : 1100, rise ? 0 : undefined);
+  const rising = tweenFt < ft - 0.01;
+  // whole floors at a time while rising
+  const shownFt = rising ? Math.floor(tweenFt / FLOOR_FT) * FLOOR_FT : ft;
   const ppf = usable / Math.max(1, view);
   const bw = Math.round(Math.min(Math.max(w * 0.24, 84), 168));
   return {
@@ -89,6 +101,7 @@ export function useSceneLayout(
     topY: groundY - shownFt * ppf,
     topInset,
     narrow,
+    rising,
   };
 }
 
@@ -104,11 +117,13 @@ const Backdrop = memo(function Backdrop({
   groundY,
   uid,
   narrow,
+  dusk,
 }: {
   w: number;
   groundY: number;
   uid: string;
   narrow: boolean;
+  dusk: number;
 }) {
   const r = rng(narrow ? 11 : 5);
   const stars = [];
@@ -149,6 +164,7 @@ const Backdrop = memo(function Backdrop({
     ["var(--skyline-near)", 0.2, true],
   ];
   const blocks = [];
+  const flickers = [];
   for (const [fill, hmax, lit] of layers) {
     let x = -10;
     while (x < w) {
@@ -168,6 +184,18 @@ const Backdrop = memo(function Backdrop({
             width={f1(bw - 6)}
             height={f1(bh - 10)}
             fill={`url(#win${uid})`}
+          />,
+        );
+      // a few single windows that switch on and off
+      if (lit && bh > 30 && r() < 0.45)
+        flickers.push(
+          <rect
+            key={k}
+            x={f1(x + 4 + Math.floor(r() * Math.max(1, (bw - 10) / 6)) * 6)}
+            y={f1(y + 8 + Math.floor(r() * ((bh - 20) / 7)) * 7)}
+            width="2.4"
+            height="3"
+            fill="var(--skyline-lit)"
           />,
         );
       x += bw + 2 + r() * 8;
@@ -197,10 +225,13 @@ const Backdrop = memo(function Backdrop({
         </pattern>
       </defs>
       <rect width={w} height={groundY} fill={`url(#sky${uid})`} />
+      {/* the sky deepens a little with every prompt */}
+      <rect className="dusk" width={w} height={groundY} fill="var(--sky-top)" style={{ opacity: f1(dusk * 0.4) }} />
       {stars}
       <ellipse cx={w * 0.18} cy={groundY} rx={w * 0.7} ry={groundY * 0.18} fill="var(--sky-glow)" opacity="0.22" />
       {clouds}
       <g className="city">{blocks}</g>
+      <g className="flickers">{flickers}</g>
     </g>
   );
 });
@@ -225,6 +256,7 @@ export function Scene({
   milestones,
   mode,
   datums = true,
+  dusk = 0,
   className,
 }: {
   layout: SceneLayout;
@@ -232,10 +264,12 @@ export function Scene({
   mode: SceneMode;
   /** landmark datum lines and labels */
   datums?: boolean;
+  /** 0–1: how far the evening has gone (deepens the sky) */
+  dusk?: number;
   className?: string;
 }) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
-  const { w, h, groundY, ppf, towerCx, bw, shownFt, targetFt, topY, topInset, narrow } = layout;
+  const { w, h, groundY, ppf, towerCx, bw, shownFt, targetFt, topY, topInset, narrow, rising } = layout;
   // On phones the reveal board covers the top of the scene while building: no labels under it.
   const labelTop = narrow && mode === "build" ? topInset + 200 : topInset + 8;
   const ft = targetFt;
@@ -262,7 +296,8 @@ export function Scene({
   const floorPx = FLOOR_FT * ppf;
   const fstep = floorPx < 3 ? Math.ceil(3 / floorPx) : 1;
   const rowPx = floorPx * fstep;
-  const building = mode !== "done";
+  // On Results the crane stays until the tower tops out, then the spire goes on.
+  const building = mode !== "done" || rising;
   const frameFloors = 2;
   const frameH = building ? Math.min(bh * 0.2, floorPx * frameFloors) : 0;
   const podH = Math.min(bh, Math.max(floorPx * 3, 18));
@@ -278,7 +313,9 @@ export function Scene({
     const mx = x0 + bw * 0.38;
     const mastH = Math.max(46, Math.min(90, h * 0.09));
     const jt = top - mastH;
-    const jib = Math.min(w - mx - 12, bw * 1.9);
+    // The jib swings toward the open side: away from a panel beside the tower (Results on wide screens).
+    const flip = towerCx < w * 0.45;
+    const jib = Math.min(flip ? mx - 12 : w - mx - 12, bw * (flip ? 1.1 : 1.9));
     const cj = bw * 0.55;
     let zz = `M${mx - 4} ${top}`;
     for (let yy = top, s = 1; yy > jt + 6; yy -= 8, s = -s) zz += ` L${mx + 4 * s} ${yy - 8}`;
@@ -286,9 +323,10 @@ export function Scene({
     for (let xx = mx + 8, s = 0; xx < mx + jib - 4; xx += 9, s ^= 1)
       lat += `M${xx} ${jt + (s ? 0 : 6)} L${xx + 9} ${jt + (s ? 6 : 0)} `;
     const tx = mx + jib * 0.68;
+    const trolleyStyle = { "--trolley": `${Math.round(jib * 0.5)}px` } as CSSProperties;
     const hookY = jt + Math.min(mastH * 0.9, 70);
     crane = (
-      <g className="crane">
+      <g className="crane" transform={flip ? `translate(${2 * mx} 0) scale(-1 1)` : undefined}>
         <g stroke="var(--crane)" fill="none" strokeWidth="1.6">
           <line x1={mx - 4} y1={top} x2={mx - 4} y2={jt} />
           <line x1={mx + 4} y1={top} x2={mx + 4} y2={jt} />
@@ -301,7 +339,7 @@ export function Scene({
         </g>
         <rect x={mx - cj} y={jt + 2} width={cj * 0.35} height="10" fill="var(--steel)" />
         <rect x={mx - 10} y={jt + 6} width="10" height="8" fill="var(--crane)" />
-        <g className="trolley">
+        <g className={rising ? "trolley trolley-run" : "trolley"} style={trolleyStyle}>
           <rect x={tx - 4} y={jt + 5} width="8" height="4" fill="var(--steel)" />
           <line x1={tx} y1={jt + 9} x2={tx} y2={hookY} stroke="var(--steel)" strokeWidth="0.8" />
           <path
@@ -310,17 +348,20 @@ export function Scene({
             strokeWidth="1.6"
           />
         </g>
-        <circle cx={mx + jib} cy={jt} r="2.6" fill="var(--obstruction)" />
-        <circle cx={mx} cy={jt - 18} r="2.6" fill="var(--obstruction)" />
+        <circle className="beacon" cx={mx + jib} cy={jt} r="2.6" fill="var(--obstruction)" />
+        <circle className="beacon beacon-2" cx={mx} cy={jt - 18} r="2.6" fill="var(--obstruction)" />
       </g>
     );
   }
 
-  // Birds once the tower is tall enough to meet them (they move in Phase 6).
+  // Birds once the tower is tall enough to meet them.
   let birds = null;
   if (shownFt >= 300) {
     const r = rng(7);
-    const by = Math.max(topInset + 30, groundY - Math.min(shownFt * 0.8, 900) * ppf);
+    // fly between landmark labels, not across their text
+    const by0 = Math.max(topInset + 30, groundY - Math.min(shownFt * 0.8, 900) * ppf);
+    const clear = (y: number) => !datums || labels.every((l) => Math.abs(l.y - 8 - y) > 24);
+    const by = [0, -28, 28, -56, 56, -84, 84].map((d) => by0 + d).find(clear) ?? by0;
     const bx0 = narrow ? x0 + bw + 24 : Math.max(16, x0 - 120);
     birds = (
       <g className="birds" fill="none" stroke="var(--bird)" strokeWidth="1.3" strokeLinecap="round">
@@ -340,9 +381,9 @@ export function Scene({
   }
 
   return (
-    <div className={`scene ${className ?? ""}`} aria-hidden="true">
+    <div className={`scene ${narrow ? "scene-narrow" : ""} ${className ?? ""}`} aria-hidden="true">
       <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} focusable="false">
-        <Backdrop w={w} groundY={groundY} uid={uid} narrow={narrow} />
+        <Backdrop w={w} groundY={groundY} uid={uid} narrow={narrow} dusk={dusk} />
         <defs>
           <pattern
             id={`wall${uid}`}
@@ -384,7 +425,7 @@ export function Scene({
           {datums &&
             labels.map(({ m, y }) => {
               const isNext = m === next;
-              const done = m.ft <= ft;
+              const done = m.ft <= shownFt;
               return (
                 <g key={m.name} className={isNext ? "datum datum-next" : done ? "datum datum-done" : "datum"}>
                   <line x1="0" x2={w} y1={y} y2={y} strokeDasharray={isNext ? "6 4" : "2 4"} />
@@ -432,8 +473,8 @@ export function Scene({
                 <rect x={x0 + bayW * 6} y={top - 3} width={bayW * 1.6} height="3" fill="var(--crane)" stroke="none" />
               </g>
             )}
-            {mode === "done" && bh > 6 && (
-              <g>
+            {!building && bh > 6 && (
+              <g className="topping">
                 <rect
                   x={x0 + bw * 0.18}
                   y={top - 10}
@@ -451,7 +492,13 @@ export function Scene({
                   stroke="var(--steel)"
                   strokeWidth="2.5"
                 />
-                <circle cx={towerCx} cy={top - 10 - Math.min(40, 8 + bh * 0.08)} r="2.6" fill="var(--obstruction)" />
+                <circle
+                  className="beacon"
+                  cx={towerCx}
+                  cy={top - 10 - Math.min(40, 8 + bh * 0.08)}
+                  r="2.6"
+                  fill="var(--obstruction)"
+                />
               </g>
             )}
             <rect
@@ -473,6 +520,16 @@ export function Scene({
             />
             <rect x={x0 - 18} y={groundY - podH} width={bw + 36} height="3" fill="var(--steel)" />
           </g>
+        )}
+        {rising && bh > 0 && (
+          <rect
+            key={Math.round(shownFt / FLOOR_FT)}
+            className="floor-new"
+            x={x0}
+            y={top}
+            width={bw}
+            height={Math.max(2, Math.min(floorPx, bh))}
+          />
         )}
         {ghostH > 1 && <rect className="ghost" x={x0} y={top - ghostH} width={bw} height={ghostH} />}
         {crane}

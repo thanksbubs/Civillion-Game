@@ -1282,6 +1282,148 @@ main.main-play {
 .datum-next text {
   fill: var(--accent-text);
 }
+.datum text {
+  transition: opacity var(--dur-3) var(--ease-ui);
+}
+
+/* scene motion: everything here stops under reduced motion (see the end of this block) */
+.scene .floor-new {
+  fill: var(--lit);
+  pointer-events: none;
+  animation: floor-lights var(--dur-3) var(--ease-ui) both;
+}
+.scene .trolley-run {
+  animation: trolley var(--dur-build) var(--ease-build);
+}
+.scene .beacon {
+  animation: blink var(--dur-blink) var(--ease-step) infinite;
+}
+.scene .beacon-2 {
+  animation-delay: calc(var(--dur-blink) / -2);
+}
+.scene .topping {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: top-out var(--dur-4) var(--ease-pop) both;
+}
+.scene .cloud {
+  animation: drift var(--dur-drift) ease-in-out infinite alternate;
+}
+.scene .cloud:nth-of-type(2) {
+  animation-delay: calc(var(--dur-drift) / -3);
+  animation-direction: alternate-reverse;
+}
+.scene .cloud:nth-of-type(3) {
+  animation-delay: calc(var(--dur-drift) / -1.5);
+}
+.scene .flickers rect {
+  animation: flicker var(--dur-flicker) var(--ease-step) infinite;
+}
+.scene .flickers rect:nth-child(2n) {
+  animation-duration: calc(var(--dur-flicker) * 1.37);
+  animation-delay: calc(var(--dur-flicker) / -3);
+}
+.scene .flickers rect:nth-child(3n) {
+  animation-duration: calc(var(--dur-flicker) * 0.71);
+  animation-delay: calc(var(--dur-flicker) / -1.7);
+}
+.scene .birds {
+  --wheel-x: var(--s8);
+  animation: wheel var(--dur-wheel) ease-in-out infinite alternate;
+}
+.scene-narrow .birds {
+  --wheel-x: calc(-1 * var(--s6));
+}
+.scene .birds path {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: flap var(--dur-flap) ease-in-out infinite alternate;
+}
+.scene .birds path:nth-child(2n) {
+  animation-delay: calc(var(--dur-flap) / -2);
+}
+.scene .birds path:nth-child(3n) {
+  animation-duration: calc(var(--dur-flap) * 1.2);
+}
+.scene .dusk {
+  transition: opacity var(--dur-4) var(--ease-ui);
+}
+@keyframes floor-lights {
+  from {
+    opacity: 0.95;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes trolley {
+  45% {
+    translate: calc(-1 * var(--trolley)) var(--s4);
+  }
+  60% {
+    translate: calc(-1 * var(--trolley)) var(--s4);
+  }
+}
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+@keyframes top-out {
+  from {
+    opacity: 0;
+    scale: 1 0;
+  }
+}
+@keyframes drift {
+  to {
+    translate: var(--s9) 0;
+  }
+}
+@keyframes flicker {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes wheel {
+  50% {
+    translate: calc(var(--wheel-x) / 2) calc(-1 * var(--s4));
+  }
+  to {
+    translate: var(--wheel-x) var(--s2);
+  }
+}
+@keyframes flap {
+  to {
+    scale: 1 0.35;
+  }
+}
+:root[data-motion="reduce"] .scene * {
+  animation: none !important;
+}
+:root[data-motion="reduce"] .scene .floor-new {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .scene * {
+    animation: none !important;
+  }
+  :root:not([data-motion="full"]) .scene .floor-new {
+    display: none;
+  }
+}
 
 /* HUD */
 .hud {
@@ -1486,6 +1628,17 @@ main.main-play {
   grid-row: 3;
   padding: var(--s3) var(--s4) calc(var(--s4) + env(safe-area-inset-bottom));
   display: grid;
+}
+.qbox-out {
+  pointer-events: none;
+  animation: box-out var(--dur-2) var(--ease-ui) both;
+}
+@keyframes box-out {
+  to {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--s5)));
+    visibility: hidden;
+  }
 }
 @keyframes box-in {
   from {

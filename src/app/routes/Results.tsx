@@ -27,7 +27,7 @@ export function Results() {
   const stage = useRef<HTMLDivElement>(null);
   const size = useSize(stage);
   const wideStage = size.w >= 900;
-  const layout = useSceneLayout(size, feetFor(rec?.points ?? 0), MILESTONES, "done", 24, wideStage ? 0.34 : 0.5);
+  const layout = useSceneLayout(size, feetFor(rec?.points ?? 0), MILESTONES, "done", 24, wideStage ? 0.34 : 0.5, true);
   const now = useNow(1000, rec?.mode === "daily");
 
   useEffect(() => {
