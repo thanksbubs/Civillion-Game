@@ -59,6 +59,8 @@ export function useSceneLayout(
   milestones: readonly Milestone[],
   mode: SceneMode,
   topInset: number,
+  /** horizontal position of the tower, as a fraction of the width */
+  cx = 0.5,
 ): SceneLayout {
   const { w, h } = size;
   const narrow = w < 600;
@@ -67,7 +69,7 @@ export function useSceneLayout(
   const usable = Math.max(1, groundY - topInset - craneRoom);
   const next = milestoneNext(milestones, ft);
   const fill = mode === "build" && narrow ? 0.5 : mode === "answer" ? 0.7 : 0.82;
-  const viewTarget = Math.max(ft / fill, (next?.ft ?? 0) * 1.04, 260) ;
+  const viewTarget = Math.max(ft / fill, (next?.ft ?? 0) * 1.04, 260);
   const view = useTween(viewTarget, 1100);
   const shownFt = useTween(ft, 1100);
   const ppf = usable / Math.max(1, view);
@@ -77,7 +79,7 @@ export function useSceneLayout(
     h,
     groundY,
     ppf,
-    towerCx: Math.round(w / 2),
+    towerCx: Math.round(w * cx),
     bw,
     shownFt,
     targetFt: ft,
@@ -89,17 +91,34 @@ export function useSceneLayout(
 
 function rng(seed: number) {
   let s = seed >>> 0;
-  return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
 }
 const f1 = (n: number) => Math.round(n * 10) / 10;
 
 /** Background city, stars and clouds. Depends only on the size, so it is drawn once per resize. */
-const Backdrop = memo(function Backdrop({ w, groundY, uid, narrow }: { w: number; groundY: number; uid: string; narrow: boolean }) {
+const Backdrop = memo(function Backdrop({
+  w,
+  groundY,
+  uid,
+  narrow,
+}: {
+  w: number;
+  groundY: number;
+  uid: string;
+  narrow: boolean;
+}) {
   const r = rng(narrow ? 11 : 5);
   const stars = [];
   for (let i = 0; i < Math.round(w / 9); i++)
     stars.push(
-      <circle key={i} cx={f1(r() * w)} cy={f1(r() * groundY * 0.45)} r={f1(0.4 + r() * 0.8)} fill="var(--star)" opacity={f1(0.25 + r() * 0.5)} />,
+      <circle
+        key={i}
+        cx={f1(r() * w)}
+        cy={f1(r() * groundY * 0.45)}
+        r={f1(0.4 + r() * 0.8)}
+        fill="var(--star)"
+        opacity={f1(0.25 + r() * 0.5)}
+      />,
     );
   const clouds = [];
   for (let i = 0; i < 3; i++) {
@@ -110,7 +129,13 @@ const Backdrop = memo(function Backdrop({ w, groundY, uid, narrow }: { w: number
     clouds.push(
       <g key={i} className="cloud">
         <path d={d} fill="var(--cloud)" opacity="0.9" />
-        <path d={`M${cx - 44 * s} ${cy} h${92 * s}`} stroke="var(--cloud-warm)" strokeWidth={2.5 * s} strokeLinecap="round" opacity="0.8" />
+        <path
+          d={`M${cx - 44 * s} ${cy} h${92 * s}`}
+          stroke="var(--cloud-warm)"
+          strokeWidth={2.5 * s}
+          strokeLinecap="round"
+          opacity="0.8"
+        />
       </g>,
     );
   }
@@ -129,10 +154,18 @@ const Backdrop = memo(function Backdrop({ w, groundY, uid, narrow }: { w: number
       const y = groundY - bh;
       const k = blocks.length;
       blocks.push(<rect key={k} x={f1(x)} y={f1(y)} width={f1(bw)} height={f1(bh)} fill={fill} />);
-      if (r() < 0.25) blocks.push(<rect key={k + "a"} x={f1(x + bw * 0.4)} y={f1(y - 10)} width="2" height="10" fill={fill} />);
+      if (r() < 0.25)
+        blocks.push(<rect key={k + "a"} x={f1(x + bw * 0.4)} y={f1(y - 10)} width="2" height="10" fill={fill} />);
       if (lit && bh > 16)
         blocks.push(
-          <rect key={k + "w"} x={f1(x + 3)} y={f1(y + 5)} width={f1(bw - 6)} height={f1(bh - 10)} fill={`url(#win${uid})`} />,
+          <rect
+            key={k + "w"}
+            x={f1(x + 3)}
+            y={f1(y + 5)}
+            width={f1(bw - 6)}
+            height={f1(bh - 10)}
+            fill={`url(#win${uid})`}
+          />,
         );
       x += bw + 2 + r() * 8;
     }
@@ -147,7 +180,14 @@ const Backdrop = memo(function Backdrop({ w, groundY, uid, narrow }: { w: number
         </linearGradient>
         <pattern id={`win${uid}`} width="36" height="42" patternUnits="userSpaceOnUse">
           {[
-            [1, 0], [13, 7], [25, 7], [7, 14], [19, 21], [31, 28], [1, 35], [13, 35],
+            [1, 0],
+            [13, 7],
+            [25, 7],
+            [7, 14],
+            [19, 21],
+            [31, 28],
+            [1, 35],
+            [13, 35],
           ].map(([x, y], i) => (
             <rect key={i} x={x} y={y} width="2.4" height="3" fill="var(--skyline-lit)" opacity={0.55 + (i % 3) * 0.2} />
           ))}
@@ -181,11 +221,14 @@ export function Scene({
   layout,
   milestones,
   mode,
+  datums = true,
   className,
 }: {
   layout: SceneLayout;
   milestones: readonly Milestone[];
   mode: SceneMode;
+  /** landmark datum lines and labels */
+  datums?: boolean;
   className?: string;
 }) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
@@ -228,7 +271,7 @@ export function Scene({
 
   // Crane (climbs with the building).
   let crane = null;
-  if (building && bh > 2) {
+  if (building) {
     const mx = x0 + bw * 0.38;
     const mastH = Math.max(46, Math.min(90, h * 0.09));
     const jt = top - mastH;
@@ -237,7 +280,8 @@ export function Scene({
     let zz = `M${mx - 4} ${top}`;
     for (let yy = top, s = 1; yy > jt + 6; yy -= 8, s = -s) zz += ` L${mx + 4 * s} ${yy - 8}`;
     let lat = "";
-    for (let xx = mx + 8, s = 0; xx < mx + jib - 4; xx += 9, s ^= 1) lat += `M${xx} ${jt + (s ? 0 : 6)} L${xx + 9} ${jt + (s ? 6 : 0)} `;
+    for (let xx = mx + 8, s = 0; xx < mx + jib - 4; xx += 9, s ^= 1)
+      lat += `M${xx} ${jt + (s ? 0 : 6)} L${xx + 9} ${jt + (s ? 6 : 0)} `;
     const tx = mx + jib * 0.68;
     const hookY = jt + Math.min(mastH * 0.9, 70);
     crane = (
@@ -257,7 +301,11 @@ export function Scene({
         <g className="trolley">
           <rect x={tx - 4} y={jt + 5} width="8" height="4" fill="var(--steel)" />
           <line x1={tx} y1={jt + 9} x2={tx} y2={hookY} stroke="var(--steel)" strokeWidth="0.8" />
-          <path d={`M${tx - 16} ${hookY} h32 M${tx - 16} ${hookY + 5} h32 M${tx} ${hookY} v5`} stroke="var(--steel)" strokeWidth="1.6" />
+          <path
+            d={`M${tx - 16} ${hookY} h32 M${tx - 16} ${hookY + 5} h32 M${tx} ${hookY} v5`}
+            stroke="var(--steel)"
+            strokeWidth="1.6"
+          />
         </g>
         <circle cx={mx + jib} cy={jt} r="2.6" fill="var(--obstruction)" />
         <circle cx={mx} cy={jt - 18} r="2.6" fill="var(--obstruction)" />
@@ -316,38 +364,46 @@ export function Scene({
               <rect key={f} y={f * rowPx} width={bw} height="0.6" fill="var(--steel)" opacity="0.55" />
             ))}
             {Array.from({ length: BAYS - 1 }, (_, b) => (
-              <rect key={b} x={(b + 1) * bayW - 0.4} width={(b + 1) % 2 ? 0.6 : 1.2} height={rowPx * WALL_ROWS} fill="var(--steel)" opacity="0.5" />
+              <rect
+                key={b}
+                x={(b + 1) * bayW - 0.4}
+                width={(b + 1) % 2 ? 0.6 : 1.2}
+                height={rowPx * WALL_ROWS}
+                fill="var(--steel)"
+                opacity="0.5"
+              />
             ))}
           </pattern>
         </defs>
 
         {/* landmark datum lines */}
         <g className="datums">
-          {labels.map(({ m, y }) => {
-            const isNext = m === next;
-            const done = m.ft <= ft;
-            return (
-              <g key={m.name} className={isNext ? "datum datum-next" : done ? "datum datum-done" : "datum"}>
-                <line x1="0" x2={w} y1={y} y2={y} strokeDasharray={isNext ? "6 4" : "2 4"} />
-                {narrow ? (
-                  <text x={labelX} y={y - 5} textAnchor="end">
-                    <tspan>
+          {datums &&
+            labels.map(({ m, y }) => {
+              const isNext = m === next;
+              const done = m.ft <= ft;
+              return (
+                <g key={m.name} className={isNext ? "datum datum-next" : done ? "datum datum-done" : "datum"}>
+                  <line x1="0" x2={w} y1={y} y2={y} strokeDasharray={isNext ? "6 4" : "2 4"} />
+                  {narrow ? (
+                    <text x={labelX} y={y - 5} textAnchor="end">
+                      <tspan>
+                        {done ? "✓ " : ""}
+                        {m.short}
+                      </tspan>
+                      <tspan x={labelX} dy="17" className="datum-ft">
+                        {fmtInt(m.ft)} ft
+                      </tspan>
+                    </text>
+                  ) : (
+                    <text x={labelX} y={y - 5} textAnchor="end">
                       {done ? "✓ " : ""}
-                      {m.short}
-                    </tspan>
-                    <tspan x={labelX} dy="17" className="datum-ft">
-                      {fmtInt(m.ft)} ft
-                    </tspan>
-                  </text>
-                ) : (
-                  <text x={labelX} y={y - 5} textAnchor="end">
-                    {done ? "✓ " : ""}
-                    {m.name} · {fmtInt(m.ft)} ft
-                  </text>
-                )}
-              </g>
-            );
-          })}
+                      {m.name} · {fmtInt(m.ft)} ft
+                    </text>
+                  )}
+                </g>
+              );
+            })}
         </g>
 
         {birds}
@@ -375,27 +431,71 @@ export function Scene({
             )}
             {mode === "done" && bh > 6 && (
               <g>
-                <rect x={x0 + bw * 0.18} y={top - 10} width={bw * 0.64} height="10" fill="var(--concrete)" stroke="var(--steel)" strokeWidth="1.5" />
-                <line x1={towerCx} y1={top - 10} x2={towerCx} y2={top - 10 - Math.min(40, 8 + bh * 0.08)} stroke="var(--steel)" strokeWidth="2.5" />
+                <rect
+                  x={x0 + bw * 0.18}
+                  y={top - 10}
+                  width={bw * 0.64}
+                  height="10"
+                  fill="var(--concrete)"
+                  stroke="var(--steel)"
+                  strokeWidth="1.5"
+                />
+                <line
+                  x1={towerCx}
+                  y1={top - 10}
+                  x2={towerCx}
+                  y2={top - 10 - Math.min(40, 8 + bh * 0.08)}
+                  stroke="var(--steel)"
+                  strokeWidth="2.5"
+                />
                 <circle cx={towerCx} cy={top - 10 - Math.min(40, 8 + bh * 0.08)} r="2.6" fill="var(--obstruction)" />
               </g>
             )}
-            <rect x={x0 - 14} y={groundY - podH} width={bw + 28} height={podH} fill="var(--concrete)" stroke="var(--steel)" strokeWidth="1.5" />
-            <rect x={x0 - 6} y={groundY - podH * 0.66} width={bw + 12} height={podH * 0.42} fill="var(--lit)" opacity="0.75" />
+            <rect
+              x={x0 - 14}
+              y={groundY - podH}
+              width={bw + 28}
+              height={podH}
+              fill="var(--concrete)"
+              stroke="var(--steel)"
+              strokeWidth="1.5"
+            />
+            <rect
+              x={x0 - 6}
+              y={groundY - podH * 0.66}
+              width={bw + 12}
+              height={podH * 0.42}
+              fill="var(--lit)"
+              opacity="0.75"
+            />
             <rect x={x0 - 18} y={groundY - podH} width={bw + 36} height="3" fill="var(--steel)" />
           </g>
         )}
-        {ghostH > 1 && (
-          <rect className="ghost" x={x0} y={top - ghostH} width={bw} height={ghostH} />
-        )}
+        {ghostH > 1 && <rect className="ghost" x={x0} y={top - ghostH} width={bw} height={ghostH} />}
         {crane}
 
         {/* ground and the site hoarding */}
         <rect x="0" y={groundY} width={w} height={Math.max(0, h - groundY)} fill="var(--ground)" />
         <rect x="0" y={groundY} width={w} height="2" fill="var(--ground-line)" />
-        <rect x={x0 - 40} y={groundY - 9} width={bw + 80} height="9" fill="var(--skyline-near)" stroke="var(--steel)" strokeWidth="0.8" />
+        <rect
+          x={x0 - 40}
+          y={groundY - 9}
+          width={bw + 80}
+          height="9"
+          fill="var(--skyline-near)"
+          stroke="var(--steel)"
+          strokeWidth="0.8"
+        />
         {Array.from({ length: 6 }, (_, i) => (
-          <rect key={i} x={x0 - 36 + i * ((bw + 72) / 6)} y={groundY - 7} width={(bw + 72) / 12} height="5" fill="var(--crane)" opacity="0.85" />
+          <rect
+            key={i}
+            x={x0 - 36 + i * ((bw + 72) / 6)}
+            y={groundY - 7}
+            width={(bw + 72) / 12}
+            height="5"
+            fill="var(--crane)"
+            opacity="0.85"
+          />
         ))}
       </svg>
     </div>

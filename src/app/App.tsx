@@ -55,6 +55,7 @@ function Layout() {
   }, []);
   const { pathname } = useLocation();
   const playing = /^\/(daily|practice|fe)$/.test(pathname);
+  const fullBleed = playing || pathname === "/" || pathname.startsWith("/results/");
   useEffect(() => {
     window.scrollTo(0, 0);
     if (!playing) document.getElementById("main")?.focus({ preventScroll: true });
@@ -86,7 +87,7 @@ function Layout() {
         </nav>
         </div>
       </header>
-      <main id="main" tabIndex={-1} className={playing ? "main-play" : "wrap"}>
+      <main id="main" tabIndex={-1} className={playing ? "main-play" : fullBleed ? "main-bleed" : "wrap"}>
         <Suspense fallback={<p className="route-loading" role="status" aria-live="polite" />}>
           <Outlet />
         </Suspense>

@@ -161,7 +161,12 @@ export function RoundScreen({
             Submit
           </button>
         </form>
-        <p id="feedback" className={`feedback ${r.feedback ? "show" : ""}`} aria-live="assertive" key={r.feedback?.n ?? 0}>
+        <p
+          id="feedback"
+          className={`feedback ${r.feedback ? "show" : ""}`}
+          aria-live="assertive"
+          key={r.feedback?.n ?? 0}
+        >
           {r.status === "playing" ? (r.feedback?.text ?? "") : ""}
         </p>
         <div className="qbox-foot">
@@ -184,7 +189,12 @@ export function RoundScreen({
     } as CSSProperties;
     panel = (
       <>
-        <section className={`board ${t != null ? `tier-${t}` : "board-miss"}`} style={boardStyle} data-testid="reveal" aria-labelledby="prompt-text">
+        <section
+          className={`board ${t != null ? `tier-${t}` : "board-miss"}`}
+          style={boardStyle}
+          data-testid="reveal"
+          aria-labelledby="prompt-text"
+        >
           <h1 id="prompt-text" className="sr-only">
             {prompt.text}
           </h1>
@@ -210,7 +220,9 @@ export function RoundScreen({
         </section>
         {layout.narrow && <div className="stage-foot">{next}</div>}
         <p className="sr-only" aria-live="assertive">
-          {outcome && t != null && tierInfo ? `${outcome.name}: ${tierInfo.name}, ${tierInfo.points} points.` : "Time's up."}
+          {outcome && t != null && tierInfo
+            ? `${outcome.name}: ${tierInfo.name}, ${tierInfo.points} points.`
+            : "Time's up."}
         </p>
       </>
     );

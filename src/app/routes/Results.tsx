@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { Link, useParams } from "react-router-dom";
 import { dateKey, msUntilNextDay } from "../../engine/dates.ts";
 import { FE_AREAS, feAreaReport, feVerdict } from "../../engine/fe.ts";
@@ -6,8 +6,8 @@ import { feetFor, fmtInt, heightVerdict } from "../../engine/scoring.ts";
 import { shareText } from "../../engine/share.ts";
 import { ReviewList, type ReviewItem } from "../components/ReviewList.tsx";
 import { Toast, useToast } from "../components/Toast.tsx";
-import { Tower } from "../components/Tower.tsx";
-import { useMediaQuery } from "../hooks/useMediaQuery.ts";
+import { Pips } from "../components/Pips.tsx";
+import { Scene, useSceneLayout, useSize } from "../components/Scene.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { BACKEND_ENABLED, SITE_URL } from "../lib/config.ts";
 import { MILESTONES, loadPrompts } from "../lib/content.ts";
@@ -24,7 +24,10 @@ export function Results() {
     () => mem ?? (rec?.mode === "daily" ? storedDailyReveal(rec.dateKey) : null),
   );
   const [toast, setToast] = useToast();
-  const wide = useMediaQuery("(min-width: 900px)");
+  const stage = useRef<HTMLDivElement>(null);
+  const size = useSize(stage);
+  const wideStage = size.w >= 900;
+  const layout = useSceneLayout(size, feetFor(rec?.points ?? 0), MILESTONES, "done", 24, wideStage ? 0.34 : 0.5);
   const now = useNow(1000, rec?.mode === "daily");
 
   useEffect(() => {
@@ -83,29 +86,39 @@ export function Results() {
     );
   };
 
+  const summaryStyle: CSSProperties | undefined = wideStage
+    ? { left: `${layout.towerCx + layout.bw / 2 + 64}px` }
+    : undefined;
+
   return (
-    <div className="stack results">
-      <section className="results-hero" aria-labelledby="res-h">
-        <div className="card results-score">
-          <div className="kicker">
+    <div className="results">
+      <div className="results-stage">
+        <div className="results-scene" ref={stage}>
+          <Scene layout={layout} milestones={MILESTONES} mode="done" />
+        </div>
+        <section className="results-summary" style={summaryStyle} aria-labelledby="res-h">
+          <p className="results-kicker">
             {rec.mode === "daily"
               ? `Daily #${rec.dailyNo} · ${rec.dateKey}`
               : rec.mode === "fe"
                 ? "FE Exam Mode"
                 : "Practice"}
-          </div>
+          </p>
           <h1 id="res-h" className="results-ft">
-            {fmtInt(ft)} <span>ft</span>
+            <span className="sr-only">Topped out at </span>
+            {fmtInt(ft)}
+            <span className="results-unit"> ft</span>
           </h1>
           <p className="results-verdict">{verdict}</p>
-          <p className="muted">
+          <p className="results-meta">
             {fmtInt(rec.points)} points · {answered} of {rec.items.length} answered
             {rec.mode === "daily" && !rec.ranked && BACKEND_ENABLED && <> · unranked (played offline)</>}
           </p>
+          <Pips results={rec.items.map((i) => i.tier)} current={-1} total={rec.items.length} />
           <pre className="share-preview" aria-label="Share preview">
             {share}
           </pre>
-          <div className="row">
+          <div className="results-actions">
             <button className="btn btn-primary btn-lg" onClick={onShare}>
               Share result
             </button>
@@ -124,51 +137,52 @@ export function Results() {
             </Link>
           </div>
           {isToday && (
-            <p className="small muted" role="timer" aria-live="off">
+            <p className="results-meta" role="timer" aria-live="off">
               Next daily in <strong className="mono">{hms}</strong>
             </p>
           )}
-        </div>
-        <div className="card results-tower">
-          <Tower ft={ft} milestones={MILESTONES} height={wide ? 460 : 300} toppedOut compact={!wide} />
-        </div>
-      </section>
-
-      {rec.mode === "fe" && fe.length > 0 && (
-        <section className="card" aria-labelledby="fe-h">
-          <h2 id="fe-h">FE knowledge areas this round</h2>
-          <p className="muted small">Weak = a miss or low-tier answers. Your running totals are on the Stats page.</p>
-          <ul className="fe-list">
-            {fe
-              .slice()
-              .sort((a, b) => a.points / a.prompts - b.points / b.prompts)
-              .map((a) => {
-                const v = feVerdict(a);
-                return (
-                  <li key={a.area} className={`fe-row fe-${v}`} data-testid="fe-row" data-verdict={v}>
-                    <span>{FE_AREAS.find((x) => x.id === a.area)!.name}</span>
-                    <span className="small muted">
-                      {a.points} pts · {a.prompts - a.misses}/{a.prompts}
-                    </span>
-                    <span className={`fe-v fe-v-${v}`}>{v === "weak" ? "Weak" : v === "strong" ? "Strong" : "OK"}</span>
-                  </li>
-                );
-              })}
-          </ul>
-          <Link to="/stats#fe">See all FE areas</Link>
         </section>
-      )}
+      </div>
 
-      <section aria-labelledby="rev-h">
-        <h2 id="rev-h">Review: every answer, rarest first</h2>
-        {reveal === null ? (
-          <p className="muted">Loading answers…</p>
-        ) : items.length ? (
-          <ReviewList items={items} />
-        ) : (
-          <p className="muted">Answers aren’t available offline for this round.</p>
+      <div className="wrap stack results-body">
+        {rec.mode === "fe" && fe.length > 0 && (
+          <section className="card" aria-labelledby="fe-h">
+            <h2 id="fe-h">FE knowledge areas this round</h2>
+            <p className="muted small">Weak = a miss or low-tier answers. Your running totals are on the Stats page.</p>
+            <ul className="fe-list">
+              {fe
+                .slice()
+                .sort((a, b) => a.points / a.prompts - b.points / b.prompts)
+                .map((a) => {
+                  const v = feVerdict(a);
+                  return (
+                    <li key={a.area} className={`fe-row fe-${v}`} data-testid="fe-row" data-verdict={v}>
+                      <span>{FE_AREAS.find((x) => x.id === a.area)!.name}</span>
+                      <span className="small muted">
+                        {a.points} pts · {a.prompts - a.misses}/{a.prompts}
+                      </span>
+                      <span className={`fe-v fe-v-${v}`}>
+                        {v === "weak" ? "Weak" : v === "strong" ? "Strong" : "OK"}
+                      </span>
+                    </li>
+                  );
+                })}
+            </ul>
+            <Link to="/stats#fe">See all FE areas</Link>
+          </section>
         )}
-      </section>
+
+        <section aria-labelledby="rev-h">
+          <h2 id="rev-h">Review: every answer, rarest first</h2>
+          {reveal === null ? (
+            <p className="muted">Loading answers…</p>
+          ) : items.length ? (
+            <ReviewList items={items} />
+          ) : (
+            <p className="muted">Answers aren’t available offline for this round.</p>
+          )}
+        </section>
+      </div>
       <Toast message={toast} />
     </div>
   );
