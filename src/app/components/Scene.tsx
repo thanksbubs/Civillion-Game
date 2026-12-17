@@ -1,0 +1,403 @@
+import { memo, useEffect, useId, useMemo, useState, type RefObject } from "react";
+import { type Milestone, fmtInt, milestoneNext, milestonePassed } from "../../engine/scoring.ts";
+import { useTween } from "../hooks/useTween.ts";
+
+/**
+ * The play scene: a dusk skyline with the player's tower in the centre, a climbing tower crane,
+ * landmark datum lines and, once the tower is tall, a few birds. Drawn as one SVG behind the UI.
+ * All colours come from tokens (src/styles/tokens.css), so light mode is the same drawing at first light.
+ */
+
+export const FLOOR_FT = 13;
+const LABEL_GAP = 18;
+const LABEL_GAP_NARROW = 34;
+
+export type SceneMode = "answer" | "build" | "done";
+
+export interface SceneLayout {
+  w: number;
+  h: number;
+  groundY: number;
+  /** pixels per foot */
+  ppf: number;
+  towerCx: number;
+  bw: number;
+  /** tower height being drawn this frame */
+  shownFt: number;
+  /** tower height the tween is heading to */
+  targetFt: number;
+  /** y of the tower top this frame */
+  topY: number;
+  /** space reserved at the top for the HUD */
+  topInset: number;
+  narrow: boolean;
+}
+
+/** Measures an element's content box. */
+export function useSize(ref: RefObject<HTMLElement | null>): { w: number; h: number } {
+  const [size, setSize] = useState({ w: 0, h: 0 });
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => {
+      if (!e) return;
+      setSize({ w: Math.round(e.contentRect.width), h: Math.round(e.contentRect.height) });
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
+  return size;
+}
+
+/**
+ * Camera for the scene. While answering, the tower stands behind the box; while building,
+ * narrow screens keep the top 40 % clear for the reveal board.
+ */
+export function useSceneLayout(
+  size: { w: number; h: number },
+  ft: number,
+  milestones: readonly Milestone[],
+  mode: SceneMode,
+  topInset: number,
+): SceneLayout {
+  const { w, h } = size;
+  const narrow = w < 600;
+  const groundY = h - (narrow ? 44 : 60);
+  const craneRoom = narrow ? 70 : 96;
+  const usable = Math.max(1, groundY - topInset - craneRoom);
+  const next = milestoneNext(milestones, ft);
+  const fill = mode === "build" && narrow ? 0.5 : mode === "answer" ? 0.7 : 0.82;
+  const viewTarget = Math.max(ft / fill, (next?.ft ?? 0) * 1.04, 260) ;
+  const view = useTween(viewTarget, 1100);
+  const shownFt = useTween(ft, 1100);
+  const ppf = usable / Math.max(1, view);
+  const bw = Math.round(Math.min(Math.max(w * 0.24, 84), 168));
+  return {
+    w,
+    h,
+    groundY,
+    ppf,
+    towerCx: Math.round(w / 2),
+    bw,
+    shownFt,
+    targetFt: ft,
+    topY: groundY - shownFt * ppf,
+    topInset,
+    narrow,
+  };
+}
+
+function rng(seed: number) {
+  let s = seed >>> 0;
+  return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+}
+const f1 = (n: number) => Math.round(n * 10) / 10;
+
+/** Background city, stars and clouds. Depends only on the size, so it is drawn once per resize. */
+const Backdrop = memo(function Backdrop({ w, groundY, uid, narrow }: { w: number; groundY: number; uid: string; narrow: boolean }) {
+  const r = rng(narrow ? 11 : 5);
+  const stars = [];
+  for (let i = 0; i < Math.round(w / 9); i++)
+    stars.push(
+      <circle key={i} cx={f1(r() * w)} cy={f1(r() * groundY * 0.45)} r={f1(0.4 + r() * 0.8)} fill="var(--star)" opacity={f1(0.25 + r() * 0.5)} />,
+    );
+  const clouds = [];
+  for (let i = 0; i < 3; i++) {
+    const cx = w * (0.12 + 0.36 * i + r() * 0.08);
+    const cy = groundY * (0.16 + r() * 0.22);
+    const s = 0.6 + r() * 0.5;
+    const d = `M${cx - 46 * s} ${cy} a${14 * s} ${14 * s} 0 0 1 ${22 * s} ${-12 * s} a${18 * s} ${18 * s} 0 0 1 ${34 * s} ${-6 * s} a${15 * s} ${15 * s} 0 0 1 ${26 * s} ${10 * s} a${10 * s} ${10 * s} 0 0 1 ${12 * s} ${8 * s} z`;
+    clouds.push(
+      <g key={i} className="cloud">
+        <path d={d} fill="var(--cloud)" opacity="0.9" />
+        <path d={`M${cx - 44 * s} ${cy} h${92 * s}`} stroke="var(--cloud-warm)" strokeWidth={2.5 * s} strokeLinecap="round" opacity="0.8" />
+      </g>,
+    );
+  }
+  // Three layers of city, far to near. The near layer has lit windows (a pattern, so it stays cheap).
+  const layers: [string, number, boolean][] = [
+    ["var(--skyline-far)", 0.42, false],
+    ["var(--skyline-mid)", 0.3, false],
+    ["var(--skyline-near)", 0.2, true],
+  ];
+  const blocks = [];
+  for (const [fill, hmax, lit] of layers) {
+    let x = -10;
+    while (x < w) {
+      const bw = 18 + r() * 46;
+      const bh = (0.05 + r() * hmax) * groundY * 0.9;
+      const y = groundY - bh;
+      const k = blocks.length;
+      blocks.push(<rect key={k} x={f1(x)} y={f1(y)} width={f1(bw)} height={f1(bh)} fill={fill} />);
+      if (r() < 0.25) blocks.push(<rect key={k + "a"} x={f1(x + bw * 0.4)} y={f1(y - 10)} width="2" height="10" fill={fill} />);
+      if (lit && bh > 16)
+        blocks.push(
+          <rect key={k + "w"} x={f1(x + 3)} y={f1(y + 5)} width={f1(bw - 6)} height={f1(bh - 10)} fill={`url(#win${uid})`} />,
+        );
+      x += bw + 2 + r() * 8;
+    }
+  }
+  return (
+    <g aria-hidden="true">
+      <defs>
+        <linearGradient id={`sky${uid}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="var(--sky-top)" />
+          <stop offset="0.62" stopColor="var(--sky-mid)" />
+          <stop offset="1" stopColor="var(--sky-bottom)" />
+        </linearGradient>
+        <pattern id={`win${uid}`} width="36" height="42" patternUnits="userSpaceOnUse">
+          {[
+            [1, 0], [13, 7], [25, 7], [7, 14], [19, 21], [31, 28], [1, 35], [13, 35],
+          ].map(([x, y], i) => (
+            <rect key={i} x={x} y={y} width="2.4" height="3" fill="var(--skyline-lit)" opacity={0.55 + (i % 3) * 0.2} />
+          ))}
+        </pattern>
+      </defs>
+      <rect width={w} height={groundY} fill={`url(#sky${uid})`} />
+      {stars}
+      <ellipse cx={w * 0.18} cy={groundY} rx={w * 0.7} ry={groundY * 0.18} fill="var(--sky-glow)" opacity="0.22" />
+      {clouds}
+      <g className="city">{blocks}</g>
+    </g>
+  );
+});
+
+/** Lit and tinted bays for the curtain wall: 8 bays × 7 floors, repeated up the tower. */
+const BAYS = 8;
+const WALL_ROWS = 7;
+const WALL_CELLS = (() => {
+  const r = rng(23);
+  const out: { b: number; f: number; lit: boolean }[] = [];
+  for (let f = 0; f < WALL_ROWS; f++)
+    for (let b = 0; b < BAYS; b++) {
+      const v = r();
+      if (v < 0.42) out.push({ b, f, lit: true });
+      else if (v < 0.6) out.push({ b, f, lit: false });
+    }
+  return out;
+})();
+
+export function Scene({
+  layout,
+  milestones,
+  mode,
+  className,
+}: {
+  layout: SceneLayout;
+  milestones: readonly Milestone[];
+  mode: SceneMode;
+  className?: string;
+}) {
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const { w, h, groundY, ppf, towerCx, bw, shownFt, targetFt, topY, topInset, narrow } = layout;
+  // On phones the reveal board covers the top of the scene while building: no labels under it.
+  const labelTop = narrow && mode === "build" ? topInset + 200 : topInset + 8;
+  const ft = targetFt;
+  const next = milestoneNext(milestones, ft);
+  const passed = milestonePassed(milestones, ft);
+
+  const labels = useMemo(() => {
+    const pri = (m: Milestone) => (m === next ? -2 : m === passed ? -1 : Math.abs(m.ft - ft));
+    const kept: { m: Milestone; y: number }[] = [];
+    for (const m of [...milestones].sort((a, b) => pri(a) - pri(b))) {
+      const y = groundY - m.ft * ppf;
+      if (y < labelTop || y > groundY - 14) continue;
+      if (kept.some((k) => Math.abs(k.y - y) < (narrow ? LABEL_GAP_NARROW : LABEL_GAP))) continue;
+      kept.push({ m, y });
+    }
+    return kept;
+  }, [milestones, next, passed, ft, groundY, ppf, labelTop, narrow]);
+
+  if (w < 10 || h < 10) return <div className={`scene ${className ?? ""}`} />;
+
+  const bh = Math.max(0, shownFt * ppf);
+  const top = topY;
+  const x0 = towerCx - bw / 2;
+  const floorPx = FLOOR_FT * ppf;
+  const fstep = floorPx < 3 ? Math.ceil(3 / floorPx) : 1;
+  const rowPx = floorPx * fstep;
+  const building = mode !== "done";
+  const frameFloors = 2;
+  const frameH = building ? Math.min(bh * 0.2, floorPx * frameFloors) : 0;
+  const podH = Math.min(bh, Math.max(floorPx * 3, 18));
+  const wallTop = top + frameH;
+  const wallH = Math.max(0, groundY - podH - wallTop);
+  const bayW = bw / BAYS;
+  const labelX = x0 - 14;
+  const ghostH = Math.max(0, (targetFt - shownFt) * ppf);
+
+  // Crane (climbs with the building).
+  let crane = null;
+  if (building && bh > 2) {
+    const mx = x0 + bw * 0.38;
+    const mastH = Math.max(46, Math.min(90, h * 0.09));
+    const jt = top - mastH;
+    const jib = Math.min(w - mx - 12, bw * 1.9);
+    const cj = bw * 0.55;
+    let zz = `M${mx - 4} ${top}`;
+    for (let yy = top, s = 1; yy > jt + 6; yy -= 8, s = -s) zz += ` L${mx + 4 * s} ${yy - 8}`;
+    let lat = "";
+    for (let xx = mx + 8, s = 0; xx < mx + jib - 4; xx += 9, s ^= 1) lat += `M${xx} ${jt + (s ? 0 : 6)} L${xx + 9} ${jt + (s ? 6 : 0)} `;
+    const tx = mx + jib * 0.68;
+    const hookY = jt + Math.min(mastH * 0.9, 70);
+    crane = (
+      <g className="crane">
+        <g stroke="var(--crane)" fill="none" strokeWidth="1.6">
+          <line x1={mx - 4} y1={top} x2={mx - 4} y2={jt} />
+          <line x1={mx + 4} y1={top} x2={mx + 4} y2={jt} />
+          <path d={zz} strokeWidth="1" />
+          <line x1={mx - cj} y1={jt} x2={mx + jib} y2={jt} strokeWidth="2.2" />
+          <line x1={mx - cj} y1={jt + 6} x2={mx + jib} y2={jt + 6} strokeWidth="1.2" />
+          <path d={lat} strokeWidth="0.8" />
+          <path d={`M${mx} ${jt - 18} L${mx + jib * 0.55} ${jt} M${mx} ${jt - 18} L${mx - cj} ${jt}`} strokeWidth="1" />
+          <line x1={mx} y1={jt} x2={mx} y2={jt - 18} strokeWidth="2" />
+        </g>
+        <rect x={mx - cj} y={jt + 2} width={cj * 0.35} height="10" fill="var(--steel)" />
+        <rect x={mx - 10} y={jt + 6} width="10" height="8" fill="var(--crane)" />
+        <g className="trolley">
+          <rect x={tx - 4} y={jt + 5} width="8" height="4" fill="var(--steel)" />
+          <line x1={tx} y1={jt + 9} x2={tx} y2={hookY} stroke="var(--steel)" strokeWidth="0.8" />
+          <path d={`M${tx - 16} ${hookY} h32 M${tx - 16} ${hookY + 5} h32 M${tx} ${hookY} v5`} stroke="var(--steel)" strokeWidth="1.6" />
+        </g>
+        <circle cx={mx + jib} cy={jt} r="2.6" fill="var(--obstruction)" />
+        <circle cx={mx} cy={jt - 18} r="2.6" fill="var(--obstruction)" />
+      </g>
+    );
+  }
+
+  // Birds once the tower is tall enough to meet them (they move in Phase 6).
+  let birds = null;
+  if (shownFt >= 300) {
+    const r = rng(7);
+    const by = Math.max(topInset + 30, groundY - Math.min(shownFt * 0.8, 900) * ppf);
+    const bx0 = narrow ? x0 + bw + 24 : Math.max(16, x0 - 120);
+    birds = (
+      <g className="birds" fill="none" stroke="var(--bird)" strokeWidth="1.3" strokeLinecap="round">
+        {Array.from({ length: 5 }, (_, i) => {
+          const bx = bx0 + i * 14 + r() * 18;
+          const yy = by + r() * 26 - 13;
+          const s = 3 + r() * 2;
+          return (
+            <path
+              key={i}
+              d={`M${f1(bx - s)} ${f1(yy - s * 0.6)} Q${f1(bx - s * 0.4)} ${f1(yy - s * 0.9)} ${f1(bx)} ${f1(yy)} Q${f1(bx + s * 0.4)} ${f1(yy - s * 0.9)} ${f1(bx + s)} ${f1(yy - s * 0.6)}`}
+            />
+          );
+        })}
+      </g>
+    );
+  }
+
+  return (
+    <div className={`scene ${className ?? ""}`} aria-hidden="true">
+      <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} focusable="false">
+        <Backdrop w={w} groundY={groundY} uid={uid} narrow={narrow} />
+        <defs>
+          <pattern
+            id={`wall${uid}`}
+            patternUnits="userSpaceOnUse"
+            width={bw}
+            height={rowPx * WALL_ROWS}
+            patternTransform={`translate(${x0} ${groundY - podH})`}
+          >
+            <rect width={bw} height={rowPx * WALL_ROWS} fill="var(--glass)" />
+            {WALL_CELLS.map((c, i) => (
+              <rect
+                key={i}
+                x={c.b * bayW + 1}
+                y={c.f * rowPx + 1}
+                width={Math.max(0.5, bayW - 2)}
+                height={Math.max(0.5, rowPx - 2)}
+                fill={c.lit ? "var(--lit)" : "var(--glass-2)"}
+                opacity={c.lit ? 0.95 : 0.6}
+              />
+            ))}
+            {Array.from({ length: WALL_ROWS }, (_, f) => (
+              <rect key={f} y={f * rowPx} width={bw} height="0.6" fill="var(--steel)" opacity="0.55" />
+            ))}
+            {Array.from({ length: BAYS - 1 }, (_, b) => (
+              <rect key={b} x={(b + 1) * bayW - 0.4} width={(b + 1) % 2 ? 0.6 : 1.2} height={rowPx * WALL_ROWS} fill="var(--steel)" opacity="0.5" />
+            ))}
+          </pattern>
+        </defs>
+
+        {/* landmark datum lines */}
+        <g className="datums">
+          {labels.map(({ m, y }) => {
+            const isNext = m === next;
+            const done = m.ft <= ft;
+            return (
+              <g key={m.name} className={isNext ? "datum datum-next" : done ? "datum datum-done" : "datum"}>
+                <line x1="0" x2={w} y1={y} y2={y} strokeDasharray={isNext ? "6 4" : "2 4"} />
+                {narrow ? (
+                  <text x={labelX} y={y - 5} textAnchor="end">
+                    <tspan>
+                      {done ? "✓ " : ""}
+                      {m.short}
+                    </tspan>
+                    <tspan x={labelX} dy="17" className="datum-ft">
+                      {fmtInt(m.ft)} ft
+                    </tspan>
+                  </text>
+                ) : (
+                  <text x={labelX} y={y - 5} textAnchor="end">
+                    {done ? "✓ " : ""}
+                    {m.name} · {fmtInt(m.ft)} ft
+                  </text>
+                )}
+              </g>
+            );
+          })}
+        </g>
+
+        {birds}
+
+        {/* the tower */}
+        {bh > 0 && (
+          <g className="tower-body">
+            <rect x={x0} y={wallTop} width={bw} height={wallH} fill={`url(#wall${uid})`} />
+            <rect x={x0} y={wallTop} width={bw} height={wallH} fill="none" stroke="var(--steel)" strokeWidth="2" />
+            {frameH > 6 && (
+              <g stroke="var(--steel)">
+                {Array.from({ length: BAYS / 2 + 1 }, (_, i) => (
+                  <line key={i} x1={x0 + i * 2 * bayW} x2={x0 + i * 2 * bayW} y1={top} y2={wallTop} strokeWidth="2.4" />
+                ))}
+                {Array.from({ length: frameFloors + 1 }, (_, k) => {
+                  const yy = top + (frameH * k) / frameFloors;
+                  return <line key={k} x1={x0} x2={x0 + bw} y1={yy} y2={yy} strokeWidth={k === frameFloors ? 3 : 2} />;
+                })}
+                <path
+                  d={`M${x0 + 2 * bayW} ${top} L${x0 + 4 * bayW} ${top + frameH / frameFloors} M${x0 + 4 * bayW} ${top} L${x0 + 2 * bayW} ${top + frameH / frameFloors}`}
+                  strokeWidth="1.2"
+                />
+                <rect x={x0 + bayW * 6} y={top - 3} width={bayW * 1.6} height="3" fill="var(--crane)" stroke="none" />
+              </g>
+            )}
+            {mode === "done" && bh > 6 && (
+              <g>
+                <rect x={x0 + bw * 0.18} y={top - 10} width={bw * 0.64} height="10" fill="var(--concrete)" stroke="var(--steel)" strokeWidth="1.5" />
+                <line x1={towerCx} y1={top - 10} x2={towerCx} y2={top - 10 - Math.min(40, 8 + bh * 0.08)} stroke="var(--steel)" strokeWidth="2.5" />
+                <circle cx={towerCx} cy={top - 10 - Math.min(40, 8 + bh * 0.08)} r="2.6" fill="var(--obstruction)" />
+              </g>
+            )}
+            <rect x={x0 - 14} y={groundY - podH} width={bw + 28} height={podH} fill="var(--concrete)" stroke="var(--steel)" strokeWidth="1.5" />
+            <rect x={x0 - 6} y={groundY - podH * 0.66} width={bw + 12} height={podH * 0.42} fill="var(--lit)" opacity="0.75" />
+            <rect x={x0 - 18} y={groundY - podH} width={bw + 36} height="3" fill="var(--steel)" />
+          </g>
+        )}
+        {ghostH > 1 && (
+          <rect className="ghost" x={x0} y={top - ghostH} width={bw} height={ghostH} />
+        )}
+        {crane}
+
+        {/* ground and the site hoarding */}
+        <rect x="0" y={groundY} width={w} height={Math.max(0, h - groundY)} fill="var(--ground)" />
+        <rect x="0" y={groundY} width={w} height="2" fill="var(--ground-line)" />
+        <rect x={x0 - 40} y={groundY - 9} width={bw + 80} height="9" fill="var(--skyline-near)" stroke="var(--steel)" strokeWidth="0.8" />
+        {Array.from({ length: 6 }, (_, i) => (
+          <rect key={i} x={x0 - 36 + i * ((bw + 72) / 6)} y={groundY - 7} width={(bw + 72) / 12} height="5" fill="var(--crane)" opacity="0.85" />
+        ))}
+      </svg>
+    </div>
+  );
+}

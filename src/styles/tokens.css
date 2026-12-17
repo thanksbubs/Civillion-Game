@@ -185,6 +185,7 @@
   --bad: #ff8a80;
   --warn: #ffc266;
   --scrim: color-mix(in srgb, var(--bg) 82%, transparent);
+  --scrim-strong: color-mix(in srgb, var(--bg) 92%, transparent);
   --e1: 0 1px 0 rgba(0, 0, 0, 0.45);
   --e2: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 14px 32px -14px rgba(0, 0, 0, 0.8);
   /* tier colours used as text on --surface-2 (contrast >= 4.5:1) */
@@ -208,6 +209,17 @@
   --planter: #4fae62;
   --ground: #0d141d;
   --obstruction: #ff3b30;
+  --crane: var(--accent);
+  --skyline-lit: #ffc96b;
+  --star: #ffffff;
+  --sky-glow: #ffc27a;
+  --cloud: #3a5478;
+  --cloud-warm: #c9895f;
+  --bird: #0c131c;
+  --ground-line: #05090e;
+  --datum: #8fa2b6;
+  --datum-text: #d6dee6;
+  --datum-halo: rgba(15, 30, 54, 0.7);
 
   color-scheme: dark;
 }
@@ -253,6 +265,16 @@
   --concrete-2: #c4beb3;
   --planter: #3f8f4f;
   --ground: #7d766a;
+  --skyline-lit: transparent;
+  --star: transparent;
+  --sky-glow: transparent;
+  --cloud: #ffffff;
+  --cloud-warm: #f4d9bd;
+  --bird: #22303f;
+  --ground-line: #22303f;
+  --datum: #5b6875;
+  --datum-text: #2b3846;
+  --datum-halo: rgba(251, 243, 233, 0.75);
 
   color-scheme: light;
 }

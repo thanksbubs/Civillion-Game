@@ -1,11 +1,11 @@
-import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
 import { useNavigate } from "react-router-dom";
 import { SECONDS_PER_PROMPT, TIERS, feetFor, fmtInt, pointsFor } from "../../engine/scoring.ts";
 import { topicInfo } from "../../engine/topics.ts";
 import { Pips } from "../components/Pips.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { TierBadge } from "../components/TierBadge.tsx";
-import { Tower } from "../components/Tower.tsx";
+import { Scene, useSceneLayout, useSize, type SceneMode } from "../components/Scene.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
 import { MILESTONES } from "../lib/content.ts";
@@ -13,7 +13,7 @@ import { syncSoon } from "../lib/sync.ts";
 import type { RevealPrompt, RoundBackend, RoundPrompt } from "../lib/round.ts";
 import { useReveals } from "../state/reveals.ts";
 import { useStats, type Mode, type RoundRecord } from "../state/stats.ts";
-import { useMediaQuery } from "../hooks/useMediaQuery.ts";
+import { useVisibleHeight } from "../hooks/useKeyboardInset.ts";
 
 const DIFF_LABEL = { intro: "Intro", fe: "FE level", practitioner: "Practitioner" } as const;
 
@@ -33,7 +33,8 @@ export function RoundScreen({
   const navigate = useNavigate();
   const addRound = useStats((s) => s.addRound);
   const putReveal = useReveals((s) => s.put);
-  const wide = useMediaQuery("(min-width: 900px)");
+  const stage = useRef<HTMLDivElement>(null);
+  const hud = useRef<HTMLDivElement>(null);
 
   const onFinish = useCallback(
     (outs: Outcome[], prompts: RoundPrompt[], reveal: RevealPrompt[], backend: RoundBackend) => {
@@ -78,6 +79,12 @@ export function RoundScreen({
   const nextBtn = useRef<HTMLButtonElement>(null);
   const prompt = r.prompts[r.idx];
   const outcome = r.outcomes[r.idx];
+  const visibleH = useVisibleHeight();
+  const size = useSize(stage);
+  const hudSize = useSize(hud);
+  const towerFt = feetFor(r.points);
+  const phase: SceneMode = r.status === "revealing" ? "build" : "answer";
+  const layout = useSceneLayout(size, towerFt, MILESTONES, phase, hudSize.h + 24);
 
   useEffect(() => {
     if (r.status === "playing") input.current?.focus();
@@ -92,136 +99,151 @@ export function RoundScreen({
     if (res && res.kind !== "match") input.current?.select();
   };
 
+  const tierInfo = outcome?.tier != null ? TIERS[outcome.tier] : null;
+  const total = r.total || 7;
+  const stageStyle = visibleH ? ({ "--vvh": `${visibleH}px` } as CSSProperties) : undefined;
+
+  const next = (
+    <button ref={nextBtn} type="button" className="btn btn-primary btn-lg" onClick={r.next} data-testid="next">
+      {r.idx + 1 < total ? "Next prompt" : "See results"}
+    </button>
+  );
+
+  let panel: ReactNode = null;
   if (r.status === "loading")
-    return (
-      <div className="card center" role="status">
-        <p className="display">Pouring the foundation…</p>
+    panel = (
+      <div className="qbox" role="status">
+        <p className="qbox-wait">Pouring the foundation…</p>
       </div>
     );
-  if (r.status === "error")
-    return (
-      <div className="card center" role="alert">
-        <h1>Site shut down</h1>
+  else if (r.status === "error")
+    panel = (
+      <div className="qbox" role="alert">
+        <h1 className="prompt-text">Site shut down</h1>
         <p>{r.error}</p>
         <button className="btn btn-primary" onClick={() => location.reload()}>
           Try again
         </button>
       </div>
     );
-  if (!prompt) return null;
-
-  const tierInfo = outcome?.tier != null ? TIERS[outcome.tier] : null;
-  const towerFt = feetFor(r.points);
-
-  return (
-    <div className="play">
-      <section className="card play-main" aria-labelledby="prompt-text">
-        <div className="spread play-top">
-          <div>
-            <div className="kicker">{title}</div>
-            <div className="small muted">
-              Prompt {r.idx + 1} of {r.total}
-            </div>
-          </div>
-          <Pips results={r.outcomes.map((o) => (o ? o.tier : undefined))} current={r.idx} total={r.total} />
-        </div>
+  else if (prompt && (r.status === "playing" || r.status === "finishing"))
+    panel = (
+      <section className="qbox" aria-labelledby="prompt-text">
         <Timer deadline={r.deadline} total={SECONDS_PER_PROMPT} now={now} running={r.status === "playing"} />
-        <div className="row prompt-meta">
-          <span className="tag" data-testid="prompt-topic">
-            {topicInfo(prompt.topic).name}
-          </span>
-          <span className="tag tag-quiet">{DIFF_LABEL[prompt.difficulty]}</span>
-        </div>
+        <p className="qbox-meta">
+          <span data-testid="prompt-topic">{topicInfo(prompt.topic).name}</span>
+          <span aria-hidden="true"> · </span>
+          <span>{DIFF_LABEL[prompt.difficulty]}</span>
+        </p>
         <h1 id="prompt-text" className="prompt-text">
           {prompt.text}
         </h1>
-
-        {r.status === "playing" || r.status === "finishing" ? (
-          <form className="answer-form" onSubmit={onSubmit} autoComplete="off">
-            <label htmlFor="answer" className="sr-only">
-              Your answer
-            </label>
-            <input
-              id="answer"
-              ref={input}
-              className={`input ${r.feedback ? "shake-" + (r.feedback.n % 2) : ""}`}
-              value={text}
-              onChange={(e) => setText(e.target.value)}
-              placeholder="Type any valid answer…"
-              autoCapitalize="none"
-              autoCorrect="off"
-              spellCheck={false}
-              enterKeyHint="go"
-              maxLength={80}
-              aria-describedby="feedback"
-              disabled={r.status !== "playing"}
-            />
-            <button type="submit" className="btn btn-primary" disabled={r.busy || r.status !== "playing"}>
-              Submit
-            </button>
-          </form>
-        ) : (
-          <div
-            className={`reveal ${outcome?.tier != null ? `reveal-t${outcome.tier}` : "reveal-miss"}`}
-            data-testid="reveal"
-          >
-            {outcome?.tier != null && tierInfo ? (
-              <>
-                <TierBadge tier={outcome.tier} showPoints={false} className="reveal-badge" />
-                <div className="reveal-pts display">+{tierInfo.points}</div>
-                <div className="reveal-ans" data-testid="reveal-answer">
-                  <strong>{outcome.name}</strong>
-                  {outcome.typed && outcome.typed.toLowerCase() !== outcome.name?.toLowerCase() && (
-                    <span className="muted"> (you typed “{outcome.typed}”)</span>
-                  )}
-                </div>
-                <div className="small muted">{tierInfo.blurb}</div>
-              </>
-            ) : (
-              <>
-                <TierBadge tier={null} missLabel="Time’s up" className="reveal-badge" />
-                <div className="small muted">No points this prompt. You’ll see every answer at the end.</div>
-              </>
-            )}
-            <button ref={nextBtn} type="button" className="btn btn-primary" onClick={r.next} data-testid="next">
-              {r.idx + 1 < r.total ? "Next prompt" : "See results"}
-            </button>
-          </div>
-        )}
-        <p
-          id="feedback"
-          className={`feedback ${r.feedback ? "show" : ""}`}
-          aria-live="assertive"
-          key={r.feedback?.n ?? 0}
-        >
+        <form className="answer-form" onSubmit={onSubmit} autoComplete="off">
+          <label htmlFor="answer" className="sr-only">
+            Your answer
+          </label>
+          <input
+            id="answer"
+            ref={input}
+            className={`input ${r.feedback ? "shake-" + (r.feedback.n % 2) : ""}`}
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+            placeholder="Your answer"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="go"
+            maxLength={80}
+            aria-describedby="feedback"
+            disabled={r.status !== "playing"}
+          />
+          <button type="submit" className="btn btn-primary" disabled={r.busy || r.status !== "playing"}>
+            Submit
+          </button>
+        </form>
+        <p id="feedback" className={`feedback ${r.feedback ? "show" : ""}`} aria-live="assertive" key={r.feedback?.n ?? 0}>
           {r.status === "playing" ? (r.feedback?.text ?? "") : ""}
         </p>
-        {r.status === "revealing" && (
-          <p className="sr-only" aria-live="assertive">
-            {outcome?.tier != null && tierInfo
-              ? `${outcome.name}: ${tierInfo.name}, ${tierInfo.points} points.`
-              : "Time's up."}
-          </p>
-        )}
-        {r.status === "playing" && (
-          <div className="spread small">
-            <span className="muted">One answer per prompt. Rarer answers score more.</span>
-            <button type="button" className="link-btn" onClick={r.skip}>
-              Skip this prompt
-            </button>
-          </div>
-        )}
-      </section>
-
-      <aside className="card play-tower" aria-label="Your tower">
-        <div className="spread">
-          <span className="kicker">Your tower</span>
-          <span className="display tower-score">
-            {fmtInt(r.points)} pts · {fmtInt(towerFt)} ft
-          </span>
+        <div className="qbox-foot">
+          <span>One answer. Rarer scores more.</span>
+          <button type="button" className="btn btn-ghost btn-sm" onClick={r.skip} aria-label="Skip this prompt">
+            Skip
+          </button>
         </div>
-        <Tower ft={towerFt} milestones={MILESTONES} height={wide ? 520 : 220} compact={!wide} />
-      </aside>
+      </section>
+    );
+  else if (prompt && r.status === "revealing") {
+    const t = outcome?.tier;
+    const boardStyle = {
+      ...(layout.narrow
+        ? { top: `${layout.topInset - 8}px` }
+        : {
+            left: `${layout.towerCx + layout.bw / 2 + 56}px`,
+            top: `${Math.round(Math.min(Math.max(layout.topY - 40, layout.topInset), layout.h - 320))}px`,
+          }),
+    } as CSSProperties;
+    panel = (
+      <>
+        <section className={`board ${t != null ? `tier-${t}` : "board-miss"}`} style={boardStyle} data-testid="reveal" aria-labelledby="prompt-text">
+          <h1 id="prompt-text" className="sr-only">
+            {prompt.text}
+          </h1>
+          {outcome && t != null && tierInfo ? (
+            <>
+              <div className="board-pts">+{tierInfo.points}</div>
+              <TierBadge tier={t} showPoints={false} />
+              <p className="board-ans" data-testid="reveal-answer">
+                <strong>{outcome.name}</strong>
+                {outcome.typed && outcome.typed.toLowerCase() !== outcome.name?.toLowerCase() && (
+                  <span> (you typed “{outcome.typed}”)</span>
+                )}
+              </p>
+              <p className="board-blurb">{tierInfo.blurb}</p>
+            </>
+          ) : (
+            <>
+              <TierBadge tier={null} missLabel="Time’s up" />
+              <p className="board-blurb">No floors this prompt. You’ll see every answer at the end.</p>
+            </>
+          )}
+          {!layout.narrow && next}
+        </section>
+        {layout.narrow && <div className="stage-foot">{next}</div>}
+        <p className="sr-only" aria-live="assertive">
+          {outcome && t != null && tierInfo ? `${outcome.name}: ${tierInfo.name}, ${tierInfo.points} points.` : "Time's up."}
+        </p>
+      </>
+    );
+  }
+
+  return (
+    <div
+      ref={stage}
+      className={`stage ${visibleH ? "stage-kb" : ""}`}
+      data-phase={phase}
+      data-status={r.status}
+      style={stageStyle}
+    >
+      <Scene layout={layout} milestones={MILESTONES} mode={phase} />
+      <div className="hud" ref={hud}>
+        <div className="hud-row">
+          <div className="hud-where">
+            <span className="hud-mode">{title}</span>
+            <span>
+              Prompt {Math.min(r.idx + 1, total)} of {total}
+            </span>
+          </div>
+          <div className="hud-height" aria-label={`${fmtInt(towerFt)} feet, ${fmtInt(r.points)} points`}>
+            <span className="hud-ft">
+              {fmtInt(towerFt)}
+              <small>ft</small>
+            </span>
+            <span className="hud-pts">{fmtInt(r.points)} pts</span>
+          </div>
+        </div>
+        <Pips results={r.outcomes.map((o) => (o ? o.tier : undefined))} current={r.idx} total={total} />
+      </div>
+      {panel}
     </div>
   );
 }

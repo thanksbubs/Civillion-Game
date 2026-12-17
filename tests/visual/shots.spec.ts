@@ -38,6 +38,13 @@ test("play states and results", async ({ page }) => {
   await shot(page, "10-play-empty");
   await page.locator("#answer").fill("Counterf");
   await shot(page, "11-play-typing");
+  const vp = page.viewportSize();
+  if (vp && vp.width < 600) {
+    // what is left above an open on-screen keyboard
+    await page.setViewportSize({ width: vp.width, height: 470 });
+    await shot(page, "11k-play-keyboard");
+    await page.setViewportSize(vp);
+  }
   await page.locator("#answer").fill("banana");
   await page.locator("#answer").press("Enter");
   await expect(page.locator("#feedback")).toHaveText(/Not on our list/);

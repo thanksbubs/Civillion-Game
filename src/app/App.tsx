@@ -86,7 +86,7 @@ function Layout() {
         </nav>
         </div>
       </header>
-      <main id="main" tabIndex={-1} className={playing ? "wrap main-play" : "wrap"}>
+      <main id="main" tabIndex={-1} className={playing ? "main-play" : "wrap"}>
         <Suspense fallback={<p className="route-loading" role="status" aria-live="polite" />}>
           <Outlet />
         </Suspense>
