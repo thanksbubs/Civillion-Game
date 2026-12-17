@@ -22,7 +22,7 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
   // Wrong and repeated answers cost nothing but time.
   await page.locator("#party-answer").fill("zzzqqq");
   await page.locator("#party-answer").press("Enter");
-  await expect(page.locator("#party-feedback")).toHaveText("Not on our list. Keep trying!");
+  await expect(page.locator("#party-feedback")).toHaveText("Not on our list. Keep trying.");
   await page.locator("#party-answer").fill(first.name);
   await page.locator("#party-answer").press("Enter");
   await expect(page.locator("#party-feedback")).toHaveText("Already said. Try another.");
@@ -31,7 +31,7 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
   // Bea runs out of time: with one hard hat she's out.
   const prompt = await partyPrompt(page);
   await page.clock.fastForward(26_000);
-  await expect(page.getByRole("heading", { name: "Bea is out!" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Bea is out" })).toBeVisible();
   const rare = await page.getByTestId("left-rare").getByTestId("answer-name").allTextContents();
   const common = await page.getByTestId("left-common").getByTestId("answer-name").allTextContents();
   expect(rare).toHaveLength(5);
@@ -50,7 +50,7 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
 
   // Cy's last hard hat ends the game at once.
   await page.clock.fastForward(26_000);
-  await expect(page.getByRole("heading", { name: "Ada is the last engineer standing!" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Ada is the last engineer standing" })).toBeVisible();
   await expect(page.getByText("Cy ran out of time")).toBeVisible();
   await expect(page.locator("#left-rare")).toBeVisible();
   await expect(page.locator("#left-common")).toBeVisible();

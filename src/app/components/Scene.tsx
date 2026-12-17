@@ -1,4 +1,4 @@
-import { memo, useEffect, useId, useMemo, useState, type RefObject } from "react";
+import { memo, useId, useLayoutEffect, useMemo, useState, type RefObject } from "react";
 import { type Milestone, fmtInt, milestoneNext, milestonePassed } from "../../engine/scoring.ts";
 import { useTween } from "../hooks/useTween.ts";
 
@@ -36,9 +36,12 @@ export interface SceneLayout {
 /** Measures an element's content box. */
 export function useSize(ref: RefObject<HTMLElement | null>): { w: number; h: number } {
   const [size, setSize] = useState({ w: 0, h: 0 });
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
+    // measure before the first paint so the scene never flashes empty
+    const r = el.getBoundingClientRect();
+    setSize({ w: Math.round(r.width), h: Math.round(r.height) });
     const ro = new ResizeObserver(([e]) => {
       if (!e) return;
       setSize({ w: Math.round(e.contentRect.width), h: Math.round(e.contentRect.height) });

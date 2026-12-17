@@ -5,6 +5,7 @@ import { MISS_SQUARE, TIERS, feetFor, fmtInt } from "../../engine/scoring.ts";
 import { BACKEND_ENABLED, DAILY_EPOCH } from "../lib/config.ts";
 import { ensureSession, getSupabase, hasStoredSession } from "../lib/supabase.ts";
 import { startAccount, useAccount } from "../state/account.ts";
+import { Icon } from "../components/Icon.tsx";
 import { Tabs } from "../components/Tabs.tsx";
 
 type Board = "daily" | "alltime" | "streaks";
@@ -114,7 +115,7 @@ function LeaderboardsOnline() {
       <h1>Leaderboards</h1>
       <div className="lb-controls">
         <label className="lb-scope">
-          <span className="sr-only">Show</span>
+          <span className="field-label">Showing</span>
           <select className="input" data-testid="lb-scope" value={scope} onChange={(e) => setScope(e.target.value)}>
             <option value="">Everyone</option>
             {groups.map((g) => (
@@ -153,13 +154,13 @@ function LeaderboardsOnline() {
             {board === "daily" && (
               <div className="row lb-days">
                 <button
-                  className="btn btn-ghost btn-sm"
+                  className="btn btn-sm lb-day-btn"
                   type="button"
                   onClick={() => setDay(addDays(day, -1))}
                   disabled={day <= DAILY_EPOCH}
                   aria-label="Previous day"
                 >
-                  ‹
+                  <Icon name="back" size={18} />
                 </button>
                 <input
                   className="input lb-date"
@@ -171,13 +172,13 @@ function LeaderboardsOnline() {
                   onChange={(e) => isDateKey(e.target.value) && e.target.value <= today && setDay(e.target.value)}
                 />
                 <button
-                  className="btn btn-ghost btn-sm"
+                  className="btn btn-sm lb-day-btn"
                   type="button"
                   onClick={() => setDay(addDays(day, 1))}
                   disabled={day >= today}
                   aria-label="Next day"
                 >
-                  ›
+                  <Icon name="arrow" size={18} />
                 </button>
               </div>
             )}

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
-import { answer, currentPrompt, next, useTheme } from "../e2e/helpers.ts";
+import { answer, currentPrompt, next, partyAnswer, useTheme } from "../e2e/helpers.ts";
 
 const OUT = join(import.meta.dirname, "../../screenshots", process.env.SHOTS_SET ?? "after");
 mkdirSync(OUT, { recursive: true });
@@ -27,6 +27,12 @@ test("home, how to play, settings, 404", async ({ page }) => {
   await page.goto("/settings");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "31-settings", true);
+  await page.goto("/leaderboards");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await shot(page, "40-leaderboards", true);
+  await page.goto("/account");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await shot(page, "42-account", true);
   await page.goto("/nowhere");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "32-not-found");
@@ -103,3 +109,27 @@ test("component kit", async ({ page }) => {
   await shot(page, "62-kit-sheet");
 });
 
+
+test("same-screen party", async ({ page }) => {
+  await page.clock.install();
+  await page.goto("/party");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await page.getByRole("radiogroup", { name: "Hard hats each" }).getByRole("radio", { name: "1" }).click();
+  await page.getByLabel("Player 1 name").fill("Ada");
+  await page.getByLabel("Player 2 name").fill("Bea");
+  await page.getByRole("button", { name: "Add player" }).click();
+  await page.getByLabel("Player 3 name").fill("Cy");
+  await page.getByRole("button", { name: "Start the party" }).click();
+  await expect(page.getByTestId("turn-banner")).toHaveText("Ada’s turn");
+  await partyAnswer(page);
+  await page.locator("#party-answer").fill("zzzqqq");
+  await page.locator("#party-answer").press("Enter");
+  await shot(page, "51-party-turn");
+  await page.clock.fastForward(26_000);
+  await expect(page.getByTestId("left-rare")).toBeVisible();
+  await shot(page, "52-party-lost-life", true);
+  await page.clock.fastForward(7_500);
+  await page.clock.fastForward(26_000);
+  await expect(page.getByRole("button", { name: "Rematch" })).toBeVisible();
+  await shot(page, "53-party-game-over", true);
+});

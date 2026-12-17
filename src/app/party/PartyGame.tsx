@@ -16,7 +16,7 @@ import { playTick } from "../lib/sound.ts";
 import type { PartyController } from "./controller.ts";
 
 const FEEDBACK = {
-  none: "Not on our list. Keep trying!",
+  none: "Not on our list. Keep trying.",
   vague: "Too vague. Be more specific.",
   duplicate: "Already said. Try another.",
 } as const;
@@ -233,6 +233,16 @@ function Turn({
   return (
     <div className="party-play">
       <section className="card stack party-main" aria-labelledby="party-prompt">
+        <p className="turn-banner" aria-live="polite" data-testid="turn-banner">
+          {mine && ctrl.mode === "online" ? (
+            <strong>Your turn</strong>
+          ) : (
+            <>
+              <strong>{turnPlayer?.name}</strong>
+              {ctrl.mode === "local" ? "’s turn" : " is answering…"}
+            </>
+          )}
+        </p>
         <div className="spread">
           <div className="kicker">Prompt {s.promptNo}</div>
           {prompt && <span className="tag">{topicInfo(prompt.topic).name}</span>}
@@ -241,16 +251,6 @@ function Turn({
           {prompt?.text ?? "Loading…"}
         </h1>
         <Timer deadline={s.turnEndsAt} total={s.settings.turnSeconds} now={roomNow} running={s.phase === "turn"} />
-        <p className="turn-banner" aria-live="polite" data-testid="turn-banner">
-          {mine && ctrl.mode === "online" ? (
-            <strong>Your turn!</strong>
-          ) : (
-            <>
-              <strong>{turnPlayer?.name}</strong>
-              {ctrl.mode === "local" ? "’s turn" : " is answering…"}
-            </>
-          )}
-        </p>
         {mine ? (
           <form className="answer-form" onSubmit={submit} autoComplete="off">
             <label htmlFor="party-answer" className="sr-only">
@@ -330,7 +330,7 @@ function LostLife({
       <div className="lost-head">
         <Icon name="hardhat" size={40} className="hat off" />
         <h1 id="lost-h" aria-live="assertive">
-          {loser?.name ?? "Someone"} {loser && loser.lives === 0 ? "is out!" : "loses a hard hat"}
+          {loser?.name ?? "Someone"} {loser && loser.lives === 0 ? "is out" : "loses a hard hat"}
         </h1>
       </div>
       <p className="muted">
@@ -389,8 +389,8 @@ function GameOver({
       <h1 id="go-h" className="winner">
         {winner
           ? youWon
-            ? "You’re the last engineer standing!"
-            : `${winner.name} is the last engineer standing!`
+            ? "You’re the last engineer standing"
+            : `${winner.name} is the last engineer standing`
           : "Nobody left standing"}
       </h1>
       {winner && (

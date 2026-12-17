@@ -22,10 +22,10 @@ test("3-player online party with skip voting", async ({ browser, page: ada }, in
   const banner = (p: Page) => p.getByTestId("turn-banner");
   const lost = (who: string, out = false) =>
     Promise.all(
-      all.map((p) => expect(p.locator("#lost-h")).toHaveText(`${who} ${out ? "is out!" : "loses a hard hat"}`)),
+      all.map((p) => expect(p.locator("#lost-h")).toHaveText(`${who} ${out ? "is out" : "loses a hard hat"}`)),
     );
   const turnOf = async (who: Page, name: string) => {
-    await expect(banner(who)).toHaveText("Your turn!");
+    await expect(banner(who)).toHaveText("Your turn");
     for (const p of all) if (p !== who) await expect(banner(p)).toHaveText(`${name} is answering…`);
   };
 
@@ -66,7 +66,7 @@ test("3-player online party with skip voting", async ({ browser, page: ada }, in
   await expect(cy.getByTestId("said")).toHaveCount(1);
   await bea.locator("#party-answer").fill("zzzqqq");
   await bea.locator("#party-answer").press("Enter");
-  await expect(bea.locator("#party-feedback")).toHaveText("Not on our list. Keep trying!");
+  await expect(bea.locator("#party-feedback")).toHaveText("Not on our list. Keep trying.");
   await bea.locator("#party-answer").fill(first.name);
   await bea.locator("#party-answer").press("Enter");
   await expect(bea.locator("#party-feedback")).toHaveText("Already said. Try another.");
@@ -116,9 +116,9 @@ test("3-player online party with skip voting", async ({ browser, page: ada }, in
   await ff(26_000);
 
   // Cy's last hard hat: game over everywhere, with the winner and both lists.
-  await expect(ada.getByRole("heading", { name: "You’re the last engineer standing!" })).toBeVisible();
+  await expect(ada.getByRole("heading", { name: "You’re the last engineer standing" })).toBeVisible();
   for (const p of [bea, cy])
-    await expect(p.getByRole("heading", { name: "Ada is the last engineer standing!" })).toBeVisible();
+    await expect(p.getByRole("heading", { name: "Ada is the last engineer standing" })).toBeVisible();
   for (const p of all) {
     await expect(p.locator("#left-rare")).toBeVisible();
     await expect(p.locator("#left-common")).toBeVisible();
@@ -166,14 +166,14 @@ test("a player who reloads keeps their seat, and if the host's tab closes the ne
   await expect(ada.getByTestId("seat")).toHaveCount(3);
   await ada.getByRole("button", { name: "Start with 3 players" }).click();
   await partyAnswer(ada);
-  await expect(bea.getByTestId("turn-banner")).toHaveText("Your turn!");
+  await expect(bea.getByTestId("turn-banner")).toHaveText("Your turn");
 
   // Bea reloads mid-turn: same seat, still her turn.
   await bea.reload();
-  await expect(bea.getByTestId("turn-banner")).toHaveText("Your turn!");
+  await expect(bea.getByTestId("turn-banner")).toHaveText("Your turn");
   await expect(bea.getByTestId("seat").filter({ hasText: "You" })).toContainText("Bea");
   await partyAnswer(bea);
-  await expect(cy.getByTestId("turn-banner")).toHaveText("Your turn!");
+  await expect(cy.getByTestId("turn-banner")).toHaveText("Your turn");
 
   // Ada's tab closes. After a short grace, Bea (next seat) becomes host and the clock keeps running.
   await ada.close();
@@ -185,7 +185,7 @@ test("a player who reloads keeps their seat, and if the host's tab closes the ne
   await Promise.all([bea, cy].map((p) => p.clock.fastForward(26_000)));
   for (const p of [bea, cy]) await expect(p.locator("#lost-h")).toHaveText("Cy loses a hard hat");
   await bea.getByRole("button", { name: "Skip" }).click();
-  await expect(bea.getByTestId("turn-banner")).toHaveText("Your turn!");
+  await expect(bea.getByTestId("turn-banner")).toHaveText("Your turn");
 
   await ctxB.close();
   await ctxC.close();

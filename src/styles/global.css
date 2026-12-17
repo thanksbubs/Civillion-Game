@@ -104,6 +104,10 @@ main {
   flex-direction: column;
   gap: var(--s4);
 }
+/* in a stack the gap does the spacing */
+.stack > :is(h1, h2, h3, p) {
+  margin: 0;
+}
 .row {
   display: flex;
   gap: var(--s2);
@@ -1690,10 +1694,19 @@ main.main-bleed {
   margin: 0;
 }
 .tier-list li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s1) var(--s3);
-  align-items: center;
+  display: grid;
+  justify-items: start;
+  gap: var(--s1);
+}
+.modes-dl {
+  margin: 0;
+}
+.modes-dl dd {
+  margin: 0 0 var(--s3);
+  max-width: var(--measure-wide);
+}
+.modes-dl dt:first-child {
+  margin-top: 0;
 }
 .modes-dl dt {
   font-family: var(--font-display);
@@ -1768,6 +1781,15 @@ label > .input {
   gap: var(--s3);
   align-items: center;
   justify-content: space-between;
+}
+.lb-scope {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+}
+.lb-day-btn {
+  min-width: var(--tap);
+  padding: 0;
 }
 .lb-scope select {
   min-height: var(--tap);
@@ -2036,7 +2058,15 @@ label > .input {
 }
 .turn-banner {
   margin: 0;
-  font-size: var(--fs-4);
+  font-family: var(--font-display);
+  font-stretch: var(--stretch-display);
+  font-weight: 700;
+  font-size: var(--fs-6);
+  line-height: var(--lh-tight);
+  color: var(--accent-text);
+}
+.turn-banner strong {
+  font-weight: inherit;
 }
 .said-list {
   list-style: none;

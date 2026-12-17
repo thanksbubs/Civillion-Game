@@ -7,7 +7,7 @@ test("practice round: wrong, vague-safe retry, match, skip, results and review",
   // a wrong answer is not fatal
   await page.locator("#answer").fill("banana");
   await page.locator("#answer").press("Enter");
-  await expect(page.locator("#feedback")).toHaveText("Not on our list. Keep trying!");
+  await expect(page.locator("#feedback")).toHaveText("Not on our list. Keep trying.");
   await expect(page.locator("#answer")).toBeEnabled();
 
   const first = await answer(page, 3);

@@ -65,7 +65,7 @@ function PartySetup() {
     <div className="stack party-setup">
       <header className="stack-sm">
         <div className="kicker">
-          <Icon name="hardhat" size={18} /> Hard Hat Party
+          Hard Hat Party
         </div>
         <h1>Last engineer standing</h1>
         <p className="muted measure">
@@ -107,7 +107,7 @@ function PartySetup() {
       <div className="party-modes">
         <section className="card stack" aria-labelledby="ps-local">
           <h2 id="ps-local">
-            <Icon name="phone" size={22} /> Same screen
+            Same screen
           </h2>
           <p className="small muted">One device, passed around or on the big screen. 2–{MAX_PLAYERS} players.</p>
           <form className="stack-sm" onSubmit={startLocal}>
@@ -148,7 +148,7 @@ function PartySetup() {
 
         <section className="card stack" aria-labelledby="ps-online">
           <h2 id="ps-online">
-            <Icon name="wifi" size={22} /> Online room
+            Online room
           </h2>
           {BACKEND_ENABLED ? (
             <>

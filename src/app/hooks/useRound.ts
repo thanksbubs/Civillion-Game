@@ -20,7 +20,7 @@ export interface Feedback {
 }
 
 const MESSAGES: Record<Feedback["kind"], string> = {
-  none: "Not on our list. Keep trying!",
+  none: "Not on our list. Keep trying.",
   vague: "Too vague. Be more specific.",
   duplicate: "Already used. Try another.",
   empty: "Type an answer first.",

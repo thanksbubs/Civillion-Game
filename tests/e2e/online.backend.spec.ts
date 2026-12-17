@@ -142,6 +142,14 @@ for (const theme of ["light", "dark"] as const) {
     await page.getByRole("button", { name: "Create" }).click();
     await expect(page.getByTestId("group-code")).toBeVisible();
     await audit(page);
+    if (process.env.SHOTS_BACKEND) {
+      // design screenshots of a populated board (npm run e2e:backend with SHOTS_BACKEND=1)
+      for (const [w, h] of [[390, 844], [1280, 800]] as const) {
+        await page.setViewportSize({ width: w, height: h });
+        await page.evaluate(() => document.fonts.ready);
+        await page.screenshot({ path: `screenshots/after/41-leaderboards-${w}-${theme}.png`, fullPage: true });
+      }
+    }
     await page.getByRole("tab", { name: "Streaks" }).click();
     await audit(page);
     await page.goto("/account");
