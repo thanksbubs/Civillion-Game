@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Civillion: design directions</title>
+<style>
+/* Phase 2 style tile. Static, self-contained, no build step. Not shipped with the app. */
+@font-face { font-family: "Big Shoulders"; src: url("fonts/bigshoulders-normal.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Public Sans"; src: url("fonts/publicsans-normal.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Archivo"; src: url("fonts/archivo-normal.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-normal.woff2") format("woff2"); font-weight: 200 800; font-display: block; }
+
+/* ---------- shared scales (both directions) ---------- */
+:root {
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
+  --fs-1: 12px; --fs-2: 14px; --fs-3: 16px; --fs-4: 20px; --fs-5: 26px; --fs-6: 34px; --fs-7: 48px; --fs-8: 72px;
+  --dur-1: 120ms; --dur-2: 200ms; --dur-3: 400ms; --dur-4: 600ms;
+  --ease-ui: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-build: cubic-bezier(0.65, 0, 0.35, 1);
+  /* tier colours: kept exactly from the current game */
+  --t0: #9aa5b1; --t0-ink: #0c1a29; --t1: #f2c230; --t1-ink: #0c1a29; --t2: #34a872; --t2-ink: #0c1a29;
+  --t3: #2161b8; --t3-ink: #ffffff; --t4: #6b46e0; --t4-ink: #ffffff; --t5: #ff6b1a; --t5-ink: #1a0b02;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #e7e5e0; color: #1c2126; font: 16px/1.5 "Public Sans", sans-serif; }
+.doc { max-width: 1440px; margin: 0 auto; padding: 48px 32px 96px; }
+.doc > header h1 { font: 800 56px/1 "Big Shoulders", sans-serif; margin: 0 0 8px; }
+.doc > header p { max-width: 70ch; margin: 0 0 8px; color: #3d454d; }
+.doc h2.dirname { font-size: 15px; font-weight: 600; margin: 0; color: inherit; opacity: 0.75; }
+
+/* ---------- direction A: Title block (day shift) ---------- */
+.dir-a {
+  --bg: #f4f2ed; --bg-2: #ebe8e1; --rule: #cbc6bb; --rule-strong: #2a3138;
+  --ink: #1c2126; --ink-2: #4a525a; --ink-3: #626a72;
+  --accent: #e2561a; --accent-text: #b3430d; --accent-ink: #ffffff;
+  --focus: #1f5fb8; --good: #1e7a4c; --bad: #b42318; --warn: #a15c00;
+  --font-display: "Big Shoulders", "Arial Narrow", sans-serif;
+  --font-text: "Public Sans", Arial, sans-serif;
+  --font-num: "Public Sans", Arial, sans-serif;
+  --r1: 2px; --r2: 4px; --r3: 8px;
+  --e1: 0 1px 0 rgba(28, 33, 38, 0.12);
+  --e2: 0 2px 0 rgba(28, 33, 38, 0.1), 0 10px 24px -12px rgba(28, 33, 38, 0.35);
+}
+.dir-a.dark, .dir-a .dark {
+  --bg: #121820; --bg-2: #18212b; --rule: #2c3946; --rule-strong: #8ea2b4;
+  --ink: #ecebe6; --ink-2: #b7c1ca; --ink-3: #96a3af;
+  --accent: #ff7a3d; --accent-text: #ff8b52; --accent-ink: #1a0b02;
+  --focus: #8ab8ff; --good: #5fd39a; --bad: #ff8a80; --warn: #ffc266;
+  --e1: 0 1px 0 rgba(0, 0, 0, 0.4);
+  --e2: 0 2px 0 rgba(0, 0, 0, 0.35), 0 12px 28px -12px rgba(0, 0, 0, 0.7);
+}
+/* ---------- direction B: Topping out (dusk, dark first) ---------- */
+.dir-b {
+  --bg: #0e1621; --bg-2: #16212e; --rule: #2a394a; --rule-strong: #8fa2b6;
+  --ink: #eef1f4; --ink-2: #b3bfcb; --ink-3: #93a1b0;
+  --accent: #ffb23f; --accent-text: #ffbf5e; --accent-ink: #1a1102;
+  --focus: #8ab8ff; --good: #5fd39a; --bad: #ff8a80; --warn: #ffc266;
+  --font-display: "Archivo", "Arial Narrow", sans-serif;
+  --font-text: "Atkinson Hyperlegible Next", Verdana, sans-serif;
+  --font-num: "Archivo", Arial, sans-serif;
+  --r1: 2px; --r2: 6px; --r3: 12px;
+  --e1: 0 1px 0 rgba(0, 0, 0, 0.45);
+  --e2: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 14px 32px -14px rgba(0, 0, 0, 0.8);
+}
+.dir-b.light, .dir-b .light {
+  --bg: #f3f4f6; --bg-2: #e8ebef; --rule: #c9d0d8; --rule-strong: #22303f;
+  --ink: #141c26; --ink-2: #45525f; --ink-3: #5b6875;
+  --accent: #e89a0c; --accent-text: #8a5600; --accent-ink: #1a1102;
+  --focus: #1f5fb8; --good: #1e7a4c; --bad: #b42318; --warn: #a15c00;
+  --e1: 0 1px 0 rgba(20, 28, 38, 0.12);
+  --e2: 0 2px 0 rgba(20, 28, 38, 0.08), 0 10px 24px -12px rgba(20, 28, 38, 0.35);
+}
+.dir { background: var(--bg); color: var(--ink); font-family: var(--font-text); padding: 48px; margin-top: 48px; }
+.dir .lede { font: 700 var(--fs-7)/1.05 var(--font-display); margin: 8px 0 16px; max-width: 22ch; }
+.dir-b .lede { font-stretch: 78%; font-weight: 800; }
+.dir p.concept { font-size: var(--fs-4); max-width: 60ch; color: var(--ink-2); margin: 0 0 32px; }
+.grid { display: grid; gap: 32px; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.span-4 { grid-column: span 4; } .span-5 { grid-column: span 5; } .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; } .span-8 { grid-column: span 8; } .span-12 { grid-column: span 12; }
+.sec-h { font: 600 var(--fs-2)/1.2 var(--font-text); color: var(--ink-3); margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.refs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
+.refs b { display: block; font-size: var(--fs-3); }
+.refs span { color: var(--ink-2); font-size: var(--fs-2); }
+
+/* type specimen */
+.spec { display: grid; grid-template-columns: 88px 1fr; gap: 6px 16px; align-items: baseline; }
+.spec .k { font-size: var(--fs-1); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.t-8 { font: 700 var(--fs-8)/1 var(--font-num); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.dir-b .t-8 { font-stretch: 88%; font-weight: 800; }
+.t-7 { font: 800 var(--fs-7)/1.02 var(--font-display); }
+.dir-b .t-7 { font-stretch: 75%; }
+.t-6 { font: 800 var(--fs-6)/1.08 var(--font-display); }
+.dir-b .t-6 { font-stretch: 75%; font-weight: 750; }
+.t-5 { font: 700 var(--fs-5)/1.15 var(--font-display); }
+.dir-b .t-5 { font-stretch: 80%; }
+.t-4 { font: 600 var(--fs-4)/1.3 var(--font-text); }
+.t-3 { font: 400 var(--fs-3)/1.5 var(--font-text); }
+.t-2 { font: 400 var(--fs-2)/1.45 var(--font-text); }
+.t-1 { font: 600 var(--fs-1)/1.3 var(--font-text); }
+.num { font-family: var(--font-num); font-variant-numeric: tabular-nums; }
+
+/* palette */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.sw { border: 1px solid var(--rule); border-radius: var(--r2); overflow: hidden; font-size: var(--fs-1); background: var(--bg); color: var(--ink); }
+.sw i { display: block; height: 40px; }
+.sw div { padding: 6px 8px; line-height: 1.35; }
+.sw code { font: 500 11px/1 ui-monospace, monospace; color: var(--ink-3); }
+.scales { display: grid; gap: 4px; }
+.scale-row { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: 12px; font-size: var(--fs-1); color: var(--ink-2); }
+.scale-row i { display: block; height: 8px; background: var(--ink); }
+.radii, .elev { display: flex; gap: 16px; }
+.radii div, .elev div { width: 72px; height: 56px; border: 2px solid var(--rule-strong); display: grid; place-items: end start; padding: 4px; font-size: var(--fs-1); color: var(--ink-2); }
+.elev div { border: 0; background: var(--bg); }
+.motion { font-size: var(--fs-2); color: var(--ink-2); margin: 0; padding-left: 18px; }
+
+/* ---------- components ---------- */
+.btn { font: 600 var(--fs-3)/1 var(--font-text); min-height: 44px; padding: 0 20px; border-radius: var(--r2); border: 1.5px solid transparent; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.dir-a .btn-primary { background: var(--ink); color: var(--bg); }
+.btn-secondary { background: transparent; color: var(--ink); border-color: var(--rule-strong); }
+.btn-ghost { background: transparent; color: var(--ink-2); padding: 0 12px; text-decoration: underline; text-underline-offset: 3px; }
+.btn:disabled { opacity: 1; background: var(--bg-2); color: var(--ink-3); border-color: var(--rule); cursor: not-allowed; }
+.btn.focus { outline: 2px solid var(--focus); outline-offset: 3px; }
+.btn .spin { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; }
+.row-wrap { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.field { display: grid; gap: 6px; }
+.field label { font: 600 var(--fs-1)/1.2 var(--font-text); color: var(--ink-2); }
+.input { font: 400 18px/1 var(--font-text); min-height: 52px; padding: 0 14px; border: 1.5px solid var(--rule-strong); border-radius: var(--r2); background: var(--bg); color: var(--ink); width: 100%; }
+.input.is-focus { outline: 2px solid var(--focus); outline-offset: 2px; }
+.input.is-error { border-color: var(--bad); }
+.help { font-size: var(--fs-2); color: var(--ink-2); }
+.help.bad { color: var(--bad); }
+.toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px 0 10px; border: 1.5px solid var(--rule); border-radius: var(--r1); font-size: var(--fs-2); background: var(--bg); color: var(--ink); }
+.toggle .box { width: 16px; height: 16px; border: 1.5px solid var(--rule-strong); border-radius: 2px; display: grid; place-items: center; }
+.toggle.on { border-color: var(--rule-strong); }
+.toggle.on .box { background: var(--ink); }
+.toggle.on .box::after { content: ""; width: 8px; height: 4px; border: 2px solid var(--bg); border-top: 0; border-right: 0; transform: translateY(-1px) rotate(-45deg); }
+.list { border-top: 1px solid var(--rule); }
+.lrow { display: grid; grid-template-columns: 6px minmax(0, 1fr) auto; gap: 12px; align-items: center; min-height: 48px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.lrow .bar { align-self: stretch; border-radius: 1px; }
+.lrow .name { font-weight: 600; }
+.lrow .note { display: block; font-size: var(--fs-2); color: var(--ink-2); font-weight: 400; }
+.lrow .tl { font-size: var(--fs-1); color: var(--ink-2); text-align: right; white-space: nowrap; }
+.lrow.mine { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.lb { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 12px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--rule); font-variant-numeric: tabular-nums; }
+.lb .rk { color: var(--ink-3); font-family: var(--font-num); }
+.lb .ht { font: 700 var(--fs-3)/1 var(--font-num); font-variant-numeric: tabular-nums; }
+.lb.me { box-shadow: inset 3px 0 0 var(--accent); padding-left: 8px; }
+.panel { background: var(--bg); border: 1px solid var(--rule); border-radius: var(--r3); box-shadow: var(--e2); padding: 20px; }
+/* tier badges: square-cornered tags with a label, never colour alone */
+.tier { display: inline-flex; align-items: center; gap: 8px; font: 700 var(--fs-1)/1 var(--font-text); padding: 6px 8px; border-radius: var(--r1); background: var(--tc); color: var(--tci); }
+.tier .pts { font-family: var(--font-num); font-variant-numeric: tabular-nums; opacity: 0.9; }
+.tier.t0 { --tc: var(--t0); --tci: var(--t0-ink); } .tier.t1 { --tc: var(--t1); --tci: var(--t1-ink); } .tier.t2 { --tc: var(--t2); --tci: var(--t2-ink); }
+.tier.t3 { --tc: var(--t3); --tci: var(--t3-ink); } .tier.t4 { --tc: var(--t4); --tci: var(--t4-ink); } .tier.t5 { --tc: var(--t5); --tci: var(--t5-ink); }
+.tier.miss { background: transparent; color: var(--ink-2); box-shadow: inset 0 0 0 1.5px var(--rule-strong); }
+.timer { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; gap: 10px; }
+.timer .track { height: 6px; background: color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 1px; overflow: hidden; }
+.timer .fill { height: 100%; background: var(--ink); }
+.timer .secs { font: 700 var(--fs-4)/1 var(--font-num); font-variant-numeric: tabular-nums; text-align: right; }
+.timer.urgent .fill { background: var(--bad); }
+.timer.urgent .secs { color: var(--bad); }
+.readout { display: grid; gap: 2px; }
+.readout .lab { font: 600 var(--fs-1)/1.2 var(--font-text); color: var(--ink-3); }
+.readout .val { font: 700 var(--fs-6)/1 var(--font-num); font-variant-numeric: tabular-nums; }
+.dir-b .readout .val { font-stretch: 85%; font-weight: 800; }
+.readout .val small { font-size: 0.5em; font-weight: 600; margin-left: 4px; }
+.dir-a .readout { border-left: 1px solid var(--rule-strong); padding-left: 10px; }
+.ticks { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.ticks i { height: 6px; background: color-mix(in srgb, var(--ink) 16%, transparent); border-radius: 1px; }
+.ticks i.cur { background: var(--ink); }
+
+/* ---------- mockups ---------- */
+.mocks { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
+.mock { flex: none; }
+.mock figcaption { font-size: var(--fs-1); color: var(--ink-3); margin-top: 8px; }
+.frame { position: relative; overflow: hidden; border-radius: 18px; box-shadow: 0 0 0 1px var(--rule), 0 20px 40px -24px rgba(0, 0, 0, 0.5); }
+.frame.desk { border-radius: 8px; }
+.frame > svg { position: absolute; inset: 0; display: block; }
+.stage { position: absolute; inset: 0; display: flex; flex-direction: column; color: var(--ink); }
+.hud { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 16px 8px; }
+.hud .mark { font: 800 20px/1 var(--font-display); letter-spacing: 0.01em; }
+.dir-b .hud .mark { font-stretch: 75%; }
+.hud .mark b { color: var(--accent-text); font-weight: inherit; }
+.hud .where { font-size: var(--fs-1); color: var(--ink-2); font-weight: 600; }
+.hud .height { text-align: right; }
+.hud .height .v { font: 700 24px/1 var(--font-num); font-variant-numeric: tabular-nums; }
+.dir-b .hud .height .v { font-stretch: 85%; font-weight: 800; }
+.hud .height .v small { font-size: 13px; font-weight: 600; margin-left: 2px; }
+.hud .height .p { font-size: 11px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.bank { padding: 8px 16px 0; display: grid; gap: 12px; }
+.bank .prompt { font: 800 30px/1.08 var(--font-display); margin: 4px 0 0; max-width: 18ch; }
+.dir-b .bank .prompt { font-stretch: 76%; font-weight: 780; font-size: 30px; }
+.bank .meta { font-size: var(--fs-1); color: var(--ink-2); font-weight: 600; }
+.bank form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.bank .input { background: color-mix(in srgb, var(--bg) 92%, transparent); }
+.bank .under { display: flex; justify-content: space-between; align-items: center; font-size: var(--fs-2); color: var(--ink-2); }
+.kb { position: absolute; left: 0; right: 0; bottom: 0; height: 300px; background: #d1d4da; border-top: 1px solid #b9bdc4; display: grid; place-items: center; color: #5a616b; font: 500 13px/1 -apple-system, Arial, sans-serif; }
+.dark .kb, .dir-b:not(.light) .kb { background: #2a2d33; border-color: #3a3e45; color: #9aa1ab; }
+.bottom { margin-top: auto; padding: 16px; display: grid; }
+/* reveal signs */
+.sign-a { position: absolute; width: 226px; border: 2px solid var(--rule-strong); background: var(--bg); box-shadow: var(--e2); }
+.sign-a .band { background: var(--tc); color: var(--tci); font: 800 15px/1 var(--font-display); letter-spacing: 0.04em; text-transform: uppercase; padding: 8px 10px; display: flex; justify-content: space-between; }
+.sign-a .band span { font-family: var(--font-num); letter-spacing: 0; }
+.sign-a .msg { padding: 10px 10px 12px; }
+.sign-a .msg b { display: block; font: 800 22px/1.05 var(--font-display); }
+.sign-a .msg span { font-size: var(--fs-2); color: var(--ink-2); }
+.board-b { position: absolute; width: 236px; padding: 12px 14px; background: color-mix(in srgb, var(--bg) 88%, transparent); border-radius: var(--r2); box-shadow: inset 0 0 0 1px var(--rule), var(--e2); }
+.board-b .pts { font: 800 52px/0.95 var(--font-num); font-stretch: 85%; color: var(--tc); font-variant-numeric: tabular-nums; }
+.board-b .tn { display: inline-block; margin: 6px 0 4px; font: 700 var(--fs-1)/1 var(--font-text); color: var(--tci); background: var(--tc); padding: 4px 6px; border-radius: var(--r1); }
+.board-b .an { font: 700 var(--fs-4)/1.15 var(--font-text); }
+.board-b .bl { font-size: var(--fs-2); color: var(--ink-2); }
+.desk .stage { flex-direction: row; }
+.desk .left { width: 520px; display: flex; flex-direction: column; padding: 0 0 0 40px; }
+.desk .hud { padding: 24px 40px 0; }
+.desk .bank { padding: 72px 0 0; }
+.desk .bank .prompt { font-size: 48px; }
+.notes { columns: 2; column-gap: 32px; font-size: var(--fs-2); color: var(--ink-2); }
+.notes li { break-inside: avoid; margin-bottom: 6px; }
+.choose { background: #1c2126; color: #f4f2ed; padding: 32px 48px; margin-top: 48px; }
+.choose h2 { font: 800 34px/1 "Big Shoulders", sans-serif; margin: 0 0 8px; }
+.choose ul { margin: 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<main class="doc">
+<header>
+  <h1>Civillion: two design directions</h1>
+  <p>Phase 2 of the redesign. Both directions keep the tower concept, the tier names and the six tier colours, and both put the answer bank on the stage with the building behind it: you answer, the bank clears, the building goes up, the bank comes back. They differ in how the world is drawn and how the interface speaks.</p>
+  <p>Everything below is static. Scenes are drawn from code with seeded randomness; the animation for each direction is described in its motion notes and will be built in Phase 6.</p>
+</header>
+
+<!-- ======================= DIRECTION A ======================= -->
+<section class="dir dir-a" id="a">
+  <h2 class="dirname">Direction A · Title block</h2>
+  <p class="lede">The drawing set comes to life.</p>
+  <p class="concept">An engineering elevation drawing that you build into: precise linework, honest materials, datum lines for every landmark, and one safety-orange signal for what matters. Daylight first; dark mode is the same sheet at night with the site lights on.</p>
+
+  <div class="grid">
+    <div class="span-12">
+      <h3 class="sec-h">References and what we borrow</h3>
+      <ul class="refs">
+        <li><b>Steel shop drawing title block</b><span>Boxed fields with a small label over each value, hairline rules and right-aligned numbers. Used for the HUD (round, height, points) and every data screen.</span></li>
+        <li><b>ANSI Z535 safety sign</b><span>A signal band in the tier colour carries the tier name; the message panel below says the answer and the points. This is the tier reveal.</span></li>
+        <li><b>Architectural elevation</b><span>Dash-dot datum lines with “EL +186′” level marks for landmarks, hatched ground and outline-first buildings. This is the scene.</span></li>
+      </ul>
+    </div>
+
+    <div class="span-7">
+      <h3 class="sec-h">Type · Big Shoulders (display) + Public Sans (text and numbers)</h3>
+      <div class="spec">
+        <span class="k">72 · num</span><span class="t-8">1,240 ft</span>
+        <span class="k">48 · display</span><span class="t-7">Name a type of retaining wall</span>
+        <span class="k">34 · display</span><span class="t-6">Topped out at 1,240 ft</span>
+        <span class="k">26 · display</span><span class="t-5">Review: rarest first</span>
+        <span class="k">20 · text</span><span class="t-4">Counterfort wall: almost nobody says this.</span>
+        <span class="k">16 · text</span><span class="t-3">One answer per prompt. Rarer answers score more; misses cost nothing but time.</span>
+        <span class="k">14 · text</span><span class="t-2">Daily #3 · 17 Dec 2026 · next in 04:12:09</span>
+        <span class="k">12 · label</span><span class="t-1">Height · Points · Round</span>
+      </div>
+      <p class="t-2" style="color:var(--ink-2)">Big Shoulders was drawn for Chicago’s city signage, which suits a skyline game. Its digits aren’t fixed-width, so every live number (timer, height, score) uses Public Sans with tabular figures. Sentence case everywhere; no tracked capitals except the safety sign’s signal word, as on a real sign.</p>
+    </div>
+    <div class="span-5">
+      <h3 class="sec-h">Colour · light / dark</h3>
+      <div class="swatches" id="sw-a"></div>
+      <div class="swatches dark" id="sw-a-dark" style="margin-top:8px;padding:8px;background:var(--bg)"></div>
+    </div>
+
+    <div class="span-4">
+      <h3 class="sec-h">Spacing (4 px base)</h3>
+      <div class="scales" id="sp-a"></div>
+    </div>
+    <div class="span-4">
+      <h3 class="sec-h">Radii · elevation</h3>
+      <div class="radii"><div style="border-radius:var(--r1)">2</div><div style="border-radius:var(--r2)">4</div><div style="border-radius:var(--r3)">8</div></div>
+      <div class="elev" style="margin-top:16px"><div style="box-shadow:var(--e1)">e1 rule</div><div style="box-shadow:var(--e2)">e2 lifted</div></div>
+    </div>
+    <div class="span-4">
+      <h3 class="sec-h">Motion</h3>
+      <ul class="motion">
+        <li>UI 120–200 ms, ease-ui; reveals 400–600 ms, ease-build.</li>
+        <li>On a correct answer the bank slides down and fades (200 ms). New floors draw in as linework first, then glazing fills (600 ms). The sign swings in on its post (400 ms).</li>
+        <li>Ambient: clouds drift, a crane trolley runs while you type, birds cross from 300 ft, a plane from 1,000 ft. All of it stops under reduced motion; floors then appear in one step.</li>
+      </ul>
+    </div>
+
+    <div class="span-12">
+      <h3 class="sec-h">Components</h3>
+      <div class="grid">
+        <div class="span-4" style="display:grid;gap:16px;align-content:start">
+          <div class="row-wrap"><button class="btn btn-primary">Next prompt</button><button class="btn btn-secondary">Copy result</button><button class="btn btn-ghost">Skip</button></div>
+          <div class="row-wrap"><button class="btn btn-primary focus">Focused</button><button class="btn" disabled>Pick a topic first</button><button class="btn btn-secondary"><i class="spin"></i>Saving</button></div>
+          <div class="field"><label for="ia1">Your answer</label><input id="ia1" class="input is-focus" value="Counterfort" /><span class="help">Enter to submit · Esc to clear</span></div>
+          <div class="field"><input class="input is-error" value="zzqq" aria-label="Your answer" /><span class="help bad">Not on our list. Try another.</span></div>
+          <div class="row-wrap"><span class="toggle on"><i class="box"></i>Geotechnical</span><span class="toggle on"><i class="box"></i>Fluids</span><span class="toggle"><i class="box"></i>Surveying</span></div>
+        </div>
+        <div class="span-4" style="display:grid;gap:16px;align-content:start">
+          <div class="row-wrap" id="tiers-a"></div>
+          <div class="timer"><div class="track"><div class="fill" style="width:72%"></div></div><span class="secs">18</span></div>
+          <div class="timer urgent"><div class="track"><div class="fill" style="width:14%"></div></div><span class="secs">4</span></div>
+          <div class="ticks"><i style="background:var(--t5)"></i><i style="background:var(--t0)"></i><i style="background:var(--ink-3)"></i><i class="cur"></i><i></i><i></i><i></i></div>
+          <div class="row-wrap" style="gap:24px"><div class="readout"><span class="lab">Height</span><span class="val">1,240<small>ft</small></span></div><div class="readout"><span class="lab">Points</span><span class="val">310</span></div><div class="readout"><span class="lab">Prompt</span><span class="val">4<small>of 7</small></span></div></div>
+        </div>
+        <div class="span-4" style="display:grid;gap:16px;align-content:start">
+          <div class="list" id="list-a"></div>
+          <div class="panel"><div class="t-1" style="color:var(--ink-3)">Leaderboard · Daily #3</div><div id="lb-a"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="span-12">
+      <h3 class="sec-h">Play screen · 390 px answering, 390 px with keyboard, 390 px after a tier-5 answer, 390 px at night, 1280 px</h3>
+      <div class="mocks" id="mocks-a"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= DIRECTION B ======================= -->
+<section class="dir dir-b" id="b">
+  <h2 class="dirname">Direction B · Topping out</h2>
+  <p class="lede">Golden hour, the crane lights come on.</p>
+  <p class="concept">The city at dusk as a scoreboard: a painted skyline that lights up as you climb, big stadium numerals for height and points, and one sodium-amber accent like the streetlights below. Dark first; light mode is first light on the same skyline.</p>
+
+  <div class="grid">
+    <div class="span-12">
+      <h3 class="sec-h">References and what we borrow</h3>
+      <ul class="refs">
+        <li><b>Stadium LED scoreboard</b><span>Heavy condensed numerals with fixed-width digits that count up without jitter. Used for height, points and the reveal.</span></li>
+        <li><b>Split-flap departures board</b><span>Dense rows in fixed columns that flip in one after another. Used for the review list, leaderboards and the party’s answer log.</span></li>
+        <li><b>Night construction photography</b><span>Warm window light against a cooling sky, the red obstruction light on the crane jib, sodium amber on the street. This is the scene and the palette.</span></li>
+      </ul>
+    </div>
+
+    <div class="span-7">
+      <h3 class="sec-h">Type · Archivo (display and numbers, width axis) + Atkinson Hyperlegible Next (text)</h3>
+      <div class="spec">
+        <span class="k">72 · num</span><span class="t-8">1,240 ft</span>
+        <span class="k">48 · display</span><span class="t-7">Name a type of retaining wall</span>
+        <span class="k">34 · display</span><span class="t-6">Topped out at 1,240 ft</span>
+        <span class="k">26 · display</span><span class="t-5">Review: rarest first</span>
+        <span class="k">20 · text</span><span class="t-4">Counterfort wall: almost nobody says this.</span>
+        <span class="k">16 · text</span><span class="t-3">One answer per prompt. Rarer answers score more; misses cost nothing but time.</span>
+        <span class="k">14 · text</span><span class="t-2">Daily #3 · 17 Dec 2026 · next in 04:12:09</span>
+        <span class="k">12 · label</span><span class="t-1">Height · Points · Round</span>
+      </div>
+      <p class="t-2" style="color:var(--ink-2)">One display family at two widths: condensed (75%) for prompts and headings, near-normal (85–100%) for numerals, all tabular. Atkinson Hyperlegible was designed for low-vision readers; it keeps 1/l/I and 0/O apart, which matters for answers like “R-22” or “Type I”.</p>
+    </div>
+    <div class="span-5">
+      <h3 class="sec-h">Colour · dark / light</h3>
+      <div class="swatches" id="sw-b"></div>
+      <div class="swatches light" id="sw-b-light" style="margin-top:8px;padding:8px;background:var(--bg)"></div>
+    </div>
+
+    <div class="span-4">
+      <h3 class="sec-h">Spacing (4 px base)</h3>
+      <div class="scales" id="sp-b"></div>
+    </div>
+    <div class="span-4">
+      <h3 class="sec-h">Radii · elevation</h3>
+      <div class="radii"><div style="border-radius:var(--r1)">2</div><div style="border-radius:var(--r2)">6</div><div style="border-radius:var(--r3)">12</div></div>
+      <div class="elev" style="margin-top:16px"><div style="box-shadow:var(--e1)">e1 rule</div><div style="box-shadow:var(--e2)">e2 lifted</div></div>
+    </div>
+    <div class="span-4">
+      <h3 class="sec-h">Motion</h3>
+      <ul class="motion">
+        <li>UI 120–200 ms, ease-ui; reveals 400–600 ms, ease-build.</li>
+        <li>On a correct answer the bank dims and lifts away (200 ms), floors rise with their windows switching on in a quick ripple (600 ms), and the numerals count up on the board (400 ms).</li>
+        <li>Ambient: the sky deepens a little with every prompt, windows flicker on across the skyline, the jib’s red light blinks, birds wheel past mid-height. All of it stops under reduced motion.</li>
+      </ul>
+    </div>
+
+    <div class="span-12">
+      <h3 class="sec-h">Components</h3>
+      <div class="grid">
+        <div class="span-4" style="display:grid;gap:16px;align-content:start">
+          <div class="row-wrap"><button class="btn btn-primary">Next prompt</button><button class="btn btn-secondary">Copy result</button><button class="btn btn-ghost">Skip</button></div>
+          <div class="row-wrap"><button class="btn btn-primary focus">Focused</button><button class="btn" disabled>Pick a topic first</button><button class="btn btn-secondary"><i class="spin"></i>Saving</button></div>
+          <div class="field"><label for="ib1">Your answer</label><input id="ib1" class="input is-focus" value="Counterfort" /><span class="help">Enter to submit · Esc to clear</span></div>
+          <div class="field"><input class="input is-error" value="zzqq" aria-label="Your answer" /><span class="help bad">Not on our list. Try another.</span></div>
+          <div class="row-wrap"><span class="toggle on"><i class="box"></i>Geotechnical</span><span class="toggle on"><i class="box"></i>Fluids</span><span class="toggle"><i class="box"></i>Surveying</span></div>
+        </div>
+        <div class="span-4" style="display:grid;gap:16px;align-content:start">
+          <div class="row-wrap" id="tiers-b"></div>
+          <div class="timer"><div class="track"><div class="fill" style="width:72%"></div></div><span class="secs">18</span></div>
+          <div class="timer urgent"><div class="track"><div class="fill" style="width:14%"></div></div><span class="secs">4</span></div>
+          <div class="ticks"><i style="background:var(--t5)"></i><i style="background:var(--t0)"></i><i style="background:var(--ink-3)"></i><i class="cur"></i><i></i><i></i><i></i></div>
+          <div class="row-wrap" style="gap:24px"><div class="readout"><span class="lab">Height</span><span class="val">1,240<small>ft</small></span></div><div class="readout"><span class="lab">Points</span><span class="val">310</span></div><div class="readout"><span class="lab">Prompt</span><span class="val">4<small>of 7</small></span></div></div>
+        </div>
+        <div class="span-4" style="display:grid;gap:16px;align-content:start">
+          <div class="list" id="list-b"></div>
+          <div class="panel"><div class="t-1" style="color:var(--ink-3)">Leaderboard · Daily #3</div><div id="lb-b"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="span-12">
+      <h3 class="sec-h">Play screen · 390 px answering, 390 px with keyboard, 390 px after a tier-5 answer, 390 px in light mode, 1280 px</h3>
+      <div class="mocks" id="mocks-b"></div>
+    </div>
+  </div>
+</section>
+
+<section class="choose">
+  <h2>What I need from you</h2>
+  <ul>
+    <li>Pick A or B, or a mix (for example A’s drawn world with B’s scoreboard numerals).</li>
+    <li>Say anything that feels off: a colour, a typeface, the sign versus the board, how busy the scene is.</li>
+  </ul>
+</section>
+</main>
+
+<script>
+{
+// ---------------- data ----------------
+const PAL = {
+  "a-light": { skyTop: "#d6e6f1", skyBot: "#f4f2ed", far: "#dfe3e5", mid: "#c9d1d7", near: "#aeb9c2", line: "#2a3138", lineSoft: "#7f8b95", glass: "#b9d3e4", glass2: "#86aecb", lit: "#b9d3e4", frame: "#2a3138", concrete: "#d8d2c6", crane: "#e2561a", ground: "#c9c2b4", groundLine: "#2a3138", cloud: "#ffffff", cloudLine: "#9aa9b6", bird: "#2a3138", datum: "#7f8b95", datumText: "#4a525a", hatch: "#8d8577", light: "#e2561a", stars: false, glow: null },
+  "a-dark": { skyTop: "#0f1820", skyBot: "#1a2530", far: "#16212b", mid: "#1b2732", near: "#223040", line: "#8ea2b4", lineSoft: "#4d6173", glass: "#1d2c3a", glass2: "#28394a", lit: "#f2c76b", frame: "#8ea2b4", concrete: "#2a3743", crane: "#ff7a3d", ground: "#151d25", groundLine: "#8ea2b4", cloud: "#1a2633", cloudLine: "#3e5163", bird: "#8ea2b4", datum: "#4d6173", datumText: "#b7c1ca", hatch: "#3a4a59", light: "#ff4d4d", stars: true, glow: null },
+  "b-dark": { skyTop: "#0f1e36", skyMid: "#2c4868", skyBot: "#d9925c", far: "#405670", mid: "#2b3d54", near: "#1a2638", line: "#0c131c", lineSoft: "#0c131c", glass: "#22344a", glass2: "#2d4560", lit: "#ffc96b", frame: "#0c131c", concrete: "#3a4a5c", crane: "#ffb23f", ground: "#0d141d", groundLine: "#05090e", cloud: "#3a5478", cloudLine: null, cloudWarm: "#c9895f", bird: "#0c131c", datum: "#8fa2b6", datumText: "#d6dee6", hatch: null, light: "#ff3b30", stars: true, glow: "#ffc27a" },
+  "b-light": { skyTop: "#b9d6ec", skyMid: "#d9e6ef", skyBot: "#fbe3c6", far: "#cdd7e0", mid: "#b2c1cf", near: "#93a5b6", line: "#22303f", lineSoft: "#22303f", glass: "#a9c9df", glass2: "#7ea6c4", lit: "#a9c9df", frame: "#22303f", concrete: "#d9d4cb", crane: "#e89a0c", ground: "#7d766a", groundLine: "#22303f", cloud: "#ffffff", cloudLine: null, cloudWarm: "#f4d9bd", bird: "#22303f", datum: "#5b6875", datumText: "#2b3846", hatch: null, light: "#ff3b30", stars: false, glow: null },
+};
+const SWATCH = {
+  a: [["--bg", "Paper", "page"], ["--bg-2", "Paper shade", "wells"], ["--rule", "Rule", "hairlines"], ["--rule-strong", "Line", "outlines, inputs"], ["--ink", "Ink", "text, primary button"], ["--ink-2", "Ink 2", "secondary text"], ["--accent", "Safety orange", "the one accent"], ["--accent-text", "Orange text", "accent as text"], ["--focus", "Focus", "focus ring"], ["--good", "Good", "status"], ["--bad", "Bad", "errors, urgent"]],
+};
+SWATCH.b = SWATCH.a.map((r) => (r[0] === "--accent" ? ["--accent", "Sodium amber", "the one accent"] : r[0] === "--accent-text" ? ["--accent-text", "Amber text", "accent as text"] : r[0] === "--bg" ? ["--bg", "Page", "background"] : r[0] === "--bg-2" ? ["--bg-2", "Page shade", "wells"] : r));
+const TIERS = [["Engineering Student", 10], ["Overdesigned", 15], ["Engineer in Training", 30], ["Mid-Level Engineer", 60], ["Professional Engineer", 85], ["Principal Engineer", 100]];
+const REVIEW = [[5, "Counterfort wall", "Cantilever wall stiffened by rear buttresses", false], [4, "Crib wall", "Interlocking timber or precast boxes filled with soil", false], [3, "Soil nail wall", "", true], [1, "Sheet pile wall", "", false], [0, "Gravity wall", "", false]];
+const LB = [[1, "Gus Gusset", "1,520"], [2, "You", "1,320", true], [3, "Mo Moment", "1,260"], [4, "Tom Truss", "980"]];
+
+// ---------------- helpers ----------------
+const $ = (id) => document.getElementById(id);
+function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+const fmt = (n) => Math.round(n).toLocaleString("en-US");
+
+function swatches(dir) {
+  for (const [id, cls] of [[`sw-${dir}`, ""], [dir === "a" ? "sw-a-dark" : "sw-b-light", ""]]) {
+    const el = $(id);
+    const cs = getComputedStyle(el);
+    el.innerHTML = SWATCH[dir].map(([v, n, role]) => `<div class="sw"><i style="background:var(${v})"></i><div><b>${n}</b><br><code>${cs.getPropertyValue(v).trim()}</code><br>${role}</div></div>`).join("");
+  }
+}
+function scales(dir) {
+  $(`sp-${dir}`).innerHTML = [4, 8, 12, 16, 24, 32, 48, 64, 96].map((n) => `<div class="scale-row"><span>${n} px</span><i style="width:${n * 2}px"></i></div>`).join("");
+}
+function tiers(dir) {
+  $(`tiers-${dir}`).innerHTML = TIERS.map(([n, p], i) => `<span class="tier t${i}">${n} <span class="pts">${p}</span></span>`).join("") + `<span class="tier miss">No answer <span class="pts">0</span></span>`;
+}
+function lists(dir) {
+  $(`list-${dir}`).innerHTML = REVIEW.map(([t, n, note, mine]) => `<div class="lrow ${mine ? "mine" : ""}"><i class="bar" style="background:var(--t${t})"></i><span class="name">${n}${mine ? " <span style='font-weight:400;color:var(--ink-2)'>· yours</span>" : ""}<span class="note">${note}</span></span><span class="tl">${TIERS[t][0]}<br><span class="num">${TIERS[t][1]} pts</span></span></div>`).join("");
+  $(`lb-${dir}`).innerHTML = LB.map(([r, n, h, me]) => `<div class="lb ${me ? "me" : ""}"><span class="rk">${r}</span><span>${n}</span><span class="ht">${h} ft</span></div>`).join("");
+}
+
+// ---------------- the scene ----------------
+// Draws the city and the player's tower. Units: ppf = pixels per foot. groundY = street level in px.
+function scene({ w, h, pal, dir, ft, ppf, towerCx, groundY, seed = 7, markers = [], crane = true, birdsAt = null, plane = false, clearY = 0, cloudBox = null, keepLow = null }) {
+  // keepLow: [xEnd, yMin]; background buildings left of xEnd stay below yMin (the desktop bank column).
+  // clearY: the stage keeps labels, clouds and birds below this line so the answer bank always reads cleanly.
+  const P = PAL[pal];
+  const r = rng(seed);
+  const out = [];
+  const id = `g${seed}${w}${pal}`.replace(/[^a-z0-9]/gi, "");
+  // sky
+  out.push(`<defs><linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${P.skyTop}"/>${P.skyMid ? `<stop offset="0.62" stop-color="${P.skyMid}"/>` : ""}<stop offset="1" stop-color="${P.skyBot}"/></linearGradient>`);
+  if (P.hatch) out.push(`<pattern id="${id}h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="${P.hatch}" stroke-width="1"/></pattern>`);
+  out.push(`</defs><rect width="${w}" height="${groundY}" fill="url(#${id}s)"/>`);
+  if (P.stars) for (let i = 0; i < Math.round(w / 9); i++) out.push(`<circle cx="${(r() * w).toFixed(1)}" cy="${(r() * groundY * 0.45).toFixed(1)}" r="${(0.4 + r() * 0.8).toFixed(2)}" fill="#ffffff" opacity="${(0.25 + r() * 0.5).toFixed(2)}"/>`);
+  if (P.glow) out.push(`<ellipse cx="${w * 0.18}" cy="${groundY}" rx="${w * 0.7}" ry="${groundY * 0.18}" fill="${P.glow}" opacity="0.22"/>`);
+  // clouds
+  const cloud = (cx, cy, s) => {
+    const d = `M${cx - 46 * s} ${cy} a${14 * s} ${14 * s} 0 0 1 ${22 * s} ${-12 * s} a${18 * s} ${18 * s} 0 0 1 ${34 * s} ${-6 * s} a${15 * s} ${15 * s} 0 0 1 ${26 * s} ${10 * s} a${10 * s} ${10 * s} 0 0 1 ${12 * s} ${8 * s} z`;
+    if (dir === "a") return `<path d="${d}" fill="${P.cloud}" stroke="${P.cloudLine}" stroke-width="1"/>`;
+    return `<path d="${d}" fill="${P.cloud}" opacity="0.9"/><path d="M${cx - 44 * s} ${cy} h${92 * s}" stroke="${P.cloudWarm}" stroke-width="${2.5 * s}" stroke-linecap="round" opacity="0.8"/>`;
+  };
+  const cb = cloudBox ?? [0, w, clearY + 40, clearY + 40 + (groundY - clearY) * 0.3];
+  for (let i = 0; i < 3; i++) out.push(cloud(cb[0] + (cb[1] - cb[0]) * (0.15 + 0.33 * i + r() * 0.08), cb[2] + r() * (cb[3] - cb[2]), 0.6 + r() * 0.5));
+  // skyline layers (far → near)
+  const layers = [[P.far, 0.42, 0.75], [P.mid, 0.3, 0.88], [P.near, 0.2, 1]];
+  for (const [fill, hmax, lightP] of layers) {
+    let x = -10;
+    while (x < w) {
+      const bw = 18 + r() * 46;
+      let bh = (0.05 + r() * hmax) * groundY * 0.9;
+      if (keepLow && x < keepLow[0]) bh = Math.min(bh, groundY - keepLow[1]);
+      const y = groundY - bh;
+      if (dir === "a") out.push(`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" fill="${fill}" stroke="${P.lineSoft}" stroke-width="0.75"/>`);
+      else out.push(`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" fill="${fill}"/>`);
+      if (r() < 0.25) out.push(`<rect x="${(x + bw * 0.4).toFixed(1)}" y="${(y - 10).toFixed(1)}" width="2" height="10" fill="${dir === "a" ? P.lineSoft : fill}"/>`);
+      if (P.lit !== P.glass && lightP > 0.8) for (let wy = y + 6; wy < groundY - 6; wy += 7) for (let wx = x + 4; wx < x + bw - 4; wx += 6) if (r() < 0.16) out.push(`<rect x="${wx.toFixed(1)}" y="${wy.toFixed(1)}" width="2.4" height="3" fill="${P.lit}" opacity="${(0.5 + r() * 0.5).toFixed(2)}"/>`);
+      x += bw + 2 + r() * 8;
+    }
+  }
+  // datum lines for landmarks (elevation marks), labelled beside the tower like level marks on an elevation
+  const bwE = Math.min(Math.max(w * 0.24, 84), 168);
+  const lx = towerCx - bwE / 2 - 26;
+  for (const m of markers) {
+    const y = groundY - m.ft * ppf;
+    if (y < 40 || y > groundY - 12) continue;
+    const passed = ft >= m.ft;
+    if (y < clearY + 16) { out.push(`<line x1="0" x2="${w}" y1="${y}" y2="${y}" stroke="${P.datum}" stroke-width="1" stroke-dasharray="2 6" opacity="0.35"/>`); continue; }
+    if (dir === "a") {
+      out.push(`<line x1="0" x2="${w}" y1="${y}" y2="${y}" stroke="${P.datum}" stroke-width="1" stroke-dasharray="14 3 2 3"/>`);
+      out.push(`<path d="M${lx + 8} ${y} l5 -7 h-10 z" fill="${passed ? P.crane : P.skyBot}" stroke="${P.datumText}" stroke-width="1"/>`);
+      out.push(`<text x="${lx}" y="${y - 3}" text-anchor="end" font-family="Public Sans" font-size="11" font-weight="600" fill="${P.datumText}" style="font-variant-numeric:tabular-nums" paint-order="stroke" stroke="${P.skyBot}" stroke-width="3">${m.name}  EL +${fmt(m.ft)}′</text>`);
+    } else {
+      out.push(`<line x1="0" x2="${w}" y1="${y}" y2="${y}" stroke="${P.datum}" stroke-width="1" stroke-dasharray="2 4" opacity="0.8"/>`);
+      out.push(`<text x="${lx + 12}" y="${y - 4}" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="11" font-weight="700" fill="${P.datumText}" opacity="${passed ? 0.7 : 1}">${m.name} · ${fmt(m.ft)} ft</text>`);
+    }
+  }
+  // the tower
+  const bh = ft * ppf;
+  const top = groundY - bh;
+  const bw = Math.min(Math.max(w * 0.24, 84), 168);
+  const x0 = towerCx - bw / 2;
+  const floorPx = 13 * ppf;
+  const frameFloors = 2;
+  const frameH = Math.min(bh * 0.2, floorPx * frameFloors);
+  const podH = Math.min(bh, Math.max(floorPx * 3, 18));
+  const bays = 8;
+  const bayW = bw / bays;
+  // curtain wall
+  const wallTop = top + frameH;
+  out.push(`<rect x="${x0}" y="${wallTop}" width="${bw}" height="${Math.max(0, groundY - podH - wallTop)}" fill="${P.glass}"/>`);
+  // window lights / glazing tone per bay and floor
+  const fstep = floorPx < 3 ? Math.ceil(3 / floorPx) : 1;
+  for (let fy = groundY - podH - floorPx * fstep; fy > wallTop; fy -= floorPx * fstep) {
+    for (let b = 0; b < bays; b++) {
+      const lit = P.lit !== P.glass && r() < 0.42;
+      const tone = lit ? P.lit : r() < 0.3 ? P.glass2 : null;
+      if (tone) out.push(`<rect x="${(x0 + b * bayW + 1).toFixed(1)}" y="${(fy + 1).toFixed(1)}" width="${(bayW - 2).toFixed(1)}" height="${Math.max(1, floorPx * fstep - 2).toFixed(1)}" fill="${tone}" opacity="${lit ? 0.95 : 0.6}"/>`);
+    }
+    out.push(`<line x1="${x0}" x2="${x0 + bw}" y1="${fy.toFixed(1)}" y2="${fy.toFixed(1)}" stroke="${P.frame}" stroke-width="${dir === "a" ? 0.8 : 0.6}" opacity="${dir === "a" ? 0.9 : 0.55}"/>`);
+  }
+  for (let b = 1; b < bays; b++) out.push(`<line x1="${(x0 + b * bayW).toFixed(1)}" x2="${(x0 + b * bayW).toFixed(1)}" y1="${wallTop}" y2="${groundY - podH}" stroke="${P.frame}" stroke-width="${b % 2 ? 0.6 : 1.2}" opacity="${dir === "a" ? 0.85 : 0.5}"/>`);
+  out.push(`<rect x="${x0}" y="${wallTop}" width="${bw}" height="${Math.max(0, groundY - podH - wallTop)}" fill="none" stroke="${P.frame}" stroke-width="2"/>`);
+  // exposed steel frame on the top floors (still being built)
+  if (frameH > 6) {
+    for (let b = 0; b <= bays; b += 2) out.push(`<line x1="${x0 + b * bayW}" x2="${x0 + b * bayW}" y1="${top}" y2="${wallTop}" stroke="${P.frame}" stroke-width="2.4"/>`);
+    for (let k = 0; k <= frameFloors; k++) {
+      const yy = top + (frameH * k) / frameFloors;
+      out.push(`<line x1="${x0}" x2="${x0 + bw}" y1="${yy}" y2="${yy}" stroke="${P.frame}" stroke-width="${k === frameFloors ? 3 : 2}"/>`);
+    }
+    out.push(`<path d="M${x0 + 2 * bayW} ${top} L${x0 + 4 * bayW} ${top + frameH / frameFloors} M${x0 + 4 * bayW} ${top} L${x0 + 2 * bayW} ${top + frameH / frameFloors}" stroke="${P.frame}" stroke-width="1.2"/>`);
+    out.push(`<rect x="${x0 + bayW * 6}" y="${top - 3}" width="${bayW * 1.6}" height="3" fill="${P.crane}"/>`);
+  }
+  // podium and street
+  out.push(`<rect x="${x0 - 14}" y="${groundY - podH}" width="${bw + 28}" height="${podH}" fill="${P.concrete}" stroke="${P.frame}" stroke-width="1.5"/>`);
+  out.push(`<rect x="${x0 - 6}" y="${groundY - podH * 0.66}" width="${bw + 12}" height="${podH * 0.42}" fill="${P.lit !== P.glass ? P.lit : P.glass}" opacity="${P.lit !== P.glass ? 0.75 : 0.95}"/>`);
+  out.push(`<rect x="${x0 - 18}" y="${groundY - podH}" width="${bw + 36}" height="3" fill="${P.frame}"/>`);
+  // tower crane (climbs with the building)
+  if (crane) {
+    const mx = x0 + bw * 0.38;
+    const mastH = Math.max(46, Math.min(90, h * 0.09));
+    const jt = top - mastH;
+    const jib = Math.min(w - mx - 12, bw * 1.9);
+    const cj = bw * 0.55;
+    const c = P.crane;
+    out.push(`<g stroke="${c}" fill="none" stroke-width="1.6">`);
+    out.push(`<line x1="${mx - 4}" y1="${top}" x2="${mx - 4}" y2="${jt}"/><line x1="${mx + 4}" y1="${top}" x2="${mx + 4}" y2="${jt}"/>`);
+    let zz = `M${mx - 4} ${top}`;
+    for (let yy = top, s = 1; yy > jt + 6; yy -= 8, s = -s) zz += ` L${mx + 4 * s} ${yy - 8}`;
+    out.push(`<path d="${zz}" stroke-width="1"/>`);
+    out.push(`<line x1="${mx - cj}" y1="${jt}" x2="${mx + jib}" y2="${jt}" stroke-width="2.2"/><line x1="${mx - cj}" y1="${jt + 6}" x2="${mx + jib}" y2="${jt + 6}" stroke-width="1.2"/>`);
+    let lat = "";
+    for (let xx = mx + 8, s = 0; xx < mx + jib - 4; xx += 9, s ^= 1) lat += `M${xx} ${jt + (s ? 0 : 6)} L${xx + 9} ${jt + (s ? 6 : 0)} `;
+    out.push(`<path d="${lat}" stroke-width="0.8"/>`);
+    out.push(`<path d="M${mx} ${jt - 18} L${mx + jib * 0.55} ${jt} M${mx} ${jt - 18} L${mx - cj} ${jt}" stroke-width="1"/><line x1="${mx}" y1="${jt}" x2="${mx}" y2="${jt - 18}" stroke-width="2"/>`);
+    out.push(`</g>`);
+    out.push(`<rect x="${mx - cj}" y="${jt + 2}" width="${cj * 0.35}" height="10" fill="${dir === "a" ? P.frame : P.frame}"/>`);
+    out.push(`<rect x="${mx - 10}" y="${jt + 6}" width="10" height="8" fill="${c}"/>`);
+    const tx = mx + jib * 0.68;
+    const hookY = jt + Math.min(mastH * 0.9, 70);
+    out.push(`<rect x="${tx - 4}" y="${jt + 5}" width="8" height="4" fill="${P.frame}"/><line x1="${tx}" y1="${jt + 9}" x2="${tx}" y2="${hookY}" stroke="${P.frame}" stroke-width="0.8"/>`);
+    out.push(`<path d="M${tx - 16} ${hookY} h32 M${tx - 16} ${hookY + 5} h32 M${tx} ${hookY} v5" stroke="${P.frame}" stroke-width="1.6"/>`);
+    out.push(`<circle cx="${mx + jib}" cy="${jt}" r="2.6" fill="${P.light}"/><circle cx="${mx}" cy="${jt - 18}" r="2.6" fill="${P.light}"/>`);
+  }
+  // birds and a plane by altitude
+  if (birdsAt != null) {
+    const by = Math.max(clearY + 30, groundY - birdsAt * ppf);
+    for (let i = 0; i < 5; i++) {
+      const bx = Math.max(16, towerCx - bwE / 2 - 120) + i * 14 + r() * 18;
+      const yy = by + r() * 26 - 13;
+      const s = 3 + r() * 2;
+      out.push(`<path d="M${bx - s} ${yy - s * 0.6} Q${bx - s * 0.4} ${yy - s * 0.9} ${bx} ${yy} Q${bx + s * 0.4} ${yy - s * 0.9} ${bx + s} ${yy - s * 0.6}" fill="none" stroke="${P.bird}" stroke-width="1.3" stroke-linecap="round"/>`);
+    }
+  }
+  if (plane) out.push(`<g fill="${P.bird}" opacity="0.8"><path d="M${w * 0.8} 70 l26 -2 l4 -4 l3 0 l-2 4 l8 0 l3 3 l-3 1 l-8 0 l2 5 l-3 0 l-5 -5 l-25 0 z"/></g>`);
+  // ground
+  out.push(`<rect x="0" y="${groundY}" width="${w}" height="${Math.max(0, h - groundY)}" fill="${P.ground}"/>`);
+  if (P.hatch && h - groundY > 3) out.push(`<rect x="0" y="${groundY + 3}" width="${w}" height="${h - groundY - 3}" fill="url(#${id}h)"/>`);
+  out.push(`<rect x="0" y="${groundY}" width="${w}" height="2" fill="${P.groundLine}"/>`);
+  // site hoarding at the base
+  out.push(`<rect x="${x0 - 40}" y="${groundY - 9}" width="${bw + 80}" height="9" fill="${dir === "a" ? P.concrete : P.near}" stroke="${P.frame}" stroke-width="0.8"/>`);
+  for (let i = 0; i < 6; i++) out.push(`<rect x="${x0 - 36 + i * ((bw + 72) / 6)}" y="${groundY - 7}" width="${(bw + 72) / 12}" height="5" fill="${P.crane}" opacity="0.85"/>`);
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${out.join("")}</svg>`;
+}
+
+const MARKS = [{ ft: 186, name: "Leaning Tower of Pisa" }, { ft: 316, name: "Big Ben" }, { ft: 440, name: "Sydney Harbour Bridge" }, { ft: 630, name: "Gateway Arch" }, { ft: 1046, name: "Chrysler Building" }, { ft: 1250, name: "Empire State Building" }];
+
+function hud(dir, ftv, pts, idx) {
+  return `<div class="hud"><span class="mark">Civil<b>lion</b></span><span class="where">Practice · prompt ${idx} of 7</span><span class="height"><span class="v">${fmt(ftv)}<small>ft</small></span><br><span class="p">${pts} pts</span></span></div>
+  <div style="padding:0 16px"><div class="ticks"><i style="background:var(--t5)"></i><i style="background:var(--t0)"></i><i style="background:var(--ink-3)"></i><i class="cur"></i><i></i><i></i><i></i></div></div>`;
+}
+function bankHtml(desk = false) {
+  return `<div class="bank"><div class="timer"><div class="track"><div class="fill" style="width:68%"></div></div><span class="secs">17</span></div>
+  <span class="meta">Geotechnical · FE level</span>
+  <h4 class="prompt">Name a type of retaining wall</h4>
+  <form onsubmit="return false"><input class="input is-focus" value="Counterf" aria-label="Your answer" /><button class="btn btn-primary">Submit</button></form>
+  <div class="under"><span>Rarer answers score more.</span><button class="btn btn-ghost" style="min-height:44px">Skip</button></div></div>`;
+}
+
+function mocks(dir) {
+  const host = $(`mocks-${dir}`);
+  const base = dir === "a" ? "a-light" : "b-dark";
+  const alt = dir === "a" ? "a-dark" : "b-light";
+  const altCls = dir === "a" ? "dark" : "light";
+  const W = 390, H = 844;
+  const items = [];
+  // 1 answering
+  items.push({ cap: "Answering. The bank sits in open sky above the tower; the tower is always in view.", w: W, h: H, cls: "", svg: scene({ w: W, h: H, pal: base, dir, ft: 340, ppf: 0.62, towerCx: W * 0.64, groundY: H - 56, seed: 11, markers: MARKS, birdsAt: 290, clearY: 330 }), html: hud(dir, 340, 85, 4) + bankHtml() });
+  // 2 keyboard open
+  items.push({ cap: "Keyboard open (~300 px). Prompt, timer and input stay above it; the tower top stays visible.", w: W, h: H, cls: "", svg: scene({ w: W, h: H - 300, pal: base, dir, ft: 340, ppf: 0.34, towerCx: W * 0.68, groundY: H - 300 - 8, seed: 11, markers: MARKS, birdsAt: 300, clearY: 330, cloudBox: [0, W * 0.45, 360, 400] }), html: hud(dir, 340, 85, 4) + bankHtml() + `<div class="kb">keyboard</div>` });
+  // 3 reveal
+  const sign = dir === "a"
+    ? `<div class="sign-a" style="left:16px;top:150px;--tc:var(--t5);--tci:var(--t5-ink)"><div class="band">Principal Engineer <span>+100</span></div><div class="msg"><b>Counterfort wall</b><span>Almost nobody says this.</span></div></div>`
+    : `<div class="board-b" style="left:16px;top:140px;--tc:var(--t5);--tci:var(--t5-ink)"><div class="pts">+100</div><span class="tn">Principal Engineer</span><div class="an">Counterfort wall</div><div class="bl">Almost nobody says this.</div></div>`;
+  items.push({ cap: "After a tier-5 answer. The bank has cleared, 400 ft of floors went up and the camera followed; the tier reveal is posted beside the new top floor.", w: W, h: H, cls: "", svg: scene({ w: W, h: H, pal: base, dir, ft: 740, ppf: 0.62, towerCx: W * 0.68, groundY: H + 40, seed: 11, markers: MARKS, birdsAt: 520, clearY: 290 }), html: hud(dir, 740, 185, 4).replace("prompt 4", "prompt 4") + sign + `<div class="bottom"><button class="btn btn-primary" style="justify-content:center">Next prompt</button></div>` });
+  // 4 alternate theme
+  items.push({ cap: dir === "a" ? "Dark mode: the same sheet at night, with site lights on." : "Light mode: first light on the same skyline.", w: W, h: H, cls: altCls, svg: scene({ w: W, h: H, pal: alt, dir, ft: 340, ppf: 0.62, towerCx: W * 0.64, groundY: H - 56, seed: 11, markers: MARKS, birdsAt: 290, clearY: 330 }), html: hud(dir, 340, 85, 4) + bankHtml() });
+  host.innerHTML = items.map((m) => `<figure class="mock ${m.cls}" style="margin:0"><div class="frame ${m.cls}" style="width:${m.w}px;height:${m.h}px">${m.svg}<div class="stage">${m.html}</div></div><figcaption style="width:${m.w}px">${m.cap}</figcaption></figure>`).join("");
+  // desktop
+  const DW = 1280, DH = 800;
+  const desk = `<figure class="mock" style="margin:0"><div class="frame desk" style="width:${DW}px;height:${DH}px">${scene({ w: DW, h: DH, pal: base, dir, ft: 520, ppf: 0.95, towerCx: DW * 0.7, groundY: DH - 70, seed: 5, markers: MARKS, birdsAt: 420, cloudBox: [600, 1240, 90, 300], keepLow: [600, 500] })}
+    <div class="stage"><div class="left">${hud(dir, 520, 130, 4).replace('class="hud"', 'class="hud" style="padding:24px 0 0"').replace('<div style="padding:0 16px">', '<div style="padding:8px 0 0">')}${bankHtml(true).replace('class="bank"', 'class="bank" style="padding:96px 0 0"')}</div></div></div>
+    <figcaption>1280 px. The bank holds the left third; the tower and skyline own the rest. Landmarks read as level marks you climb past.</figcaption></figure>`;
+  host.insertAdjacentHTML("beforeend", desk);
+}
+
+for (const d of ["a", "b"]) { swatches(d); scales(d); tiers(d); lists(d); mocks(d); }
+}
+</script>
+</body>
+</html>
