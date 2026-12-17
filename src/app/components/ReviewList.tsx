@@ -3,6 +3,7 @@ import { TIERS } from "../../engine/scoring.ts";
 import { topicInfo } from "../../engine/topics.ts";
 import type { Tier } from "../../engine/types.ts";
 import type { RevealPrompt } from "../lib/round.ts";
+import { ListRow } from "./ListRow.tsx";
 import { TierBadge } from "./TierBadge.tsx";
 
 export interface ReviewItem {
@@ -26,10 +27,13 @@ export function ReviewList({ items }: { items: ReviewItem[] }) {
 function ReviewPrompt({ n, item }: { n: number; item: ReviewItem }) {
   const [open, setOpen] = useState(n === 1);
   const { prompt } = item;
-  const byTier = [5, 4, 3, 2, 1, 0].map((t) => ({ t: t as Tier, answers: prompt.answers.filter((a) => a.tier === t).sort((a, b) => a.name.localeCompare(b.name)) }));
+  const byTier = [5, 4, 3, 2, 1, 0].map((t) => ({
+    t: t as Tier,
+    answers: prompt.answers.filter((a) => a.tier === t).sort((a, b) => a.name.localeCompare(b.name)),
+  }));
   const id = `rv-${prompt.id}`;
   return (
-    <li className="card flat review-item">
+    <li className="card flat review-item" data-testid="review-item">
       <div className="spread">
         <div>
           <div className="kicker">
@@ -40,10 +44,16 @@ function ReviewPrompt({ n, item }: { n: number; item: ReviewItem }) {
             <span className="muted">You:</span>
             {item.yourAnswer ? <strong>{item.yourAnswer}</strong> : <span className="muted">no answer</span>}
             <TierBadge tier={item.yourTier} />
-            {item.judged && <span className="tier tier-miss">Judge-approved</span>}
+            {item.judged && <span className="tag">Judge-approved</span>}
           </div>
         </div>
-        <button type="button" className="btn btn-ghost" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
+        <button
+          type="button"
+          className="btn btn-ghost"
+          aria-expanded={open}
+          aria-controls={id}
+          onClick={() => setOpen(!open)}
+        >
           {open ? "Hide" : "Show"} all {prompt.answers.length}
         </button>
       </div>
@@ -55,13 +65,16 @@ function ReviewPrompt({ n, item }: { n: number; item: ReviewItem }) {
                 <h4 className="review-tier-h">
                   <TierBadge tier={t} />
                 </h4>
-                <ul className="review-answers">
+                <ul className="list review-answers">
                   {answers.map((a) => (
-                    <li key={a.name} className={a.name === item.yourAnswer ? "yours" : ""}>
-                      <span className="ans">{a.name}</span>
-                      {a.name === item.yourAnswer && <span className="sr-only"> (your answer)</span>}
-                      {a.note && <span className="note">{a.note}</span>}
-                    </li>
+                    <ListRow
+                      key={a.name}
+                      tier={t}
+                      name={a.name}
+                      note={a.note}
+                      mine={a.name === item.yourAnswer}
+                      testId="review-answer"
+                    />
                   ))}
                 </ul>
               </section>

@@ -46,7 +46,9 @@ function usePrompt(id: string | null): { prompt: Prompt; cp: CompiledPrompt } | 
 const Hats = ({ p, max }: { p: PartyPlayer; max: number }) => (
   <span className="hats" role="img" aria-label={`${p.lives} of ${max} hard hats`}>
     {Array.from({ length: max }, (_, i) => (
-      <Icon key={i} name="hardhat" size={18} className={i < p.lives ? "hat on" : "hat off"} />
+      <span key={i} className="hat-slot" data-testid="hat" data-on={i < p.lives || undefined}>
+        <Icon name="hardhat" size={18} className={i < p.lives ? "hat on" : "hat off"} />
+      </span>
     ))}
   </span>
 );
@@ -59,8 +61,15 @@ function Seats({ ctrl, s }: { ctrl: PartyController; s: PartyState }) {
         const turn = s.phase === "turn" && s.turnPlayerId === p.id;
         const out = !isAlive(p);
         return (
-          <li key={p.id} className={`seat ${turn ? "turn" : ""} ${out ? "out" : ""}`} aria-current={turn ? "true" : undefined}>
-            <span className="seat-name">
+          <li
+            key={p.id}
+            className={`seat ${turn ? "turn" : ""} ${out ? "out" : ""}`}
+            aria-current={turn ? "true" : undefined}
+            data-testid="seat"
+            data-turn={turn || undefined}
+            data-out={out || undefined}
+          >
+            <span className="seat-name" data-testid="seat-name">
               {p.name}
               {ctrl.me?.id === p.id && <span className="badge">You</span>}
               {ctrl.mode === "online" && s.hostId === p.id && <span className="muted small"> · host</span>}
@@ -84,15 +93,15 @@ function Seats({ ctrl, s }: { ctrl: PartyController; s: PartyState }) {
 
 function AnswerList({ items, title, id }: { items: CompiledAnswer[]; title: string; id: string }) {
   return (
-    <section className="left-list" aria-labelledby={id}>
+    <section className="left-list" aria-labelledby={id} data-testid={id}>
       <h3 id={id} className="kicker">
         {title}
       </h3>
       {items.length ? (
         <ol>
           {items.map((a) => (
-            <li key={a.i}>
-              <span>{a.name}</span>
+            <li key={a.i} data-testid="left-answer">
+              <span data-testid="answer-name">{a.name}</span>
               <TierBadge tier={a.tier} showPoints={false} />
             </li>
           ))}
@@ -120,7 +129,17 @@ function Leftovers({ cp, s }: { cp: CompiledPrompt | null; s: PartyState }) {
   );
 }
 
-function Lobby({ ctrl, s, code, onLeave }: { ctrl: PartyController; s: PartyState; code?: string; onLeave: () => void }) {
+function Lobby({
+  ctrl,
+  s,
+  code,
+  onLeave,
+}: {
+  ctrl: PartyController;
+  s: PartyState;
+  code?: string;
+  onLeave: () => void;
+}) {
   const link = code ? `${location.origin}/party/room/${code}` : "";
   const [copied, setCopied] = useState(false);
   const topics = s.settings.topics.length ? s.settings.topics.map((t) => topicInfo(t).short).join(", ") : "All topics";
@@ -130,7 +149,11 @@ function Lobby({ ctrl, s, code, onLeave }: { ctrl: PartyController; s: PartyStat
       {code && (
         <div className="room-code-box">
           <span className="small muted">Room code</span>
-          <span className="room-code display" aria-label={`Room code ${code.split("").join(" ")}`}>
+          <span
+            className="room-code display"
+            data-testid="room-code"
+            aria-label={`Room code ${code.split("").join(" ")}`}
+          >
             {code}
           </span>
           <button
@@ -164,7 +187,17 @@ function Lobby({ ctrl, s, code, onLeave }: { ctrl: PartyController; s: PartyStat
   );
 }
 
-function Turn({ ctrl, s, cp, prompt }: { ctrl: PartyController; s: PartyState; cp: CompiledPrompt | null; prompt: Prompt | null }) {
+function Turn({
+  ctrl,
+  s,
+  cp,
+  prompt,
+}: {
+  ctrl: PartyController;
+  s: PartyState;
+  cp: CompiledPrompt | null;
+  prompt: Prompt | null;
+}) {
   const now = useNow(100);
   const roomNow = now + ctrl.clockOffset;
   const [text, setText] = useState("");
@@ -208,7 +241,7 @@ function Turn({ ctrl, s, cp, prompt }: { ctrl: PartyController; s: PartyState; c
           {prompt?.text ?? "Loading…"}
         </h1>
         <Timer deadline={s.turnEndsAt} total={s.settings.turnSeconds} now={roomNow} running={s.phase === "turn"} />
-        <p className="turn-banner" aria-live="polite">
+        <p className="turn-banner" aria-live="polite" data-testid="turn-banner">
           {mine && ctrl.mode === "online" ? (
             <strong>Your turn!</strong>
           ) : (
@@ -250,10 +283,10 @@ function Turn({ ctrl, s, cp, prompt }: { ctrl: PartyController; s: PartyState; c
             <h2 id="said-h" className="kicker">
               Said so far ({said.length})
             </h2>
-            <ul className="said-list">
+            <ul className="said-list" data-testid="said-list">
               {said.map(({ a, playerId }) => (
-                <li key={a.i}>
-                  <span>{a.name}</span>
+                <li key={a.i} data-testid="said">
+                  <span data-testid="answer-name">{a.name}</span>
                   <span className="small muted">{playerById(s, playerId)?.name}</span>
                 </li>
               ))}
@@ -271,7 +304,17 @@ function Turn({ ctrl, s, cp, prompt }: { ctrl: PartyController; s: PartyState; c
   );
 }
 
-function LostLife({ ctrl, s, cp, prompt }: { ctrl: PartyController; s: PartyState; cp: CompiledPrompt | null; prompt: Prompt | null }) {
+function LostLife({
+  ctrl,
+  s,
+  cp,
+  prompt,
+}: {
+  ctrl: PartyController;
+  s: PartyState;
+  cp: CompiledPrompt | null;
+  prompt: Prompt | null;
+}) {
   const now = useNow(100);
   const roomNow = now + ctrl.clockOffset;
   const loser = playerById(s, s.lastLoserId);
@@ -323,7 +366,19 @@ function LostLife({ ctrl, s, cp, prompt }: { ctrl: PartyController; s: PartyStat
   );
 }
 
-function GameOver({ ctrl, s, cp, prompt, onLeave }: { ctrl: PartyController; s: PartyState; cp: CompiledPrompt | null; prompt: Prompt | null; onLeave: () => void }) {
+function GameOver({
+  ctrl,
+  s,
+  cp,
+  prompt,
+  onLeave,
+}: {
+  ctrl: PartyController;
+  s: PartyState;
+  cp: CompiledPrompt | null;
+  prompt: Prompt | null;
+  onLeave: () => void;
+}) {
   const winner = playerById(s, s.winnerId);
   const btn = useRef<HTMLButtonElement>(null);
   useEffect(() => btn.current?.focus(), []);
@@ -332,7 +387,11 @@ function GameOver({ ctrl, s, cp, prompt, onLeave }: { ctrl: PartyController; s: 
     <section className="card stack game-over" aria-labelledby="go-h">
       <div className="kicker">Game over</div>
       <h1 id="go-h" className="winner">
-        {winner ? (youWon ? "You’re the last engineer standing!" : `${winner.name} is the last engineer standing!`) : "Nobody left standing"}
+        {winner
+          ? youWon
+            ? "You’re the last engineer standing!"
+            : `${winner.name} is the last engineer standing!`
+          : "Nobody left standing"}
       </h1>
       {winner && (
         <p className="muted">
@@ -349,7 +408,12 @@ function GameOver({ ctrl, s, cp, prompt, onLeave }: { ctrl: PartyController; s: 
       <Leftovers cp={cp} s={s} />
       <div className="row">
         {ctrl.isHost ? (
-          <button ref={btn} className="btn btn-primary" onClick={() => ctrl.rematch()} disabled={s.players.filter((p) => !p.left).length < 2}>
+          <button
+            ref={btn}
+            className="btn btn-primary"
+            onClick={() => ctrl.rematch()}
+            disabled={s.players.filter((p) => !p.left).length < 2}
+          >
             Rematch
           </button>
         ) : (
@@ -399,4 +463,3 @@ export function PartyGame({ ctrl, code, onLeave }: { ctrl: PartyController; code
     </div>
   );
 }
-

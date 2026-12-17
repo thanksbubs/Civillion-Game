@@ -3,7 +3,7 @@
  * Each test gets a fresh browser context, so a fresh anonymous player.
  */
 import { expect, test, type Page } from "@playwright/test";
-import { answer, audit, currentPrompt, next } from "./helpers.ts";
+import { answer, audit, currentPrompt, next, useTheme } from "./helpers.ts";
 
 const TIERS = [0, 1, 2, 3, 4, 5, 0];
 const POINTS = [10, 15, 30, 60, 85, 100];
@@ -42,10 +42,10 @@ test("ranked daily: scored by the server, answers never fetched before the end",
   await expect(page.getByText(`${ft.toLocaleString("en-US")} ft`).first()).toBeVisible();
   await expect(page.getByText("unranked")).toHaveCount(0);
   // The review lists every answer (from the server's reveal)
-  await expect(page.locator(".review li").first()).toBeVisible();
+  await expect(page.getByTestId("review-answer").first()).toBeVisible();
 
   await page.goto("/leaderboards");
-  const mine = page.locator("tr.me");
+  const mine = page.getByTestId("lb-me");
   await expect(mine).toContainText("You");
   await expect(mine).toContainText(`${ft.toLocaleString("en-US")} ft`);
   await expect(page.getByText("You’re playing as a guest")).toBeVisible();
@@ -64,7 +64,7 @@ test("reloading mid-round resumes on the same prompt with the server's clock", a
   await page.reload();
   const again = await currentPrompt(page);
   expect(again.text).toBe(second.text);
-  const secs = Number(await page.locator(".timer-secs").textContent());
+  const secs = Number(await page.getByTestId("timer-secs").textContent());
   expect(secs).toBeLessThanOrEqual(23);
   // Finish (skipping) and the first answer still counts
   for (let i = 1; i < 7; i++) {
@@ -102,7 +102,7 @@ test("a guest creates an account and appears on the public leaderboard by name",
   // A signed-out visitor sees them on today's board
   const other = await browser.newPage();
   await other.goto("/leaderboards");
-  await expect(other.locator(".lb-table")).toContainText(name);
+  await expect(other.getByTestId("lb-table")).toContainText(name);
   await other.close();
 });
 
@@ -111,15 +111,15 @@ test("private groups: create, share the code, join from another device", async (
   await page.getByLabel("New group").fill("Bridge club");
   await page.getByRole("button", { name: "Create" }).click();
   await expect(page.getByText(/Share the code [A-Z2-9]{6}/)).toBeVisible();
-  const code = (await page.locator(".group-code").first().textContent())!.trim();
-  await expect(page.locator(".lb-scope select")).toHaveValue(/.+/);
+  const code = (await page.getByTestId("group-code").first().textContent())!.trim();
+  await expect(page.getByTestId("lb-scope")).toHaveValue(/.+/);
 
   const friend = await browser.newPage();
   await friend.goto("/leaderboards");
   await friend.getByLabel("Join with a code").fill(code.toLowerCase());
   await friend.getByRole("button", { name: "Join" }).click();
   await expect(friend.getByText("Joined Bridge club.")).toBeVisible();
-  await expect(friend.locator(".group-list")).toContainText("2 members");
+  await expect(friend.getByTestId("group-list")).toContainText("2 members");
   await friend.close();
 });
 
@@ -132,14 +132,15 @@ test("if the server is unreachable the daily still plays, unranked", async ({ pa
 
 for (const theme of ["light", "dark"] as const) {
   test(`axe: leaderboards and account (${theme})`, async ({ page }) => {
-    await page.emulateMedia({ colorScheme: theme, reducedMotion: "reduce" });
+    await useTheme(page, theme);
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/daily");
     await skipDaily(page);
     await page.goto("/leaderboards");
-    await expect(page.locator("tr.me")).toBeVisible();
+    await expect(page.getByTestId("lb-me")).toBeVisible();
     await page.getByPlaceholder("Thursday study group").fill("Axe crew");
     await page.getByRole("button", { name: "Create" }).click();
-    await expect(page.locator(".group-code")).toBeVisible();
+    await expect(page.getByTestId("group-code")).toBeVisible();
     await audit(page);
     await page.getByRole("tab", { name: "Streaks" }).click();
     await audit(page);

@@ -1,10 +1,14 @@
 import { expect, test, type Page } from "@playwright/test";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
-import { answer, currentPrompt, next } from "../e2e/helpers.ts";
+import { answer, currentPrompt, next, useTheme } from "../e2e/helpers.ts";
 
 const OUT = join(import.meta.dirname, "../../screenshots", process.env.SHOTS_SET ?? "after");
 mkdirSync(OUT, { recursive: true });
+
+test.beforeEach(async ({ page }) => {
+  await useTheme(page, test.info().project.name.endsWith("light") ? "light" : "dark");
+});
 
 async function shot(page: Page, name: string, fullPage = false) {
   const suffix = test.info().project.name; // e.g. 390-dark
@@ -14,7 +18,7 @@ async function shot(page: Page, name: string, fullPage = false) {
 
 test("home, how to play, settings, 404", async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator(".hero-title")).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await shot(page, "01-home-first-visit");
   await shot(page, "01b-home-first-visit-full", true);
   await page.goto("/how-to-play");
@@ -61,7 +65,7 @@ test("timer urgent and timeout", async ({ page }) => {
   await page.clock.fastForward(21_000);
   await shot(page, "13-play-urgent");
   await page.clock.fastForward(5_000);
-  await expect(page.locator(".reveal")).toBeVisible();
+  await expect(page.getByTestId("reveal")).toBeVisible();
   await shot(page, "16-play-timeout");
 });
 
@@ -72,3 +76,18 @@ test("FE mode and party setup", async ({ page }) => {
   await page.goto("/party");
   await shot(page, "50-party-setup", true);
 });
+
+test("component kit", async ({ page }) => {
+  await page.goto("/kit");
+  await expect(page.getByRole("heading", { name: "Component kit" })).toBeVisible();
+  await shot(page, "60-kit", true);
+  // keyboard focus on the primary button and an input
+  await page.getByRole("button", { name: "Play Daily #3" }).focus();
+  await page.keyboard.press("Shift+Tab");
+  await page.keyboard.press("Tab");
+  await shot(page, "61-kit-focus");
+  await page.getByRole("button", { name: "Open a sheet" }).click();
+  await expect(page.getByRole("dialog", { name: "This should count" })).toBeVisible();
+  await shot(page, "62-kit-sheet");
+});
+

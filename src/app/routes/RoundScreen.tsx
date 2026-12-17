@@ -4,6 +4,7 @@ import { SECONDS_PER_PROMPT, TIERS, feetFor, fmtInt, pointsFor } from "../../eng
 import { topicInfo } from "../../engine/topics.ts";
 import { Pips } from "../components/Pips.tsx";
 import { Timer } from "../components/Timer.tsx";
+import { TierBadge } from "../components/TierBadge.tsx";
 import { Tower } from "../components/Tower.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
@@ -126,7 +127,9 @@ export function RoundScreen({
         </div>
         <Timer deadline={r.deadline} total={SECONDS_PER_PROMPT} now={now} running={r.status === "playing"} />
         <div className="row prompt-meta">
-          <span className="tag">{topicInfo(prompt.topic).name}</span>
+          <span className="tag" data-testid="prompt-topic">
+            {topicInfo(prompt.topic).name}
+          </span>
           <span className="tag tag-quiet">{DIFF_LABEL[prompt.difficulty]}</span>
         </div>
         <h1 id="prompt-text" className="prompt-text">
@@ -158,34 +161,46 @@ export function RoundScreen({
             </button>
           </form>
         ) : (
-          <div className={`reveal ${outcome?.tier != null ? `reveal-t${outcome.tier}` : "reveal-miss"}`}>
+          <div
+            className={`reveal ${outcome?.tier != null ? `reveal-t${outcome.tier}` : "reveal-miss"}`}
+            data-testid="reveal"
+          >
             {outcome?.tier != null && tierInfo ? (
               <>
-                <div className={`reveal-badge tier tier-${outcome.tier}`}>{tierInfo.name}</div>
+                <TierBadge tier={outcome.tier} showPoints={false} className="reveal-badge" />
                 <div className="reveal-pts display">+{tierInfo.points}</div>
-                <div className="reveal-ans">
+                <div className="reveal-ans" data-testid="reveal-answer">
                   <strong>{outcome.name}</strong>
-                  {outcome.typed && outcome.typed.toLowerCase() !== outcome.name?.toLowerCase() && <span className="muted"> (you typed “{outcome.typed}”)</span>}
+                  {outcome.typed && outcome.typed.toLowerCase() !== outcome.name?.toLowerCase() && (
+                    <span className="muted"> (you typed “{outcome.typed}”)</span>
+                  )}
                 </div>
                 <div className="small muted">{tierInfo.blurb}</div>
               </>
             ) : (
               <>
-                <div className="reveal-badge tier tier-miss">Time’s up</div>
+                <TierBadge tier={null} missLabel="Time’s up" className="reveal-badge" />
                 <div className="small muted">No points this prompt. You’ll see every answer at the end.</div>
               </>
             )}
-            <button ref={nextBtn} className="btn btn-primary" onClick={r.next}>
+            <button ref={nextBtn} type="button" className="btn btn-primary" onClick={r.next} data-testid="next">
               {r.idx + 1 < r.total ? "Next prompt" : "See results"}
             </button>
           </div>
         )}
-        <p id="feedback" className={`feedback ${r.feedback ? "show" : ""}`} aria-live="assertive" key={r.feedback?.n ?? 0}>
+        <p
+          id="feedback"
+          className={`feedback ${r.feedback ? "show" : ""}`}
+          aria-live="assertive"
+          key={r.feedback?.n ?? 0}
+        >
           {r.status === "playing" ? (r.feedback?.text ?? "") : ""}
         </p>
         {r.status === "revealing" && (
           <p className="sr-only" aria-live="assertive">
-            {outcome?.tier != null && tierInfo ? `${outcome.name}: ${tierInfo.name}, ${tierInfo.points} points.` : "Time's up."}
+            {outcome?.tier != null && tierInfo
+              ? `${outcome.name}: ${tierInfo.name}, ${tierInfo.points} points.`
+              : "Time's up."}
           </p>
         )}
         {r.status === "playing" && (

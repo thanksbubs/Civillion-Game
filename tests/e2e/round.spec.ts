@@ -11,26 +11,26 @@ test("practice round: wrong, vague-safe retry, match, skip, results and review",
   await expect(page.locator("#answer")).toBeEnabled();
 
   const first = await answer(page, 3);
-  await expect(page.locator(".reveal-ans")).toContainText(first.name);
+  await expect(page.getByTestId("reveal-answer")).toContainText(first.name);
   await next(page);
   for (let i = 1; i < 7; i++) {
     if (i === 3) {
       await currentPrompt(page);
       await page.getByRole("button", { name: "Skip this prompt" }).click();
-      await expect(page.locator(".reveal")).toContainText("Time’s up");
+      await expect(page.getByTestId("reveal")).toContainText("Time’s up");
     } else await answer(page, i % 6);
     await next(page);
   }
   await expect(page).toHaveURL(/\/results\/practice-/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("ft");
   await expect(page.getByLabel("Share preview")).toContainText("⬛");
-  await expect(page.locator(".review-item")).toHaveCount(7);
+  await expect(page.getByTestId("review-item")).toHaveCount(7);
   // first prompt opens by default; the player's answer is highlighted
-  await expect(page.locator(".review-answers li.yours").first()).toContainText(first.name);
+  await expect(page.locator('[data-testid="review-answer"][data-mine]').first()).toContainText(first.name);
 
   await page.getByRole("link", { name: "Stats" }).click();
   await expect(page.getByText("Rounds played")).toBeVisible();
-  await expect(page.locator(".stat").filter({ hasText: "Rounds played" })).toContainText("1");
+  await expect(page.getByTestId("stat").filter({ hasText: "Rounds played" })).toContainText("1");
 });
 
 test("duplicate input and empty input get clear messages", async ({ page }) => {
@@ -45,8 +45,8 @@ test("running out of time counts as a miss", async ({ page }) => {
   await page.goto("/practice");
   await currentPrompt(page);
   await page.clock.fastForward(26_000);
-  await expect(page.locator(".reveal")).toContainText("Time’s up");
-  await expect(page.locator(".pip-miss")).toHaveCount(1);
+  await expect(page.getByTestId("reveal")).toContainText("Time’s up");
+  await expect(page.locator('[data-testid="pip"][data-state="miss"]')).toHaveCount(1);
 });
 
 test("daily: one attempt, then results; deterministic for everyone", async ({ page, browser }) => {
@@ -86,8 +86,8 @@ test("FE mode ends with a knowledge-area report", async ({ page }) => {
     await next(page);
   }
   await expect(page.getByRole("heading", { name: "FE knowledge areas this round" })).toBeVisible();
-  await expect(page.locator(".fe-row").first()).toBeVisible();
-  await expect(page.locator(".fe-v-weak").first()).toBeVisible();
+  await expect(page.getByTestId("fe-row").first()).toBeVisible();
+  await expect(page.locator('[data-testid="fe-row"][data-verdict="weak"]').first()).toBeVisible();
 });
 
 test("practice topic selection is remembered and Clear blocks starting", async ({ page }) => {
@@ -99,7 +99,7 @@ test("practice topic selection is remembered and Clear blocks starting", async (
   await expect(page.getByRole("button", { name: "Geotech" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByRole("button", { name: "Statics" })).toHaveAttribute("aria-pressed", "false");
   await page.getByRole("link", { name: "Start practice" }).click();
-  await expect(page.locator(".prompt-meta .tag").first()).toHaveText("Geotechnical");
+  await expect(page.getByTestId("prompt-topic").first()).toHaveText("Geotechnical");
 });
 
 test("keyboard-only play: focus lands in the answer box and Enter advances", async ({ page }) => {
@@ -108,10 +108,21 @@ test("keyboard-only play: focus lands in the answer box and Enter advances", asy
   await expect(page.locator("#answer")).toBeFocused();
   await page.keyboard.type(p.answers[0]!.name);
   await page.keyboard.press("Enter");
-  await expect(page.locator(".reveal .btn")).toBeFocused();
+  await expect(page.getByTestId("next")).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(page.locator("#answer")).toBeFocused();
   await expect(page.getByText("Prompt 2 of 7")).toBeVisible();
+});
+
+test("dark is the default theme; Match device follows the system", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.goto("/settings");
+  await page.getByRole("radio", { name: "Match device" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
 
 test("settings: theme and reduced motion apply to the document", async ({ page }) => {

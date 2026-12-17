@@ -7,7 +7,9 @@ test("practice works offline once the app has loaded", async ({ page, context })
   await page.evaluate(async () => {
     const reg = await navigator.serviceWorker.ready;
     if (!navigator.serviceWorker.controller)
-      await new Promise<void>((r) => navigator.serviceWorker.addEventListener("controllerchange", () => r(), { once: true }));
+      await new Promise<void>((r) =>
+        navigator.serviceWorker.addEventListener("controllerchange", () => r(), { once: true }),
+      );
     return reg.active?.state;
   });
   await context.setOffline(true);
@@ -17,5 +19,5 @@ test("practice works offline once the app has loaded", async ({ page, context })
     await next(page);
   }
   await expect(page).toHaveURL(/results/);
-  await expect(page.locator(".review-item")).toHaveCount(7);
+  await expect(page.getByTestId("review-item")).toHaveCount(7);
 });

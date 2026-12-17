@@ -59,6 +59,7 @@ export function lintCss(file: string, src: string): Finding[] {
     if (/^@media/.test(text) && PX.test(text)) add("px in media query: use em");
     if (DURATION.test(text) && !/^@keyframes|^\d+%|^(from|to)\b/.test(text)) add("duration literal: use --dur-*");
     if (BEZIER.test(text)) add("easing literal: use --ease-*");
+    if (/(^|[\s(,:])-var\(/.test(text)) add("negated var() is invalid CSS: use calc(-1 * var(--x))");
     const decl = /^([a-z-]+):\s*(.*?);?$/.exec(text);
     if (decl && decl[1] && decl[2] !== undefined) {
       const prop = decl[1];

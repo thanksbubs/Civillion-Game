@@ -13,7 +13,8 @@
       // Set the theme before first paint (mirrors useAppearance in App.tsx) so dark-mode users never see a light flash.
       try {
         var t = (JSON.parse(localStorage.getItem("civillion:settings") || "{}").state || {}).theme;
-        var d = t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        // Dark is the default; "system" follows the device.
+        var d = t !== "light" && (t !== "system" || matchMedia("(prefers-color-scheme: dark)").matches);
         document.documentElement.dataset.theme = d ? "dark" : "light";
       } catch (e) {}
     </script>

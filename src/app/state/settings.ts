@@ -24,7 +24,7 @@ interface SettingsState {
 export const useSettings = create<SettingsState>()(
   persist(
     (set) => ({
-      theme: "system",
+      theme: "dark",
       sound: false,
       motion: "system",
       practiceTopics: null,

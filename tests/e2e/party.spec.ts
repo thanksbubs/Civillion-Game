@@ -14,10 +14,10 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
   await page.getByLabel("Player 3 name").fill("Cy");
   await page.getByRole("button", { name: "Start the party" }).click();
 
-  await expect(page.locator(".turn-banner")).toHaveText("Ada’s turn");
-  await expect(page.locator(".seat.turn")).toContainText("Ada");
+  await expect(page.getByTestId("turn-banner")).toHaveText("Ada’s turn");
+  await expect(page.locator('[data-testid="seat"][data-turn]')).toContainText("Ada");
   const first = await partyAnswer(page);
-  await expect(page.locator(".turn-banner")).toHaveText("Bea’s turn");
+  await expect(page.getByTestId("turn-banner")).toHaveText("Bea’s turn");
 
   // Wrong and repeated answers cost nothing but time.
   await page.locator("#party-answer").fill("zzzqqq");
@@ -32,8 +32,8 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
   const prompt = await partyPrompt(page);
   await page.clock.fastForward(26_000);
   await expect(page.getByRole("heading", { name: "Bea is out!" })).toBeVisible();
-  const rare = await page.locator("#left-rare + ol li > span:first-child").allTextContents();
-  const common = await page.locator("#left-common + ol li > span:first-child").allTextContents();
+  const rare = await page.getByTestId("left-rare").getByTestId("answer-name").allTextContents();
+  const common = await page.getByTestId("left-common").getByTestId("answer-name").allTextContents();
   expect(rare).toHaveLength(5);
   expect(common).toHaveLength(5);
   expect(rare.filter((x) => common.includes(x))).toEqual([]);
@@ -44,8 +44,8 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
 
   // The 7 s screen ends by itself; the player after the one who lost goes first.
   await page.clock.fastForward(7_500);
-  await expect(page.locator(".turn-banner")).toHaveText("Cy’s turn");
-  await expect(page.locator(".seat.out")).toContainText("Bea");
+  await expect(page.getByTestId("turn-banner")).toHaveText("Cy’s turn");
+  await expect(page.locator('[data-testid="seat"][data-out]')).toContainText("Bea");
   await audit(page);
 
   // Cy's last hard hat ends the game at once.
@@ -57,8 +57,8 @@ test("same-screen party: turns, a lost hard hat, the leftovers screen, a winner 
   await audit(page);
 
   await page.getByRole("button", { name: "Rematch" }).click();
-  await expect(page.locator(".turn-banner")).toHaveText("Ada’s turn");
-  await expect(page.locator(".seat .hat.on")).toHaveCount(3);
+  await expect(page.getByTestId("turn-banner")).toHaveText("Ada’s turn");
+  await expect(page.locator('[data-testid="hat"][data-on]')).toHaveCount(3);
 });
 
 test("party setup: online rooms explain themselves when there's no server", async ({ page }) => {

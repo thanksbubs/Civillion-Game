@@ -20,6 +20,7 @@ describe("design-token lint", () => {
       "  letter-spacing: 0.2em;",
       "}",
       "@media (max-width: 720px) {}",
+      ".f { margin: -var(--s2); }",
     ].join("\n");
     const rules = lintCss("x.css", css).map((f) => f.rule);
     expect(rules).toEqual(
@@ -32,6 +33,7 @@ describe("design-token lint", () => {
         "border-radius must come from its scale",
         "letter-spacing must come from its scale",
         "px in media query: use em",
+        "negated var() is invalid CSS: use calc(-1 * var(--x))",
       ]),
     );
   });

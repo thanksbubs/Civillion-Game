@@ -1,9 +1,10 @@
 import { expect, test } from "@playwright/test";
-import { answer, audit, currentPrompt, next, partyPrompt } from "./helpers.ts";
+import { answer, audit, currentPrompt, next, partyPrompt, useTheme } from "./helpers.ts";
 
 for (const theme of ["light", "dark"] as const) {
   test(`axe: home, play, results, stats (${theme})`, async ({ page }) => {
-    await page.emulateMedia({ colorScheme: theme, reducedMotion: "reduce" });
+    await useTheme(page, theme);
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/");
     await audit(page);
     await page.goto("/practice");
@@ -24,7 +25,8 @@ for (const theme of ["light", "dark"] as const) {
 
 for (const theme of ["light", "dark"] as const) {
   test(`axe: daily, FE mode + weak areas, party, 404 (${theme})`, async ({ page }) => {
-    await page.emulateMedia({ colorScheme: theme, reducedMotion: "reduce" });
+    await useTheme(page, theme);
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/daily");
     await currentPrompt(page);
     await audit(page);
@@ -40,6 +42,15 @@ for (const theme of ["light", "dark"] as const) {
     await page.getByRole("button", { name: "Start the party" }).click();
     await expect(page.locator("#party-answer")).toBeFocused();
     await audit(page);
+    await page.goto("/kit");
+    await expect(page.getByRole("heading", { name: "Component kit" })).toBeVisible();
+    await audit(page);
+    await page.getByRole("button", { name: "Open a sheet" }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await audit(page);
+    await page.keyboard.press("Escape");
+    await expect(page.getByRole("dialog")).toBeHidden();
+    await expect(page.getByRole("button", { name: "Open a sheet" })).toBeFocused();
     await page.goto("/no-such-page");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await audit(page);
@@ -51,7 +62,8 @@ test("keyboard-only party: Tab to start, answer with Enter, skip the leftovers s
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/party");
   await expect(page.getByRole("heading", { name: "Last engineer standing" })).toBeVisible();
-  const focusedName = () => page.evaluate(() => (document.activeElement as HTMLElement | null)?.innerText?.trim() ?? "");
+  const focusedName = () =>
+    page.evaluate(() => (document.activeElement as HTMLElement | null)?.innerText?.trim() ?? "");
   let found = false;
   for (let i = 0; i < 80 && !found; i++) {
     await page.keyboard.press("Tab");
@@ -65,7 +77,7 @@ test("keyboard-only party: Tab to start, answer with Enter, skip the leftovers s
   const p = await partyPrompt(page);
   await page.keyboard.type(p.answers[0]!.name);
   await page.keyboard.press("Enter");
-  await expect(page.locator(".said-list li")).toHaveCount(1);
+  await expect(page.getByTestId("said")).toHaveCount(1);
   await expect(input).toBeFocused(); // next player's turn, same screen: focus stays in the box
 
   await page.clock.fastForward(26_000);

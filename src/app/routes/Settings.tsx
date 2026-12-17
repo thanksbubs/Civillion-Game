@@ -13,9 +13,9 @@ export function Settings() {
           label="Theme"
           value={s.theme}
           options={[
-            ["system", "System"],
-            ["light", "Light"],
             ["dark", "Dark"],
+            ["light", "Light"],
+            ["system", "Match device"],
           ]}
           onChange={(theme) => s.set({ theme })}
         />
@@ -53,7 +53,9 @@ export function Settings() {
           />
         </label>
       </div>
-      <p className="small muted">Settings are saved on this device. Stats are too, and follow you to other devices once you have an account.</p>
+      <p className="small muted">
+        Settings are saved on this device. Stats are too, and follow you to other devices once you have an account.
+      </p>
     </div>
   );
 }

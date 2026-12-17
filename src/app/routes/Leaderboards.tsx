@@ -1,10 +1,11 @@
-import { useCallback, useEffect, useId, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { addDays, dailyNumber, dateKey, isDateKey } from "../../engine/dates.ts";
 import { MISS_SQUARE, TIERS, feetFor, fmtInt } from "../../engine/scoring.ts";
 import { BACKEND_ENABLED, DAILY_EPOCH } from "../lib/config.ts";
 import { ensureSession, getSupabase, hasStoredSession } from "../lib/supabase.ts";
 import { startAccount, useAccount } from "../state/account.ts";
+import { Tabs } from "../components/Tabs.tsx";
 
 type Board = "daily" | "alltime" | "streaks";
 interface Group {
@@ -54,10 +55,13 @@ function LeaderboardsOnline() {
   const [board, setBoard] = useState<Board>("daily");
   const [day, setDay] = useState(today);
   const [scope, setScope] = useState<string>("");
-  const [result, setResult] = useState<{ key: string; rows: Row[] | null; error: string }>({ key: "", rows: null, error: "" });
+  const [result, setResult] = useState<{ key: string; rows: Row[] | null; error: string }>({
+    key: "",
+    rows: null,
+    error: "",
+  });
   const [groups, setGroups] = useState<Group[]>([]);
   const user = useAccount((s) => s.user);
-  const tabsId = useId();
 
   useEffect(() => {
     if (hasStoredSession()) void startAccount();
@@ -109,30 +113,9 @@ function LeaderboardsOnline() {
     <div className="stack">
       <h1>Leaderboards</h1>
       <div className="lb-controls">
-        <div className="seg" role="tablist" aria-label="Leaderboard">
-          {(
-            [
-              ["daily", "Daily"],
-              ["alltime", "All-time"],
-              ["streaks", "Streaks"],
-            ] as const
-          ).map(([b, label]) => (
-            <button
-              key={b}
-              type="button"
-              role="tab"
-              id={`${tabsId}-${b}`}
-              aria-selected={board === b}
-              aria-controls={`${tabsId}-panel`}
-              onClick={() => setBoard(b)}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
         <label className="lb-scope">
           <span className="sr-only">Show</span>
-          <select className="input" value={scope} onChange={(e) => setScope(e.target.value)}>
+          <select className="input" data-testid="lb-scope" value={scope} onChange={(e) => setScope(e.target.value)}>
             <option value="">Everyone</option>
             {groups.map((g) => (
               <option key={g.id} value={g.id}>
@@ -143,119 +126,165 @@ function LeaderboardsOnline() {
         </label>
       </div>
 
-      <section className="card stack" id={`${tabsId}-panel`} role="tabpanel" aria-labelledby={`${tabsId}-${board}`}>
-        <div className="row lb-head">
-          <h2>
-            {board === "daily" ? (day === today ? "Today’s daily" : `Daily #${dailyNumber(day, DAILY_EPOCH)}`) : board === "alltime" ? "Total height climbed" : "Daily streaks"}
-            <span className="lb-scope-name">· {scopeName}</span>
-          </h2>
-          {board === "daily" && (
-            <div className="row lb-days">
-              <button
-                className="btn btn-ghost btn-sm"
-                type="button"
-                onClick={() => setDay(addDays(day, -1))}
-                disabled={day <= DAILY_EPOCH}
-                aria-label="Previous day"
-              >
-                ‹
-              </button>
-              <input
-                className="input lb-date"
-                type="date"
-                aria-label="Day"
-                value={day}
-                min={DAILY_EPOCH}
-                max={today}
-                onChange={(e) => isDateKey(e.target.value) && e.target.value <= today && setDay(e.target.value)}
-              />
-              <button
-                className="btn btn-ghost btn-sm"
-                type="button"
-                onClick={() => setDay(addDays(day, 1))}
-                disabled={day >= today}
-                aria-label="Next day"
-              >
-                ›
-              </button>
-            </div>
-          )}
-        </div>
-        {error ? (
-          <p role="alert">{error}</p>
-        ) : !rows ? (
-          <p className="muted" aria-live="polite">
-            Loading…
-          </p>
-        ) : !rows.length ? (
-          <p className="muted">
-            {board === "daily" && day === today ? "No ranked scores yet today. " : "Nothing here yet. "}
-            {board !== "streaks" && day === today && (
-              <Link to="/daily">Play the daily</Link>
+      <Tabs
+        label="Leaderboard"
+        tabs={
+          [
+            ["daily", "Daily"],
+            ["alltime", "All-time"],
+            ["streaks", "Streaks"],
+          ] as const
+        }
+        value={board}
+        onChange={setBoard}
+      >
+        <section className="card stack">
+          <div className="row lb-head">
+            <h2>
+              {board === "daily"
+                ? day === today
+                  ? "Today’s daily"
+                  : `Daily #${dailyNumber(day, DAILY_EPOCH)}`
+                : board === "alltime"
+                  ? "Total height climbed"
+                  : "Daily streaks"}
+              <span className="lb-scope-name">· {scopeName}</span>
+            </h2>
+            {board === "daily" && (
+              <div className="row lb-days">
+                <button
+                  className="btn btn-ghost btn-sm"
+                  type="button"
+                  onClick={() => setDay(addDays(day, -1))}
+                  disabled={day <= DAILY_EPOCH}
+                  aria-label="Previous day"
+                >
+                  ‹
+                </button>
+                <input
+                  className="input lb-date"
+                  type="date"
+                  aria-label="Day"
+                  value={day}
+                  min={DAILY_EPOCH}
+                  max={today}
+                  onChange={(e) => isDateKey(e.target.value) && e.target.value <= today && setDay(e.target.value)}
+                />
+                <button
+                  className="btn btn-ghost btn-sm"
+                  type="button"
+                  onClick={() => setDay(addDays(day, 1))}
+                  disabled={day >= today}
+                  aria-label="Next day"
+                >
+                  ›
+                </button>
+              </div>
             )}
-          </p>
-        ) : (
-          <table className="lb-table">
-            <thead>
-              <tr>
-                <th scope="col">#</th>
-                <th scope="col">Player</th>
-                {board === "daily" && <th scope="col" className="lb-sq-col">Answers</th>}
-                {board === "streaks" ? (
-                  <>
-                    <th scope="col" className="num">Current</th>
-                    <th scope="col" className="num">Best</th>
-                  </>
-                ) : (
-                  <th scope="col" className="num">Height</th>
-                )}
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((r, i) => (
-                <tr key={i} className={r.is_me ? "me" : undefined} aria-current={r.is_me ? "true" : undefined}>
-                  <td className="mono">{r.rank}</td>
-                  <th scope="row">
-                    {r.display_name}
-                    {r.is_me && <span className="badge">You</span>}
-                  </th>
+          </div>
+          {error ? (
+            <p role="alert">{error}</p>
+          ) : !rows ? (
+            <p className="muted" aria-live="polite">
+              Loading…
+            </p>
+          ) : !rows.length ? (
+            <p className="muted">
+              {board === "daily" && day === today ? "No ranked scores yet today. " : "Nothing here yet. "}
+              {board !== "streaks" && day === today && <Link to="/daily">Play the daily</Link>}
+            </p>
+          ) : (
+            <table className="lb-table" data-testid="lb-table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Player</th>
                   {board === "daily" && (
-                    <td className="lb-sq" aria-label={`${(r.tiers ?? []).filter((t) => t >= 0).length} of ${(r.tiers ?? []).length} answered`}>
-                      {squares(r.tiers)}
-                    </td>
+                    <th scope="col" className="lb-sq-col">
+                      Answers
+                    </th>
                   )}
-                  {board === "daily" && <td className="num mono">{fmtInt(feetFor(r.points ?? 0))} ft</td>}
-                  {board === "alltime" && (
-                    <td className="num mono">
-                      {fmtInt(feetFor(r.total_points ?? 0))} ft
-                      <span className="muted small"> · {r.dailies} {r.dailies === 1 ? "day" : "days"}</span>
-                    </td>
-                  )}
-                  {board === "streaks" && (
+                  {board === "streaks" ? (
                     <>
-                      <td className="num mono">{r.current_streak}</td>
-                      <td className="num mono">{r.longest_streak}</td>
+                      <th scope="col" className="num">
+                        Current
+                      </th>
+                      <th scope="col" className="num">
+                        Best
+                      </th>
                     </>
+                  ) : (
+                    <th scope="col" className="num">
+                      Height
+                    </th>
                   )}
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
-        {guest && (
-          <p className="small muted">
-            {me ? "You’re playing as a guest, so only you see your row. " : "Guests aren’t listed publicly. "}
-            <Link to="/account">Sign in</Link> to appear on the leaderboards and keep your streak on every device.
-          </p>
-        )}
-      </section>
+              </thead>
+              <tbody>
+                {rows.map((r, i) => (
+                  <tr
+                    key={i}
+                    className={r.is_me ? "me" : undefined}
+                    aria-current={r.is_me ? "true" : undefined}
+                    data-testid={r.is_me ? "lb-me" : "lb-row"}
+                  >
+                    <td className="mono">{r.rank}</td>
+                    <th scope="row">
+                      {r.display_name}
+                      {r.is_me && <span className="badge">You</span>}
+                    </th>
+                    {board === "daily" && (
+                      <td
+                        className="lb-sq"
+                        aria-label={`${(r.tiers ?? []).filter((t) => t >= 0).length} of ${(r.tiers ?? []).length} answered`}
+                      >
+                        {squares(r.tiers)}
+                      </td>
+                    )}
+                    {board === "daily" && <td className="num mono">{fmtInt(feetFor(r.points ?? 0))} ft</td>}
+                    {board === "alltime" && (
+                      <td className="num mono">
+                        {fmtInt(feetFor(r.total_points ?? 0))} ft
+                        <span className="muted small">
+                          {" "}
+                          · {r.dailies} {r.dailies === 1 ? "day" : "days"}
+                        </span>
+                      </td>
+                    )}
+                    {board === "streaks" && (
+                      <>
+                        <td className="num mono">{r.current_streak}</td>
+                        <td className="num mono">{r.longest_streak}</td>
+                      </>
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          {guest && (
+            <p className="small muted">
+              {me ? "You’re playing as a guest, so only you see your row. " : "Guests aren’t listed publicly. "}
+              <Link to="/account">Sign in</Link> to appear on the leaderboards and keep your streak on every device.
+            </p>
+          )}
+        </section>
+      </Tabs>
 
       <GroupsCard groups={groups} reload={loadGroups} onPick={(id) => setScope(id)} />
     </div>
   );
 }
 
-function GroupsCard({ groups, reload, onPick }: { groups: Group[]; reload: () => Promise<void>; onPick: (id: string) => void }) {
+function GroupsCard({
+  groups,
+  reload,
+  onPick,
+}: {
+  groups: Group[];
+  reload: () => Promise<void>;
+  onPick: (id: string) => void;
+}) {
   const [name, setName] = useState("");
   const [code, setCode] = useState("");
   const [msg, setMsg] = useState("");
@@ -279,8 +308,13 @@ function GroupsCard({ groups, reload, onPick }: { groups: Group[]; reload: () =>
     void run(async () => {
       const c = await ensureSession();
       void startAccount();
-      const { data, error } = await c.rpc("create_group", { p_name: name.trim() }).single<{ id: string; code: string }>();
-      if (error) throw new Error(/check constraint/.test(error.message) ? "Use 2–40 letters, numbers or spaces." : error.message);
+      const { data, error } = await c
+        .rpc("create_group", { p_name: name.trim() })
+        .single<{ id: string; code: string }>();
+      if (error)
+        throw new Error(
+          /check constraint/.test(error.message) ? "Use 2–40 letters, numbers or spaces." : error.message,
+        );
       setName("");
       onPick(data.id);
       return `Created. Share the code ${data.code} with your group.`;
@@ -318,7 +352,7 @@ function GroupsCard({ groups, reload, onPick }: { groups: Group[]; reload: () =>
       <h2 id="groups-h">Private groups</h2>
       <p className="small muted">Compete with your class, office or study group. Anyone with the code can join.</p>
       {groups.length > 0 && (
-        <ul className="group-list">
+        <ul className="group-list" data-testid="group-list">
           {groups.map((g) => (
             <li key={g.id} className="row">
               <button type="button" className="link-btn" onClick={() => onPick(g.id)}>
@@ -327,7 +361,11 @@ function GroupsCard({ groups, reload, onPick }: { groups: Group[]; reload: () =>
               <span className="muted small">
                 {g.members} {g.members === 1 ? "member" : "members"}
               </span>
-              <span className="mono group-code" aria-label={`Join code ${g.code.split("").join(" ")}`}>
+              <span
+                className="mono group-code"
+                data-testid="group-code"
+                aria-label={`Join code ${g.code.split("").join(" ")}`}
+              >
                 {g.code}
               </span>
               <button
@@ -348,7 +386,15 @@ function GroupsCard({ groups, reload, onPick }: { groups: Group[]; reload: () =>
         <form className="row" onSubmit={create}>
           <label className="grow">
             <span className="legend">New group</span>
-            <input className="input" value={name} maxLength={40} onChange={(e) => setName(e.target.value)} placeholder="Thursday study group" required minLength={2} />
+            <input
+              className="input"
+              value={name}
+              maxLength={40}
+              onChange={(e) => setName(e.target.value)}
+              placeholder="Thursday study group"
+              required
+              minLength={2}
+            />
           </label>
           <button className="btn" disabled={busy || name.trim().length < 2}>
             Create

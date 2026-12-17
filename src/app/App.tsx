@@ -17,6 +17,7 @@ const Settings = lazy(() => import("./routes/Settings.tsx").then((m) => ({ defau
 const Leaderboards = lazy(() => import("./routes/Leaderboards.tsx").then((m) => ({ default: m.Leaderboards })));
 const Account = lazy(() => import("./routes/Account.tsx").then((m) => ({ default: m.Account })));
 const Party = lazy(() => import("./routes/Party.tsx").then((m) => ({ default: m.Party })));
+const Kit = lazy(() => import("./routes/Kit.tsx").then((m) => ({ default: m.Kit })));
 import { DEMO } from "./lib/config.ts";
 import { startSync } from "./lib/sync.ts";
 import { startAccountIfNeeded } from "./state/account.ts";
@@ -113,6 +114,7 @@ export function App() {
           <Route path="leaderboards" element={<Leaderboards />} />
           <Route path="account" element={<Account />} />
           <Route path="party/*" element={<Party />} />
+          <Route path="kit" element={<Kit />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

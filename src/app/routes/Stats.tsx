@@ -16,7 +16,8 @@ function Strength({ label, a, verdict }: { label: string; a: Accuracy; verdict?:
       <div className="spread">
         <span>{label}</span>
         <span className="small muted">
-          {pct}% answered · {avg} avg pts · {a.played} played{verdict && <span className={`fe-v fe-v-${verdict}`}>{verdict}</span>}
+          {pct}% answered · {avg} avg pts · {a.played} played
+          {verdict && <span className={`fe-v fe-v-${verdict}`}>{verdict}</span>}
         </span>
       </div>
       <div className="bar" role="img" aria-label={`${label}: ${pct}% answered, average ${avg} points`}>
@@ -50,27 +51,27 @@ export function Stats() {
     <div className="stack">
       <h1>Your stats</h1>
       <dl className="stat-grid">
-        <div className="stat">
+        <div className="stat" data-testid="stat">
           <dt className="k">Current streak</dt>
           <dd className="v">{st.current}</dd>
         </div>
-        <div className="stat">
+        <div className="stat" data-testid="stat">
           <dt className="k">Longest streak</dt>
           <dd className="v">{st.longest}</dd>
         </div>
-        <div className="stat">
+        <div className="stat" data-testid="stat">
           <dt className="k">Best daily</dt>
           <dd className="v">{s.dailies ? `${fmtInt(feetFor(s.bestDaily))} ft` : "–"}</dd>
         </div>
-        <div className="stat">
+        <div className="stat" data-testid="stat">
           <dt className="k">Rounds played</dt>
           <dd className="v">{s.rounds}</dd>
         </div>
-        <div className="stat">
+        <div className="stat" data-testid="stat">
           <dt className="k">Answered</dt>
           <dd className="v">{Math.round(s.accuracy * 100)}%</dd>
         </div>
-        <div className="stat">
+        <div className="stat" data-testid="stat">
           <dt className="k">Deep cuts (PE+)</dt>
           <dd className="v">{s.deepCuts}</dd>
         </div>
@@ -94,12 +95,23 @@ export function Stats() {
           {FE_AREAS.filter((a) => byFe.has(a.id)).map((a) => {
             const x = byFe.get(a.id)!;
             const v = feVerdict({ prompts: x.played, points: x.points, misses: x.played - x.answered });
-            return <Strength key={a.id} label={a.name} a={x} verdict={v === "weak" ? "Weak" : v === "strong" ? "Strong" : "OK"} />;
+            return (
+              <Strength
+                key={a.id}
+                label={a.name}
+                a={x}
+                verdict={v === "weak" ? "Weak" : v === "strong" ? "Strong" : "OK"}
+              />
+            );
           })}
         </ul>
         {FE_AREAS.some((a) => !byFe.has(a.id)) && (
           <p className="small muted">
-            Not yet seen: {FE_AREAS.filter((a) => !byFe.has(a.id)).map((a) => a.name).join(", ")}.
+            Not yet seen:{" "}
+            {FE_AREAS.filter((a) => !byFe.has(a.id))
+              .map((a) => a.name)
+              .join(", ")}
+            .
           </p>
         )}
       </section>
@@ -127,7 +139,9 @@ export function Stats() {
               : "Erase all stats on this device? This can't be undone.";
             if (!confirm(msg)) return;
             clear();
-            void deleteSyncedRounds().catch(() => alert("Your stats were erased here, but the saved copy couldn't be reached. Try again online."));
+            void deleteSyncedRounds().catch(() =>
+              alert("Your stats were erased here, but the saved copy couldn't be reached. Try again online."),
+            );
           }}
         >
           Reset stats

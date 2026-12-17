@@ -1,4 +1,5 @@
 import { TOPICS } from "../../engine/topics.ts";
+import { Toggle } from "./Toggle.tsx";
 import type { TopicId } from "../../engine/types.ts";
 
 /** Topic selection: null = all topics, [] = none selected. */
@@ -23,7 +24,11 @@ export function TopicPicker({
     onChange(next.length === avail.length ? null : next);
   };
   const status =
-    value === null ? "All topics" : chosen.length === 0 ? "No topics selected" : `${chosen.length} of ${avail.length} selected`;
+    value === null
+      ? "All topics"
+      : chosen.length === 0
+        ? "No topics selected"
+        : `${chosen.length} of ${avail.length} selected`;
   return (
     <fieldset className="picker">
       <legend className="sr-only">{label}</legend>
@@ -45,9 +50,9 @@ export function TopicPicker({
       </div>
       <div className="chips" role="group" aria-label={label}>
         {avail.map((t) => (
-          <button key={t.id} type="button" className="chip" aria-pressed={chosen.includes(t.id)} onClick={() => toggle(t.id)} title={t.blurb}>
+          <Toggle key={t.id} on={chosen.includes(t.id)} onClick={() => toggle(t.id)} title={t.blurb}>
             {t.short}
-          </button>
+          </Toggle>
         ))}
       </div>
     </fieldset>

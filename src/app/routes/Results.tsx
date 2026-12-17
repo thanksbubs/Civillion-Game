@@ -5,6 +5,7 @@ import { FE_AREAS, feAreaReport, feVerdict } from "../../engine/fe.ts";
 import { feetFor, fmtInt, heightVerdict } from "../../engine/scoring.ts";
 import { shareText } from "../../engine/share.ts";
 import { ReviewList, type ReviewItem } from "../components/ReviewList.tsx";
+import { Toast, useToast } from "../components/Toast.tsx";
 import { Tower } from "../components/Tower.tsx";
 import { useMediaQuery } from "../hooks/useMediaQuery.ts";
 import { useNow } from "../hooks/useNow.ts";
@@ -19,8 +20,10 @@ export function Results() {
   const { id = "" } = useParams();
   const rec = useStats((s) => s.rounds.find((r) => r.id === id));
   const mem = useReveals((s) => s.byRound[id]);
-  const [reveal, setReveal] = useState<RevealPrompt[] | null>(() => mem ?? (rec?.mode === "daily" ? storedDailyReveal(rec.dateKey) : null));
-  const [toast, setToast] = useState("");
+  const [reveal, setReveal] = useState<RevealPrompt[] | null>(
+    () => mem ?? (rec?.mode === "daily" ? storedDailyReveal(rec.dateKey) : null),
+  );
+  const [toast, setToast] = useToast();
   const wide = useMediaQuery("(min-width: 900px)");
   const now = useNow(1000, rec?.mode === "daily");
 
@@ -30,20 +33,17 @@ export function Results() {
       .then((ps) => setReveal(ps.map(toReveal)))
       .catch(() => setReveal([]));
   }, [rec, reveal]);
-  useEffect(() => {
-    if (!toast) return;
-    const t = setTimeout(() => setToast(""), 2500);
-    return () => clearTimeout(t);
-  }, [toast]);
 
   const items: ReviewItem[] = useMemo(() => {
     if (!rec || !reveal?.length) return [];
-    return rec.items.map((it) => ({
-      prompt: reveal.find((p) => p.id === it.promptId)!,
-      yourAnswer: it.answerName,
-      yourTier: it.tier,
-      ...(it.judged ? { judged: true } : {}),
-    })).filter((x) => x.prompt);
+    return rec.items
+      .map((it) => ({
+        prompt: reveal.find((p) => p.id === it.promptId)!,
+        yourAnswer: it.answerName,
+        yourTier: it.tier,
+        ...(it.judged ? { judged: true } : {}),
+      }))
+      .filter((x) => x.prompt);
   }, [rec, reveal]);
 
   if (!rec)
@@ -58,24 +58,42 @@ export function Results() {
 
   const ft = feetFor(rec.points);
   const verdict = heightVerdict(MILESTONES, ft);
-  const title = rec.mode === "daily" ? `Civillion #${rec.dailyNo}` : rec.mode === "fe" ? "Civillion FE Mode" : "Civillion Practice";
+  const title =
+    rec.mode === "daily" ? `Civillion #${rec.dailyNo}` : rec.mode === "fe" ? "Civillion FE Mode" : "Civillion Practice";
   const share = shareText({ title, tiers: rec.items.map((i) => i.tier), ft, verdict, url: SITE_URL });
   const answered = rec.items.filter((i) => i.tier != null).length;
-  const fe = rec.mode === "fe" ? feAreaReport(rec.items.map((i) => ({ fe: i.fe, points: i.points, missed: i.tier == null }))) : [];
+  const fe =
+    rec.mode === "fe"
+      ? feAreaReport(rec.items.map((i) => ({ fe: i.fe, points: i.points, missed: i.tier == null })))
+      : [];
   const isToday = rec.mode === "daily" && rec.dateKey === dateKey(now);
   const left = msUntilNextDay(now);
-  const hms = [Math.floor(left / 3.6e6), Math.floor((left % 3.6e6) / 6e4), Math.floor((left % 6e4) / 1000)].map((n) => String(n).padStart(2, "0")).join(":");
+  const hms = [Math.floor(left / 3.6e6), Math.floor((left % 3.6e6) / 6e4), Math.floor((left % 6e4) / 1000)]
+    .map((n) => String(n).padStart(2, "0"))
+    .join(":");
 
   const onShare = async () => {
     const r = await shareOrCopy(share);
-    setToast(r === "copied" ? "Result copied. Paste it anywhere!" : r === "shared" ? "Shared!" : "Couldn't share. Select the text above to copy.");
+    setToast(
+      r === "copied"
+        ? "Result copied. Paste it anywhere."
+        : r === "shared"
+          ? "Shared."
+          : "Couldn’t share. Select the text above to copy it.",
+    );
   };
 
   return (
     <div className="stack results">
       <section className="results-hero" aria-labelledby="res-h">
         <div className="card results-score">
-          <div className="kicker">{rec.mode === "daily" ? `Daily #${rec.dailyNo} · ${rec.dateKey}` : rec.mode === "fe" ? "FE Exam Mode" : "Practice"}</div>
+          <div className="kicker">
+            {rec.mode === "daily"
+              ? `Daily #${rec.dailyNo} · ${rec.dateKey}`
+              : rec.mode === "fe"
+                ? "FE Exam Mode"
+                : "Practice"}
+          </div>
           <h1 id="res-h" className="results-ft">
             {fmtInt(ft)} <span>ft</span>
           </h1>
@@ -127,7 +145,7 @@ export function Results() {
               .map((a) => {
                 const v = feVerdict(a);
                 return (
-                  <li key={a.area} className={`fe-row fe-${v}`}>
+                  <li key={a.area} className={`fe-row fe-${v}`} data-testid="fe-row" data-verdict={v}>
                     <span>{FE_AREAS.find((x) => x.id === a.area)!.name}</span>
                     <span className="small muted">
                       {a.points} pts · {a.prompts - a.misses}/{a.prompts}
@@ -143,13 +161,15 @@ export function Results() {
 
       <section aria-labelledby="rev-h">
         <h2 id="rev-h">Review: every answer, rarest first</h2>
-        {reveal === null ? <p className="muted">Loading answers…</p> : items.length ? <ReviewList items={items} /> : <p className="muted">Answers aren’t available offline for this round.</p>}
+        {reveal === null ? (
+          <p className="muted">Loading answers…</p>
+        ) : items.length ? (
+          <ReviewList items={items} />
+        ) : (
+          <p className="muted">Answers aren’t available offline for this round.</p>
+        )}
       </section>
-      {toast && (
-        <div className="toast" role="status">
-          {toast}
-        </div>
-      )}
+      <Toast message={toast} />
     </div>
   );
 }
