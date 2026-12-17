@@ -214,6 +214,16 @@ body { margin: 0; background: #e7e5e0; color: #1c2126; font: 16px/1.5 "Public Sa
 .desk .hud { padding: 24px 40px 0; }
 .desk .bank { padding: 72px 0 0; }
 .desk .bank .prompt { font-size: 48px; }
+/* chosen: centred stage */
+.frame.dimmed > svg { opacity: 0.4; }
+.frame.dimmed, .frame.built { background: var(--bg); }
+.cbox { position: absolute; left: 16px; right: 16px; padding: 20px 16px 16px; background: color-mix(in srgb, var(--bg) 82%, transparent); border-radius: var(--r3); box-shadow: inset 0 0 0 1px var(--rule), var(--e2); }
+.cbox.mid { top: 50%; transform: translateY(-46%); }
+.desk .cbox { left: 50%; right: auto; width: 600px; transform: translate(-50%, -46%); padding: 32px 32px 24px; }
+.desk .cbox .prompt { font-size: 48px; max-width: none; }
+.board-b.c { left: 50%; transform: translateX(-50%); text-align: center; }
+.ghosts rect { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.chosen h2 { font: 800 var(--fs-6)/1 var(--font-display); font-stretch: 75%; margin: 0 0 8px; }
 .notes { columns: 2; column-gap: 32px; font-size: var(--fs-2); color: var(--ink-2); }
 .notes li { break-inside: avoid; margin-bottom: 6px; }
 .choose { background: #1c2126; color: #f4f2ed; padding: 32px 48px; margin-top: 48px; }
@@ -399,11 +409,19 @@ body { margin: 0; background: #e7e5e0; color: #1c2126; font: 16px/1.5 "Public Sa
   </div>
 </section>
 
+<section class="dir dir-b chosen" id="chosen" style="padding-top:48px">
+  <div class="grid"><div class="span-12">
+    <h2>Chosen: Topping out, centred stage</h2>
+    <p class="t-3" style="color:var(--ink-2);max-width:70ch;margin:0 0 24px">The question box sits in the middle on every screen size, over the tower, which is dimmed behind it. When you answer, the box drops away, the scene comes up to full brightness and the new floors go up in the middle of the screen. Then the box comes back with the next prompt.</p>
+    <div class="mocks" id="mocks-c"></div>
+  </div></div>
+</section>
+
 <section class="choose">
-  <h2>What I need from you</h2>
+  <h2>Decision</h2>
   <ul>
-    <li>Pick A or B, or a mix (for example A’s drawn world with B’s scoreboard numerals).</li>
-    <li>Say anything that feels off: a colour, a typeface, the sign versus the board, how busy the scene is.</li>
+    <li>Direction B, Topping out, dark first, with the centred stage above.</li>
+    <li>Direction A stays in this file for the record only.</li>
   </ul>
 </section>
 </main>
@@ -501,7 +519,7 @@ function scene({ w, h, pal, dir, ft, ppf, towerCx, groundY, seed = 7, markers = 
       out.push(`<text x="${lx}" y="${y - 3}" text-anchor="end" font-family="Public Sans" font-size="11" font-weight="600" fill="${P.datumText}" style="font-variant-numeric:tabular-nums" paint-order="stroke" stroke="${P.skyBot}" stroke-width="3">${m.name}  EL +${fmt(m.ft)}′</text>`);
     } else {
       out.push(`<line x1="0" x2="${w}" y1="${y}" y2="${y}" stroke="${P.datum}" stroke-width="1" stroke-dasharray="2 4" opacity="0.8"/>`);
-      out.push(`<text x="${lx + 12}" y="${y - 4}" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="11" font-weight="700" fill="${P.datumText}" opacity="${passed ? 0.7 : 1}">${m.name} · ${fmt(m.ft)} ft</text>`);
+      out.push(`<text x="${lx + 12}" y="${y - 4}" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="11" font-weight="700" fill="${P.datumText}" opacity="${passed ? 0.7 : 1}">${w < 600 ? m.short : m.name} · ${fmt(m.ft)} ft</text>`);
     }
   }
   // the tower
@@ -592,7 +610,7 @@ function scene({ w, h, pal, dir, ft, ppf, towerCx, groundY, seed = 7, markers = 
   return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${out.join("")}</svg>`;
 }
 
-const MARKS = [{ ft: 186, name: "Leaning Tower of Pisa" }, { ft: 316, name: "Big Ben" }, { ft: 440, name: "Sydney Harbour Bridge" }, { ft: 630, name: "Gateway Arch" }, { ft: 1046, name: "Chrysler Building" }, { ft: 1250, name: "Empire State Building" }];
+const MARKS = [{ ft: 186, name: "Leaning Tower of Pisa", short: "Pisa" }, { ft: 316, name: "Big Ben", short: "Big Ben" }, { ft: 440, name: "Sydney Harbour Bridge", short: "Harbour Br." }, { ft: 630, name: "Gateway Arch", short: "Gateway Arch" }, { ft: 1046, name: "Chrysler Building", short: "Chrysler" }, { ft: 1250, name: "Empire State Building", short: "Empire State" }];
 
 function hud(dir, ftv, pts, idx) {
   return `<div class="hud"><span class="mark">Civil<b>lion</b></span><span class="where">Practice · prompt ${idx} of 7</span><span class="height"><span class="v">${fmt(ftv)}<small>ft</small></span><br><span class="p">${pts} pts</span></span></div>
@@ -633,7 +651,32 @@ function mocks(dir) {
   host.insertAdjacentHTML("beforeend", desk);
 }
 
+function ghosts(w, towerCx, groundY, ft, ppf, n) {
+  const bw = Math.min(Math.max(w * 0.24, 84), 168), floorPx = 13 * ppf, top = groundY - ft * ppf;
+  let r = "";
+  for (let i = 1; i <= n; i++) r += `<rect x="${towerCx - bw / 2}" y="${top - floorPx * i}" width="${bw}" height="${floorPx}" opacity="${1 - i * 0.22}"/>`;
+  return `<svg class="ghosts" width="${w}" height="${groundY + 60}" style="position:absolute;left:0;top:0" aria-hidden="true">${r}</svg>`;
+}
+function centred() {
+  const host = $("mocks-c");
+  const W = 390, H = 844, DW = 1280, DH = 800;
+  const box = (cls, style = "") => bankHtml().replace('class="bank"', `class="bank cbox ${cls}" style="${style}"`);
+  const board = (style) => `<div class="board-b c" style="${style};--tc:var(--t5);--tci:var(--t5-ink)"><div class="pts">+100</div><span class="tn">Principal Engineer</span><div class="an">Counterfort wall</div><div class="bl">Almost nobody says this.</div></div>`;
+  const items = [
+    { cap: "1. Answering. The box is centred; the tower stands behind it at a third of full brightness, so the prompt always reads first.", cls: "dimmed", svg: scene({ w: W, h: H, pal: "b-dark", dir: "b", ft: 340, ppf: 0.62, towerCx: W / 2, groundY: H - 56, seed: 11, markers: MARKS, birdsAt: 300 }), html: hud("b", 340, 85, 4) + box("mid") },
+    { cap: "2. Keyboard open. The box docks under the header so prompt, timer and input stay above the keyboard.", cls: "dimmed", svg: scene({ w: W, h: H - 300, pal: "b-dark", dir: "b", ft: 340, ppf: 0.34, towerCx: W / 2, groundY: H - 308, seed: 11, markers: MARKS }), html: hud("b", 340, 85, 4) + box("", "top:84px") + `<div class="kb">keyboard</div>` },
+    { cap: "3. Building. The box has dropped away and the scene is at full brightness. The crane sets new floors in the centre; dashed outlines are floors still to come. The board counts up to +100.", cls: "built", svg: scene({ w: W, h: H, pal: "b-dark", dir: "b", ft: 640, ppf: 0.62, towerCx: W / 2, groundY: H - 40, seed: 11, markers: MARKS, birdsAt: 470 }) + ghosts(W, W / 2, H - 40, 640, 0.62, 4), html: hud("b", 640, 160, 4) + board("top:84px") },
+    { cap: "4. Light mode, answering: first light on the same skyline, same centred box.", cls: "dimmed light", svg: scene({ w: W, h: H, pal: "b-light", dir: "b", ft: 340, ppf: 0.62, towerCx: W / 2, groundY: H - 56, seed: 11, markers: MARKS, birdsAt: 300 }), html: hud("b", 340, 85, 4) + box("mid") },
+  ];
+  host.innerHTML = items.map((m) => `<figure class="mock ${m.cls.includes("light") ? "light" : ""}" style="margin:0"><div class="frame ${m.cls}" style="width:${W}px;height:${H}px">${m.svg}<div class="stage">${m.html}</div></div><figcaption style="width:${W}px">${m.cap}</figcaption></figure>`).join("");
+  const dhud = (ftv, pts) => hud("b", ftv, pts, 4).replace('class="hud"', 'class="hud" style="padding:24px 40px 0"').replace('<div style="padding:0 16px">', '<div style="padding:8px 40px 0">');
+  const desk = (cls, svg, html, cap) => `<figure class="mock" style="margin:0"><div class="frame desk ${cls}" style="width:${DW}px;height:${DH}px">${svg}<div class="stage" style="flex-direction:column">${html}</div></div><figcaption>${cap}</figcaption></figure>`;
+  host.insertAdjacentHTML("beforeend", desk("dimmed", scene({ w: DW, h: DH, pal: "b-dark", dir: "b", ft: 520, ppf: 0.95, towerCx: DW / 2, groundY: DH - 70, seed: 5, markers: MARKS, birdsAt: 420, cloudBox: [860, 1240, 120, 300] }), dhud(520, 130) + bankHtml().replace('class="bank"', 'class="bank cbox" style="top:52%"'), "1280 px, answering. Same centred box, 600 px wide, tower dimmed behind it."));
+  host.insertAdjacentHTML("beforeend", desk("built", scene({ w: DW, h: DH, pal: "b-dark", dir: "b", ft: 600, ppf: 0.95, towerCx: DW / 2, groundY: DH - 40, seed: 5, markers: MARKS, birdsAt: 420, cloudBox: [860, 1240, 420, 560] }) + ghosts(DW, DW / 2, DH - 40, 600, 0.95, 4), dhud(600, 160) + board("top:260px;left:calc(50% + 280px)"), "1280 px, building. The tower takes the centre; the board sits beside the new top floor; datum labels mark the landmarks you pass."));
+}
+
 for (const d of ["a", "b"]) { swatches(d); scales(d); tiers(d); lists(d); mocks(d); }
+centred();
 }
 </script>
 </body>
