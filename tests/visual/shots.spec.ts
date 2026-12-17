@@ -66,6 +66,7 @@ test("play states and results", async ({ page }) => {
     await next(page);
   }
   await expect(page).toHaveURL(/\/results\//);
+  await expect(page.getByLabel("Share preview")).toBeVisible();
   await shot(page, "17-results-practice");
   await shot(page, "17b-results-practice-full", true);
   await page.goto("/stats");
