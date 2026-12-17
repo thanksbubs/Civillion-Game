@@ -49,3 +49,15 @@ Verified:
 - Spot check: "Orangeburg pipe" (bituminized wood-fiber pipe, used to the 1970s): https://en.wikipedia.org/wiki/Orangeburg_pipe
 - Spot check: "Method of balancing flows" (Cross, Illinois Bulletin 286, 1936): https://ideals.illinois.edu/items/4876/bitstreams/19082/data.pdf
 - Spot check: "Global gradient algorithm" (Todini and Pilati, used by EPANET): https://epanet22.readthedocs.io/en/latest/12_analysis_algorithms.html
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 466 added answers and 135 added aliases: 8 answers cut, 1 folded into an existing answer as aliases, 0 retiered, 2 aliases cut, 2 notes corrected.
+- flu-pressure-units, "Millipascal": cut. A prefix padding of the pascal with no use in practice (unlike micropascal in acoustics or megabar in shock physics).
+- flu-pressure-measuring-devices, "Bourdon gauge": cut alias "dial gauge". In much of the world a dial gauge is a displacement dial indicator; "dial pressure gauge" stays.
+- flu-pioneers, "Lighthill", "Batchelor", "Castelli": cut. On a 91-answer prompt these are aeroacoustics/academic theorists and an obscure 17th-century figure that no civil player would type; the remaining T5 list keeps the hydraulics deep cuts (Allievi, Bidone, Kutter, Gauckler, Meyer-Peter, Lacey and others).
+- flu-pioneers, "Herschel": note corrected to "Developed and named the Venturi meter; first tested in 1886, patented 1888." (Wikipedia, Clemens Herschel). The old note said 1887.
+- flu-pioneers, "Allievi": note changed from "Developed the theory of water hammer" to "Published a fundamental theory of water hammer in 1902." Joukowsky (1898) also has a claim, so the old wording overstated it.
+- flu-dimensionless-numbers, "Biot number", "Fourier number", "Jakob number": cut. Conduction in solids and boiling heat transfer, not fluid mechanics.
+- flu-dimensionless-numbers, "Aspect ratio": cut. A generic geometric ratio, too loose to count as a dimensionless number of fluid mechanics.
+- flu-hydraulic-structures, "Diversion tunnel": cut alias "tunnel". A bare "tunnel" is not a flow-control structure.
+- flu-pumps-turbines, "Radial flow pump": removed as a separate answer; "radial flow pump" and "radial pump" are now aliases of the existing "Centrifugal pump". A radial-flow pump is a centrifugal pump.

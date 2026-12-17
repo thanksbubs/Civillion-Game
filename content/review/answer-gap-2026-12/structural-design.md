@@ -1,0 +1,359 @@
+# Answer-gap fill: structural-design
+
+Totals: **256 answers and 153 aliases added** across 20 prompts (685 → 941 answers). `content:diff`: no existing prompt, answer, tier or alias changed.
+Checks: `content:validate --topic structural-design` 0 errors / 0 warnings; `content:sweep` 0 FLAGGED (baseline 0). New exact-alias sweep hits (legitimate): beam → Beam and column → Post (wood framing), bending → Flexural failure, column → Precast column, temperature → Temperature factor (NDS), green → S-GRN, standard → Standard grade. I dropped the alias "cats" (regional slang for blocking) because it made the word "cat" score.
+
+## Existing answers to review (not changed)
+- **des-term-aci-beam-flexure: alias "A's" on "Compression steel" normalizes to "as".** A player typing "As" (area of tension steel, the most common ACI symbol) gets Compression steel [T4]. I added "Area of tension steel" [T1] without an "As" alias because the validator rejects the collision. Suggest replacing "A's" with "As prime" / "A s prime" (already present) and giving "As" to Area of tension steel. **Needs your decision.**
+- des-nds-adjustment-factor: "Buckling stiffness factor" cannot take its NDS symbol CT, because CT and Ct (temperature factor) normalize to the same key. This is a known matcher limitation, not a content error.
+
+## Not added: could not verify
+- AISC 358 prequalified moment connections: Kaiser bolted bracket (KBB), ConXtech ConXL, SidePlate, Simpson Strong-Tie Strong Frame. I am fairly sure they are in AISC 358, but aisc.org returned 403 to every fetch, so I left them out. Players do type SidePlate and KBB. Suggest adding them at tier 4–5 once someone confirms them.
+- Nominal sizes (2x4, 2x6…) on the lumber grade/size prompt: a size is not a "size category", so I left them out. They might belong as aliases of "Dimension lumber". **Your call.**
+- Not added because invalid for the prompt: culverts as bridges; oxy-fuel, resistance, friction and laser welding (not arc processes); "fire retardant"/"penetration depth" factors (not current NDS factors); gusset/base plates as "members"; metal building systems as a steel LFRS.
+
+## Facts and sources
+- ACI 318 values in notes (Vc = 2λ√f'c bw d, 0.65/0.75 φ, 0.80/0.85 Po, εt ≥ 0.004, fr = 7.5√f'c, Ec = 57,000√f'c, 0.30h radius of gyration), ASTM A706/A416-type grades, ASTM C55/C62/C216/C652 brick specs, AISC 360 J4.1 and AISC 341 composite systems, and the TMS 402 design methods are from working knowledge, not verified online (no allowed host served them). I removed the TMS chapter numbers from the notes to avoid edition-specific errors.
+
+## Added, per prompt
+- des-type-bridge: + answer "Highway bridge" [T1] aliases "road bridge", "vehicular bridge" — Carries a roadway.
+- des-type-bridge: + answer "Overpass" [T1] aliases "flyover", "overcrossing", "grade separation" — Carries one road or rail line over another.
+- des-type-bridge: + answer "Movable bridge" [T1] aliases "moveable bridge", "moving bridge" — Bascule, swing, lift and other opening spans.
+- des-type-bridge: + answer "Railroad bridge" [T2] aliases "railway bridge", "rail bridge" — Designed for Cooper E-80 type loading.
+- des-type-bridge: + answer "Continuous bridge" [T2] aliases "continuous span", "continuous girder bridge", "continuous span bridge" — Girders continuous over interior supports.
+- des-type-bridge: + answer "Simple span bridge" [T2] aliases "simple span", "simply supported bridge" — Each span on its own two supports.
+- des-type-bridge: + answer "Prestressed concrete bridge" [T2] aliases "prestressed girder bridge", "precast girder bridge", "prestressed bridge" — Precast, prestressed girders under a deck.
+- des-type-bridge: + answer "Timber bridge" [T2] aliases "wood bridge", "wooden bridge", "glulam bridge" — Sawn or glulam timber superstructure.
+- des-type-bridge: + answer "Composite bridge" [T3] aliases "composite girder bridge", "steel-concrete composite bridge" — Steel girders acting with the concrete deck.
+- des-type-bridge: + answer "Curved girder bridge" [T3] aliases "curved bridge", "horizontally curved girder bridge" — Girders curved in plan.
+- des-type-bridge: + answer "Rope bridge" [T3] aliases "simple suspension bridge", "rope suspension bridge" — Deck hung directly on the main ropes.
+- des-type-bridge: + answer "Aqueduct" [T3] aliases "water bridge", "canal bridge", "navigable aqueduct" — Bridge that carries water.
+- des-type-bridge: + answer "Double-deck bridge" [T3] aliases "double-decker bridge" — Two decks, often road over rail.
+- des-type-bridge: + answer "Adjacent box beam bridge" [T4] aliases "adjacent box beams", "box beam bridge" — Precast boxes placed side by side.
+- des-type-bridge: + answer "Spliced girder bridge" [T4] aliases "spliced girder" — Precast girder segments spliced into long spans.
+- des-type-bridge: + answer "Orthotropic deck bridge" [T4] aliases "orthotropic deck", "orthotropic bridge", "orthotropic" — Stiffened steel plate deck.
+- des-type-bridge: + answer "Closed spandrel arch" [T4] aliases "closed spandrel", "filled spandrel arch", "filled spandrel" — Fill retained between the arch and the deck.
+- des-type-bridge: + answer "Log bridge" [T4] aliases "log" — A single log or logs laid across a gap.
+- des-type-bridge: + answer "Wildlife crossing" [T4] aliases "wildlife bridge", "wildlife overpass", "green bridge", "ecoduct" — Vegetated bridge for animals.
+- des-type-bridge: + answer "Rainbow arch bridge" [T5] aliases "Marsh arch", "Marsh rainbow arch", "rainbow arch" — Concrete through arch patented by James Marsh.
+- des-steel-shape-section-type: "W shape" + alias "H-beam", "WF", "universal beam", "UB", "universal column", "UC"
+- des-steel-shape-section-type: "Angle" + alias "unequal leg angle", "equal leg angle"
+- des-steel-shape-section-type: "Channel" + alias "parallel flange channel", "PFC"
+- des-steel-shape-section-type: "HSS" + alias "tube"
+- des-steel-shape-section-type: "WT" + alias "T"
+- des-steel-shape-section-type: "Rectangular HSS" + alias "RHS", "rectangular hollow section"
+- des-steel-shape-section-type: "Square HSS" + alias "SHS", "square hollow section"
+- des-steel-shape-section-type: "Round HSS" + alias "CHS", "circular hollow section"
+- des-steel-shape-section-type: "Bar" + alias "rod", "round rod"
+- des-steel-shape-section-type: "Cold-formed C-section" + alias "metal stud", "steel stud"
+- des-steel-shape-section-type: "Z-section" + alias "Z"
+- des-steel-shape-section-type: + answer "Steel deck" [T2] aliases "metal deck", "deck", "floor deck", "roof deck" — Cold-formed fluted deck (SDI).
+- des-steel-shape-section-type: + answer "Checkered plate" [T3] aliases "checker plate", "diamond plate", "tread plate", "floor plate" — Raised-pattern plate for floors and treads.
+- des-steel-shape-section-type: + answer "Cold-formed track" [T3] aliases "track", "CFS track", "track section" — Unlipped channel that holds studs.
+- des-member-type-steel-building-bridge: "Column" + alias "post"
+- des-member-type-steel-building-bridge: "Brace" + alias "chevron", "chevron brace", "X-brace", "K-brace", "V-brace"
+- des-member-type-steel-building-bridge: "Tie rod" + alias "tie"
+- des-member-type-steel-building-bridge: "Link beam" + alias "link"
+- des-member-type-steel-building-bridge: + answer "Deck" [T2] aliases "floor deck", "metal deck", "bridge deck", "steel deck" — Steel deck or orthotropic deck plate.
+- des-member-type-steel-building-bridge: + answer "Intermediate stiffener" [T3] aliases "transverse stiffener", "stiffener", "web stiffener" — Stiffens plate girder webs against shear buckling.
+- des-member-type-steel-building-bridge: + answer "Joist girder" [T3] — Truss girder carrying open-web joists.
+- des-member-type-steel-building-bridge: + answer "Arch rib" [T3] aliases "arch" — Main compression member of an arch bridge.
+- des-member-type-steel-building-bridge: + answer "Bent" [T3] aliases "steel bent", "pier bent" — Transverse frame supporting a bridge or trestle.
+- des-member-type-steel-building-bridge: + answer "Tower" [T3] aliases "pylon", "bridge tower" — Steel suspension or cable-stayed bridge tower.
+- des-member-type-steel-building-bridge: + answer "Longitudinal stiffener" [T4] — Runs along a girder web or box flange.
+- des-member-type-steel-building-bridge: + answer "Main cable" [T4] aliases "suspension cable", "cable" — Suspension bridge main cable.
+- des-member-type-steel-building-bridge: + answer "Monorail beam" [T4] aliases "monorail", "trolley beam", "hoist beam" — Beam carrying a hoist trolley.
+- des-wood-light-frame-member: "Top plate" + alias "wall plate"
+- des-wood-light-frame-member: "Sheathing" + alias "OSB"
+- des-wood-light-frame-member: "Blocking" + alias "cat blocking"
+- des-wood-light-frame-member: "Hurricane tie" + alias "hurricane strap"
+- des-wood-light-frame-member: "Hip rafter" + alias "hip"
+- des-wood-light-frame-member: "Valley rafter" + alias "valley"
+- des-wood-light-frame-member: + answer "Post" [T1] aliases "column", "corner post", "porch post" — Vertical member carrying a beam or girder.
+- des-wood-light-frame-member: + answer "Beam" [T1] aliases "built-up beam", "flush beam", "dropped beam" — Horizontal member carrying joists or rafters.
+- des-wood-light-frame-member: + answer "Nails" [T1] aliases "framing nails", "16d nail", "8d nail", "16d" — The basic framing fastener.
+- des-wood-light-frame-member: + answer "Girder" [T2] aliases "floor girder", "built-up girder", "center girder" — Main beam under floor joists.
+- des-wood-light-frame-member: + answer "I-joist" [T2] aliases "TJI", "wood I-joist" — Engineered wood joist.
+- des-wood-light-frame-member: + answer "LVL" [T2] aliases "laminated veneer lumber", "LVL beam", "Microllam" — Engineered headers and beams.
+- des-wood-light-frame-member: + answer "Strap tie" [T2] aliases "strap", "metal strap" — Steel strap that ties framing together.
+- des-wood-light-frame-member: + answer "Glulam beam" [T3] aliases "glulam", "glued laminated beam" — Laminated beam for long spans.
+- des-wood-light-frame-member: + answer "Trimmer joist" [T3] aliases "double trimmer" — Doubled joist alongside a floor opening.
+- des-wood-light-frame-member: + answer "Header joist" [T3] — Joist across the end of a floor opening.
+- des-wood-light-frame-member: + answer "Stair stringer" [T3] aliases "stringer", "stair carriage", "carriage" — Notched member supporting stair treads.
+- des-wood-light-frame-member: + answer "Fascia" [T3] aliases "fascia board", "subfascia" — Board across the rafter tails.
+- des-wood-light-frame-member: + answer "Nailer" [T3] aliases "nailing strip" — Strip that gives other members something to nail to.
+- des-wood-light-frame-member: + answer "Purlin" [T3] aliases "roof purlin" — Horizontal roof member across rafters.
+- des-wood-light-frame-member: + answer "Furring strip" [T3] aliases "furring" — Thin strips that space finishes off framing.
+- des-wood-light-frame-member: + answer "Gable end wall" [T3] aliases "gable end", "gable stud" — Triangular wall under the roof end.
+- des-wood-light-frame-member: + answer "Truss bracing" [T4] aliases "permanent truss bracing", "continuous lateral restraint", "sway bracing" — Braces trusses laterally.
+- des-masonry-unit-bond-pattern: "Rowlock" + alias "brick on edge"
+- des-masonry-unit-bond-pattern: "Stone" + alias "limestone", "granite", "sandstone", "marble", "fieldstone"
+- des-masonry-unit-bond-pattern: "Adobe" + alias "mud brick"
+- des-masonry-unit-bond-pattern: "AAC block" + alias "AAC"
+- des-masonry-unit-bond-pattern: + answer "Face brick" [T2] aliases "facing brick" — Brick for exposed faces (ASTM C216).
+- des-masonry-unit-bond-pattern: + answer "Modular brick" [T2] aliases "modular", "standard modular brick" — Nominal 4 x 2-2/3 x 8 in. brick.
+- des-masonry-unit-bond-pattern: + answer "Brick paver" [T2] aliases "paver", "paving brick", "clay paver" — Brick made for pavements.
+- des-masonry-unit-bond-pattern: + answer "Building brick" [T3] aliases "common brick" — Brick for backup or concealed work (ASTM C62).
+- des-masonry-unit-bond-pattern: + answer "Hollow brick" [T3] aliases "hollow clay brick" — Brick with large cores (ASTM C652).
+- des-masonry-unit-bond-pattern: + answer "Concrete brick" [T3] — Brick-sized concrete unit (ASTM C55).
+- des-masonry-unit-bond-pattern: + answer "One-third running bond" [T3] aliases "1/3 running bond", "third bond", "one-third bond" — Each head joint offset a third of a unit.
+- des-masonry-unit-bond-pattern: + answer "Norman brick" [T4] aliases "Norman" — Long, 12 in. nominal brick.
+- des-masonry-unit-bond-pattern: + answer "Utility brick" [T4] aliases "utility" — Large 4 x 4 x 12 in. nominal brick.
+- des-masonry-unit-bond-pattern: + answer "Engineering brick" [T4] — Dense, strong, low-absorption brick (UK).
+- des-masonry-unit-bond-pattern: + answer "English cross bond" [T4] aliases "cross bond" — English bond with stretcher courses offset.
+- des-masonry-unit-bond-pattern: + answer "Raking bond" [T4] aliases "diagonal bond" — Bricks laid diagonally within a wall.
+- des-masonry-unit-bond-pattern: + answer "Bat" [T4] aliases "half bat", "three-quarter bat", "brickbat" — Cut piece of a brick.
+- des-masonry-unit-bond-pattern: + answer "Calcium silicate brick" [T5] aliases "sand-lime brick" — Brick of lime and sand, autoclaved.
+- des-masonry-unit-bond-pattern: + answer "Compressed earth block" [T5] aliases "CEB", "compressed stabilized earth block" — Machine-pressed soil block.
+- des-type-steel-connection: "Moment connection" + alias "fixed connection", "fixed", "FR"
+- des-type-steel-connection: "Shear connection" + alias "pinned"
+- des-type-steel-connection: "Double angle connection" + alias "cleat", "web cleats"
+- des-type-steel-connection: + answer "Beam-to-column connection" [T1] aliases "beam to column" — Classified by the members it joins.
+- des-type-steel-connection: + answer "Beam-to-girder connection" [T2] aliases "beam to girder", "beam-to-beam connection" — Infill beam framing into a girder.
+- des-type-steel-connection: + answer "Lap joint" [T2] aliases "lap connection", "lapped joint" — Plates overlap.
+- des-type-steel-connection: + answer "Butt joint" [T2] aliases "butt" — Plates meet edge to edge in one plane.
+- des-type-steel-connection: + answer "Tee joint" [T3] aliases "T-joint" — One plate meets another at right angles.
+- des-type-steel-connection: + answer "Corner joint" [T3] aliases "corner" — Plates meet at a corner.
+- des-type-steel-connection: + answer "Truss connection" [T3] aliases "truss joint", "panel point connection" — Chord and web members meet at a panel point.
+- des-type-steel-connection: + answer "Clevis connection" [T3] aliases "clevis" — Forked fitting and pin, common on rod bracing.
+- des-type-steel-connection: + answer "Skewed connection" [T4] aliases "skewed", "bent plate connection" — Beam frames in at an angle.
+- des-type-steel-connection: + answer "Edge joint" [T4] aliases "edge" — Edges of parallel plates joined.
+- des-type-weld-symbol-process: "Complete joint penetration" + alias "full pen"
+- des-type-weld-symbol-process: "Stud weld" + alias "SW"
+- des-type-weld-symbol-process: "J-groove" + alias "double J"
+- des-type-weld-symbol-process: + answer "Other side" [T2] — Weld on the side opposite the arrow.
+- des-type-weld-symbol-process: + answer "Both sides" [T2] aliases "both-sides weld", "double-sided weld", "arrow and other side" — Weld symbol on both sides of the reference line.
+- des-type-weld-symbol-process: + answer "Weld size" [T2] aliases "leg size", "fillet size" — Leg size of a fillet or depth of a groove weld.
+- des-type-weld-symbol-process: + answer "Weld length" [T2] aliases "length of weld" — Shown to the right of the weld symbol.
+- des-type-weld-symbol-process: + answer "Pitch" [T3] aliases "weld pitch", "center-to-center spacing" — Spacing of intermittent welds.
+- des-type-weld-symbol-process: + answer "Root opening" [T3] aliases "root gap", "gap" — Space between members at the root.
+- des-type-weld-symbol-process: + answer "Groove angle" [T3] aliases "included angle", "bevel angle" — Angle of the groove preparation.
+- des-type-weld-symbol-process: + answer "Finish symbol" [T4] aliases "grind", "ground flush", "machining", "chipping" — Letter showing how a contour is achieved.
+- des-type-weld-symbol-process: + answer "Spacer" [T4] aliases "spacer bar" — Symbol element for a spacer in a groove weld.
+- des-type-weld-symbol-process: + answer "Carbon arc welding" [T5] aliases "CAW", "carbon arc" — Early arc process with a carbon electrode.
+- des-concrete-slab-floor-system: "One-way joist" + alias "pan formed slab", "pan form", "pan-formed joist"
+- des-concrete-slab-floor-system: + answer "Cast-in-place slab" [T1] aliases "CIP slab", "poured slab", "cast in place" — Formed and poured in place.
+- des-concrete-slab-floor-system: + answer "Cantilever slab" [T2] aliases "cantilevered slab", "balcony slab" — Slab projecting past its support.
+- des-concrete-slab-floor-system: + answer "Bridge deck slab" [T2] aliases "bridge deck", "deck slab" — Concrete deck spanning between girders.
+- des-concrete-slab-floor-system: + answer "Mat foundation" [T3] aliases "mat slab", "raft", "raft slab", "mat" — Thick slab foundation under a whole building.
+- des-concrete-slab-floor-system: + answer "Podium slab" [T3] aliases "podium", "podium deck" — Concrete transfer level under light-frame floors.
+- des-concrete-slab-floor-system: + answer "Transfer slab" [T3] aliases "transfer plate" — Thick slab that carries columns or walls offset below.
+- des-failure-mode-rc-beam: "Flexural failure" + alias "bending"
+- des-failure-mode-rc-beam: "Flexure-shear cracking" + alias "flexure shear"
+- des-failure-mode-rc-beam: + answer "Ductile flexural failure" [T2] aliases "ductile failure", "under-reinforced failure", "tension-controlled failure" — Steel yields well before the concrete crushes.
+- des-failure-mode-rc-beam: + answer "Balanced failure" [T2] aliases "balanced", "balanced condition" — Steel yields as concrete reaches 0.003.
+- des-failure-mode-rc-beam: + answer "Ultimate limit state" [T2] aliases "ULS", "strength limit state" — Collapse-related limit states.
+- des-failure-mode-rc-beam: + answer "Serviceability limit state" [T2] aliases "SLS", "serviceability" — Deflection, cracking and vibration in service.
+- des-failure-mode-rc-beam: + answer "Compression bar buckling" [T4] aliases "bar buckling", "buckling of compression bars" — Unconfined compression steel buckles outward.
+- des-term-aci-beam-flexure: "Nominal moment strength" + alias "moment capacity", "moment strength", "flexural strength"
+- des-term-aci-beam-flexure: "Whitney stress block" + alias "stress block", "0.85 f'c"
+- des-term-aci-beam-flexure: "T-beam" + alias "L-beam"
+- des-term-aci-beam-flexure: + answer "Area of tension steel" [T1] aliases "area of steel", "steel area", "tension steel", "tension reinforcement" — Tension reinforcement area.
+- des-term-aci-beam-flexure: + answer "Steel yield strength" [T1] aliases "fy", "yield strength", "grade 60", "60 ksi" — Specified yield strength of reinforcement.
+- des-term-aci-beam-flexure: + answer "Concrete compressive strength" [T1] aliases "f'c", "specified compressive strength", "compressive strength" — Specified 28-day strength.
+- des-term-aci-beam-flexure: + answer "Design moment strength" [T1] aliases "phi Mn", "design strength" — Must equal or exceed Mu.
+- des-term-aci-beam-flexure: + answer "Beam width" [T1] aliases "b", "width", "web width" — Width of the compression face.
+- des-term-aci-beam-flexure: + answer "Overall depth" [T2] aliases "h", "total depth", "overall height", "beam depth" — Full section depth.
+- des-term-aci-beam-flexure: + answer "Concrete cover" [T2] aliases "cover", "clear cover" — Concrete outside the bars.
+- des-term-aci-beam-flexure: + answer "Singly reinforced" [T2] aliases "singly reinforced beam", "singly-reinforced section" — Tension steel only.
+- des-term-aci-beam-flexure: + answer "Force equilibrium" [T2] aliases "C = T", "C equals T", "equilibrium" — Compression force equals tension force.
+- des-term-aci-beam-flexure: + answer "Bar spacing" [T3] aliases "clear spacing", "minimum bar spacing", "spacing" — Limits for concrete placement and crack control.
+- des-term-aci-beam-flexure: + answer "Crack control" [T3] aliases "crack width control", "maximum bar spacing" — ACI spacing limits that control crack width.
+- des-term-aci-beam-flexure: + answer "Development length" [T3] aliases "ld" — Embedment to develop the bar's yield strength.
+- des-term-aci-beam-flexure: + answer "Ductility" [T3] aliases "ductile" — Why sections are kept tension-controlled.
+- des-term-aci-beam-flexure: + answer "Maximum reinforcement" [T3] aliases "rho max", "maximum steel", "maximum reinforcement ratio" — Limit keeping net tensile strain at least 0.004.
+- des-term-aci-beam-flexure: + answer "Gross moment of inertia" [T3] aliases "Ig" — Uncracked section, ignoring steel.
+- des-term-aci-beam-flexure: + answer "Modulus of rupture" [T3] aliases "fr", "7.5 sqrt f'c" — Gives the cracking moment.
+- des-term-aci-beam-flexure: + answer "Modulus of elasticity of steel" [T3] aliases "Es", "29000 ksi" — Converts strain to stress below yield.
+- des-term-aci-beam-flexure: + answer "Modulus of elasticity of concrete" [T3] aliases "Ec", "57000 sqrt f'c" — Used for deflection and modular ratio.
+- des-term-aci-beam-flexure: + answer "Skin reinforcement" [T4] aliases "side face reinforcement", "Ask" — Side bars for deep beams to control cracking.
+- des-term-aci-beam-flexure: + answer "Bar cutoff" [T4] aliases "cutoff points" — Where bars can stop along the span.
+- des-rc-column-design-concept: "Axial load capacity" + alias "axial load", "axial strength"
+- des-rc-column-design-concept: "Moment magnification" + alias "delta ns", "delta s", "magnification factor"
+- des-rc-column-design-concept: "Sway frame" + alias "sway"
+- des-rc-column-design-concept: "Longitudinal steel ratio" + alias "reinforcement ratio", "steel ratio"
+- des-rc-column-design-concept: + answer "Rectangular column" [T1] aliases "square column", "rectangular" — Tied column of rectangular section.
+- des-rc-column-design-concept: + answer "Circular column" [T1] aliases "round column", "circular" — Usually spiral reinforced.
+- des-rc-column-design-concept: + answer "Combined axial load and bending" [T1] aliases "axial load and moment", "combined loading", "beam-column" — Columns carry P and M together.
+- des-rc-column-design-concept: + answer "Factored axial load" [T1] aliases "Pu" — Required axial strength.
+- des-rc-column-design-concept: + answer "Strength reduction factor" [T2] aliases "phi", "phi 0.65", "0.65", "phi 0.75" — 0.65 tied, 0.75 spiral when compression-controlled.
+- des-rc-column-design-concept: + answer "Compression-controlled" [T2] aliases "compression-controlled section" — Typical column region of the interaction diagram.
+- des-rc-column-design-concept: + answer "Eccentricity" [T2] aliases "e", "load eccentricity" — M/P.
+- des-rc-column-design-concept: + answer "Uniaxial bending" [T2] aliases "uniaxial" — Moment about one axis.
+- des-rc-column-design-concept: + answer "Factored moment" [T2] aliases "Mu" — Required moment strength.
+- des-rc-column-design-concept: + answer "Tension-controlled" [T3] — Lower part of the interaction diagram.
+- des-rc-column-design-concept: + answer "Maximum axial strength" [T3] aliases "Pn max", "0.80 Po", "0.85 Po" — Caps axial strength for accidental eccentricity.
+- des-rc-column-design-concept: + answer "Critical buckling load" [T3] aliases "Pc", "Euler load", "Euler buckling load", "Euler" — Used in the moment magnifier.
+- des-rc-column-design-concept: + answer "Radius of gyration" [T3] aliases "r", "0.3h" — ACI allows 0.30h for rectangular columns.
+- des-rc-column-design-concept: + answer "Unsupported length" [T3] aliases "lu", "unbraced length" — Clear length between lateral supports.
+- des-rc-column-design-concept: + answer "Stability index" [T4] aliases "Q", "stability index Q" — Decides sway versus nonsway stories.
+- des-rc-column-design-concept: + answer "Sustained load ratio" [T4] aliases "beta dns", "sustained load", "creep" — Reduces EI for sustained axial load.
+- des-rc-column-design-concept: + answer "Effective stiffness" [T4] aliases "EI effective", "effective EI", "EIeff" — Stiffness used to find Pc.
+- des-rc-column-design-concept: + answer "Cm factor" [T4] aliases "Cm", "equivalent moment factor" — Converts unequal end moments to an equivalent uniform moment.
+- des-limit-state-steel-tension-member: "Weld rupture" + alias "weld shear", "weld shear rupture"
+- des-limit-state-steel-tension-member: "Shear lag" + alias "shear lag factor", "U"
+- des-limit-state-steel-tension-member: "Slenderness limit" + alias "sag", "vibration"
+- des-limit-state-steel-tension-member: "Pin-connected member rupture" + alias "pin"
+- des-limit-state-steel-tension-member: "Staggered path rupture" + alias "stagger"
+- des-limit-state-steel-tension-member: "Corrosion section loss" + alias "corrosion"
+- des-limit-state-steel-tension-member: + answer "Connecting element yielding" [T2] aliases "tensile yielding of connecting elements", "gusset plate yielding", "gusset yielding" — AISC J4.1 check on splice and gusset plates.
+- des-limit-state-steel-tension-member: + answer "Connecting element rupture" [T3] aliases "tensile rupture of connecting elements", "gusset plate rupture" — AISC J4.1 check on splice and gusset plates.
+- des-prestressed-precast-term: "Precast bridge girder" + alias "NU girder", "Florida I-beam", "FIB", "I-girder", "U-beam", "U girder"
+- des-prestressed-precast-term: "Anchorage" + alias "chuck", "strand chuck"
+- des-prestressed-precast-term: "Grouted tendons" + alias "grout"
+- des-prestressed-precast-term: + answer "Transfer" [T2] aliases "release", "prestress transfer", "detensioning" — Strands cut or released into the concrete.
+- des-prestressed-precast-term: + answer "Ultimate strand strength" [T2] aliases "fpu", "270 ksi", "Grade 270" — Specified tensile strength of strand.
+- des-prestressed-precast-term: + answer "Precast wall panel" [T2] aliases "wall panel", "precast panel", "architectural precast panel" — Load-bearing or cladding panel.
+- des-prestressed-precast-term: + answer "Prestressed concrete pile" [T2] aliases "precast pile", "prestressed pile", "PCP", "piles" — Square or octagonal precast piles.
+- des-prestressed-precast-term: + answer "Precast column" [T2] aliases "column" — Often with corbels.
+- des-prestressed-precast-term: + answer "Corbel" [T2] — Short cantilever that seats beams.
+- des-prestressed-precast-term: + answer "Development length" [T3] aliases "ld", "strand development length", "flexural bond length" — Transfer length plus flexural bond length.
+- des-prestressed-precast-term: + answer "Release strength" [T3] aliases "f'ci", "transfer strength", "strength at release" — Concrete strength needed before transfer.
+- des-prestressed-precast-term: + answer "Spandrel beam" [T3] aliases "spandrel", "L-beam", "spandrel panel" — Perimeter precast beam.
+- des-prestressed-precast-term: + answer "Precast segment" [T3] aliases "segment", "segmental", "match-cast segment" — Pieces of segmental bridges.
+- des-prestressed-precast-term: + answer "Shear key" [T3] aliases "grouted shear key" — Grouted joint between adjacent units.
+- des-prestressed-precast-term: + answer "Bearing pad" [T3] aliases "neoprene pad", "elastomeric bearing pad" — Seats precast members.
+- des-prestressed-precast-term: + answer "Dapped end" [T3] aliases "dap", "dapped-end beam", "dapped" — Notched beam end.
+- des-prestressed-precast-term: + answer "Lifting inserts" [T3] aliases "lifting loops", "lift points", "lifting anchors", "pick points", "lifting" — Hardware for handling precast units.
+- des-prestressed-precast-term: + answer "Topping" [T3] aliases "composite topping", "cast-in-place topping" — Concrete placed over precast units.
+- des-prestressed-precast-term: + answer "Allowable stresses" [T3] aliases "stress limits", "stress limits at transfer" — ACI limits on concrete stress at transfer and service.
+- des-prestressed-precast-term: + answer "Tendon profile" [T3] aliases "parabolic tendon", "tendon drape" — The tendon's path along the member.
+- des-prestressed-precast-term: + answer "Precast connections" [T3] aliases "connections", "embed plates", "embeds" — Welded, bolted or grouted joints between units.
+- des-prestressed-precast-term: + answer "Match casting" [T4] aliases "match-cast" — Each segment cast against the last.
+- des-prestressed-precast-term: + answer "Live end" [T4] aliases "stressing end", "live-end anchorage" — Where the jack stresses the tendon.
+- des-prestressed-precast-term: + answer "Dead end" [T4] aliases "dead-end anchorage", "dead-end anchor" — Fixed anchorage at the far end.
+- des-prestressed-precast-term: + answer "Coupler" [T4] aliases "tendon coupler", "strand coupler" — Joins tendon lengths.
+- des-prestressed-precast-term: + answer "Stressing pocket" [T4] aliases "pocket former" — Recess at a slab-edge anchorage.
+- des-term-aci-beam-shear: "Stirrups" + alias "closed stirrups", "closed hoops"
+- des-term-aci-beam-shear: "Concrete shear strength" + alias "2 sqrt f'c bw d", "2 lambda sqrt f'c bw d"
+- des-term-aci-beam-shear: "Minimum shear reinforcement" + alias "half phi Vc", "0.5 phi Vc"
+- des-term-aci-beam-shear: "Diagonal tension" + alias "shear cracks"
+- des-term-aci-beam-shear: "Shear phi of 0.75" + alias "phi", "shear phi"
+- des-term-aci-beam-shear: "Stirrup anchorage" + alias "hooks"
+- des-term-aci-beam-shear: + answer "Effective depth" [T1] aliases "d" — Sets Vc, the critical section and smax.
+- des-term-aci-beam-shear: + answer "Concrete compressive strength" [T2] aliases "f'c", "sqrt f'c", "square root of f'c" — Vc grows with the square root of f'c.
+- des-term-aci-beam-shear: + answer "Stirrup yield strength" [T2] aliases "fyt", "yield strength of stirrups" — Yield strength of transverse reinforcement.
+- des-term-aci-beam-shear: + answer "Stirrup legs" [T2] aliases "two-leg stirrup", "double leg stirrup", "legs", "U-stirrup", "number of legs" — Av counts every leg crossing the crack.
+- des-term-aci-beam-shear: + answer "Web-shear cracking" [T3] aliases "web shear crack", "Vcw" — Diagonal cracking in an uncracked web.
+- des-term-aci-beam-shear: + answer "Strut-and-tie model" [T3] aliases "strut and tie", "STM" — Used for deep beams and D-regions.
+- des-term-aci-beam-shear: + answer "Horizontal shear" [T3] aliases "interface shear", "horizontal shear transfer" — Shear across the interface of composite members.
+- des-term-aci-beam-shear: + answer "Flexure-shear cracking" [T3] aliases "flexure shear crack", "Vci" — Diagonal crack growing from a flexural crack.
+- des-term-aci-beam-shear: + answer "Modified compression field theory" [T5] aliases "MCFT" — Basis of AASHTO sectional shear design.
+- des-type-reinforcement-concrete: "Rebar" + alias "A615", "grade 60", "grade 60 rebar"
+- des-type-reinforcement-concrete: "Temperature and shrinkage steel" + alias "T&S", "distribution steel"
+- des-type-reinforcement-concrete: "Post-tensioning tendons" + alias "PT"
+- des-type-reinforcement-concrete: "Low-carbon chromium rebar" + alias "MMFX", "ChromX"
+- des-type-reinforcement-concrete: "Shape memory alloy rebar" + alias "SMA"
+- des-type-reinforcement-concrete: + answer "Longitudinal reinforcement" [T1] aliases "longitudinal bars", "main bars", "main reinforcement", "flexural reinforcement", "tension steel" — Bars along the member's length.
+- des-type-reinforcement-concrete: + answer "Fiber reinforcement" [T1] aliases "fibers", "fibres" — Discrete fibers mixed into the concrete.
+- des-type-reinforcement-concrete: + answer "Top bars" [T2] aliases "top reinforcement", "negative moment reinforcement" — Over supports for negative moment.
+- des-type-reinforcement-concrete: + answer "Bottom bars" [T2] aliases "bottom reinforcement", "positive moment reinforcement" — In the span for positive moment.
+- des-type-reinforcement-concrete: + answer "FRP bars" [T2] aliases "FRP", "FRP rebar", "fiber reinforced polymer bars" — Nonmetallic bars (ACI 440).
+- des-type-reinforcement-concrete: + answer "Rebar cage" [T2] aliases "cage", "reinforcing cage" — Pre-tied bars for piers, piles and columns.
+- des-type-reinforcement-concrete: + answer "Hairpins" [T3] aliases "hairpin bars" — U-shaped bars at anchorages and slab edges.
+- des-type-reinforcement-concrete: + answer "U-bars" [T3] — U-shaped bars at slab edges and ends.
+- des-type-reinforcement-concrete: + answer "Plain bars" [T3] aliases "smooth bar", "smooth dowels" — Undeformed bars for spirals and dowels.
+- des-type-reinforcement-concrete: + answer "Low-alloy rebar" [T3] aliases "A706", "weldable rebar", "A706 rebar" — Low-alloy, weldable, ductile bars.
+- des-type-reinforcement-concrete: + answer "Deformed wire" [T3] aliases "wire", "cold-drawn wire", "plain wire", "steel wire" — Wire reinforcement and the wires in WWR.
+- des-type-reinforcement-concrete: + answer "Torsion reinforcement" [T3] aliases "torsional reinforcement", "torsion steel" — Closed stirrups plus longitudinal bars for torsion.
+- des-type-reinforcement-concrete: + answer "Structural integrity reinforcement" [T3] aliases "integrity reinforcement", "continuous bars" — Continuous bars that resist progressive collapse.
+- des-type-reinforcement-concrete: + answer "Dual-coated rebar" [T4] aliases "zinc and epoxy dual-coated" — Zinc layer under an epoxy coat.
+- des-lateral-system-steel: "Moment frame" + alias "portal frame"
+- des-lateral-system-steel: "Braced frame" + alias "X-bracing", "chevron bracing", "chevron", "inverted V bracing", "V-bracing", "K-bracing", "single diagonal bracing", "concentric bracing"
+- des-lateral-system-steel: "Special moment frame" + alias "SMRF"
+- des-lateral-system-steel: "Eccentrically braced frame" + alias "eccentric bracing"
+- des-lateral-system-steel: "Buckling-restrained braced frame" + alias "BRB", "buckling-restrained brace"
+- des-lateral-system-steel: "Intermediate moment frame" + alias "IMRF"
+- des-lateral-system-steel: "Ordinary moment frame" + alias "OMRF"
+- des-lateral-system-steel: "Outrigger system" + alias "belt truss"
+- des-lateral-system-steel: "Framed tube" + alias "tube"
+- des-lateral-system-steel: + answer "Tension-only bracing" [T3] aliases "rod bracing", "cable bracing", "tension only", "X-rod bracing" — Slender rods or cables that work only in tension.
+- des-lateral-system-steel: + answer "Base isolation" [T3] aliases "seismic isolation", "base isolated", "isolators" — Isolators under the frame.
+- des-lateral-system-steel: + answer "Supplemental damping" [T4] aliases "dampers", "viscous dampers", "fluid viscous dampers", "damping system" — ASCE 7 Chapter 18 damping systems.
+- des-lateral-system-steel: + answer "Tuned mass damper" [T4] aliases "TMD" — Reduces wind motion in tall buildings.
+- des-lateral-system-steel: + answer "Cold-formed steel shear wall" [T4] aliases "CFS shear wall", "light-frame steel shear wall", "steel sheet shear wall", "light frame" — Steel studs with sheathing.
+- des-lateral-system-steel: + answer "Composite moment frame" [T4] aliases "C-SMF", "composite special moment frame" — Steel and concrete composite frames (AISC 341).
+- des-lateral-system-steel: + answer "Composite braced frame" [T4] aliases "C-SCBF", "composite special concentrically braced frame" — Composite braced frames (AISC 341).
+- des-bolt-fastener-tightening-method: "High-strength bolt" + alias "A490", "F3125", "A490 bolt", "Group A", "Group B"
+- des-bolt-fastener-tightening-method: "Tension control bolt" + alias "F2280"
+- des-bolt-fastener-tightening-method: "Headed shear stud" + alias "stud"
+- des-bolt-fastener-tightening-method: "Snug-tight" + alias "spud wrench"
+- des-bolt-fastener-tightening-method: "Turn-of-nut method" + alias "match marking"
+- des-bolt-fastener-tightening-method: "Calibrated wrench method" + alias "torque wrench", "torque method", "torque"
+- des-bolt-fastener-tightening-method: "Heavy hex nut" + alias "nut"
+- des-bolt-fastener-tightening-method: + answer "Common bolt" [T2] aliases "A307", "A307 bolt", "unfinished bolt", "machine bolt", "ordinary bolt" — Low-carbon bolts for secondary members.
+- des-bolt-fastener-tightening-method: + answer "Nail" [T2] — Fastener for wood and some light-gauge work.
+- des-bolt-fastener-tightening-method: + answer "Impact wrench" [T3] aliases "impact gun", "impact" — Power tool for snugging and pretensioning.
+- des-bolt-fastener-tightening-method: + answer "Lag screw" [T3] aliases "lag bolt", "lag" — Heavy wood screw with a hex head.
+- des-bolt-fastener-tightening-method: + answer "Plate washer" [T3] aliases "square plate washer" — For oversized holes and wood sill plates.
+- des-bolt-fastener-tightening-method: + answer "Pin" [T3] aliases "structural pin" — Pin in pin-connected members.
+- des-bolt-fastener-tightening-method: + answer "Jam nut" [T4] aliases "lock nut", "double nut" — Second nut locks the first.
+- des-bolt-fastener-tightening-method: + answer "Carriage bolt" [T4] — Round head with a square neck.
+- des-bolt-fastener-tightening-method: + answer "Beveled washer" [T4] aliases "bevel washer" — For sloped flanges such as S shapes and channels.
+- des-bolt-fastener-tightening-method: + answer "Drop-in anchor" [T4] — Internally threaded expansion anchor.
+- des-bolt-fastener-tightening-method: + answer "Rotational capacity test" [T5] aliases "RoCap", "rotational capacity" — Lot test for galvanized high-strength bolts.
+- des-nds-adjustment-factor: "Temperature factor" + alias "temperature"
+- des-lumber-grade-stamp: "Douglas Fir-Larch" + alias "DF"
+- des-lumber-grade-stamp: "Standard grade" + alias "standard"
+- des-lumber-grade-stamp: "Machine stress rated" + alias "1650f-1.5E", "2100f-1.8E", "2400f-2.0E", "E-rated"
+- des-lumber-grade-stamp: "S-GRN" + alias "green"
+- des-lumber-grade-stamp: + answer "No. 2 and Better" [T3] aliases "No. 2 & Btr", "#2 and better", "2 and better" — Mixed grade of No. 2 and higher.
+- des-lumber-grade-stamp: + answer "Timbers" [T3] aliases "timbers 5x5 and larger" — Size category for 5 in. nominal and larger.
+- des-lumber-grade-stamp: + answer "Boards" [T3] aliases "board lumber" — Size category under 2 in. nominal thick.
+- des-lumber-grade-stamp: + answer "KD-15" [T4] aliases "MC15" — Kiln dried to 15% moisture content or less.
+- des-lumber-grade-stamp: + answer "Redwood" [T4] aliases "California redwood" — Graded under Redwood Inspection Service rules.
+- des-lumber-grade-stamp: + answer "Western Cedars" [T4] aliases "cedar", "western red cedar", "WRC" — Species group in WWPA and WCLIB rules.
+- des-lumber-grade-stamp: + answer "Appearance grade" [T4] aliases "appearance framing" — Framing graded for looks as well as strength.
+- des-lumber-grade-stamp: + answer "Economy grade" [T5] aliases "economy" — Lowest stud and board grade.
+- des-masonry-design-term: "Wall ties" + alias "ties"
+- des-masonry-design-term: "Cavity wall" + alias "air space", "drainage cavity", "cavity"
+- des-masonry-design-term: "Expansion joint" + alias "movement joint"
+- des-masonry-design-term: + answer "Concrete masonry unit" [T0] aliases "CMU", "concrete block", "block" — Hollow or solid concrete unit.
+- des-masonry-design-term: + answer "Reinforced masonry" [T1] aliases "reinforced" — Masonry with grouted reinforcement.
+- des-masonry-design-term: + answer "Reinforcement" [T1] aliases "rebar", "reinforcing bars", "vertical reinforcement", "horizontal reinforcement", "vertical bars" — Bars grouted in cells and bond beams.
+- des-masonry-design-term: + answer "Brick" [T1] aliases "clay brick", "clay masonry unit" — Fired clay unit.
+- des-masonry-design-term: + answer "Mortar joint" [T1] aliases "3/8 in. joint", "3/8 inch joint" — Standard joint is 3/8 in.
+- des-masonry-design-term: + answer "Shear wall" [T1] aliases "masonry shear wall" — Wall resisting in-plane lateral load.
+- des-masonry-design-term: + answer "Wythe" [T2] aliases "multi-wythe", "single wythe" — One unit-thick vertical section of wall.
+- des-masonry-design-term: + answer "Cell" [T2] aliases "core", "grouted cells", "hollow cell" — Hollow space in a unit.
+- des-masonry-design-term: + answer "Running bond" [T2] aliases "half bond" — Head joints offset by half a unit.
+- des-masonry-design-term: + answer "Stack bond" [T2] aliases "stack" — Head joints aligned; needs more horizontal steel.
+- des-masonry-design-term: + answer "Allowable stress design" [T2] aliases "ASD" — One of the TMS 402 design methods.
+- des-masonry-design-term: + answer "Strength design" [T2] aliases "SD" — One of the TMS 402 design methods.
+- des-masonry-design-term: + answer "Bearing wall" [T2] aliases "loadbearing wall" — Wall carrying gravity loads.
+- des-masonry-design-term: + answer "Dowels" [T3] aliases "footing dowels" — Bars from the footing into the wall.
+- des-masonry-design-term: + answer "Face shell" [T3] — Side wall of a hollow unit.
+- des-masonry-design-term: + answer "Net cross-sectional area" [T3] aliases "net area", "An" — Area of masonry, excluding ungrouted cells.
+- des-masonry-design-term: + answer "Gross cross-sectional area" [T3] aliases "gross area", "Ag" — Area within the outside dimensions.
+- des-masonry-design-term: + answer "Slenderness ratio" [T3] aliases "h/t", "height to thickness ratio", "h/r", "slenderness" — Limits and reduces wall capacity.
+- des-masonry-design-term: + answer "Lap splice" [T3] aliases "splice length", "lap length" — Overlap of bars in grout.
+- des-masonry-design-term: + answer "Development length" [T3] aliases "ld" — Embedment needed to develop a bar.
+- des-masonry-design-term: + answer "Anchor bolts" [T3] aliases "headed anchor bolts", "bent-bar anchor bolts" — Bolts embedded in grout.
+- des-masonry-design-term: + answer "Masonry cover" [T3] aliases "cover", "grout cover" — Masonry and grout around reinforcement.
+- des-masonry-design-term: + answer "Modulus of rupture" [T3] aliases "fr" — Flexural tensile strength of masonry.
+- des-masonry-design-term: + answer "Empirical design" [T3] aliases "empirical" — Rule-based design method in TMS 402.
+- des-masonry-design-term: + answer "Corbel" [T3] aliases "corbeling", "corbelling" — Units stepped out course by course.
+- des-masonry-design-term: + answer "Parapet" [T3] aliases "parapet wall" — Wall extending above the roof.
+- des-masonry-design-term: + answer "Efflorescence" [T3] — White salt deposits on the face.
+- des-masonry-design-term: + answer "Tooled joint" [T3] aliases "concave joint", "V joint", "tooling", "joint tooling" — Compacted, shaped mortar joint.
+- des-masonry-design-term: + answer "Tuckpointing" [T3] aliases "pointing", "repointing" — Replacing deteriorated mortar.
+- des-masonry-design-term: + answer "Masonry cement" [T3] aliases "masonry cement mortar" — Proprietary cement for mortar.
+- des-masonry-design-term: + answer "Portland cement-lime mortar" [T3] aliases "PCL mortar", "portland cement lime", "cement-lime mortar" — Traditional mortar of cement, lime and sand.
+- des-masonry-design-term: + answer "Hydrated lime" [T3] aliases "lime", "Type S hydrated lime" — Lime for mortar workability.
+- des-masonry-design-term: + answer "Grout slump" [T3] aliases "slump" — Grout is placed at high slump.
+- des-masonry-design-term: + answer "Fine grout" [T3] — Grout with sand only.
+- des-masonry-design-term: + answer "Coarse grout" [T3] aliases "pea gravel grout" — Grout with pea gravel.
+- des-masonry-design-term: + answer "Consolidation" [T3] aliases "vibration", "puddling", "consolidating grout" — Removing voids in grout.
+- des-masonry-design-term: + answer "Cold weather construction" [T3] aliases "cold weather" — TMS 602 cold weather requirements.
+- des-masonry-design-term: + answer "Hot weather construction" [T3] aliases "hot weather" — TMS 602 hot weather requirements.
+- des-masonry-design-term: + answer "Anchored veneer" [T3] aliases "anchored masonry veneer" — Veneer tied to a backup.
+- des-masonry-design-term: + answer "Adhered veneer" [T3] aliases "adhered masonry veneer" — Veneer bonded to a backing.
+- des-masonry-design-term: + answer "Hollow unit" [T3] aliases "hollow masonry unit" — Unit less than 75% solid.
+- des-masonry-design-term: + answer "Solid unit" [T3] aliases "solid masonry unit" — Unit at least 75% solid.
+- des-masonry-design-term: + answer "Nonbearing wall" [T3] aliases "non-load-bearing wall", "partition" — Wall carrying only its own weight.
+- des-masonry-design-term: + answer "Reconsolidation" [T4] aliases "reconsolidate" — Revibrating grout after initial water loss.
+- des-masonry-design-term: + answer "Coping" [T4] aliases "wall cap", "cap" — Top course protecting a wall.
+- des-masonry-design-term: + answer "Glass unit masonry" [T4] aliases "glass block" — TMS 402 glass block chapter.
+- des-masonry-design-term: + answer "Composite wall" [T4] aliases "multiwythe composite wall", "composite masonry" — Wythes bonded to act together.
+- des-masonry-design-term: + answer "Grout space" [T4] — Space to be filled with grout.
+- des-masonry-design-term: + answer "Web" [T4] aliases "cross web" — Cross wall of a hollow unit.

@@ -58,3 +58,17 @@ Verified:
 - Spot check: "Fujimoto method" (graphical k and L0 method, Fujimoto 1961): https://www.inderscience.com/filter.php?aid=60443
 - Spot check: "Ryznar stability index" (2pHs − pH) and "Puckorius scaling index" (uses equilibrium pH): https://metricgate.com/docs/ryznar-stability-index/
 - Spot check: "Aggressive index" (AWWA C400 criterion for asbestos-cement pipe): https://nap.nationalacademies.org/read/325/chapter/4
+
+## Answer-gap pass, December 2026 (review)
+
+Reviewed 349 added answers and 195 added aliases: 8 answers cut (2 of them folded into aliases of existing answers), 0 retiered, 8 aliases cut.
+
+- env-drinking-water-treatment-process, "Residuals handling": cut. Sludge handling is a plant process, but it doesn't treat drinking water, so it's off-prompt.
+- env-water-chemistry-hardness, "Precipitative softening": folded into "Lime-soda softening" as aliases ("precipitative softening", "precipitation softening"). It duplicates that answer under another name. Dropped its vague aliases "chemical precipitation" and "precipitation".
+- env-landfill-solid-waste, "Subgrade", "Slope stability", "Moisture content", "Gas blower", "Baler": cut as padding on an 88-answer prompt. The first three are generic geotechnical terms, not landfill terms. The last two are minor equipment no player would type.
+- env-stormwater-pollutant, "Ammonia": folded into "Nitrogen" as aliases ("ammonia", "NH3"). It duplicated "Nitrogen", whose aliases already cover nitrate.
+- env-stormwater-pollutant, "Bacteria" aliases "viruses", "virus": cut. A virus is not a bacterium.
+- env-pathogen-indicator, "Norovirus" alias "calicivirus": cut. Calicivirus is the family, and the newly added "Sapovirus" is also a calicivirus.
+- env-bod-do-sag-term, "Dilution water blank" alias "seed blank": cut. In Standard Methods 5210 B the seed control and the dilution water blank are separate checks.
+- env-membrane-process-term, "Feed pressure" aliases "feed", "feed water": cut. Feed water is not feed pressure, and bare "feed" is too vague.
+- env-membrane-process-term, "Pressurized membrane" aliases "pressure-driven", "pressure-driven membrane": cut. "Pressure-driven" classifies MF/UF/NF/RO by driving force. That is a different idea from the pressurized (vessel) configuration this answer means.

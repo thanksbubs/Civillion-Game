@@ -52,6 +52,34 @@
           "tier": 1
         },
         {
+          "name": "Highway bridge",
+          "tier": 1,
+          "aliases": [
+            "road bridge",
+            "vehicular bridge"
+          ],
+          "note": "Carries a roadway."
+        },
+        {
+          "name": "Overpass",
+          "tier": 1,
+          "aliases": [
+            "flyover",
+            "overcrossing",
+            "grade separation"
+          ],
+          "note": "Carries one road or rail line over another."
+        },
+        {
+          "name": "Movable bridge",
+          "tier": 1,
+          "aliases": [
+            "moveable bridge",
+            "moving bridge"
+          ],
+          "note": "Bascule, swing, lift and other opening spans."
+        },
+        {
           "name": "Cantilever bridge",
           "tier": 2,
           "aliases": [
@@ -120,6 +148,54 @@
             "concrete slab bridge"
           ],
           "note": "A solid or voided slab spans pier to pier; very common for short highway spans."
+        },
+        {
+          "name": "Railroad bridge",
+          "tier": 2,
+          "aliases": [
+            "railway bridge",
+            "rail bridge"
+          ],
+          "note": "Designed for Cooper E-80 type loading."
+        },
+        {
+          "name": "Continuous bridge",
+          "tier": 2,
+          "aliases": [
+            "continuous span",
+            "continuous girder bridge",
+            "continuous span bridge"
+          ],
+          "note": "Girders continuous over interior supports."
+        },
+        {
+          "name": "Simple span bridge",
+          "tier": 2,
+          "aliases": [
+            "simple span",
+            "simply supported bridge"
+          ],
+          "note": "Each span on its own two supports."
+        },
+        {
+          "name": "Prestressed concrete bridge",
+          "tier": 2,
+          "aliases": [
+            "prestressed girder bridge",
+            "precast girder bridge",
+            "prestressed bridge"
+          ],
+          "note": "Precast, prestressed girders under a deck."
+        },
+        {
+          "name": "Timber bridge",
+          "tier": 2,
+          "aliases": [
+            "wood bridge",
+            "wooden bridge",
+            "glulam bridge"
+          ],
+          "note": "Sawn or glulam timber superstructure."
         },
         {
           "name": "Extradosed bridge",
@@ -205,6 +281,51 @@
           "note": "A gondola slung from a high girder ferries traffic across."
         },
         {
+          "name": "Composite bridge",
+          "tier": 3,
+          "aliases": [
+            "composite girder bridge",
+            "steel-concrete composite bridge"
+          ],
+          "note": "Steel girders acting with the concrete deck."
+        },
+        {
+          "name": "Curved girder bridge",
+          "tier": 3,
+          "aliases": [
+            "curved bridge",
+            "horizontally curved girder bridge"
+          ],
+          "note": "Girders curved in plan."
+        },
+        {
+          "name": "Rope bridge",
+          "tier": 3,
+          "aliases": [
+            "simple suspension bridge",
+            "rope suspension bridge"
+          ],
+          "note": "Deck hung directly on the main ropes."
+        },
+        {
+          "name": "Aqueduct",
+          "tier": 3,
+          "aliases": [
+            "water bridge",
+            "canal bridge",
+            "navigable aqueduct"
+          ],
+          "note": "Bridge that carries water."
+        },
+        {
+          "name": "Double-deck bridge",
+          "tier": 3,
+          "aliases": [
+            "double-decker bridge"
+          ],
+          "note": "Two decks, often road over rail."
+        },
+        {
           "name": "Clapper bridge",
           "tier": 4,
           "note": "Ancient stone slabs laid across piled stone piers."
@@ -254,6 +375,62 @@
           "note": "A high semicircular arched footbridge from East Asian gardens."
         },
         {
+          "name": "Adjacent box beam bridge",
+          "tier": 4,
+          "aliases": [
+            "adjacent box beams",
+            "box beam bridge"
+          ],
+          "note": "Precast boxes placed side by side."
+        },
+        {
+          "name": "Spliced girder bridge",
+          "tier": 4,
+          "aliases": [
+            "spliced girder"
+          ],
+          "note": "Precast girder segments spliced into long spans."
+        },
+        {
+          "name": "Orthotropic deck bridge",
+          "tier": 4,
+          "aliases": [
+            "orthotropic deck",
+            "orthotropic bridge",
+            "orthotropic"
+          ],
+          "note": "Stiffened steel plate deck."
+        },
+        {
+          "name": "Closed spandrel arch",
+          "tier": 4,
+          "aliases": [
+            "closed spandrel",
+            "filled spandrel arch",
+            "filled spandrel"
+          ],
+          "note": "Fill retained between the arch and the deck."
+        },
+        {
+          "name": "Log bridge",
+          "tier": 4,
+          "aliases": [
+            "log"
+          ],
+          "note": "A single log or logs laid across a gap."
+        },
+        {
+          "name": "Wildlife crossing",
+          "tier": 4,
+          "aliases": [
+            "wildlife bridge",
+            "wildlife overpass",
+            "green bridge",
+            "ecoduct"
+          ],
+          "note": "Vegetated bridge for animals."
+        },
+        {
           "name": "Tubular bridge",
           "tier": 5,
           "aliases": [
@@ -286,6 +463,16 @@
           "name": "Zig-zag bridge",
           "tier": 5,
           "note": "A garden footbridge of offset planks, from Chinese and Japanese gardens."
+        },
+        {
+          "name": "Rainbow arch bridge",
+          "tier": 5,
+          "aliases": [
+            "Marsh arch",
+            "Marsh rainbow arch",
+            "rainbow arch"
+          ],
+          "note": "Concrete through arch patented by James Marsh."
         }
       ]
     },
@@ -306,7 +493,13 @@
             "W",
             "wide flange",
             "wide-flange beam",
-            "W section"
+            "W section",
+            "H-beam",
+            "WF",
+            "universal beam",
+            "UB",
+            "universal column",
+            "UC"
           ]
         },
         {
@@ -316,7 +509,9 @@
             "L",
             "L shape",
             "single angle",
-            "angle iron"
+            "angle iron",
+            "unequal leg angle",
+            "equal leg angle"
           ]
         },
         {
@@ -325,7 +520,9 @@
           "aliases": [
             "C",
             "C shape",
-            "C channel"
+            "C channel",
+            "parallel flange channel",
+            "PFC"
           ]
         },
         {
@@ -334,7 +531,8 @@
           "aliases": [
             "hollow structural section",
             "tube steel",
-            "tube section"
+            "tube section",
+            "tube"
           ]
         },
         {
@@ -368,7 +566,8 @@
           "aliases": [
             "structural tee",
             "tee",
-            "WT shape"
+            "WT shape",
+            "T"
           ]
         },
         {
@@ -399,21 +598,27 @@
           "name": "Rectangular HSS",
           "tier": 2,
           "aliases": [
-            "rectangular tube"
+            "rectangular tube",
+            "RHS",
+            "rectangular hollow section"
           ]
         },
         {
           "name": "Square HSS",
           "tier": 2,
           "aliases": [
-            "square tube"
+            "square tube",
+            "SHS",
+            "square hollow section"
           ]
         },
         {
           "name": "Round HSS",
           "tier": 2,
           "aliases": [
-            "round tube"
+            "round tube",
+            "CHS",
+            "circular hollow section"
           ]
         },
         {
@@ -423,7 +628,9 @@
             "flat bar",
             "round bar",
             "square bar",
-            "bar stock"
+            "bar stock",
+            "rod",
+            "round rod"
           ]
         },
         {
@@ -450,6 +657,17 @@
             "K-series joist",
             "steel joist"
           ]
+        },
+        {
+          "name": "Steel deck",
+          "tier": 2,
+          "aliases": [
+            "metal deck",
+            "deck",
+            "floor deck",
+            "roof deck"
+          ],
+          "note": "Cold-formed fluted deck (SDI)."
         },
         {
           "name": "MC shape",
@@ -500,7 +718,9 @@
           "aliases": [
             "cold-formed stud",
             "C-stud",
-            "lipped channel"
+            "lipped channel",
+            "metal stud",
+            "steel stud"
           ],
           "note": "Sheet steel bent into a lipped C; the standard steel stud and joist."
         },
@@ -511,7 +731,8 @@
             "Z shape",
             "zee",
             "Z purlin",
-            "zee purlin"
+            "zee purlin",
+            "Z"
           ],
           "note": "Cold-formed Z, the usual purlin and girt in metal buildings."
         },
@@ -519,6 +740,27 @@
           "name": "Joist girder",
           "tier": 3,
           "note": "A heavy open-web girder that carries steel joists at panel points."
+        },
+        {
+          "name": "Checkered plate",
+          "tier": 3,
+          "aliases": [
+            "checker plate",
+            "diamond plate",
+            "tread plate",
+            "floor plate"
+          ],
+          "note": "Raised-pattern plate for floors and treads."
+        },
+        {
+          "name": "Cold-formed track",
+          "tier": 3,
+          "aliases": [
+            "track",
+            "CFS track",
+            "track section"
+          ],
+          "note": "Unlipped channel that holds studs."
         },
         {
           "name": "ST shape",
@@ -634,7 +876,10 @@
         },
         {
           "name": "Column",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "post"
+          ]
         },
         {
           "name": "Girder",
@@ -645,7 +890,12 @@
           "tier": 1,
           "aliases": [
             "bracing",
-            "diagonal brace"
+            "diagonal brace",
+            "chevron",
+            "chevron brace",
+            "X-brace",
+            "K-brace",
+            "V-brace"
           ]
         },
         {
@@ -684,7 +934,8 @@
           "name": "Tie rod",
           "tier": 2,
           "aliases": [
-            "tension tie"
+            "tension tie",
+            "tie"
           ]
         },
         {
@@ -713,6 +964,17 @@
             "top chord",
             "bottom chord"
           ]
+        },
+        {
+          "name": "Deck",
+          "tier": 2,
+          "aliases": [
+            "floor deck",
+            "metal deck",
+            "bridge deck",
+            "steel deck"
+          ],
+          "note": "Steel deck or orthotropic deck plate."
         },
         {
           "name": "Web member",
@@ -789,11 +1051,53 @@
           "note": "Small bars or plates that tie the parts of a built-up member together."
         },
         {
+          "name": "Intermediate stiffener",
+          "tier": 3,
+          "aliases": [
+            "transverse stiffener",
+            "stiffener",
+            "web stiffener"
+          ],
+          "note": "Stiffens plate girder webs against shear buckling."
+        },
+        {
+          "name": "Joist girder",
+          "tier": 3,
+          "note": "Truss girder carrying open-web joists."
+        },
+        {
+          "name": "Arch rib",
+          "tier": 3,
+          "aliases": [
+            "arch"
+          ],
+          "note": "Main compression member of an arch bridge."
+        },
+        {
+          "name": "Bent",
+          "tier": 3,
+          "aliases": [
+            "steel bent",
+            "pier bent"
+          ],
+          "note": "Transverse frame supporting a bridge or trestle."
+        },
+        {
+          "name": "Tower",
+          "tier": 3,
+          "aliases": [
+            "pylon",
+            "bridge tower"
+          ],
+          "note": "Steel suspension or cable-stayed bridge tower."
+        },
+        {
           "name": "Link beam",
           "tier": 4,
           "aliases": [
             "EBF link",
-            "shear link"
+            "shear link",
+            "link"
           ],
           "note": "The short segment of an eccentrically braced frame beam that yields in a quake."
         },
@@ -850,6 +1154,30 @@
             "bridge diaphragm"
           ],
           "note": "In bridges, a transverse beam or frame between girders, especially at supports."
+        },
+        {
+          "name": "Longitudinal stiffener",
+          "tier": 4,
+          "note": "Runs along a girder web or box flange."
+        },
+        {
+          "name": "Main cable",
+          "tier": 4,
+          "aliases": [
+            "suspension cable",
+            "cable"
+          ],
+          "note": "Suspension bridge main cable."
+        },
+        {
+          "name": "Monorail beam",
+          "tier": 4,
+          "aliases": [
+            "monorail",
+            "trolley beam",
+            "hoist beam"
+          ],
+          "note": "Beam carrying a hoist trolley."
         },
         {
           "name": "Lally column",
@@ -915,7 +1243,8 @@
           "name": "Top plate",
           "tier": 1,
           "aliases": [
-            "double top plate"
+            "double top plate",
+            "wall plate"
           ]
         },
         {
@@ -939,7 +1268,8 @@
           "tier": 1,
           "aliases": [
             "plywood sheathing",
-            "OSB sheathing"
+            "OSB sheathing",
+            "OSB"
           ]
         },
         {
@@ -948,6 +1278,37 @@
           "aliases": [
             "truss"
           ]
+        },
+        {
+          "name": "Post",
+          "tier": 1,
+          "aliases": [
+            "column",
+            "corner post",
+            "porch post"
+          ],
+          "note": "Vertical member carrying a beam or girder."
+        },
+        {
+          "name": "Beam",
+          "tier": 1,
+          "aliases": [
+            "built-up beam",
+            "flush beam",
+            "dropped beam"
+          ],
+          "note": "Horizontal member carrying joists or rafters."
+        },
+        {
+          "name": "Nails",
+          "tier": 1,
+          "aliases": [
+            "framing nails",
+            "16d nail",
+            "8d nail",
+            "16d"
+          ],
+          "note": "The basic framing fastener."
         },
         {
           "name": "Bottom plate",
@@ -987,7 +1348,8 @@
           "name": "Blocking",
           "tier": 2,
           "aliases": [
-            "solid blocking"
+            "solid blocking",
+            "cat blocking"
           ]
         },
         {
@@ -1022,6 +1384,44 @@
           "tier": 2
         },
         {
+          "name": "Girder",
+          "tier": 2,
+          "aliases": [
+            "floor girder",
+            "built-up girder",
+            "center girder"
+          ],
+          "note": "Main beam under floor joists."
+        },
+        {
+          "name": "I-joist",
+          "tier": 2,
+          "aliases": [
+            "TJI",
+            "wood I-joist"
+          ],
+          "note": "Engineered wood joist."
+        },
+        {
+          "name": "LVL",
+          "tier": 2,
+          "aliases": [
+            "laminated veneer lumber",
+            "LVL beam",
+            "Microllam"
+          ],
+          "note": "Engineered headers and beams."
+        },
+        {
+          "name": "Strap tie",
+          "tier": 2,
+          "aliases": [
+            "strap",
+            "metal strap"
+          ],
+          "note": "Steel strap that ties framing together."
+        },
+        {
           "name": "Ridge beam",
           "tier": 3,
           "note": "A structural ridge that carries rafter loads to posts, unlike a ridge board."
@@ -1050,7 +1450,8 @@
           "tier": 3,
           "aliases": [
             "hurricane clip",
-            "rafter tie strap"
+            "rafter tie strap",
+            "hurricane strap"
           ],
           "note": "Metal connector tying a rafter or truss to the wall plate."
         },
@@ -1082,17 +1483,97 @@
         {
           "name": "Hip rafter",
           "tier": 3,
+          "aliases": [
+            "hip"
+          ],
           "note": "Rafter along the external angle where two roof slopes meet."
         },
         {
           "name": "Valley rafter",
           "tier": 3,
+          "aliases": [
+            "valley"
+          ],
           "note": "Rafter along the internal angle where two roof slopes meet."
         },
         {
           "name": "Girder truss",
           "tier": 3,
           "note": "A multi-ply truss that carries other trusses."
+        },
+        {
+          "name": "Glulam beam",
+          "tier": 3,
+          "aliases": [
+            "glulam",
+            "glued laminated beam"
+          ],
+          "note": "Laminated beam for long spans."
+        },
+        {
+          "name": "Trimmer joist",
+          "tier": 3,
+          "aliases": [
+            "double trimmer"
+          ],
+          "note": "Doubled joist alongside a floor opening."
+        },
+        {
+          "name": "Header joist",
+          "tier": 3,
+          "note": "Joist across the end of a floor opening."
+        },
+        {
+          "name": "Stair stringer",
+          "tier": 3,
+          "aliases": [
+            "stringer",
+            "stair carriage",
+            "carriage"
+          ],
+          "note": "Notched member supporting stair treads."
+        },
+        {
+          "name": "Fascia",
+          "tier": 3,
+          "aliases": [
+            "fascia board",
+            "subfascia"
+          ],
+          "note": "Board across the rafter tails."
+        },
+        {
+          "name": "Nailer",
+          "tier": 3,
+          "aliases": [
+            "nailing strip"
+          ],
+          "note": "Strip that gives other members something to nail to."
+        },
+        {
+          "name": "Purlin",
+          "tier": 3,
+          "aliases": [
+            "roof purlin"
+          ],
+          "note": "Horizontal roof member across rafters."
+        },
+        {
+          "name": "Furring strip",
+          "tier": 3,
+          "aliases": [
+            "furring"
+          ],
+          "note": "Thin strips that space finishes off framing."
+        },
+        {
+          "name": "Gable end wall",
+          "tier": 3,
+          "aliases": [
+            "gable end",
+            "gable stud"
+          ],
+          "note": "Triangular wall under the roof end."
         },
         {
           "name": "Cripple wall",
@@ -1133,6 +1614,16 @@
           "name": "Strongback",
           "tier": 4,
           "note": "A member fastened across joists to stiffen them and reduce bounce."
+        },
+        {
+          "name": "Truss bracing",
+          "tier": 4,
+          "aliases": [
+            "permanent truss bracing",
+            "continuous lateral restraint",
+            "sway bracing"
+          ],
+          "note": "Braces trusses laterally."
         },
         {
           "name": "Draftstopping",
@@ -1237,7 +1728,8 @@
           "name": "Rowlock",
           "tier": 2,
           "aliases": [
-            "rowlock course"
+            "rowlock course",
+            "brick on edge"
           ]
         },
         {
@@ -1251,7 +1743,12 @@
           "name": "Stone",
           "tier": 2,
           "aliases": [
-            "natural stone"
+            "natural stone",
+            "limestone",
+            "granite",
+            "sandstone",
+            "marble",
+            "fieldstone"
           ]
         },
         {
@@ -1260,6 +1757,33 @@
           "aliases": [
             "herringbone bond"
           ]
+        },
+        {
+          "name": "Face brick",
+          "tier": 2,
+          "aliases": [
+            "facing brick"
+          ],
+          "note": "Brick for exposed faces (ASTM C216)."
+        },
+        {
+          "name": "Modular brick",
+          "tier": 2,
+          "aliases": [
+            "modular",
+            "standard modular brick"
+          ],
+          "note": "Nominal 4 x 2-2/3 x 8 in. brick."
+        },
+        {
+          "name": "Brick paver",
+          "tier": 2,
+          "aliases": [
+            "paver",
+            "paving brick",
+            "clay paver"
+          ],
+          "note": "Brick made for pavements."
         },
         {
           "name": "Sailor",
@@ -1309,7 +1833,8 @@
           "name": "Adobe",
           "tier": 3,
           "aliases": [
-            "adobe brick"
+            "adobe brick",
+            "mud brick"
           ],
           "note": "Sun-dried earth bricks."
         },
@@ -1335,6 +1860,37 @@
           "name": "Dutch bond",
           "tier": 3,
           "note": "Alternating courses of headers and stretchers, with offset stretcher courses."
+        },
+        {
+          "name": "Building brick",
+          "tier": 3,
+          "aliases": [
+            "common brick"
+          ],
+          "note": "Brick for backup or concealed work (ASTM C62)."
+        },
+        {
+          "name": "Hollow brick",
+          "tier": 3,
+          "aliases": [
+            "hollow clay brick"
+          ],
+          "note": "Brick with large cores (ASTM C652)."
+        },
+        {
+          "name": "Concrete brick",
+          "tier": 3,
+          "note": "Brick-sized concrete unit (ASTM C55)."
+        },
+        {
+          "name": "One-third running bond",
+          "tier": 3,
+          "aliases": [
+            "1/3 running bond",
+            "third bond",
+            "one-third bond"
+          ],
+          "note": "Each head joint offset a third of a unit."
         },
         {
           "name": "Monk bond",
@@ -1366,7 +1922,8 @@
           "name": "AAC block",
           "tier": 4,
           "aliases": [
-            "autoclaved aerated concrete"
+            "autoclaved aerated concrete",
+            "AAC"
           ],
           "note": "Lightweight cellular masonry unit, cured under steam pressure."
         },
@@ -1385,6 +1942,53 @@
             "architectural terra cotta"
           ],
           "note": "Molded fired clay used as cladding and ornament."
+        },
+        {
+          "name": "Norman brick",
+          "tier": 4,
+          "aliases": [
+            "Norman"
+          ],
+          "note": "Long, 12 in. nominal brick."
+        },
+        {
+          "name": "Utility brick",
+          "tier": 4,
+          "aliases": [
+            "utility"
+          ],
+          "note": "Large 4 x 4 x 12 in. nominal brick."
+        },
+        {
+          "name": "Engineering brick",
+          "tier": 4,
+          "note": "Dense, strong, low-absorption brick (UK)."
+        },
+        {
+          "name": "English cross bond",
+          "tier": 4,
+          "aliases": [
+            "cross bond"
+          ],
+          "note": "English bond with stretcher courses offset."
+        },
+        {
+          "name": "Raking bond",
+          "tier": 4,
+          "aliases": [
+            "diagonal bond"
+          ],
+          "note": "Bricks laid diagonally within a wall."
+        },
+        {
+          "name": "Bat",
+          "tier": 4,
+          "aliases": [
+            "half bat",
+            "three-quarter bat",
+            "brickbat"
+          ],
+          "note": "Cut piece of a brick."
         },
         {
           "name": "Rat-trap bond",
@@ -1412,6 +2016,23 @@
           "name": "Header bond",
           "tier": 5,
           "note": "Every brick laid as a header; used on curved walls."
+        },
+        {
+          "name": "Calcium silicate brick",
+          "tier": 5,
+          "aliases": [
+            "sand-lime brick"
+          ],
+          "note": "Brick of lime and sand, autoclaved."
+        },
+        {
+          "name": "Compressed earth block",
+          "tier": 5,
+          "aliases": [
+            "CEB",
+            "compressed stabilized earth block"
+          ],
+          "note": "Machine-pressed soil block."
         }
       ]
     },
@@ -1448,7 +2069,10 @@
             "rigid connection",
             "FR connection",
             "fully restrained connection",
-            "moment-resisting connection"
+            "moment-resisting connection",
+            "fixed connection",
+            "fixed",
+            "FR"
           ]
         },
         {
@@ -1457,8 +2081,17 @@
           "aliases": [
             "simple shear connection",
             "simple connection",
-            "pinned connection"
+            "pinned connection",
+            "pinned"
           ]
+        },
+        {
+          "name": "Beam-to-column connection",
+          "tier": 1,
+          "aliases": [
+            "beam to column"
+          ],
+          "note": "Classified by the members it joins."
         },
         {
           "name": "Shear tab",
@@ -1474,7 +2107,9 @@
           "tier": 2,
           "aliases": [
             "clip angles",
-            "double angle"
+            "double angle",
+            "cleat",
+            "web cleats"
           ]
         },
         {
@@ -1540,6 +2175,32 @@
           "aliases": [
             "brace connection"
           ]
+        },
+        {
+          "name": "Beam-to-girder connection",
+          "tier": 2,
+          "aliases": [
+            "beam to girder",
+            "beam-to-beam connection"
+          ],
+          "note": "Infill beam framing into a girder."
+        },
+        {
+          "name": "Lap joint",
+          "tier": 2,
+          "aliases": [
+            "lap connection",
+            "lapped joint"
+          ],
+          "note": "Plates overlap."
+        },
+        {
+          "name": "Butt joint",
+          "tier": 2,
+          "aliases": [
+            "butt"
+          ],
+          "note": "Plates meet edge to edge in one plane."
         },
         {
           "name": "Extended end plate",
@@ -1644,6 +2305,39 @@
           "note": "Moment connection with enough rotation that its flexibility must be modeled."
         },
         {
+          "name": "Tee joint",
+          "tier": 3,
+          "aliases": [
+            "T-joint"
+          ],
+          "note": "One plate meets another at right angles."
+        },
+        {
+          "name": "Corner joint",
+          "tier": 3,
+          "aliases": [
+            "corner"
+          ],
+          "note": "Plates meet at a corner."
+        },
+        {
+          "name": "Truss connection",
+          "tier": 3,
+          "aliases": [
+            "truss joint",
+            "panel point connection"
+          ],
+          "note": "Chord and web members meet at a panel point."
+        },
+        {
+          "name": "Clevis connection",
+          "tier": 3,
+          "aliases": [
+            "clevis"
+          ],
+          "note": "Forked fitting and pin, common on rod bracing."
+        },
+        {
           "name": "Reduced beam section",
           "tier": 4,
           "aliases": [
@@ -1705,6 +2399,23 @@
           "note": "Branch HSS welded to a chord with no plates; design follows AISC Chapter K."
         },
         {
+          "name": "Skewed connection",
+          "tier": 4,
+          "aliases": [
+            "skewed",
+            "bent plate connection"
+          ],
+          "note": "Beam frames in at an angle."
+        },
+        {
+          "name": "Edge joint",
+          "tier": 4,
+          "aliases": [
+            "edge"
+          ],
+          "note": "Edges of parallel plates joined."
+        },
+        {
           "name": "Double-tee moment connection",
           "tier": 5,
           "aliases": [
@@ -1754,7 +2465,8 @@
           "aliases": [
             "CJP",
             "full penetration",
-            "CJP weld"
+            "CJP weld",
+            "full pen"
           ]
         },
         {
@@ -1815,7 +2527,8 @@
           "name": "Stud weld",
           "tier": 2,
           "aliases": [
-            "stud welding"
+            "stud welding",
+            "SW"
           ]
         },
         {
@@ -1864,6 +2577,38 @@
           ]
         },
         {
+          "name": "Other side",
+          "tier": 2,
+          "note": "Weld on the side opposite the arrow."
+        },
+        {
+          "name": "Both sides",
+          "tier": 2,
+          "aliases": [
+            "both-sides weld",
+            "double-sided weld",
+            "arrow and other side"
+          ],
+          "note": "Weld symbol on both sides of the reference line."
+        },
+        {
+          "name": "Weld size",
+          "tier": 2,
+          "aliases": [
+            "leg size",
+            "fillet size"
+          ],
+          "note": "Leg size of a fillet or depth of a groove weld."
+        },
+        {
+          "name": "Weld length",
+          "tier": 2,
+          "aliases": [
+            "length of weld"
+          ],
+          "note": "Shown to the right of the weld symbol."
+        },
+        {
           "name": "Submerged arc welding",
           "tier": 3,
           "aliases": [
@@ -1893,6 +2638,9 @@
         {
           "name": "J-groove",
           "tier": 3,
+          "aliases": [
+            "double J"
+          ],
           "note": "One member prepared with a J-shaped edge."
         },
         {
@@ -1946,6 +2694,32 @@
             "staggered intermittent"
           ],
           "note": "Fillet welds in short lengths with gaps; pitch and length shown on the symbol."
+        },
+        {
+          "name": "Pitch",
+          "tier": 3,
+          "aliases": [
+            "weld pitch",
+            "center-to-center spacing"
+          ],
+          "note": "Spacing of intermittent welds."
+        },
+        {
+          "name": "Root opening",
+          "tier": 3,
+          "aliases": [
+            "root gap",
+            "gap"
+          ],
+          "note": "Space between members at the root."
+        },
+        {
+          "name": "Groove angle",
+          "tier": 3,
+          "aliases": [
+            "included angle"
+          ],
+          "note": "Angle of the groove preparation."
         },
         {
           "name": "Seam weld",
@@ -2002,6 +2776,25 @@
           "note": "Mark on the weld symbol for the required face shape."
         },
         {
+          "name": "Finish symbol",
+          "tier": 4,
+          "aliases": [
+            "grind",
+            "ground flush",
+            "machining",
+            "chipping"
+          ],
+          "note": "Letter showing how a contour is achieved."
+        },
+        {
+          "name": "Spacer",
+          "tier": 4,
+          "aliases": [
+            "spacer bar"
+          ],
+          "note": "Symbol element for a spacer in a groove weld."
+        },
+        {
           "name": "Melt-through symbol",
           "tier": 5,
           "aliases": [
@@ -2030,6 +2823,15 @@
             "PAW"
           ],
           "note": "Constricted-arc process related to TIG."
+        },
+        {
+          "name": "Carbon arc welding",
+          "tier": 5,
+          "aliases": [
+            "CAW",
+            "carbon arc"
+          ],
+          "note": "Early arc process with a carbon electrode."
         }
       ]
     },
@@ -2071,6 +2873,16 @@
           "tier": 1
         },
         {
+          "name": "Cast-in-place slab",
+          "tier": 1,
+          "aliases": [
+            "CIP slab",
+            "poured slab",
+            "cast in place"
+          ],
+          "note": "Formed and poured in place."
+        },
+        {
           "name": "Waffle slab",
           "tier": 2,
           "aliases": [
@@ -2086,7 +2898,10 @@
           "aliases": [
             "joist slab",
             "pan joist",
-            "ribbed slab"
+            "ribbed slab",
+            "pan formed slab",
+            "pan form",
+            "pan-formed joist"
           ]
         },
         {
@@ -2134,6 +2949,24 @@
           "aliases": [
             "suspended slab"
           ]
+        },
+        {
+          "name": "Cantilever slab",
+          "tier": 2,
+          "aliases": [
+            "cantilevered slab",
+            "balcony slab"
+          ],
+          "note": "Slab projecting past its support."
+        },
+        {
+          "name": "Bridge deck slab",
+          "tier": 2,
+          "aliases": [
+            "bridge deck",
+            "deck slab"
+          ],
+          "note": "Concrete deck spanning between girders."
         },
         {
           "name": "Two-way slab with beams",
@@ -2199,6 +3032,34 @@
             "PT slab on grade"
           ],
           "note": "Slab on grade post-tensioned to resist expansive-soil movement or cracking."
+        },
+        {
+          "name": "Mat foundation",
+          "tier": 3,
+          "aliases": [
+            "mat slab",
+            "raft",
+            "raft slab",
+            "mat"
+          ],
+          "note": "Thick slab foundation under a whole building."
+        },
+        {
+          "name": "Podium slab",
+          "tier": 3,
+          "aliases": [
+            "podium",
+            "podium deck"
+          ],
+          "note": "Concrete transfer level under light-frame floors."
+        },
+        {
+          "name": "Transfer slab",
+          "tier": 3,
+          "aliases": [
+            "transfer plate"
+          ],
+          "note": "Thick slab that carries columns or walls offset below."
         },
         {
           "name": "Voided slab",
@@ -2284,7 +3145,8 @@
           "tier": 0,
           "aliases": [
             "flexure",
-            "bending failure"
+            "bending failure",
+            "bending"
           ]
         },
         {
@@ -2358,6 +3220,43 @@
           ]
         },
         {
+          "name": "Ductile flexural failure",
+          "tier": 2,
+          "aliases": [
+            "ductile failure",
+            "under-reinforced failure",
+            "tension-controlled failure"
+          ],
+          "note": "Steel yields well before the concrete crushes."
+        },
+        {
+          "name": "Balanced failure",
+          "tier": 2,
+          "aliases": [
+            "balanced",
+            "balanced condition"
+          ],
+          "note": "Steel yields as concrete reaches 0.003."
+        },
+        {
+          "name": "Ultimate limit state",
+          "tier": 2,
+          "aliases": [
+            "ULS",
+            "strength limit state"
+          ],
+          "note": "Collapse-related limit states."
+        },
+        {
+          "name": "Serviceability limit state",
+          "tier": 2,
+          "aliases": [
+            "SLS",
+            "serviceability"
+          ],
+          "note": "Deflection, cracking and vibration in service."
+        },
+        {
           "name": "Shear-compression failure",
           "tier": 3,
           "aliases": [
@@ -2410,7 +3309,8 @@
           "name": "Flexure-shear cracking",
           "tier": 3,
           "aliases": [
-            "flexure-shear crack"
+            "flexure-shear crack",
+            "flexure shear"
           ],
           "note": "Inclined cracks that grow from flexural cracks; the usual shear crack in slender beams."
         },
@@ -2483,6 +3383,15 @@
           "note": "Slip along a crack or construction joint; designed with shear friction."
         },
         {
+          "name": "Compression bar buckling",
+          "tier": 4,
+          "aliases": [
+            "bar buckling",
+            "buckling of compression bars"
+          ],
+          "note": "Unconfined compression steel buckles outward."
+        },
+        {
           "name": "Lap splice failure",
           "tier": 5,
           "aliases": [
@@ -2540,7 +3449,10 @@
           "tier": 0,
           "aliases": [
             "Mn",
-            "nominal moment"
+            "nominal moment",
+            "moment capacity",
+            "moment strength",
+            "flexural strength"
           ]
         },
         {
@@ -2549,7 +3461,9 @@
           "aliases": [
             "Whitney",
             "equivalent rectangular stress block",
-            "rectangular stress block"
+            "rectangular stress block",
+            "stress block",
+            "0.85 f'c"
           ]
         },
         {
@@ -2589,6 +3503,57 @@
             "a",
             "depth of stress block"
           ]
+        },
+        {
+          "name": "Area of tension steel",
+          "tier": 1,
+          "aliases": [
+            "As",
+            "area of steel",
+            "steel area",
+            "tension steel",
+            "tension reinforcement"
+          ],
+          "note": "Tension reinforcement area."
+        },
+        {
+          "name": "Steel yield strength",
+          "tier": 1,
+          "aliases": [
+            "fy",
+            "yield strength",
+            "grade 60",
+            "60 ksi"
+          ],
+          "note": "Specified yield strength of reinforcement."
+        },
+        {
+          "name": "Concrete compressive strength",
+          "tier": 1,
+          "aliases": [
+            "f'c",
+            "specified compressive strength",
+            "compressive strength"
+          ],
+          "note": "Specified 28-day strength."
+        },
+        {
+          "name": "Design moment strength",
+          "tier": 1,
+          "aliases": [
+            "phi Mn",
+            "design strength"
+          ],
+          "note": "Must equal or exceed Mu."
+        },
+        {
+          "name": "Beam width",
+          "tier": 1,
+          "aliases": [
+            "b",
+            "width"
+          ],
+          "note": "Width of the compression face."
         },
         {
           "name": "Beta 1",
@@ -2648,12 +3613,52 @@
           "name": "T-beam",
           "tier": 2,
           "aliases": [
-            "flanged section"
+            "flanged section",
+            "L-beam"
           ]
         },
         {
           "name": "Under-reinforced",
           "tier": 2
+        },
+        {
+          "name": "Overall depth",
+          "tier": 2,
+          "aliases": [
+            "h",
+            "total depth",
+            "overall height",
+            "beam depth"
+          ],
+          "note": "Full section depth."
+        },
+        {
+          "name": "Concrete cover",
+          "tier": 2,
+          "aliases": [
+            "cover",
+            "clear cover"
+          ],
+          "note": "Concrete outside the bars."
+        },
+        {
+          "name": "Singly reinforced",
+          "tier": 2,
+          "aliases": [
+            "singly reinforced beam",
+            "singly-reinforced section"
+          ],
+          "note": "Tension steel only."
+        },
+        {
+          "name": "Force equilibrium",
+          "tier": 2,
+          "aliases": [
+            "C = T",
+            "C equals T",
+            "equilibrium"
+          ],
+          "note": "Compression force equals tension force."
         },
         {
           "name": "Compression-controlled section",
@@ -2723,6 +3728,86 @@
           "note": "Concrete crushes before the steel yields; a brittle design to avoid."
         },
         {
+          "name": "Bar spacing",
+          "tier": 3,
+          "aliases": [
+            "clear spacing",
+            "minimum bar spacing",
+            "spacing"
+          ],
+          "note": "Limits for concrete placement and crack control."
+        },
+        {
+          "name": "Crack control",
+          "tier": 3,
+          "aliases": [
+            "crack width control",
+            "maximum bar spacing"
+          ],
+          "note": "ACI spacing limits that control crack width."
+        },
+        {
+          "name": "Development length",
+          "tier": 3,
+          "aliases": [
+            "ld"
+          ],
+          "note": "Embedment to develop the bar's yield strength."
+        },
+        {
+          "name": "Ductility",
+          "tier": 3,
+          "aliases": [
+            "ductile"
+          ],
+          "note": "Why sections are kept tension-controlled."
+        },
+        {
+          "name": "Maximum reinforcement",
+          "tier": 3,
+          "aliases": [
+            "rho max",
+            "maximum steel",
+            "maximum reinforcement ratio"
+          ],
+          "note": "Limit keeping net tensile strain at least 0.004."
+        },
+        {
+          "name": "Gross moment of inertia",
+          "tier": 3,
+          "aliases": [
+            "Ig"
+          ],
+          "note": "Uncracked section, ignoring steel."
+        },
+        {
+          "name": "Modulus of rupture",
+          "tier": 3,
+          "aliases": [
+            "fr",
+            "7.5 sqrt f'c"
+          ],
+          "note": "Gives the cracking moment."
+        },
+        {
+          "name": "Modulus of elasticity of steel",
+          "tier": 3,
+          "aliases": [
+            "Es",
+            "29000 ksi"
+          ],
+          "note": "Converts strain to stress below yield."
+        },
+        {
+          "name": "Modulus of elasticity of concrete",
+          "tier": 3,
+          "aliases": [
+            "Ec",
+            "57000 sqrt f'c"
+          ],
+          "note": "Used for deflection and modular ratio."
+        },
+        {
           "name": "Yield strain",
           "tier": 4,
           "aliases": [
@@ -2735,8 +3820,8 @@
           "name": "Compression steel",
           "tier": 4,
           "aliases": [
-            "A's",
             "As prime",
+            "A s prime",
             "doubly reinforced"
           ],
           "note": "Bars in the compression zone; add strength and cut creep deflection."
@@ -2778,6 +3863,23 @@
             "Ie"
           ],
           "note": "Interpolates between gross and cracked stiffness for deflection."
+        },
+        {
+          "name": "Skin reinforcement",
+          "tier": 4,
+          "aliases": [
+            "side face reinforcement",
+            "Ask"
+          ],
+          "note": "Side-face bars in beams deeper than 36 in. to control cracking."
+        },
+        {
+          "name": "Bar cutoff",
+          "tier": 4,
+          "aliases": [
+            "cutoff points"
+          ],
+          "note": "Where bars can stop along the span."
         },
         {
           "name": "Hognestad parabola",
@@ -2851,6 +3953,42 @@
           "tier": 1
         },
         {
+          "name": "Rectangular column",
+          "tier": 1,
+          "aliases": [
+            "square column",
+            "rectangular"
+          ],
+          "note": "Tied column of rectangular section."
+        },
+        {
+          "name": "Circular column",
+          "tier": 1,
+          "aliases": [
+            "round column",
+            "circular"
+          ],
+          "note": "Usually spiral reinforced."
+        },
+        {
+          "name": "Combined axial load and bending",
+          "tier": 1,
+          "aliases": [
+            "axial load and moment",
+            "combined loading",
+            "beam-column"
+          ],
+          "note": "Columns carry P and M together."
+        },
+        {
+          "name": "Factored axial load",
+          "tier": 1,
+          "aliases": [
+            "Pu"
+          ],
+          "note": "Required axial strength."
+        },
+        {
           "name": "Composite column",
           "tier": 2
         },
@@ -2894,8 +4032,54 @@
           "aliases": [
             "Pn",
             "Po",
-            "pure axial capacity"
+            "pure axial capacity",
+            "axial load",
+            "axial strength"
           ]
+        },
+        {
+          "name": "Strength reduction factor",
+          "tier": 2,
+          "aliases": [
+            "phi",
+            "phi 0.65",
+            "0.65",
+            "phi 0.75"
+          ],
+          "note": "0.65 tied, 0.75 spiral when compression-controlled."
+        },
+        {
+          "name": "Compression-controlled",
+          "tier": 2,
+          "aliases": [
+            "compression-controlled section"
+          ],
+          "note": "Typical column region of the interaction diagram."
+        },
+        {
+          "name": "Eccentricity",
+          "tier": 2,
+          "aliases": [
+            "e",
+            "load eccentricity"
+          ],
+          "note": "M/P."
+        },
+        {
+          "name": "Uniaxial bending",
+          "tier": 2,
+          "aliases": [
+            "uniaxial"
+          ],
+          "note": "Moment about one axis."
+        },
+        {
+          "name": "Factored moment",
+          "tier": 2,
+          "aliases": [
+            "Mu"
+          ],
+          "note": "Required moment strength."
         },
         {
           "name": "Crossties",
@@ -2918,7 +4102,10 @@
           "tier": 3,
           "aliases": [
             "magnified moments",
-            "moment magnifier"
+            "moment magnifier",
+            "delta ns",
+            "delta s",
+            "magnification factor"
           ],
           "note": "ACI's approximate second-order method for slender columns."
         },
@@ -2926,7 +4113,8 @@
           "name": "Sway frame",
           "tier": 3,
           "aliases": [
-            "unbraced frame"
+            "unbraced frame",
+            "sway"
           ],
           "note": "A frame whose lateral stiffness comes from the columns themselves."
         },
@@ -2978,9 +4166,55 @@
           "tier": 3,
           "aliases": [
             "1 to 8 percent",
-            "rho g"
+            "rho g",
+            "reinforcement ratio",
+            "steel ratio"
           ],
           "note": "ACI keeps column steel between 1% and 8% of gross area."
+        },
+        {
+          "name": "Tension-controlled",
+          "tier": 3,
+          "note": "Lower part of the interaction diagram."
+        },
+        {
+          "name": "Maximum axial strength",
+          "tier": 3,
+          "aliases": [
+            "Pn max",
+            "0.80 Po",
+            "0.85 Po"
+          ],
+          "note": "Caps axial strength for accidental eccentricity."
+        },
+        {
+          "name": "Critical buckling load",
+          "tier": 3,
+          "aliases": [
+            "Pc",
+            "Euler load",
+            "Euler buckling load",
+            "Euler"
+          ],
+          "note": "Used in the moment magnifier."
+        },
+        {
+          "name": "Radius of gyration",
+          "tier": 3,
+          "aliases": [
+            "r",
+            "0.3h"
+          ],
+          "note": "ACI allows 0.30h for rectangular columns."
+        },
+        {
+          "name": "Unsupported length",
+          "tier": 3,
+          "aliases": [
+            "lu",
+            "unbraced length"
+          ],
+          "note": "Clear length between lateral supports."
         },
         {
           "name": "Bresler reciprocal method",
@@ -3046,6 +4280,44 @@
           "name": "Plastic centroid",
           "tier": 4,
           "note": "Point where the axial load causes uniform strain over the section."
+        },
+        {
+          "name": "Stability index",
+          "tier": 4,
+          "aliases": [
+            "Q",
+            "stability index Q"
+          ],
+          "note": "Decides sway versus nonsway stories."
+        },
+        {
+          "name": "Sustained load ratio",
+          "tier": 4,
+          "aliases": [
+            "beta dns",
+            "sustained load",
+            "creep"
+          ],
+          "note": "Reduces EI for sustained axial load."
+        },
+        {
+          "name": "Effective stiffness",
+          "tier": 4,
+          "aliases": [
+            "EI effective",
+            "effective EI",
+            "EIeff"
+          ],
+          "note": "Stiffness used to find Pc."
+        },
+        {
+          "name": "Cm factor",
+          "tier": 4,
+          "aliases": [
+            "Cm",
+            "equivalent moment factor"
+          ],
+          "note": "Converts unequal end moments to an equivalent uniform moment."
         },
         {
           "name": "Volumetric spiral ratio",
@@ -3148,12 +4420,18 @@
           "name": "Weld rupture",
           "tier": 2,
           "aliases": [
-            "weld failure"
+            "weld failure",
+            "weld shear",
+            "weld shear rupture"
           ]
         },
         {
           "name": "Shear lag",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "shear lag factor",
+            "U"
+          ]
         },
         {
           "name": "Slenderness limit",
@@ -3169,6 +4447,16 @@
           "aliases": [
             "bolt tensile rupture"
           ]
+        },
+        {
+          "name": "Connecting element yielding",
+          "tier": 2,
+          "aliases": [
+            "tensile yielding of connecting elements",
+            "gusset plate yielding",
+            "gusset yielding"
+          ],
+          "note": "AISC J4.1 check on splice and gusset plates."
         },
         {
           "name": "Fatigue",
@@ -3191,7 +4479,8 @@
           "tier": 3,
           "aliases": [
             "pin connection failure",
-            "pin-connected member"
+            "pin-connected member",
+            "pin"
           ],
           "note": "AISC D5 limit states for eyebars and pin plates."
         },
@@ -3238,6 +4527,15 @@
           "note": "Limit state for slip-critical bolted joints."
         },
         {
+          "name": "Connecting element rupture",
+          "tier": 3,
+          "aliases": [
+            "tensile rupture of connecting elements",
+            "gusset plate rupture"
+          ],
+          "note": "AISC J4.1 check on splice and gusset plates."
+        },
+        {
           "name": "Brittle fracture",
           "tier": 4,
           "note": "Fracture with little ductility; worse with low toughness, cold, or thick plate."
@@ -3253,7 +4551,8 @@
           "aliases": [
             "staggered net section",
             "s^2/4g",
-            "zigzag failure path"
+            "zigzag failure path",
+            "stagger"
           ],
           "note": "Net width uses the s²/4g term for each diagonal hole step."
         },
@@ -3269,7 +4568,8 @@
           "name": "Corrosion section loss",
           "tier": 4,
           "aliases": [
-            "section loss"
+            "section loss",
+            "corrosion"
           ],
           "note": "Rust reduces net area in old or exposed members."
         },
@@ -3380,7 +4680,13 @@
           "aliases": [
             "AASHTO girder",
             "bulb tee",
-            "box beam"
+            "box beam",
+            "NU girder",
+            "Florida I-beam",
+            "FIB",
+            "I-girder",
+            "U-beam",
+            "U girder"
           ]
         },
         {
@@ -3388,7 +4694,9 @@
           "tier": 2,
           "aliases": [
             "anchor",
-            "wedge anchorage"
+            "wedge anchorage",
+            "chuck",
+            "strand chuck"
           ]
         },
         {
@@ -3410,6 +4718,60 @@
         {
           "name": "Camber",
           "tier": 2
+        },
+        {
+          "name": "Transfer",
+          "tier": 2,
+          "aliases": [
+            "release",
+            "prestress transfer",
+            "detensioning"
+          ],
+          "note": "Strands cut or released into the concrete."
+        },
+        {
+          "name": "Ultimate strand strength",
+          "tier": 2,
+          "aliases": [
+            "fpu",
+            "270 ksi",
+            "Grade 270"
+          ],
+          "note": "Specified tensile strength of strand."
+        },
+        {
+          "name": "Precast wall panel",
+          "tier": 2,
+          "aliases": [
+            "wall panel",
+            "precast panel",
+            "architectural precast panel"
+          ],
+          "note": "Load-bearing or cladding panel."
+        },
+        {
+          "name": "Prestressed concrete pile",
+          "tier": 2,
+          "aliases": [
+            "precast pile",
+            "prestressed pile",
+            "PCP",
+            "piles"
+          ],
+          "note": "Square or octagonal precast piles."
+        },
+        {
+          "name": "Precast column",
+          "tier": 2,
+          "aliases": [
+            "column"
+          ],
+          "note": "Often with corbels."
+        },
+        {
+          "name": "Corbel",
+          "tier": 2,
+          "note": "Short cantilever that seats beams."
         },
         {
           "name": "Elastic shortening",
@@ -3490,7 +4852,8 @@
           "tier": 3,
           "aliases": [
             "grouting",
-            "bonded tendons"
+            "bonded tendons",
+            "grout"
           ],
           "note": "Ducts filled with grout after stressing for bond and corrosion protection."
         },
@@ -3509,6 +4872,122 @@
             "tilt-up"
           ],
           "note": "Wall panels cast flat on site and tilted into place."
+        },
+        {
+          "name": "Development length",
+          "tier": 3,
+          "aliases": [
+            "ld",
+            "strand development length",
+            "flexural bond length"
+          ],
+          "note": "Transfer length plus flexural bond length."
+        },
+        {
+          "name": "Release strength",
+          "tier": 3,
+          "aliases": [
+            "f'ci",
+            "transfer strength",
+            "strength at release"
+          ],
+          "note": "Concrete strength needed before transfer."
+        },
+        {
+          "name": "Spandrel beam",
+          "tier": 3,
+          "aliases": [
+            "spandrel",
+            "L-beam",
+            "spandrel panel"
+          ],
+          "note": "Perimeter precast beam."
+        },
+        {
+          "name": "Precast segment",
+          "tier": 3,
+          "aliases": [
+            "segment",
+            "segmental",
+            "match-cast segment"
+          ],
+          "note": "Pieces of segmental bridges."
+        },
+        {
+          "name": "Shear key",
+          "tier": 3,
+          "aliases": [
+            "grouted shear key"
+          ],
+          "note": "Grouted joint between adjacent units."
+        },
+        {
+          "name": "Bearing pad",
+          "tier": 3,
+          "aliases": [
+            "neoprene pad",
+            "elastomeric bearing pad"
+          ],
+          "note": "Seats precast members."
+        },
+        {
+          "name": "Dapped end",
+          "tier": 3,
+          "aliases": [
+            "dap",
+            "dapped-end beam",
+            "dapped"
+          ],
+          "note": "Notched beam end."
+        },
+        {
+          "name": "Lifting inserts",
+          "tier": 3,
+          "aliases": [
+            "lifting loops",
+            "lift points",
+            "lifting anchors",
+            "pick points",
+            "lifting"
+          ],
+          "note": "Hardware for handling precast units."
+        },
+        {
+          "name": "Topping",
+          "tier": 3,
+          "aliases": [
+            "composite topping",
+            "cast-in-place topping"
+          ],
+          "note": "Concrete placed over precast units."
+        },
+        {
+          "name": "Allowable stresses",
+          "tier": 3,
+          "aliases": [
+            "stress limits",
+            "stress limits at transfer"
+          ],
+          "note": "ACI limits on concrete stress at transfer and service."
+        },
+        {
+          "name": "Tendon profile",
+          "tier": 3,
+          "aliases": [
+            "parabolic tendon",
+            "tendon drape"
+          ],
+          "note": "The tendon's path along the member."
+        },
+        {
+          "name": "Precast connections",
+          "tier": 3,
+          "aliases": [
+            "connections",
+            "embed plates",
+            "embeds"
+          ],
+          "note": "Welded, bolted or grouted joints between units."
         },
         {
           "name": "Kern points",
@@ -3579,6 +5058,49 @@
           "note": "Long bed with abutments that the strands are stressed against."
         },
         {
+          "name": "Match casting",
+          "tier": 4,
+          "aliases": [
+            "match-cast"
+          ],
+          "note": "Each segment cast against the last."
+        },
+        {
+          "name": "Live end",
+          "tier": 4,
+          "aliases": [
+            "stressing end",
+            "live-end anchorage"
+          ],
+          "note": "Where the jack stresses the tendon."
+        },
+        {
+          "name": "Dead end",
+          "tier": 4,
+          "aliases": [
+            "dead-end anchorage",
+            "dead-end anchor"
+          ],
+          "note": "Fixed anchorage at the far end."
+        },
+        {
+          "name": "Coupler",
+          "tier": 4,
+          "aliases": [
+            "tendon coupler",
+            "strand coupler"
+          ],
+          "note": "Joins tendon lengths."
+        },
+        {
+          "name": "Stressing pocket",
+          "tier": 4,
+          "aliases": [
+            "pocket former"
+          ],
+          "note": "Recess at a slab-edge anchorage."
+        },
+        {
           "name": "Magnel diagram",
           "tier": 5,
           "aliases": [
@@ -3627,14 +5149,18 @@
           "name": "Stirrups",
           "tier": 0,
           "aliases": [
-            "shear reinforcement"
+            "shear reinforcement",
+            "closed stirrups",
+            "closed hoops"
           ]
         },
         {
           "name": "Concrete shear strength",
           "tier": 0,
           "aliases": [
-            "Vc"
+            "Vc",
+            "2 sqrt f'c bw d",
+            "2 lambda sqrt f'c bw d"
           ]
         },
         {
@@ -3659,6 +5185,14 @@
             "s",
             "spacing"
           ]
+        },
+        {
+          "name": "Effective depth",
+          "tier": 1,
+          "aliases": [
+            "d"
+          ],
+          "note": "Sets Vc, the critical section and smax."
         },
         {
           "name": "Nominal shear strength",
@@ -3694,7 +5228,9 @@
           "tier": 2,
           "aliases": [
             "Av,min",
-            "minimum stirrups"
+            "minimum stirrups",
+            "half phi Vc",
+            "0.5 phi Vc"
           ]
         },
         {
@@ -3716,15 +5252,49 @@
           "name": "Diagonal tension",
           "tier": 2,
           "aliases": [
-            "diagonal crack"
+            "diagonal crack",
+            "shear cracks"
           ]
+        },
+        {
+          "name": "Concrete compressive strength",
+          "tier": 2,
+          "aliases": [
+            "f'c",
+            "sqrt f'c",
+            "square root of f'c"
+          ],
+          "note": "Vc grows with the square root of f'c."
+        },
+        {
+          "name": "Stirrup yield strength",
+          "tier": 2,
+          "aliases": [
+            "fyt",
+            "yield strength of stirrups"
+          ],
+          "note": "Yield strength of transverse reinforcement."
+        },
+        {
+          "name": "Stirrup legs",
+          "tier": 2,
+          "aliases": [
+            "two-leg stirrup",
+            "double leg stirrup",
+            "legs",
+            "U-stirrup",
+            "number of legs"
+          ],
+          "note": "Av counts every leg crossing the crack."
         },
         {
           "name": "Shear phi of 0.75",
           "tier": 3,
           "aliases": [
             "phi 0.75",
-            "0.75"
+            "0.75",
+            "phi",
+            "shear phi"
           ],
           "note": "ACI's strength reduction factor for shear."
         },
@@ -3776,6 +5346,42 @@
           "note": "Twisting demand needing closed stirrups and added longitudinal bars."
         },
         {
+          "name": "Web-shear cracking",
+          "tier": 3,
+          "aliases": [
+            "web shear crack",
+            "Vcw"
+          ],
+          "note": "Diagonal cracking in an uncracked web."
+        },
+        {
+          "name": "Strut-and-tie model",
+          "tier": 3,
+          "aliases": [
+            "strut and tie",
+            "STM"
+          ],
+          "note": "Used for deep beams and D-regions."
+        },
+        {
+          "name": "Horizontal shear",
+          "tier": 3,
+          "aliases": [
+            "interface shear",
+            "horizontal shear transfer"
+          ],
+          "note": "Shear across the interface of composite members."
+        },
+        {
+          "name": "Flexure-shear cracking",
+          "tier": 3,
+          "aliases": [
+            "flexure shear crack",
+            "Vci"
+          ],
+          "note": "Diagonal crack growing from a flexural crack."
+        },
+        {
           "name": "Maximum Vs limit",
           "tier": 4,
           "aliases": [
@@ -3819,7 +5425,8 @@
           "tier": 4,
           "aliases": [
             "135-degree hook",
-            "stirrup hooks"
+            "stirrup hooks",
+            "hooks"
           ],
           "note": "Stirrup legs must be hooked around longitudinal bars to develop."
         },
@@ -3852,6 +5459,14 @@
             "tied arch action"
           ],
           "note": "In short shear spans, load goes straight to the support by a compression arch."
+        },
+        {
+          "name": "Modified compression field theory",
+          "tier": 5,
+          "aliases": [
+            "MCFT"
+          ],
+          "note": "Basis of AASHTO sectional shear design."
         }
       ]
     },
@@ -3871,7 +5486,10 @@
           "aliases": [
             "reinforcing bar",
             "deformed bar",
-            "reinforcing steel"
+            "reinforcing steel",
+            "A615",
+            "grade 60",
+            "grade 60 rebar"
           ]
         },
         {
@@ -3896,6 +5514,27 @@
             "strand",
             "seven-wire strand"
           ]
+        },
+        {
+          "name": "Longitudinal reinforcement",
+          "tier": 1,
+          "aliases": [
+            "longitudinal bars",
+            "main bars",
+            "main reinforcement",
+            "flexural reinforcement",
+            "tension steel"
+          ],
+          "note": "Bars along the member's length."
+        },
+        {
+          "name": "Fiber reinforcement",
+          "tier": 1,
+          "aliases": [
+            "fibers",
+            "fibres"
+          ],
+          "note": "Discrete fibers mixed into the concrete."
         },
         {
           "name": "Ties",
@@ -3936,7 +5575,9 @@
           "aliases": [
             "shrinkage reinforcement",
             "T&S steel",
-            "temperature steel"
+            "temperature steel",
+            "T&S",
+            "distribution steel"
           ]
         },
         {
@@ -3944,8 +5585,46 @@
           "tier": 2,
           "aliases": [
             "tendons",
-            "PT tendons"
+            "PT tendons",
+            "PT"
           ]
+        },
+        {
+          "name": "Top bars",
+          "tier": 2,
+          "aliases": [
+            "top reinforcement",
+            "negative moment reinforcement"
+          ],
+          "note": "Over supports for negative moment."
+        },
+        {
+          "name": "Bottom bars",
+          "tier": 2,
+          "aliases": [
+            "bottom reinforcement",
+            "positive moment reinforcement"
+          ],
+          "note": "In the span for positive moment."
+        },
+        {
+          "name": "FRP bars",
+          "tier": 2,
+          "aliases": [
+            "FRP",
+            "FRP rebar",
+            "fiber reinforced polymer bars"
+          ],
+          "note": "Nonmetallic bars (ACI 440)."
+        },
+        {
+          "name": "Rebar cage",
+          "tier": 2,
+          "aliases": [
+            "cage",
+            "reinforcing cage"
+          ],
+          "note": "Pre-tied bars for piers, piles and columns."
         },
         {
           "name": "Synthetic fibers",
@@ -4035,6 +5714,64 @@
           "note": "Bars along the sides of deep beams to control cracking."
         },
         {
+          "name": "Hairpins",
+          "tier": 3,
+          "aliases": [
+            "hairpin bars",
+            "U-bars"
+          ],
+          "note": "U-shaped bars at anchorages, slab edges and member ends."
+        },
+        {
+          "name": "Plain bars",
+          "tier": 3,
+          "aliases": [
+            "smooth bar",
+            "smooth dowels"
+          ],
+          "note": "Undeformed bars for spirals and dowels."
+        },
+        {
+          "name": "Low-alloy rebar",
+          "tier": 3,
+          "aliases": [
+            "A706",
+            "weldable rebar",
+            "A706 rebar"
+          ],
+          "note": "Low-alloy, weldable, ductile bars."
+        },
+        {
+          "name": "Wire reinforcement",
+          "tier": 3,
+          "aliases": [
+            "wire",
+            "deformed wire",
+            "plain wire",
+            "cold-drawn wire",
+            "steel wire"
+          ],
+          "note": "Plain or deformed wire, alone or in welded wire reinforcement (ASTM A1064)."
+        },
+        {
+          "name": "Torsion reinforcement",
+          "tier": 3,
+          "aliases": [
+            "torsional reinforcement",
+            "torsion steel"
+          ],
+          "note": "Closed stirrups plus longitudinal bars for torsion."
+        },
+        {
+          "name": "Structural integrity reinforcement",
+          "tier": 3,
+          "aliases": [
+            "integrity reinforcement",
+            "continuous bars"
+          ],
+          "note": "Continuous bars that resist progressive collapse."
+        },
+        {
           "name": "CFRP",
           "tier": 4,
           "aliases": [
@@ -4076,7 +5813,9 @@
           "tier": 4,
           "aliases": [
             "ASTM A1035",
-            "A1035"
+            "A1035",
+            "MMFX",
+            "ChromX"
           ],
           "note": "High-strength, corrosion-resistant bars to ASTM A1035."
         },
@@ -4097,6 +5836,14 @@
           "note": "Longitudinal bars bent diagonally to resist shear."
         },
         {
+          "name": "Dual-coated rebar",
+          "tier": 4,
+          "aliases": [
+            "zinc and epoxy dual-coated"
+          ],
+          "note": "Zinc layer under an epoxy coat."
+        },
+        {
           "name": "Textile reinforcement",
           "tier": 5,
           "aliases": [
@@ -4111,7 +5858,8 @@
           "tier": 5,
           "aliases": [
             "SMA bars",
-            "nitinol bars"
+            "nitinol bars",
+            "SMA"
           ],
           "note": "Research bars that re-center after large strains."
         },
@@ -4166,7 +5914,8 @@
           "tier": 0,
           "aliases": [
             "moment-resisting frame",
-            "rigid frame"
+            "rigid frame",
+            "portal frame"
           ]
         },
         {
@@ -4175,7 +5924,15 @@
           "aliases": [
             "concentrically braced frame",
             "CBF",
-            "X-braced frame"
+            "X-braced frame",
+            "X-bracing",
+            "chevron bracing",
+            "chevron",
+            "inverted V bracing",
+            "V-bracing",
+            "K-bracing",
+            "single diagonal bracing",
+            "concentric bracing"
           ]
         },
         {
@@ -4183,14 +5940,16 @@
           "tier": 1,
           "aliases": [
             "SMF",
-            "steel special moment frame"
+            "steel special moment frame",
+            "SMRF"
           ]
         },
         {
           "name": "Eccentrically braced frame",
           "tier": 1,
           "aliases": [
-            "EBF"
+            "EBF",
+            "eccentric bracing"
           ]
         },
         {
@@ -4206,21 +5965,25 @@
           "tier": 2,
           "aliases": [
             "BRBF",
-            "BRB frame"
+            "BRB frame",
+            "BRB",
+            "buckling-restrained brace"
           ]
         },
         {
           "name": "Intermediate moment frame",
           "tier": 2,
           "aliases": [
-            "IMF"
+            "IMF",
+            "IMRF"
           ]
         },
         {
           "name": "Ordinary moment frame",
           "tier": 2,
           "aliases": [
-            "OMF"
+            "OMF",
+            "OMRF"
           ]
         },
         {
@@ -4248,7 +6011,8 @@
           "name": "Outrigger system",
           "tier": 3,
           "aliases": [
-            "outrigger and belt truss"
+            "outrigger and belt truss",
+            "belt truss"
           ],
           "note": "Core linked to perimeter columns by deep trusses to stiffen tall buildings."
         },
@@ -4256,7 +6020,8 @@
           "name": "Framed tube",
           "tier": 3,
           "aliases": [
-            "tube system"
+            "tube system",
+            "tube"
           ],
           "note": "Closely spaced perimeter columns and deep spandrels act as a tube."
         },
@@ -4307,6 +6072,17 @@
           "note": "Truss girders with a special segment that yields in a quake."
         },
         {
+          "name": "Tension-only bracing",
+          "tier": 3,
+          "aliases": [
+            "rod bracing",
+            "cable bracing",
+            "tension only",
+            "X-rod bracing"
+          ],
+          "note": "Slender rods or cables that work only in tension."
+        },
+        {
           "name": "Controlled rocking frame",
           "tier": 4,
           "aliases": [
@@ -4342,6 +6118,34 @@
             "cap truss"
           ],
           "note": "Roof-level truss tying the core to perimeter columns."
+        },
+        {
+          "name": "Cold-formed steel shear wall",
+          "tier": 4,
+          "aliases": [
+            "CFS shear wall",
+            "light-frame steel shear wall",
+            "steel sheet shear wall"
+          ],
+          "note": "Steel studs with sheathing."
+        },
+        {
+          "name": "Composite moment frame",
+          "tier": 4,
+          "aliases": [
+            "C-SMF",
+            "composite special moment frame"
+          ],
+          "note": "Steel and concrete composite frames (AISC 341)."
+        },
+        {
+          "name": "Composite braced frame",
+          "tier": 4,
+          "aliases": [
+            "C-SCBF",
+            "composite special concentrically braced frame"
+          ],
+          "note": "Composite braced frames (AISC 341)."
         },
         {
           "name": "Knee-braced frame",
@@ -4387,7 +6191,12 @@
           "aliases": [
             "structural bolt",
             "heavy hex bolt",
-            "A325 bolt"
+            "A325 bolt",
+            "A490",
+            "F3125",
+            "A490 bolt",
+            "Group A",
+            "Group B"
           ]
         },
         {
@@ -4407,7 +6216,8 @@
           "aliases": [
             "TC bolt",
             "twist-off bolt",
-            "F1852"
+            "F1852",
+            "F2280"
           ]
         },
         {
@@ -4416,18 +6226,23 @@
           "aliases": [
             "shear stud",
             "Nelson stud",
-            "welded stud"
+            "welded stud",
+            "stud"
           ]
         },
         {
           "name": "Snug-tight",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "spud wrench"
+          ]
         },
         {
           "name": "Turn-of-nut method",
           "tier": 2,
           "aliases": [
-            "turn of nut"
+            "turn of nut",
+            "match marking"
           ]
         },
         {
@@ -4442,14 +6257,18 @@
           "name": "Calibrated wrench method",
           "tier": 2,
           "aliases": [
-            "calibrated wrench"
+            "calibrated wrench",
+            "torque wrench",
+            "torque method",
+            "torque"
           ]
         },
         {
           "name": "Heavy hex nut",
           "tier": 2,
           "aliases": [
-            "hex nut"
+            "hex nut",
+            "nut"
           ]
         },
         {
@@ -4475,6 +6294,23 @@
             "Tek screw",
             "self-tapping screw"
           ]
+        },
+        {
+          "name": "Common bolt",
+          "tier": 2,
+          "aliases": [
+            "A307",
+            "A307 bolt",
+            "unfinished bolt",
+            "machine bolt",
+            "ordinary bolt"
+          ],
+          "note": "Low-carbon bolts for secondary members."
+        },
+        {
+          "name": "Nail",
+          "tier": 2,
+          "note": "Fastener for wood and some light-gauge work."
         },
         {
           "name": "Wedge anchor",
@@ -4545,6 +6381,40 @@
           "note": "Bolt tightened to at least 70% of its tensile strength."
         },
         {
+          "name": "Impact wrench",
+          "tier": 3,
+          "aliases": [
+            "impact gun",
+            "impact"
+          ],
+          "note": "Power tool for snugging and pretensioning."
+        },
+        {
+          "name": "Lag screw",
+          "tier": 3,
+          "aliases": [
+            "lag bolt",
+            "lag"
+          ],
+          "note": "Heavy wood screw with a hex head."
+        },
+        {
+          "name": "Plate washer",
+          "tier": 3,
+          "aliases": [
+            "square plate washer"
+          ],
+          "note": "For oversized holes and wood sill plates."
+        },
+        {
+          "name": "Pin",
+          "tier": 3,
+          "aliases": [
+            "structural pin"
+          ],
+          "note": "Pin in pin-connected members."
+        },
+        {
           "name": "Fitted bolt",
           "tier": 4,
           "aliases": [
@@ -4602,6 +6472,33 @@
           "note": "Headed rod or bolt set in the concrete before the pour."
         },
         {
+          "name": "Jam nut",
+          "tier": 4,
+          "aliases": [
+            "lock nut",
+            "double nut"
+          ],
+          "note": "Second nut locks the first."
+        },
+        {
+          "name": "Carriage bolt",
+          "tier": 4,
+          "note": "Round head with a square neck."
+        },
+        {
+          "name": "Beveled washer",
+          "tier": 4,
+          "aliases": [
+            "bevel washer"
+          ],
+          "note": "For sloped flanges such as S shapes and channels."
+        },
+        {
+          "name": "Drop-in anchor",
+          "tier": 4,
+          "note": "Internally threaded expansion anchor."
+        },
+        {
           "name": "Anchor channel",
           "tier": 5,
           "aliases": [
@@ -4631,6 +6528,15 @@
             "Skidmore"
           ],
           "note": "Site check of bolt assemblies in a tension calibrator before installation."
+        },
+        {
+          "name": "Rotational capacity test",
+          "tier": 5,
+          "aliases": [
+            "RoCap",
+            "rotational capacity"
+          ],
+          "note": "Lot test for galvanized high-strength bolts."
         }
       ]
     },
@@ -4664,7 +6570,8 @@
           "name": "Temperature factor",
           "tier": 1,
           "aliases": [
-            "Ct"
+            "Ct",
+            "temperature"
           ]
         },
         {
@@ -4893,7 +6800,8 @@
           "aliases": [
             "DF-L",
             "doug fir",
-            "Douglas fir"
+            "Douglas fir",
+            "DF"
           ]
         },
         {
@@ -4958,6 +6866,9 @@
         {
           "name": "Standard grade",
           "tier": 3,
+          "aliases": [
+            "standard"
+          ],
           "note": "Light-framing grade below Construction."
         },
         {
@@ -4973,7 +6884,11 @@
           "tier": 3,
           "aliases": [
             "MSR",
-            "MSR lumber"
+            "MSR lumber",
+            "1650f-1.5E",
+            "2100f-1.8E",
+            "2400f-2.0E",
+            "E-rated"
           ],
           "note": "Each piece is machine-tested for stiffness and graded, such as 2100f-1.8E."
         },
@@ -5014,7 +6929,8 @@
           "name": "S-GRN",
           "tier": 3,
           "aliases": [
-            "surfaced green"
+            "surfaced green",
+            "green"
           ],
           "note": "Surfaced above 19% moisture content."
         },
@@ -5025,6 +6941,32 @@
             "mill identification"
           ],
           "note": "Identifies the sawmill on the grade stamp."
+        },
+        {
+          "name": "No. 2 and Better",
+          "tier": 3,
+          "aliases": [
+            "No. 2 & Btr",
+            "#2 and better",
+            "2 and better"
+          ],
+          "note": "Mixed grade of No. 2 and higher."
+        },
+        {
+          "name": "Timbers",
+          "tier": 3,
+          "aliases": [
+            "timbers 5x5 and larger"
+          ],
+          "note": "Size category for 5 in. nominal and larger."
+        },
+        {
+          "name": "Boards",
+          "tier": 3,
+          "aliases": [
+            "board lumber"
+          ],
+          "note": "Size category under 2 in. nominal thick."
         },
         {
           "name": "Machine evaluated lumber",
@@ -5084,6 +7026,40 @@
           "note": "Kiln dried to 19% moisture content or less."
         },
         {
+          "name": "KD-15",
+          "tier": 4,
+          "aliases": [
+            "MC15"
+          ],
+          "note": "Kiln dried to 15% moisture content or less."
+        },
+        {
+          "name": "Redwood",
+          "tier": 4,
+          "aliases": [
+            "California redwood"
+          ],
+          "note": "Graded under Redwood Inspection Service rules."
+        },
+        {
+          "name": "Western Cedars",
+          "tier": 4,
+          "aliases": [
+            "cedar",
+            "western red cedar",
+            "WRC"
+          ],
+          "note": "Species group in WWPA and WCLIB rules."
+        },
+        {
+          "name": "Appearance grade",
+          "tier": 4,
+          "aliases": [
+            "appearance framing"
+          ],
+          "note": "Framing graded for looks as well as strength."
+        },
+        {
           "name": "Free of heart center",
           "tier": 5,
           "aliases": [
@@ -5123,6 +7099,14 @@
             "finger joint stud"
           ],
           "note": "Short pieces end-joined with glued finger joints; stamped as such."
+        },
+        {
+          "name": "Economy grade",
+          "tier": 5,
+          "aliases": [
+            "economy"
+          ],
+          "note": "Lowest stud and board grade."
         }
       ]
     },
@@ -5143,6 +7127,16 @@
         {
           "name": "Grout",
           "tier": 0
+        },
+        {
+          "name": "Concrete masonry unit",
+          "tier": 0,
+          "aliases": [
+            "CMU",
+            "concrete block",
+            "block"
+          ],
+          "note": "Hollow or solid concrete unit."
         },
         {
           "name": "Bond beam",
@@ -5170,6 +7164,52 @@
           ]
         },
         {
+          "name": "Reinforced masonry",
+          "tier": 1,
+          "aliases": [
+            "reinforced"
+          ],
+          "note": "Masonry with grouted reinforcement."
+        },
+        {
+          "name": "Reinforcement",
+          "tier": 1,
+          "aliases": [
+            "rebar",
+            "reinforcing bars",
+            "vertical reinforcement",
+            "horizontal reinforcement",
+            "vertical bars"
+          ],
+          "note": "Bars grouted in cells and bond beams."
+        },
+        {
+          "name": "Brick",
+          "tier": 1,
+          "aliases": [
+            "clay brick",
+            "clay masonry unit"
+          ],
+          "note": "Fired clay unit."
+        },
+        {
+          "name": "Mortar joint",
+          "tier": 1,
+          "aliases": [
+            "3/8 in. joint",
+            "3/8 inch joint"
+          ],
+          "note": "Standard joint is 3/8 in."
+        },
+        {
+          "name": "Shear wall",
+          "tier": 1,
+          "aliases": [
+            "masonry shear wall"
+          ],
+          "note": "Wall resisting in-plane lateral load."
+        },
+        {
           "name": "Specified compressive strength of masonry",
           "tier": 2,
           "aliases": [
@@ -5191,7 +7231,8 @@
           "tier": 2,
           "aliases": [
             "veneer ties",
-            "brick ties"
+            "brick ties",
+            "ties"
           ]
         },
         {
@@ -5214,7 +7255,12 @@
         },
         {
           "name": "Cavity wall",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "air space",
+            "drainage cavity",
+            "cavity"
+          ]
         },
         {
           "name": "Brick veneer",
@@ -5247,6 +7293,65 @@
           ]
         },
         {
+          "name": "Wythe",
+          "tier": 2,
+          "aliases": [
+            "multi-wythe",
+            "single wythe"
+          ],
+          "note": "One unit-thick vertical section of wall."
+        },
+        {
+          "name": "Cell",
+          "tier": 2,
+          "aliases": [
+            "core",
+            "grouted cells",
+            "hollow cell"
+          ],
+          "note": "Hollow space in a unit."
+        },
+        {
+          "name": "Running bond",
+          "tier": 2,
+          "aliases": [
+            "half bond"
+          ],
+          "note": "Head joints offset by half a unit."
+        },
+        {
+          "name": "Stack bond",
+          "tier": 2,
+          "aliases": [
+            "stack"
+          ],
+          "note": "Head joints aligned; needs more horizontal steel."
+        },
+        {
+          "name": "Allowable stress design",
+          "tier": 2,
+          "aliases": [
+            "ASD"
+          ],
+          "note": "One of the TMS 402 design methods."
+        },
+        {
+          "name": "Strength design",
+          "tier": 2,
+          "aliases": [
+            "SD"
+          ],
+          "note": "One of the TMS 402 design methods."
+        },
+        {
+          "name": "Bearing wall",
+          "tier": 2,
+          "aliases": [
+            "loadbearing wall"
+          ],
+          "note": "Wall carrying gravity loads."
+        },
+        {
           "name": "Type O mortar",
           "tier": 3,
           "aliases": [
@@ -5272,7 +7377,8 @@
           "name": "Expansion joint",
           "tier": 3,
           "aliases": [
-            "brick expansion joint"
+            "brick expansion joint",
+            "movement joint"
           ],
           "note": "Clay brick grows over time; these joints let it."
         },
@@ -5329,6 +7435,256 @@
           "note": "A thickened section of wall that acts as a column."
         },
         {
+          "name": "Dowels",
+          "tier": 3,
+          "aliases": [
+            "footing dowels"
+          ],
+          "note": "Bars from the footing into the wall."
+        },
+        {
+          "name": "Face shell",
+          "tier": 3,
+          "note": "Side wall of a hollow unit."
+        },
+        {
+          "name": "Net cross-sectional area",
+          "tier": 3,
+          "aliases": [
+            "net area",
+            "An"
+          ],
+          "note": "Area of masonry, excluding ungrouted cells."
+        },
+        {
+          "name": "Gross cross-sectional area",
+          "tier": 3,
+          "aliases": [
+            "gross area",
+            "Ag"
+          ],
+          "note": "Area within the outside dimensions."
+        },
+        {
+          "name": "Slenderness ratio",
+          "tier": 3,
+          "aliases": [
+            "h/t",
+            "height to thickness ratio",
+            "h/r",
+            "slenderness"
+          ],
+          "note": "Limits and reduces wall capacity."
+        },
+        {
+          "name": "Lap splice",
+          "tier": 3,
+          "aliases": [
+            "splice length",
+            "lap length"
+          ],
+          "note": "Overlap of bars in grout."
+        },
+        {
+          "name": "Development length",
+          "tier": 3,
+          "aliases": [
+            "ld"
+          ],
+          "note": "Embedment needed to develop a bar."
+        },
+        {
+          "name": "Anchor bolts",
+          "tier": 3,
+          "aliases": [
+            "headed anchor bolts",
+            "bent-bar anchor bolts"
+          ],
+          "note": "Bolts embedded in grout."
+        },
+        {
+          "name": "Masonry cover",
+          "tier": 3,
+          "aliases": [
+            "cover",
+            "grout cover"
+          ],
+          "note": "Masonry and grout around reinforcement."
+        },
+        {
+          "name": "Modulus of rupture",
+          "tier": 3,
+          "aliases": [
+            "fr"
+          ],
+          "note": "Flexural tensile strength of masonry."
+        },
+        {
+          "name": "Empirical design",
+          "tier": 3,
+          "aliases": [
+            "empirical"
+          ],
+          "note": "Rule-of-thumb design method; dropped from TMS 402 in the 2022 edition."
+        },
+        {
+          "name": "Corbel",
+          "tier": 3,
+          "aliases": [
+            "corbeling",
+            "corbelling"
+          ],
+          "note": "Units stepped out course by course."
+        },
+        {
+          "name": "Parapet",
+          "tier": 3,
+          "aliases": [
+            "parapet wall"
+          ],
+          "note": "Wall extending above the roof."
+        },
+        {
+          "name": "Efflorescence",
+          "tier": 3,
+          "note": "White salt deposits on the face."
+        },
+        {
+          "name": "Tooled joint",
+          "tier": 3,
+          "aliases": [
+            "concave joint",
+            "V joint",
+            "tooling",
+            "joint tooling"
+          ],
+          "note": "Compacted, shaped mortar joint."
+        },
+        {
+          "name": "Tuckpointing",
+          "tier": 3,
+          "aliases": [
+            "pointing",
+            "repointing"
+          ],
+          "note": "Replacing deteriorated mortar."
+        },
+        {
+          "name": "Masonry cement",
+          "tier": 3,
+          "aliases": [
+            "masonry cement mortar"
+          ],
+          "note": "Proprietary cement for mortar."
+        },
+        {
+          "name": "Portland cement-lime mortar",
+          "tier": 3,
+          "aliases": [
+            "PCL mortar",
+            "portland cement lime",
+            "cement-lime mortar"
+          ],
+          "note": "Traditional mortar of cement, lime and sand."
+        },
+        {
+          "name": "Hydrated lime",
+          "tier": 3,
+          "aliases": [
+            "lime",
+            "Type S hydrated lime"
+          ],
+          "note": "Lime for mortar workability."
+        },
+        {
+          "name": "Grout slump",
+          "tier": 3,
+          "aliases": [
+            "slump"
+          ],
+          "note": "Grout is placed at high slump."
+        },
+        {
+          "name": "Fine grout",
+          "tier": 3,
+          "note": "Grout with sand only."
+        },
+        {
+          "name": "Coarse grout",
+          "tier": 3,
+          "aliases": [
+            "pea gravel grout"
+          ],
+          "note": "Grout with pea gravel."
+        },
+        {
+          "name": "Consolidation",
+          "tier": 3,
+          "aliases": [
+            "vibration",
+            "puddling",
+            "consolidating grout"
+          ],
+          "note": "Removing voids in grout."
+        },
+        {
+          "name": "Cold weather construction",
+          "tier": 3,
+          "aliases": [
+            "cold weather"
+          ],
+          "note": "TMS 602 cold weather requirements."
+        },
+        {
+          "name": "Hot weather construction",
+          "tier": 3,
+          "aliases": [
+            "hot weather"
+          ],
+          "note": "TMS 602 hot weather requirements."
+        },
+        {
+          "name": "Anchored veneer",
+          "tier": 3,
+          "aliases": [
+            "anchored masonry veneer"
+          ],
+          "note": "Veneer tied to a backup."
+        },
+        {
+          "name": "Adhered veneer",
+          "tier": 3,
+          "aliases": [
+            "adhered masonry veneer"
+          ],
+          "note": "Veneer bonded to a backing."
+        },
+        {
+          "name": "Hollow unit",
+          "tier": 3,
+          "aliases": [
+            "hollow masonry unit"
+          ],
+          "note": "Unit less than 75% solid."
+        },
+        {
+          "name": "Solid unit",
+          "tier": 3,
+          "aliases": [
+            "solid masonry unit"
+          ],
+          "note": "Unit at least 75% solid."
+        },
+        {
+          "name": "Nonbearing wall",
+          "tier": 3,
+          "aliases": [
+            "non-load-bearing wall",
+            "partition"
+          ],
+          "note": "Wall carrying only its own weight."
+        },
+        {
           "name": "Special reinforced masonry shear wall",
           "tier": 4,
           "aliases": [
@@ -5375,6 +7731,53 @@
           "name": "Grout pour",
           "tier": 4,
           "note": "Total height of masonry grouted before more units are laid; a pour may be placed in several lifts."
+        },
+        {
+          "name": "Reconsolidation",
+          "tier": 4,
+          "aliases": [
+            "reconsolidate"
+          ],
+          "note": "Revibrating grout after initial water loss."
+        },
+        {
+          "name": "Coping",
+          "tier": 4,
+          "aliases": [
+            "wall cap",
+            "cap"
+          ],
+          "note": "Top course protecting a wall."
+        },
+        {
+          "name": "Glass unit masonry",
+          "tier": 4,
+          "aliases": [
+            "glass block"
+          ],
+          "note": "TMS 402 glass block chapter."
+        },
+        {
+          "name": "Composite wall",
+          "tier": 4,
+          "aliases": [
+            "multiwythe composite wall",
+            "composite masonry"
+          ],
+          "note": "Wythes bonded to act together."
+        },
+        {
+          "name": "Grout space",
+          "tier": 4,
+          "note": "Space to be filled with grout."
+        },
+        {
+          "name": "Web",
+          "tier": 4,
+          "aliases": [
+            "cross web"
+          ],
+          "note": "Cross wall of a hollow unit."
         },
         {
           "name": "Detailed plain masonry shear wall",

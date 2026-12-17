@@ -49,3 +49,29 @@ Verified:
 - Spot check: "Robert Erskine" (first Geographer and Surveyor-General of the Continental Army, 1777): https://allthingsliberty.com/2019/12/robert-erskine-surveyor-general-of-the-continental-army/
 - Spot check: "Seven Ranges" (first PLSS tract, eastern Ohio, begun 1785): https://en.wikipedia.org/wiki/Seven_Ranges
 - Spot check: "Lost corner", "Obliterated corner", "Existent corner" notes match the BLM definitions above.
+
+## Answer-gap pass, December 2026 (review)
+
+Reviewed 506 added answers and 239 added aliases: 41 answers cut (4 of them folded into aliases of existing answers), 1 renamed, 0 retiered, 7 aliases cut.
+
+- sur-leveling, "Cut and fill": cut. It is an earthwork/staking term (already on sur-staking), not a leveling term.
+- sur-traverse, "Interior angles": cut. It is a near-synonym of the existing "Sum of interior angles", which partial matching reaches.
+- sur-traverse, "Control point" alias "traverse point": cut. It means the existing "Traverse station".
+- sur-area-volume, "Mass diagram": cut. It plots cumulative earthwork for haul analysis; it is not a method of computing area or volume.
+- sur-errors, "Instrument not level": folded into the existing "Standing axis error" (note: "Instrument not leveled") as aliases "instrument not level", "not level", "improper leveling". It was a duplicate. Dropped "level bubble error" and "bubble out of adjustment", which describe a different (instrumental) fault.
+- sur-errors, "Atmospheric correction": renamed "Atmospheric correction error" so the answer names an error, not a correction. Dropped the bare alias "pressure" as vague.
+- sur-gnss, "TDOP", "NGS": cut as padding on a 96-answer prompt. TDOP is obscure filler next to PDOP/HDOP/VDOP/GDOP. NGS is an agency, not a GNSS term.
+- sur-gnss, "HRMS", "VRMS": folded into "RMS error" as aliases ("HRMS", "VRMS", "horizontal RMS", "vertical RMS"). They are near-synonym splits.
+- sur-gnss, "Post-processing" alias "processing": cut as too generic.
+- sur-boundary, "Block", "Flood zone", "Elevation certificate", "Zoning", "Tax map", "Curve", "Title insurance", "Boundary line agreement", "Trespass", "Licensed surveyor": cut as padding on a 114-answer prompt. "Block" duplicates "Lot and block". Flood zone, zoning and the elevation certificate are ALTA/flood items, not boundary terms. "Tax map" duplicates "APN". "Curve" is vague next to the curve-data answers. "Title insurance" duplicates "Title commitment". "Boundary line agreement" duplicates "Parol agreement [boundary by agreement]". "Trespass" duplicates "Encroachment". "Licensed surveyor" is a person, and bare "surveyor" would score as a vague guess.
+- sur-staking, 18 answers cut as padding or off-prompt on a 107-answer prompt:
+  - Instruments: "Total station", "GPS rover", "Level", "Level rod". They belong on sur-instruments.
+  - Features that get staked but are not staking terms: "Storm drain", "Sanitary sewer", "Manhole", "Water line", "Fire hydrant", "Sidewalk", "Catch basin", "Valve", "Light pole", "Retaining wall". "Utility layout", "Top of wall" and "Bottom of wall" stay.
+  - Generic or off-prompt: "Foresight", "Setup", "Curve", "Property corner" (a boundary term).
+- sur-photogrammetry, "Raster", "Contours", "TIN", "Mosaic": cut as padding on a 110-answer prompt. The first three are generic GIS/terrain products, and "Mosaic" duplicates "Orthophoto [orthomosaic]".
+- sur-photogrammetry, "Airborne GNSS" aliases "GPS", "GNSS" and "RTK drone" aliases "RTK", "PPK": cut. Bare GNSS acronyms would score as vague guesses.
+- sur-monuments, "Nail and washer": folded into the existing "Shiner" (note: washer placed under a nail) as aliases "nail and washer", "washer", "survey washer", "nail and disk". It was a duplicate.
+- Verified notes: "Lewis and Clark" (about 140 maps, Wikipedia, Lewis and Clark Expedition). "David Rittenhouse" (with Ellicott, completed the Mason-Dixon survey to Pennsylvania's SW corner in 1784). "Section 16" (Land Ordinance of 1785; Section 36 added in later western grants).
+
+### Answer-gap pass: owner follow-ups
+- sur-errors, "Human error": alias "personalerror" corrected to "personal error" (missing space).

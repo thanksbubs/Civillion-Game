@@ -73,3 +73,16 @@ Verified:
 - Spot check: "Bessel's correction": https://en.wikipedia.org/wiki/Bessel%27s_correction
 - Spot check: "Joukowsky transform" (circle to airfoil; Zhukovsky spelling): https://en.wikipedia.org/wiki/Joukowsky_transform
 - Spot check: "Butcher" (Butcher tableau, John C. Butcher): https://en.wikipedia.org/wiki/Butcher_tableau
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 252 added answers and 61 added aliases on existing answers (plus the aliases on new answers): 1 answer cut, 1 retiered, 4 aliases cut, 1 note rewritten.
+
+- mth-special-matrix-type, "Transpose": cut. It is an operation on a matrix, not a special type of matrix.
+- mth-descriptive-statistic, "Quintile": T4 → T3. It is no more obscure than "Decile" (T3).
+- mth-calculus-concept, "Surface area of revolution": cut alias "surface area". That is plain geometry and too generic for a calculus prompt.
+- mth-calculus-concept, "Jacobian": cut alias "change of variables". U-substitution is also a change of variables, so the phrase does not single out the Jacobian.
+- mth-differential-equation-term, "Damped harmonic oscillator": cut alias "mass-spring system". An undamped mass-spring system is not a damped oscillator.
+- mth-reliability-term, "Risk": cut alias "consequence". Consequence is one factor of risk, not risk itself.
+- mth-reliability-term, "ASD": note rewritten. "The method LRFD replaced" is wrong for buildings, where AISC 360 still permits ASD alongside LRFD.
+
+Kept after checking: Weibull ("Swedish engineer, materials scientist, and applied mathematician": https://en.wikipedia.org/wiki/Waloddi_Weibull), Neumann boundary condition named after Carl Neumann (https://en.wikipedia.org/wiki/Neumann_boundary_condition), Navier ("French civil engineer ... and a physicist": https://en.wikipedia.org/wiki/Claude-Louis_Navier), Airy's 1862 stress-function method (https://en.wikipedia.org/wiki/George_Biddell_Airy), Castigliano ("Italian mathematician and physicist": https://en.wikipedia.org/wiki/Carlo_Alberto_Castigliano).

@@ -1,0 +1,215 @@
+# Answer-gap fill: materials
+
+Totals: **130 answers and 111 aliases added** across 21 prompts (746 → 876 answers). `content:diff`: no existing prompt, answer, tier or alias changed.
+Checks: `content:validate --topic materials` 0 errors / 0 warnings; `content:sweep --topic materials` 0 FLAGGED (baseline 0). New exact-alias sweep hits (legitimate, word IS the answer): color → Pigment, rock → Coarse aggregate, yield → Yield, stiffness → Modulus of elasticity (aggregate and wood prompts), strength → Strength (aggregate), density → Specific gravity (aggregate; ASTM C127/C128 title is "Density, Relative Density (Specific Gravity) and Absorption"), truss → wood truss (EWP), pump → Concrete pump, density → Bulk specific gravity (asphalt test).
+Method: ~900 brainstormed player inputs run through the real matcher (`content:try` logic), every miss triaged; per-answer `note` gives the one-line justification.
+
+## Existing answers to review (not changed)
+- mat-concrete-mix-ingredient: alias "plasticizer" on Superplasticizer. A plain "plasticizer" is normally a (normal-range) water reducer, so it arguably belongs on Water reducer.
+- mat-lumber-defect: "Decay" (tier 1) sits between tier 2 answers in authored order (cosmetic only).
+
+## Sweep hits not resolved
+- None. Two flags my first pass created were fixed: "paper" (core hit on a "Waterproof curing paper" answer, which I removed) and "color" via partial (I made "color" an explicit alias of Pigment, because integral color is a real ingredient).
+
+## Facts and sources
+- Standard numbers in notes (ASTM C138, C469, C597, C642, C805, C1152/C1218, C1328, C1600, C1609, C117, C171, C216-type cites; AASHTO T 166/T 283/T 331/T 336, M 332; AWPA CX-A) come from working knowledge. astm.org is not an allowed host, so I could not check them online. They are standard references, but a reviewer should spot-check them.
+- Left out because I was unsure or the answer was not valid for the prompt as worded: hydrated lime and bottom ash as concrete ingredients; magnesium phosphate cement (not strictly hydraulic); maturity as a concrete "property"; tar/coal tar and warm-mix as asphalt binder types; anodizing (aluminum, not steel); paint, oils and linseed oil as wood preservatives; software and brand-only names.
+- Removed after the sweep: "Waterproof curing paper" (core key "paper" collided with an everyday word).
+
+## Added, per prompt
+(name [tier] aliases — note = justification)
+- mat-concrete-mix-ingredient: "Coarse aggregate" + alias "rock", "crushed rock", "river rock"
+- mat-concrete-mix-ingredient: "Slag cement" + alias "GGBS"
+- mat-concrete-mix-ingredient: "Accelerator" + alias "CaCl2"
+- mat-concrete-mix-ingredient: "Natural pozzolan" + alias "calcined clay"
+- mat-concrete-mix-ingredient: "Pigment" + alias "integral color", "integral colour", "color"
+- mat-concrete-mix-ingredient: + answer "Supplementary cementitious material" [T1] aliases "SCM", "SCMs", "mineral admixture" — Fly ash, slag cement, silica fume and natural pozzolans as a group (ASTM C618, C989, C1240).
+- mat-concrete-mix-ingredient: + answer "Expansive admixture" [T4] aliases "expansive agent", "expansive component" — Calcium sulfoaluminate or lime-based component used in shrinkage-compensating concrete (ACI 223).
+- mat-concrete-mix-ingredient: + answer "Carbon dioxide" [T5] aliases "CO2", "injected CO2", "CO2 injection", "CarbonCure" — CO2 injected into fresh concrete during mixing mineralizes as calcium carbonate.
+- mat-concrete-type: "Fiber-reinforced concrete" + alias "SFRC", "steel fiber reinforced concrete"
+- mat-concrete-type: + answer "Normalweight concrete" [T2] aliases "normalweight", "NWC" — Ordinary-density concrete, about 145-150 pcf; the default in ACI 318.
+- mat-concrete-type: + answer "High-early-strength concrete" [T2] aliases "HES concrete", "fast-track concrete" — Gains strength quickly via Type III cement, accelerators or low w/cm.
+- mat-concrete-type: + answer "Tilt-up concrete" [T2] aliases "tilt-up", "tilt-wall", "tilt-up construction" — Wall panels cast flat on the slab, then tilted up by crane.
+- mat-concrete-type: + answer "Stamped concrete" [T2] aliases "stamped", "imprinted concrete", "pattern stamped concrete" — Fresh slab imprinted with patterned mats, usually with color.
+- mat-concrete-type: + answer "Lean concrete" [T3] aliases "lean mix", "lean-mix concrete", "mud mat", "mud slab", "lean concrete base" — Low-cement concrete for blinding layers, bases and fill.
+- mat-concrete-type: + answer "Architectural concrete" [T3] aliases "decorative concrete", "colored concrete", "coloured concrete", "exposed aggregate concrete" — Concrete whose finished surface is the visible architecture (ACI 303).
+- mat-concrete-type: + answer "Recycled aggregate concrete" [T3] aliases "RAC", "recycled concrete" — Concrete made with crushed recycled concrete as aggregate.
+- mat-concrete-type: + answer "Latex-modified concrete" [T3] aliases "LMC", "polymer-modified concrete", "PMC" — Portland cement concrete with SB latex; common in bridge deck overlays.
+- mat-concrete-type: + answer "Slipformed concrete" [T3] aliases "slipform concrete", "slipform" — Placed continuously by a moving form (pavements, barriers, cores).
+- mat-concrete-type: + answer "Insulating concrete form" [T3] aliases "ICF", "insulated concrete forms", "ICF construction" — Concrete cast between stay-in-place foam forms.
+- mat-concrete-type: + answer "Silica fume concrete" [T4] aliases "microsilica concrete" — Very low permeability concrete; used for decks, overlays and parking structures.
+- mat-concrete-type: + answer "Refractory concrete" [T4] aliases "castable refractory", "heat-resistant concrete", "refractory castable" — Usually calcium aluminate cement concrete for high-temperature service.
+- mat-concrete-type: + answer "Insulating concrete" [T4] aliases "lightweight insulating concrete", "LWIC" — Very low density concrete for roof decks and insulating fill.
+- mat-concrete-type: + answer "Dry-cast concrete" [T4] aliases "dry cast", "zero-slump concrete", "no-slump concrete" — Zero-slump precast mix compacted by vibration and pressure (pipe, block).
+- mat-concrete-type: + answer "Spun concrete" [T5] aliases "centrifugally cast concrete", "spun-cast concrete", "spun cast", "centrifugal concrete" — Spun in a rotating mold; poles, piles and pipe.
+- mat-concrete-strength-factor: "Age" + alias "cure time"
+- mat-concrete-strength-factor: "Air content" + alias "air"
+- mat-concrete-strength-factor: + answer "Mix proportions" [T1] aliases "mix design", "mix proportioning", "mix ratio", "proportions" — How much cement, water, aggregate and admixture go into the batch.
+- mat-concrete-strength-factor: + answer "Segregation" [T3] aliases "honeycombing", "segregated concrete" — Separated paste and aggregate leaves weak, porous zones.
+- mat-concrete-strength-factor: + answer "Mixing" [T3] aliases "mixing time", "mixing duration", "adequacy of mixing", "mixing efficiency" — Too little mixing leaves the batch nonuniform and weaker.
+- mat-concrete-strength-factor: + answer "Bleeding" [T4] aliases "bleed water", "internal bleeding" — Rising bleed water raises the local w/c near the top and under aggregate.
+- mat-concrete-strength-factor: + answer "Aggregate-cement ratio" [T4] aliases "aggregate/cement ratio", "a/c ratio" — At fixed w/c, leaner mixes can be slightly stronger (Neville).
+- mat-cement-type: "Type IA" + alias "air-entraining cement", "air entraining portland cement"
+- mat-cement-type: "Type II(MH)" + alias "moderate heat", "moderate heat of hydration"
+- mat-cement-type: "Masonry cement" + alias "Type N masonry cement", "Type S masonry cement", "Type M masonry cement"
+- mat-cement-type: + answer "Low-alkali cement" [T4] aliases "low alkali" — Portland cement meeting the optional ASTM C150 limit on equivalent alkalies.
+- mat-cement-type: + answer "Plastic cement" [T4] aliases "stucco cement", "plastic stucco cement" — Hydraulic cement for stucco and plaster (ASTM C1328).
+- mat-cement-type: + answer "Rapid hardening hydraulic cement" [T5] aliases "rapid hardening cement", "rapid setting cement", "rapid set cement" — Fast-setting hydraulic cements for repairs (ASTM C1600).
+- mat-concrete-test: "Slump" + alias "consistency"
+- mat-concrete-test: "Compressive strength" + alias "cube test", "cube strength"
+- mat-concrete-test: "Modulus of rupture" + alias "MOR", "beam break"
+- mat-concrete-test: "Mortar bar test" + alias "ASR test"
+- mat-concrete-test: + answer "Surface hardness" [T3] aliases "rebound hammer", "Schmidt hammer", "rebound number", "rebound hammer test" — Rebound hammer test (ASTM C805).
+- mat-concrete-test: + answer "Pulse velocity" [T3] aliases "UPV", "ultrasonic pulse velocity", "pulse velocity test" — Ultrasonic pulse velocity through hardened concrete (ASTM C597).
+- mat-concrete-test: + answer "Yield" [T3] aliases "relative yield", "concrete yield" — Volume of concrete per batch, from fresh density (ASTM C138).
+- mat-concrete-test: + answer "Absorption" [T3] aliases "water absorption", "density absorption and voids", "ASTM C642" — Absorption and permeable voids of hardened concrete (ASTM C642).
+- mat-concrete-test: + answer "Chloride content" [T3] aliases "chloride ion content", "water-soluble chloride", "acid-soluble chloride", "chlorides" — Chloride in hardened concrete or its materials (ASTM C1152, C1218).
+- mat-concrete-test: + answer "Poisson's ratio" [T3] — Measured with modulus of elasticity in ASTM C469.
+- mat-concrete-test: + answer "Coefficient of thermal expansion" [T3] aliases "CTE", "thermal expansion", "CoTE" — Used in pavement design (AASHTO T 336).
+- mat-concrete-test: + answer "Flexural toughness" [T4] aliases "residual strength", "toughness", "ASTM C1609" — Post-cracking performance of fiber-reinforced concrete beams.
+- mat-concrete-test: + answer "Compacting factor test" [T4] aliases "compacting factor", "compaction factor", "compaction factor test" — British workability test for low-slump concrete.
+- mat-concrete-deterioration: "Chlorides" + alias "salt", "salt damage"
+- mat-concrete-deterioration: + answer "Delamination" [T2] aliases "delaminated concrete" — Planar separation near the surface, often over corroding rebar in decks.
+- mat-concrete-deterioration: + answer "Impact damage" [T3] aliases "impact", "vehicle impact", "collision damage" — Vehicle, ship or debris strikes.
+- mat-concrete-deterioration: + answer "Earthquake" [T3] aliases "seismic", "seismic damage", "earthquake damage" — Cyclic lateral loading cracks and spalls members.
+- mat-concrete-deterioration: + answer "Curling" [T3] aliases "slab curling", "warping" — Differential drying or temperature makes slab edges lift and crack.
+- mat-concrete-deterioration: + answer "Dusting" [T3] aliases "dusty surface" — Weak, powdery surface from finishing bleed water in or poor curing.
+- mat-concrete-deterioration: + answer "Wetting and drying" [T4] aliases "wet-dry cycles", "wet dry cycling", "wetting-drying cycles" — Cycles concentrate chlorides and salts near the surface.
+- mat-concrete-deterioration: + answer "Salt crystallization" [T4] aliases "physical salt attack", "salt weathering", "salt hydration distress" — Salts crystallizing in pores near an evaporative surface.
+- mat-concrete-deterioration: + answer "Blistering" [T4] aliases "blisters" — Bumps from air or bleed water trapped under a prematurely sealed surface.
+- mat-aggregate-property: "Specific gravity" + alias "relative density", "density"
+- mat-aggregate-property: "LA abrasion" + alias "toughness"
+- mat-aggregate-property: "Alkali-silica reactivity" + alias "ASR"
+- mat-aggregate-property: "Deleterious materials" + alias "cleanliness", "cleanness"
+- mat-aggregate-property: "Freeze-thaw durability" + alias "D-cracking susceptibility", "D-cracking"
+- mat-aggregate-property: + answer "Fines content" [T2] aliases "material finer than No. 200", "percent passing No. 200", "minus 200", "P200", "wash test", "ASTM C117" — Material finer than the 75-um (No. 200) sieve, by washing.
+- mat-aggregate-property: + answer "Strength" [T3] aliases "aggregate strength", "compressive strength", "crushing strength" — Strength of the parent rock or particles.
+- mat-aggregate-property: + answer "Hardness" [T3] aliases "Mohs hardness" — Resistance to scratching and wear.
+- mat-aggregate-property: + answer "Porosity" [T3] aliases "pore structure" — Pore volume, which drives absorption and frost resistance.
+- mat-aggregate-property: + answer "Modulus of elasticity" [T4] aliases "elastic modulus", "stiffness", "aggregate stiffness" — Aggregate stiffness strongly sets concrete's Ec.
+- mat-steel-heat-treatment: "Iron-carbon phase diagram" + alias "phase diagram"
+- mat-steel-heat-treatment: + answer "Hardness" [T1] aliases "Rockwell hardness", "Brinell hardness", "HRC", "Vickers hardness" — The property quenching raises and tempering trades back for toughness.
+- mat-steel-heat-treatment: + answer "Cooling rate" [T1] aliases "quench rate", "cooling speed", "rate of cooling" — Sets which phases form; read off CCT diagrams.
+- mat-steel-heat-treatment: + answer "Body-centered cubic" [T2] aliases "BCC", "body centred cubic" — Crystal structure of ferrite (alpha iron).
+- mat-steel-heat-treatment: + answer "Face-centered cubic" [T2] aliases "FCC", "face centred cubic" — Crystal structure of austenite (gamma iron).
+- mat-steel-heat-treatment: + answer "Strain hardening" [T2] aliases "work hardening", "cold working", "cold work" — Plastic deformation raises strength; annealing removes it.
+- mat-steel-heat-treatment: + answer "Carbon content" [T2] aliases "percent carbon", "carbon percentage" — Sets eutectoid composition and hardenability (0.76-0.8% C eutectoid).
+- mat-steel-heat-treatment: + answer "Recrystallization" [T3] aliases "recrystallisation", "recrystallization temperature" — New strain-free grains form during annealing.
+- mat-steel-heat-treatment: + answer "Grain growth" [T3] aliases "grain coarsening" — Grains enlarge with time at high temperature.
+- mat-steel-heat-treatment: + answer "Heat-affected zone" [T3] aliases "HAZ" — Base metal next to a weld whose microstructure changed.
+- mat-steel-heat-treatment: + answer "Lever rule" [T3] aliases "lever law" — Gives phase fractions in a two-phase field of the phase diagram.
+- mat-steel-heat-treatment: + answer "Grain boundary" [T3] — Interface between crystals; strengthens steel (Hall-Petch).
+- mat-steel-heat-treatment: + answer "Dislocations" [T3] — Line defects whose motion is plastic slip.
+- mat-steel-heat-treatment: + answer "Upper critical temperature" [T4] aliases "A3", "A3 line", "Ac3" — Above it, hypoeutectoid steel is fully austenite.
+- mat-steel-heat-treatment: + answer "Temper embrittlement" [T4] aliases "temper brittleness" — Toughness loss from tempering in roughly the 375-575 C range.
+- mat-steel-heat-treatment: + answer "Decarburization" [T4] aliases "decarburisation", "decarb" — Carbon lost from the surface during heating.
+- mat-steel-heat-treatment: + answer "Body-centered tetragonal" [T4] aliases "BCT", "body centred tetragonal" — Distorted lattice of martensite.
+- mat-steel-heat-treatment: + answer "Solution treatment" [T4] aliases "solution heat treatment", "solution annealing" — Dissolving precipitates before quenching and aging.
+- mat-steel-heat-treatment: + answer "Allotropy" [T4] aliases "allotropic transformation", "polymorphism" — Iron changes crystal structure with temperature.
+- mat-steel-heat-treatment: + answer "Quench cracking" [T4] aliases "quench cracks" — Cracks from stresses during rapid cooling.
+- mat-steel-alloying-element: + answer "Antimony" [T5] aliases "Sb" — Residual (tramp) element that promotes temper embrittlement.
+- mat-steel-alloying-element: + answer "Arsenic" [T5] — Residual (tramp) element from scrap and ore.
+- mat-corrosion-type-protection: "Epoxy-coated rebar" + alias "fusion-bonded epoxy", "FBE", "fusion bonded epoxy coating"
+- mat-corrosion-type-protection: "Erosion corrosion" + alias "cavitation corrosion"
+- mat-corrosion-type-protection: + answer "Powder coating" [T3] aliases "powder coat", "powder coated" — Electrostatically applied, oven-cured polymer coating.
+- mat-corrosion-type-protection: + answer "Concrete encasement" [T3] aliases "encasement", "encased in concrete" — Alkaline concrete cover keeps embedded steel passive.
+- mat-corrosion-type-protection: + answer "Electroplating" [T3] aliases "plating", "zinc plating", "electrogalvanizing", "electrogalvanized", "chrome plating" — Metal coating deposited electrolytically.
+- mat-corrosion-type-protection: + answer "Chloride-induced corrosion" [T3] aliases "chloride corrosion", "chloride-induced" — Chlorides break down the passive film on steel.
+- mat-corrosion-type-protection: + answer "Carbonation-induced corrosion" [T3] aliases "carbonation corrosion" — Carbonated concrete loses the pH that keeps rebar passive.
+- mat-corrosion-type-protection: + answer "Corrosion allowance" [T3] aliases "sacrificial thickness", "sacrificial steel", "extra thickness" — Extra steel thickness provided to be lost over the design life.
+- mat-corrosion-type-protection: + answer "Drainage detailing" [T4] aliases "drainage", "design detailing", "avoiding water traps" — Detailing so water and debris do not collect on steel.
+- mat-corrosion-type-protection: + answer "Wrapping" [T4] aliases "tape wrap", "petrolatum tape", "Denso tape", "pile wrap" — Petrolatum or polymer tape wraps on piles and pipes.
+- mat-corrosion-type-protection: + answer "Sherardizing" [T5] aliases "sherardising" — Diffusion zinc coating applied in a heated drum of zinc dust.
+- mat-physical-mechanical-property-wood: "Modulus of elasticity" + alias "stiffness"
+- mat-physical-mechanical-property-wood: + answer "Strength-to-weight ratio" [T2] aliases "specific strength", "strength to weight" — Wood's is high, one reason it is used in framing.
+- mat-physical-mechanical-property-wood: + answer "Flame spread" [T4] aliases "flame spread index", "FSI", "flame spread rating" — Surface burning characteristic (ASTM E84).
+- mat-physical-mechanical-property-wood: + answer "Porosity" [T4] aliases "void volume" — Fraction of wood volume that is cell cavity.
+- mat-physical-mechanical-property-wood: + answer "Specific heat" [T5] aliases "heat capacity" — Heat needed to warm wood; rises with moisture content.
+- mat-engineered-wood-product: "Cross-laminated timber" + alias "cross lam"
+- mat-engineered-wood-product: "Laminated veneer lumber" + alias "Microllam"
+- mat-engineered-wood-product: "I-joist" + alias "I-beam", "wood I-beam"
+- mat-engineered-wood-product: "Metal plate connected wood truss" + alias "truss"
+- mat-engineered-wood-product: + answer "Open-web wood joist" [T3] aliases "open web joist", "open-web truss", "floor truss", "wood floor truss" — Parallel-chord joist with wood or metal webs.
+- mat-engineered-wood-product: + answer "Engineered wood flooring" [T4] aliases "engineered flooring", "engineered hardwood" — Hardwood wear layer over a plywood or fiberboard core.
+- mat-engineered-wood-product: + answer "Blockboard" [T5] — Core of solid wood strips faced with veneer.
+- mat-lumber-defect: "Crook" + alias "crooking"
+- mat-lumber-defect: "Stain" + alias "mould"
+- mat-lumber-defect: + answer "Kink" [T4] — An abrupt, localized crook, usually at a knot.
+- mat-lumber-defect: + answer "Tension wood" [T4] — Reaction wood in hardwoods; shrinks abnormally lengthwise.
+- mat-wood-preservative: "Pressure treatment" + alias "vacuum pressure impregnation"
+- mat-wood-preservative: "Borates" + alias "boron"
+- mat-wood-preservative: "Brush-on treatment" + alias "brushing", "brush-on"
+- mat-wood-preservative: "Fumigant treatment" + alias "fumigation"
+- mat-wood-preservative: + answer "Diffusion treatment" [T4] aliases "diffusion" — Waterborne preservative (often borate) diffuses into green wood.
+- mat-wood-preservative: + answer "Hot and cold bath" [T4] aliases "thermal process", "hot and cold bath process" — Nonpressure process: heat wood in preservative, then cool it.
+- mat-wood-preservative: + answer "Copper HDO" [T4] aliases "CX-A", "copper bis-(N-cyclohexyldiazeniumdioxy)" — Waterborne copper preservative listed in AWPA standards.
+- mat-wood-preservative: + answer "Water-repellent preservative" [T4] aliases "WRP", "water repellent" — Preservative with a water repellent, for millwork and nonpressure use.
+- mat-wood-preservative: + answer "Zinc naphthenate" [T5] aliases "ZnNap" — Field-treatment preservative for cut ends.
+- mat-wood-preservative: + answer "Propiconazole" [T5] aliases "PTI", "propiconazole tebuconazole imidacloprid" — Organic triazole fungicide used in copper azole and PTI.
+- mat-wood-preservative: + answer "Double vacuum process" [T5] aliases "double vacuum" — Low-pressure vacuum process for light organic solvent preservatives.
+- mat-wood-preservative: + answer "TBTO" [T5] aliases "tributyltin oxide" — Former light organic solvent preservative.
+- mat-placing-finishing: "Vibrating" + alias "compaction", "compacting"
+- mat-placing-finishing: "Screeding" + alias "striking off", "leveling"
+- mat-placing-finishing: "Wet curing" + alias "misting", "sprinkling", "water curing"
+- mat-placing-finishing: "Concrete pump" + alias "pump", "placing boom"
+- mat-placing-finishing: "Jointing" + alias "jointer", "joint cutting", "grooving", "early entry saw", "Soff-Cut"
+- mat-placing-finishing: "Chute" + alias "drop chute", "elephant trunk"
+- mat-placing-finishing: "Jitterbug" + alias "tamping", "tamper"
+- mat-placing-finishing: "Pan float" + alias "power floating"
+- mat-placing-finishing: + answer "Wheelbarrow" [T2] aliases "buggy", "power buggy", "concrete buggy" — Short-haul placement on small jobs.
+- mat-placing-finishing: + answer "Shovel" [T2] aliases "square shovel", "shoveling" — For spreading; ACI 304 prefers shovels to rakes.
+- mat-placing-finishing: + answer "Come-along" [T3] aliases "concrete rake", "rake", "raking" — Hoe-like tool for spreading fresh concrete.
+- mat-placing-finishing: + answer "Conveyor" [T3] aliases "belt conveyor", "conveyor belt" — Belt placement over distance.
+- mat-placing-finishing: + answer "Rodding" [T3] aliases "hand rodding", "tamping rod" — Hand consolidation with a rod.
+- mat-placing-finishing: + answer "Tining" [T3] aliases "tine finish", "texturing", "carpet drag", "turf drag" — Pavement texturing for skid resistance.
+- mat-asphalt-binder-type: "Performance grade binder" + alias "PG 52-34", "PG 58-22", "PG 58-34", "PG 64-16", "PG 64-34", "PG 67-22", "PG 70-28", "PG 76-28"
+- mat-asphalt-binder-type: "Rapid-curing cutback" + alias "RC"
+- mat-asphalt-binder-type: "Medium-curing cutback" + alias "MC"
+- mat-asphalt-binder-type: "Slow-curing cutback" + alias "SC"
+- mat-asphalt-binder-type: + answer "MSCR grade" [T3] aliases "PG 64S-22", "PG 64H-22", "PG 64V-22", "PG 64E-22", "AASHTO M 332" — PG grade with S/H/V/E traffic letter from the MSCR test.
+- mat-asphalt-binder-type: + answer "Rock asphalt" [T5] aliases "natural rock asphalt" — Porous rock naturally impregnated with asphalt.
+- mat-asphalt-test: "Marshall stability test" + alias "Marshall flow"
+- mat-asphalt-test: "Penetration test" + alias "pen test"
+- mat-asphalt-test: "Rotational viscometer" + alias "viscosity"
+- mat-asphalt-test: + answer "Nuclear density gauge" [T2] aliases "nuke gauge", "nuclear gauge", "nuclear density", "nuclear density test" — In-place density of compacted asphalt.
+- mat-asphalt-test: + answer "Bulk specific gravity" [T2] aliases "Gmb", "AASHTO T 166", "core density", "density", "cores" — Compacted-specimen or core density (Gmb).
+- mat-asphalt-test: + answer "Gradation" [T2] aliases "sieve analysis", "extracted gradation", "washed gradation" — Aggregate gradation of the mix after ignition or extraction.
+- mat-asphalt-test: + answer "Solubility test" [T3] aliases "solubility", "solubility in trichloroethylene" — Binder purity check in PG specs.
+- mat-asphalt-test: + answer "Elastic recovery" [T3] aliases "elastic recovery test" — Ductilometer test for polymer modification.
+- mat-asphalt-test: + answer "Permeability test" [T4] aliases "permeability", "permeameter" — Water flow through compacted mixes.
+- mat-asphalt-test: + answer "CoreLok" [T4] aliases "vacuum sealing", "AASHTO T 331" — Vacuum-sealing method for Gmb of open or coarse mixes.
+- mat-asphalt-test: + answer "Separation test" [T5] aliases "cigar tube test", "storage stability" — Checks polymer-modified binder for separation in storage.
+- mat-asphalt-test: + answer "Spot test" [T5] aliases "Oliensis spot test" — Old test for cracked (overheated) asphalt.
+- mat-asphalt-test: + answer "Float test" [T5] — Old consistency test for semi-solid bitumen.
+- mat-asphalt-mix-volumetrics: "Number of gyrations" + alias "Nini", "Ndes"
+- mat-asphalt-mix-volumetrics: "Dust-to-binder ratio" + alias "dust ratio"
+- mat-asphalt-mix-volumetrics: "0.45 power chart" + alias "Fuller curve"
+- mat-asphalt-mix-volumetrics: "Mineral filler" + alias "filler"
+- mat-asphalt-mix-volumetrics: + answer "Nominal maximum aggregate size" [T1] aliases "NMAS", "nominal max size", "nominal maximum size" — One sieve larger than the first sieve retaining over 10%.
+- mat-asphalt-mix-volumetrics: + answer "Aggregate gradation" [T1] aliases "gradation", "design aggregate structure", "gradation curve", "blend gradation" — The blend's particle size distribution.
+- mat-asphalt-mix-volumetrics: + answer "Binder grade" [T2] aliases "PG grade", "binder selection", "asphalt grade" — Binder chosen for climate and traffic.
+- mat-asphalt-mix-volumetrics: + answer "Reclaimed asphalt pavement" [T2] aliases "RAP", "RAP content" — Recycled asphalt in the mix.
+- mat-asphalt-mix-volumetrics: + answer "Tensile strength ratio" [T3] aliases "TSR", "moisture sensitivity", "moisture susceptibility" — Moisture-damage check in Superpave design (AASHTO T 283).
+- mat-asphalt-mix-volumetrics: + answer "Maximum aggregate size" [T3] aliases "max aggregate size", "MAS" — One sieve larger than the NMAS.
+- mat-asphalt-mix-volumetrics: + answer "Binder specific gravity" [T3] aliases "Gb", "specific gravity of binder" — Used in volumetric calculations.
+- mat-ndt-method: "Ultrasonic testing" + alias "ultrasonic thickness gauge", "thickness gauge"
+- mat-ndt-method: "Visual inspection" + alias "borescope"
+- mat-ndt-method: "Radiography" + alias "gamma ray"
+- mat-ndt-method: "Covermeter" + alias "Profometer", "Ferroscan"
+- mat-ndt-method: "Infrared thermography" + alias "thermal imaging"
+- mat-ndt-method: "Chain drag" + alias "tap test", "tap testing", "coin tap"
+- mat-ndt-method: "Pile integrity test" + alias "pulse echo"
+- mat-ndt-method: + answer "Holiday testing" [T4] aliases "holiday detection", "spark testing", "jeep testing", "holiday test" — Finds pinholes in coatings on steel.
+- mat-ndt-method: + answer "Galvanostatic pulse" [T5] aliases "galvanostatic pulse method", "GPM" — In-place corrosion-rate measurement of rebar.
+- mat-concrete-repair: "Patching" + alias "patch"
+- mat-concrete-repair: "FRP wrap" + alias "FRP", "CFRP", "FRP jacket"
+- mat-concrete-repair: "Crack sealing" + alias "sealant", "joint sealing", "joint resealing"
+- mat-concrete-repair: "Bonded overlay" + alias "resurfacing"
+- mat-concrete-repair: + answer "Remove and replace" [T2] aliases "removal and replacement", "demolition and replacement", "replacement" — Cut out the bad concrete and recast it.
+- mat-concrete-repair: + answer "Grouting" [T2] aliases "grout", "grout injection", "pressure grouting" — Cementitious or chemical grout to fill voids and cracks.
+- mat-concrete-repair: + answer "Repair mortar" [T2] aliases "mortar", "patching mortar", "polymer-modified mortar", "epoxy mortar" — Bagged mortars for shallow patches.
+- mat-concrete-repair: + answer "Waterproofing membrane" [T2] aliases "membrane", "deck membrane", "waterproofing" — Sheet or fluid membrane over decks and walls.
+- mat-concrete-repair: + answer "Protective coating" [T2] aliases "coating", "anti-carbonation coating", "elastomeric coating" — Film-forming coating that blocks water, chlorides or CO2.
+- mat-concrete-repair: + answer "Bonding agent" [T3] aliases "bond coat", "epoxy bonding agent", "bonding adhesive" — Applied to the substrate so new material bonds to old.
+- mat-concrete-repair: + answer "Dry packing" [T3] aliases "dry pack", "dry-pack mortar" — Stiff mortar tamped into small, deep holes.
+- mat-concrete-repair: + answer "Densifier" [T4] aliases "lithium silicate", "sodium silicate densifier", "concrete hardener" — Silicate treatment that hardens and dustproofs floors.

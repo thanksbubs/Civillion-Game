@@ -40,14 +40,25 @@
           "tier": 1,
           "aliases": [
             "yield stress",
-            "Fy"
+            "Fy",
+            "yield"
           ]
         },
         {
           "name": "Compressive strength",
           "tier": 1,
           "aliases": [
-            "f'c"
+            "f'c",
+            "concrete strength",
+            "concrete compressive strength"
+          ]
+        },
+        {
+          "name": "Hydrostatic pressure",
+          "tier": 1,
+          "aliases": [
+            "water pressure",
+            "fluid pressure"
           ]
         },
         {
@@ -112,7 +123,16 @@
           "name": "Modulus of rupture",
           "tier": 2,
           "aliases": [
-            "MOR"
+            "MOR",
+            "flexural strength"
+          ]
+        },
+        {
+          "name": "Shear strength",
+          "tier": 2,
+          "aliases": [
+            "ultimate shear strength",
+            "shear strength of soil"
           ]
         },
         {
@@ -181,6 +201,63 @@
           "tier": 3,
           "aliases": [
             "tyre pressure"
+          ]
+        },
+        {
+          "name": "Von Mises stress",
+          "tier": 3,
+          "aliases": [
+            "von Mises",
+            "equivalent stress"
+          ]
+        },
+        {
+          "name": "Fatigue strength",
+          "tier": 3,
+          "aliases": [
+            "endurance limit",
+            "fatigue limit",
+            "endurance strength"
+          ]
+        },
+        {
+          "name": "Fracture stress",
+          "tier": 3,
+          "aliases": [
+            "fracture strength",
+            "breaking stress"
+          ]
+        },
+        {
+          "name": "Proportional limit",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Elastic limit",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Burst pressure",
+          "tier": 3,
+          "aliases": [
+            "bursting pressure"
+          ]
+        },
+        {
+          "name": "Maximum allowable working pressure",
+          "tier": 3,
+          "aliases": [
+            "MAWP"
+          ]
+        },
+        {
+          "name": "Water hammer pressure",
+          "tier": 3,
+          "aliases": [
+            "water hammer",
+            "surge pressure"
           ]
         },
         {
@@ -317,7 +394,9 @@
           "tier": 1,
           "aliases": [
             "percent elongation",
-            "elongation"
+            "elongation",
+            "reduction of area",
+            "reduction in area"
           ]
         },
         {
@@ -443,6 +522,16 @@
           ]
         },
         {
+          "name": "Proportional limit",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Elastic limit",
+          "tier": 2,
+          "aliases": []
+        },
+        {
           "name": "Stress relaxation",
           "tier": 3,
           "aliases": [
@@ -468,7 +557,25 @@
           "name": "Anisotropy",
           "tier": 3,
           "aliases": [
-            "anisotropic"
+            "anisotropic",
+            "isotropy",
+            "isotropic"
+          ]
+        },
+        {
+          "name": "Strain hardening",
+          "tier": 3,
+          "aliases": [
+            "work hardening",
+            "strain hardening exponent",
+            "n value"
+          ]
+        },
+        {
+          "name": "Bearing strength",
+          "tier": 3,
+          "aliases": [
+            "pin bearing strength"
           ]
         },
         {
@@ -558,7 +665,8 @@
           "tier": 0,
           "aliases": [
             "sigma",
-            "normal"
+            "normal",
+            "direct stress"
           ]
         },
         {
@@ -637,7 +745,8 @@
           "tier": 2,
           "aliases": [
             "circumferential stress",
-            "hoop"
+            "hoop",
+            "tangential stress"
           ]
         },
         {
@@ -689,6 +798,28 @@
         {
           "name": "Effective stress",
           "tier": 2
+        },
+        {
+          "name": "Uniaxial stress",
+          "tier": 2,
+          "aliases": [
+            "uniaxial"
+          ]
+        },
+        {
+          "name": "Yield stress",
+          "tier": 2,
+          "aliases": [
+            "yield strength"
+          ]
+        },
+        {
+          "name": "Ultimate stress",
+          "tier": 2,
+          "aliases": [
+            "ultimate strength",
+            "ultimate tensile stress"
+          ]
         },
         {
           "name": "Membrane stress",
@@ -752,6 +883,49 @@
           ]
         },
         {
+          "name": "Biaxial stress",
+          "tier": 3,
+          "aliases": [
+            "biaxial"
+          ]
+        },
+        {
+          "name": "Triaxial stress",
+          "tier": 3,
+          "aliases": [
+            "triaxial"
+          ]
+        },
+        {
+          "name": "Critical buckling stress",
+          "tier": 3,
+          "aliases": [
+            "critical stress",
+            "buckling stress",
+            "Euler stress"
+          ]
+        },
+        {
+          "name": "Mean stress",
+          "tier": 3
+        },
+        {
+          "name": "Cyclic stress",
+          "tier": 3,
+          "aliases": [
+            "fatigue stress",
+            "fluctuating stress",
+            "repeated stress"
+          ]
+        },
+        {
+          "name": "Impact stress",
+          "tier": 3,
+          "aliases": [
+            "dynamic stress"
+          ]
+        },
+        {
           "name": "Shrinkage stress",
           "tier": 4
         },
@@ -784,6 +958,30 @@
             "rolling shear"
           ],
           "note": "Shear across the grain in cross-laminated timber layers."
+        },
+        {
+          "name": "Primary stress",
+          "tier": 4,
+          "aliases": [
+            "primary membrane stress",
+            "primary bending stress"
+          ],
+          "note": "Stress needed to keep the applied loads in equilibrium; unlike secondary stress, local yielding does not relieve it."
+        },
+        {
+          "name": "Peak stress",
+          "tier": 4,
+          "aliases": [
+            "local peak stress"
+          ],
+          "note": "The local rise at a notch or fillet on top of the nominal stress; it drives fatigue but not gross yielding."
+        },
+        {
+          "name": "Hot spot stress",
+          "tier": 4,
+          "aliases": [
+            "structural hot spot stress"
+          ]
         },
         {
           "name": "Discontinuity stress",
@@ -901,7 +1099,38 @@
           "tier": 1,
           "aliases": [
             "impact",
-            "shock loading"
+            "shock loading",
+            "impulse load",
+            "impulsive load"
+          ]
+        },
+        {
+          "name": "Gravity load",
+          "tier": 1,
+          "aliases": [
+            "gravity loading"
+          ]
+        },
+        {
+          "name": "Dead load",
+          "tier": 1,
+          "aliases": [
+            "permanent load"
+          ]
+        },
+        {
+          "name": "Live load",
+          "tier": 1,
+          "aliases": [
+            "occupancy load"
+          ]
+        },
+        {
+          "name": "Wind load",
+          "tier": 1,
+          "aliases": [
+            "wind",
+            "wind loading"
           ]
         },
         {
@@ -935,21 +1164,26 @@
           "tier": 2,
           "aliases": [
             "uniform load",
-            "UDL"
+            "UDL",
+            "triangular load",
+            "linearly varying load"
           ]
         },
         {
           "name": "Static loading",
           "tier": 2,
           "aliases": [
-            "static load"
+            "static load",
+            "static"
           ]
         },
         {
           "name": "Dynamic loading",
           "tier": 2,
           "aliases": [
-            "dynamic load"
+            "dynamic load",
+            "dynamic",
+            "vibration"
           ]
         },
         {
@@ -972,6 +1206,45 @@
           "tier": 2,
           "aliases": [
             "rolling load"
+          ]
+        },
+        {
+          "name": "Snow load",
+          "tier": 2,
+          "aliases": [
+            "snow"
+          ]
+        },
+        {
+          "name": "Seismic load",
+          "tier": 2,
+          "aliases": [
+            "earthquake load",
+            "earthquake",
+            "seismic"
+          ]
+        },
+        {
+          "name": "Lateral load",
+          "tier": 2,
+          "aliases": [
+            "lateral loading"
+          ]
+        },
+        {
+          "name": "Transverse load",
+          "tier": 2,
+          "aliases": [
+            "transverse loading"
+          ]
+        },
+        {
+          "name": "Applied moment",
+          "tier": 2,
+          "aliases": [
+            "concentrated moment",
+            "couple",
+            "end moment"
           ]
         },
         {
@@ -1010,7 +1283,6 @@
           "name": "Self-weight",
           "tier": 3,
           "aliases": [
-            "dead load",
             "own weight"
           ]
         },
@@ -1083,6 +1355,15 @@
           ]
         },
         {
+          "name": "Blast load",
+          "tier": 4,
+          "aliases": [
+            "blast",
+            "blast loading",
+            "explosion load"
+          ]
+        },
+        {
           "name": "Follower load",
           "tier": 5,
           "aliases": [
@@ -1113,14 +1394,19 @@
           "tier": 0,
           "aliases": [
             "tensile test",
-            "tensile testing"
+            "tensile testing",
+            "pull test",
+            "ASTM E8"
           ]
         },
         {
           "name": "Compression test",
           "tier": 0,
           "aliases": [
-            "compressive test"
+            "compressive test",
+            "concrete cylinder test",
+            "cylinder break",
+            "cylinder test"
           ]
         },
         {
@@ -1146,7 +1432,9 @@
           "aliases": [
             "bending test",
             "flexure test",
-            "flexural test"
+            "flexural test",
+            "modulus of rupture test",
+            "MOR test"
           ]
         },
         {
@@ -1190,7 +1478,11 @@
         },
         {
           "name": "Creep test",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "stress rupture test",
+            "creep rupture test"
+          ]
         },
         {
           "name": "Shear test",
@@ -1205,7 +1497,8 @@
           "tier": 2,
           "aliases": [
             "three-point bending",
-            "3-point bend"
+            "3-point bend",
+            "3-point bending"
           ]
         },
         {
@@ -1280,7 +1573,33 @@
           "tier": 3,
           "aliases": [
             "Mohs scale",
-            "scratch test"
+            "scratch test",
+            "Mohs"
+          ]
+        },
+        {
+          "name": "Rebound hammer test",
+          "tier": 3,
+          "aliases": [
+            "rebound hammer",
+            "Schmidt hammer",
+            "Swiss hammer"
+          ],
+          "note": "Surface hardness of concrete from the rebound of a spring-driven mass."
+        },
+        {
+          "name": "Pull-out test",
+          "tier": 3,
+          "aliases": [
+            "anchor pull test",
+            "bond pull-out test"
+          ]
+        },
+        {
+          "name": "Triaxial test",
+          "tier": 3,
+          "aliases": [
+            "triaxial compression test"
           ]
         },
         {
@@ -1345,6 +1664,13 @@
             "nil-ductility transition test"
           ],
           "note": "ASTM E208: a weld-bead specimen finds the nil-ductility transition (NDT) temperature."
+        },
+        {
+          "name": "Peel test",
+          "tier": 4,
+          "aliases": [
+            "T-peel test"
+          ]
         },
         {
           "name": "Taylor impact test",
@@ -1412,7 +1738,8 @@
             "distortion energy theory",
             "Huber-von Mises-Hencky",
             "octahedral shear stress",
-            "J2 plasticity"
+            "J2 plasticity",
+            "J2"
           ]
         },
         {
@@ -1434,7 +1761,10 @@
             "max normal stress",
             "maximum principal stress",
             "max principal stress",
-            "maximum normal stress theory"
+            "maximum normal stress theory",
+            "max stress",
+            "maximum stress",
+            "maximum stress criterion"
           ]
         },
         {
@@ -1557,7 +1887,10 @@
         {
           "name": "Lade-Duncan",
           "tier": 4,
-          "note": "Soil yield criterion based on stress invariants."
+          "note": "Soil yield criterion based on stress invariants.",
+          "aliases": [
+            "Lade"
+          ]
         },
         {
           "name": "Matsuoka-Nakai",
@@ -1577,6 +1910,20 @@
           "name": "Johnson-Cook",
           "tier": 4,
           "note": "Rate- and temperature-dependent plasticity and fracture model."
+        },
+        {
+          "name": "ASME elliptic",
+          "tier": 4,
+          "aliases": [],
+          "note": "Elliptical fatigue failure line through the endurance and yield strengths."
+        },
+        {
+          "name": "Morrow",
+          "tier": 4,
+          "aliases": [
+            "Morrow mean stress correction"
+          ],
+          "note": "Mean-stress fatigue correction that uses the true fracture strength."
         },
         {
           "name": "Ottosen",
@@ -1653,6 +2000,21 @@
           ]
         },
         {
+          "name": "Normal stress",
+          "tier": 0,
+          "aliases": [
+            "sigma x",
+            "sigma y"
+          ]
+        },
+        {
+          "name": "Shear stress",
+          "tier": 0,
+          "aliases": [
+            "tau xy"
+          ]
+        },
+        {
           "name": "Principal angle",
           "tier": 1,
           "aliases": [
@@ -1670,7 +2032,9 @@
           "tier": 1,
           "aliases": [
             "stress transformation equations",
-            "transformation formulas"
+            "transformation formulas",
+            "stress transformation",
+            "strain transformation"
           ]
         },
         {
@@ -1698,7 +2062,8 @@
           "name": "Radius of Mohr's circle",
           "tier": 2,
           "aliases": [
-            "R"
+            "R",
+            "radius"
           ]
         },
         {
@@ -1718,6 +2083,14 @@
           "tier": 2,
           "aliases": [
             "stress matrix"
+          ]
+        },
+        {
+          "name": "Maximum shear strain",
+          "tier": 2,
+          "aliases": [
+            "max shear strain",
+            "maximum in-plane shear strain"
           ]
         },
         {
@@ -1785,7 +2158,8 @@
           "name": "Engineering shear strain",
           "tier": 3,
           "aliases": [
-            "gamma"
+            "gamma",
+            "shear strain"
           ]
         },
         {
@@ -1842,7 +2216,10 @@
           "tier": 4,
           "aliases": [
             "transformation matrix",
-            "direction cosines"
+            "direction cosines",
+            "rotated axes",
+            "coordinate rotation",
+            "rotation of axes"
           ]
         },
         {
@@ -1931,7 +2308,9 @@
           "aliases": [
             "unbraced length",
             "column length",
-            "L"
+            "L",
+            "height",
+            "column height"
           ]
         },
         {
@@ -1960,7 +2339,13 @@
             "boundary conditions",
             "support conditions",
             "end fixity",
-            "end restraint"
+            "end restraint",
+            "supports",
+            "support type",
+            "pin ends",
+            "fixed ends",
+            "pinned ends",
+            "end supports"
           ]
         },
         {
@@ -2013,7 +2398,10 @@
           "aliases": [
             "section shape",
             "cross section",
-            "shape"
+            "shape",
+            "diameter",
+            "section depth",
+            "section size"
           ]
         },
         {
@@ -2032,7 +2420,9 @@
           "aliases": [
             "eccentricity",
             "eccentric load",
-            "eccentric loading"
+            "eccentric loading",
+            "load location",
+            "load position"
           ]
         },
         {
@@ -2062,7 +2452,8 @@
           "name": "Cross-sectional area",
           "tier": 3,
           "aliases": [
-            "gross area"
+            "gross area",
+            "area"
           ]
         },
         {
@@ -2124,7 +2515,9 @@
           "aliases": [
             "plate slenderness",
             "width-thickness ratio",
-            "slender elements"
+            "slender elements",
+            "wall thickness",
+            "plate thickness"
           ]
         },
         {
@@ -2233,7 +2626,9 @@
             "bending stress formula",
             "My/I",
             "sigma = My/I",
-            "flexural formula"
+            "flexural formula",
+            "Mc/I",
+            "σ = Mc/I"
           ]
         },
         {
@@ -2268,6 +2663,58 @@
             "radius of curvature",
             "kappa",
             "1/rho"
+          ]
+        },
+        {
+          "name": "Centroid",
+          "tier": 1,
+          "aliases": [
+            "centroidal axis"
+          ],
+          "note": "In elastic bending the neutral axis passes through the centroid."
+        },
+        {
+          "name": "Shear force",
+          "tier": 1,
+          "aliases": [
+            "shear",
+            "V",
+            "transverse shear"
+          ]
+        },
+        {
+          "name": "Cantilever beam",
+          "tier": 1,
+          "aliases": [
+            "cantilever"
+          ]
+        },
+        {
+          "name": "Simply supported beam",
+          "tier": 1,
+          "aliases": [
+            "simply supported",
+            "simple beam"
+          ]
+        },
+        {
+          "name": "Compression zone",
+          "tier": 1,
+          "aliases": [
+            "compression",
+            "compression side",
+            "compression flange",
+            "compression fibers"
+          ]
+        },
+        {
+          "name": "Tension zone",
+          "tier": 1,
+          "aliases": [
+            "tension",
+            "tension side",
+            "tension flange",
+            "tension fibers"
           ]
         },
         {
@@ -2341,6 +2788,30 @@
           ]
         },
         {
+          "name": "Slope",
+          "tier": 2,
+          "aliases": [
+            "slope of the elastic curve",
+            "dy/dx",
+            "beam rotation"
+          ]
+        },
+        {
+          "name": "Double integration method",
+          "tier": 2,
+          "aliases": [
+            "double integration"
+          ]
+        },
+        {
+          "name": "Superposition",
+          "tier": 2,
+          "aliases": [
+            "method of superposition",
+            "principle of superposition"
+          ]
+        },
+        {
           "name": "Unsymmetric bending",
           "tier": 3,
           "aliases": [
@@ -2368,7 +2839,8 @@
           "tier": 3,
           "aliases": [
             "deflected shape",
-            "deflection curve"
+            "deflection curve",
+            "deflection"
           ]
         },
         {
@@ -2417,6 +2889,21 @@
           "tier": 3,
           "aliases": [
             "principal axis"
+          ]
+        },
+        {
+          "name": "Moment-area method",
+          "tier": 3,
+          "aliases": [
+            "moment area",
+            "moment-area theorems"
+          ]
+        },
+        {
+          "name": "Conjugate beam method",
+          "tier": 3,
+          "aliases": [
+            "conjugate beam"
           ]
         },
         {
@@ -2570,6 +3057,30 @@
           ]
         },
         {
+          "name": "Moment of inertia",
+          "tier": 1,
+          "aliases": [
+            "I",
+            "second moment of area"
+          ]
+        },
+        {
+          "name": "Shear force",
+          "tier": 1,
+          "aliases": [
+            "V",
+            "internal shear"
+          ]
+        },
+        {
+          "name": "Transverse shear",
+          "tier": 1,
+          "aliases": [
+            "transverse shear stress",
+            "vertical shear"
+          ]
+        },
+        {
           "name": "Built-up beam",
           "tier": 2,
           "aliases": [
@@ -2585,7 +3096,11 @@
             "bolt spacing",
             "connector spacing",
             "screw spacing",
-            "rivet spacing"
+            "rivet spacing",
+            "nails",
+            "bolts",
+            "fasteners",
+            "rivets"
           ]
         },
         {
@@ -2636,6 +3151,24 @@
           "tier": 2,
           "aliases": [
             "torsion"
+          ]
+        },
+        {
+          "name": "Thickness",
+          "tier": 2,
+          "aliases": [
+            "t",
+            "web thickness"
+          ]
+        },
+        {
+          "name": "Wide-flange section",
+          "tier": 2,
+          "aliases": [
+            "I-beam",
+            "wide flange",
+            "W-shape",
+            "I-section"
           ]
         },
         {
@@ -2692,7 +3225,8 @@
           "tier": 3,
           "aliases": [
             "glued joint",
-            "adhesive joint"
+            "adhesive joint",
+            "glue"
           ]
         },
         {
@@ -2717,6 +3251,15 @@
             "shear studs"
           ],
           "note": "Carry horizontal shear flow between a steel beam and a concrete slab."
+        },
+        {
+          "name": "Flange-to-web weld",
+          "tier": 3,
+          "aliases": [
+            "web-to-flange weld",
+            "welds",
+            "fillet welds"
+          ]
         },
         {
           "name": "Jourawski formula",
@@ -2816,14 +3359,17 @@
           "aliases": [
             "axial strain",
             "epsilon",
-            "longitudinal strain"
+            "longitudinal strain",
+            "tensile strain",
+            "compressive strain"
           ]
         },
         {
           "name": "Shear strain",
           "tier": 0,
           "aliases": [
-            "gamma"
+            "gamma",
+            "torsional strain"
           ]
         },
         {
@@ -2840,7 +3386,10 @@
           "aliases": [
             "nominal strain",
             "ΔL/L",
-            "delta L over L"
+            "delta L over L",
+            "change in length over length",
+            "Cauchy strain",
+            "percent strain"
           ]
         },
         {
@@ -2873,7 +3422,8 @@
           "tier": 1,
           "aliases": [
             "permanent strain",
-            "plastic"
+            "plastic",
+            "inelastic strain"
           ]
         },
         {
@@ -2944,6 +3494,18 @@
           ]
         },
         {
+          "name": "Flexural strain",
+          "tier": 2,
+          "aliases": [
+            "bending strain"
+          ]
+        },
+        {
+          "name": "Total strain",
+          "tier": 2,
+          "aliases": []
+        },
+        {
           "name": "Plane strain",
           "tier": 3
         },
@@ -2991,6 +3553,13 @@
           "tier": 3,
           "aliases": [
             "set"
+          ]
+        },
+        {
+          "name": "Uniaxial strain",
+          "tier": 3,
+          "aliases": [
+            "one-dimensional strain"
           ]
         },
         {
@@ -3109,7 +3678,9 @@
           "aliases": [
             "Tc/J",
             "τ = Tc/J",
-            "torsional shear stress formula"
+            "torsional shear stress formula",
+            "Tr/J",
+            "τ = Tr/J"
           ]
         },
         {
@@ -3125,6 +3696,17 @@
           "tier": 1,
           "aliases": [
             "tau"
+          ]
+        },
+        {
+          "name": "Shaft diameter",
+          "tier": 1,
+          "aliases": [
+            "diameter",
+            "radius",
+            "outer diameter",
+            "inner diameter",
+            "shaft radius"
           ]
         },
         {
@@ -3156,7 +3738,9 @@
           "aliases": [
             "P = Tω",
             "power transmitted",
-            "horsepower"
+            "horsepower",
+            "power",
+            "P = 2πfT"
           ]
         },
         {
@@ -3164,7 +3748,11 @@
           "tier": 2,
           "aliases": [
             "rpm",
-            "angular speed"
+            "angular speed",
+            "angular velocity",
+            "omega",
+            "frequency",
+            "rotational frequency"
           ]
         },
         {
@@ -3377,7 +3965,9 @@
             "ultimate tensile strength",
             "UTS",
             "peak stress",
-            "tensile strength"
+            "tensile strength",
+            "max stress",
+            "maximum stress"
           ]
         },
         {
@@ -3397,7 +3987,8 @@
             "fracture",
             "breaking point",
             "failure point",
-            "rupture point"
+            "rupture point",
+            "failure"
           ]
         },
         {
@@ -3413,7 +4004,8 @@
           "tier": 1,
           "aliases": [
             "plastic range",
-            "plastic deformation"
+            "plastic deformation",
+            "plastic"
           ]
         },
         {
@@ -3513,6 +4105,15 @@
           "aliases": [
             "permanent deformation",
             "residual strain"
+          ]
+        },
+        {
+          "name": "Ductility",
+          "tier": 2,
+          "aliases": [
+            "elongation at break",
+            "total elongation",
+            "elongation at fracture"
           ]
         },
         {
@@ -3760,6 +4361,14 @@
           ]
         },
         {
+          "name": "Spring constant",
+          "tier": 2,
+          "aliases": [
+            "spring stiffness",
+            "spring rate"
+          ]
+        },
+        {
           "name": "Chord modulus",
           "tier": 3
         },
@@ -3808,6 +4417,11 @@
             "E/(1-ν²)"
           ],
           "note": "E/(1-ν²); stiffer than E when lateral strain is blocked."
+        },
+        {
+          "name": "Compressibility",
+          "tier": 3,
+          "aliases": []
         },
         {
           "name": "Reduced modulus",
@@ -3899,7 +4513,8 @@
             "circumferential stress",
             "tangential stress",
             "hoop",
-            "pr/t"
+            "pr/t",
+            "pD/2t"
           ]
         },
         {
@@ -3908,21 +4523,24 @@
           "aliases": [
             "axial stress",
             "longitudinal",
-            "pr/2t"
+            "pr/2t",
+            "pD/4t"
           ]
         },
         {
           "name": "Internal pressure",
           "tier": 0,
           "aliases": [
-            "gage pressure"
+            "gage pressure",
+            "pressure"
           ]
         },
         {
           "name": "Wall thickness",
           "tier": 1,
           "aliases": [
-            "thickness"
+            "thickness",
+            "t"
           ]
         },
         {
@@ -3931,7 +4549,9 @@
           "aliases": [
             "thin-wall",
             "thin-walled",
-            "r/t > 10"
+            "r/t > 10",
+            "D/t",
+            "D/t ratio"
           ]
         },
         {
@@ -3940,7 +4560,9 @@
           "aliases": [
             "mean radius",
             "inner radius",
-            "radius"
+            "radius",
+            "diameter",
+            "vessel diameter"
           ]
         },
         {
@@ -3948,7 +4570,9 @@
           "tier": 1,
           "aliases": [
             "cylinder",
-            "cylindrical tank"
+            "cylindrical tank",
+            "pipe",
+            "tank"
           ]
         },
         {
@@ -4015,6 +4639,29 @@
           "tier": 2,
           "aliases": [
             "weld joint efficiency"
+          ]
+        },
+        {
+          "name": "Allowable stress",
+          "tier": 2,
+          "aliases": [
+            "maximum allowable stress"
+          ]
+        },
+        {
+          "name": "Factor of safety",
+          "tier": 2,
+          "aliases": [
+            "safety factor",
+            "FS",
+            "FOS"
+          ]
+        },
+        {
+          "name": "Boiler",
+          "tier": 2,
+          "aliases": [
+            "boiler drum"
           ]
         },
         {
@@ -4128,7 +4775,8 @@
           "aliases": [
             "BPVC",
             "ASME BPVC",
-            "Section VIII"
+            "Section VIII",
+            "ASME"
           ],
           "note": "The ASME Boiler and Pressure Vessel Code rules for pressure vessels."
         },
@@ -4195,7 +4843,10 @@
         },
         {
           "name": "Sharp corner",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "sharp edge"
+          ]
         },
         {
           "name": "Crack",
@@ -4217,7 +4868,11 @@
           "aliases": [
             "change in cross section",
             "sudden change in section",
-            "step change in section"
+            "step change in section",
+            "geometric discontinuity",
+            "discontinuity",
+            "abrupt change",
+            "sudden change in diameter"
           ]
         },
         {
@@ -4226,6 +4881,14 @@
           "aliases": [
             "rivet hole",
             "fastener hole"
+          ]
+        },
+        {
+          "name": "Welded joint",
+          "tier": 1,
+          "aliases": [
+            "weld",
+            "welded connection"
           ]
         },
         {
@@ -4307,6 +4970,21 @@
           ]
         },
         {
+          "name": "Defect",
+          "tier": 2,
+          "aliases": [
+            "material defect",
+            "weld defect"
+          ]
+        },
+        {
+          "name": "Slot",
+          "tier": 2,
+          "aliases": [
+            "slotted hole"
+          ]
+        },
+        {
           "name": "Coped beam",
           "tier": 3,
           "aliases": [
@@ -4377,6 +5055,11 @@
             "incomplete root penetration"
           ],
           "note": "An unfused weld root acts as a built-in crack-like notch."
+        },
+        {
+          "name": "Dent",
+          "tier": 3,
+          "aliases": []
         },
         {
           "name": "Stamped markings",
@@ -4520,6 +5203,13 @@
           ]
         },
         {
+          "name": "Fatigue strength",
+          "tier": 1,
+          "aliases": [
+            "endurance strength"
+          ]
+        },
+        {
           "name": "Miner's rule",
           "tier": 2,
           "aliases": [
@@ -4611,6 +5301,35 @@
           ]
         },
         {
+          "name": "Stress concentration factor",
+          "tier": 2,
+          "aliases": [
+            "stress concentration",
+            "Kt",
+            "SCF"
+          ]
+        },
+        {
+          "name": "Stress relaxation",
+          "tier": 2,
+          "aliases": [
+            "relaxation"
+          ]
+        },
+        {
+          "name": "Creep strain",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Creep rate",
+          "tier": 2,
+          "aliases": [
+            "minimum creep rate",
+            "creep strain rate"
+          ]
+        },
+        {
           "name": "Fatigue striations",
           "tier": 3,
           "aliases": [
@@ -4689,6 +5408,46 @@
           "note": "Plastic strain amplitude vs. life in low-cycle fatigue."
         },
         {
+          "name": "Soderberg line",
+          "tier": 3,
+          "aliases": [
+            "Soderberg"
+          ]
+        },
+        {
+          "name": "Gerber parabola",
+          "tier": 3,
+          "aliases": [
+            "Gerber"
+          ]
+        },
+        {
+          "name": "Thermal fatigue",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Notch sensitivity",
+          "tier": 3,
+          "aliases": [
+            "notch sensitivity factor"
+          ]
+        },
+        {
+          "name": "Fatigue notch factor",
+          "tier": 3,
+          "aliases": [
+            "Kf"
+          ]
+        },
+        {
+          "name": "Stress intensity factor",
+          "tier": 3,
+          "aliases": [
+            "SIF"
+          ]
+        },
+        {
           "name": "Basquin's equation",
           "tier": 4,
           "aliases": [
@@ -4737,7 +5496,8 @@
           "name": "Smith-Watson-Topper",
           "tier": 5,
           "aliases": [
-            "SWT parameter"
+            "SWT parameter",
+            "SWT"
           ]
         },
         {
@@ -4813,6 +5573,15 @@
           ]
         },
         {
+          "name": "Universal testing machine",
+          "tier": 1,
+          "aliases": [
+            "UTM",
+            "tensile testing machine",
+            "load frame"
+          ]
+        },
+        {
           "name": "LVDT",
           "tier": 2,
           "aliases": [
@@ -4864,6 +5633,15 @@
         {
           "name": "Proving ring",
           "tier": 2
+        },
+        {
+          "name": "Caliper",
+          "tier": 2,
+          "aliases": [
+            "vernier caliper",
+            "micrometer"
+          ],
+          "note": "Gauge-mark elongation after a tension test gives percent elongation."
         },
         {
           "name": "Hole-drilling method",
@@ -5079,7 +5857,9 @@
           "name": "Cold working",
           "tier": 1,
           "aliases": [
-            "cold work"
+            "cold work",
+            "cold drawing",
+            "drawing"
           ]
         },
         {
@@ -5094,7 +5874,10 @@
           "tier": 1,
           "aliases": [
             "bending",
-            "cold forming"
+            "cold forming",
+            "press brake",
+            "brake forming",
+            "cold cambering"
           ]
         },
         {
@@ -5115,7 +5898,12 @@
         },
         {
           "name": "Machining",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "drilling",
+            "milling",
+            "turning"
+          ]
         },
         {
           "name": "Grinding",
@@ -5165,7 +5953,9 @@
           "name": "Punching",
           "tier": 2,
           "aliases": [
-            "punched holes"
+            "punched holes",
+            "shearing",
+            "shear cutting"
           ]
         },
         {
@@ -5217,6 +6007,13 @@
           "aliases": [
             "cold-expanded holes",
             "mandrelizing"
+          ]
+        },
+        {
+          "name": "Extrusion",
+          "tier": 3,
+          "aliases": [
+            "cold extrusion"
           ]
         },
         {
@@ -5274,6 +6071,14 @@
           ]
         },
         {
+          "name": "Arc gouging",
+          "tier": 4,
+          "aliases": [
+            "air carbon arc gouging",
+            "carbon arc gouging"
+          ]
+        },
+        {
           "name": "Low plasticity burnishing",
           "tier": 5,
           "aliases": [
@@ -5307,7 +6112,8 @@
           "tier": 0,
           "aliases": [
             "eccentric column",
-            "eccentrically loaded post"
+            "eccentrically loaded post",
+            "column"
           ]
         },
         {
@@ -5319,7 +6125,9 @@
           "tier": 1,
           "aliases": [
             "highway sign post",
-            "sign structure"
+            "sign structure",
+            "sign",
+            "billboard"
           ]
         },
         {
@@ -5346,6 +6154,16 @@
           ]
         },
         {
+          "name": "Light pole",
+          "tier": 1,
+          "aliases": [
+            "street light",
+            "lamp post",
+            "light post",
+            "streetlight pole"
+          ]
+        },
+        {
           "name": "C-clamp frame",
           "tier": 2,
           "aliases": [
@@ -5366,7 +6184,8 @@
           "tier": 2,
           "aliases": [
             "bolt during tightening",
-            "tightened bolt"
+            "tightened bolt",
+            "bolt"
           ],
           "note": "Tension plus torsion while the nut is turned."
         },
@@ -5390,7 +6209,10 @@
           "tier": 2,
           "aliases": [
             "pipe with axial load",
-            "pressurized pipe"
+            "pressurized pipe",
+            "pipe",
+            "pressure vessel",
+            "pipeline"
           ]
         },
         {
@@ -5424,7 +6246,8 @@
           "name": "Laterally loaded pile",
           "tier": 2,
           "aliases": [
-            "pile under lateral load"
+            "pile under lateral load",
+            "pile"
           ]
         },
         {
@@ -5433,6 +6256,38 @@
           "aliases": [
             "offset bracket",
             "corbel"
+          ]
+        },
+        {
+          "name": "Crane boom",
+          "tier": 2,
+          "aliases": [
+            "boom",
+            "lattice boom"
+          ]
+        },
+        {
+          "name": "Traffic signal mast arm",
+          "tier": 2,
+          "aliases": [
+            "mast arm",
+            "signal mast arm",
+            "traffic signal pole",
+            "signal pole"
+          ],
+          "note": "The arm's weight and wind put bending plus torsion into the pole."
+        },
+        {
+          "name": "Flagpole",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Axle",
+          "tier": 2,
+          "aliases": [
+            "car axle",
+            "drive axle"
           ]
         },
         {
@@ -5460,7 +6315,8 @@
           "name": "Drill bit",
           "tier": 3,
           "aliases": [
-            "drill string"
+            "drill string",
+            "drill"
           ]
         },
         {
@@ -5496,9 +6352,29 @@
           "tier": 3,
           "aliases": [
             "eccentric angle",
-            "angle tension member"
+            "angle tension member",
+            "angle",
+            "single angle"
           ],
           "note": "End connection through one leg adds bending to the axial force."
+        },
+        {
+          "name": "Truss top chord",
+          "tier": 3,
+          "aliases": [
+            "truss chord",
+            "top chord"
+          ],
+          "note": "Loads applied between panel points add bending to the axial force."
+        },
+        {
+          "name": "Purlin",
+          "tier": 3,
+          "aliases": [
+            "Z-purlin",
+            "roof purlin"
+          ],
+          "note": "On a sloped roof it bends about both axes, and Z and C purlins also twist."
         },
         {
           "name": "Rigid frame knee",

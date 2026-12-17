@@ -23,7 +23,8 @@
             "auto level",
             "automatic level",
             "dumpy level",
-            "builder's level"
+            "builder's level",
+            "self-leveling level"
           ]
         },
         {
@@ -34,7 +35,12 @@
             "GPS receiver",
             "GNSS",
             "RTK GPS",
-            "GPS rover"
+            "GPS rover",
+            "RTK",
+            "RTK rover",
+            "rover",
+            "hand-held GPS",
+            "smart antenna"
           ]
         },
         {
@@ -60,7 +66,8 @@
           "tier": 1,
           "aliases": [
             "reflector",
-            "survey prism"
+            "survey prism",
+            "360 prism"
           ]
         },
         {
@@ -139,6 +146,35 @@
           "note": "Fluxgate locator that finds buried iron pins and monuments; often called a metal detector."
         },
         {
+          "name": "GNSS base station",
+          "tier": 2,
+          "aliases": [
+            "base station",
+            "GPS base station",
+            "base receiver",
+            "reference station"
+          ]
+        },
+        {
+          "name": "Bipod",
+          "tier": 2,
+          "aliases": [
+            "pole bipod",
+            "rod bipod"
+          ]
+        },
+        {
+          "name": "Survey stakes",
+          "tier": 2,
+          "aliases": [
+            "stakes",
+            "lath",
+            "hubs",
+            "hub and tack",
+            "wooden stakes"
+          ]
+        },
+        {
           "name": "3D laser scanner",
           "tier": 3,
           "aliases": [
@@ -199,7 +235,10 @@
           "aliases": [
             "surveyor's compass",
             "staff compass",
-            "magnetic compass"
+            "magnetic compass",
+            "Brunton",
+            "Brunton compass",
+            "pocket transit"
           ],
           "note": "Used for bearings in early colonial and PLSS surveys."
         },
@@ -220,6 +259,84 @@
             "electronic level"
           ],
           "note": "Reads a bar-coded rod electronically."
+        },
+        {
+          "name": "Optical plummet",
+          "tier": 3,
+          "aliases": [
+            "plummet",
+            "laser plummet"
+          ]
+        },
+        {
+          "name": "Ground penetrating radar",
+          "tier": 3,
+          "aliases": [
+            "GPR"
+          ]
+        },
+        {
+          "name": "Echo sounder",
+          "tier": 3,
+          "aliases": [
+            "sonar",
+            "multibeam",
+            "single-beam echo sounder",
+            "depth sounder",
+            "fathometer"
+          ]
+        },
+        {
+          "name": "Laser rangefinder",
+          "tier": 3,
+          "aliases": [
+            "rangefinder",
+            "laser distance meter"
+          ]
+        },
+        {
+          "name": "Flagging",
+          "tier": 3,
+          "aliases": [
+            "flagging tape",
+            "survey ribbon"
+          ]
+        },
+        {
+          "name": "Marking paint",
+          "tier": 3,
+          "aliases": [
+            "paint",
+            "survey paint",
+            "spray paint"
+          ]
+        },
+        {
+          "name": "Target",
+          "tier": 3,
+          "aliases": [
+            "survey target",
+            "reflective target",
+            "retro target"
+          ]
+        },
+        {
+          "name": "Aerial camera",
+          "tier": 3,
+          "aliases": [
+            "metric camera",
+            "photogrammetric camera",
+            "mapping camera"
+          ]
+        },
+        {
+          "name": "Field book",
+          "tier": 3,
+          "aliases": [
+            "level book",
+            "survey field book",
+            "field notebook"
+          ]
         },
         {
           "name": "Planimeter",
@@ -267,7 +384,8 @@
           "aliases": [
             "taping pins",
             "marking pins",
-            "chain pins"
+            "chain pins",
+            "pins"
           ],
           "note": "Pins that mark each full tape length."
         },
@@ -284,6 +402,62 @@
           "name": "Gyrotheodolite",
           "tier": 4,
           "note": "Finds true north with a gyroscope; used in tunnels and mines."
+        },
+        {
+          "name": "Sextant",
+          "tier": 4
+        },
+        {
+          "name": "Radio",
+          "tier": 4,
+          "aliases": [
+            "data radio",
+            "UHF radio",
+            "radio modem",
+            "base radio"
+          ]
+        },
+        {
+          "name": "Mobile mapping system",
+          "tier": 4,
+          "aliases": [
+            "mobile LiDAR",
+            "SLAM scanner",
+            "mobile scanner",
+            "vehicle-mounted lidar"
+          ]
+        },
+        {
+          "name": "Stereoscope",
+          "tier": 4,
+          "aliases": [
+            "mirror stereoscope",
+            "pocket stereoscope"
+          ]
+        },
+        {
+          "name": "Tension handle",
+          "tier": 4,
+          "aliases": [
+            "spring balance",
+            "tape tension handle"
+          ]
+        },
+        {
+          "name": "Tape thermometer",
+          "tier": 4,
+          "aliases": [
+            "thermometer"
+          ]
+        },
+        {
+          "name": "Altimeter",
+          "tier": 4,
+          "aliases": [
+            "barometer",
+            "surveying altimeter",
+            "aneroid barometer"
+          ]
         },
         {
           "name": "Subtense bar",
@@ -320,6 +494,17 @@
             "Burt's solar compass"
           ],
           "note": "Invented by William Burt (1835); finds true north from the sun."
+        },
+        {
+          "name": "Acoustic Doppler current profiler",
+          "tier": 5,
+          "aliases": [
+            "ADCP"
+          ]
+        },
+        {
+          "name": "Cross staff",
+          "tier": 5
         }
       ]
     },
@@ -339,7 +524,10 @@
           "aliases": [
             "property survey",
             "land survey",
-            "legal survey"
+            "legal survey",
+            "property line survey",
+            "fence line survey",
+            "encroachment survey"
           ]
         },
         {
@@ -355,7 +543,9 @@
           "tier": 1,
           "aliases": [
             "construction staking",
-            "stakeout survey"
+            "stakeout survey",
+            "layout",
+            "layout survey"
           ]
         },
         {
@@ -393,7 +583,9 @@
           "tier": 2,
           "aliases": [
             "bathymetric survey",
-            "hydrographic"
+            "hydrographic",
+            "marine survey",
+            "seafloor survey"
           ]
         },
         {
@@ -401,14 +593,23 @@
           "tier": 2,
           "aliases": [
             "route surveying",
-            "alignment survey"
+            "alignment survey",
+            "pipeline survey",
+            "corridor survey",
+            "transmission line survey",
+            "railroad survey",
+            "highway survey",
+            "centerline survey"
           ]
         },
         {
           "name": "Control survey",
           "tier": 2,
           "aliases": [
-            "control"
+            "control",
+            "traverse survey",
+            "triangulation survey",
+            "trilateration survey"
           ],
           "note": "Establishes the network of known points other surveys tie to."
         },
@@ -424,7 +625,10 @@
           "tier": 2,
           "aliases": [
             "photogrammetric survey",
-            "aerial mapping"
+            "aerial mapping",
+            "drone survey",
+            "UAV survey",
+            "UAS survey"
           ]
         },
         {
@@ -446,6 +650,34 @@
           "tier": 2,
           "aliases": [
             "engineering surveying"
+          ]
+        },
+        {
+          "name": "GNSS survey",
+          "tier": 2,
+          "aliases": [
+            "GPS survey",
+            "static GPS survey",
+            "RTK survey"
+          ]
+        },
+        {
+          "name": "Site survey",
+          "tier": 2,
+          "aliases": [
+            "site plan survey",
+            "plot plan",
+            "lot survey",
+            "plot plan survey"
+          ]
+        },
+        {
+          "name": "Leveling survey",
+          "tier": 2,
+          "aliases": [
+            "level survey",
+            "level run",
+            "vertical control survey"
           ]
         },
         {
@@ -480,7 +712,10 @@
           "tier": 3,
           "aliases": [
             "FEMA elevation certificate",
-            "flood elevation certificate"
+            "flood elevation certificate",
+            "flood survey",
+            "FEMA survey",
+            "flood elevation survey"
           ],
           "note": "Documents building elevations for flood insurance."
         },
@@ -489,7 +724,9 @@
           "tier": 3,
           "aliases": [
             "stockpile survey",
-            "volume survey"
+            "volume survey",
+            "quantity survey",
+            "earthwork survey"
           ]
         },
         {
@@ -512,7 +749,56 @@
           "tier": 3,
           "aliases": [
             "lidar mapping",
-            "mobile lidar survey"
+            "mobile lidar survey",
+            "laser scan survey",
+            "3D scan",
+            "scan survey",
+            "3D laser scanning survey"
+          ]
+        },
+        {
+          "name": "Location survey",
+          "tier": 3,
+          "aliases": [
+            "building location survey",
+            "improvement location survey"
+          ]
+        },
+        {
+          "name": "Foundation survey",
+          "tier": 3,
+          "aliases": [
+            "foundation location survey",
+            "form board survey"
+          ]
+        },
+        {
+          "name": "Wetland survey",
+          "tier": 3,
+          "aliases": [
+            "wetland delineation survey",
+            "wetland delineation"
+          ]
+        },
+        {
+          "name": "Original survey",
+          "tier": 3
+        },
+        {
+          "name": "Resurvey",
+          "tier": 3,
+          "aliases": [
+            "dependent resurvey",
+            "independent resurvey"
+          ]
+        },
+        {
+          "name": "PLSS survey",
+          "tier": 3,
+          "aliases": [
+            "PLSS",
+            "rectangular survey",
+            "rectangular system survey"
           ]
         },
         {
@@ -553,6 +839,34 @@
           "name": "Easement survey",
           "tier": 4,
           "note": "Locates and describes an easement."
+        },
+        {
+          "name": "Record of survey",
+          "tier": 4
+        },
+        {
+          "name": "City survey",
+          "tier": 4,
+          "aliases": [
+            "municipal survey",
+            "city surveying"
+          ]
+        },
+        {
+          "name": "Condominium survey",
+          "tier": 4,
+          "aliases": [
+            "condo survey",
+            "condominium plat"
+          ]
+        },
+        {
+          "name": "Forensic survey",
+          "tier": 4,
+          "aliases": [
+            "accident reconstruction survey",
+            "forensic mapping"
+          ]
         },
         {
           "name": "Astronomic survey",
@@ -623,7 +937,9 @@
           "name": "Degree",
           "tier": 1,
           "aliases": [
-            "deg"
+            "deg",
+            "degrees minutes seconds",
+            "DMS"
           ]
         },
         {
@@ -683,7 +999,10 @@
           "name": "Station",
           "tier": 2,
           "aliases": [
-            "sta"
+            "sta",
+            "100-foot station",
+            "full station",
+            "100 ft station"
           ],
           "note": "100 ft along an alignment."
         },
@@ -725,6 +1044,14 @@
             "cm",
             "centimetre"
           ]
+        },
+        {
+          "name": "Section",
+          "tier": 2,
+          "aliases": [
+            "PLSS section"
+          ],
+          "note": "1 square mile, 640 acres"
         },
         {
           "name": "Furlong",
@@ -776,6 +1103,34 @@
         {
           "name": "Inch",
           "tier": 3
+        },
+        {
+          "name": "Township",
+          "tier": 3,
+          "aliases": [
+            "survey township"
+          ],
+          "note": "36 square miles"
+        },
+        {
+          "name": "Quarter section",
+          "tier": 3,
+          "note": "160 acres"
+        },
+        {
+          "name": "Square yard",
+          "tier": 3,
+          "aliases": [
+            "sq yd"
+          ]
+        },
+        {
+          "name": "Decimeter",
+          "tier": 3,
+          "aliases": [
+            "dm",
+            "decimetre"
+          ]
         },
         {
           "name": "Vara",
@@ -847,7 +1202,8 @@
             "tape",
             "chaining",
             "tape measurement",
-            "steel tape"
+            "steel tape",
+            "plumb bob taping"
           ]
         },
         {
@@ -898,7 +1254,8 @@
           "tier": 2,
           "aliases": [
             "rangefinder",
-            "laser distance meter"
+            "laser distance meter",
+            "laser"
           ]
         },
         {
@@ -933,7 +1290,11 @@
         {
           "name": "Triangulation",
           "tier": 2,
-          "note": "Distances computed from a measured baseline and angles."
+          "note": "Distances computed from a measured baseline and angles.",
+          "aliases": [
+            "trigonometry",
+            "trig"
+          ]
         },
         {
           "name": "Subtense bar",
@@ -948,7 +1309,8 @@
           "tier": 3,
           "aliases": [
             "map scaling",
-            "scaling"
+            "scaling",
+            "map measurement"
           ]
         },
         {
@@ -956,7 +1318,9 @@
           "tier": 3,
           "aliases": [
             "inverse",
-            "inversing"
+            "inversing",
+            "COGO",
+            "coordinate geometry"
           ],
           "note": "Distance computed from two sets of coordinates."
         },
@@ -1167,6 +1531,15 @@
           "note": "Invented the 66-ft Gunter's chain (1620)."
         },
         {
+          "name": "Lewis and Clark",
+          "tier": 2,
+          "aliases": [
+            "Meriwether Lewis",
+            "William Clark"
+          ],
+          "note": "Their expedition drew about 140 maps of the West"
+        },
+        {
           "name": "Ferdinand Hassler",
           "tier": 3,
           "aliases": [
@@ -1246,6 +1619,15 @@
           "note": "Navigator; the Bowditch (compass) rule bears his name."
         },
         {
+          "name": "James Cook",
+          "tier": 3,
+          "aliases": [
+            "Captain Cook",
+            "Cook"
+          ],
+          "note": "Surveyed and charted the coast of Newfoundland"
+        },
+        {
           "name": "Clarence King",
           "tier": 4,
           "note": "Led the Fortieth Parallel Survey; first director of the USGS."
@@ -1276,7 +1658,8 @@
           "tier": 4,
           "aliases": [
             "Hero of Alexandria",
-            "Heron"
+            "Heron",
+            "Hero"
           ],
           "note": "Wrote on the dioptra and surveying; Heron's formula for area."
         },
@@ -1313,6 +1696,67 @@
           "note": "Invented the vernier scale (1631)."
         },
         {
+          "name": "David Rittenhouse",
+          "tier": 4,
+          "aliases": [
+            "Rittenhouse"
+          ],
+          "note": "Surveyed colonial boundaries; finished the Mason-Dixon line with Ellicott"
+        },
+        {
+          "name": "John C. Frémont",
+          "tier": 4,
+          "aliases": [
+            "Fremont",
+            "John Fremont"
+          ],
+          "note": "Topographical engineer who led western survey expeditions"
+        },
+        {
+          "name": "Henry Gannett",
+          "tier": 4,
+          "aliases": [
+            "Gannett"
+          ]
+        },
+        {
+          "name": "George Wheeler",
+          "tier": 4,
+          "aliases": [
+            "Wheeler",
+            "Wheeler Survey"
+          ]
+        },
+        {
+          "name": "Andrew Waugh",
+          "tier": 4,
+          "aliases": [
+            "Waugh",
+            "Andrew Scott Waugh"
+          ]
+        },
+        {
+          "name": "Radhanath Sikdar",
+          "tier": 4,
+          "aliases": [
+            "Sikdar"
+          ]
+        },
+        {
+          "name": "Matthew Flinders",
+          "tier": 4,
+          "aliases": [
+            "Flinders"
+          ]
+        },
+        {
+          "name": "George Vancouver",
+          "tier": 4,
+          "aliases": [
+            "Vancouver"
+          ]
+        },
+        {
           "name": "Delambre and Méchain",
           "tier": 5,
           "aliases": [
@@ -1340,7 +1784,10 @@
         {
           "name": "Heinrich Wild",
           "tier": 5,
-          "note": "Swiss designer of the Wild theodolites and levels."
+          "note": "Swiss designer of the Wild theodolites and levels.",
+          "aliases": [
+            "Wild"
+          ]
         },
         {
           "name": "Peter Jefferson",
@@ -1387,6 +1834,38 @@
             "Porro"
           ],
           "note": "Invented the tacheometer and the Porro prism."
+        },
+        {
+          "name": "Moses Cleaveland",
+          "tier": 5,
+          "aliases": [
+            "Cleaveland"
+          ]
+        },
+        {
+          "name": "Friedrich Robert Helmert",
+          "tier": 5,
+          "aliases": [
+            "Helmert"
+          ]
+        },
+        {
+          "name": "Friedrich Bessel",
+          "tier": 5,
+          "aliases": [
+            "Bessel"
+          ]
+        },
+        {
+          "name": "Al-Biruni",
+          "tier": 5,
+          "aliases": [
+            "Biruni"
+          ]
+        },
+        {
+          "name": "Nain Singh",
+          "tier": 5
         }
       ]
     },
@@ -1450,7 +1929,17 @@
           "name": "Differential leveling",
           "tier": 1,
           "aliases": [
-            "differential levelling"
+            "differential levelling",
+            "spirit leveling"
+          ]
+        },
+        {
+          "name": "Level rod",
+          "tier": 1,
+          "aliases": [
+            "leveling rod",
+            "rod",
+            "Philadelphia rod"
           ]
         },
         {
@@ -1469,7 +1958,8 @@
           "name": "Profile leveling",
           "tier": 2,
           "aliases": [
-            "profile levelling"
+            "profile levelling",
+            "profile"
           ]
         },
         {
@@ -1477,7 +1967,9 @@
           "tier": 2,
           "aliases": [
             "closed level loop",
-            "leveling loop"
+            "leveling loop",
+            "level circuit",
+            "closed level circuit"
           ]
         },
         {
@@ -1510,7 +2002,9 @@
           "name": "Datum",
           "tier": 2,
           "aliases": [
-            "vertical datum"
+            "vertical datum",
+            "NAVD 88",
+            "NGVD 29"
           ]
         },
         {
@@ -1518,6 +2012,46 @@
           "tier": 2,
           "aliases": [
             "TBM"
+          ]
+        },
+        {
+          "name": "Automatic level",
+          "tier": 2,
+          "aliases": [
+            "auto level",
+            "self-leveling level"
+          ]
+        },
+        {
+          "name": "Line of levels",
+          "tier": 2,
+          "aliases": [
+            "level run"
+          ]
+        },
+        {
+          "name": "Instrument setup",
+          "tier": 2,
+          "aliases": [
+            "setup",
+            "leveling the instrument"
+          ]
+        },
+        {
+          "name": "Geoid",
+          "tier": 2,
+          "aliases": [
+            "geoid model",
+            "GEOID18",
+            "GEOID12B"
+          ]
+        },
+        {
+          "name": "Vertical control",
+          "tier": 2,
+          "aliases": [
+            "vertical control network",
+            "leveling network"
           ]
         },
         {
@@ -1559,7 +2093,13 @@
           "aliases": [
             "C and R",
             "curvature correction",
-            "refraction correction"
+            "refraction correction",
+            "Earth curvature",
+            "curvature",
+            "refraction",
+            "0.0206",
+            "0.0675",
+            "0.574"
           ],
           "note": "About 0.0206 times distance squared (ft, thousands of ft)."
         },
@@ -1594,6 +2134,116 @@
           "aliases": [
             "level book",
             "field book"
+          ]
+        },
+        {
+          "name": "Order of accuracy",
+          "tier": 3,
+          "aliases": [
+            "first order",
+            "second order",
+            "third order",
+            "accuracy standards"
+          ]
+        },
+        {
+          "name": "Level adjustment",
+          "tier": 3,
+          "aliases": [
+            "adjustment",
+            "proportional adjustment",
+            "distributing error",
+            "adjusting elevations"
+          ]
+        },
+        {
+          "name": "Level bubble",
+          "tier": 3,
+          "aliases": [
+            "bubble",
+            "spirit level",
+            "level vial",
+            "centering the bubble",
+            "circular bubble"
+          ]
+        },
+        {
+          "name": "Compensator",
+          "tier": 3,
+          "aliases": [
+            "pendulum compensator"
+          ]
+        },
+        {
+          "name": "Stadia readings",
+          "tier": 3,
+          "aliases": [
+            "stadia",
+            "upper wire",
+            "lower wire",
+            "middle wire",
+            "stadia hairs",
+            "stadia wires"
+          ]
+        },
+        {
+          "name": "Crosshairs",
+          "tier": 3,
+          "aliases": [
+            "reticle"
+          ]
+        },
+        {
+          "name": "Parallax",
+          "tier": 3,
+          "aliases": [
+            "parallax error"
+          ]
+        },
+        {
+          "name": "Rodman",
+          "tier": 3,
+          "aliases": [
+            "rod holder"
+          ]
+        },
+        {
+          "name": "Instrument operator",
+          "tier": 3,
+          "aliases": [
+            "instrument man",
+            "levelman"
+          ]
+        },
+        {
+          "name": "Ellipsoid height",
+          "tier": 3,
+          "aliases": [
+            "ellipsoidal height"
+          ]
+        },
+        {
+          "name": "Geoid height",
+          "tier": 3,
+          "aliases": [
+            "geoid undulation",
+            "geoid separation"
+          ]
+        },
+        {
+          "name": "Digital leveling",
+          "tier": 3,
+          "aliases": [
+            "bar code",
+            "barcode leveling",
+            "digital level"
+          ]
+        },
+        {
+          "name": "Grade rod",
+          "tier": 3,
+          "aliases": [
+            "grade rod reading"
           ]
         },
         {
@@ -1657,6 +2307,21 @@
           "note": "Booking method using the HI for each setup."
         },
         {
+          "name": "GNSS leveling",
+          "tier": 4,
+          "aliases": [
+            "GPS leveling",
+            "GPS-derived heights"
+          ]
+        },
+        {
+          "name": "Invar rod",
+          "tier": 4,
+          "aliases": [
+            "invar"
+          ]
+        },
+        {
           "name": "Turning plate",
           "tier": 5,
           "aliases": [
@@ -1686,6 +2351,22 @@
           "name": "Dynamic height",
           "tier": 5,
           "note": "Height based on geopotential; level surfaces have equal dynamic height."
+        },
+        {
+          "name": "Kukkamäki method",
+          "tier": 5,
+          "aliases": [
+            "Kukkamaki",
+            "Kukkamäki test"
+          ]
+        },
+        {
+          "name": "Rod calibration",
+          "tier": 5,
+          "aliases": [
+            "rod correction",
+            "rod scale error"
+          ]
         }
       ]
     },
@@ -1711,7 +2392,8 @@
           "tier": 0,
           "aliases": [
             "quadrant bearing",
-            "reduced bearing"
+            "reduced bearing",
+            "N 45 E"
           ]
         },
         {
@@ -1737,11 +2419,22 @@
           ]
         },
         {
+          "name": "Degrees-minutes-seconds",
+          "tier": 1,
+          "aliases": [
+            "DMS",
+            "sexagesimal"
+          ]
+        },
+        {
           "name": "Vertical angle",
           "tier": 2,
           "aliases": [
             "elevation angle",
-            "altitude angle"
+            "altitude angle",
+            "inclination",
+            "angle of depression",
+            "depression angle"
           ]
         },
         {
@@ -1798,6 +2491,21 @@
           "tier": 2
         },
         {
+          "name": "Decimal degrees",
+          "tier": 2,
+          "aliases": [
+            "DD"
+          ]
+        },
+        {
+          "name": "Cardinal directions",
+          "tier": 2,
+          "aliases": [
+            "compass direction",
+            "compass points"
+          ]
+        },
+        {
           "name": "Magnetic declination",
           "tier": 3,
           "aliases": [
@@ -1835,7 +2543,10 @@
           "tier": 3,
           "aliases": [
             "grade percent",
-            "percent slope"
+            "percent slope",
+            "slope",
+            "grade",
+            "gradient"
           ],
           "note": "Rise over run times 100."
         },
@@ -1844,6 +2555,41 @@
           "tier": 3,
           "aliases": [
             "forward bearing"
+          ]
+        },
+        {
+          "name": "Angle to the left",
+          "tier": 3,
+          "aliases": [
+            "counterclockwise angle"
+          ]
+        },
+        {
+          "name": "Slope ratio",
+          "tier": 3,
+          "aliases": [
+            "H:V",
+            "2:1",
+            "horizontal to vertical",
+            "rise over run"
+          ]
+        },
+        {
+          "name": "Radians",
+          "tier": 3,
+          "aliases": [
+            "rad"
+          ]
+        },
+        {
+          "name": "Basis of bearings",
+          "tier": 3
+        },
+        {
+          "name": "Record bearing",
+          "tier": 3,
+          "aliases": [
+            "deed bearing"
           ]
         },
         {
@@ -1868,6 +2614,14 @@
           "note": "Angle measured from straight down."
         },
         {
+          "name": "Gons",
+          "tier": 4,
+          "aliases": [
+            "grads",
+            "gradians"
+          ]
+        },
+        {
           "name": "Laplace azimuth",
           "tier": 5,
           "aliases": [
@@ -1880,9 +2634,14 @@
           "tier": 5,
           "aliases": [
             "t-T correction",
-            "second-term correction"
+            "second-term correction",
+            "t-T"
           ],
           "note": "Converts a geodesic direction to a straight grid line on a map projection."
+        },
+        {
+          "name": "Mils",
+          "tier": 5
         }
       ]
     },
@@ -1900,7 +2659,9 @@
           "name": "Closed traverse",
           "tier": 0,
           "aliases": [
-            "closed"
+            "closed",
+            "polygon",
+            "polygon traverse"
           ]
         },
         {
@@ -1913,7 +2674,11 @@
         {
           "name": "Latitude",
           "tier": 0,
-          "note": "North-south component of a traverse leg: length times cos(bearing)."
+          "note": "North-south component of a traverse leg: length times cos(bearing).",
+          "aliases": [
+            "lat and dep",
+            "latitudes and departures"
+          ]
         },
         {
           "name": "Departure",
@@ -1935,7 +2700,9 @@
           "tier": 1,
           "aliases": [
             "relative precision",
-            "ratio of misclosure"
+            "ratio of misclosure",
+            "1:10,000",
+            "relative error"
           ],
           "note": "Linear misclosure divided by traverse length, e.g., 1:10,000."
         },
@@ -1952,6 +2719,38 @@
           "name": "Transit rule",
           "tier": 1,
           "note": "Distributes misclosure in proportion to latitudes and departures."
+        },
+        {
+          "name": "Traverse adjustment",
+          "tier": 1,
+          "aliases": [
+            "adjustment",
+            "balancing the traverse",
+            "balancing"
+          ]
+        },
+        {
+          "name": "Bearing computation",
+          "tier": 1,
+          "aliases": [
+            "bearing",
+            "bearings and azimuths"
+          ]
+        },
+        {
+          "name": "Azimuth computation",
+          "tier": 1,
+          "aliases": [
+            "azimuth"
+          ]
+        },
+        {
+          "name": "Horizontal distance",
+          "tier": 1,
+          "aliases": [
+            "HD",
+            "distances"
+          ]
         },
         {
           "name": "Loop traverse",
@@ -2002,7 +2801,9 @@
           "name": "Sum of interior angles",
           "tier": 2,
           "aliases": [
-            "interior angle sum"
+            "interior angle sum",
+            "(n-2)180",
+            "(n-2) x 180"
           ],
           "note": "(n - 2) x 180 degrees."
         },
@@ -2028,6 +2829,42 @@
           "tier": 2,
           "aliases": [
             "occupied station"
+          ]
+        },
+        {
+          "name": "Traverse area",
+          "tier": 2,
+          "aliases": [
+            "area",
+            "area computation",
+            "area by coordinates"
+          ]
+        },
+        {
+          "name": "Angles to the right",
+          "tier": 2
+        },
+        {
+          "name": "Backsight",
+          "tier": 2
+        },
+        {
+          "name": "Foresight",
+          "tier": 2
+        },
+        {
+          "name": "Slope distance",
+          "tier": 2,
+          "aliases": [
+            "SD"
+          ]
+        },
+        {
+          "name": "Control point",
+          "tier": 2,
+          "aliases": [
+            "control",
+            "control station"
           ]
         },
         {
@@ -2080,6 +2917,45 @@
           "note": "Common for route surveys."
         },
         {
+          "name": "Double meridian distance",
+          "tier": 3,
+          "aliases": [
+            "DMD",
+            "DMD method"
+          ]
+        },
+        {
+          "name": "Exterior angles",
+          "tier": 3
+        },
+        {
+          "name": "Slope reduction",
+          "tier": 3,
+          "aliases": [
+            "reduction to horizontal",
+            "slope correction"
+          ]
+        },
+        {
+          "name": "Combined scale factor",
+          "tier": 3,
+          "aliases": [
+            "combined factor",
+            "CSF",
+            "grid factor",
+            "ground to grid",
+            "grid-ground factor"
+          ]
+        },
+        {
+          "name": "Scale factor",
+          "tier": 3,
+          "aliases": [
+            "grid scale factor",
+            "projection scale factor"
+          ]
+        },
+        {
           "name": "Azimuth traverse",
           "tier": 4,
           "aliases": [
@@ -2127,6 +3003,36 @@
             "allowable angular misclosure"
           ],
           "note": "Limit such as K times the square root of the number of angles."
+        },
+        {
+          "name": "Elevation factor",
+          "tier": 4,
+          "aliases": [
+            "sea level factor",
+            "ellipsoid factor"
+          ]
+        },
+        {
+          "name": "Coordinate transformation",
+          "tier": 4,
+          "aliases": [
+            "rotation",
+            "translation",
+            "rotation and translation",
+            "Helmert transformation"
+          ]
+        },
+        {
+          "name": "Blunder detection",
+          "tier": 4
+        },
+        {
+          "name": "Omitted measurements",
+          "tier": 4,
+          "aliases": [
+            "missing data",
+            "missing course"
+          ]
         },
         {
           "name": "Standard error of unit weight",
@@ -2197,7 +3103,8 @@
           "tier": 1,
           "aliases": [
             "Simpson's one-third rule",
-            "Simpson"
+            "Simpson",
+            "Simpson's 1/3 rule"
           ]
         },
         {
@@ -2207,7 +3114,9 @@
             "cross-multiplication",
             "shoelace formula",
             "Gauss area formula",
-            "coordinate area method"
+            "coordinate area method",
+            "determinant method",
+            "determinant"
           ]
         },
         {
@@ -2216,6 +3125,13 @@
           "aliases": [
             "prismoidal method",
             "prismoid"
+          ]
+        },
+        {
+          "name": "Cross-section method",
+          "tier": 1,
+          "aliases": [
+            "cross sections"
           ]
         },
         {
@@ -2241,7 +3157,9 @@
           "aliases": [
             "grid method",
             "unit area method",
-            "borrow pit"
+            "borrow pit",
+            "spot elevations",
+            "average height method"
           ],
           "note": "Volume from grid corner cuts, weighted by how many cells share each corner."
         },
@@ -2258,7 +3176,9 @@
           "tier": 2,
           "aliases": [
             "triangulated irregular network",
-            "TIN"
+            "TIN",
+            "triangular prisms",
+            "triangular prism method"
           ],
           "note": "Volume between triangulated surfaces."
         },
@@ -2267,7 +3187,8 @@
           "tier": 2,
           "aliases": [
             "triangle method",
-            "triangles"
+            "triangles",
+            "triangulation"
           ]
         },
         {
@@ -2296,7 +3217,10 @@
           "tier": 3,
           "aliases": [
             "surface-to-surface",
-            "DTM comparison"
+            "DTM comparison",
+            "DTM",
+            "DEM",
+            "DTM volume"
           ],
           "note": "Volume between existing and design surfaces."
         },
@@ -2305,7 +3229,17 @@
           "tier": 3,
           "aliases": [
             "lidar volume",
-            "drone volume"
+            "drone volume",
+            "stockpile volume",
+            "photogrammetry"
+          ]
+        },
+        {
+          "name": "Offset method",
+          "tier": 3,
+          "aliases": [
+            "offsets",
+            "offsets from a baseline"
           ]
         },
         {
@@ -2342,6 +3276,16 @@
           "note": "Volume where an end area tapers to a point."
         },
         {
+          "name": "Frustum formula",
+          "tier": 4,
+          "aliases": [
+            "frustum",
+            "frustum of a cone",
+            "cone formula",
+            "conical frustum"
+          ]
+        },
+        {
           "name": "Pappus's theorem",
           "tier": 5,
           "aliases": [
@@ -2366,7 +3310,9 @@
           "name": "Dot grid",
           "tier": 5,
           "aliases": [
-            "dot grid method"
+            "dot grid method",
+            "counting squares",
+            "grid squares"
           ],
           "note": "Counting dots over a map area."
         }
@@ -2397,7 +3343,8 @@
           "tier": 0,
           "aliases": [
             "NAD 1983",
-            "North American Datum of 1983"
+            "North American Datum of 1983",
+            "NAD"
           ],
           "note": "Current US horizontal datum."
         },
@@ -2405,7 +3352,8 @@
           "name": "WGS 84",
           "tier": 1,
           "aliases": [
-            "World Geodetic System 1984"
+            "World Geodetic System 1984",
+            "WGS"
           ],
           "note": "Datum used by GPS broadcast orbits."
         },
@@ -2424,7 +3372,8 @@
           "aliases": [
             "NGVD 1929",
             "National Geodetic Vertical Datum of 1929",
-            "Sea Level Datum of 1929"
+            "Sea Level Datum of 1929",
+            "NGVD"
           ],
           "note": "Older US vertical datum, replaced by NAVD 88."
         },
@@ -2432,7 +3381,8 @@
           "name": "Mean sea level",
           "tier": 1,
           "aliases": [
-            "MSL"
+            "MSL",
+            "sea level"
           ]
         },
         {
@@ -2468,7 +3418,10 @@
           "name": "ITRF",
           "tier": 2,
           "aliases": [
-            "International Terrestrial Reference Frame"
+            "International Terrestrial Reference Frame",
+            "ITRF2014",
+            "ITRF2020",
+            "ITRF2008"
           ],
           "note": "Global frame maintained by the IERS."
         },
@@ -2565,6 +3518,56 @@
           ]
         },
         {
+          "name": "Mean high water springs",
+          "tier": 4,
+          "aliases": [
+            "MHWS"
+          ]
+        },
+        {
+          "name": "Mean low water springs",
+          "tier": 4,
+          "aliases": [
+            "MLWS"
+          ]
+        },
+        {
+          "name": "Diurnal tide level",
+          "tier": 4,
+          "aliases": [
+            "DTL"
+          ]
+        },
+        {
+          "name": "Station datum",
+          "tier": 4,
+          "aliases": [
+            "tide station datum",
+            "gauge datum"
+          ]
+        },
+        {
+          "name": "Low water datum",
+          "tier": 4,
+          "aliases": [
+            "LWD"
+          ]
+        },
+        {
+          "name": "NAD 83 (NSRS2007)",
+          "tier": 4,
+          "aliases": [
+            "NSRS2007"
+          ]
+        },
+        {
+          "name": "NAD 83 (CORS96)",
+          "tier": 4,
+          "aliases": [
+            "CORS96"
+          ]
+        },
+        {
           "name": "PATRF2022",
           "tier": 5,
           "aliases": [
@@ -2607,6 +3610,82 @@
           "name": "OSGB36",
           "tier": 5,
           "note": "Great Britain's historic horizontal datum."
+        },
+        {
+          "name": "IGS08",
+          "tier": 5,
+          "aliases": [
+            "IGb08",
+            "IGS14",
+            "IGS20"
+          ]
+        },
+        {
+          "name": "GUVD04",
+          "tier": 5,
+          "aliases": [
+            "Guam Vertical Datum of 2004"
+          ]
+        },
+        {
+          "name": "ASVD02",
+          "tier": 5,
+          "aliases": [
+            "American Samoa Vertical Datum of 2002"
+          ]
+        },
+        {
+          "name": "NMVD03",
+          "tier": 5,
+          "aliases": [
+            "Northern Marianas Vertical Datum of 2003"
+          ]
+        },
+        {
+          "name": "VIVD09",
+          "tier": 5,
+          "aliases": [
+            "Virgin Islands Vertical Datum of 2009"
+          ]
+        },
+        {
+          "name": "Columbia River Datum",
+          "tier": 5,
+          "aliases": [
+            "CRD"
+          ]
+        },
+        {
+          "name": "ED50",
+          "tier": 5,
+          "aliases": [
+            "European Datum 1950"
+          ]
+        },
+        {
+          "name": "Tokyo Datum",
+          "tier": 5
+        },
+        {
+          "name": "PZ-90",
+          "tier": 5,
+          "aliases": [
+            "Parametry Zemli 1990"
+          ]
+        },
+        {
+          "name": "CGCS2000",
+          "tier": 5,
+          "aliases": [
+            "China Geodetic Coordinate System 2000"
+          ]
+        },
+        {
+          "name": "NZGD2000",
+          "tier": 5,
+          "aliases": [
+            "New Zealand Geodetic Datum 2000"
+          ]
         }
       ]
     },
@@ -2626,7 +3705,8 @@
           "aliases": [
             "State Plane",
             "SPCS",
-            "state plane coordinates"
+            "state plane coordinates",
+            "SPC"
           ]
         },
         {
@@ -2643,7 +3723,11 @@
             "lat/long",
             "lat long",
             "geographic coordinates",
-            "latitude"
+            "latitude",
+            "geodetic coordinates",
+            "ellipsoidal coordinates",
+            "geographic coordinate system",
+            "GCS"
           ]
         },
         {
@@ -2670,7 +3754,11 @@
           "aliases": [
             "plane coordinates",
             "rectangular coordinates",
-            "grid coordinates"
+            "grid coordinates",
+            "N E",
+            "XY",
+            "Cartesian coordinates",
+            "Cartesian"
           ]
         },
         {
@@ -2717,10 +3805,18 @@
           "note": "Position by direction and distance from a point."
         },
         {
+          "name": "Station and offset",
+          "tier": 2,
+          "aliases": [
+            "alignment coordinates"
+          ]
+        },
+        {
           "name": "Web Mercator",
           "tier": 3,
           "aliases": [
-            "Pseudo-Mercator"
+            "Pseudo-Mercator",
+            "EPSG 3857"
           ],
           "note": "Used by web maps; not conformal on the ellipsoid."
         },
@@ -2728,7 +3824,9 @@
           "name": "Low distortion projection",
           "tier": 3,
           "aliases": [
-            "LDP"
+            "LDP",
+            "Oregon Coordinate Reference System",
+            "OCRS"
           ],
           "note": "Custom projection that keeps grid and ground distances close."
         },
@@ -2753,7 +3851,9 @@
           "name": "Modified state plane",
           "tier": 3,
           "aliases": [
-            "scaled state plane"
+            "scaled state plane",
+            "ground coordinates",
+            "surface coordinates"
           ],
           "note": "State Plane scaled to ground for a project."
         },
@@ -2795,6 +3895,24 @@
           "note": "Transverse Mercator name used in Europe."
         },
         {
+          "name": "County coordinate system",
+          "tier": 4,
+          "aliases": [
+            "Wisconsin County Coordinate System",
+            "WISCRS",
+            "county coordinates"
+          ]
+        },
+        {
+          "name": "Stereographic",
+          "tier": 4,
+          "aliases": [
+            "oblique stereographic",
+            "double stereographic",
+            "stereographic projection"
+          ]
+        },
+        {
           "name": "Lambert azimuthal equal-area",
           "tier": 5,
           "aliases": [
@@ -2829,6 +3947,15 @@
             "Cassini projection"
           ],
           "note": "Historic projection used for British and other surveys."
+        },
+        {
+          "name": "British National Grid",
+          "tier": 5,
+          "aliases": [
+            "UK National Grid",
+            "OS National Grid",
+            "OS grid"
+          ]
         }
       ]
     },
@@ -2864,7 +3991,8 @@
           "tier": 0,
           "aliases": [
             "mistake",
-            "gross error"
+            "gross error",
+            "bust"
           ]
         },
         {
@@ -2881,7 +4009,7 @@
           "aliases": [
             "human",
             "human mistake",
-            "personalerror"
+            "personal error"
           ],
           "note": "Errors from the observer's limits of sight and touch; often called personal error."
         },
@@ -2898,7 +4026,8 @@
           "tier": 1,
           "aliases": [
             "temperature error",
-            "thermal expansion"
+            "thermal expansion",
+            "heat"
           ]
         },
         {
@@ -2937,7 +4066,8 @@
           "name": "Collimation error",
           "tier": 2,
           "aliases": [
-            "collimation"
+            "collimation",
+            "line of sight error"
           ]
         },
         {
@@ -2960,7 +4090,9 @@
           "name": "Centering error",
           "tier": 2,
           "aliases": [
-            "setup error"
+            "setup error",
+            "optical plummet error",
+            "tribrach out of adjustment"
           ]
         },
         {
@@ -2972,13 +4104,28 @@
           "tier": 2,
           "aliases": [
             "instrument settlement",
-            "settling tripod"
+            "settling tripod",
+            "settlement"
+          ]
+        },
+        {
+          "name": "Weather",
+          "tier": 2,
+          "aliases": [
+            "rain",
+            "fog",
+            "poor visibility",
+            "sun"
           ]
         },
         {
           "name": "Pointing error",
           "tier": 3,
-          "note": "Imperfect sighting on the target."
+          "note": "Imperfect sighting on the target.",
+          "aliases": [
+            "sighting error",
+            "target error"
+          ]
         },
         {
           "name": "Reading error",
@@ -3009,7 +4156,9 @@
           "name": "Index error",
           "tier": 3,
           "aliases": [
-            "vertical index error"
+            "vertical index error",
+            "rod zero error",
+            "zero error"
           ],
           "note": "Vertical circle not reading 90 degrees when the sight is level."
         },
@@ -3026,7 +4175,9 @@
           "tier": 3,
           "aliases": [
             "tape length error",
-            "standardization error"
+            "standardization error",
+            "stretched tape",
+            "worn tape"
           ]
         },
         {
@@ -3041,13 +4192,95 @@
           "name": "Tape not horizontal",
           "tier": 3,
           "aliases": [
-            "slope error"
+            "slope error",
+            "slope"
+          ]
+        },
+        {
+          "name": "Instrument height error",
+          "tier": 3,
+          "aliases": [
+            "HI error",
+            "wrong HI",
+            "height of instrument error",
+            "wrong instrument height"
+          ]
+        },
+        {
+          "name": "Atmospheric correction error",
+          "tier": 3,
+          "aliases": [
+            "atmospheric correction",
+            "ppm correction",
+            "ppm",
+            "atmospheric pressure",
+            "barometric pressure",
+            "humidity"
+          ]
+        },
+        {
+          "name": "Datum error",
+          "tier": 3,
+          "aliases": [
+            "wrong datum",
+            "wrong coordinate system",
+            "wrong geoid",
+            "geoid error",
+            "coordinate system error"
+          ]
+        },
+        {
+          "name": "Recording error",
+          "tier": 3,
+          "aliases": [
+            "transcription error",
+            "data entry error",
+            "note-keeping error"
+          ]
+        },
+        {
+          "name": "Calculation error",
+          "tier": 3,
+          "aliases": [
+            "math error",
+            "computational error",
+            "arithmetic error"
+          ]
+        },
+        {
+          "name": "Unit conversion error",
+          "tier": 3,
+          "aliases": [
+            "survey foot vs international foot",
+            "wrong units",
+            "units error"
+          ]
+        },
+        {
+          "name": "Declination error",
+          "tier": 3,
+          "aliases": [
+            "declination",
+            "wrong declination"
+          ]
+        },
+        {
+          "name": "Signal obstruction",
+          "tier": 3,
+          "aliases": [
+            "canopy",
+            "tree canopy",
+            "obstructions",
+            "sky obstruction"
           ]
         },
         {
           "name": "Local attraction",
           "tier": 4,
-          "note": "Nearby iron or power lines deflect a compass needle."
+          "note": "Nearby iron or power lines deflect a compass needle.",
+          "aliases": [
+            "magnetic interference"
+          ]
         },
         {
           "name": "Ionospheric delay",
@@ -3072,7 +4305,9 @@
           "aliases": [
             "poor PDOP",
             "DOP",
-            "dilution of precision"
+            "dilution of precision",
+            "PDOP",
+            "poor geometry"
           ]
         },
         {
@@ -3105,9 +4340,65 @@
           "tier": 4,
           "aliases": [
             "vertical axis error",
-            "dislevelment"
+            "dislevelment",
+            "instrument not level",
+            "not level",
+            "improper leveling"
           ],
           "note": "Instrument not leveled; not removed by two-face readings."
+        },
+        {
+          "name": "Scale factor error",
+          "tier": 4,
+          "aliases": [
+            "scale error",
+            "grid-ground error"
+          ]
+        },
+        {
+          "name": "Rounding error",
+          "tier": 4,
+          "aliases": [
+            "rounding"
+          ]
+        },
+        {
+          "name": "Clock error",
+          "tier": 4,
+          "aliases": [
+            "satellite clock error",
+            "receiver clock error",
+            "clock bias"
+          ]
+        },
+        {
+          "name": "Ephemeris error",
+          "tier": 4,
+          "aliases": [
+            "orbit error",
+            "orbital error"
+          ]
+        },
+        {
+          "name": "Radio interference",
+          "tier": 4,
+          "aliases": [
+            "interference",
+            "signal interference",
+            "RF interference"
+          ]
+        },
+        {
+          "name": "Vibration",
+          "tier": 4
+        },
+        {
+          "name": "Tape kinks",
+          "tier": 4,
+          "aliases": [
+            "kinks",
+            "kinked tape"
+          ]
         },
         {
           "name": "Circle eccentricity",
@@ -3173,6 +4464,13 @@
           ]
         },
         {
+          "name": "Elevation",
+          "tier": 0,
+          "aliases": [
+            "height"
+          ]
+        },
+        {
           "name": "Index contour",
           "tier": 1,
           "note": "Every fifth contour, drawn heavier and labeled."
@@ -3197,6 +4495,25 @@
           ]
         },
         {
+          "name": "Slope",
+          "tier": 1,
+          "aliases": [
+            "steep slope",
+            "gentle slope",
+            "contour spacing",
+            "gradient",
+            "grade"
+          ]
+        },
+        {
+          "name": "Map symbols",
+          "tier": 1,
+          "aliases": [
+            "symbol",
+            "topographic symbols"
+          ]
+        },
+        {
           "name": "Intermediate contour",
           "tier": 2
         },
@@ -3205,7 +4522,9 @@
           "tier": 2,
           "aliases": [
             "depression",
-            "hachured contour"
+            "hachured contour",
+            "bowl",
+            "sink"
           ]
         },
         {
@@ -3220,7 +4539,8 @@
           "name": "Ridge",
           "tier": 2,
           "aliases": [
-            "ridgeline"
+            "ridgeline",
+            "crest"
           ]
         },
         {
@@ -3259,7 +4579,33 @@
           "name": "Summit",
           "tier": 2,
           "aliases": [
-            "hilltop"
+            "hilltop",
+            "peak",
+            "hill",
+            "mountain"
+          ]
+        },
+        {
+          "name": "Benchmark",
+          "tier": 2,
+          "aliases": [
+            "BM"
+          ]
+        },
+        {
+          "name": "Stream",
+          "tier": 2,
+          "aliases": [
+            "river",
+            "creek",
+            "watercourse"
+          ]
+        },
+        {
+          "name": "Contour labels",
+          "tier": 2,
+          "aliases": [
+            "elevation labels"
           ]
         },
         {
@@ -3307,7 +4653,8 @@
           "aliases": [
             "USGS quad",
             "topo quad",
-            "7.5-minute quadrangle"
+            "7.5-minute quadrangle",
+            "quad"
           ],
           "note": "Standard USGS map sheet."
         },
@@ -3320,9 +4667,66 @@
           ]
         },
         {
+          "name": "Datum",
+          "tier": 3,
+          "aliases": [
+            "vertical datum"
+          ]
+        },
+        {
+          "name": "Title block",
+          "tier": 3
+        },
+        {
+          "name": "Grid",
+          "tier": 3,
+          "aliases": [
+            "grid lines",
+            "UTM grid",
+            "grid ticks"
+          ]
+        },
+        {
+          "name": "Gully",
+          "tier": 3,
+          "aliases": [
+            "ravine",
+            "gulch"
+          ]
+        },
+        {
+          "name": "Plateau",
+          "tier": 3,
+          "aliases": [
+            "mesa",
+            "tableland"
+          ]
+        },
+        {
+          "name": "Point cloud",
+          "tier": 3,
+          "aliases": [
+            "lidar",
+            "lidar point cloud"
+          ]
+        },
+        {
+          "name": "Orthophoto",
+          "tier": 3,
+          "aliases": [
+            "orthoimage",
+            "orthophotograph",
+            "orthomosaic"
+          ]
+        },
+        {
           "name": "Cliff",
           "tier": 4,
-          "note": "Contours merge or nearly touch."
+          "note": "Contours merge or nearly touch.",
+          "aliases": [
+            "escarpment",
+            "bluff"
+          ]
         },
         {
           "name": "Draw",
@@ -3346,13 +4750,20 @@
           "tier": 4,
           "aliases": [
             "watershed divide",
-            "divide"
+            "divide",
+            "watershed boundary",
+            "watershed"
           ]
         },
         {
           "name": "Graticule",
           "tier": 4,
-          "note": "Grid of latitude and longitude lines on a map."
+          "note": "Grid of latitude and longitude lines on a map.",
+          "aliases": [
+            "latitude",
+            "longitude",
+            "latitude and longitude"
+          ]
         },
         {
           "name": "Declination diagram",
@@ -3391,6 +4802,70 @@
           "note": "Contours point upstream where they cross a stream."
         },
         {
+          "name": "Neatline",
+          "tier": 4,
+          "aliases": [
+            "map border"
+          ]
+        },
+        {
+          "name": "Cut",
+          "tier": 4,
+          "aliases": [
+            "road cut"
+          ]
+        },
+        {
+          "name": "Fill",
+          "tier": 4,
+          "aliases": [
+            "embankment"
+          ]
+        },
+        {
+          "name": "Butte",
+          "tier": 4
+        },
+        {
+          "name": "Terrace",
+          "tier": 4
+        },
+        {
+          "name": "Floodplain",
+          "tier": 4
+        },
+        {
+          "name": "Isoline",
+          "tier": 4,
+          "aliases": [
+            "isopleth",
+            "isarithm"
+          ]
+        },
+        {
+          "name": "Hypsometric tint",
+          "tier": 4,
+          "aliases": [
+            "elevation tint",
+            "layer tinting"
+          ]
+        },
+        {
+          "name": "Digital surface model",
+          "tier": 4,
+          "aliases": [
+            "DSM",
+            "surface model"
+          ]
+        },
+        {
+          "name": "Aspect",
+          "tier": 4,
+          "aliases": [
+            "slope aspect"
+          ]
+        },
+        {
           "name": "Thalweg",
           "tier": 5,
           "note": "Line of lowest points along a stream channel."
@@ -3404,6 +4879,13 @@
           "name": "Knoll",
           "tier": 5,
           "note": "Small rounded hill."
+        },
+        {
+          "name": "Map collar",
+          "tier": 5,
+          "aliases": [
+            "collar"
+          ]
         }
       ]
     },
@@ -3462,9 +4944,19 @@
           "name": "BeiDou",
           "tier": 1,
           "aliases": [
-            "BDS"
+            "BDS",
+            "Compass",
+            "BeiDou Navigation Satellite System"
           ],
           "note": "China's constellation."
+        },
+        {
+          "name": "Receiver",
+          "tier": 1,
+          "aliases": [
+            "GNSS receiver",
+            "GPS receiver"
+          ]
         },
         {
           "name": "Static survey",
@@ -3472,7 +4964,8 @@
           "aliases": [
             "static GNSS",
             "static positioning",
-            "static"
+            "static",
+            "static observation"
           ]
         },
         {
@@ -3538,6 +5031,61 @@
           "aliases": [
             "DGPS",
             "differential correction"
+          ]
+        },
+        {
+          "name": "Antenna",
+          "tier": 2,
+          "aliases": [
+            "GNSS antenna",
+            "GPS antenna"
+          ]
+        },
+        {
+          "name": "Satellite constellation",
+          "tier": 2,
+          "aliases": [
+            "constellation",
+            "space segment"
+          ]
+        },
+        {
+          "name": "Trilateration",
+          "tier": 2,
+          "aliases": [
+            "satellite ranging",
+            "multilateration"
+          ]
+        },
+        {
+          "name": "Baseline",
+          "tier": 2,
+          "aliases": [
+            "GNSS baseline",
+            "baseline vector"
+          ]
+        },
+        {
+          "name": "Kinematic survey",
+          "tier": 2,
+          "aliases": [
+            "kinematic",
+            "continuous kinematic",
+            "kinematic GPS"
+          ]
+        },
+        {
+          "name": "Post-processing",
+          "tier": 2,
+          "aliases": [
+            "baseline processing"
+          ]
+        },
+        {
+          "name": "WGS 84",
+          "tier": 2,
+          "aliases": [
+            "World Geodetic System 1984"
           ]
         },
         {
@@ -3611,6 +5159,156 @@
           "note": "Single-receiver positioning with precise orbits and clocks."
         },
         {
+          "name": "Float solution",
+          "tier": 3,
+          "aliases": [
+            "float",
+            "RTK float"
+          ]
+        },
+        {
+          "name": "HDOP",
+          "tier": 3,
+          "aliases": [
+            "horizontal dilution of precision"
+          ]
+        },
+        {
+          "name": "VDOP",
+          "tier": 3,
+          "aliases": [
+            "vertical dilution of precision"
+          ]
+        },
+        {
+          "name": "Atomic clock",
+          "tier": 3,
+          "aliases": [
+            "satellite clock"
+          ]
+        },
+        {
+          "name": "Radio link",
+          "tier": 3,
+          "aliases": [
+            "radio",
+            "UHF radio",
+            "radio modem",
+            "data radio"
+          ]
+        },
+        {
+          "name": "NTRIP",
+          "tier": 3,
+          "aliases": [
+            "NTRIP caster"
+          ]
+        },
+        {
+          "name": "Occupation time",
+          "tier": 3,
+          "aliases": [
+            "occupation",
+            "observation time",
+            "session",
+            "session length"
+          ]
+        },
+        {
+          "name": "Epoch",
+          "tier": 3
+        },
+        {
+          "name": "RMS error",
+          "tier": 3,
+          "aliases": [
+            "RMS",
+            "root mean square",
+            "HRMS",
+            "VRMS",
+            "horizontal RMS",
+            "vertical RMS"
+          ]
+        },
+        {
+          "name": "Fast static",
+          "tier": 3,
+          "aliases": [
+            "rapid static"
+          ]
+        },
+        {
+          "name": "Initialization",
+          "tier": 3,
+          "aliases": [
+            "RTK initialization",
+            "initialize"
+          ]
+        },
+        {
+          "name": "Network adjustment",
+          "tier": 3,
+          "aliases": [
+            "least squares adjustment",
+            "GNSS network adjustment"
+          ]
+        },
+        {
+          "name": "Site calibration",
+          "tier": 3,
+          "aliases": [
+            "localization",
+            "site localization",
+            "calibration"
+          ]
+        },
+        {
+          "name": "Datum transformation",
+          "tier": 3,
+          "aliases": [
+            "transformation",
+            "coordinate transformation"
+          ]
+        },
+        {
+          "name": "NAD 83",
+          "tier": 3,
+          "aliases": [
+            "North American Datum of 1983"
+          ]
+        },
+        {
+          "name": "Orthometric height",
+          "tier": 3,
+          "aliases": [
+            "orthometric elevation"
+          ]
+        },
+        {
+          "name": "Dual frequency",
+          "tier": 3,
+          "aliases": [
+            "dual-frequency receiver",
+            "multi-frequency"
+          ]
+        },
+        {
+          "name": "Multi-constellation",
+          "tier": 3,
+          "aliases": [
+            "multi-GNSS"
+          ]
+        },
+        {
+          "name": "IMU tilt compensation",
+          "tier": 3,
+          "aliases": [
+            "tilt compensation",
+            "IMU",
+            "inertial measurement unit"
+          ]
+        },
+        {
           "name": "Integer ambiguity",
           "tier": 4,
           "aliases": [
@@ -3623,7 +5321,8 @@
           "name": "Ionospheric delay",
           "tier": 4,
           "aliases": [
-            "ionosphere"
+            "ionosphere",
+            "ionospheric error"
           ]
         },
         {
@@ -3680,6 +5379,131 @@
           "note": "Standard raw GNSS data file format."
         },
         {
+          "name": "GDOP",
+          "tier": 4,
+          "aliases": [
+            "geometric dilution of precision"
+          ]
+        },
+        {
+          "name": "SBAS",
+          "tier": 4,
+          "aliases": [
+            "satellite-based augmentation system"
+          ]
+        },
+        {
+          "name": "Tropospheric delay",
+          "tier": 4,
+          "aliases": [
+            "troposphere",
+            "tropospheric error"
+          ]
+        },
+        {
+          "name": "Jamming",
+          "tier": 4,
+          "aliases": [
+            "GNSS jamming",
+            "GPS jamming",
+            "interference"
+          ]
+        },
+        {
+          "name": "Medium Earth orbit",
+          "tier": 4,
+          "aliases": [
+            "MEO"
+          ]
+        },
+        {
+          "name": "RTCM",
+          "tier": 4,
+          "aliases": [
+            "RTCM corrections",
+            "RTCM format"
+          ]
+        },
+        {
+          "name": "Logging interval",
+          "tier": 4,
+          "aliases": [
+            "epoch interval",
+            "recording interval",
+            "data rate"
+          ]
+        },
+        {
+          "name": "Sky plot",
+          "tier": 4,
+          "aliases": [
+            "satellite visibility"
+          ]
+        },
+        {
+          "name": "Signal-to-noise ratio",
+          "tier": 4,
+          "aliases": [
+            "SNR",
+            "signal strength",
+            "C/N0"
+          ]
+        },
+        {
+          "name": "Stop and go",
+          "tier": 4,
+          "aliases": [
+            "stop-and-go kinematic"
+          ]
+        },
+        {
+          "name": "Single frequency",
+          "tier": 4,
+          "aliases": [
+            "single-frequency receiver",
+            "L1-only"
+          ]
+        },
+        {
+          "name": "Control segment",
+          "tier": 4,
+          "aliases": [
+            "ground control segment",
+            "monitor stations"
+          ]
+        },
+        {
+          "name": "Geoid height",
+          "tier": 4,
+          "aliases": [
+            "geoid undulation",
+            "geoid separation"
+          ]
+        },
+        {
+          "name": "PRN code",
+          "tier": 4,
+          "aliases": [
+            "PRN",
+            "pseudorandom noise",
+            "pseudo-random noise code"
+          ]
+        },
+        {
+          "name": "ITRF",
+          "tier": 4,
+          "aliases": [
+            "International Terrestrial Reference Frame"
+          ]
+        },
+        {
+          "name": "GPS time",
+          "tier": 4,
+          "aliases": [
+            "GPS system time"
+          ]
+        },
+        {
           "name": "NavIC",
           "tier": 5,
           "aliases": [
@@ -3728,6 +5552,70 @@
             "GNSS spoofing"
           ],
           "note": "Fake signals that make a receiver report a false position."
+        },
+        {
+          "name": "EGNOS",
+          "tier": 5,
+          "aliases": [
+            "European Geostationary Navigation Overlay Service"
+          ]
+        },
+        {
+          "name": "Single differencing",
+          "tier": 5,
+          "aliases": [
+            "single difference"
+          ]
+        },
+        {
+          "name": "P code",
+          "tier": 5,
+          "aliases": [
+            "P(Y) code",
+            "precise code",
+            "P(Y)"
+          ]
+        },
+        {
+          "name": "CMR",
+          "tier": 5,
+          "aliases": [
+            "Compact Measurement Record",
+            "CMR+"
+          ]
+        },
+        {
+          "name": "Week rollover",
+          "tier": 5,
+          "aliases": [
+            "GPS week rollover",
+            "WNRO"
+          ]
+        },
+        {
+          "name": "IGS",
+          "tier": 5,
+          "aliases": [
+            "International GNSS Service"
+          ]
+        },
+        {
+          "name": "Time to first fix",
+          "tier": 5,
+          "aliases": [
+            "TTFF"
+          ]
+        },
+        {
+          "name": "User segment",
+          "tier": 5
+        },
+        {
+          "name": "L1C",
+          "tier": 5,
+          "aliases": [
+            "L1C signal"
+          ]
         }
       ]
     },
@@ -3743,7 +5631,10 @@
       "answers": [
         {
           "name": "Telescope",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "scope"
+          ]
         },
         {
           "name": "Crosshairs",
@@ -3764,7 +5655,11 @@
           "name": "Eyepiece",
           "tier": 1,
           "aliases": [
-            "ocular"
+            "ocular",
+            "diopter ring",
+            "eyepiece focus ring",
+            "eyepiece focus",
+            "diopter"
           ]
         },
         {
@@ -3773,7 +5668,9 @@
           "aliases": [
             "level vial",
             "bubble level",
-            "vial"
+            "vial",
+            "spirit level",
+            "spirit bubble"
           ]
         },
         {
@@ -3784,7 +5681,9 @@
           "name": "Objective lens",
           "tier": 2,
           "aliases": [
-            "objective"
+            "objective",
+            "lens",
+            "objective glass"
           ]
         },
         {
@@ -3792,14 +5691,17 @@
           "tier": 2,
           "aliases": [
             "focus knob",
-            "focusing screw"
+            "focusing screw",
+            "focus ring",
+            "focusing ring"
           ]
         },
         {
           "name": "Horizontal circle",
           "tier": 2,
           "aliases": [
-            "horizontal plate"
+            "horizontal plate",
+            "graduated circle"
           ]
         },
         {
@@ -3845,7 +5747,12 @@
           "tier": 2,
           "aliases": [
             "slow-motion screw",
-            "fine adjustment screw"
+            "fine adjustment screw",
+            "fine adjustment",
+            "endless drive",
+            "horizontal drive",
+            "vertical drive",
+            "fine motion screw"
           ]
         },
         {
@@ -3856,6 +5763,14 @@
             "pendulum compensator",
             "dual-axis compensator",
             "tilt sensor"
+          ]
+        },
+        {
+          "name": "Vertical clamp",
+          "tier": 2,
+          "aliases": [
+            "vertical clamp screw",
+            "telescope clamp"
           ]
         },
         {
@@ -3871,7 +5786,11 @@
           "aliases": [
             "keypad",
             "keyboard",
-            "control panel"
+            "control panel",
+            "screen",
+            "LCD",
+            "touchscreen",
+            "LCD screen"
           ]
         },
         {
@@ -3897,7 +5816,10 @@
           "name": "EDM unit",
           "tier": 3,
           "aliases": [
-            "EDM"
+            "EDM",
+            "reflectorless EDM",
+            "distance meter",
+            "electronic distance meter"
           ],
           "note": "Distance-measuring module in a total station."
         },
@@ -3906,7 +5828,8 @@
           "tier": 3,
           "aliases": [
             "horizontal axis",
-            "tilting axis"
+            "tilting axis",
+            "trunnion"
           ],
           "note": "Axis the telescope rotates about."
         },
@@ -3998,6 +5921,61 @@
           "note": "Magnetic compass mounted on a transit."
         },
         {
+          "name": "Target tracking system",
+          "tier": 4,
+          "aliases": [
+            "ATR",
+            "automatic target recognition",
+            "tracking",
+            "auto tracking"
+          ]
+        },
+        {
+          "name": "Laser pointer",
+          "tier": 4,
+          "aliases": [
+            "red laser",
+            "visible laser"
+          ]
+        },
+        {
+          "name": "Angle encoder",
+          "tier": 4,
+          "aliases": [
+            "encoder",
+            "absolute encoder",
+            "rotary encoder"
+          ]
+        },
+        {
+          "name": "Data port",
+          "tier": 4,
+          "aliases": [
+            "USB port",
+            "serial port",
+            "communication port",
+            "com port"
+          ]
+        },
+        {
+          "name": "Tribrach locking lever",
+          "tier": 4,
+          "aliases": [
+            "locking lever",
+            "locking knob",
+            "tribrach clamp"
+          ]
+        },
+        {
+          "name": "Base plate",
+          "tier": 4,
+          "aliases": [
+            "footplate",
+            "trivet",
+            "trivet stage"
+          ]
+        },
+        {
           "name": "Lower motion",
           "tier": 5,
           "aliases": [
@@ -4037,6 +6015,89 @@
             "shifting center"
           ],
           "note": "Lets the instrument slide a little over the tripod to center on a point."
+        },
+        {
+          "name": "Guide light",
+          "tier": 5,
+          "aliases": [
+            "tracking light",
+            "track light",
+            "stakeout light"
+          ]
+        },
+        {
+          "name": "Memory card slot",
+          "tier": 5,
+          "aliases": [
+            "SD card",
+            "memory card",
+            "SD card slot"
+          ]
+        },
+        {
+          "name": "Internal memory",
+          "tier": 5,
+          "aliases": [
+            "onboard memory"
+          ]
+        },
+        {
+          "name": "Instrument height mark",
+          "tier": 5,
+          "aliases": [
+            "height mark",
+            "HI mark",
+            "trunnion height mark"
+          ]
+        },
+        {
+          "name": "Spindle",
+          "tier": 5,
+          "aliases": [
+            "vertical spindle",
+            "center spindle"
+          ]
+        },
+        {
+          "name": "Illumination mirror",
+          "tier": 5,
+          "aliases": [
+            "mirror",
+            "circle illumination mirror"
+          ]
+        },
+        {
+          "name": "Reading microscope",
+          "tier": 5,
+          "aliases": [
+            "circle reading microscope",
+            "circle reading",
+            "reading eyepiece"
+          ]
+        },
+        {
+          "name": "Reticle illumination",
+          "tier": 5,
+          "aliases": [
+            "crosshair illumination",
+            "illuminated reticle"
+          ]
+        },
+        {
+          "name": "Sunshade",
+          "tier": 5,
+          "aliases": [
+            "lens hood"
+          ]
+        },
+        {
+          "name": "Lens cap",
+          "tier": 5,
+          "aliases": [
+            "lens cover",
+            "dust cap",
+            "objective cap"
+          ]
         }
       ]
     },
@@ -4053,12 +6114,24 @@
         {
           "name": "Township",
           "tier": 0,
-          "note": "About 6 miles square, 36 sections."
+          "note": "About 6 miles square, 36 sections.",
+          "aliases": [
+            "36 square miles",
+            "36 sections",
+            "survey township",
+            "congressional township"
+          ]
         },
         {
           "name": "Section",
           "tier": 0,
-          "note": "About 1 square mile, 640 acres."
+          "note": "About 1 square mile, 640 acres.",
+          "aliases": [
+            "640 acres",
+            "one square mile",
+            "square mile",
+            "section of land"
+          ]
         },
         {
           "name": "Range",
@@ -4069,7 +6142,15 @@
           "name": "Principal meridian",
           "tier": 1,
           "aliases": [
-            "meridian"
+            "meridian",
+            "Mount Diablo meridian",
+            "Willamette meridian",
+            "Sixth principal meridian",
+            "Fifth principal meridian",
+            "First principal meridian",
+            "Salt Lake meridian",
+            "San Bernardino meridian",
+            "Boise meridian"
           ]
         },
         {
@@ -4080,16 +6161,35 @@
           "name": "Quarter section",
           "tier": 1,
           "aliases": [
-            "quarter"
+            "quarter",
+            "160 acres",
+            "NE 1/4",
+            "NW 1/4",
+            "SE 1/4",
+            "SW 1/4",
+            "NE quarter",
+            "NW quarter",
+            "SE quarter",
+            "SW quarter"
           ],
           "note": "160 acres."
+        },
+        {
+          "name": "Gunter's chain",
+          "tier": 1,
+          "aliases": [
+            "chain",
+            "surveyor's chain",
+            "66 feet"
+          ]
         },
         {
           "name": "Quarter-quarter section",
           "tier": 2,
           "aliases": [
             "quarter-quarter",
-            "forty"
+            "forty",
+            "40 acres"
           ],
           "note": "40 acres."
         },
@@ -4149,6 +6249,63 @@
           "name": "Fractional section",
           "tier": 2,
           "note": "Section with less or more than 640 acres."
+        },
+        {
+          "name": "Section line",
+          "tier": 2
+        },
+        {
+          "name": "Half section",
+          "tier": 2,
+          "aliases": [
+            "north half",
+            "south half",
+            "east half",
+            "west half",
+            "320 acres"
+          ]
+        },
+        {
+          "name": "Acre",
+          "tier": 2,
+          "aliases": [
+            "acreage"
+          ]
+        },
+        {
+          "name": "Rectangular survey system",
+          "tier": 2,
+          "aliases": [
+            "township and range",
+            "rectangular system",
+            "township-range system"
+          ]
+        },
+        {
+          "name": "Field notes",
+          "tier": 2,
+          "aliases": [
+            "original field notes",
+            "GLO notes",
+            "survey notes",
+            "GLO field notes"
+          ]
+        },
+        {
+          "name": "Cadastral survey",
+          "tier": 2,
+          "aliases": [
+            "cadastral",
+            "cadastral surveying",
+            "cadastral surveyor"
+          ]
+        },
+        {
+          "name": "Monument",
+          "tier": 2,
+          "aliases": [
+            "corner monument"
+          ]
         },
         {
           "name": "Meander corner",
@@ -4218,6 +6375,100 @@
           "note": "Federal agency in charge of PLSS surveys."
         },
         {
+          "name": "Link",
+          "tier": 3,
+          "aliases": [
+            "Gunter's link",
+            "7.92 inches"
+          ]
+        },
+        {
+          "name": "Tier",
+          "tier": 3,
+          "aliases": [
+            "township tier"
+          ]
+        },
+        {
+          "name": "Convergence of meridians",
+          "tier": 3,
+          "aliases": [
+            "convergence",
+            "meridian convergence"
+          ]
+        },
+        {
+          "name": "Official plat",
+          "tier": 3,
+          "aliases": [
+            "township plat",
+            "plat",
+            "GLO plat",
+            "survey plat",
+            "official survey plat"
+          ]
+        },
+        {
+          "name": "Original survey",
+          "tier": 3,
+          "aliases": [
+            "original GLO survey"
+          ]
+        },
+        {
+          "name": "Brass cap",
+          "tier": 3,
+          "aliases": [
+            "BLM brass cap",
+            "cap",
+            "aluminum cap",
+            "brass cap monument"
+          ]
+        },
+        {
+          "name": "Stone monument",
+          "tier": 3,
+          "aliases": [
+            "stone",
+            "marked stone",
+            "corner stone"
+          ]
+        },
+        {
+          "name": "Capped pipe",
+          "tier": 3,
+          "aliases": [
+            "iron pipe",
+            "steel pipe",
+            "pipe monument",
+            "iron post"
+          ]
+        },
+        {
+          "name": "Section 16",
+          "tier": 3,
+          "aliases": [
+            "Section 36"
+          ],
+          "note": "Set aside for schools by the Land Ordinance of 1785; Section 36 was later added in western states."
+        },
+        {
+          "name": "Homestead Act",
+          "tier": 3,
+          "aliases": [
+            "homestead",
+            "Homestead Act of 1862"
+          ]
+        },
+        {
+          "name": "Land patent",
+          "tier": 3,
+          "aliases": [
+            "patent",
+            "federal patent"
+          ]
+        },
+        {
           "name": "Center of section",
           "tier": 4,
           "aliases": [
@@ -4253,7 +6504,8 @@
           "name": "Manual of Surveying Instructions",
           "tier": 4,
           "aliases": [
-            "BLM Manual"
+            "BLM Manual",
+            "1973 Manual"
           ],
           "note": "The BLM's rulebook for PLSS surveys."
         },
@@ -4264,6 +6516,76 @@
             "1/16 corner"
           ],
           "note": "Corner of a quarter-quarter section."
+        },
+        {
+          "name": "Fractional township",
+          "tier": 4
+        },
+        {
+          "name": "Bearing object",
+          "tier": 4,
+          "aliases": [
+            "BO"
+          ]
+        },
+        {
+          "name": "Mound",
+          "tier": 4,
+          "aliases": [
+            "mound of stone",
+            "mound of earth",
+            "pits",
+            "pits and mound"
+          ]
+        },
+        {
+          "name": "Excess and deficiency",
+          "tier": 4,
+          "aliases": [
+            "excess",
+            "deficiency"
+          ]
+        },
+        {
+          "name": "True meridian",
+          "tier": 4,
+          "aliases": [
+            "astronomic north",
+            "true north",
+            "astronomic meridian"
+          ]
+        },
+        {
+          "name": "Deputy surveyor",
+          "tier": 4,
+          "aliases": [
+            "US deputy surveyor"
+          ]
+        },
+        {
+          "name": "Railroad grant",
+          "tier": 4,
+          "aliases": [
+            "railroad land grant"
+          ]
+        },
+        {
+          "name": "Private land claim",
+          "tier": 4,
+          "aliases": [
+            "Spanish land grant",
+            "land grant",
+            "rancho",
+            "Mexican land grant"
+          ]
+        },
+        {
+          "name": "Corner restoration",
+          "tier": 4,
+          "aliases": [
+            "corner perpetuation",
+            "restoration of lost corners"
+          ]
         },
         {
           "name": "Existent corner",
@@ -4293,9 +6615,17 @@
           "name": "Boustrophedon numbering",
           "tier": 5,
           "aliases": [
-            "section numbering"
+            "section numbering",
+            "boustrophedon"
           ],
           "note": "Sections numbered 1 to 36 back and forth, starting in the northeast."
+        },
+        {
+          "name": "Donation land claim",
+          "tier": 5,
+          "aliases": [
+            "DLC"
+          ]
         }
       ]
     },
@@ -4353,11 +6683,69 @@
           "tier": 1
         },
         {
+          "name": "Boundary survey",
+          "tier": 1,
+          "aliases": [
+            "property survey",
+            "lot survey"
+          ]
+        },
+        {
+          "name": "Property corner",
+          "tier": 1,
+          "aliases": [
+            "corner",
+            "lot corner",
+            "boundary corner"
+          ]
+        },
+        {
+          "name": "Iron pin",
+          "tier": 1,
+          "aliases": [
+            "pin",
+            "property pin",
+            "survey pin",
+            "iron rod",
+            "rebar",
+            "capped rebar",
+            "rebar and cap",
+            "iron pipe",
+            "pipe"
+          ]
+        },
+        {
+          "name": "Bearing",
+          "tier": 1
+        },
+        {
+          "name": "Lot",
+          "tier": 1
+        },
+        {
+          "name": "Parcel",
+          "tier": 1,
+          "aliases": [
+            "tract",
+            "land parcel"
+          ]
+        },
+        {
+          "name": "Utility easement",
+          "tier": 1,
+          "aliases": [
+            "PUE",
+            "public utility easement"
+          ]
+        },
+        {
           "name": "Monument",
           "tier": 2,
           "aliases": [
             "survey monument",
-            "boundary monument"
+            "boundary monument",
+            "boundary marker",
+            "corner marker"
           ]
         },
         {
@@ -4414,6 +6802,85 @@
           "tier": 2,
           "aliases": [
             "subdivide"
+          ]
+        },
+        {
+          "name": "ALTA survey",
+          "tier": 2,
+          "aliases": [
+            "ALTA",
+            "ALTA/NSPS",
+            "ALTA/NSPS survey",
+            "ALTA/NSPS land title survey"
+          ]
+        },
+        {
+          "name": "Retracement",
+          "tier": 2,
+          "aliases": [
+            "retracement survey",
+            "retrace"
+          ]
+        },
+        {
+          "name": "Fence line",
+          "tier": 2,
+          "aliases": [
+            "fence"
+          ]
+        },
+        {
+          "name": "Acreage",
+          "tier": 2,
+          "aliases": [
+            "area",
+            "acres",
+            "square footage"
+          ]
+        },
+        {
+          "name": "Access easement",
+          "tier": 2,
+          "aliases": [
+            "ingress and egress easement"
+          ]
+        },
+        {
+          "name": "Drainage easement",
+          "tier": 2
+        },
+        {
+          "name": "Grantor",
+          "tier": 2
+        },
+        {
+          "name": "Grantee",
+          "tier": 2
+        },
+        {
+          "name": "Boundary dispute",
+          "tier": 2,
+          "aliases": [
+            "property line dispute"
+          ]
+        },
+        {
+          "name": "Lot line adjustment",
+          "tier": 2,
+          "aliases": [
+            "LLA",
+            "boundary line adjustment",
+            "BLA"
+          ]
+        },
+        {
+          "name": "Error of closure",
+          "tier": 2,
+          "aliases": [
+            "closure",
+            "misclosure",
+            "mathematical closure",
+            "linear misclosure"
           ]
         },
         {
@@ -4474,6 +6941,233 @@
           "note": "Bearings and lengths in a metes and bounds description."
         },
         {
+          "name": "Title commitment",
+          "tier": 3,
+          "aliases": [
+            "title report",
+            "preliminary title report",
+            "title policy"
+          ]
+        },
+        {
+          "name": "Record of survey",
+          "tier": 3,
+          "aliases": [
+            "ROS",
+            "recorded survey"
+          ]
+        },
+        {
+          "name": "Boundary staking",
+          "tier": 3,
+          "aliases": [
+            "lot staking",
+            "staking",
+            "corner staking",
+            "stake"
+          ]
+        },
+        {
+          "name": "Occupation",
+          "tier": 3,
+          "aliases": [
+            "lines of occupation",
+            "evidence of occupation",
+            "possession"
+          ]
+        },
+        {
+          "name": "Original survey",
+          "tier": 3
+        },
+        {
+          "name": "Following in the footsteps",
+          "tier": 3,
+          "aliases": [
+            "following footsteps",
+            "footsteps of the original surveyor",
+            "footsteps"
+          ]
+        },
+        {
+          "name": "Quiet title",
+          "tier": 3,
+          "aliases": [
+            "quiet title action",
+            "action to quiet title"
+          ]
+        },
+        {
+          "name": "Conveyance",
+          "tier": 3,
+          "aliases": [
+            "convey",
+            "transfer of title"
+          ]
+        },
+        {
+          "name": "Warranty deed",
+          "tier": 3,
+          "aliases": [
+            "general warranty deed"
+          ]
+        },
+        {
+          "name": "Quitclaim deed",
+          "tier": 3,
+          "aliases": [
+            "quitclaim"
+          ]
+        },
+        {
+          "name": "APN",
+          "tier": 3,
+          "aliases": [
+            "parcel number",
+            "assessor's parcel number",
+            "tax parcel number",
+            "parcel ID"
+          ]
+        },
+        {
+          "name": "Restrictive covenant",
+          "tier": 3,
+          "aliases": [
+            "covenant",
+            "CC&Rs",
+            "deed restriction"
+          ]
+        },
+        {
+          "name": "Fee simple",
+          "tier": 3,
+          "aliases": [
+            "fee simple absolute",
+            "fee title"
+          ]
+        },
+        {
+          "name": "Lot split",
+          "tier": 3,
+          "aliases": [
+            "minor subdivision",
+            "land division"
+          ]
+        },
+        {
+          "name": "Replat",
+          "tier": 3,
+          "aliases": [
+            "resubdivision",
+            "amended plat"
+          ]
+        },
+        {
+          "name": "Dedication",
+          "tier": 3,
+          "aliases": [
+            "street dedication",
+            "dedicate"
+          ]
+        },
+        {
+          "name": "Vacation",
+          "tier": 3,
+          "aliases": [
+            "street vacation",
+            "vacate",
+            "vacated"
+          ]
+        },
+        {
+          "name": "Evidence",
+          "tier": 3,
+          "aliases": [
+            "boundary evidence",
+            "physical evidence"
+          ]
+        },
+        {
+          "name": "Intent of the parties",
+          "tier": 3,
+          "aliases": [
+            "intent",
+            "original intent"
+          ]
+        },
+        {
+          "name": "Tie",
+          "tier": 3,
+          "aliases": [
+            "tie line",
+            "survey tie"
+          ]
+        },
+        {
+          "name": "Point of commencement",
+          "tier": 3,
+          "aliases": [
+            "POC",
+            "commencement"
+          ]
+        },
+        {
+          "name": "Arc length",
+          "tier": 3,
+          "aliases": [
+            "arc"
+          ]
+        },
+        {
+          "name": "Chord bearing",
+          "tier": 3,
+          "aliases": [
+            "chord",
+            "chord distance",
+            "chord length"
+          ]
+        },
+        {
+          "name": "Radius",
+          "tier": 3,
+          "aliases": [
+            "radii"
+          ]
+        },
+        {
+          "name": "Central angle",
+          "tier": 3,
+          "aliases": [
+            "delta",
+            "delta angle"
+          ]
+        },
+        {
+          "name": "Centerline",
+          "tier": 3,
+          "aliases": [
+            "road centerline",
+            "street centerline",
+            "centerline of road"
+          ]
+        },
+        {
+          "name": "Abutter",
+          "tier": 3,
+          "aliases": [
+            "adjoiner",
+            "adjoining owner",
+            "abutting owner"
+          ]
+        },
+        {
+          "name": "Eminent domain",
+          "tier": 3,
+          "aliases": [
+            "condemnation"
+          ]
+        },
+        {
           "name": "Parol agreement",
           "tier": 4,
           "aliases": [
@@ -4486,7 +7180,9 @@
           "name": "Senior rights",
           "tier": 4,
           "aliases": [
-            "seniority"
+            "seniority",
+            "junior rights",
+            "junior and senior rights"
           ],
           "note": "The earlier conveyance controls when deeds conflict."
         },
@@ -4540,6 +7236,116 @@
           "note": "Tidal boundary in many coastal states."
         },
         {
+          "name": "Easement in gross",
+          "tier": 4
+        },
+        {
+          "name": "Easement appurtenant",
+          "tier": 4,
+          "aliases": [
+            "appurtenant easement",
+            "appurtenant"
+          ]
+        },
+        {
+          "name": "Servient estate",
+          "tier": 4,
+          "aliases": [
+            "servient",
+            "servient tenement"
+          ]
+        },
+        {
+          "name": "Dominant estate",
+          "tier": 4,
+          "aliases": [
+            "dominant",
+            "dominant tenement"
+          ]
+        },
+        {
+          "name": "License",
+          "tier": 4,
+          "aliases": [
+            "revocable license"
+          ]
+        },
+        {
+          "name": "Partition",
+          "tier": 4,
+          "aliases": [
+            "partition action"
+          ]
+        },
+        {
+          "name": "Abandonment",
+          "tier": 4,
+          "aliases": [
+            "abandoned"
+          ]
+        },
+        {
+          "name": "Witness corner",
+          "tier": 4,
+          "aliases": [
+            "WC"
+          ]
+        },
+        {
+          "name": "Corner record",
+          "tier": 4,
+          "aliases": [
+            "corner perpetuation record"
+          ]
+        },
+        {
+          "name": "Parol evidence",
+          "tier": 4,
+          "aliases": [
+            "extrinsic evidence"
+          ]
+        },
+        {
+          "name": "Sequence of conveyance",
+          "tier": 4,
+          "aliases": [
+            "sequential conveyance"
+          ]
+        },
+        {
+          "name": "Simultaneous conveyance",
+          "tier": 4
+        },
+        {
+          "name": "Cadastre",
+          "tier": 4,
+          "aliases": [
+            "cadastral",
+            "cadastral map"
+          ]
+        },
+        {
+          "name": "Surveyor's certificate",
+          "tier": 4,
+          "aliases": [
+            "certificate of survey",
+            "certification"
+          ]
+        },
+        {
+          "name": "Mortgage survey",
+          "tier": 4,
+          "aliases": [
+            "mortgage inspection",
+            "mortgage location survey",
+            "house location survey"
+          ]
+        },
+        {
+          "name": "Encumbrance",
+          "tier": 4
+        },
+        {
           "name": "Excess and deficiency",
           "tier": 5,
           "note": "Difference between measured and record totals in a block."
@@ -4568,6 +7374,28 @@
             "unwritten transfers"
           ],
           "note": "Title gained by possession or agreement without a deed."
+        },
+        {
+          "name": "Bearing tree",
+          "tier": 5
+        },
+        {
+          "name": "Reversion",
+          "tier": 5,
+          "aliases": [
+            "reversionary interest"
+          ]
+        },
+        {
+          "name": "Servitude",
+          "tier": 5
+        },
+        {
+          "name": "Bona fide rights",
+          "tier": 5,
+          "aliases": [
+            "bona fide purchaser"
+          ]
         }
       ]
     },
@@ -4607,7 +7435,8 @@
           "name": "Hub",
           "tier": 1,
           "aliases": [
-            "hub and tack"
+            "hub and tack",
+            "tack"
           ]
         },
         {
@@ -4631,6 +7460,49 @@
           "aliases": [
             "centerline",
             "CL stake"
+          ]
+        },
+        {
+          "name": "Stationing",
+          "tier": 1,
+          "aliases": [
+            "station",
+            "chainage",
+            "full station",
+            "plus"
+          ]
+        },
+        {
+          "name": "Grade",
+          "tier": 1,
+          "aliases": [
+            "design grade"
+          ]
+        },
+        {
+          "name": "Elevation",
+          "tier": 1,
+          "aliases": [
+            "design elevation"
+          ]
+        },
+        {
+          "name": "Project benchmark",
+          "tier": 1,
+          "aliases": [
+            "benchmark",
+            "temporary benchmark",
+            "TBM",
+            "BM"
+          ]
+        },
+        {
+          "name": "Survey stake",
+          "tier": 1,
+          "aliases": [
+            "stake",
+            "wood stake",
+            "wooden stake"
           ]
         },
         {
@@ -4678,7 +7550,11 @@
           "name": "Stakeout",
           "tier": 2,
           "aliases": [
-            "staking out"
+            "staking out",
+            "layout",
+            "construction layout",
+            "radial stakeout",
+            "radial layout"
           ]
         },
         {
@@ -4697,6 +7573,112 @@
             "GPS machine control",
             "automated machine guidance",
             "AMG"
+          ]
+        },
+        {
+          "name": "Pavement edge",
+          "tier": 2,
+          "aliases": [
+            "edge of pavement",
+            "EOP",
+            "EP",
+            "edge of asphalt"
+          ]
+        },
+        {
+          "name": "As-built survey",
+          "tier": 2,
+          "aliases": [
+            "as-built",
+            "record drawings"
+          ]
+        },
+        {
+          "name": "Marking paint",
+          "tier": 2,
+          "aliases": [
+            "paint",
+            "spray paint",
+            "paint marks",
+            "survey paint"
+          ]
+        },
+        {
+          "name": "Survey nail",
+          "tier": 2,
+          "aliases": [
+            "PK nail",
+            "PK",
+            "nail"
+          ]
+        },
+        {
+          "name": "Curb and gutter",
+          "tier": 2,
+          "aliases": [
+            "curb",
+            "C&G"
+          ]
+        },
+        {
+          "name": "Utility layout",
+          "tier": 2,
+          "aliases": [
+            "utility",
+            "utility stakes"
+          ]
+        },
+        {
+          "name": "PC",
+          "tier": 2,
+          "aliases": [
+            "point of curvature",
+            "BC",
+            "beginning of curve"
+          ]
+        },
+        {
+          "name": "PT",
+          "tier": 2,
+          "aliases": [
+            "point of tangency",
+            "EC",
+            "end of curve"
+          ]
+        },
+        {
+          "name": "PI",
+          "tier": 2,
+          "aliases": [
+            "point of intersection"
+          ]
+        },
+        {
+          "name": "Cross section",
+          "tier": 2,
+          "aliases": [
+            "x-section"
+          ]
+        },
+        {
+          "name": "Profile",
+          "tier": 2,
+          "aliases": [
+            "vertical alignment"
+          ]
+        },
+        {
+          "name": "Alignment",
+          "tier": 2,
+          "aliases": [
+            "horizontal alignment"
+          ]
+        },
+        {
+          "name": "Backsight",
+          "tier": 2,
+          "aliases": [
+            "BS"
           ]
         },
         {
@@ -4773,6 +7755,245 @@
           ]
         },
         {
+          "name": "Face of curb",
+          "tier": 3,
+          "aliases": [
+            "FC",
+            "FOC"
+          ]
+        },
+        {
+          "name": "Back of curb",
+          "tier": 3,
+          "aliases": [
+            "BOC"
+          ]
+        },
+        {
+          "name": "Lip of gutter",
+          "tier": 3,
+          "aliases": [
+            "lip",
+            "gutter lip"
+          ]
+        },
+        {
+          "name": "Top of slope",
+          "tier": 3,
+          "aliases": [
+            "top of bank",
+            "top of cut"
+          ]
+        },
+        {
+          "name": "Break in grade",
+          "tier": 3,
+          "aliases": [
+            "grade break",
+            "grade change"
+          ]
+        },
+        {
+          "name": "Grade checker",
+          "tier": 3,
+          "aliases": [
+            "grade checking",
+            "grade check",
+            "grade setter",
+            "grademan"
+          ]
+        },
+        {
+          "name": "Mag nail",
+          "tier": 3,
+          "aliases": [
+            "magnetic nail"
+          ]
+        },
+        {
+          "name": "Rebar",
+          "tier": 3,
+          "aliases": [
+            "pin",
+            "iron pin",
+            "rebar and cap"
+          ]
+        },
+        {
+          "name": "Footing",
+          "tier": 3,
+          "aliases": [
+            "footing layout",
+            "foundation",
+            "foundation layout"
+          ]
+        },
+        {
+          "name": "Anchor bolts",
+          "tier": 3,
+          "aliases": [
+            "anchor bolt layout"
+          ]
+        },
+        {
+          "name": "Form check",
+          "tier": 3,
+          "aliases": [
+            "forms",
+            "formwork",
+            "form layout",
+            "form setting"
+          ]
+        },
+        {
+          "name": "Rim elevation",
+          "tier": 3,
+          "aliases": [
+            "rim",
+            "rim elev"
+          ]
+        },
+        {
+          "name": "Top of wall",
+          "tier": 3,
+          "aliases": [
+            "TW",
+            "TOW"
+          ]
+        },
+        {
+          "name": "Radius point",
+          "tier": 3,
+          "aliases": [
+            "center of curve",
+            "curve center"
+          ]
+        },
+        {
+          "name": "Superelevation",
+          "tier": 3,
+          "aliases": [
+            "super"
+          ]
+        },
+        {
+          "name": "Crown",
+          "tier": 3,
+          "aliases": [
+            "road crown",
+            "crown of road"
+          ]
+        },
+        {
+          "name": "Cross slope",
+          "tier": 3
+        },
+        {
+          "name": "Vertical curve",
+          "tier": 3,
+          "aliases": [
+            "sag curve",
+            "crest curve"
+          ]
+        },
+        {
+          "name": "PVI",
+          "tier": 3,
+          "aliases": [
+            "VPI",
+            "vertical point of intersection"
+          ]
+        },
+        {
+          "name": "BVC",
+          "tier": 3,
+          "aliases": [
+            "BVCE",
+            "beginning of vertical curve",
+            "PVC"
+          ]
+        },
+        {
+          "name": "EVC",
+          "tier": 3,
+          "aliases": [
+            "EVCE",
+            "end of vertical curve",
+            "PVT"
+          ]
+        },
+        {
+          "name": "High point",
+          "tier": 3,
+          "aliases": [
+            "HP"
+          ]
+        },
+        {
+          "name": "Low point",
+          "tier": 3,
+          "aliases": [
+            "LP"
+          ]
+        },
+        {
+          "name": "Right-of-way",
+          "tier": 3,
+          "aliases": [
+            "ROW",
+            "R/W",
+            "right of way line"
+          ]
+        },
+        {
+          "name": "Limits of clearing",
+          "tier": 3,
+          "aliases": [
+            "clearing limits",
+            "clearing",
+            "clearing and grubbing",
+            "grubbing"
+          ]
+        },
+        {
+          "name": "Limits of disturbance",
+          "tier": 3,
+          "aliases": [
+            "LOD",
+            "limits of construction",
+            "construction limits"
+          ]
+        },
+        {
+          "name": "Restake",
+          "tier": 3,
+          "aliases": [
+            "replacement stakes"
+          ]
+        },
+        {
+          "name": "Check shot",
+          "tier": 3,
+          "aliases": [
+            "checks"
+          ]
+        },
+        {
+          "name": "Resection",
+          "tier": 3,
+          "aliases": [
+            "free station",
+            "free stationing"
+          ]
+        },
+        {
+          "name": "Tolerance",
+          "tier": 3,
+          "aliases": [
+            "staking tolerance"
+          ]
+        },
+        {
           "name": "Rough grade",
           "tier": 4,
           "aliases": [
@@ -4796,14 +8017,18 @@
           "tier": 4,
           "aliases": [
             "H:V",
-            "horizontal to vertical"
+            "horizontal to vertical",
+            "2:1",
+            "3:1",
+            "4:1"
           ]
         },
         {
           "name": "Grade rod",
           "tier": 4,
           "aliases": [
-            "grade rod reading"
+            "grade rod reading",
+            "grade pole"
           ],
           "note": "Rod reading that puts the rod at design grade."
         },
@@ -4818,7 +8043,8 @@
           "name": "Building pad",
           "tier": 4,
           "aliases": [
-            "pad elevation"
+            "pad elevation",
+            "pad"
           ]
         },
         {
@@ -4835,6 +8061,22 @@
             "rotating laser"
           ],
           "note": "Rotating laser used to check grades on site."
+        },
+        {
+          "name": "Bottom of wall",
+          "tier": 4,
+          "aliases": [
+            "BW",
+            "BOW"
+          ]
+        },
+        {
+          "name": "Staking request",
+          "tier": 4,
+          "aliases": [
+            "stake request",
+            "survey request"
+          ]
         },
         {
           "name": "Crow's foot",
@@ -4872,7 +8114,8 @@
           "aliases": [
             "orthoimage",
             "orthomosaic",
-            "orthophotograph"
+            "orthophotograph",
+            "ortho"
           ]
         },
         {
@@ -4885,6 +8128,36 @@
           "aliases": [
             "GCP",
             "ground control"
+          ]
+        },
+        {
+          "name": "LiDAR",
+          "tier": 0,
+          "aliases": [
+            "light detection and ranging",
+            "laser scanning"
+          ]
+        },
+        {
+          "name": "Drone",
+          "tier": 0,
+          "aliases": [
+            "UAV",
+            "UAS",
+            "sUAS",
+            "unmanned aerial vehicle",
+            "unmanned aircraft system",
+            "quadcopter"
+          ]
+        },
+        {
+          "name": "Aerial photo",
+          "tier": 0,
+          "aliases": [
+            "aerial photography",
+            "aerial imagery",
+            "aerial photograph",
+            "air photo"
           ]
         },
         {
@@ -4915,7 +8188,37 @@
           "aliases": [
             "flight height",
             "altitude above ground",
-            "AGL"
+            "AGL",
+            "altitude"
+          ]
+        },
+        {
+          "name": "DEM",
+          "tier": 1,
+          "aliases": [
+            "digital elevation model"
+          ]
+        },
+        {
+          "name": "Satellite imagery",
+          "tier": 1,
+          "aliases": [
+            "satellite image",
+            "satellite photos"
+          ]
+        },
+        {
+          "name": "Spatial resolution",
+          "tier": 1,
+          "aliases": [
+            "resolution"
+          ]
+        },
+        {
+          "name": "Pixel",
+          "tier": 1,
+          "aliases": [
+            "pixel size"
           ]
         },
         {
@@ -4981,6 +8284,153 @@
           ]
         },
         {
+          "name": "DTM",
+          "tier": 2,
+          "aliases": [
+            "digital terrain model",
+            "bare earth model",
+            "bare earth"
+          ]
+        },
+        {
+          "name": "Orthorectification",
+          "tier": 2,
+          "aliases": [
+            "orthorectify",
+            "rectification",
+            "differential rectification"
+          ]
+        },
+        {
+          "name": "Nadir",
+          "tier": 2,
+          "aliases": [
+            "nadir imagery",
+            "nadir image",
+            "vertical photo",
+            "vertical photograph"
+          ]
+        },
+        {
+          "name": "Terrestrial laser scanning",
+          "tier": 2,
+          "aliases": [
+            "TLS",
+            "laser scanner",
+            "3D laser scanning",
+            "3D scanning"
+          ]
+        },
+        {
+          "name": "Flight plan",
+          "tier": 2,
+          "aliases": [
+            "flight planning",
+            "mission planning",
+            "mission plan"
+          ]
+        },
+        {
+          "name": "Landsat",
+          "tier": 2
+        },
+        {
+          "name": "Multispectral",
+          "tier": 2,
+          "aliases": [
+            "multispectral imagery"
+          ]
+        },
+        {
+          "name": "Thermal imagery",
+          "tier": 2,
+          "aliases": [
+            "thermal",
+            "thermal infrared",
+            "TIR",
+            "thermal camera"
+          ]
+        },
+        {
+          "name": "Near infrared",
+          "tier": 2,
+          "aliases": [
+            "NIR",
+            "infrared",
+            "IR",
+            "CIR"
+          ]
+        },
+        {
+          "name": "NDVI",
+          "tier": 2,
+          "aliases": [
+            "normalized difference vegetation index",
+            "vegetation index"
+          ]
+        },
+        {
+          "name": "Spectral band",
+          "tier": 2,
+          "aliases": [
+            "band"
+          ]
+        },
+        {
+          "name": "Lens distortion",
+          "tier": 2,
+          "aliases": [
+            "distortion",
+            "radial distortion",
+            "radial lens distortion",
+            "tangential distortion"
+          ]
+        },
+        {
+          "name": "Georeferencing",
+          "tier": 2,
+          "aliases": [
+            "georeference",
+            "georegistration",
+            "image registration"
+          ]
+        },
+        {
+          "name": "Checkpoint",
+          "tier": 2,
+          "aliases": [
+            "independent checkpoints"
+          ]
+        },
+        {
+          "name": "RMSE",
+          "tier": 2,
+          "aliases": [
+            "root mean square error",
+            "RMSEz"
+          ]
+        },
+        {
+          "name": "Aerial target",
+          "tier": 2,
+          "aliases": [
+            "targets",
+            "ground target",
+            "panel",
+            "photo panel",
+            "panel point"
+          ]
+        },
+        {
+          "name": "LAS file",
+          "tier": 2,
+          "aliases": [
+            "LAS",
+            "LAZ",
+            "LAS format"
+          ]
+        },
+        {
           "name": "Oblique imagery",
           "tier": 3,
           "aliases": [
@@ -4994,7 +8444,9 @@
           "aliases": [
             "first return",
             "last return",
-            "returns"
+            "returns",
+            "echo",
+            "echoes"
           ],
           "note": "One laser pulse can reflect from canopy and ground."
         },
@@ -5028,7 +8480,8 @@
           "tier": 3,
           "aliases": [
             "point classification",
-            "ground classification"
+            "ground classification",
+            "ground points"
           ],
           "note": "Labeling points as ground, vegetation, buildings and so on."
         },
@@ -5050,6 +8503,191 @@
           "tier": 3,
           "aliases": [
             "flight strip"
+          ]
+        },
+        {
+          "name": "Mobile mapping",
+          "tier": 3,
+          "aliases": [
+            "mobile lidar",
+            "MLS",
+            "mobile laser scanning"
+          ]
+        },
+        {
+          "name": "Airborne GNSS",
+          "tier": 3,
+          "aliases": [
+            "airborne GPS",
+            "ABGPS"
+          ]
+        },
+        {
+          "name": "Direct georeferencing",
+          "tier": 3
+        },
+        {
+          "name": "RTK drone",
+          "tier": 3,
+          "aliases": [
+            "PPK drone",
+            "RTK UAV"
+          ]
+        },
+        {
+          "name": "Tilt",
+          "tier": 3,
+          "aliases": [
+            "tilted photo",
+            "photo tilt",
+            "tilt displacement"
+          ]
+        },
+        {
+          "name": "SAR",
+          "tier": 3,
+          "aliases": [
+            "synthetic aperture radar",
+            "radar",
+            "imaging radar"
+          ]
+        },
+        {
+          "name": "Sentinel",
+          "tier": 3,
+          "aliases": [
+            "Sentinel-2",
+            "Sentinel-1",
+            "Copernicus"
+          ]
+        },
+        {
+          "name": "Hyperspectral",
+          "tier": 3,
+          "aliases": [
+            "hyperspectral imagery",
+            "imaging spectroscopy"
+          ]
+        },
+        {
+          "name": "RGB",
+          "tier": 3,
+          "aliases": [
+            "red green blue"
+          ]
+        },
+        {
+          "name": "Spectral resolution",
+          "tier": 3
+        },
+        {
+          "name": "Temporal resolution",
+          "tier": 3,
+          "aliases": [
+            "revisit time",
+            "revisit"
+          ]
+        },
+        {
+          "name": "Metric camera",
+          "tier": 3,
+          "aliases": [
+            "mapping camera",
+            "aerial camera",
+            "calibrated camera"
+          ]
+        },
+        {
+          "name": "Camera calibration",
+          "tier": 3,
+          "aliases": [
+            "camera calibration report"
+          ]
+        },
+        {
+          "name": "Mesh",
+          "tier": 3,
+          "aliases": [
+            "3D mesh",
+            "textured mesh",
+            "3D model"
+          ]
+        },
+        {
+          "name": "ASPRS Positional Accuracy Standards",
+          "tier": 3,
+          "aliases": [
+            "ASPRS",
+            "ASPRS accuracy standards",
+            "ASPRS standards"
+          ]
+        },
+        {
+          "name": "Vertical accuracy",
+          "tier": 3,
+          "aliases": [
+            "NVA",
+            "VVA"
+          ]
+        },
+        {
+          "name": "Horizontal accuracy",
+          "tier": 3
+        },
+        {
+          "name": "Pulse rate",
+          "tier": 3,
+          "aliases": [
+            "pulse",
+            "PRF",
+            "pulse repetition frequency",
+            "laser pulse"
+          ]
+        },
+        {
+          "name": "Scan angle",
+          "tier": 3
+        },
+        {
+          "name": "Swath",
+          "tier": 3,
+          "aliases": [
+            "swath width"
+          ]
+        },
+        {
+          "name": "Field of view",
+          "tier": 3,
+          "aliases": [
+            "FOV"
+          ]
+        },
+        {
+          "name": "Feature extraction",
+          "tier": 3,
+          "aliases": [
+            "building extraction",
+            "planimetric extraction"
+          ]
+        },
+        {
+          "name": "Planimetrics",
+          "tier": 3,
+          "aliases": [
+            "planimetric mapping",
+            "planimetric features"
+          ]
+        },
+        {
+          "name": "Breaklines",
+          "tier": 3
+        },
+        {
+          "name": "Stereoscope",
+          "tier": 3,
+          "aliases": [
+            "mirror stereoscope",
+            "pocket stereoscope"
           ]
         },
         {
@@ -5077,7 +8715,8 @@
           "name": "Exterior orientation",
           "tier": 4,
           "aliases": [
-            "EO"
+            "EO",
+            "omega phi kappa"
           ],
           "note": "Camera position and attitude at exposure."
         },
@@ -5122,6 +8761,100 @@
             "interferometric SAR"
           ],
           "note": "Radar method that maps ground deformation."
+        },
+        {
+          "name": "Roll pitch yaw",
+          "tier": 4,
+          "aliases": [
+            "roll",
+            "pitch",
+            "yaw",
+            "attitude"
+          ]
+        },
+        {
+          "name": "Fixed wing",
+          "tier": 4,
+          "aliases": [
+            "fixed-wing UAV",
+            "fixed-wing drone"
+          ]
+        },
+        {
+          "name": "Radiometric resolution",
+          "tier": 4,
+          "aliases": [
+            "bit depth"
+          ]
+        },
+        {
+          "name": "Seamline",
+          "tier": 4,
+          "aliases": [
+            "cutline"
+          ]
+        },
+        {
+          "name": "Beam divergence",
+          "tier": 4
+        },
+        {
+          "name": "Laser footprint",
+          "tier": 4,
+          "aliases": [
+            "footprint"
+          ]
+        },
+        {
+          "name": "Noise",
+          "tier": 4,
+          "aliases": [
+            "noise points",
+            "outliers"
+          ]
+        },
+        {
+          "name": "Canopy height model",
+          "tier": 4,
+          "aliases": [
+            "CHM",
+            "canopy height"
+          ]
+        },
+        {
+          "name": "Vegetation penetration",
+          "tier": 4,
+          "aliases": [
+            "canopy penetration",
+            "penetration"
+          ]
+        },
+        {
+          "name": "Hydro-flattening",
+          "tier": 4,
+          "aliases": [
+            "hydro-flattened"
+          ]
+        },
+        {
+          "name": "Data voids",
+          "tier": 4,
+          "aliases": [
+            "voids",
+            "data gaps"
+          ]
+        },
+        {
+          "name": "Shadow",
+          "tier": 4
+        },
+        {
+          "name": "Occlusion",
+          "tier": 4
+        },
+        {
+          "name": "Anaglyph",
+          "tier": 4
         },
         {
           "name": "Full waveform",
@@ -5176,6 +8909,21 @@
           "name": "Rolling shutter",
           "tier": 5,
           "note": "Line-by-line image readout that distorts images from moving drones."
+        },
+        {
+          "name": "Drift",
+          "tier": 5
+        },
+        {
+          "name": "Global shutter",
+          "tier": 5
+        },
+        {
+          "name": "Floating mark",
+          "tier": 5,
+          "aliases": [
+            "floating dot"
+          ]
         }
       ]
     },
@@ -5195,7 +8943,9 @@
           "aliases": [
             "iron rod",
             "rebar",
-            "pin"
+            "pin",
+            "iron bar",
+            "steel pin"
           ]
         },
         {
@@ -5205,7 +8955,11 @@
             "benchmark",
             "survey disk",
             "NGS disk",
-            "bronze disk"
+            "bronze disk",
+            "BM",
+            "NGS",
+            "NGS mark",
+            "brass disk"
           ]
         },
         {
@@ -5230,7 +8984,10 @@
             "rebar and cap",
             "rebar with cap",
             "capped iron rod",
-            "plastic cap"
+            "plastic cap",
+            "cap",
+            "yellow cap",
+            "pink cap"
           ]
         },
         {
@@ -5258,6 +9015,18 @@
           "aliases": [
             "stake",
             "survey stake"
+          ]
+        },
+        {
+          "name": "Control monument",
+          "tier": 1,
+          "aliases": [
+            "control point",
+            "horizontal control",
+            "vertical control",
+            "control station",
+            "GPS monument",
+            "GNSS monument"
           ]
         },
         {
@@ -5289,7 +9058,9 @@
           "aliases": [
             "chiseled cross",
             "cut cross",
-            "chiseled square"
+            "chiseled square",
+            "cut square",
+            "cut X"
           ]
         },
         {
@@ -5310,6 +9081,31 @@
           ]
         },
         {
+          "name": "Temporary benchmark",
+          "tier": 2,
+          "aliases": [
+            "TBM",
+            "temp benchmark"
+          ]
+        },
+        {
+          "name": "Traverse point",
+          "tier": 2,
+          "aliases": [
+            "traverse station",
+            "traverse hub"
+          ]
+        },
+        {
+          "name": "Paint mark",
+          "tier": 2,
+          "aliases": [
+            "paint",
+            "spray paint",
+            "painted X"
+          ]
+        },
+        {
           "name": "Bearing tree",
           "tier": 3,
           "aliases": [
@@ -5322,7 +9118,9 @@
           "tier": 3,
           "aliases": [
             "monument box",
-            "monument case"
+            "monument case",
+            "range box",
+            "monument cover"
           ],
           "note": "Access box over a monument in pavement."
         },
@@ -5348,6 +9146,75 @@
           "aliases": [
             "aluminum cap monument",
             "aluminium cap"
+          ]
+        },
+        {
+          "name": "Corner monument",
+          "tier": 3,
+          "aliases": [
+            "section corner",
+            "corner",
+            "property corner",
+            "lot corner"
+          ]
+        },
+        {
+          "name": "Punch mark",
+          "tier": 3,
+          "aliases": [
+            "punch",
+            "center punch",
+            "punch hole",
+            "prick punch"
+          ]
+        },
+        {
+          "name": "Lath",
+          "tier": 3,
+          "aliases": [
+            "survey lath"
+          ]
+        },
+        {
+          "name": "Flagging",
+          "tier": 3,
+          "aliases": [
+            "flag",
+            "flagging tape",
+            "survey ribbon"
+          ]
+        },
+        {
+          "name": "Wooden post",
+          "tier": 3,
+          "aliases": [
+            "wood post",
+            "cedar post"
+          ]
+        },
+        {
+          "name": "Axle",
+          "tier": 3,
+          "aliases": [
+            "car axle",
+            "wagon axle",
+            "axle monument"
+          ]
+        },
+        {
+          "name": "Street monument",
+          "tier": 3,
+          "aliases": [
+            "city monument",
+            "county monument",
+            "centerline monument"
+          ]
+        },
+        {
+          "name": "Witness corner",
+          "tier": 3,
+          "aliases": [
+            "WC"
           ]
         },
         {
@@ -5402,7 +9269,30 @@
         {
           "name": "Shiner",
           "tier": 4,
-          "note": "Metal washer placed under a nail to make the point easy to find."
+          "note": "Metal washer placed under a nail to make the point easy to find.",
+          "aliases": [
+            "nail and washer",
+            "washer",
+            "survey washer",
+            "nail and disk"
+          ]
+        },
+        {
+          "name": "Brass plug",
+          "tier": 4,
+          "aliases": [
+            "bronze plug"
+          ]
+        },
+        {
+          "name": "USC&GS disk",
+          "tier": 4,
+          "aliases": [
+            "USC&GS",
+            "Coast and Geodetic Survey disk",
+            "Coast and Geodetic Survey",
+            "Coast Survey"
+          ]
         },
         {
           "name": "Mound of stone",
@@ -5410,7 +9300,9 @@
           "aliases": [
             "rock mound",
             "pits and mound",
-            "mound of earth"
+            "mound of earth",
+            "cairn",
+            "rock pile"
           ],
           "note": "Historic PLSS corner marker where no stone or tree was handy."
         },

@@ -57,3 +57,13 @@ Verified:
 - Spot check: "Kyanizing" (mercuric chloride), "Burnettizing" (zinc chloride), "Boucherie process" (sap displacement): https://cameo.mfa.org/wiki/Kyanize, https://inspectapedia.com/Environment/Wood-Preservation-History-Gauntt.pdf
 - Spot check: "Pin knot" (not over 1/2 in.): https://spib.org/glossary
 - Spot check: "Gel-space ratio" (Powers: strength ∝ x³): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871264/
+
+## Answer-gap pass, December 2026 (review)
+130 added answers and 111 aliases added to existing answers reviewed: 0 answers cut, 0 retiered, 2 aliases cut, 2 notes corrected.
+
+- `mat-concrete-strength-factor` / "Segregation": cut alias "honeycombing"; honeycombing is a symptom (mostly of poor consolidation), not segregation itself.
+- `mat-cement-type` / "Rapid hardening hydraulic cement": cut alias "rapid set cement"; Rapid Set is a calcium sulfoaluminate cement brand, which is its own answer.
+- `mat-placing-finishing` / "Shovel": note no longer attributes a specific preference to ACI 304; it now says rakes are avoided because they can segregate the mix.
+- `mat-asphalt-test` / "Solubility test": note no longer says it is in "PG specs" (it is not in the AASHTO M 320 table; many agencies add it); now "percent soluble in trichloroethylene".
+
+Checked from knowledge and kept: ASTM C618/C989/C1240, C805, C597, C138, C642, C1152/C1218, C469, C1609, C117, C1328, C1600, E84; AASHTO T 336, M 332, T 166, T 283, T 331; ACI 223 and 303; temper embrittlement range about 375–575 °C.

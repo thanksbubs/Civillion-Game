@@ -51,3 +51,17 @@ Verified:
 - Spot check: "Rainfall Anomaly Index" (van Rooy 1965): https://www.droughtmanagement.info/rainfall-anomaly-index-rai/
 - Spot check: "Ghyben-Herzberg relation" (about 40:1): https://en.wikipedia.org/wiki/Ghyben-Herzberg_relation
 - Spot check: "Lane's balance" (Qs x ds proportional to Qw x S, Lane 1955): https://www.as.uky.edu/node/247374
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 636 added answers and 122 added aliases: 41 answers cut, 0 retiered, 0 aliases cut, 0 notes changed.
+- hyd-water-cycle-processes, "Groundwater storage", "Surface water storage", "Soil moisture storage": cut. These are stores (reservoirs) in the cycle, not processes. "Snow accumulation" and "Spring discharge" stay because they are processes.
+- hyd-water-rights, "Acre-foot": cut. A volume unit, not a water-rights doctrine or water-law concept.
+- hyd-watershed-characteristics, "Snyder Ct", "Snyder Cp": cut. They are unit-hydrograph coefficients (kept on hyd-hydrograph-terms), not characteristics of the basin.
+- hyd-flood-frequency-floodplain, "Elevation Certificate", "Substantial improvement", "Substantial damage", "Floodplain ordinance", "Zone V", "Coastal A Zone", "Zone D", "Zone AR", "MT-1", "MT-2": cut. On a 103-answer prompt these are NFIP regulatory and paperwork terms, already covered by cod-fema-flood-zone-term. They also pushed the name-key overlap with that prompt to 23 of 55 (42%), close to the 50% limit; it is now 17 (31%). Zone AO, Zone AH and Freeboard are kept as floodplain-mapping terms that players type.
+- hyd-flood-frequency-floodplain, "Normal distribution": cut. A generic statistics term; flood peaks are skewed and fitted with log-space distributions (LP3 and lognormal are already listed).
+- hyd-sediment-transport, "LS factor", "C factor", "P factor": cut as padding on a 107-answer prompt. They are three USLE inputs already covered by "USLE"; "Rainfall erosivity" and "Soil erodibility" stay as general erosion concepts.
+- hyd-sediment-transport, "Thalweg", "Riffle-pool sequence": cut. Channel-morphology terms, not sediment transport terms, mode or equations.
+- hyd-pond-components, "Sharp-crested weir": cut. Near-duplicate of the existing "Weir" and the added "V-notch weir", which is itself a sharp-crested weir.
+- hyd-drought-indices-types, "Run theory": cut. A method for characterizing drought events, not an index or a type of drought.
+- hyd-drought-indices-types, "Standardized Snowmelt and Rain Index", "Standardized Water-Level Index", "Bhalme-Mooley Drought Index", "China Z Index", "Agricultural Reference Index for Drought", "Crop Specific Drought Index", "Herbst method", "Foley index", "Lawn and Garden Moisture Index": cut as obscure filler from the WMO indicator catalogue that no player would type. Tier 5 keeps the recognizable ones (EDI, RAI, VegDRI, QuickDRI, ESI, SDI, SGI, WRSI, EVI, NDWI, CDI, and others).
+- hyd-modeling-software, "AQUATOX", "APEX", "EPIC", "OpenFOAM", "ANSYS Fluent", "TauDEM", "HYCHL", "CAESAR-Lisflood": cut on a 121-answer prompt. They are, in order: an aquatic ecosystem model, two farm-field crop and management models, two general-purpose CFD codes, a terrain-analysis toolkit, a sub-module of HYDRAIN (which stays), and an academic landscape-evolution model. None is a hydrology, hydraulics or stormwater modeling program that a player would type.

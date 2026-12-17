@@ -38,7 +38,8 @@
             "fixed end",
             "built-in support",
             "clamped support",
-            "fixed base"
+            "fixed base",
+            "encastre"
           ]
         },
         {
@@ -47,7 +48,10 @@
           "aliases": [
             "cable support",
             "rope",
-            "cord"
+            "cord",
+            "string",
+            "wire",
+            "wire rope"
           ]
         },
         {
@@ -55,7 +59,10 @@
           "tier": 1,
           "aliases": [
             "frictionless surface",
-            "smooth contact"
+            "smooth contact",
+            "smooth wall",
+            "smooth floor",
+            "smooth plane"
           ]
         },
         {
@@ -67,12 +74,23 @@
           ]
         },
         {
+          "name": "Simple support",
+          "tier": 1,
+          "aliases": [
+            "simply supported",
+            "simply supported end"
+          ],
+          "note": "Generic name for a pin or roller end: restrains translation but lets the member rotate."
+        },
+        {
           "name": "Short link",
           "tier": 2,
           "aliases": [
             "link",
             "two-force link",
-            "link support"
+            "link support",
+            "two-force member",
+            "weightless link"
           ]
         },
         {
@@ -150,7 +168,8 @@
             "fixed-guided",
             "sliding support",
             "guided roller",
-            "sleeve support"
+            "sleeve support",
+            "fixed collar"
           ],
           "note": "Free to slide one way but restrains rotation and the other translation."
         },
@@ -237,6 +256,16 @@
           ]
         },
         {
+          "name": "Base isolator",
+          "tier": 4,
+          "aliases": [
+            "seismic isolator",
+            "base isolation",
+            "isolation bearing"
+          ],
+          "note": "Seismic isolation bearing, usually modeled as a horizontal spring with damping."
+        },
+        {
           "name": "Spherical bearing",
           "tier": 5
         },
@@ -312,7 +341,9 @@
           "tier": 0,
           "aliases": [
             "reaction",
-            "support reaction"
+            "support reaction",
+            "reaction moment",
+            "moment reaction"
           ]
         },
         {
@@ -330,6 +361,15 @@
             "tension force",
             "T",
             "cable tension"
+          ]
+        },
+        {
+          "name": "Applied force",
+          "tier": 0,
+          "aliases": [
+            "applied load",
+            "external force",
+            "external load"
           ]
         },
         {
@@ -426,6 +466,14 @@
           ]
         },
         {
+          "name": "Centripetal force",
+          "tier": 1,
+          "aliases": [
+            "centripetal"
+          ],
+          "note": "Strictly the net inward pull (m·v²/r) that real forces supply; it goes on the kinetic diagram, not as an extra force."
+        },
+        {
           "name": "Wind load",
           "tier": 3,
           "aliases": [
@@ -449,6 +497,14 @@
         {
           "name": "Dead load",
           "tier": 2
+        },
+        {
+          "name": "Internal force",
+          "tier": 2,
+          "aliases": [
+            "internal reaction"
+          ],
+          "note": "Exposed when you cut a member and draw a free body of one piece."
         },
         {
           "name": "Bending moment",
@@ -475,7 +531,8 @@
           "name": "Torque",
           "tier": 3,
           "aliases": [
-            "twisting moment"
+            "twisting moment",
+            "torsion"
           ]
         },
         {
@@ -484,6 +541,47 @@
           "aliases": [
             "soil pressure",
             "lateral earth pressure"
+          ]
+        },
+        {
+          "name": "Vehicle load",
+          "tier": 3,
+          "aliases": [
+            "wheel load",
+            "traffic load",
+            "truck load",
+            "vehicular load"
+          ]
+        },
+        {
+          "name": "Ice load",
+          "tier": 3,
+          "aliases": [
+            "ice",
+            "atmospheric ice load"
+          ]
+        },
+        {
+          "name": "Rain load",
+          "tier": 3,
+          "aliases": [
+            "rain",
+            "ponding load"
+          ]
+        },
+        {
+          "name": "Thermal load",
+          "tier": 3,
+          "aliases": [
+            "temperature load",
+            "thermal force"
+          ]
+        },
+        {
+          "name": "Braking force",
+          "tier": 3,
+          "aliases": [
+            "braking load"
           ]
         },
         {
@@ -687,12 +785,27 @@
           ]
         },
         {
+          "name": "A-frame",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Claw hammer",
+          "tier": 2,
+          "aliases": [
+            "hammer"
+          ],
+          "note": "Pulling a nail: the hammer head is the fulcrum of a lever."
+        },
+        {
           "name": "Front-end loader",
           "tier": 3,
           "aliases": [
             "wheel loader",
             "bucket loader",
-            "loader"
+            "loader",
+            "skid steer",
+            "skid loader"
           ]
         },
         {
@@ -720,7 +833,8 @@
           "aliases": [
             "loppers",
             "garden shears",
-            "hedge shears"
+            "hedge shears",
+            "shears"
           ]
         },
         {
@@ -811,7 +925,91 @@
         {
           "name": "Stepladder",
           "tier": 3,
-          "note": "Two hinged frames tied by a spreader: a staple frames problem."
+          "note": "Two hinged frames tied by a spreader: a staple frames problem.",
+          "aliases": [
+            "ladder",
+            "A-frame ladder"
+          ]
+        },
+        {
+          "name": "Robotic arm",
+          "tier": 3,
+          "aliases": [
+            "robot arm",
+            "robot manipulator"
+          ]
+        },
+        {
+          "name": "Boom lift",
+          "tier": 3,
+          "aliases": [
+            "cherry picker",
+            "bucket truck",
+            "aerial lift"
+          ]
+        },
+        {
+          "name": "Engine hoist",
+          "tier": 3,
+          "aliases": [
+            "shop crane",
+            "engine crane",
+            "hoist"
+          ]
+        },
+        {
+          "name": "Bulldozer",
+          "tier": 3,
+          "aliases": [
+            "dozer"
+          ]
+        },
+        {
+          "name": "Brake pedal",
+          "tier": 3,
+          "aliases": [
+            "brake pedal linkage",
+            "brake lever",
+            "hand brake",
+            "brake"
+          ]
+        },
+        {
+          "name": "Pipe wrench",
+          "tier": 3,
+          "aliases": [
+            "wrench",
+            "monkey wrench"
+          ]
+        },
+        {
+          "name": "Vise",
+          "tier": 3,
+          "aliases": [
+            "vice",
+            "bench vise",
+            "bench vice"
+          ]
+        },
+        {
+          "name": "Tripod",
+          "tier": 3,
+          "aliases": [
+            "tripod stand"
+          ]
+        },
+        {
+          "name": "Catapult",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Garage door",
+          "tier": 4,
+          "aliases": [
+            "overhead garage door",
+            "garage door mechanism"
+          ]
         },
         {
           "name": "Umbrella",
@@ -852,7 +1050,10 @@
             "power line tower",
             "electrical tower",
             "pylon",
-            "electricity pylon"
+            "electricity pylon",
+            "utility tower",
+            "high voltage tower",
+            "transmission line tower"
           ]
         },
         {
@@ -1007,6 +1208,66 @@
           ]
         },
         {
+          "name": "Braced frame",
+          "tier": 3,
+          "aliases": [
+            "cross bracing",
+            "X-bracing",
+            "building bracing"
+          ],
+          "note": "Concentrically braced frames are often analyzed as vertical trusses."
+        },
+        {
+          "name": "Aircraft hangar",
+          "tier": 3,
+          "aliases": [
+            "airport hangar",
+            "airplane hangar"
+          ]
+        },
+        {
+          "name": "Barn",
+          "tier": 3,
+          "aliases": [
+            "pole barn",
+            "barn roof"
+          ]
+        },
+        {
+          "name": "Offshore jacket platform",
+          "tier": 3,
+          "aliases": [
+            "oil rig",
+            "offshore platform",
+            "jacket platform",
+            "offshore jacket"
+          ]
+        },
+        {
+          "name": "Conveyor truss",
+          "tier": 3,
+          "aliases": [
+            "conveyor gallery",
+            "conveyor bridge",
+            "conveyor"
+          ]
+        },
+        {
+          "name": "Pipe bridge",
+          "tier": 3,
+          "aliases": [
+            "pipe rack truss"
+          ]
+        },
+        {
+          "name": "Bailey bridge",
+          "tier": 3,
+          "aliases": [
+            "Bailey"
+          ],
+          "note": "Prefabricated panel truss bridge from World War II, still used for temporary crossings."
+        },
+        {
           "name": "International Space Station",
           "tier": 4,
           "aliases": [
@@ -1059,6 +1320,14 @@
           "note": "Early biplanes braced their wings as trusses with struts and wires."
         },
         {
+          "name": "Sydney Harbour Bridge",
+          "tier": 4,
+          "aliases": [
+            "Sydney Harbor Bridge"
+          ],
+          "note": "Its arch is a pair of steel trusses."
+        },
+        {
           "name": "Box kite",
           "tier": 5
         },
@@ -1081,7 +1350,8 @@
           "name": "Shukhov tower",
           "tier": 5,
           "aliases": [
-            "Shukhov radio tower"
+            "Shukhov radio tower",
+            "hyperboloid tower"
           ],
           "note": "Hyperboloid steel lattice tower in Moscow, 1922."
         }
@@ -1119,7 +1389,8 @@
           "aliases": [
             "rotational motion",
             "rotation about a fixed axis",
-            "fixed-axis rotation"
+            "fixed-axis rotation",
+            "angular motion"
           ]
         },
         {
@@ -1145,7 +1416,19 @@
         },
         {
           "name": "General plane motion",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "planar motion",
+            "plane motion"
+          ]
+        },
+        {
+          "name": "Vibration",
+          "tier": 1,
+          "aliases": [
+            "vibrational motion",
+            "vibratory motion"
+          ]
         },
         {
           "name": "Simple harmonic motion",
@@ -1207,6 +1490,22 @@
           "note": "Blocks linked by a cord: one position fixes the other."
         },
         {
+          "name": "Free vibration",
+          "tier": 2,
+          "aliases": [
+            "free oscillation",
+            "natural vibration"
+          ]
+        },
+        {
+          "name": "Forced vibration",
+          "tier": 2,
+          "aliases": [
+            "forced oscillation",
+            "forced motion"
+          ]
+        },
+        {
           "name": "Rectilinear translation",
           "tier": 3,
           "note": "Every point moves on parallel straight lines."
@@ -1252,6 +1551,15 @@
           "aliases": [
             "slipping"
           ]
+        },
+        {
+          "name": "Reciprocating motion",
+          "tier": 3,
+          "aliases": [
+            "reciprocating",
+            "back-and-forth motion"
+          ],
+          "note": "A piston's back-and-forth motion in a slider-crank."
         },
         {
           "name": "Precession",
@@ -1344,7 +1652,8 @@
           "aliases": [
             "pound-force",
             "lbf",
-            "lb"
+            "lb",
+            "lbs"
           ]
         },
         {
@@ -1358,7 +1667,10 @@
           "name": "Kip",
           "tier": 0,
           "aliases": [
-            "kilopound"
+            "kilopound",
+            "klb",
+            "k",
+            "kip-force"
           ]
         },
         {
@@ -1372,7 +1684,8 @@
           "name": "Kilogram",
           "tier": 1,
           "aliases": [
-            "kg"
+            "kg",
+            "kilo"
           ]
         },
         {
@@ -1570,7 +1883,9 @@
             "second moment of area",
             "area moment of inertia",
             "I",
-            "MOI"
+            "MOI",
+            "Ix",
+            "Iy"
           ]
         },
         {
@@ -1611,6 +1926,14 @@
             "centre of gravity",
             "COM"
           ]
+        },
+        {
+          "name": "bh³/12",
+          "tier": 1,
+          "aliases": [
+            "bh cubed over 12"
+          ],
+          "note": "Centroidal moment of inertia of a rectangle."
         },
         {
           "name": "Centroidal axis",
@@ -1757,6 +2080,14 @@
           ]
         },
         {
+          "name": "πr⁴/4",
+          "tier": 3,
+          "aliases": [
+            "πd⁴/64"
+          ],
+          "note": "Centroidal moment of inertia of a circle."
+        },
+        {
           "name": "Perpendicular axis theorem",
           "tier": 4,
           "aliases": [
@@ -1858,7 +2189,8 @@
           "tier": 1,
           "aliases": [
             "tension",
-            "T"
+            "T",
+            "tie"
           ]
         },
         {
@@ -1866,7 +2198,8 @@
           "tier": 1,
           "aliases": [
             "compression",
-            "C"
+            "C",
+            "strut"
           ]
         },
         {
@@ -1877,11 +2210,20 @@
           ]
         },
         {
+          "name": "Support reactions",
+          "tier": 1,
+          "aliases": [
+            "reactions",
+            "external reactions"
+          ]
+        },
+        {
           "name": "Joint",
           "tier": 2,
           "aliases": [
             "node",
-            "pin joint"
+            "pin joint",
+            "pin"
           ]
         },
         {
@@ -1896,14 +2238,20 @@
           "tier": 2,
           "aliases": [
             "equilibrium",
-            "sum of forces"
+            "sum of forces",
+            "sum of moments",
+            "ΣFx = 0",
+            "ΣF = 0",
+            "ΣM = 0"
           ]
         },
         {
           "name": "Member force",
           "tier": 2,
           "aliases": [
-            "bar force"
+            "bar force",
+            "axial force",
+            "axial"
           ]
         },
         {
@@ -1928,7 +2276,8 @@
           "tier": 2,
           "aliases": [
             "diagonal",
-            "vertical"
+            "vertical",
+            "web"
           ]
         },
         {
@@ -1946,7 +2295,31 @@
           "name": "Section cut",
           "tier": 2,
           "aliases": [
-            "cutting plane"
+            "cutting plane",
+            "cut"
+          ]
+        },
+        {
+          "name": "Pratt truss",
+          "tier": 2,
+          "aliases": [
+            "Pratt"
+          ],
+          "note": "Diagonals slope down toward midspan and work in tension under gravity load."
+        },
+        {
+          "name": "Howe truss",
+          "tier": 2,
+          "aliases": [
+            "Howe"
+          ],
+          "note": "Diagonals slope down toward the supports and work in compression under gravity load."
+        },
+        {
+          "name": "Warren truss",
+          "tier": 2,
+          "aliases": [
+            "Warren"
           ]
         },
         {
@@ -1963,7 +2336,9 @@
           "tier": 3,
           "aliases": [
             "geometric instability",
-            "unstable"
+            "unstable",
+            "stability",
+            "stable truss"
           ]
         },
         {
@@ -2010,6 +2385,27 @@
             "frictionless pins",
             "loads at joints only"
           ]
+        },
+        {
+          "name": "K truss",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Fink truss",
+          "tier": 3,
+          "aliases": [
+            "Fink",
+            "W truss"
+          ]
+        },
+        {
+          "name": "Parker truss",
+          "tier": 3,
+          "aliases": [
+            "Parker"
+          ],
+          "note": "A Pratt truss with a polygonal top chord."
         },
         {
           "name": "Maxwell diagram",
@@ -2103,12 +2499,21 @@
           "aliases": [
             "vector components",
             "rectangular components",
-            "resolving into components"
+            "resolving into components",
+            "resolve",
+            "resolution",
+            "resolving forces",
+            "resolution of forces",
+            "x and y components"
           ]
         },
         {
           "name": "Unit vector",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "normalize",
+            "normalizing"
+          ]
         },
         {
           "name": "Dot product",
@@ -2154,7 +2559,15 @@
           "aliases": [
             "trigonometry",
             "trig",
-            "sin cos tan"
+            "sin cos tan",
+            "sin",
+            "cos",
+            "tan",
+            "sine",
+            "cosine",
+            "tangent",
+            "right triangle",
+            "right-triangle trig"
           ]
         },
         {
@@ -2198,7 +2611,8 @@
           "tier": 2,
           "aliases": [
             "adding vectors",
-            "resultant"
+            "resultant",
+            "vector sum"
           ]
         },
         {
@@ -2278,7 +2692,8 @@
           "tier": 3,
           "aliases": [
             "rotated axes",
-            "rotation of axes"
+            "rotation of axes",
+            "rotation matrix"
           ]
         },
         {
@@ -2286,6 +2701,14 @@
           "tier": 3,
           "aliases": [
             "subtracting vectors"
+          ]
+        },
+        {
+          "name": "Scalar multiplication",
+          "tier": 3,
+          "aliases": [
+            "scaling a vector",
+            "scalar times a vector"
           ]
         },
         {
@@ -2365,7 +2788,9 @@
           "tier": 0,
           "aliases": [
             "first law",
-            "law of inertia"
+            "law of inertia",
+            "Newton's 1st law",
+            "1st law"
           ]
         },
         {
@@ -2374,7 +2799,9 @@
           "aliases": [
             "third law",
             "action-reaction",
-            "equal and opposite"
+            "equal and opposite",
+            "Newton's 3rd law",
+            "3rd law"
           ]
         },
         {
@@ -2382,7 +2809,12 @@
           "tier": 0,
           "aliases": [
             "static equilibrium",
-            "sum of forces equals zero"
+            "sum of forces equals zero",
+            "sum of moments equals zero",
+            "ΣF = 0",
+            "ΣM = 0",
+            "sum of forces = 0",
+            "sum of moments = 0"
           ]
         },
         {
@@ -2390,7 +2822,9 @@
           "tier": 1,
           "aliases": [
             "second law",
-            "F = ma"
+            "F = ma",
+            "Newton's 2nd law",
+            "2nd law"
           ]
         },
         {
@@ -2406,7 +2840,8 @@
           "tier": 2,
           "aliases": [
             "Varignon",
-            "principle of moments"
+            "principle of moments",
+            "law of moments"
           ],
           "note": "Moment of a force equals the sum of the moments of its components."
         },
@@ -2483,7 +2918,9 @@
           "name": "Principle of virtual work",
           "tier": 3,
           "aliases": [
-            "virtual work"
+            "virtual work",
+            "virtual displacements",
+            "principle of virtual displacements"
           ]
         },
         {
@@ -2626,6 +3063,13 @@
           ]
         },
         {
+          "name": "Friction force",
+          "tier": 0,
+          "aliases": [
+            "frictional force"
+          ]
+        },
+        {
           "name": "Normal force",
           "tier": 1,
           "aliases": [
@@ -2647,12 +3091,29 @@
           "tier": 1,
           "aliases": [
             "tipping over",
-            "overturning"
+            "overturning",
+            "tipping vs sliding",
+            "tip or slip",
+            "slip or tip",
+            "tip vs slip",
+            "sliding vs tipping"
           ]
         },
         {
           "name": "Wedge",
           "tier": 1
+        },
+        {
+          "name": "Pushing a crate",
+          "tier": 1,
+          "aliases": [
+            "crate",
+            "box on floor",
+            "pushing a box",
+            "block on a floor",
+            "sliding block",
+            "sliding crate"
+          ]
         },
         {
           "name": "Slipping",
@@ -2676,7 +3137,10 @@
           "aliases": [
             "capstan equation",
             "rope friction",
-            "Euler-Eytelwein"
+            "Euler-Eytelwein",
+            "rope around a post",
+            "rope around a drum",
+            "rope around a pole"
           ]
         },
         {
@@ -2717,6 +3181,15 @@
           ]
         },
         {
+          "name": "Stacked blocks",
+          "tier": 2,
+          "aliases": [
+            "block on block",
+            "two blocks",
+            "block on top of block"
+          ]
+        },
+        {
           "name": "Self-locking",
           "tier": 3,
           "note": "A screw or wedge that stays put when the load is released."
@@ -2742,7 +3215,8 @@
           "name": "Coulomb friction",
           "tier": 3,
           "aliases": [
-            "dry friction"
+            "dry friction",
+            "F = μN"
           ]
         },
         {
@@ -2774,6 +3248,22 @@
           "tier": 3
         },
         {
+          "name": "Traction",
+          "tier": 3,
+          "aliases": [
+            "tire traction",
+            "tire friction"
+          ]
+        },
+        {
+          "name": "Lubrication",
+          "tier": 3,
+          "aliases": [
+            "lubricated friction",
+            "lubricant"
+          ]
+        },
+        {
           "name": "Tribology",
           "tier": 4
         },
@@ -2796,7 +3286,8 @@
           "name": "Block brake",
           "tier": 4,
           "aliases": [
-            "shoe brake"
+            "shoe brake",
+            "drum brake"
           ]
         },
         {
@@ -2809,7 +3300,12 @@
         {
           "name": "Limiting friction",
           "tier": 4,
-          "note": "Older name for the maximum static friction force, μsN."
+          "note": "Older name for the maximum static friction force, μsN.",
+          "aliases": [
+            "maximum static friction",
+            "max static friction",
+            "maximum friction force"
+          ]
         },
         {
           "name": "Amontons' laws",
@@ -2856,7 +3352,10 @@
           "aliases": [
             "shear equals zero",
             "zero shear point",
-            "shear crosses zero"
+            "shear crosses zero",
+            "shear changes sign",
+            "max moment where shear is zero",
+            "max moment at zero shear"
           ]
         },
         {
@@ -2882,6 +3381,15 @@
           "aliases": [
             "dM/dx = V",
             "slope of moment diagram"
+          ]
+        },
+        {
+          "name": "Maximum shear",
+          "tier": 1,
+          "aliases": [
+            "max shear",
+            "peak shear",
+            "maximum shear force"
           ]
         },
         {
@@ -2947,7 +3455,8 @@
           "name": "Jump in moment",
           "tier": 2,
           "aliases": [
-            "moment jump"
+            "moment jump",
+            "concentrated moment"
           ]
         },
         {
@@ -2977,6 +3486,14 @@
         {
           "name": "Free end",
           "tier": 2
+        },
+        {
+          "name": "Support reactions",
+          "tier": 2,
+          "aliases": [
+            "reactions"
+          ],
+          "note": "Found first; each one is a jump in the shear diagram."
         },
         {
           "name": "Degree increases by one",
@@ -3052,6 +3569,24 @@
           "tier": 3,
           "aliases": [
             "PL over 4"
+          ]
+        },
+        {
+          "name": "Concavity",
+          "tier": 3,
+          "aliases": [
+            "concave up",
+            "concave down",
+            "curvature of the moment diagram"
+          ]
+        },
+        {
+          "name": "Superposition",
+          "tier": 3,
+          "aliases": [
+            "moment diagram by parts",
+            "diagram by parts",
+            "principle of superposition"
           ]
         },
         {
@@ -3137,7 +3672,10 @@
           "name": "Velocity",
           "tier": 0,
           "aliases": [
-            "v"
+            "v",
+            "instantaneous velocity",
+            "initial velocity",
+            "v0"
           ]
         },
         {
@@ -3167,7 +3705,11 @@
           "name": "Angular velocity",
           "tier": 1,
           "aliases": [
-            "omega"
+            "omega",
+            "rpm",
+            "rad/s",
+            "rotational speed",
+            "revolutions per minute"
           ]
         },
         {
@@ -3175,6 +3717,35 @@
           "tier": 1,
           "aliases": [
             "alpha"
+          ]
+        },
+        {
+          "name": "Acceleration due to gravity",
+          "tier": 1,
+          "aliases": [
+            "gravity",
+            "g",
+            "gravitational acceleration",
+            "9.81 m/s²",
+            "32.2 ft/s²",
+            "9.81",
+            "32.2"
+          ]
+        },
+        {
+          "name": "Time",
+          "tier": 1,
+          "aliases": [
+            "elapsed time"
+          ]
+        },
+        {
+          "name": "Kinematic equations",
+          "tier": 1,
+          "aliases": [
+            "SUVAT",
+            "constant acceleration equations",
+            "big four equations"
           ]
         },
         {
@@ -3243,7 +3814,52 @@
           "tier": 2,
           "aliases": [
             "total distance",
-            "distance travelled"
+            "distance travelled",
+            "distance"
+          ]
+        },
+        {
+          "name": "Maximum height",
+          "tier": 2,
+          "aliases": [
+            "max height",
+            "apex height",
+            "peak height"
+          ]
+        },
+        {
+          "name": "Period",
+          "tier": 2,
+          "aliases": [
+            "period of rotation",
+            "period of oscillation"
+          ]
+        },
+        {
+          "name": "Frequency",
+          "tier": 2,
+          "aliases": [
+            "cycles per second",
+            "rotational frequency"
+          ]
+        },
+        {
+          "name": "Arc length",
+          "tier": 2,
+          "aliases": [
+            "s = rθ"
+          ]
+        },
+        {
+          "name": "Motion graphs",
+          "tier": 2,
+          "aliases": [
+            "v-t graph",
+            "s-t graph",
+            "a-t graph",
+            "x-t graph",
+            "velocity-time graph",
+            "position-time graph"
           ]
         },
         {
@@ -3307,6 +3923,20 @@
           "aliases": [
             "length of cord equation",
             "cord length"
+          ]
+        },
+        {
+          "name": "Cylindrical coordinates",
+          "tier": 3,
+          "aliases": [
+            "r-theta-z"
+          ]
+        },
+        {
+          "name": "Degrees of freedom",
+          "tier": 3,
+          "aliases": [
+            "DOF"
           ]
         },
         {
@@ -3507,8 +4137,19 @@
           "name": "Power equation",
           "tier": 2,
           "aliases": [
-            "P = Fv"
+            "P = Fv",
+            "power"
           ]
+        },
+        {
+          "name": "Normal-tangential equations",
+          "tier": 2,
+          "aliases": [
+            "n-t coordinates",
+            "normal and tangential coordinates",
+            "n-t equations of motion"
+          ],
+          "note": "ΣFn = mv²/ρ and ΣFt = m·dv/dt along a curved path."
         },
         {
           "name": "Lagrange's equations",
@@ -3567,6 +4208,15 @@
           ]
         },
         {
+          "name": "Cylindrical-coordinate equations",
+          "tier": 3,
+          "aliases": [
+            "polar coordinates",
+            "cylindrical coordinates",
+            "r-theta coordinates"
+          ]
+        },
+        {
           "name": "Hamiltonian mechanics",
           "tier": 4,
           "aliases": [
@@ -3597,6 +4247,16 @@
             "Gibbs-Appell",
             "Appell's equations"
           ]
+        },
+        {
+          "name": "Principle of virtual work",
+          "tier": 4,
+          "aliases": [
+            "virtual work",
+            "virtual displacements",
+            "d'Alembert-Lagrange principle"
+          ],
+          "note": "Combined with d'Alembert's inertia forces it handles dynamics too."
         },
         {
           "name": "Jourdain's principle",
@@ -3644,7 +4304,10 @@
           "name": "Impulse",
           "tier": 0,
           "aliases": [
-            "FΔt"
+            "FΔt",
+            "F dt",
+            "integral of F dt",
+            "change in momentum"
           ]
         },
         {
@@ -3662,6 +4325,13 @@
             "restitution",
             "e",
             "COR"
+          ]
+        },
+        {
+          "name": "Impact",
+          "tier": 0,
+          "aliases": [
+            "collision"
           ]
         },
         {
@@ -3695,6 +4365,15 @@
           ]
         },
         {
+          "name": "Impulse-momentum principle",
+          "tier": 1,
+          "aliases": [
+            "impulse-momentum theorem",
+            "principle of impulse and momentum",
+            "impulse momentum"
+          ]
+        },
+        {
           "name": "Perfectly plastic impact",
           "tier": 2,
           "aliases": [
@@ -3716,7 +4395,9 @@
           "tier": 2,
           "aliases": [
             "oblique central impact",
-            "oblique collision"
+            "oblique collision",
+            "glancing collision",
+            "glancing impact"
           ]
         },
         {
@@ -3731,7 +4412,8 @@
           "name": "Average impact force",
           "tier": 2,
           "aliases": [
-            "average force"
+            "average force",
+            "impact force"
           ]
         },
         {
@@ -3755,6 +4437,15 @@
           "aliases": [
             "kinetic energy loss",
             "energy loss"
+          ]
+        },
+        {
+          "name": "Rebound velocity",
+          "tier": 2,
+          "aliases": [
+            "rebound",
+            "bounce",
+            "rebound speed"
           ]
         },
         {
@@ -3818,6 +4509,32 @@
             "contact time",
             "collision time"
           ]
+        },
+        {
+          "name": "Velocity of approach",
+          "tier": 3,
+          "aliases": [
+            "approach velocity",
+            "closing speed",
+            "relative velocity of approach"
+          ]
+        },
+        {
+          "name": "Velocity of separation",
+          "tier": 3,
+          "aliases": [
+            "separation velocity",
+            "separation speed",
+            "relative velocity of separation"
+          ]
+        },
+        {
+          "name": "Explosion",
+          "tier": 3,
+          "aliases": [
+            "exploding projectile"
+          ],
+          "note": "Internal forces only, so total momentum is conserved while kinetic energy rises."
         },
         {
           "name": "Steady fluid stream",
@@ -3891,13 +4608,19 @@
         },
         {
           "name": "Load cell",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "force transducer",
+            "force sensor"
+          ]
         },
         {
           "name": "Seismometer",
           "tier": 1,
           "aliases": [
-            "seismograph"
+            "seismograph",
+            "vibration monitor",
+            "blast monitor"
           ]
         },
         {
@@ -3922,6 +4645,16 @@
             "GNSS",
             "GPS receiver"
           ]
+        },
+        {
+          "name": "Strain gauge",
+          "tier": 1,
+          "aliases": [
+            "strain gage",
+            "foil strain gauge",
+            "bonded strain gauge"
+          ],
+          "note": "Measures strain; calibrated, it gives member force, and it is the sensing element of most load cells."
         },
         {
           "name": "LVDT",
@@ -3983,6 +4716,14 @@
           "tier": 2
         },
         {
+          "name": "Vibration meter",
+          "tier": 2,
+          "aliases": [
+            "vibration analyzer",
+            "vibration monitor meter"
+          ]
+        },
+        {
           "name": "Tiltmeter",
           "tier": 3,
           "aliases": [
@@ -4041,6 +4782,91 @@
           "tier": 3
         },
         {
+          "name": "Piezoelectric sensor",
+          "tier": 3,
+          "aliases": [
+            "piezoelectric transducer",
+            "piezo sensor",
+            "piezoelectric force sensor"
+          ]
+        },
+        {
+          "name": "Torque transducer",
+          "tier": 3,
+          "aliases": [
+            "torque sensor",
+            "torque cell",
+            "torque meter"
+          ]
+        },
+        {
+          "name": "Force plate",
+          "tier": 3,
+          "aliases": [
+            "force platform"
+          ]
+        },
+        {
+          "name": "Rotary encoder",
+          "tier": 3,
+          "aliases": [
+            "encoder",
+            "shaft encoder",
+            "optical encoder"
+          ]
+        },
+        {
+          "name": "Linear potentiometer",
+          "tier": 3,
+          "aliases": [
+            "linear pot"
+          ]
+        },
+        {
+          "name": "Laser displacement sensor",
+          "tier": 3,
+          "aliases": [
+            "laser displacement transducer",
+            "laser distance sensor"
+          ]
+        },
+        {
+          "name": "Lidar",
+          "tier": 3,
+          "aliases": [
+            "laser scanner",
+            "lidar speed gun"
+          ]
+        },
+        {
+          "name": "Extensometer",
+          "tier": 3,
+          "aliases": [
+            "clip-on extensometer"
+          ]
+        },
+        {
+          "name": "Photogate",
+          "tier": 3,
+          "aliases": [
+            "light gate"
+          ]
+        },
+        {
+          "name": "Odometer",
+          "tier": 3,
+          "aliases": [
+            "distance wheel"
+          ]
+        },
+        {
+          "name": "High-speed camera",
+          "tier": 3,
+          "aliases": [
+            "high speed video"
+          ]
+        },
+        {
           "name": "Strong-motion accelerograph",
           "tier": 4,
           "aliases": [
@@ -4076,6 +4902,49 @@
           "tier": 4,
           "aliases": [
             "strobe"
+          ]
+        },
+        {
+          "name": "Vibrating wire gauge",
+          "tier": 4,
+          "aliases": [
+            "vibrating wire strain gauge",
+            "vibrating wire",
+            "vibrating-wire sensor"
+          ]
+        },
+        {
+          "name": "Fiber optic sensor",
+          "tier": 4,
+          "aliases": [
+            "fiber Bragg grating",
+            "FBG",
+            "fibre optic sensor",
+            "fiber optic strain sensor"
+          ]
+        },
+        {
+          "name": "Load pin",
+          "tier": 4,
+          "aliases": [
+            "load shackle",
+            "tension link",
+            "load link"
+          ]
+        },
+        {
+          "name": "Crackmeter",
+          "tier": 4,
+          "aliases": [
+            "crack gauge",
+            "crack monitor"
+          ]
+        },
+        {
+          "name": "Digital image correlation",
+          "tier": 4,
+          "aliases": [
+            "DIC"
           ]
         },
         {
@@ -4170,6 +5039,15 @@
           ]
         },
         {
+          "name": "Weather",
+          "tier": 1,
+          "aliases": [
+            "weather conditions",
+            "lightning",
+            "storms"
+          ]
+        },
+        {
           "name": "Sling tension",
           "tier": 2,
           "aliases": [
@@ -4201,7 +5079,9 @@
           "aliases": [
             "ground conditions",
             "bearing capacity",
-            "soil bearing"
+            "soil bearing",
+            "soil conditions",
+            "ground stability"
           ]
         },
         {
@@ -4231,6 +5111,59 @@
           "aliases": [
             "overhead power lines",
             "power line clearance"
+          ]
+        },
+        {
+          "name": "Crane signals",
+          "tier": 2,
+          "aliases": [
+            "hand signals",
+            "signals",
+            "signalman",
+            "signaler",
+            "radio communication",
+            "signaling"
+          ]
+        },
+        {
+          "name": "Exclusion zone",
+          "tier": 2,
+          "aliases": [
+            "fall zone",
+            "barricades",
+            "no-go zone",
+            "lift zone"
+          ]
+        },
+        {
+          "name": "Obstructions",
+          "tier": 2,
+          "aliases": [
+            "nearby structures",
+            "overhead obstructions"
+          ]
+        },
+        {
+          "name": "Crane setup location",
+          "tier": 2,
+          "aliases": [
+            "crane position",
+            "crane location",
+            "setup location",
+            "crane placement"
+          ]
+        },
+        {
+          "name": "Rigging capacity",
+          "tier": 2,
+          "aliases": [
+            "sling capacity",
+            "shackle",
+            "shackle capacity",
+            "rigging hardware",
+            "slings",
+            "wire rope",
+            "sling selection"
           ]
         },
         {
@@ -4272,7 +5205,9 @@
           "name": "Two-blocking",
           "tier": 3,
           "aliases": [
-            "two-block"
+            "two-block",
+            "anti-two-block",
+            "A2B"
           ],
           "note": "Hook block jammed into the boom tip; can fail rigging or the boom."
         },
@@ -4302,11 +5237,66 @@
           ]
         },
         {
+          "name": "Swing path",
+          "tier": 3,
+          "aliases": [
+            "swing",
+            "swing radius",
+            "tail swing",
+            "swing area"
+          ]
+        },
+        {
+          "name": "Underground utilities",
+          "tier": 3,
+          "aliases": [
+            "buried utilities",
+            "utilities",
+            "voids"
+          ]
+        },
+        {
+          "name": "Operator qualification",
+          "tier": 3,
+          "aliases": [
+            "operator certification",
+            "certified operator",
+            "crane operator",
+            "operator"
+          ]
+        },
+        {
+          "name": "Qualified rigger",
+          "tier": 3,
+          "aliases": [
+            "rigger"
+          ]
+        },
+        {
+          "name": "Jib",
+          "tier": 3,
+          "aliases": [
+            "jib length",
+            "jib offset",
+            "jib weight"
+          ]
+        },
+        {
+          "name": "Percent of capacity",
+          "tier": 3,
+          "aliases": [
+            "percentage of capacity",
+            "percent of chart capacity"
+          ]
+        },
+        {
           "name": "Crane out of level",
           "tier": 4,
           "aliases": [
             "out of level",
-            "crane level"
+            "crane level",
+            "level ground",
+            "crane leveling"
           ],
           "note": "A few degrees off level slashes capacity on long booms."
         },
@@ -4350,6 +5340,16 @@
           ]
         },
         {
+          "name": "Parts of line",
+          "tier": 4,
+          "aliases": [
+            "reeving",
+            "line pull",
+            "hoist line pull"
+          ],
+          "note": "Hoist capacity depends on the single-line pull times the number of parts reeved."
+        },
+        {
           "name": "Hook block weight",
           "tier": 5,
           "aliases": [
@@ -4363,7 +5363,8 @@
           "tier": 5,
           "aliases": [
             "chart deductions",
-            "deductions"
+            "deductions",
+            "net capacity"
           ],
           "note": "Hook block, jib and rigging weights subtracted from gross chart capacity."
         },
@@ -4395,7 +5396,8 @@
             "thin rod",
             "rod",
             "slender bar",
-            "thin bar"
+            "thin bar",
+            "bar"
           ]
         },
         {
@@ -4410,7 +5412,9 @@
           "name": "Solid cylinder",
           "tier": 0,
           "aliases": [
-            "cylinder"
+            "cylinder",
+            "shaft",
+            "solid shaft"
           ]
         },
         {
@@ -4438,7 +5442,8 @@
           "aliases": [
             "thin-walled cylinder",
             "tube",
-            "cylindrical shell"
+            "cylindrical shell",
+            "pipe"
           ]
         },
         {
@@ -4446,7 +5451,8 @@
           "tier": 1,
           "aliases": [
             "thin rectangular plate",
-            "plate"
+            "plate",
+            "rectangle"
           ]
         },
         {
@@ -4464,7 +5470,8 @@
             "rectangular prism",
             "box",
             "cuboid",
-            "rectangular parallelepiped"
+            "rectangular parallelepiped",
+            "rectangular bar"
           ]
         },
         {
@@ -4499,7 +5506,8 @@
           "tier": 2,
           "aliases": [
             "annulus",
-            "washer"
+            "washer",
+            "hollow disk"
           ]
         },
         {
@@ -4532,7 +5540,8 @@
           "tier": 3,
           "aliases": [
             "half disk",
-            "semicircular plate"
+            "semicircular plate",
+            "semicircle"
           ]
         },
         {
@@ -4543,7 +5552,8 @@
           "name": "Triangular plate",
           "tier": 3,
           "aliases": [
-            "thin triangular plate"
+            "thin triangular plate",
+            "triangle"
           ]
         },
         {
@@ -4621,6 +5631,15 @@
           ]
         },
         {
+          "name": "Pyramid",
+          "tier": 4,
+          "aliases": [
+            "solid pyramid",
+            "rectangular pyramid",
+            "square pyramid"
+          ]
+        },
+        {
           "name": "Frustum of a cone",
           "tier": 5,
           "aliases": [
@@ -4663,7 +5682,11 @@
           "aliases": [
             "slider-crank mechanism",
             "piston and crank",
-            "crank-slider"
+            "crank-slider",
+            "piston engine",
+            "internal combustion engine",
+            "car engine",
+            "steam engine"
           ]
         },
         {
@@ -4738,7 +5761,10 @@
           "tier": 2,
           "aliases": [
             "chain and sprocket",
-            "sprocket"
+            "sprocket",
+            "bike chain",
+            "bicycle chain",
+            "bicycle drivetrain"
           ]
         },
         {
@@ -4784,6 +5810,44 @@
           "tier": 2,
           "aliases": [
             "con rod"
+          ]
+        },
+        {
+          "name": "Excavator arm",
+          "tier": 2,
+          "aliases": [
+            "backhoe",
+            "excavator",
+            "excavator boom",
+            "backhoe arm"
+          ]
+        },
+        {
+          "name": "Robotic arm",
+          "tier": 2,
+          "aliases": [
+            "robot arm",
+            "robot manipulator",
+            "manipulator"
+          ]
+        },
+        {
+          "name": "Scissor mechanism",
+          "tier": 2,
+          "aliases": [
+            "scissor lift",
+            "scissor jack",
+            "lazy tongs",
+            "scissor linkage"
+          ]
+        },
+        {
+          "name": "Windshield wiper linkage",
+          "tier": 2,
+          "aliases": [
+            "windshield wiper",
+            "wiper linkage",
+            "windscreen wiper"
           ]
         },
         {
@@ -4856,6 +5920,43 @@
           "note": "Spatial linkage that gives exact straight-line motion."
         },
         {
+          "name": "Pumpjack",
+          "tier": 3,
+          "aliases": [
+            "nodding donkey",
+            "oil pump jack"
+          ]
+        },
+        {
+          "name": "Suspension linkage",
+          "tier": 3,
+          "aliases": [
+            "double wishbone",
+            "double wishbone suspension",
+            "car suspension",
+            "A-arm suspension"
+          ]
+        },
+        {
+          "name": "Lead screw",
+          "tier": 3,
+          "aliases": [
+            "power screw",
+            "ball screw",
+            "screw drive"
+          ]
+        },
+        {
+          "name": "Steam locomotive drive",
+          "tier": 3,
+          "aliases": [
+            "locomotive drive wheels",
+            "locomotive side rods",
+            "steam locomotive",
+            "side rods"
+          ]
+        },
+        {
           "name": "Hoeckens linkage",
           "tier": 4,
           "note": "Four-bar linkage that turns rotation into approximate straight-line motion."
@@ -4907,6 +6008,22 @@
           "tier": 4
         },
         {
+          "name": "Escapement",
+          "tier": 4,
+          "aliases": [
+            "clock escapement",
+            "anchor escapement"
+          ]
+        },
+        {
+          "name": "Stewart platform",
+          "tier": 4,
+          "aliases": [
+            "hexapod",
+            "Gough-Stewart platform"
+          ]
+        },
+        {
           "name": "Bennett linkage",
           "tier": 5,
           "aliases": [
@@ -4917,7 +6034,11 @@
         {
           "name": "Hart's inversor",
           "tier": 5,
-          "note": "Exact straight-line linkage with fewer links than Peaucellier's."
+          "note": "Exact straight-line linkage with fewer links than Peaucellier's.",
+          "aliases": [
+            "Hart",
+            "Hart's linkage"
+          ]
         },
         {
           "name": "Klann linkage",
@@ -4927,7 +6048,18 @@
         {
           "name": "Roberts linkage",
           "tier": 5,
-          "note": "Approximate straight-line four-bar linkage."
+          "note": "Approximate straight-line four-bar linkage.",
+          "aliases": [
+            "Roberts"
+          ]
+        },
+        {
+          "name": "Walschaerts valve gear",
+          "tier": 5,
+          "aliases": [
+            "Walschaerts",
+            "valve gear"
+          ]
         }
       ]
     },
@@ -4947,7 +6079,9 @@
           "aliases": [
             "cantilever retaining wall",
             "gravity wall",
-            "gravity retaining wall"
+            "gravity retaining wall",
+            "counterfort wall",
+            "counterfort retaining wall"
           ]
         },
         {
@@ -5002,8 +6136,22 @@
           "tier": 1,
           "aliases": [
             "garden wall",
-            "freestanding masonry wall"
+            "freestanding masonry wall",
+            "CMU wall",
+            "brick wall"
           ]
+        },
+        {
+          "name": "Crate",
+          "tier": 1,
+          "aliases": [
+            "wooden crate",
+            "refrigerator",
+            "fridge",
+            "file cabinet",
+            "cabinet"
+          ],
+          "note": "The classic tip-or-slip problem."
         },
         {
           "name": "Shoring tower",
@@ -5047,7 +6195,10 @@
           "tier": 2,
           "aliases": [
             "storage tank",
-            "empty tank"
+            "empty tank",
+            "tank",
+            "water tower",
+            "elevated tank"
           ]
         },
         {
@@ -5093,6 +6244,35 @@
         {
           "name": "Seawall",
           "tier": 2
+        },
+        {
+          "name": "Tall building",
+          "tier": 2,
+          "aliases": [
+            "building",
+            "high-rise",
+            "high-rise building",
+            "skyscraper"
+          ]
+        },
+        {
+          "name": "Ladder",
+          "tier": 2,
+          "aliases": [
+            "leaning ladder",
+            "extension ladder"
+          ]
+        },
+        {
+          "name": "Utility pole",
+          "tier": 2,
+          "aliases": [
+            "power pole",
+            "transmission tower",
+            "cell tower",
+            "monopole",
+            "telecom tower"
+          ]
         },
         {
           "name": "Segmental retaining wall",
@@ -5161,6 +6341,28 @@
           ]
         },
         {
+          "name": "MSE wall",
+          "tier": 3,
+          "aliases": [
+            "mechanically stabilized earth wall",
+            "reinforced soil wall",
+            "reinforced earth wall"
+          ],
+          "note": "External stability checks include sliding and overturning of the reinforced block."
+        },
+        {
+          "name": "Truck",
+          "tier": 3,
+          "aliases": [
+            "semi truck",
+            "tractor-trailer",
+            "high-profile vehicle",
+            "semi",
+            "vehicle"
+          ],
+          "note": "High-profile vehicles can be blown over by crosswinds."
+        },
+        {
           "name": "Crib wall",
           "tier": 4,
           "aliases": [
@@ -5195,7 +6397,7 @@
         },
         {
           "name": "Bookshelf",
-          "tier": 4,
+          "tier": 2,
           "aliases": [
             "bookcase",
             "furniture tip-over"
@@ -5203,7 +6405,7 @@
         },
         {
           "name": "Vending machine",
-          "tier": 4
+          "tier": 3
         },
         {
           "name": "Caisson breakwater",

@@ -54,3 +54,16 @@ Verified:
 - Spot check: "Turner Building Cost Index" (quarterly, Turner Construction): https://turnerconstruction.com/uploads/cost-index-Q4-2025.pdf
 - Spot check: "Hurwicz criterion" (weights best and worst outcomes by optimism coefficient): https://link.springer.com/article/10.1007/s10100-014-0364-5
 - Spot check: "Contract assets" (ASC 606: right to consideration conditioned on something other than time): https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-14-presentation/14-4-contract-assets
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 446 added answers and 170 aliases added to existing answers (plus the aliases on the new answers): 1 answer cut, 1 retiered, 6 aliases cut, 1 note added. Alias cuts that the matcher would still have reached through a partial match on another alias were not made.
+
+- `eco-interest-factor-notation` / "MARR": cut. A decision threshold, not part of interest factor notation.
+- `eco-value-engineering-term` / "Lawrence Miles": retiered 3 → 4. Founder of value analysis at GE; few civil engineers outside VE practice would name him.
+- `eco-life-cycle-cost-category` / "Labor cost": cut alias "staff". Bare word too vague to award the answer.
+- `eco-loan-term` / "Preapproval": cut alias "prequalification". Prequalification is a different, weaker step than preapproval.
+- `eco-loan-term` / "Preapproval": cut alias "prequal". Same reason as "prequalification".
+- `eco-replacement-analysis` / "Keep-or-replace decision": cut alias "keep". Bare word too vague to award the answer.
+- `eco-replacement-analysis` / "Keep-or-replace decision": cut alias "retain". Bare word too vague to award the answer.
+- `eco-replacement-analysis` / "Keep-or-replace decision": cut alias "replace". Bare word too vague to award the answer.
+- `eco-financial-statement-term` / "Extraordinary items": note set to "Eliminated from US GAAP by FASB ASU 2015-01; still seen in older statements." Concept removed from US GAAP in 2015; note added so it is not read as current.

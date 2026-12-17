@@ -58,3 +58,17 @@ Verified:
 - Spot check: "Gerber" (hinged cantilever beam, patented 1866): https://www.taylorfrancis.com/chapters/mono/10.1201/9780429155291-10/hinged-beams-rusakov
 - Spot check: "Calladine's rule" (1978 IJSS paper extending Maxwell's rule with mechanisms and self-stress states): https://www.scilit.net/publications/d8207ea936fb6baccd5d89f4f477ca4b
 - Spot check: "Shakedown theorem" / "Melan's theorem" / "Koiter's theorem" (static and kinematic shakedown theorems): https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_33067488
+
+## Answer-gap pass, December 2026 (review)
+248 added answers and 112 aliases added to existing answers reviewed: 0 answers cut, 0 retiered, 8 aliases cut (one replaced), 1 note corrected.
+
+- `ana-truss-type` / "Fink truss": cut added alias "French truss"; older texts use "French" for trusses with a raised tie and treat the names as related, not synonyms.
+- `ana-analysis-method` / "Equilibrium equations": cut aliases "free body diagram" and "FBD"; a free-body diagram is a tool, not an analysis method.
+- `ana-analysis-method` / "Equivalent frame method": note changed from "ACI 318 analysis…" to "from ACI 318-14 and earlier editions"; ACI 318-19 removed the DDM and EFM provisions (S. K. Ghosh, ICC overview of 318-14 to 318-19 changes, iccsafe.org).
+- `ana-gravity-load-path` / "Drop panel": cut alias "shear cap"; ACI 318 defines shear caps and drop panels as different elements.
+- `ana-lateral-load-path` / "Shear connectors": cut alias "studs"; in a lateral-load-path prompt "studs" also means wood wall studs.
+- `ana-stability-concept` / "Unbraced length": cut alias "Lc"; in AISC 360-16 and later Lc is the effective length (KL), not the unbraced length.
+- `ana-stability-concept` / "Alignment chart": replaced alias "Jackson-Mooney chart" (not a real name) with "Jackson and Moreland", matching the alias already used in `des-rc-column-design-concept`.
+- `ana-plastic-analysis` / "Limit analysis": cut alias "limit state analysis"; limit states design is a different concept.
+
+Checked from knowledge and kept: AISC 360 Chapter C (DAM) and Appendix 7 (ELM); 0.8 stiffness reduction and τb; ASCE 7 Tables 12.3-1/12.3-2 and 12.12-1, 12.8.7, horizontal irregularity Type 5 (nonparallel systems), DE = 2/3 MCER; dates and places of Sampoong, Rana Plaza, Skyline Plaza, L'Ambiance Plaza, Hotel New World.

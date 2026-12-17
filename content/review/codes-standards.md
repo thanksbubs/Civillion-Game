@@ -41,3 +41,13 @@ Checked only against secondary sources or professional knowledge:
 
 ## Curation (after review)
 - `cod-aisc360-chapter-topic`: chapter/appendix structure (Chapters A–N, Appendices 1–8; K = HSS and box-section connections, N = QC/QA) cross-checked via search results citing the 360-22 spec (aisc.org/publications/steel-standards/aisc-360; SEAU 16th-edition overview; informedinfrastructure.com 2022 Specification update). No changes needed.
+
+## Answer-gap pass, December 2026 (review)
+181 added answers and 171 added aliases reviewed: 0 answers cut, 0 retiers, 1 alias cut, 2 notes fixed. Spot-checked OSHA 1926.705(k) on osha.gov (the "No one under jacked slab" rule is (k)(2)) and ASCE/SEI 52-10 (FRP stacks) via the ANSI store listing; other ASTM, OSHA Subpart M/R/X and ASCE 7 additions checked against the standards' known text.
+
+- `cod-us-building-code-design-standard` / "AISC Steel Construction Manual": cut alias "Green Steel Manual"; not an established name for the AISC Manual, and it invites confusion with the AASHTO Green Book.
+- `cod-asce7-snow-term` / "Rain-on-snow surcharge": note made edition-neutral (dropped the 20 psf ground-snow threshold, which is ASCE 7-16 wording and shifts with the strength-level maps in 7-22).
+- `cod-asce7-live-load-term` / "Truck and bus garages": note softened; could not confirm that ASCE 7 sends these garages to AASHTO truck and lane loads in every edition.
+
+### Answer-gap pass: owner follow-ups
+- cod-aashto-lrfd-bridge-load, "Locked-in force effects": note no longer says EL includes secondary post-tensioning forces; current editions carry those as a separate load, PS (now its own answer).

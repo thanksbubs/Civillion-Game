@@ -18,7 +18,7 @@ Every point adds 4 ft to your tower, which climbs past real landmarks (heights c
 
 Play as a guest; sign in (email link, password or Google) to keep streaks across devices and appear on leaderboards. Share your result as spoiler-free emoji squares.
 
-Content: **361 prompts, 12,794 answers across 18 topics**, each topic reviewed by a skeptical-PE pass (see `CONTENT_REPORT.md` and `content/review/`).
+Content: **361 prompts, 19,167 answers across 18 topics** (about 53 per prompt: broad prompts list every valid answer a player is likely to type), each topic and each later addition reviewed by a separate skeptical-PE pass (see `CONTENT_REPORT.md` and `content/review/`).
 
 ## Quick start
 

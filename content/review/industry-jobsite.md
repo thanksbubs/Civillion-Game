@@ -105,3 +105,32 @@ Verified:
 - Spot check: "Boatswain's chair", "Chimney hoist", "Form scaffold", "Repair bracket scaffold", "Top plate bracket scaffold" (1926.450(b) definitions): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.450
 - Spot check: "Power line clearance zone" (1926.1408, 20 ft / Table A): https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1408
 - Spot check: "Below-the-hook lifting device" (ASME B30.20): https://blog.ansi.org/ansi/asme-b30-20-2025-below-hook-lifting-devices/
+
+## Answer-gap pass, December 2026 (review)
+519 added answers and 265 added aliases reviewed: 13 answers cut, 0 retiers, 24 aliases cut (1 replaced). The expected removal of the redundant "bosun chair" alias on "Boatswain's chair" stands.
+
+- `job-heavy-construction-equipment` / "Radial stacker": cut alias "conveyor"; a conveyor is not a radial stacker.
+- `job-heavy-construction-equipment` / "Gradall": cut alias "wheeled excavator"; most wheeled excavators are not Gradalls.
+- `job-ppe-jobsite-safety-measure` / "Personal fall arrest system": cut alias "fall protection"; the umbrella term also covers guardrails and nets.
+- `job-ppe-jobsite-safety-measure` / "SCBA": cut aliases "supplied air respirator", "SAR"; airline respirators are a different respirator class from SCBA.
+- `job-ppe-jobsite-safety-measure` / "Life jacket": alias "work vest" replaced by "buoyant work vest" (OSHA 1926.106 wording); a bare "work vest" reads as a hi-vis vest.
+- `job-ppe-jobsite-safety-measure` / "Drinking water": cut alias "water"; too generic.
+- `job-rigging-hardware-sling-hitch` / "Fiber rope sling": cut alias "rope"; too generic (wire rope).
+- `job-excavation-trench-safety` / "Secant pile wall": cut alias "tangent pile wall"; tangent piles don't overlap and are a different wall.
+- `job-construction-trade` / "Flagger": cut alias "traffic control"; generic, not a trade name.
+- `job-jobsite-slang` / "Roach coach", "Greenhorn", "Persuader": cut aliases "taco truck", "new guy", "big hammer"; plain words, not slang.
+- `job-hand-power-tool` / "Mixing drill": cut alias "mixer"; reads as a concrete mixer.
+- `job-hand-power-tool` / "Total station": cut; a survey instrument, not a hand or power tool.
+- `job-concrete-truck-pump-term` / "Agitating speed": cut aliases "rpm", "drum rpm"; equally fit the added "Mixing speed".
+- `job-jobsite-hazard` / "Poor housekeeping": cut aliases "uneven ground", "uneven surfaces"; uneven terrain is a slip/trip hazard, not housekeeping.
+- `job-construction-staking-mark` / "Gridline": cut alias "building line"; a building line is a setback line, not a column grid.
+- `job-safety-program-document` / "Fire watch": cut; a role/practice, not a document, meeting, permit or metric (it stays in the PPE/safety-measure prompt).
+- `job-scaffold-ladder-type` / "Boom lift": cut aliases "MEWP", "mobile elevating work platform", "aerial work platform", "AWP"; those umbrella terms include scissor lifts.
+- `job-scaffold-ladder-type` / "Personnel platform": cut; a crane-suspended platform (Subpart CC), not a scaffold or ladder.
+- `job-site-logistics-plan-item` / "Temporary water": cut alias "water"; too generic.
+- `job-fastener-concrete-anchor` / "Joist hanger", "Hurricane tie", "Hold-down", "Strap tie", "Truss plate": cut; structural connectors installed with fasteners, not fasteners or anchors themselves.
+- `job-demolition-method-equipment` / "Dump truck", "Dumpster": cut; hauling and waste equipment, not demolition equipment.
+- `job-demolition-method-equipment` / "Hazardous materials survey", "Engineering survey", "Blaster": cut; pre-demolition surveys and a person, not a method or equipment.
+
+### Answer-gap pass: owner follow-ups
+- job-jobsite-hazard, "Slips and trips": added aliases "uneven ground" and "uneven surfaces" (the review moved them off Poor housekeeping).

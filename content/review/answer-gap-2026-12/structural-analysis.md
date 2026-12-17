@@ -1,0 +1,322 @@
+# Answer-gap fill: structural-analysis
+
+Totals: **248 answers and 112 aliases added** across 20 prompts (709 → 957 answers). `content:diff`: no existing prompt, answer, tier or alias changed.
+Checks: `content:validate --topic structural-analysis` 0 errors / 0 warnings; `content:sweep` 0 FLAGGED (baseline 0). New exact-alias sweep hits (legitimate): wall → Bearing wall (gravity) and Shear wall (lateral), stiffness → Stiffness factor, temperature → Temperature change, beam → Beams and column → Columns (lateral load path), elastic → Linear elastic, buckling → Euler buckling load, load → Applied loads check, mass → Mass check, deflection → Deflection check, torsion → Torsion check, fire/temperature → Temperature-dependent properties (nonlinearity), fire → Fire (progressive collapse).
+My first pass created two sweep flags, both fixed: "moon" fuzzy-matched a new "Mono truss" (renamed to "Monopitch truss" and dropped the bare "mono truss" alias, though "mono truss" still scores via partial), and "contract" fuzzy-matched a new answer "Contact" (renamed to "Contact nonlinearity", so "contact" still scores via partial).
+
+## Existing answers to review (not changed)
+- ana-force-method-term: alias "balancing moment" on "Unbalanced moment". The balancing moment is the negative of the unbalanced moment. Acceptable as an alias, but a purist may object.
+
+## Facts verified online
+- en.wikipedia.org/wiki/Progressive_collapse lists as progressive-collapse examples: Skyline Plaza (Fairfax County VA, 1973), Hotel New World (1986), L'Ambiance Plaza (1987), Sampoong (1995), WTC 1, 2 and 7 (2001), Rana Plaza (2013). Hyatt Regency is NOT listed, so I left it out.
+- en.wikipedia.org/wiki/Moment-area_theorem: the theorem is credited to Mohr, with Charles E. Greene stating it in 1873. Because no method is named after Greene, I did not add him.
+- ASCE 7 / AISC 360 / ACI 318 section refs in notes (12.3-1/12.3-2 irregularities, 12.8.7 P-delta, 12.12-1 drift, Ch. 18 damping; AISC 360 Ch. C DAM, App. 7 ELM; ACI two-way slab EFM/DDM) are from working knowledge, not checked online. The DDM note was softened to "earlier ACI 318 editions" because I believe DDM was dropped in 318-14.
+
+## Left out
+- Hooke is in (Hooke's law). Young, Poisson, Tresca, von Mises and Cauchy are out, because they name properties or failure criteria rather than analysis methods, theorems or diagrams. FE software names (ANSYS, SAP2000, ETABS, RISA) are out, because they are products, not FEA terms. Earthquake/seismic is out as an "indeterminate cause other than applied loads", because it is an applied (inertial) load. Liquefaction is out of the seismic-analysis terms.
+
+## Added, per prompt
+- ana-truss-type: "Warren truss" + alias "Warren with verticals", "Warren truss with verticals"
+- ana-truss-type: "Fink truss" + alias "W truss", "French truss"
+- ana-truss-type: + answer "Simple truss" [T2] aliases "simple" — Built up from a basic triangle by adding two members and a joint at a time.
+- ana-truss-type: + answer "Compound truss" [T2] aliases "compound" — Two or more simple trusses joined together.
+- ana-truss-type: + answer "Complex truss" [T2] aliases "complex" — Neither simple nor compound; needs a special solution.
+- ana-truss-type: + answer "Planar truss" [T2] aliases "plane truss", "2D truss", "two-dimensional truss" — All members and loads in one plane.
+- ana-truss-type: + answer "Parallel chord truss" [T2] aliases "flat truss", "floor truss" — Top and bottom chords parallel; floor and flat-roof trusses.
+- ana-truss-type: + answer "Through truss" [T2] aliases "through" — Deck carried at the bottom chord with bracing overhead.
+- ana-truss-type: + answer "Deck truss" [T2] aliases "deck" — Deck carried on the top chord.
+- ana-truss-type: + answer "Monopitch truss" [T2] aliases "mono-pitch" — Single-slope roof truss.
+- ana-truss-type: + answer "Common truss" [T2] aliases "standard truss" — Everyday gable roof truss repeated along a building.
+- ana-truss-type: + answer "Open-web steel joist" [T2] aliases "open web joist", "bar joist", "OWSJ", "steel joist", "K-series joist" — Light shop-built steel truss (SJI).
+- ana-truss-type: + answer "Pony truss" [T3] aliases "low truss", "half-through truss" — Through truss too shallow for overhead bracing.
+- ana-truss-type: + answer "Joist girder" [T3] — SJI steel truss girder that carries open-web joists.
+- ana-truss-type: + answer "Girder truss" [T3] aliases "truss girder" — Wood roof truss that carries other trusses.
+- ana-truss-type: + answer "Hip truss" [T3] aliases "step-down hip truss", "hip girder truss" — Truss in a hip roof system.
+- ana-truss-type: + answer "Gable end truss" [T3] aliases "gable truss", "gable end" — End truss sitting on the gable wall.
+- ana-truss-type: + answer "Raised heel truss" [T3] aliases "energy heel truss", "raised heel" — Taller heel for full insulation depth.
+- ana-truss-type: + answer "North light truss" [T3] aliases "sawtooth truss", "north light" — Asymmetric sawtooth roof truss for daylighting.
+- ana-truss-type: + answer "Belgian truss" [T4] aliases "Belgian" — Roof truss with inclined web members.
+- ana-truss-type: + answer "Crescent truss" [T4] aliases "crescent" — Both chords curved upward in a crescent.
+- ana-truss-type: + answer "Mansard truss" [T4] aliases "mansard" — Truss for a mansard roof profile.
+- ana-truss-type: + answer "Dropped chord truss" [T4] aliases "drop chord truss" — Truss whose top chord is lowered to receive framing.
+- ana-truss-type: + answer "Piggyback truss" [T4] aliases "piggyback", "cap truss" — Cap truss set on a flat-top base truss for tall roofs.
+- ana-truss-type: + answer "Stub truss" [T4] aliases "stub" — Truss with a cut-off end supported short of the full span.
+- ana-structural-form: "Beam" + alias "girder"
+- ana-structural-form: "Membrane" + alias "tent", "tent structure"
+- ana-structural-form: + answer "Strut" [T2] aliases "compression member" — Axial compression member.
+- ana-structural-form: + answer "Tie" [T2] aliases "tension member", "tie rod" — Axial tension member.
+- ana-structural-form: + answer "Post and lintel" [T2] aliases "post and beam", "trabeated" — Horizontal members spanning between vertical supports.
+- ana-structural-form: + answer "Beam-column" [T3] — Member carrying axial load and bending together.
+- ana-structural-form: + answer "Vierendeel frame" [T3] aliases "Vierendeel", "Vierendeel truss" — Open-panel frame resisting load by bending, no diagonals.
+- ana-structural-form: + answer "Hyperboloid" [T4] aliases "hyperboloid shell", "hyperboloid structure" — Doubly curved ruled shell, such as a cooling tower.
+- ana-analysis-method: + answer "Equilibrium equations" [T1] aliases "equilibrium", "equations of equilibrium", "statics", "free body diagram", "FBD" — Sum of forces and moments equals zero.
+- ana-analysis-method: + answer "Approximate analysis" [T2] aliases "approximate method" — Assumed inflection points or load splits for quick checks.
+- ana-analysis-method: + answer "Energy methods" [T2] aliases "strain energy method" — Deflections from work and strain energy.
+- ana-analysis-method: + answer "Second-order analysis" [T2] aliases "P-delta analysis", "P-delta" — Equilibrium on the deformed shape.
+- ana-analysis-method: + answer "Linear static analysis" [T2] aliases "linear analysis", "first-order analysis", "first order elastic analysis" — Small-displacement, linear elastic analysis.
+- ana-analysis-method: + answer "ACI moment coefficients" [T2] aliases "ACI coefficients", "ACI approximate coefficients", "moment coefficients", "ACI coefficient method" — Simplified ACI 318 moments for continuous beams and one-way slabs.
+- ana-analysis-method: + answer "Least work" [T3] aliases "theorem of least work", "method of least work", "Menabrea" — Redundants minimize strain energy.
+- ana-analysis-method: + answer "Buckling analysis" [T3] aliases "linear buckling analysis", "eigenvalue buckling analysis" — Finds critical load factors and buckled shapes.
+- ana-analysis-method: + answer "Direct analysis method" [T3] aliases "DAM", "direct analysis" — AISC 360 Chapter C stability analysis.
+- ana-analysis-method: + answer "Effective length method" [T3] aliases "ELM", "K-factor method" — AISC 360 Appendix 7 stability approach.
+- ana-analysis-method: + answer "Equivalent frame method" [T3] aliases "EFM", "equivalent frame" — ACI 318 analysis of two-way slab systems.
+- ana-analysis-method: + answer "Direct design method" [T3] aliases "DDM" — Coefficient method for two-way slabs from earlier ACI 318 editions.
+- ana-analysis-method: + answer "Substitute frame method" [T4] aliases "substitute frame" — Analyze one floor with the columns above and below fixed at their far ends.
+- ana-analysis-method: + answer "Two-cycle moment distribution" [T5] aliases "two cycle method" — Shortened moment distribution with two balancing cycles.
+- ana-determinacy-term: "Statically determinate" + alias "isostatic"
+- ana-determinacy-term: "Kinematic indeterminacy" + alias "DOF"
+- ana-determinacy-term: "Internal hinge" + alias "hinge"
+- ana-determinacy-term: + answer "Hypostatic" [T4] aliases "hypostatic structure" — Fewer restraints than equilibrium needs; a mechanism.
+- ana-gravity-load-path: "Column" + alias "post", "Lally column"
+- ana-gravity-load-path: "Foundation" + alias "raft", "raft foundation", "mat", "mat foundation"
+- ana-gravity-load-path: "Bearing wall" + alias "wall"
+- ana-gravity-load-path: "Header" + alias "lintel"
+- ana-gravity-load-path: + answer "Sheathing" [T2] aliases "roof sheathing", "floor sheathing", "subfloor", "plywood", "OSB" — Panels that span between joists or rafters.
+- ana-gravity-load-path: + answer "Connection" [T2] aliases "shear tab", "clip angle", "bolts", "welds" — Beam-to-girder and beam-to-column connections pass the reactions on.
+- ana-gravity-load-path: + answer "Arch" [T2] aliases "arch rib" — Carries load to its springings in compression.
+- ana-gravity-load-path: + answer "Corbel" [T3] aliases "bracket" — Short cantilever from a column or wall that seats a beam.
+- ana-gravity-load-path: + answer "Drop panel" [T3] aliases "shear cap" — Thickened slab around a column in a flat slab.
+- ana-gravity-load-path: + answer "Tower" [T3] aliases "pylon", "bridge tower" — Suspension or cable-stayed bridge tower.
+- ana-gravity-load-path: + answer "Bearing plate" [T3] aliases "beam bearing plate" — Spreads a beam reaction onto masonry or concrete.
+- ana-gravity-load-path: + answer "Pedestal" [T3] aliases "column pedestal", "pier pedestal" — Short concrete column between a column base and footing.
+- ana-gravity-load-path: + answer "Column capital" [T4] aliases "capital" — Flared column top under a flat slab.
+- ana-force-method-term: "Stiffness factor" + alias "stiffness"
+- ana-force-method-term: "Temperature change" + alias "temperature"
+- ana-force-method-term: + answer "Virtual work" [T2] aliases "unit load method", "unit load", "dummy load", "principle of virtual work" — Computes the released structure's deflections.
+- ana-force-method-term: + answer "Castigliano's theorem" [T3] aliases "Castigliano" — Gives the deflections used in compatibility equations.
+- ana-force-method-term: + answer "Distributed moment" [T3] aliases "distribution moment" — Unbalanced moment times the distribution factor.
+- ana-energy-principle: "Conservation of energy" + alias "work-energy theorem", "real work", "method of real work"
+- ana-influence-line-term: + answer "Area under influence line" [T2] aliases "influence line area" — Effect of a uniform load equals w times the area.
+- ana-influence-line-term: + answer "H20 truck" [T3] aliases "H20", "H15", "H truck" — AASHTO Standard Specifications two-axle truck loading.
+- ana-indeterminate-cause: "Temperature change" + alias "thermal", "thermal contraction", "thermal stress"
+- ana-indeterminate-cause: "Support settlement" + alias "foundation movement", "support movement", "consolidation"
+- ana-indeterminate-cause: "Temperature gradient" + alias "solar heating", "solar radiation"
+- ana-indeterminate-cause: "Fabrication error" + alias "misalignment"
+- ana-indeterminate-cause: "Lateral support movement" + alias "abutment movement"
+- ana-indeterminate-cause: + answer "Imposed deformation" [T3] aliases "imposed strain", "initial strain", "eigenstrain" — Any strain forced on members that the supports or continuity restrain.
+- ana-indeterminate-cause: + answer "Weld shrinkage" [T4] aliases "welding shrinkage", "welding distortion" — Weld cooling shortens members like a lack of fit.
+- ana-lateral-load-path: "Shear wall" + alias "wall"
+- ana-lateral-load-path: "Diaphragm" + alias "floor slab", "slab", "concrete slab"
+- ana-lateral-load-path: "Braced frame" + alias "EBF", "eccentrically braced frame", "CBF", "concentrically braced frame", "SCBF", "OCBF", "BRB", "BRBF", "buckling-restrained brace", "X-bracing", "rod bracing", "tension rods"
+- ana-lateral-load-path: "Moment frame" + alias "portal frame", "SMF", "SMRF", "OMF", "IMF"
+- ana-lateral-load-path: "Sheathing" + alias "OSB", "plywood", "shear panel", "structural panel"
+- ana-lateral-load-path: "Core wall" + alias "core"
+- ana-lateral-load-path: + answer "Beams" [T2] aliases "frame beam" — Moment-frame beams resist lateral load by bending.
+- ana-lateral-load-path: + answer "Connections" [T2] aliases "brace connection", "gusset plate" — Every lateral force crosses a connection.
+- ana-lateral-load-path: + answer "Columns" [T1] — Frame and cantilever columns carry story shear and overturning.
+- ana-lateral-load-path: + answer "Shear connectors" [T3] aliases "shear studs", "headed studs", "studs" — Transfer diaphragm shear into collectors and frames.
+- ana-lateral-load-path: + answer "Base plate" [T3] aliases "column base plate" — Transfers column shear and uplift to the foundation.
+- ana-lateral-load-path: + answer "Pile cap" [T3] — Distributes frame base forces to piles.
+- ana-lateral-load-path: + answer "Dampers" [T3] aliases "viscous dampers", "fluid viscous dampers" — Supplemental damping devices.
+- ana-lateral-load-path: + answer "Base isolators" [T3] aliases "base isolation", "isolators", "isolation bearings", "seismic isolators" — Flexible bearings between foundation and superstructure.
+- ana-lateral-load-path: + answer "Cantilever column" [T3] aliases "cantilevered column system" — ASCE 7 system where fixed-base columns resist lateral load.
+- ana-person-method: + answer "Hooke" [T1] aliases "Robert Hooke", "Hooke's law" — Hooke's law, the basis of linear elastic analysis.
+- ana-person-method: + answer "Newton" [T2] aliases "Isaac Newton", "Newton-Raphson" — Newton-Raphson iteration in nonlinear analysis.
+- ana-person-method: + answer "Gauss" [T2] aliases "Carl Friedrich Gauss", "Gaussian elimination", "Gauss quadrature" — Gaussian elimination and Gauss quadrature.
+- ana-person-method: + answer "Saint-Venant" [T3] aliases "St. Venant", "Barre de Saint-Venant", "Saint-Venant's principle" — Saint-Venant's principle and torsion theory.
+- ana-person-method: + answer "Lagrange" [T3] aliases "Joseph-Louis Lagrange", "Lagrange's equations", "Lagrange multipliers" — Lagrange's equations of motion.
+- ana-person-method: + answer "D'Alembert" [T3] aliases "d'Alembert's principle", "Jean d'Alembert" — D'Alembert's principle (inertia forces).
+- ana-person-method: + answer "Cramer" [T3] aliases "Gabriel Cramer", "Cramer's rule" — Cramer's rule for small systems.
+- ana-person-method: + answer "Rankine" [T3] aliases "William Rankine", "W. J. M. Rankine", "Rankine-Gordon" — Rankine-Gordon column formula; Merchant-Rankine.
+- ana-person-method: + answer "Hamilton" [T4] aliases "William Rowan Hamilton", "Hamilton's principle" — Hamilton's principle in structural dynamics.
+- ana-person-method: + answer "Johnson" [T4] aliases "J. B. Johnson", "Johnson parabola" — J.B. Johnson parabolic column formula.
+- ana-person-method: + answer "Airy" [T4] aliases "George Airy", "Airy stress function" — Airy stress function for plane elasticity.
+- ana-person-method: + answer "Kirchhoff" [T4] aliases "Gustav Kirchhoff", "Kirchhoff plate theory" — Kirchhoff (thin) plate theory.
+- ana-person-method: + answer "Shanley" [T4] aliases "F. R. Shanley", "Shanley model" — Shanley's inelastic column model.
+- ana-person-method: + answer "Westergaard" [T4] aliases "Harald Westergaard" — Westergaard's slab-on-grade analysis.
+- ana-person-method: + answer "Prandtl" [T4] aliases "Ludwig Prandtl", "Prandtl membrane analogy" — Membrane analogy for torsion.
+- ana-person-method: + answer "Cholesky" [T4] aliases "Andre-Louis Cholesky", "Cholesky decomposition" — Cholesky factorization of stiffness matrices.
+- ana-person-method: + answer "Perry" [T5] aliases "John Perry", "Perry-Robertson" — Perry-Robertson column formula.
+- ana-person-method: + answer "Merchant" [T5] aliases "Wilfred Merchant", "Merchant-Rankine" — Merchant-Rankine formula.
+- ana-person-method: + answer "Mindlin" [T5] aliases "Raymond Mindlin", "Mindlin plate theory", "Reissner-Mindlin" — Thick-plate theory with shear deformation.
+- ana-person-method: + answer "Wilson" [T5] aliases "Ed Wilson", "Edward Wilson", "Wilson-theta" — Wilson-theta integration; SAP developer.
+- ana-person-method: + answer "Tetmajer" [T5] aliases "Ludwig von Tetmajer", "Tetmajer formula" — Linear formula for inelastic column buckling.
+- ana-person-method: + answer "Melan" [T5] aliases "Ernst Melan", "Melan's theorem" — Static shakedown theorem.
+- ana-person-method: + answer "Ziegler" [T5] aliases "Hans Ziegler", "Ziegler's paradox" — Follower-force column paradox.
+- ana-person-method: + answer "Vlasov" [T5] aliases "Vasily Vlasov", "Vlasov torsion" — Warping torsion theory of thin-walled beams.
+- ana-person-method: + answer "Bredt" [T5] aliases "Rudolf Bredt", "Bredt-Batho" — Shear flow in closed thin-walled sections.
+- ana-person-method: + answer "Dunkerley" [T5] aliases "Stanley Dunkerley", "Dunkerley's method" — Lower-bound estimate of the fundamental frequency.
+- ana-person-method: + answer "Pucher" [T5] aliases "Adolf Pucher", "Pucher charts" — Influence surfaces for plates.
+- ana-person-method: + answer "Bresse" [T5] aliases "Jacques Bresse", "Bresse's equations" — Displacement equations for arches.
+- ana-person-method: + answer "Courant" [T5] aliases "Richard Courant" — 1943 paper often cited as the origin of the finite element method.
+- ana-matrix-term: "Stiffness matrix" + alias "K"
+- ana-matrix-term: "Eigenvector" + alias "mode shape"
+- ana-matrix-term: + answer "System of linear equations" [T1] aliases "system of equations", "linear system", "simultaneous equations", "KU=F", "F=KU" — The equilibrium equations solved in matrix analysis.
+- ana-matrix-term: + answer "Matrix multiplication" [T1] aliases "matrix product", "multiply matrices" — Used to transform and assemble stiffness.
+- ana-matrix-term: + answer "Square matrix" [T2] aliases "square" — Stiffness matrices are square.
+- ana-matrix-term: + answer "Diagonal matrix" [T2] aliases "diagonal", "main diagonal" — Lumped mass matrices are diagonal.
+- ana-matrix-term: + answer "Triangular matrix" [T3] aliases "upper triangular", "lower triangular", "upper triangular matrix", "lower triangular matrix" — Result of elimination or factorization.
+- ana-matrix-term: + answer "Rank" [T3] aliases "matrix rank" — Rank deficiency means a singular stiffness matrix.
+- ana-matrix-term: + answer "Orthogonality" [T3] aliases "orthogonal", "orthogonal matrix", "mode orthogonality" — Mode shapes are orthogonal with respect to K and M.
+- ana-matrix-term: + answer "Dot product" [T3] aliases "scalar product", "inner product" — Used for projections and direction cosines.
+- ana-matrix-term: + answer "Damping matrix" [T3] aliases "C matrix", "Rayleigh damping" — The C in M, C, K dynamics equations.
+- ana-matrix-term: + answer "Iterative solver" [T3] aliases "iterative method", "iteration" — Solves by repeated approximation.
+- ana-matrix-term: + answer "Direct solver" [T3] aliases "direct method", "direct solution" — Solves by elimination or factorization.
+- ana-matrix-term: + answer "Trace" [T4] aliases "matrix trace" — Sum of the diagonal; equals the sum of eigenvalues.
+- ana-matrix-term: + answer "Null space" [T4] aliases "kernel" — Rigid body modes live in the stiffness matrix's null space.
+- ana-matrix-term: + answer "Norm" [T4] aliases "matrix norm", "vector norm" — Size of a vector or matrix; used in convergence checks.
+- ana-matrix-term: + answer "Linear independence" [T4] aliases "linearly independent", "linear dependence" — Dependent equations mean a singular system.
+- ana-matrix-term: + answer "Cross product" [T4] aliases "vector product" — Sets 3D member local axes.
+- ana-matrix-term: + answer "Modal matrix" [T4] aliases "matrix of mode shapes" — Columns are the mode shapes.
+- ana-matrix-term: + answer "Equilibrium matrix" [T4] aliases "statics matrix" — Relates member forces to joint loads.
+- ana-matrix-term: + answer "Compatibility matrix" [T4] aliases "kinematic matrix" — Relates member deformations to joint displacements.
+- ana-matrix-term: + answer "Jacobi method" [T5] aliases "Jacobi", "Jacobi iteration" — Iterative linear solver and eigenvalue method.
+- ana-idealization: "Linear elastic" + alias "elastic"
+- ana-idealization: "Pinned joints" + alias "frictionless joints"
+- ana-idealization: "Pinned base" + alias "pin support", "hinge support", "hinged support", "pinned"
+- ana-idealization: "Weightless members" + alias "massless", "massless members"
+- ana-idealization: "Lumped mass" + alias "point mass"
+- ana-idealization: "Rigid body" + alias "perfectly rigid", "infinitely rigid"
+- ana-idealization: + answer "Roller support" [T1] aliases "roller" — Resists only one force, perpendicular to the surface.
+- ana-idealization: + answer "Two-force members" [T1] aliases "axial members only", "axial force only" — Truss members carry axial force only.
+- ana-idealization: + answer "Simple supports" [T1] aliases "simply supported" — Pin at one end, roller at the other.
+- ana-idealization: + answer "Straight members" [T2] aliases "members are straight" — Truss members assumed perfectly straight.
+- ana-idealization: + answer "Prismatic members" [T2] aliases "prismatic", "constant EI", "constant cross section" — Same section along the member.
+- ana-idealization: + answer "Unyielding supports" [T2] aliases "rigid supports", "no settlement" — Supports assumed not to move.
+- ana-idealization: + answer "Euler-Bernoulli beam theory" [T2] aliases "Euler-Bernoulli", "Euler Bernoulli beam", "Bernoulli beam", "Bernoulli" — Neglects shear deformation; plane sections stay normal.
+- ana-idealization: + answer "Plane stress" [T3] aliases "plane stress assumption" — Out-of-plane stresses are zero (thin plates).
+- ana-idealization: + answer "Plane strain" [T3] aliases "plane strain assumption" — Out-of-plane strain is zero (long dams, walls).
+- ana-idealization: + answer "First-order analysis" [T3] aliases "first order", "equilibrium on undeformed geometry" — Equilibrium written on the original geometry.
+- ana-idealization: + answer "Timoshenko beam theory" [T4] aliases "Timoshenko beam", "Timoshenko" — Includes shear deformation and rotary inertia.
+- ana-stability-concept: "Euler buckling load" + alias "buckling", "column buckling"
+- ana-stability-concept: "Sidesway buckling" + alias "sway frame", "unbraced frame", "sidesway uninhibited"
+- ana-stability-concept: + answer "Lateral-torsional buckling" [T1] aliases "LTB" — Unbraced beam twists and buckles sideways.
+- ana-stability-concept: + answer "Local buckling" [T2] aliases "plate buckling", "FLB", "WLB", "flange local buckling", "web local buckling", "web buckling" — Slender plate elements buckle before the member.
+- ana-stability-concept: + answer "Flexural buckling" [T2] aliases "flexural" — Member bends about an axis; the Euler mode.
+- ana-stability-concept: + answer "Unbraced length" [T2] aliases "Lb", "Lc", "laterally unbraced length" — Length between brace points.
+- ana-stability-concept: + answer "Radius of gyration" [T2] aliases "r", "radius of gyration r" — sqrt(I/A) in the slenderness ratio.
+- ana-stability-concept: + answer "Lateral bracing" [T2] aliases "bracing", "lateral brace", "lateral support" — Braces shorten the buckling length.
+- ana-stability-concept: + answer "Critical buckling stress" [T2] aliases "critical stress", "Euler stress", "Fe", "Fcr", "elastic critical stress" — Load divided by area at buckling.
+- ana-stability-concept: + answer "Torsional buckling" [T3] aliases "torsional" — Cruciform-type twisting about the shear center.
+- ana-stability-concept: + answer "Flexural-torsional buckling" [T3] aliases "FTB" — Combined bending and twisting of unsymmetric sections.
+- ana-stability-concept: + answer "Global buckling" [T3] aliases "overall buckling", "member buckling" — Whole-member or whole-frame buckling.
+- ana-stability-concept: + answer "Johnson parabola" [T3] aliases "Johnson formula", "J. B. Johnson formula", "parabolic formula" — Inelastic column formula below the Euler curve.
+- ana-stability-concept: + answer "Alignment chart" [T3] aliases "Jackson-Mooney chart", "nomograph", "G factor" — Charts for K from end restraint ratios G.
+- ana-stability-concept: + answer "Direct analysis method" [T3] aliases "DAM", "direct analysis" — AISC 360 Chapter C stability analysis.
+- ana-stability-concept: + answer "Leaning column" [T3] aliases "leaner column", "gravity column" — Pinned column that leans on the lateral system.
+- ana-stability-concept: + answer "Column curve" [T3] aliases "column strength curve", "SSRC curves" — Strength versus slenderness.
+- ana-stability-concept: + answer "Residual stresses" [T3] — Locked-in stresses that cause early yielding.
+- ana-stability-concept: + answer "Braced frame" [T3] aliases "sidesway inhibited", "nonsway frame", "non-sway", "braced" — Frame whose ends cannot translate; K up to 1.
+- ana-stability-concept: + answer "Stiffness reduction" [T4] aliases "tau-b", "reduced stiffness", "0.8 stiffness reduction" — Reduced EI in the direct analysis method.
+- ana-stability-concept: + answer "Distortional buckling" [T4] aliases "distortional" — Cross-section distorts as the member buckles.
+- ana-stability-concept: + answer "Shell buckling" [T4] aliases "cylindrical shell buckling" — Very imperfection-sensitive shell instability.
+- ana-stability-concept: + answer "Flutter" [T4] aliases "aeroelastic flutter", "aerodynamic flutter" — Dynamic wind instability (Tacoma Narrows).
+- ana-fea-term: "Boundary conditions" + alias "fixed support", "supports", "restraints"
+- ana-fea-term: "Multipoint constraint" + alias "coupling", "coupled DOF", "constraint"
+- ana-fea-term: + answer "Stiffness matrix" [T1] aliases "global stiffness matrix", "element stiffness matrix", "K matrix" — Relates nodal forces to nodal displacements.
+- ana-fea-term: + answer "Load vector" [T2] aliases "force vector", "nodal forces", "nodal loads" — Right side of KU = F.
+- ana-fea-term: + answer "Nodal displacements" [T2] aliases "displacement", "displacement vector" — The primary unknowns.
+- ana-fea-term: + answer "Element size" [T2] aliases "mesh size", "mesh density" — Controls accuracy and run time.
+- ana-fea-term: + answer "Von Mises stress" [T2] aliases "von Mises", "Mises stress", "equivalent stress" — Common scalar stress output.
+- ana-fea-term: + answer "Contour plot" [T2] aliases "stress contour", "contours" — Colored result plots.
+- ana-fea-term: + answer "Post-processing" [T2] aliases "post processor" — Reviewing and plotting results.
+- ana-fea-term: + answer "Pre-processing" [T2] aliases "pre processor" — Building geometry, mesh, loads and supports.
+- ana-fea-term: + answer "Solver" [T2] aliases "equation solver" — Solves the global equations.
+- ana-fea-term: + answer "Assembly" [T2] aliases "global assembly", "direct stiffness assembly" — Adding element matrices into the global matrix.
+- ana-fea-term: + answer "Modal analysis" [T2] aliases "eigenvalue analysis", "natural frequency analysis", "frequency analysis" — Finds natural frequencies and mode shapes.
+- ana-fea-term: + answer "Linear static analysis" [T2] aliases "linear static", "linear analysis" — Small displacements, linear material.
+- ana-fea-term: + answer "Nonlinear analysis" [T2] aliases "nonlinear" — Geometric, material or contact nonlinearity.
+- ana-fea-term: + answer "Weak form" [T3] aliases "variational form", "weak formulation" — Integral form the element equations come from.
+- ana-fea-term: + answer "Galerkin method" [T3] aliases "Galerkin", "weighted residual method", "weighted residuals" — Weighted residual method behind most elements.
+- ana-fea-term: + answer "Contact element" [T3] aliases "contact", "gap element", "contact pair" — Models surfaces that touch or separate.
+- ana-fea-term: + answer "Mass matrix" [T3] aliases "consistent mass matrix", "lumped mass matrix" — Used in dynamic analysis.
+- ana-fea-term: + answer "Local and global coordinates" [T3] aliases "local coordinates", "global coordinates", "coordinate transformation" — Element results transformed to global axes.
+- ana-fea-term: + answer "Plane strain element" [T3] aliases "plane strain" — 2D element with zero out-of-plane strain.
+- ana-fea-term: + answer "Axisymmetric element" [T3] aliases "axisymmetric" — 2D element for bodies of revolution.
+- ana-fea-term: + answer "Quadratic element" [T3] aliases "quadratic", "second-order element", "midside nodes" — Element with midside nodes.
+- ana-fea-term: + answer "Newton-Raphson" [T3] aliases "Newton-Raphson iteration" — Iterative nonlinear solution scheme.
+- ana-fea-term: + answer "Load increments" [T3] aliases "load step", "load stepping", "increments" — Applying load in steps in nonlinear runs.
+- ana-fea-term: + answer "Natural coordinates" [T4] aliases "isoparametric coordinates", "xi eta" — Element coordinates from -1 to 1.
+- ana-fea-term: + answer "Stress averaging" [T4] aliases "nodal averaging", "averaged stresses" — Smoothing stresses at shared nodes.
+- ana-fea-term: + answer "Penalty method" [T4] aliases "penalty", "penalty stiffness" — Enforces constraints with stiff springs.
+- ana-fea-term: + answer "Lagrange multiplier" [T5] — Enforces constraints exactly with added unknowns.
+- ana-plastic-analysis: "Plastic moment" + alias "fully plastic", "fully plastic moment"
+- ana-plastic-analysis: "Collapse load" + alias "limit load"
+- ana-plastic-analysis: + answer "Yield moment" [T1] aliases "My", "first yield moment" — Moment at first yield; Mp/My is the shape factor.
+- ana-plastic-analysis: + answer "Yield stress" [T1] aliases "Fy", "yield strength", "sigma y" — Stress at which the section starts to plastify.
+- ana-plastic-analysis: + answer "Elastic section modulus" [T2] aliases "S", "section modulus" — S in My = Fy S.
+- ana-plastic-analysis: + answer "Virtual work" [T2] aliases "work equation", "virtual work equation", "external work", "internal work", "external work equals internal work" — Mechanism method equates external and internal work.
+- ana-plastic-analysis: + answer "Ductility" [T2] aliases "ductile" — Hinges must rotate without fracture.
+- ana-plastic-analysis: + answer "Plastic design" [T2] aliases "plastic design method" — Designing for the collapse mechanism.
+- ana-plastic-analysis: + answer "Limit analysis" [T2] aliases "limit state analysis" — Finding the collapse load directly.
+- ana-plastic-analysis: + answer "Compact section" [T3] aliases "compact", "compactness" — Section that reaches Mp without local buckling.
+- ana-plastic-analysis: + answer "Strain hardening" [T3] — Stress rise past the yield plateau.
+- ana-plastic-analysis: + answer "Moment-curvature" [T3] aliases "M-phi", "moment-curvature relationship" — Section behavior from elastic to fully plastic.
+- ana-plastic-analysis: + answer "Curvature ductility" [T4] aliases "curvature ductility ratio" — Ultimate over yield curvature.
+- ana-model-check: "Hand calculation" + alias "wL^2/8"
+- ana-model-check: "Applied loads check" + alias "loads"
+- ana-model-check: "Instability warnings" + alias "error messages", "warnings", "log file"
+- ana-model-check: "Section properties" + alias "member sizes", "section assignments"
+- ana-model-check: "Torsion check" + alias "torsion"
+- ana-model-check: "Disconnected nodes" + alias "connectivity"
+- ana-model-check: + answer "Deflection check" [T1] aliases "deflection", "deflection limits" — Do the deflections look the right size?
+- ana-model-check: + answer "Sanity check" [T1] aliases "reasonableness check", "order of magnitude check", "order of magnitude", "rule of thumb", "smell test" — Do results make engineering sense?
+- ana-model-check: + answer "Force diagrams" [T1] aliases "moment diagram", "shear diagram", "axial force diagram" — Shapes and signs should look right.
+- ana-model-check: + answer "Geometry check" [T2] aliases "geometry", "coordinates", "dimensions", "member lengths" — Spans, heights and node locations.
+- ana-model-check: + answer "Mass check" [T2] aliases "total mass", "seismic mass", "mass" — Compare model mass and seismic weight with a hand estimate.
+- ana-model-check: + answer "Load path check" [T2] aliases "load path" — Loads should reach the foundations the way you expect.
+- ana-seismic-analysis-term: "Story drift" + alias "drift ratio", "story drift ratio"
+- ana-seismic-analysis-term: "Fundamental period" + alias "T"
+- ana-seismic-analysis-term: "Importance factor" + alias "I"
+- ana-seismic-analysis-term: "Distribution exponent k" + alias "k"
+- ana-seismic-analysis-term: + answer "Seismic force-resisting system" [T1] aliases "SFRS", "lateral force resisting system", "LFRS" — The system that resists seismic forces.
+- ana-seismic-analysis-term: + answer "Peak ground acceleration" [T2] aliases "PGA", "PGAM" — Maximum ground acceleration.
+- ana-seismic-analysis-term: + answer "Ductility" [T2] aliases "ductile" — Inelastic deformation capacity that R relies on.
+- ana-seismic-analysis-term: + answer "Damping ratio" [T2] aliases "damping", "5% damping", "viscous damping", "zeta" — Design spectra assume 5% damping.
+- ana-seismic-analysis-term: + answer "Natural frequency" [T2] aliases "frequency" — Inverse of the period.
+- ana-seismic-analysis-term: + answer "Mode shape" [T2] aliases "modes" — Deflected shape of each vibration mode.
+- ana-seismic-analysis-term: + answer "Modal response spectrum analysis" [T2] aliases "modal analysis", "MRSA", "modal response spectrum" — ASCE 7 dynamic analysis procedure.
+- ana-seismic-analysis-term: + answer "Risk category" [T2] aliases "occupancy category" — Sets the importance factor.
+- ana-seismic-analysis-term: + answer "Story shear" [T2] aliases "Vx" — Shear at each level.
+- ana-seismic-analysis-term: + answer "Vertical irregularity" [T2] aliases "vertical structural irregularity" — ASCE 7 Table 12.3-2.
+- ana-seismic-analysis-term: + answer "Horizontal irregularity" [T2] aliases "plan irregularity", "horizontal structural irregularity" — ASCE 7 Table 12.3-1.
+- ana-seismic-analysis-term: + answer "Center of mass" [T2] aliases "CM", "COM", "centre of mass" — Where the story inertia force acts.
+- ana-seismic-analysis-term: + answer "Center of rigidity" [T2] aliases "center of stiffness", "CR", "centre of rigidity" — Center of the story's lateral stiffness.
+- ana-seismic-analysis-term: + answer "Response history analysis" [T3] aliases "time history analysis", "time history", "nonlinear response history analysis", "NLRHA" — Analysis with ground motion records.
+- ana-seismic-analysis-term: + answer "Modal mass participation" [T3] aliases "mass participation", "mass participation ratio" — Enough modes for 90-100% of the mass.
+- ana-seismic-analysis-term: + answer "SRSS" [T3] aliases "square root sum of squares" — Modal combination rule.
+- ana-seismic-analysis-term: + answer "CQC" [T3] aliases "complete quadratic combination" — Modal combination rule for closely spaced modes.
+- ana-seismic-analysis-term: + answer "Story force" [T3] aliases "Fx", "lateral seismic force at level x", "floor force" — Base shear distributed to level x.
+- ana-seismic-analysis-term: + answer "Ct" [T3] aliases "period parameter Ct", "Ct and x" — Coefficient in Ta = Ct hn^x.
+- ana-seismic-analysis-term: + answer "Cu" [T3] aliases "upper limit coefficient", "coefficient for upper limit on period" — Cap on the computed period.
+- ana-seismic-analysis-term: + answer "Inherent torsion" [T3] aliases "inherent torsional moment", "Mt" — From the offset of mass and rigidity.
+- ana-seismic-analysis-term: + answer "Eccentricity" [T3] aliases "5% eccentricity", "accidental eccentricity" — Mass offset used for accidental torsion.
+- ana-seismic-analysis-term: + answer "P-delta effects" [T3] aliases "P-delta" — ASCE 7 12.8.7 stability check.
+- ana-seismic-analysis-term: + answer "Base isolation" [T3] aliases "seismic isolation", "base isolated" — Isolators decouple the building from the ground.
+- ana-seismic-analysis-term: + answer "Allowable story drift" [T3] aliases "allowable drift", "drift limit" — ASCE 7 Table 12.12-1 limits.
+- ana-seismic-analysis-term: + answer "Shear wave velocity" [T3] aliases "vs30", "vs" — Sets site class.
+- ana-seismic-analysis-term: + answer "Design earthquake" [T3] aliases "DE" — Two-thirds of the MCER.
+- ana-seismic-analysis-term: + answer "Strong column-weak beam" [T3] aliases "SCWB" — Hinges form in beams, not columns.
+- ana-seismic-analysis-term: + answer "Hysteresis loop" [T4] aliases "hysteresis", "hysteretic damping" — Force-displacement loop under cyclic loading.
+- ana-seismic-analysis-term: + answer "Capacity design" [T4] aliases "capacity-based design" — Protect brittle elements by designing ductile fuses.
+- ana-seismic-analysis-term: + answer "hn" [T4] aliases "structural height" — Height used in Ta.
+- ana-seismic-analysis-term: + answer "Nonparallel system irregularity" [T5] aliases "nonparallel systems" — Horizontal irregularity Type 5.
+- ana-nonlinearity-source: "Foundation uplift" + alias "lift-off"
+- ana-nonlinearity-source: "Creep" + alias "time-dependent behavior"
+- ana-nonlinearity-source: + answer "Contact nonlinearity" [T2] aliases "boundary nonlinearity", "changing boundary conditions", "boundary condition nonlinearity", "contact problems" — Surfaces that touch, separate or slide.
+- ana-nonlinearity-source: + answer "Base isolators" [T3] aliases "base isolation", "isolators", "isolation bearings", "lead-rubber bearings", "friction pendulum" — Bilinear isolation bearings.
+- ana-nonlinearity-source: + answer "Nonlinear dampers" [T3] aliases "dampers", "viscous dampers", "nonlinear viscous dampers" — Force proportional to velocity to a power under 1.
+- ana-nonlinearity-source: + answer "Nonlinear elastic material" [T3] aliases "nonlinear elastic", "hyperelastic", "hyperelasticity" — Curved but recoverable stress-strain behavior.
+- ana-nonlinearity-source: + answer "Large strains" [T3] aliases "finite strain" — Strains too big for small-strain measures.
+- ana-nonlinearity-source: + answer "Damage" [T3] aliases "damage mechanics", "continuum damage", "damage plasticity" — Stiffness loss from microcracking.
+- ana-nonlinearity-source: + answer "Pounding" [T4] aliases "impact", "building pounding" — Adjacent structures colliding.
+- ana-nonlinearity-source: + answer "Strain rate effects" [T4] aliases "strain rate", "rate dependence", "viscoplasticity" — Strength rises under fast loading (blast, impact).
+- ana-nonlinearity-source: + answer "Temperature-dependent properties" [T4] aliases "temperature", "elevated temperature", "fire" — Stiffness and strength fall with heat.
+- ana-nonlinearity-source: + answer "Residual stresses" [T4] — Cause early, gradual yielding in steel members.
+- ana-progressive-collapse: "Alternate load path" + alias "load redistribution", "redistribution"
+- ana-progressive-collapse: "Tie forces" + alias "tying", "ties", "peripheral ties", "internal ties", "vertical ties"
+- ana-progressive-collapse: "Column removal" + alias "corner column removal"
+- ana-progressive-collapse: "Ductility" + alias "ductile detailing"
+- ana-progressive-collapse: "Robustness" + alias "collapse resistance"
+- ana-progressive-collapse: + answer "Blast loading" [T2] aliases "blast", "explosion", "blast load", "explosive loading", "gas explosion" — A classic initiating event.
+- ana-progressive-collapse: + answer "Local damage" [T2] aliases "local failure", "initial local failure", "initiating event" — The initial failure that may spread.
+- ana-progressive-collapse: + answer "World Trade Center" [T2] aliases "WTC", "Twin Towers", "9/11", "WTC 7", "World Trade Center 7" — WTC 1, 2 and 7 collapses (2001).
+- ana-progressive-collapse: + answer "Abnormal loads" [T3] aliases "abnormal loading", "extreme events", "extreme loads" — Loads outside normal design, such as blast or impact.
+- ana-progressive-collapse: + answer "Vehicle impact" [T3] aliases "vehicular collision", "vehicle collision" — Initiating event for column loss.
+- ana-progressive-collapse: + answer "Fire" [T3] aliases "fire-induced collapse" — Initiating event (e.g. WTC 7, Plasco).
+- ana-progressive-collapse: + answer "Sampoong Department Store" [T3] aliases "Sampoong" — Seoul, 1995; punching shear progressed into collapse.
+- ana-progressive-collapse: + answer "Rana Plaza" [T3] aliases "Savar building collapse" — Bangladesh, 2013.
+- ana-progressive-collapse: + answer "Skyline Plaza" [T4] aliases "Skyline Towers", "Bailey's Crossroads" — Fairfax County, Virginia, 1973; collapse during construction.
+- ana-progressive-collapse: + answer "L'Ambiance Plaza" [T4] aliases "L'Ambiance" — Bridgeport, Connecticut, 1987 lift-slab collapse.
+- ana-progressive-collapse: + answer "Debris impact" [T4] aliases "debris loading", "falling debris" — Debris from upper floors overloads floors below.
+- ana-progressive-collapse: + answer "Hotel New World" [T5] aliases "Lian Yak Building" — Singapore, 1986.

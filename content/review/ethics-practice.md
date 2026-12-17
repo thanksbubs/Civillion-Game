@@ -71,3 +71,33 @@ Verified:
 - Spot check: "Diplomate, Coastal Engineer" (ACOPNE) and the 2023 D-to-BC rename: https://www.asce.org/publications-and-news/civil-engineering-source/article/2023/08/24/are-you-a-board-certified-civil-engineer-your-career-and-projects-success-may-depend-on-it
 - Spot check: "Safe harbor rate" (FHWA/state DOT safe harbor indirect cost rate): https://www.govinfo.gov/content/pkg/FR-2019-06-21/html/2019-13241.htm
 - Spot check: "Unpaid child support" (42 U.S.C. 666(a), PRWORA license suspension): https://www.ncsl.org/research/human-services/license-restrictions-for-failure-to-pay-child-support.aspx
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 305 added answers and 155 aliases added to existing answers (plus the aliases on the new answers): 5 answers cut, 0 retiered, 15 aliases cut, 2 notes added. Alias cuts that the matcher would still have reached through a partial match on another alias were not made.
+
+- `eth-license-credential` / "NCEES Record": cut. A compiled record used for comity, not a license or credential.
+- `eth-ethical-issue` / "Undisclosed financial interest": cut. Duplicates the existing "Conflict of interest".
+- `eth-ethics-case-study` / "Silver Bridge collapse": cut. A technical failure (undetectable eyebar crack) with no recognised ethics dimension.
+- `eth-ethics-case-study` / "Kemper Arena": cut. A technical failure (hanger bolt fatigue, ponding) not taught as an ethics case.
+- `eth-dispute-resolution` / "Change order": cut. The document that records a negotiated outcome, not a way to resolve a dispute.
+- `eth-license-credential` / "Six Sigma Green Belt": cut alias "Black Belt". A different credential from the Green Belt.
+- `eth-ethical-issue` / "Billing fraud": cut alias "embezzlement". Embezzlement is a different offence from billing fraud.
+- `eth-ethical-issue` / "Discrimination": cut alias "nepotism". Nepotism is not discrimination.
+- `eth-ethical-issue` / "Discrimination": cut alias "favoritism". Favoritism is not discrimination.
+- `eth-ethical-issue` / "Intellectual property theft": cut alias "IP". Bare abbreviation names the property, not the theft.
+- `eth-ethical-issue` / "Disparaging other engineers": cut alias "supplanting another engineer". Supplanting is a separate issue from disparaging.
+- `eth-ethical-issue` / "Forced labor": cut alias "human rights". Too broad for forced labor.
+- `eth-soft-skill` / "Professionalism": cut alias "respect". Not a synonym for professionalism.
+- `eth-project-stakeholder` / "Transit agency": cut alias "FTA". FTA is a federal funding agency, not a transit agency.
+- `eth-project-stakeholder` / "Transit agency": cut alias "Federal Transit Administration". Federal funding agency, not a transit agency.
+- `eth-nspe-code-duty` / "Truthful public statements": cut alias "expert testimony". Testifying is not itself a Code duty; the duty is to be objective and truthful.
+- `eth-nspe-code-duty` / "Conduct yourself honorably": cut alias "integrity". Too vague to award a specific Code duty.
+- `eth-nspe-code-duty` / "Seal only your own work": cut alias "responsible charge". Licensure-law term; the Code's wording is "direction and control".
+- `eth-contract-element-clause` / "Non-solicitation clause": cut alias "non-compete". A non-compete is a different restriction from non-solicitation.
+- `eth-contract-element-clause` / "Non-solicitation clause": cut alias "noncompete clause". Same reason as "non-compete".
+- `eth-license-credential` / "QSD": note set to "California Construction General Permit credential." State-specific credential; note added.
+- `eth-license-credential` / "QSP": note set to "California Construction General Permit credential." State-specific credential; note added.
+
+### Answer-gap pass: owner follow-ups
+- eth-license-credential: split "OSHA 10" off OSHA 30 card into its own answer **OSHA 10 card** [T1]; they are different Outreach cards (10-hour entry level, 30-hour supervisory).
+- eth-ethical-issue: added alias "financial interest" to Conflict of interest, since the cut "Undisclosed financial interest" left that input scoring nothing.

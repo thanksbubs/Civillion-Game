@@ -48,3 +48,20 @@ Verified:
 - Spot check: "Lami's theorem" (each force proportional to the sine of the angle between the other two): https://en.wikipedia.org/wiki/Lami%27s_theorem
 - Spot check: "Williot diagram" (graphical truss displacement construction): https://en.wikipedia.org/wiki/Williot_diagram
 - Spot check: "Bow's notation" (Robert Bow, 1873): https://structurae.net/en/persons/robert-bow
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 120 added answers and 147 added aliases (on existing and new answers): 0 answers cut, 0 retiered, 5 aliases cut, 3 notes rewritten.
+
+- sta-type-support-connection-statics, "Simple support": note rewritten. The old note described a simply supported beam (pin plus roller), not the support itself.
+- sta-force-load-draw-free-body, "Thermal load": cut alias "thermal stress force". It is not a real term, and a stress is not a force.
+- sta-frame-machine-analyze-statics, "Balanced-arm lamp": cut alias "desk lamp". Most desk lamps are not balanced-arm frames, and the alias handed a T5 to a generic guess.
+- sta-real-world-structure-could-model, "Geodesic dome": cut alias "dome". Masonry, concrete and shell domes are not trusses.
+- sta-real-world-structure-could-model, "Pipe bridge": cut alias "pipe rack". Pipe racks are usually moment frames across and braced frames along their length, not trusses.
+- sta-term-truss-analysis, "Pratt truss" / "Howe truss": notes reworded ("slope down toward midspan" / "slope down toward the supports"). "Toward/away from midspan" did not say which way the slope ran.
+- sta-mechanism-linkage-kinematics, "Walschaerts valve gear": cut alias "Stephenson valve gear". It is a different valve gear.
+
+Kept after checking: "Bailey bridge" (portable prefabricated truss bridge, British, 1940–41: https://en.wikipedia.org/wiki/Bailey_bridge) and "Sydney Harbour Bridge" ("The arch is composed of two 28-panel arch trusses": https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge).
+
+### Answer-gap pass: owner follow-ups
+- sta-force-load-draw-free-body: added **Centripetal force** [T1] with a note that it is the net inward force (kinetic diagram), not an extra force. Without it, "centripetal force" fuzzed to Centrifugal force [T5], giving the top tier to a common slip.
+- sta-check-overturning-sliding: Bookshelf T4 → T2 and Vending machine T4 → T3, so they sit nearer the new Crate/refrigerator answer [T1]; furniture tip-over is a familiar check, not a deep cut.

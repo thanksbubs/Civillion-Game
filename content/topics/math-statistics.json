@@ -137,6 +137,31 @@
           ]
         },
         {
+          "name": "Sum",
+          "tier": 2,
+          "aliases": [
+            "total",
+            "sum of values"
+          ]
+        },
+        {
+          "name": "Frequency",
+          "tier": 2,
+          "aliases": [
+            "frequency count",
+            "absolute frequency"
+          ]
+        },
+        {
+          "name": "Proportion",
+          "tier": 2,
+          "aliases": [
+            "percentage",
+            "relative frequency",
+            "percent"
+          ]
+        },
+        {
           "name": "Harmonic mean",
           "tier": 3,
           "aliases": [
@@ -147,7 +172,8 @@
           "name": "Mean absolute deviation",
           "tier": 3,
           "aliases": [
-            "average absolute deviation"
+            "average absolute deviation",
+            "MAD"
           ]
         },
         {
@@ -202,6 +228,28 @@
           ]
         },
         {
+          "name": "Correlation coefficient",
+          "tier": 3,
+          "aliases": [
+            "correlation",
+            "r"
+          ]
+        },
+        {
+          "name": "Quantile",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Moving average",
+          "tier": 3,
+          "aliases": [
+            "running average",
+            "rolling average",
+            "rolling mean"
+          ]
+        },
+        {
           "name": "Median absolute deviation",
           "tier": 4,
           "aliases": [
@@ -236,6 +284,11 @@
             "SS",
             "sum of squared deviations"
           ]
+        },
+        {
+          "name": "Quintile",
+          "tier": 3,
+          "aliases": []
         },
         {
           "name": "L-moments",
@@ -342,14 +395,53 @@
           "name": "Definite integral",
           "tier": 1,
           "aliases": [
-            "definite integration"
+            "definite integration",
+            "area under the curve"
+          ]
+        },
+        {
+          "name": "Continuity",
+          "tier": 1,
+          "aliases": [
+            "continuous",
+            "continuous function"
+          ]
+        },
+        {
+          "name": "Rate of change",
+          "tier": 1,
+          "aliases": [
+            "instantaneous rate of change"
+          ]
+        },
+        {
+          "name": "Tangent line",
+          "tier": 1,
+          "aliases": [
+            "slope of tangent line"
+          ]
+        },
+        {
+          "name": "Constant of integration",
+          "tier": 1,
+          "aliases": [
+            "+C"
+          ]
+        },
+        {
+          "name": "Taylor series",
+          "tier": 1,
+          "aliases": [
+            "Taylor expansion",
+            "Taylor polynomial"
           ]
         },
         {
           "name": "Integration by parts",
           "tier": 2,
           "aliases": [
-            "by parts"
+            "by parts",
+            "IBP"
           ]
         },
         {
@@ -379,7 +471,12 @@
           "tier": 2,
           "aliases": [
             "maxima and minima",
-            "max min problems"
+            "max min problems",
+            "local max",
+            "local maximum",
+            "local minimum",
+            "extrema",
+            "relative extrema"
           ]
         },
         {
@@ -401,6 +498,69 @@
           "tier": 2,
           "aliases": [
             "power rule of differentiation"
+          ]
+        },
+        {
+          "name": "Differentiability",
+          "tier": 2,
+          "aliases": [
+            "differentiable"
+          ]
+        },
+        {
+          "name": "Differential",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Linear approximation",
+          "tier": 2,
+          "aliases": [
+            "linearization",
+            "tangent line approximation"
+          ]
+        },
+        {
+          "name": "Arc length",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Average value of a function",
+          "tier": 2,
+          "aliases": [
+            "average value",
+            "mean value of a function"
+          ]
+        },
+        {
+          "name": "Maclaurin series",
+          "tier": 2,
+          "aliases": [
+            "Maclaurin"
+          ]
+        },
+        {
+          "name": "Convergence",
+          "tier": 2,
+          "aliases": [
+            "convergent",
+            "convergence test",
+            "series convergence"
+          ]
+        },
+        {
+          "name": "Newton's method",
+          "tier": 2,
+          "aliases": [
+            "Newton-Raphson"
+          ]
+        },
+        {
+          "name": "Gradient",
+          "tier": 2,
+          "aliases": [
+            "gradient vector"
           ]
         },
         {
@@ -472,6 +632,49 @@
           ]
         },
         {
+          "name": "Surface area of revolution",
+          "tier": 3,
+          "aliases": [
+            "surface of revolution"
+          ]
+        },
+        {
+          "name": "Logarithmic differentiation",
+          "tier": 3,
+          "aliases": [
+            "log differentiation"
+          ]
+        },
+        {
+          "name": "Ratio test",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Jacobian",
+          "tier": 3,
+          "aliases": [
+            "Jacobian determinant"
+          ]
+        },
+        {
+          "name": "Lagrange multipliers",
+          "tier": 3,
+          "aliases": [
+            "method of Lagrange multipliers"
+          ]
+        },
+        {
+          "name": "Euler's method",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Infinitesimal",
+          "tier": 3,
+          "aliases": []
+        },
+        {
           "name": "Rolle's theorem",
           "tier": 4,
           "aliases": [
@@ -520,7 +723,8 @@
           "aliases": [
             "disk method",
             "washer method",
-            "shell method"
+            "shell method",
+            "volume of revolution"
           ]
         },
         {
@@ -577,7 +781,10 @@
           "name": "Pythagorean identity",
           "tier": 1,
           "aliases": [
-            "sin squared plus cos squared"
+            "sin squared plus cos squared",
+            "sin^2 + cos^2 = 1",
+            "sin²θ + cos²θ = 1",
+            "1 + tan^2 = sec^2"
           ]
         },
         {
@@ -621,6 +828,14 @@
         {
           "name": "SOH CAH TOA",
           "tier": 1
+        },
+        {
+          "name": "Inverse trig functions",
+          "tier": 1,
+          "aliases": [
+            "inverse trig",
+            "inverse trigonometric functions"
+          ]
         },
         {
           "name": "Double-angle formula",
@@ -693,6 +908,13 @@
           ]
         },
         {
+          "name": "Hyperbolic functions",
+          "tier": 2,
+          "aliases": [
+            "hyperbolic trig functions"
+          ]
+        },
+        {
           "name": "Hyperbolic tangent",
           "tier": 3,
           "aliases": [
@@ -739,7 +961,10 @@
         },
         {
           "name": "Quotient identities",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "tan = sin/cos"
+          ]
         },
         {
           "name": "Sum-to-product formula",
@@ -903,8 +1128,17 @@
           "name": "Pyramid",
           "tier": 1,
           "aliases": [
-            "square pyramid"
+            "square pyramid",
+            "rectangular pyramid"
           ]
+        },
+        {
+          "name": "Prism",
+          "tier": 1,
+          "aliases": [
+            "right prism"
+          ],
+          "note": "Volume = base area × height."
         },
         {
           "name": "Parallelogram",
@@ -914,7 +1148,8 @@
           "name": "Ellipse",
           "tier": 2,
           "aliases": [
-            "elliptical area"
+            "elliptical area",
+            "oval"
           ]
         },
         {
@@ -922,7 +1157,8 @@
           "tier": 2,
           "aliases": [
             "cuboid",
-            "rectangular box"
+            "rectangular box",
+            "box"
           ]
         },
         {
@@ -967,6 +1203,15 @@
           ]
         },
         {
+          "name": "Hollow cylinder",
+          "tier": 2,
+          "aliases": [
+            "pipe",
+            "tube",
+            "cylindrical shell"
+          ]
+        },
+        {
           "name": "Circular sector",
           "tier": 3,
           "aliases": [
@@ -985,7 +1230,8 @@
           "name": "Annulus",
           "tier": 3,
           "aliases": [
-            "circular ring"
+            "circular ring",
+            "ring"
           ]
         },
         {
@@ -1043,6 +1289,20 @@
             "parabolic area"
           ],
           "note": "Area = 2/3 × base × height (Archimedes)."
+        },
+        {
+          "name": "Pentagon",
+          "tier": 3,
+          "aliases": [
+            "regular pentagon"
+          ]
+        },
+        {
+          "name": "Octagon",
+          "tier": 3,
+          "aliases": [
+            "regular octagon"
+          ]
         },
         {
           "name": "Parabolic spandrel",
@@ -1265,6 +1525,58 @@
           "aliases": []
         },
         {
+          "name": "Tree diagram",
+          "tier": 2,
+          "aliases": [
+            "probability tree",
+            "tree"
+          ]
+        },
+        {
+          "name": "Binomial coefficient",
+          "tier": 2,
+          "aliases": [
+            "binomial",
+            "binomial theorem"
+          ]
+        },
+        {
+          "name": "Dependent events",
+          "tier": 2,
+          "aliases": [
+            "dependence",
+            "dependent"
+          ]
+        },
+        {
+          "name": "Sampling with replacement",
+          "tier": 2,
+          "aliases": [
+            "with replacement",
+            "without replacement",
+            "sampling without replacement"
+          ]
+        },
+        {
+          "name": "Probability distribution",
+          "tier": 2,
+          "aliases": [
+            "distribution"
+          ]
+        },
+        {
+          "name": "Variance",
+          "tier": 2,
+          "aliases": [
+            "variance of a random variable"
+          ]
+        },
+        {
+          "name": "Standard deviation",
+          "tier": 2,
+          "aliases": []
+        },
+        {
           "name": "Probability density function",
           "tier": 3,
           "aliases": [
@@ -1328,6 +1640,13 @@
           "aliases": [
             "counting principle",
             "multiplication principle"
+          ]
+        },
+        {
+          "name": "Exceedance probability",
+          "tier": 3,
+          "aliases": [
+            "probability of exceedance"
           ]
         },
         {
@@ -1481,7 +1800,8 @@
           "tier": 1,
           "aliases": [
             "standard normal",
-            "z distribution"
+            "z distribution",
+            "z"
           ]
         },
         {
@@ -1616,7 +1936,9 @@
           "tier": 3,
           "aliases": [
             "GEV",
-            "generalized extreme value distribution"
+            "generalized extreme value distribution",
+            "extreme value",
+            "extreme value distribution"
           ]
         },
         {
@@ -1681,6 +2003,22 @@
           ]
         },
         {
+          "name": "Inverse Gaussian distribution",
+          "tier": 4,
+          "aliases": [
+            "inverse Gaussian",
+            "Wald distribution"
+          ]
+        },
+        {
+          "name": "Maxwell-Boltzmann distribution",
+          "tier": 4,
+          "aliases": [
+            "Maxwell-Boltzmann",
+            "Maxwell distribution"
+          ]
+        },
+        {
           "name": "Wakeby distribution",
           "tier": 5,
           "aliases": [
@@ -1712,6 +2050,13 @@
             "generalized logistic"
           ],
           "note": "Default distribution for annual-maximum floods in the UK Flood Estimation Handbook."
+        },
+        {
+          "name": "Dirichlet distribution",
+          "tier": 5,
+          "aliases": [
+            "Dirichlet"
+          ]
         }
       ]
     },
@@ -1732,7 +2077,8 @@
             "Student's t-test",
             "t",
             "Student",
-            "Student's test"
+            "Student's test",
+            "one-sample t-test"
           ]
         },
         {
@@ -1740,7 +2086,9 @@
           "tier": 0,
           "aliases": [
             "chi-squared test",
-            "chi square"
+            "chi square",
+            "chi-square test of independence",
+            "test of independence"
           ]
         },
         {
@@ -1762,7 +2110,9 @@
           "name": "F-test",
           "tier": 1,
           "aliases": [
-            "F"
+            "F",
+            "F-test for variances",
+            "variance ratio test"
           ]
         },
         {
@@ -1826,6 +2176,13 @@
           "aliases": [
             "independent t-test",
             "unpaired t-test"
+          ]
+        },
+        {
+          "name": "Goodness-of-fit test",
+          "tier": 2,
+          "aliases": [
+            "goodness of fit"
           ]
         },
         {
@@ -1898,6 +2255,24 @@
           ]
         },
         {
+          "name": "Correlation t-test",
+          "tier": 3,
+          "aliases": [
+            "correlation test",
+            "test for correlation",
+            "test for significance of correlation"
+          ],
+          "note": "Tests whether the population correlation coefficient is zero."
+        },
+        {
+          "name": "Spearman rank test",
+          "tier": 3,
+          "aliases": [
+            "Spearman",
+            "Spearman rank correlation test"
+          ]
+        },
+        {
           "name": "McNemar's test",
           "tier": 4,
           "aliases": [
@@ -1956,6 +2331,27 @@
             "Chauvenet"
           ],
           "note": "Classic rule for rejecting outliers from a set of lab measurements."
+        },
+        {
+          "name": "Likelihood ratio test",
+          "tier": 4,
+          "aliases": [
+            "LRT"
+          ]
+        },
+        {
+          "name": "Wald test",
+          "tier": 4,
+          "aliases": [
+            "Wald"
+          ]
+        },
+        {
+          "name": "Permutation test",
+          "tier": 4,
+          "aliases": [
+            "randomization test"
+          ]
         },
         {
           "name": "Lilliefors test",
@@ -2030,7 +2426,8 @@
             "Pearson product-moment correlation",
             "Pearson's r",
             "Pearson correlation",
-            "Pearson"
+            "Pearson",
+            "correlation"
           ]
         },
         {
@@ -2039,7 +2436,17 @@
           "aliases": [
             "best fit line",
             "trendline",
-            "regression line"
+            "regression line",
+            "y = mx + b",
+            "y = a + bx"
+          ]
+        },
+        {
+          "name": "Linear regression",
+          "tier": 0,
+          "aliases": [
+            "regression",
+            "simple linear regression"
           ]
         },
         {
@@ -2144,6 +2551,53 @@
           ]
         },
         {
+          "name": "Regression coefficients",
+          "tier": 2,
+          "aliases": [
+            "beta"
+          ]
+        },
+        {
+          "name": "Fitted value",
+          "tier": 2,
+          "aliases": [
+            "predicted value",
+            "y hat",
+            "ŷ"
+          ]
+        },
+        {
+          "name": "Interpolation",
+          "tier": 2,
+          "aliases": [
+            "interpolate"
+          ]
+        },
+        {
+          "name": "Confidence interval",
+          "tier": 2,
+          "aliases": [
+            "confidence band"
+          ]
+        },
+        {
+          "name": "Degrees of freedom",
+          "tier": 2,
+          "aliases": [
+            "df",
+            "DOF"
+          ]
+        },
+        {
+          "name": "Correlation vs. causation",
+          "tier": 2,
+          "aliases": [
+            "causation",
+            "correlation is not causation",
+            "correlation does not imply causation"
+          ]
+        },
+        {
           "name": "Spearman rank correlation",
           "tier": 3,
           "aliases": [
@@ -2204,6 +2658,49 @@
           "aliases": [
             "high leverage point"
           ]
+        },
+        {
+          "name": "Total sum of squares",
+          "tier": 3,
+          "aliases": [
+            "SST",
+            "SSTO"
+          ]
+        },
+        {
+          "name": "Regression sum of squares",
+          "tier": 3,
+          "aliases": [
+            "SSR",
+            "explained sum of squares"
+          ]
+        },
+        {
+          "name": "t-statistic",
+          "tier": 3,
+          "aliases": [
+            "t-test for slope"
+          ]
+        },
+        {
+          "name": "F-statistic",
+          "tier": 3,
+          "aliases": [
+            "F-test"
+          ]
+        },
+        {
+          "name": "Error term",
+          "tier": 3,
+          "aliases": [
+            "random error",
+            "disturbance term"
+          ]
+        },
+        {
+          "name": "Polynomial regression",
+          "tier": 3,
+          "aliases": []
         },
         {
           "name": "Cook's distance",
@@ -2322,7 +2819,9 @@
           "tier": 1,
           "aliases": [
             "alpha",
-            "level of significance"
+            "level of significance",
+            "statistical significance",
+            "statistically significant"
           ]
         },
         {
@@ -2340,7 +2839,8 @@
           "aliases": [
             "type 2 error",
             "false negative",
-            "beta error"
+            "beta error",
+            "beta"
           ]
         },
         {
@@ -2359,12 +2859,78 @@
           ]
         },
         {
+          "name": "Population",
+          "tier": 1,
+          "aliases": [
+            "population parameter"
+          ]
+        },
+        {
+          "name": "Sample",
+          "tier": 1,
+          "aliases": [
+            "sample statistic"
+          ]
+        },
+        {
+          "name": "Sample size",
+          "tier": 1,
+          "aliases": [
+            "n"
+          ]
+        },
+        {
+          "name": "Sample mean",
+          "tier": 1,
+          "aliases": [
+            "mean",
+            "x-bar"
+          ]
+        },
+        {
+          "name": "Standard deviation",
+          "tier": 1,
+          "aliases": [
+            "sample standard deviation",
+            "sigma"
+          ]
+        },
+        {
+          "name": "Normal distribution",
+          "tier": 1,
+          "aliases": [
+            "standard normal",
+            "z distribution"
+          ]
+        },
+        {
+          "name": "t-distribution",
+          "tier": 1,
+          "aliases": []
+        },
+        {
+          "name": "Sample variance",
+          "tier": 1,
+          "aliases": [
+            "variance",
+            "s squared"
+          ]
+        },
+        {
           "name": "Critical value",
           "tier": 2
         },
         {
           "name": "Test statistic",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "z score",
+            "t score",
+            "z value",
+            "t value",
+            "z statistic",
+            "t statistic"
+          ]
         },
         {
           "name": "Margin of error",
@@ -2418,6 +2984,27 @@
           "tier": 2,
           "aliases": [
             "point estimator"
+          ]
+        },
+        {
+          "name": "Estimator",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Fail to reject H0",
+          "tier": 2,
+          "aliases": [
+            "fail to reject",
+            "fail to reject the null"
+          ]
+        },
+        {
+          "name": "Chi-square distribution",
+          "tier": 2,
+          "aliases": [
+            "chi square",
+            "chi-squared distribution"
           ]
         },
         {
@@ -2636,6 +3223,22 @@
           ]
         },
         {
+          "name": "Nonlinear differential equation",
+          "tier": 1,
+          "aliases": [
+            "nonlinear",
+            "nonlinear ODE"
+          ]
+        },
+        {
+          "name": "Exponential growth and decay",
+          "tier": 1,
+          "aliases": [
+            "exponential growth",
+            "exponential decay"
+          ]
+        },
+        {
           "name": "General solution",
           "tier": 2
         },
@@ -2699,6 +3302,114 @@
           ]
         },
         {
+          "name": "Euler's method",
+          "tier": 2,
+          "aliases": [
+            "forward Euler"
+          ]
+        },
+        {
+          "name": "Runge-Kutta method",
+          "tier": 2,
+          "aliases": [
+            "Runge-Kutta",
+            "RK4"
+          ]
+        },
+        {
+          "name": "Numerical solution",
+          "tier": 2,
+          "aliases": [
+            "numerical methods"
+          ]
+        },
+        {
+          "name": "Slope field",
+          "tier": 2,
+          "aliases": [
+            "direction field"
+          ]
+        },
+        {
+          "name": "Damped harmonic oscillator",
+          "tier": 2,
+          "aliases": [
+            "mass-spring-damper",
+            "damped oscillator",
+            "spring-mass-damper"
+          ]
+        },
+        {
+          "name": "Damping ratio",
+          "tier": 2,
+          "aliases": [
+            "damping",
+            "zeta"
+          ]
+        },
+        {
+          "name": "Underdamped",
+          "tier": 2,
+          "aliases": [
+            "underdamped system"
+          ]
+        },
+        {
+          "name": "Overdamped",
+          "tier": 2,
+          "aliases": [
+            "overdamped system"
+          ]
+        },
+        {
+          "name": "Critically damped",
+          "tier": 2,
+          "aliases": [
+            "critical damping"
+          ]
+        },
+        {
+          "name": "Natural frequency",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Resonance",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Transient solution",
+          "tier": 2,
+          "aliases": [
+            "transient",
+            "transient response"
+          ]
+        },
+        {
+          "name": "Steady-state solution",
+          "tier": 2,
+          "aliases": [
+            "steady state",
+            "steady-state response"
+          ]
+        },
+        {
+          "name": "Superposition principle",
+          "tier": 2,
+          "aliases": [
+            "superposition"
+          ]
+        },
+        {
+          "name": "System of ODEs",
+          "tier": 2,
+          "aliases": [
+            "system of differential equations",
+            "coupled ODEs"
+          ]
+        },
+        {
           "name": "Heat equation",
           "tier": 3,
           "aliases": [
@@ -2747,6 +3458,79 @@
           "tier": 3,
           "aliases": [
             "Navier-Stokes"
+          ]
+        },
+        {
+          "name": "Finite difference method",
+          "tier": 3,
+          "aliases": [
+            "finite difference"
+          ]
+        },
+        {
+          "name": "Logistic equation",
+          "tier": 3,
+          "aliases": [
+            "logistic growth"
+          ]
+        },
+        {
+          "name": "Convolution",
+          "tier": 3,
+          "aliases": [
+            "convolution integral"
+          ]
+        },
+        {
+          "name": "Eigenfunction",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "State-space form",
+          "tier": 3,
+          "aliases": [
+            "state space"
+          ]
+        },
+        {
+          "name": "Autonomous equation",
+          "tier": 3,
+          "aliases": [
+            "autonomous"
+          ]
+        },
+        {
+          "name": "Stiff equation",
+          "tier": 3,
+          "aliases": [
+            "stiff ODE",
+            "stiff"
+          ]
+        },
+        {
+          "name": "Equilibrium solution",
+          "tier": 3,
+          "aliases": [
+            "equilibrium point"
+          ]
+        },
+        {
+          "name": "Heaviside step function",
+          "tier": 3,
+          "aliases": [
+            "unit step function",
+            "Heaviside",
+            "step function"
+          ]
+        },
+        {
+          "name": "Dirac delta function",
+          "tier": 3,
+          "aliases": [
+            "Dirac delta",
+            "delta function",
+            "unit impulse function"
           ]
         },
         {
@@ -2806,6 +3590,13 @@
             "biharmonic"
           ],
           "note": "∇⁴w = q/D governs thin-plate bending; ∇⁴φ = 0 governs the Airy stress function in 2D elasticity."
+        },
+        {
+          "name": "Phase plane",
+          "tier": 4,
+          "aliases": [
+            "phase portrait"
+          ]
         },
         {
           "name": "Mathieu equation",
@@ -2914,14 +3705,17 @@
           "aliases": [
             "nonsingular",
             "non-singular matrix",
-            "invertible"
+            "invertible",
+            "inverse matrix",
+            "inverse"
           ]
         },
         {
           "name": "Orthogonal matrix",
           "tier": 2,
           "aliases": [
-            "orthogonal"
+            "orthogonal",
+            "orthonormal matrix"
           ]
         },
         {
@@ -2968,6 +3762,38 @@
           ]
         },
         {
+          "name": "Coefficient matrix",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Mass matrix",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Rectangular matrix",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Row echelon form",
+          "tier": 2,
+          "aliases": [
+            "row echelon",
+            "echelon form",
+            "REF"
+          ]
+        },
+        {
+          "name": "Reduced row echelon form",
+          "tier": 2,
+          "aliases": [
+            "RREF",
+            "reduced row echelon"
+          ]
+        },
+        {
           "name": "Banded matrix",
           "tier": 3,
           "aliases": [
@@ -2993,7 +3819,8 @@
           "name": "Rotation matrix",
           "tier": 3,
           "aliases": [
-            "direction cosine matrix"
+            "direction cosine matrix",
+            "transformation matrix"
           ]
         },
         {
@@ -3037,6 +3864,57 @@
             "compliance matrix"
           ],
           "note": "Inverse of the stiffness matrix; the basis of the force (flexibility) method."
+        },
+        {
+          "name": "Damping matrix",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Scalar matrix",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Dense matrix",
+          "tier": 3,
+          "aliases": [
+            "dense",
+            "full matrix"
+          ]
+        },
+        {
+          "name": "Jacobian matrix",
+          "tier": 3,
+          "aliases": [
+            "Jacobian"
+          ]
+        },
+        {
+          "name": "Hessian matrix",
+          "tier": 3,
+          "aliases": [
+            "Hessian"
+          ]
+        },
+        {
+          "name": "Cofactor matrix",
+          "tier": 3,
+          "aliases": [
+            "matrix of cofactors"
+          ]
+        },
+        {
+          "name": "Elementary matrix",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Ill-conditioned matrix",
+          "tier": 3,
+          "aliases": [
+            "ill-conditioned"
+          ]
         },
         {
           "name": "Vandermonde matrix",
@@ -3095,6 +3973,23 @@
           "tier": 4,
           "aliases": [
             "Hessenberg"
+          ]
+        },
+        {
+          "name": "Adjugate matrix",
+          "tier": 4,
+          "aliases": [
+            "adjugate",
+            "classical adjoint",
+            "adjoint matrix"
+          ]
+        },
+        {
+          "name": "Positive semidefinite matrix",
+          "tier": 4,
+          "aliases": [
+            "positive semidefinite",
+            "PSD"
           ]
         },
         {
@@ -3203,6 +4098,22 @@
           ]
         },
         {
+          "name": "Vector addition",
+          "tier": 1,
+          "aliases": [
+            "addition",
+            "adding vectors",
+            "vector sum"
+          ]
+        },
+        {
+          "name": "Scalar multiplication",
+          "tier": 1,
+          "aliases": [
+            "scaling a vector"
+          ]
+        },
+        {
           "name": "Del operator",
           "tier": 2,
           "aliases": [
@@ -3259,6 +4170,40 @@
             "box product",
             "triple scalar product"
           ]
+        },
+        {
+          "name": "Vector subtraction",
+          "tier": 2,
+          "aliases": [
+            "subtraction",
+            "subtracting vectors"
+          ]
+        },
+        {
+          "name": "Right-hand rule",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Angle between vectors",
+          "tier": 2,
+          "aliases": [
+            "angle between two vectors"
+          ]
+        },
+        {
+          "name": "Orthogonality",
+          "tier": 2,
+          "aliases": [
+            "orthogonal",
+            "perpendicular vectors",
+            "orthogonal vectors"
+          ]
+        },
+        {
+          "name": "Vector field",
+          "tier": 2,
+          "aliases": []
         },
         {
           "name": "Vector triple product",
@@ -3341,6 +4286,33 @@
           ]
         },
         {
+          "name": "Parallel vectors",
+          "tier": 3,
+          "aliases": [
+            "parallel"
+          ]
+        },
+        {
+          "name": "Unit tangent vector",
+          "tier": 3,
+          "aliases": [
+            "tangent vector",
+            "unit tangent"
+          ]
+        },
+        {
+          "name": "Cauchy-Schwarz inequality",
+          "tier": 3,
+          "aliases": [
+            "Cauchy-Schwarz"
+          ]
+        },
+        {
+          "name": "Triangle inequality",
+          "tier": 3,
+          "aliases": []
+        },
+        {
           "name": "Helmholtz decomposition",
           "tier": 4,
           "aliases": [
@@ -3367,7 +4339,9 @@
           "tier": 4,
           "aliases": [
             "Frenet frame",
-            "TNB frame"
+            "TNB frame",
+            "binormal",
+            "binormal vector"
           ]
         },
         {
@@ -3435,7 +4409,8 @@
           "name": "Fourier series",
           "tier": 0,
           "aliases": [
-            "Fourier expansion"
+            "Fourier expansion",
+            "Fourier"
           ]
         },
         {
@@ -3540,6 +4515,15 @@
           ]
         },
         {
+          "name": "Inverse Fourier transform",
+          "tier": 2,
+          "aliases": [
+            "inverse Fourier",
+            "inverse FFT",
+            "IFFT"
+          ]
+        },
+        {
           "name": "Laurent series",
           "tier": 3,
           "aliases": [
@@ -3603,6 +4587,14 @@
           ]
         },
         {
+          "name": "Fibonacci sequence",
+          "tier": 3,
+          "aliases": [
+            "Fibonacci",
+            "Fibonacci series"
+          ]
+        },
+        {
           "name": "Mellin transform",
           "tier": 4,
           "aliases": [
@@ -3646,6 +4638,21 @@
           ]
         },
         {
+          "name": "Riemann zeta function",
+          "tier": 4,
+          "aliases": [
+            "zeta function",
+            "Riemann zeta"
+          ]
+        },
+        {
+          "name": "Frobenius series",
+          "tier": 4,
+          "aliases": [
+            "Frobenius"
+          ]
+        },
+        {
           "name": "Neumann series",
           "tier": 5,
           "aliases": [
@@ -3665,6 +4672,11 @@
           "aliases": [
             "Hadamard transform"
           ]
+        },
+        {
+          "name": "Dirichlet series",
+          "tier": 5,
+          "aliases": []
         }
       ]
     },
@@ -3727,7 +4739,11 @@
           "tier": 1,
           "aliases": [
             "left Riemann sum",
-            "right Riemann sum"
+            "right Riemann sum",
+            "left endpoint rule",
+            "right endpoint rule",
+            "left endpoint",
+            "right endpoint"
           ]
         },
         {
@@ -3806,6 +4822,15 @@
           ]
         },
         {
+          "name": "Average end area method",
+          "tier": 2,
+          "aliases": [
+            "average end area",
+            "end area method"
+          ],
+          "note": "Earthwork volume from cross-section areas: the trapezoidal rule in disguise."
+        },
+        {
           "name": "Romberg integration",
           "tier": 3,
           "aliases": [
@@ -3879,6 +4904,19 @@
           "aliases": [
             "Milne"
           ]
+        },
+        {
+          "name": "Prismoidal formula",
+          "tier": 3,
+          "aliases": [
+            "prismoidal"
+          ],
+          "note": "V = L(A1 + 4Am + A2)/6: Simpson's rule applied to earthwork."
+        },
+        {
+          "name": "Taylor series method",
+          "tier": 3,
+          "aliases": []
         },
         {
           "name": "Dormand-Prince",
@@ -3988,7 +5026,10 @@
           "aliases": [
             "i",
             "j",
-            "square root of negative one"
+            "square root of negative one",
+            "sqrt(-1)",
+            "square root of -1",
+            "√-1"
           ]
         },
         {
@@ -4040,7 +5081,10 @@
           "tier": 1,
           "aliases": [
             "Cartesian form",
-            "standard form"
+            "standard form",
+            "a + bi",
+            "a + jb",
+            "x + iy"
           ]
         },
         {
@@ -4049,6 +5093,22 @@
           "aliases": [
             "Argand diagram",
             "Argand plane"
+          ]
+        },
+        {
+          "name": "Complex addition",
+          "tier": 1,
+          "aliases": [
+            "addition",
+            "adding complex numbers"
+          ]
+        },
+        {
+          "name": "Complex multiplication",
+          "tier": 1,
+          "aliases": [
+            "multiplication",
+            "multiplying complex numbers"
           ]
         },
         {
@@ -4083,6 +5143,21 @@
         {
           "name": "Euler's identity",
           "tier": 2
+        },
+        {
+          "name": "Complex division",
+          "tier": 2,
+          "aliases": [
+            "division",
+            "dividing complex numbers"
+          ]
+        },
+        {
+          "name": "Complex roots",
+          "tier": 2,
+          "aliases": [
+            "complex conjugate roots"
+          ]
         },
         {
           "name": "Principal value",
@@ -4179,6 +5254,13 @@
           "note": "Conformal map that turns circles into airfoil shapes."
         },
         {
+          "name": "Laurent series",
+          "tier": 4,
+          "aliases": [
+            "Laurent expansion"
+          ]
+        },
+        {
           "name": "Riemann sphere",
           "tier": 5,
           "aliases": [
@@ -4260,13 +5342,55 @@
         },
         {
           "name": "Control group",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "control"
+          ]
         },
         {
           "name": "Sample size",
           "tier": 1,
           "aliases": [
             "sample sizes"
+          ]
+        },
+        {
+          "name": "Design of experiments",
+          "tier": 1,
+          "aliases": [
+            "DOE",
+            "experimental design"
+          ]
+        },
+        {
+          "name": "Treatment",
+          "tier": 1,
+          "aliases": [
+            "treatment group"
+          ]
+        },
+        {
+          "name": "Factor",
+          "tier": 1,
+          "aliases": [
+            "independent variable",
+            "input variable"
+          ]
+        },
+        {
+          "name": "Response variable",
+          "tier": 1,
+          "aliases": [
+            "dependent variable",
+            "response",
+            "output variable"
+          ]
+        },
+        {
+          "name": "Population",
+          "tier": 1,
+          "aliases": [
+            "target population"
           ]
         },
         {
@@ -4335,6 +5459,69 @@
           ]
         },
         {
+          "name": "Factor levels",
+          "tier": 2,
+          "aliases": [
+            "levels"
+          ]
+        },
+        {
+          "name": "Experimental unit",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Placebo",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Sampling bias",
+          "tier": 2,
+          "aliases": [
+            "bias",
+            "selection bias"
+          ]
+        },
+        {
+          "name": "Voluntary response sampling",
+          "tier": 2,
+          "aliases": [
+            "voluntary response",
+            "voluntary sampling",
+            "self-selected sample"
+          ]
+        },
+        {
+          "name": "Census",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "ANOVA",
+          "tier": 2,
+          "aliases": [
+            "analysis of variance"
+          ]
+        },
+        {
+          "name": "Main effect",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Observational study",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Randomized controlled trial",
+          "tier": 2,
+          "aliases": [
+            "RCT"
+          ]
+        },
+        {
           "name": "Randomized complete block design",
           "tier": 3,
           "aliases": [
@@ -4400,6 +5587,53 @@
           "tier": 3,
           "aliases": [
             "interaction"
+          ]
+        },
+        {
+          "name": "Nonresponse bias",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Matched pairs design",
+          "tier": 3,
+          "aliases": [
+            "matched pairs",
+            "paired design"
+          ]
+        },
+        {
+          "name": "One factor at a time",
+          "tier": 3,
+          "aliases": [
+            "OFAT"
+          ]
+        },
+        {
+          "name": "Monte Carlo sampling",
+          "tier": 3,
+          "aliases": [
+            "Monte Carlo",
+            "Monte Carlo simulation"
+          ]
+        },
+        {
+          "name": "Power analysis",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Grab sample",
+          "tier": 3,
+          "aliases": [
+            "grab sampling"
+          ]
+        },
+        {
+          "name": "Composite sampling",
+          "tier": 3,
+          "aliases": [
+            "composite sample"
           ]
         },
         {
@@ -4542,7 +5776,10 @@
           "name": "Fixed-point iteration",
           "tier": 1,
           "aliases": [
-            "successive substitution"
+            "successive substitution",
+            "iteration",
+            "iterative method",
+            "successive approximation"
           ]
         },
         {
@@ -4550,7 +5787,9 @@
           "tier": 1,
           "aliases": [
             "steepest descent",
-            "method of steepest descent"
+            "method of steepest descent",
+            "SGD",
+            "stochastic gradient descent"
           ]
         },
         {
@@ -4558,7 +5797,8 @@
           "tier": 1,
           "aliases": [
             "regula falsi",
-            "method of false position"
+            "method of false position",
+            "linear interpolation"
           ]
         },
         {
@@ -4566,6 +5806,14 @@
           "tier": 1,
           "aliases": [
             "Excel Goal Seek"
+          ]
+        },
+        {
+          "name": "Graphical method",
+          "tier": 1,
+          "aliases": [
+            "plotting",
+            "graphing"
           ]
         },
         {
@@ -4625,6 +5873,13 @@
           "aliases": [
             "exhaustive search",
             "grid search"
+          ]
+        },
+        {
+          "name": "Least squares",
+          "tier": 2,
+          "aliases": [
+            "method of least squares"
           ]
         },
         {
@@ -4704,6 +5959,31 @@
           ]
         },
         {
+          "name": "Hill climbing",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Dynamic programming",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Integer programming",
+          "tier": 3,
+          "aliases": [
+            "mixed-integer programming",
+            "MILP"
+          ]
+        },
+        {
+          "name": "Nonlinear programming",
+          "tier": 3,
+          "aliases": [
+            "NLP"
+          ]
+        },
+        {
           "name": "Halley's method",
           "tier": 4,
           "aliases": [
@@ -4756,6 +6036,18 @@
           "aliases": [
             "SQP"
           ]
+        },
+        {
+          "name": "Ant colony optimization",
+          "tier": 4,
+          "aliases": [
+            "ant colony"
+          ]
+        },
+        {
+          "name": "Tabu search",
+          "tier": 4,
+          "aliases": []
         },
         {
           "name": "Laguerre's method",
@@ -4824,6 +6116,13 @@
           ]
         },
         {
+          "name": "Reliability",
+          "tier": 0,
+          "aliases": [
+            "probability of survival"
+          ]
+        },
+        {
           "name": "Reliability index",
           "tier": 1,
           "aliases": [
@@ -4858,6 +6157,61 @@
           "tier": 1,
           "aliases": [
             "Monte Carlo"
+          ]
+        },
+        {
+          "name": "Load factor",
+          "tier": 1,
+          "aliases": [
+            "gamma factor"
+          ]
+        },
+        {
+          "name": "Resistance factor",
+          "tier": 1,
+          "aliases": [
+            "phi factor",
+            "strength reduction factor",
+            "φ"
+          ]
+        },
+        {
+          "name": "Resistance",
+          "tier": 1,
+          "aliases": [
+            "capacity",
+            "R"
+          ]
+        },
+        {
+          "name": "Load effect",
+          "tier": 1,
+          "aliases": [
+            "demand",
+            "load",
+            "S"
+          ]
+        },
+        {
+          "name": "Risk",
+          "tier": 1,
+          "aliases": [
+            "probability times consequence"
+          ]
+        },
+        {
+          "name": "Mean value",
+          "tier": 1,
+          "aliases": [
+            "mean",
+            "expected value"
+          ]
+        },
+        {
+          "name": "Standard deviation",
+          "tier": 1,
+          "aliases": [
+            "sigma"
           ]
         },
         {
@@ -4926,6 +6280,49 @@
             "event tree",
             "ETA"
           ]
+        },
+        {
+          "name": "Demand-capacity ratio",
+          "tier": 2,
+          "aliases": [
+            "D/C ratio",
+            "DCR",
+            "unity check"
+          ]
+        },
+        {
+          "name": "Uncertainty",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Failure mode",
+          "tier": 2,
+          "aliases": [
+            "mode of failure"
+          ]
+        },
+        {
+          "name": "Normal distribution",
+          "tier": 2,
+          "aliases": [
+            "Gaussian distribution"
+          ]
+        },
+        {
+          "name": "Lognormal distribution",
+          "tier": 2,
+          "aliases": [
+            "lognormal"
+          ]
+        },
+        {
+          "name": "ASD",
+          "tier": 2,
+          "aliases": [
+            "allowable stress design"
+          ],
+          "note": "Deterministic factor-of-safety method; LRFD swaps its single factor for reliability-calibrated load and resistance factors."
         },
         {
           "name": "First-order reliability method",
@@ -5000,6 +6397,36 @@
           ]
         },
         {
+          "name": "Aleatory uncertainty",
+          "tier": 3,
+          "aliases": [
+            "aleatory",
+            "inherent variability"
+          ]
+        },
+        {
+          "name": "Epistemic uncertainty",
+          "tier": 3,
+          "aliases": [
+            "epistemic",
+            "knowledge uncertainty"
+          ]
+        },
+        {
+          "name": "FMEA",
+          "tier": 3,
+          "aliases": [
+            "failure mode and effects analysis"
+          ]
+        },
+        {
+          "name": "Cumulative distribution function",
+          "tier": 3,
+          "aliases": [
+            "CDF"
+          ]
+        },
+        {
           "name": "Hasofer-Lind index",
           "tier": 4,
           "aliases": [
@@ -5066,6 +6493,13 @@
           "note": "Check each load at its lifetime max with the others at point-in-time values; the idea behind LRFD combinations."
         },
         {
+          "name": "Survival function",
+          "tier": 4,
+          "aliases": [
+            "reliability function"
+          ]
+        },
+        {
           "name": "Ditlevsen bounds",
           "tier": 5,
           "aliases": [
@@ -5125,6 +6559,11 @@
           ]
         },
         {
+          "name": "Control chart",
+          "tier": 0,
+          "aliases": []
+        },
+        {
           "name": "R chart",
           "tier": 1,
           "aliases": [
@@ -5163,6 +6602,27 @@
           "tier": 1,
           "aliases": [
             "CL"
+          ]
+        },
+        {
+          "name": "Quality control",
+          "tier": 1,
+          "aliases": [
+            "QC"
+          ]
+        },
+        {
+          "name": "Quality assurance",
+          "tier": 1,
+          "aliases": [
+            "QA"
+          ]
+        },
+        {
+          "name": "Defect",
+          "tier": 1,
+          "aliases": [
+            "nonconformity"
           ]
         },
         {
@@ -5214,6 +6674,70 @@
         {
           "name": "Run chart",
           "tier": 2
+        },
+        {
+          "name": "Specification limits",
+          "tier": 2,
+          "aliases": [
+            "USL",
+            "LSL",
+            "upper specification limit",
+            "lower specification limit",
+            "spec limits",
+            "tolerance"
+          ],
+          "note": "Set by the customer or spec, unlike control limits, which come from the process data."
+        },
+        {
+          "name": "Defective",
+          "tier": 2,
+          "aliases": [
+            "nonconforming unit"
+          ]
+        },
+        {
+          "name": "In control",
+          "tier": 2,
+          "aliases": [
+            "in statistical control",
+            "stable process"
+          ]
+        },
+        {
+          "name": "Acceptance sampling",
+          "tier": 2,
+          "aliases": [
+            "sampling plan",
+            "lot acceptance sampling"
+          ]
+        },
+        {
+          "name": "Check sheet",
+          "tier": 2,
+          "aliases": [
+            "tally sheet"
+          ]
+        },
+        {
+          "name": "Scatter diagram",
+          "tier": 2,
+          "aliases": [
+            "scatter plot"
+          ]
+        },
+        {
+          "name": "Flowchart",
+          "tier": 2,
+          "aliases": [
+            "process map"
+          ]
+        },
+        {
+          "name": "Total quality management",
+          "tier": 2,
+          "aliases": [
+            "TQM"
+          ]
         },
         {
           "name": "np chart",
@@ -5283,6 +6807,26 @@
           "aliases": [
             "out-of-control process"
           ]
+        },
+        {
+          "name": "Kaizen",
+          "tier": 3,
+          "aliases": [
+            "continuous improvement"
+          ]
+        },
+        {
+          "name": "Lean",
+          "tier": 3,
+          "aliases": [
+            "lean manufacturing",
+            "Lean Six Sigma"
+          ]
+        },
+        {
+          "name": "Stratification",
+          "tier": 3,
+          "aliases": []
         },
         {
           "name": "Rational subgroup",
@@ -5479,6 +7023,11 @@
           ]
         },
         {
+          "name": "Archimedes",
+          "tier": 1,
+          "aliases": []
+        },
+        {
           "name": "Cramer",
           "tier": 2,
           "aliases": [
@@ -5518,6 +7067,20 @@
           "tier": 2,
           "aliases": [
             "Carl Runge"
+          ]
+        },
+        {
+          "name": "Descartes",
+          "tier": 2,
+          "aliases": [
+            "René Descartes"
+          ]
+        },
+        {
+          "name": "Pascal",
+          "tier": 2,
+          "aliases": [
+            "Blaise Pascal"
           ]
         },
         {
@@ -5601,6 +7164,124 @@
           "note": "Published the t-test under the pen name \"Student\" while at Guinness."
         },
         {
+          "name": "Hamilton",
+          "tier": 3,
+          "aliases": [
+            "William Rowan Hamilton"
+          ]
+        },
+        {
+          "name": "d'Alembert",
+          "tier": 3,
+          "aliases": [
+            "Jean d'Alembert"
+          ]
+        },
+        {
+          "name": "Bessel",
+          "tier": 3,
+          "aliases": [
+            "Friedrich Bessel"
+          ]
+        },
+        {
+          "name": "Legendre",
+          "tier": 3,
+          "aliases": [
+            "Adrien-Marie Legendre"
+          ]
+        },
+        {
+          "name": "Weibull",
+          "tier": 3,
+          "aliases": [
+            "Waloddi Weibull"
+          ],
+          "note": "Swedish engineer and applied mathematician behind the Weibull distribution."
+        },
+        {
+          "name": "Fisher",
+          "tier": 3,
+          "aliases": [
+            "Ronald Fisher",
+            "R. A. Fisher"
+          ]
+        },
+        {
+          "name": "Castigliano",
+          "tier": 3,
+          "aliases": [
+            "Carlo Alberto Castigliano"
+          ]
+        },
+        {
+          "name": "Maxwell",
+          "tier": 3,
+          "aliases": [
+            "James Clerk Maxwell"
+          ],
+          "note": "The Maxwell-Betti reciprocal theorem of structural analysis."
+        },
+        {
+          "name": "Heron",
+          "tier": 3,
+          "aliases": [
+            "Hero of Alexandria",
+            "Heron of Alexandria"
+          ],
+          "note": "Heron's formula for a triangle's area from its three sides."
+        },
+        {
+          "name": "Rolle",
+          "tier": 3,
+          "aliases": [
+            "Michel Rolle"
+          ]
+        },
+        {
+          "name": "de Moivre",
+          "tier": 3,
+          "aliases": [
+            "Abraham de Moivre"
+          ]
+        },
+        {
+          "name": "Napier",
+          "tier": 3,
+          "aliases": [
+            "John Napier"
+          ]
+        },
+        {
+          "name": "Fibonacci",
+          "tier": 3,
+          "aliases": [
+            "Leonardo of Pisa"
+          ]
+        },
+        {
+          "name": "Boole",
+          "tier": 3,
+          "aliases": [
+            "George Boole"
+          ]
+        },
+        {
+          "name": "Venn",
+          "tier": 3,
+          "aliases": [
+            "John Venn"
+          ]
+        },
+        {
+          "name": "Navier",
+          "tier": 3,
+          "aliases": [
+            "Claude-Louis Navier"
+          ],
+          "note": "Civil engineer and mathematical physicist: Navier-Stokes equations, Navier's bending hypothesis."
+        },
+        {
           "name": "Galerkin",
           "tier": 4,
           "aliases": [
@@ -5658,6 +7339,179 @@
           "note": "Step function and operational calculus, the forerunner of Laplace-transform methods."
         },
         {
+          "name": "Fermat",
+          "tier": 4,
+          "aliases": [
+            "Pierre de Fermat"
+          ]
+        },
+        {
+          "name": "Betti",
+          "tier": 4,
+          "aliases": [
+            "Enrico Betti"
+          ]
+        },
+        {
+          "name": "Lamé",
+          "tier": 4,
+          "aliases": [
+            "Gabriel Lamé"
+          ]
+        },
+        {
+          "name": "Airy",
+          "tier": 4,
+          "aliases": [
+            "George Airy"
+          ],
+          "note": "The Airy stress function of plane elasticity."
+        },
+        {
+          "name": "Gumbel",
+          "tier": 4,
+          "aliases": [
+            "Emil Gumbel"
+          ]
+        },
+        {
+          "name": "Huygens",
+          "tier": 4,
+          "aliases": [
+            "Christiaan Huygens"
+          ]
+        },
+        {
+          "name": "Steiner",
+          "tier": 4,
+          "aliases": [
+            "Jakob Steiner"
+          ],
+          "note": "The parallel axis theorem is also called Steiner's theorem."
+        },
+        {
+          "name": "Schmidt",
+          "tier": 4,
+          "aliases": [
+            "Erhard Schmidt"
+          ]
+        },
+        {
+          "name": "Cayley",
+          "tier": 4,
+          "aliases": [
+            "Arthur Cayley"
+          ]
+        },
+        {
+          "name": "Hermite",
+          "tier": 4,
+          "aliases": [
+            "Charles Hermite"
+          ]
+        },
+        {
+          "name": "Laguerre",
+          "tier": 4,
+          "aliases": [
+            "Edmond Laguerre"
+          ]
+        },
+        {
+          "name": "Hilbert",
+          "tier": 4,
+          "aliases": [
+            "David Hilbert"
+          ]
+        },
+        {
+          "name": "Dirichlet",
+          "tier": 4,
+          "aliases": [
+            "Peter Gustav Lejeune Dirichlet"
+          ],
+          "note": "Dirichlet boundary conditions fix the value on the boundary."
+        },
+        {
+          "name": "Neumann",
+          "tier": 4,
+          "aliases": [
+            "Carl Neumann"
+          ],
+          "note": "Neumann boundary conditions fix the derivative on the boundary."
+        },
+        {
+          "name": "von Neumann",
+          "tier": 4,
+          "aliases": [
+            "John von Neumann"
+          ]
+        },
+        {
+          "name": "Wronski",
+          "tier": 4,
+          "aliases": [
+            "Hoene-Wroński"
+          ]
+        },
+        {
+          "name": "Frobenius",
+          "tier": 4,
+          "aliases": [
+            "Ferdinand Frobenius"
+          ]
+        },
+        {
+          "name": "Stirling",
+          "tier": 4,
+          "aliases": [
+            "James Stirling"
+          ]
+        },
+        {
+          "name": "Picard",
+          "tier": 4,
+          "aliases": [
+            "Émile Picard"
+          ]
+        },
+        {
+          "name": "Lyapunov",
+          "tier": 4,
+          "aliases": [
+            "Liapunov",
+            "Aleksandr Lyapunov"
+          ]
+        },
+        {
+          "name": "Weierstrass",
+          "tier": 4,
+          "aliases": [
+            "Karl Weierstrass"
+          ]
+        },
+        {
+          "name": "Bolzano",
+          "tier": 4,
+          "aliases": [
+            "Bernard Bolzano"
+          ]
+        },
+        {
+          "name": "Cotes",
+          "tier": 4,
+          "aliases": [
+            "Roger Cotes"
+          ]
+        },
+        {
+          "name": "Horner",
+          "tier": 4,
+          "aliases": [
+            "William George Horner"
+          ]
+        },
+        {
           "name": "Gram",
           "tier": 5,
           "aliases": [
@@ -5685,6 +7539,21 @@
           "aliases": [
             "Andrey Kolmogorov"
           ]
+        },
+        {
+          "name": "Sylvester",
+          "tier": 5,
+          "aliases": [
+            "James Joseph Sylvester"
+          ]
+        },
+        {
+          "name": "Courant",
+          "tier": 5,
+          "aliases": [
+            "Richard Courant"
+          ],
+          "note": "The Courant-Friedrichs-Lewy (CFL) condition for stable time steps."
         }
       ]
     }

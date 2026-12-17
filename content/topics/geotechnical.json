@@ -35,7 +35,11 @@
           "tier": 0,
           "aliases": [
             "slab foundation",
-            "monolithic slab"
+            "monolithic slab",
+            "slab",
+            "SOG",
+            "thickened edge slab",
+            "turndown slab"
           ]
         },
         {
@@ -56,13 +60,33 @@
           ]
         },
         {
+          "name": "End-bearing pile",
+          "tier": 1,
+          "aliases": [
+            "point bearing pile"
+          ],
+          "note": "Carries load mainly through the tip into a strong stratum."
+        },
+        {
+          "name": "Friction pile",
+          "tier": 1,
+          "aliases": [
+            "skin friction pile",
+            "floating pile"
+          ],
+          "note": "Carries load mainly through side resistance along the shaft."
+        },
+        {
           "name": "Drilled shaft",
           "tier": 2,
           "aliases": [
             "drilled pier",
             "caisson",
             "bored pile",
-            "CIDH pile"
+            "CIDH pile",
+            "CIDH",
+            "cast in drilled hole",
+            "pier foundation"
           ]
         },
         {
@@ -101,6 +125,17 @@
           "aliases": [
             "wood pile"
           ]
+        },
+        {
+          "name": "Stem wall foundation",
+          "tier": 2,
+          "aliases": [
+            "stem wall",
+            "stem wall footing",
+            "inverted T footing",
+            "T-shaped footing"
+          ],
+          "note": "Short foundation wall on a strip footing; common in houses."
         },
         {
           "name": "Pipe pile",
@@ -148,7 +183,8 @@
           "name": "Frost-protected shallow foundation",
           "tier": 3,
           "aliases": [
-            "FPSF"
+            "FPSF",
+            "frost-protected footing"
           ],
           "note": "Uses insulation to keep footing soil from freezing so footings can be shallower."
         },
@@ -158,7 +194,9 @@
           "aliases": [
             "CFA pile",
             "continuous flight auger pile",
-            "ACIP pile"
+            "ACIP pile",
+            "augercast",
+            "CFA"
           ],
           "note": "Grout or concrete pumped through a hollow-stem auger as it is withdrawn."
         },
@@ -174,8 +212,49 @@
           "name": "Pier and beam",
           "tier": 3,
           "aliases": [
-            "pier and beam foundation"
+            "pier and beam foundation",
+            "post and pier",
+            "pier and post"
           ]
+        },
+        {
+          "name": "Batter pile",
+          "tier": 3,
+          "aliases": [
+            "battered pile",
+            "raked pile",
+            "raker pile"
+          ],
+          "note": "Pile driven at an incline to resist lateral load."
+        },
+        {
+          "name": "Cast-in-place pile",
+          "tier": 3,
+          "aliases": [
+            "CIP pile",
+            "cast-in-situ pile",
+            "cast in place concrete pile"
+          ],
+          "note": "Concrete placed in a driven shell or drilled hole in its final position."
+        },
+        {
+          "name": "Stepped footing",
+          "tier": 3,
+          "aliases": [
+            "step footing",
+            "stepped wall footing"
+          ],
+          "note": "Footing that steps down along a sloping site."
+        },
+        {
+          "name": "Waffle slab foundation",
+          "tier": 3,
+          "aliases": [
+            "waffle slab",
+            "waffle raft",
+            "ribbed slab on grade"
+          ],
+          "note": "Slab on grade with a grid of stiffening ribs; used on expansive soils."
         },
         {
           "name": "Rubble trench foundation",
@@ -205,7 +284,9 @@
             "belled caisson",
             "underreamed pile",
             "bell pier",
-            "belled shaft"
+            "belled shaft",
+            "bell-bottom pier",
+            "bell bottom"
           ],
           "note": "Drilled shaft with an enlarged base to increase end bearing."
         },
@@ -252,7 +333,8 @@
           "name": "Rammed aggregate pier",
           "tier": 4,
           "aliases": [
-            "aggregate pier"
+            "aggregate pier",
+            "Geopier"
           ],
           "note": "Compacted stone columns built in lifts to reinforce soil under footings."
         },
@@ -264,6 +346,35 @@
             "screw displacement pile"
           ],
           "note": "Auger displaces soil laterally instead of removing it."
+        },
+        {
+          "name": "Machine foundation",
+          "tier": 4,
+          "aliases": [
+            "block foundation",
+            "equipment foundation"
+          ],
+          "note": "Massive block designed for vibrating equipment loads."
+        },
+        {
+          "name": "Ringwall foundation",
+          "tier": 4,
+          "aliases": [
+            "ring wall",
+            "ring footing",
+            "ring foundation",
+            "tank ringwall"
+          ],
+          "note": "Circular concrete wall under a storage tank shell."
+        },
+        {
+          "name": "Box caisson",
+          "tier": 4,
+          "aliases": [
+            "floating caisson",
+            "closed caisson"
+          ],
+          "note": "Closed-bottom box floated into place and sunk onto a prepared bed."
         },
         {
           "name": "Jacket foundation",
@@ -344,7 +455,12 @@
           "tier": 0,
           "aliases": [
             "cantilever retaining wall",
-            "cantilevered wall"
+            "cantilevered wall",
+            "L-shaped wall",
+            "L wall",
+            "inverted T wall",
+            "reinforced concrete wall",
+            "RC retaining wall"
           ]
         },
         {
@@ -384,7 +500,10 @@
           "aliases": [
             "soldier pile wall",
             "soldier piles",
-            "soldier beam and lagging"
+            "soldier beam and lagging",
+            "H-pile and lagging",
+            "timber lagging",
+            "king post wall"
           ]
         },
         {
@@ -409,7 +528,10 @@
           "aliases": [
             "modular block wall",
             "SRW",
-            "segmental block wall"
+            "segmental block wall",
+            "Allan Block",
+            "Keystone wall",
+            "Keystone block wall"
           ]
         },
         {
@@ -436,6 +558,26 @@
             "soil nailing",
             "soil nails"
           ]
+        },
+        {
+          "name": "Timber wall",
+          "tier": 2,
+          "aliases": [
+            "timber retaining wall",
+            "wood retaining wall",
+            "railroad tie wall",
+            "landscape timber wall"
+          ],
+          "note": "Treated timbers or ties stacked or post-supported; common in landscaping."
+        },
+        {
+          "name": "Basement wall",
+          "tier": 2,
+          "aliases": [
+            "foundation wall",
+            "basement retaining wall"
+          ],
+          "note": "Retains soil while braced by the floors; designed for at-rest pressure."
         },
         {
           "name": "Secant pile wall",
@@ -480,7 +622,11 @@
           "aliases": [
             "strutted excavation",
             "cross-lot bracing",
-            "internally braced"
+            "internally braced",
+            "rakers",
+            "raker bracing",
+            "raker shoring",
+            "struts and wales"
           ],
           "note": "Walls supported by struts and wales across the excavation."
         },
@@ -507,10 +653,23 @@
           "note": "Gravity wall of stone or block units."
         },
         {
+          "name": "Precast concrete wall",
+          "tier": 3,
+          "aliases": [
+            "precast wall",
+            "precast panel wall",
+            "precast modular wall",
+            "precast retaining wall"
+          ],
+          "note": "Factory-made concrete units, e.g., precast cantilever or modular gravity walls."
+        },
+        {
           "name": "Rockery",
           "tier": 4,
           "aliases": [
-            "rock wall"
+            "rock wall",
+            "boulder wall",
+            "boulder retaining wall"
           ],
           "note": "Stacked large boulders retaining a cut; an FHWA-recognized wall type."
         },
@@ -552,7 +711,8 @@
           "name": "Hydraulic shoring",
           "tier": 4,
           "aliases": [
-            "hydraulic trench shoring"
+            "hydraulic trench shoring",
+            "Speed Shore"
           ],
           "note": "Aluminum hydraulic cylinders bracing trench walls."
         },
@@ -581,6 +741,15 @@
             "GRS wall"
           ],
           "note": "Closely spaced geosynthetic layers; used in FHWA GRS-IBS abutments."
+        },
+        {
+          "name": "Jet grout wall",
+          "tier": 4,
+          "aliases": [
+            "jet grouted wall",
+            "jet grout columns"
+          ],
+          "note": "Overlapping jet-grouted soil-cement columns."
         },
         {
           "name": "Micropile wall",
@@ -663,7 +832,8 @@
           "tier": 1,
           "aliases": [
             "saturation",
-            "S"
+            "S",
+            "Sr"
           ]
         },
         {
@@ -671,7 +841,8 @@
           "tier": 1,
           "aliases": [
             "gamma d",
-            "dry density"
+            "dry density",
+            "rho d"
           ]
         },
         {
@@ -679,7 +850,8 @@
           "tier": 2,
           "aliases": [
             "Gs",
-            "specific gravity"
+            "specific gravity",
+            "G"
           ]
         },
         {
@@ -688,7 +860,10 @@
           "aliases": [
             "moist unit weight",
             "bulk unit weight",
-            "moist density"
+            "moist density",
+            "wet unit weight",
+            "wet density",
+            "bulk density"
           ]
         },
         {
@@ -740,21 +915,25 @@
           "name": "Weight of solids",
           "tier": 2,
           "aliases": [
-            "Ws"
+            "Ws",
+            "dry weight"
           ]
         },
         {
           "name": "Total volume",
           "tier": 2,
           "aliases": [
-            "V"
+            "V",
+            "Vt"
           ]
         },
         {
           "name": "Unit weight of water",
           "tier": 2,
           "aliases": [
-            "gamma w"
+            "gamma w",
+            "density of water",
+            "ρw"
           ],
           "note": "62.4 lb/ft3 or 9.81 kN/m3."
         },
@@ -805,14 +984,19 @@
           "name": "Total weight",
           "tier": 3,
           "aliases": [
-            "total mass"
+            "total mass",
+            "wet weight",
+            "moist weight",
+            "wet mass",
+            "Wt"
           ]
         },
         {
           "name": "Mass of solids",
           "tier": 3,
           "aliases": [
-            "Ms"
+            "Ms",
+            "dry mass"
           ]
         },
         {
@@ -847,6 +1031,16 @@
             "gamma d max"
           ],
           "note": "Peak of the Proctor compaction curve."
+        },
+        {
+          "name": "Weight of air",
+          "tier": 4,
+          "aliases": [
+            "Wa",
+            "mass of air",
+            "Ma"
+          ],
+          "note": "Taken as zero in the phase diagram."
         },
         {
           "name": "Specific volume",
@@ -901,7 +1095,8 @@
             "smooth-wheeled roller",
             "smooth drum",
             "steel drum roller",
-            "steamroller"
+            "steamroller",
+            "drum roller"
           ]
         },
         {
@@ -918,7 +1113,9 @@
           "aliases": [
             "vibratory plate compactor",
             "vibratory plate",
-            "plate tamper"
+            "plate tamper",
+            "whacker plate",
+            "wacker plate"
           ]
         },
         {
@@ -927,7 +1124,11 @@
           "aliases": [
             "rammer",
             "trench rammer",
-            "tamping rammer"
+            "tamping rammer",
+            "wacker",
+            "whacker",
+            "wacker packer",
+            "vibratory rammer"
           ]
         },
         {
@@ -935,7 +1136,9 @@
           "tier": 2,
           "aliases": [
             "vibratory drum roller",
-            "vibratory smooth drum"
+            "vibratory smooth drum",
+            "single drum roller",
+            "single drum vibratory roller"
           ]
         },
         {
@@ -1000,7 +1203,8 @@
           "tier": 3,
           "aliases": [
             "double drum roller",
-            "tandem drum roller"
+            "tandem drum roller",
+            "dual drum roller"
           ],
           "note": "Two steel drums; common on asphalt."
         },
@@ -1053,7 +1257,9 @@
           "aliases": [
             "dynamic compaction tamper",
             "tamper weight",
-            "pounder"
+            "pounder",
+            "dynamic compaction",
+            "dynamic compaction weight"
           ],
           "note": "Heavy crane-dropped weight used for dynamic compaction."
         },
@@ -1104,9 +1310,20 @@
           "tier": 4,
           "aliases": [
             "air tamper",
-            "backfill tamper"
+            "backfill tamper",
+            "pogo stick"
           ],
           "note": "Air-powered hand tamper."
+        },
+        {
+          "name": "Mechanical compactor",
+          "tier": 4,
+          "aliases": [
+            "automatic compactor",
+            "mechanical rammer",
+            "automatic Proctor compactor"
+          ],
+          "note": "Motorized lab rammer that ASTM D698/D1557 allow in place of the hand hammer."
         },
         {
           "name": "Harvard miniature compactor",
@@ -1220,7 +1437,10 @@
         },
         {
           "name": "Schist",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "shist"
+          ]
         },
         {
           "name": "Conglomerate",
@@ -1233,6 +1453,17 @@
             "anthracite",
             "bituminous coal",
             "lignite"
+          ]
+        },
+        {
+          "name": "Volcanic rock",
+          "tier": 2,
+          "aliases": [
+            "volcanic",
+            "extrusive rock",
+            "extrusive igneous rock",
+            "extrusive",
+            "lava rock"
           ]
         },
         {
@@ -1289,6 +1520,52 @@
           "note": "Metamorphic grade between slate and schist, with a silky sheen."
         },
         {
+          "name": "Plutonic rock",
+          "tier": 3,
+          "aliases": [
+            "plutonic",
+            "intrusive rock",
+            "intrusive igneous rock",
+            "intrusive"
+          ]
+        },
+        {
+          "name": "Clastic rock",
+          "tier": 3,
+          "aliases": [
+            "clastic",
+            "clastic sedimentary rock",
+            "detrital rock"
+          ]
+        },
+        {
+          "name": "Gypsum",
+          "tier": 3,
+          "aliases": [
+            "rock gypsum",
+            "alabaster"
+          ]
+        },
+        {
+          "name": "Travertine",
+          "tier": 2
+        },
+        {
+          "name": "Pegmatite",
+          "tier": 3
+        },
+        {
+          "name": "Soapstone",
+          "tier": 3,
+          "aliases": [
+            "steatite"
+          ]
+        },
+        {
+          "name": "Oil shale",
+          "tier": 3
+        },
+        {
           "name": "Diorite",
           "tier": 4,
           "note": "Intermediate intrusive rock, salt-and-pepper look."
@@ -1338,6 +1615,63 @@
           "note": "Evaporite rock; soluble, so a karst and subsidence concern."
         },
         {
+          "name": "Peridotite",
+          "tier": 4
+        },
+        {
+          "name": "Granodiorite",
+          "tier": 4
+        },
+        {
+          "name": "Syenite",
+          "tier": 4
+        },
+        {
+          "name": "Porphyry",
+          "tier": 4
+        },
+        {
+          "name": "Dacite",
+          "tier": 4
+        },
+        {
+          "name": "Amphibolite",
+          "tier": 4
+        },
+        {
+          "name": "Hornfels",
+          "tier": 4
+        },
+        {
+          "name": "Marl",
+          "tier": 4,
+          "aliases": [
+            "marlstone"
+          ]
+        },
+        {
+          "name": "Evaporite",
+          "tier": 4
+        },
+        {
+          "name": "Caliche",
+          "tier": 4,
+          "aliases": [
+            "calcrete"
+          ],
+          "note": "Calcium-carbonate-cemented layer common in arid soils of the US Southwest."
+        },
+        {
+          "name": "Trap rock",
+          "tier": 4,
+          "aliases": [],
+          "note": "Quarry and aggregate name for dark, fine-grained igneous rock such as basalt or diabase."
+        },
+        {
+          "name": "Laterite",
+          "tier": 4
+        },
+        {
           "name": "Komatiite",
           "tier": 5,
           "note": "Ultramafic volcanic rock, almost all Archean in age."
@@ -1366,6 +1700,51 @@
           "name": "Serpentinite",
           "tier": 5,
           "note": "Altered ultramafic rock; often weak and slide-prone."
+        },
+        {
+          "name": "Dunite",
+          "tier": 5
+        },
+        {
+          "name": "Trachyte",
+          "tier": 5
+        },
+        {
+          "name": "Eclogite",
+          "tier": 5
+        },
+        {
+          "name": "Migmatite",
+          "tier": 5
+        },
+        {
+          "name": "Argillite",
+          "tier": 5
+        },
+        {
+          "name": "Anorthosite",
+          "tier": 5
+        },
+        {
+          "name": "Tufa",
+          "tier": 5,
+          "note": "Porous limestone deposited from springs; not the volcanic tuff."
+        },
+        {
+          "name": "Banded iron formation",
+          "tier": 5,
+          "aliases": [
+            "BIF",
+            "iron formation"
+          ]
+        },
+        {
+          "name": "Diatomite",
+          "tier": 5
+        },
+        {
+          "name": "Mylonite",
+          "tier": 5
         }
       ]
     },
@@ -1385,7 +1764,9 @@
           "aliases": [
             "Standard Proctor",
             "Proctor compaction test",
-            "compaction test"
+            "compaction test",
+            "moisture-density relationship",
+            "moisture density test"
           ]
         },
         {
@@ -1396,7 +1777,12 @@
             "Atterberg",
             "liquid limit test",
             "plastic limit test",
-            "Casagrande cup"
+            "Casagrande cup",
+            "LL",
+            "PL",
+            "PI",
+            "plasticity index",
+            "plasticity index test"
           ]
         },
         {
@@ -1406,7 +1792,10 @@
             "gradation test",
             "grain size analysis",
             "particle size analysis",
-            "sieve test"
+            "sieve test",
+            "grain size distribution",
+            "particle size distribution",
+            "PSD"
           ]
         },
         {
@@ -1421,7 +1810,9 @@
           "name": "Direct shear test",
           "tier": 1,
           "aliases": [
-            "direct shear"
+            "direct shear",
+            "shear box",
+            "shear box test"
           ]
         },
         {
@@ -1438,7 +1829,10 @@
           "tier": 2,
           "aliases": [
             "constant head test",
-            "constant head"
+            "constant head",
+            "permeability test",
+            "hydraulic conductivity test",
+            "permeameter test"
           ]
         },
         {
@@ -1463,7 +1857,9 @@
           "tier": 2,
           "aliases": [
             "moisture content test",
-            "oven drying"
+            "oven drying",
+            "oven dry method",
+            "oven drying test"
           ]
         },
         {
@@ -1489,7 +1885,8 @@
             "UC test",
             "UCS",
             "UCS test",
-            "unconfined compression"
+            "unconfined compression",
+            "qu test"
           ]
         },
         {
@@ -1500,6 +1897,18 @@
             "CBR test"
           ],
           "note": "Penetration resistance relative to crushed stone; used for pavement subgrades."
+        },
+        {
+          "name": "Unit weight test",
+          "tier": 2,
+          "aliases": [
+            "unit weight",
+            "dry density test",
+            "dry unit weight",
+            "dry density",
+            "ring density"
+          ],
+          "note": "Density of an undisturbed tube or ring sample (e.g., ASTM D7263)."
         },
         {
           "name": "Fall cone test",
@@ -1525,7 +1934,11 @@
           "aliases": [
             "CU",
             "consolidated undrained",
-            "CU test"
+            "CU test",
+            "CIU",
+            "CIU test",
+            "CK0U",
+            "CAU"
           ],
           "note": "Consolidated, then sheared undrained with pore pressures measured."
         },
@@ -1543,7 +1956,9 @@
           "name": "Relative density test",
           "tier": 3,
           "aliases": [
-            "maximum and minimum index density"
+            "maximum and minimum index density",
+            "max min density",
+            "minimum and maximum density"
           ],
           "note": "Max/min index density tests for clean sands (ASTM D4253/D4254)."
         },
@@ -1561,7 +1976,8 @@
           "tier": 3,
           "aliases": [
             "laboratory vane",
-            "miniature vane"
+            "miniature vane",
+            "Torvane"
           ],
           "note": "Small vane rotated in a tube sample of soft clay."
         },
@@ -1578,9 +1994,92 @@
           "name": "Expansion index test",
           "tier": 3,
           "aliases": [
-            "EI test"
+            "EI test",
+            "EI"
           ],
           "note": "ASTM D4829 index for expansive soils."
+        },
+        {
+          "name": "Shrinkage limit test",
+          "tier": 3,
+          "aliases": [
+            "shrinkage limit",
+            "SL test"
+          ]
+        },
+        {
+          "name": "Minus No. 200 wash",
+          "tier": 3,
+          "aliases": [
+            "#200 wash",
+            "minus 200 wash",
+            "P200 wash",
+            "fines content",
+            "fines content test",
+            "percent fines"
+          ],
+          "note": "Amount of material finer than the No. 200 sieve by washing (ASTM D1140)."
+        },
+        {
+          "name": "Collapse test",
+          "tier": 3,
+          "aliases": [
+            "collapse potential",
+            "collapse potential test",
+            "collapse index"
+          ],
+          "note": "Wetting a loaded oedometer sample to measure collapse (ASTM D5333)."
+        },
+        {
+          "name": "Corrosivity testing",
+          "tier": 3,
+          "aliases": [
+            "corrosivity",
+            "corrosivity test",
+            "corrosion testing",
+            "corrosion series",
+            "soil corrosivity"
+          ],
+          "note": "pH, resistivity, sulfate and chloride tests used to rate corrosion risk."
+        },
+        {
+          "name": "Soil pH test",
+          "tier": 3,
+          "aliases": [
+            "pH",
+            "pH test",
+            "soil pH"
+          ]
+        },
+        {
+          "name": "Sulfate content test",
+          "tier": 3,
+          "aliases": [
+            "sulfate content",
+            "soluble sulfate",
+            "sulfate test",
+            "sulphate test"
+          ]
+        },
+        {
+          "name": "Soil resistivity test",
+          "tier": 3,
+          "aliases": [
+            "resistivity",
+            "soil resistivity",
+            "minimum resistivity",
+            "electrical resistivity test"
+          ]
+        },
+        {
+          "name": "LA abrasion test",
+          "tier": 3,
+          "aliases": [
+            "LA abrasion",
+            "Los Angeles abrasion",
+            "Los Angeles abrasion test"
+          ],
+          "note": "Rock and aggregate durability test, e.g., for riprap."
         },
         {
           "name": "Resonant column test",
@@ -1595,7 +2094,10 @@
           "tier": 4,
           "aliases": [
             "DSS",
-            "DSS test"
+            "DSS test",
+            "cyclic simple shear",
+            "cyclic DSS",
+            "CSS"
           ],
           "note": "Shears a laterally confined sample; mimics many field loading modes."
         },
@@ -1675,6 +2177,66 @@
           "note": "Continuous-loading consolidation test; much faster than incremental."
         },
         {
+          "name": "Chloride content test",
+          "tier": 4,
+          "aliases": [
+            "chloride content",
+            "chloride test"
+          ]
+        },
+        {
+          "name": "Soundness test",
+          "tier": 4,
+          "aliases": [
+            "soundness",
+            "sodium sulfate soundness",
+            "magnesium sulfate soundness"
+          ],
+          "note": "Sulfate soundness of rock or aggregate for durability."
+        },
+        {
+          "name": "Sand equivalent test",
+          "tier": 4,
+          "aliases": [
+            "sand equivalent",
+            "SE test"
+          ],
+          "note": "Measures the relative amount of clay-like fines (ASTM D2419)."
+        },
+        {
+          "name": "R-value test",
+          "tier": 4,
+          "aliases": [
+            "R-value",
+            "resistance value",
+            "Hveem stabilometer",
+            "stabilometer"
+          ],
+          "note": "Hveem stabilometer test of subgrade strength for pavement design."
+        },
+        {
+          "name": "Rock core compression test",
+          "tier": 4,
+          "aliases": [
+            "uniaxial compression",
+            "uniaxial compressive strength",
+            "rock UCS",
+            "rock core compression",
+            "unconfined compression of rock"
+          ]
+        },
+        {
+          "name": "Flexible wall permeability",
+          "tier": 4,
+          "aliases": [
+            "flexible wall permeameter",
+            "flexible-wall hydraulic conductivity",
+            "triaxial permeability",
+            "ASTM D5084"
+          ],
+          "note": "Hydraulic conductivity of fine-grained soil in a triaxial-style cell."
+        },
+        {
           "name": "Hollow cylinder test",
           "tier": 5,
           "aliases": [
@@ -1722,6 +2284,24 @@
             "Brazilian tensile test"
           ],
           "note": "Indirect tensile strength of a rock disk."
+        },
+        {
+          "name": "Linear shrinkage test",
+          "tier": 5,
+          "aliases": [
+            "linear shrinkage",
+            "bar linear shrinkage"
+          ]
+        },
+        {
+          "name": "Thermal resistivity test",
+          "tier": 5,
+          "aliases": [
+            "thermal resistivity",
+            "thermal needle probe",
+            "thermal conductivity test"
+          ],
+          "note": "Needle-probe test used for buried power cable design."
         }
       ]
     },
@@ -1740,7 +2320,9 @@
           "tier": 0,
           "aliases": [
             "SPT",
-            "standard penetration"
+            "standard penetration",
+            "N value",
+            "blow count"
           ]
         },
         {
@@ -1749,7 +2331,9 @@
           "aliases": [
             "CPT",
             "Dutch cone",
-            "cone penetrometer"
+            "cone penetrometer",
+            "cone test",
+            "cone sounding"
           ]
         },
         {
@@ -1766,14 +2350,17 @@
           "name": "Test pit",
           "tier": 1,
           "aliases": [
-            "test trench"
+            "test trench",
+            "pit"
           ]
         },
         {
           "name": "Sand cone test",
           "tier": 1,
           "aliases": [
-            "sand cone"
+            "sand cone",
+            "sand replacement test",
+            "sand replacement"
           ]
         },
         {
@@ -1782,7 +2369,19 @@
           "aliases": [
             "nuclear gauge",
             "nuclear density test",
-            "nuke gauge"
+            "nuke gauge",
+            "nuke"
+          ]
+        },
+        {
+          "name": "Site reconnaissance",
+          "tier": 1,
+          "aliases": [
+            "site visit",
+            "site recon",
+            "walkover survey",
+            "site walk",
+            "reconnaissance"
           ]
         },
         {
@@ -1860,6 +2459,45 @@
           ]
         },
         {
+          "name": "Desktop study",
+          "tier": 2,
+          "aliases": [
+            "desk study",
+            "background review",
+            "records review",
+            "desktop review"
+          ],
+          "note": "Review of existing maps, reports and records before fieldwork."
+        },
+        {
+          "name": "Geophysical survey",
+          "tier": 2,
+          "aliases": [
+            "geophysics",
+            "geophysical testing",
+            "geophysical methods"
+          ]
+        },
+        {
+          "name": "Percolation test",
+          "tier": 2,
+          "aliases": [
+            "perc test",
+            "perc"
+          ],
+          "note": "Field test for septic drain-field sizing."
+        },
+        {
+          "name": "Groundwater level measurement",
+          "tier": 2,
+          "aliases": [
+            "groundwater level",
+            "water level reading",
+            "water level measurement",
+            "depth to groundwater"
+          ]
+        },
+        {
           "name": "Flat dilatometer",
           "tier": 3,
           "aliases": [
@@ -1883,7 +2521,8 @@
           "tier": 3,
           "aliases": [
             "seismic refraction survey",
-            "refraction survey"
+            "refraction survey",
+            "refraction"
           ],
           "note": "Times first-arriving waves to map layers and depth to rock."
         },
@@ -1901,13 +2540,19 @@
           "tier": 3,
           "aliases": [
             "resistivity survey",
-            "resistivity"
+            "resistivity",
+            "ERT",
+            "electrical resistivity tomography"
           ]
         },
         {
           "name": "Slug test",
           "tier": 3,
-          "note": "Quick change in well water level to estimate hydraulic conductivity."
+          "note": "Quick change in well water level to estimate hydraulic conductivity.",
+          "aliases": [
+            "rising head test",
+            "falling head borehole test"
+          ]
         },
         {
           "name": "Dynamic cone penetrometer",
@@ -1940,6 +2585,69 @@
           "tier": 3,
           "aliases": [
             "hand auger boring"
+          ]
+        },
+        {
+          "name": "Infiltration test",
+          "tier": 3,
+          "aliases": [
+            "double ring infiltrometer",
+            "infiltrometer test",
+            "field infiltration test",
+            "double ring test"
+          ]
+        },
+        {
+          "name": "Pocket penetrometer",
+          "tier": 3,
+          "aliases": [
+            "pocket pen"
+          ]
+        },
+        {
+          "name": "Drive cylinder test",
+          "tier": 3,
+          "aliases": [
+            "drive cylinder",
+            "drive tube"
+          ],
+          "note": "In-place density by driving a thin-walled cylinder (ASTM D2937)."
+        },
+        {
+          "name": "Modified California sampler",
+          "tier": 3,
+          "aliases": [
+            "Mod Cal",
+            "California sampler",
+            "Cal sampler",
+            "California ring sampler"
+          ]
+        },
+        {
+          "name": "Direct push",
+          "tier": 3,
+          "aliases": [
+            "Geoprobe",
+            "direct push sampling",
+            "push probe"
+          ]
+        },
+        {
+          "name": "Geologic mapping",
+          "tier": 3,
+          "aliases": [
+            "geological mapping",
+            "field mapping"
+          ]
+        },
+        {
+          "name": "Aerial photo review",
+          "tier": 3,
+          "aliases": [
+            "aerial photos",
+            "aerial photography",
+            "aerial photographs",
+            "air photos"
           ]
         },
         {
@@ -2005,7 +2713,9 @@
           "tier": 4,
           "aliases": [
             "piezometer installation",
-            "observation well"
+            "observation well",
+            "monitoring well",
+            "vibrating wire piezometer"
           ],
           "note": "Measures groundwater pressure at a point."
         },
@@ -2027,6 +2737,124 @@
             "wash boring"
           ],
           "note": "Drilling with circulating drilling fluid to hold the hole open."
+        },
+        {
+          "name": "Seismic reflection",
+          "tier": 4,
+          "aliases": [
+            "seismic reflection survey",
+            "reflection survey"
+          ]
+        },
+        {
+          "name": "Torvane",
+          "tier": 4,
+          "aliases": [
+            "pocket vane",
+            "torvane test"
+          ]
+        },
+        {
+          "name": "Anchor load test",
+          "tier": 4,
+          "aliases": [
+            "anchor test",
+            "proof test",
+            "performance test",
+            "tieback test",
+            "soil nail test",
+            "verification test"
+          ],
+          "note": "Proof, performance or verification loading of tiebacks or soil nails."
+        },
+        {
+          "name": "Bidirectional load test",
+          "tier": 4,
+          "aliases": [
+            "O-cell",
+            "Osterberg cell",
+            "Osterberg load test"
+          ]
+        },
+        {
+          "name": "Lateral load test",
+          "tier": 4,
+          "aliases": [
+            "lateral pile load test"
+          ]
+        },
+        {
+          "name": "Pile integrity test",
+          "tier": 4,
+          "aliases": [
+            "PIT test",
+            "low strain integrity test",
+            "low strain test",
+            "sonic echo test"
+          ]
+        },
+        {
+          "name": "Crosshole sonic logging",
+          "tier": 4,
+          "aliases": [
+            "CSL"
+          ],
+          "note": "Ultrasonic test of drilled-shaft concrete between access tubes."
+        },
+        {
+          "name": "Settlement plate",
+          "tier": 4,
+          "aliases": [
+            "settlement monument",
+            "settlement monitoring",
+            "settlement platform"
+          ]
+        },
+        {
+          "name": "Falling weight deflectometer",
+          "tier": 4,
+          "aliases": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Field CBR",
+          "tier": 4,
+          "aliases": [
+            "in situ CBR",
+            "in-place CBR"
+          ]
+        },
+        {
+          "name": "Dynamic probing",
+          "tier": 4,
+          "aliases": [
+            "DPSH",
+            "DPL",
+            "dynamic probe",
+            "dynamic probe test"
+          ]
+        },
+        {
+          "name": "Piston sampler",
+          "tier": 4,
+          "aliases": [
+            "fixed piston sampler"
+          ]
+        },
+        {
+          "name": "Air rotary drilling",
+          "tier": 4,
+          "aliases": [
+            "air rotary"
+          ]
+        },
+        {
+          "name": "LiDAR survey",
+          "tier": 4,
+          "aliases": [
+            "LiDAR"
+          ]
         },
         {
           "name": "Becker penetration test",
@@ -2051,7 +2879,8 @@
           "tier": 5,
           "aliases": [
             "optical televiewer",
-            "acoustic televiewer"
+            "acoustic televiewer",
+            "borehole camera"
           ],
           "note": "Images the borehole wall to map rock fractures."
         },
@@ -2060,7 +2889,8 @@
           "tier": 5,
           "aliases": [
             "rotosonic",
-            "sonic coring"
+            "sonic coring",
+            "sonic"
           ],
           "note": "High-frequency vibration advances casing and gives continuous core."
         },
@@ -2069,9 +2899,103 @@
           "tier": 5,
           "aliases": [
             "PDA",
-            "high strain dynamic test"
+            "high strain dynamic test",
+            "dynamic load test",
+            "dynamic pile test",
+            "dynamic testing"
           ],
           "note": "Strain gauges and accelerometers on a pile during driving."
+        },
+        {
+          "name": "Thermal integrity profiling",
+          "tier": 5,
+          "aliases": [
+            "TIP"
+          ]
+        },
+        {
+          "name": "Statnamic test",
+          "tier": 5,
+          "aliases": [
+            "Statnamic",
+            "rapid load test"
+          ]
+        },
+        {
+          "name": "SASW",
+          "tier": 5,
+          "aliases": [
+            "spectral analysis of surface waves"
+          ]
+        },
+        {
+          "name": "ReMi",
+          "tier": 5,
+          "aliases": [
+            "refraction microtremor",
+            "microtremor survey"
+          ]
+        },
+        {
+          "name": "HVSR",
+          "tier": 5,
+          "aliases": [
+            "horizontal to vertical spectral ratio",
+            "H/V"
+          ]
+        },
+        {
+          "name": "Gravity survey",
+          "tier": 5,
+          "aliases": [
+            "microgravity",
+            "microgravity survey"
+          ]
+        },
+        {
+          "name": "Magnetic survey",
+          "tier": 5,
+          "aliases": [
+            "magnetometer",
+            "magnetometer survey"
+          ]
+        },
+        {
+          "name": "Swedish weight sounding",
+          "tier": 5,
+          "aliases": [
+            "SWS"
+          ]
+        },
+        {
+          "name": "Pitcher sampler",
+          "tier": 5,
+          "aliases": [
+            "Pitcher barrel"
+          ]
+        },
+        {
+          "name": "Denison sampler",
+          "tier": 5,
+          "aliases": [
+            "Denison barrel"
+          ]
+        },
+        {
+          "name": "Bucket auger boring",
+          "tier": 5,
+          "aliases": [
+            "bucket auger",
+            "large-diameter boring"
+          ]
+        },
+        {
+          "name": "Clegg hammer",
+          "tier": 5,
+          "aliases": [
+            "Clegg impact tester",
+            "Clegg impact soil tester"
+          ]
         }
       ]
     },
@@ -2245,6 +3169,13 @@
           ]
         },
         {
+          "name": "Atterberg limits",
+          "tier": 0,
+          "aliases": [
+            "Atterberg"
+          ]
+        },
+        {
           "name": "Plastic limit",
           "tier": 1,
           "aliases": [
@@ -2268,6 +3199,15 @@
             "gradation",
             "particle size distribution",
             "GSD"
+          ]
+        },
+        {
+          "name": "Water content",
+          "tier": 1,
+          "aliases": [
+            "moisture content",
+            "natural moisture content",
+            "natural water content"
           ]
         },
         {
@@ -2330,6 +3270,30 @@
             "AASHTO group index"
           ],
           "note": "Used with AASHTO classification to rate subgrade quality."
+        },
+        {
+          "name": "Void ratio",
+          "tier": 2
+        },
+        {
+          "name": "Porosity",
+          "tier": 2
+        },
+        {
+          "name": "Specific gravity",
+          "tier": 2,
+          "aliases": [
+            "Gs",
+            "specific gravity of solids"
+          ]
+        },
+        {
+          "name": "Relative density",
+          "tier": 2,
+          "aliases": [
+            "Dr",
+            "density index"
+          ]
         },
         {
           "name": "Consistency index",
@@ -2396,6 +3360,41 @@
           "note": "Visual-manual test: water appears when the pat is shaken. Quick reaction means silt."
         },
         {
+          "name": "D50",
+          "tier": 3,
+          "aliases": [
+            "median grain size",
+            "median particle size"
+          ]
+        },
+        {
+          "name": "Color",
+          "tier": 3,
+          "aliases": [
+            "colour",
+            "soil color"
+          ],
+          "note": "Recorded in visual-manual description (ASTM D2488)."
+        },
+        {
+          "name": "Particle shape",
+          "tier": 3,
+          "aliases": [
+            "angularity",
+            "grain shape",
+            "particle angularity",
+            "roundness"
+          ]
+        },
+        {
+          "name": "A-line",
+          "tier": 3,
+          "aliases": [
+            "Casagrande A-line"
+          ],
+          "note": "Plasticity-chart line PI = 0.73(LL - 20) separating clays from silts."
+        },
+        {
           "name": "Toughness",
           "tier": 4,
           "note": "Visual-manual test: stiffness of a thread rolled near the plastic limit."
@@ -2442,6 +3441,28 @@
           "note": "Percent finer than 2 micrometers; used to compute activity."
         },
         {
+          "name": "D85",
+          "tier": 4
+        },
+        {
+          "name": "D15",
+          "tier": 4
+        },
+        {
+          "name": "U-line",
+          "tier": 4,
+          "note": "Plasticity-chart upper limit PI = 0.9(LL - 8)."
+        },
+        {
+          "name": "Odor",
+          "tier": 4,
+          "aliases": [
+            "odour",
+            "smell"
+          ],
+          "note": "Organic odor is noted in visual-manual description."
+        },
+        {
           "name": "Linear shrinkage",
           "tier": 5,
           "aliases": [
@@ -2471,6 +3492,13 @@
           "name": "Cohesion limit",
           "tier": 5,
           "note": "Atterberg's original limit: water content at which crumbs stop sticking together."
+        },
+        {
+          "name": "Sorting coefficient",
+          "tier": 5,
+          "aliases": [
+            "Trask sorting coefficient"
+          ]
         }
       ]
     },
@@ -2504,7 +3532,9 @@
           "aliases": [
             "primary consolidation settlement",
             "consolidation settlement",
-            "primary settlement"
+            "primary settlement",
+            "EOP",
+            "end of primary consolidation"
           ]
         },
         {
@@ -2530,7 +3560,17 @@
           "name": "Effective stress",
           "tier": 1,
           "aliases": [
-            "sigma prime"
+            "sigma prime",
+            "σ'"
+          ]
+        },
+        {
+          "name": "Void ratio",
+          "tier": 1,
+          "aliases": [
+            "e",
+            "change in void ratio",
+            "delta e"
           ]
         },
         {
@@ -2580,7 +3620,8 @@
           "name": "Excess pore water pressure",
           "tier": 2,
           "aliases": [
-            "excess pore pressure"
+            "excess pore pressure",
+            "pore pressure dissipation"
           ]
         },
         {
@@ -2598,6 +3639,58 @@
             "OC",
             "overconsolidated clay"
           ]
+        },
+        {
+          "name": "Initial void ratio",
+          "tier": 2,
+          "aliases": [
+            "e0",
+            "eo"
+          ],
+          "note": "e0 in the settlement equation S = Cc H log(...) / (1 + e0)."
+        },
+        {
+          "name": "e-log p curve",
+          "tier": 2,
+          "aliases": [
+            "e log p",
+            "e-log sigma",
+            "e-log p plot",
+            "compression curve",
+            "strain-log p curve"
+          ]
+        },
+        {
+          "name": "Rate of consolidation",
+          "tier": 2,
+          "aliases": [
+            "time rate of consolidation",
+            "time rate of settlement",
+            "consolidation rate"
+          ]
+        },
+        {
+          "name": "Hydraulic conductivity",
+          "tier": 2,
+          "aliases": [
+            "permeability",
+            "coefficient of permeability",
+            "k"
+          ],
+          "note": "cv = k / (mv times the unit weight of water)."
+        },
+        {
+          "name": "Stress increase",
+          "tier": 2,
+          "aliases": [
+            "stress increment",
+            "delta sigma",
+            "added stress"
+          ]
+        },
+        {
+          "name": "Total stress",
+          "tier": 2
         },
         {
           "name": "Coefficient of volume compressibility",
@@ -2692,6 +3785,41 @@
           "note": "Only one drainage boundary: drainage path is the full layer thickness."
         },
         {
+          "name": "Stress history",
+          "tier": 3
+        },
+        {
+          "name": "Rebound curve",
+          "tier": 3,
+          "aliases": [
+            "unload-reload curve",
+            "unloading curve",
+            "swelling curve",
+            "recompression curve"
+          ]
+        },
+        {
+          "name": "Vertical drains",
+          "tier": 3,
+          "aliases": [
+            "wick drains",
+            "PVDs",
+            "prefabricated vertical drains",
+            "sand drains"
+          ],
+          "note": "Shorten the drainage path; analyzed with radial consolidation theory."
+        },
+        {
+          "name": "Preloading",
+          "tier": 3,
+          "aliases": [
+            "preload",
+            "surcharge preloading",
+            "surcharging",
+            "surcharge"
+          ]
+        },
+        {
           "name": "Compression ratio",
           "tier": 4,
           "aliases": [
@@ -2703,7 +3831,8 @@
           "name": "Recompression ratio",
           "tier": 4,
           "aliases": [
-            "modified recompression index"
+            "modified recompression index",
+            "RR"
           ],
           "note": "Cr/(1+e0)."
         },
@@ -2734,6 +3863,22 @@
           "name": "t90",
           "tier": 4,
           "note": "Time to 90% consolidation; used in the root-time method."
+        },
+        {
+          "name": "Local degree of consolidation",
+          "tier": 4,
+          "aliases": [
+            "Uz",
+            "consolidation ratio"
+          ]
+        },
+        {
+          "name": "Modified secondary compression index",
+          "tier": 4,
+          "aliases": [
+            "C alpha epsilon"
+          ],
+          "note": "C alpha divided by (1 + e at end of primary)."
         },
         {
           "name": "Schmertmann procedure",
@@ -2773,7 +3918,8 @@
           "tier": 5,
           "aliases": [
             "aging effect",
-            "quasi-preconsolidation"
+            "quasi-preconsolidation",
+            "apparent preconsolidation"
           ],
           "note": "Long-term secondary compression creates an apparent preconsolidation."
         },
@@ -2784,6 +3930,14 @@
             "hyperbolic settlement prediction"
           ],
           "note": "Fits a hyperbola to settlement vs. time to predict final settlement."
+        },
+        {
+          "name": "Load increment ratio",
+          "tier": 5,
+          "aliases": [
+            "LIR"
+          ],
+          "note": "Ratio of each oedometer load step to the previous load, usually 1."
         }
       ]
     },
@@ -2803,7 +3957,9 @@
           "aliases": [
             "active",
             "Ka",
-            "active pressure"
+            "active pressure",
+            "Pa",
+            "active thrust"
           ]
         },
         {
@@ -2812,7 +3968,10 @@
           "aliases": [
             "passive",
             "Kp",
-            "passive pressure"
+            "passive pressure",
+            "Pp",
+            "passive thrust",
+            "passive resistance"
           ]
         },
         {
@@ -2822,7 +3981,8 @@
             "at rest",
             "K0",
             "Ko",
-            "at-rest pressure"
+            "at-rest pressure",
+            "k naught"
           ]
         },
         {
@@ -2846,7 +4006,8 @@
           "tier": 2,
           "aliases": [
             "Jaky",
-            "Jaky's formula"
+            "Jaky's formula",
+            "1 - sin phi"
           ],
           "note": "K0 = 1 - sin(phi) for normally consolidated soil."
         },
@@ -2896,9 +4057,43 @@
           "tier": 2,
           "aliases": [
             "equivalent fluid density",
-            "equivalent fluid unit weight"
+            "equivalent fluid unit weight",
+            "EFP"
           ],
           "note": "Earth pressure expressed as a fluid unit weight, e.g., 35 pcf."
+        },
+        {
+          "name": "Failure plane angle",
+          "tier": 2,
+          "aliases": [
+            "45 + phi/2",
+            "45 - phi/2",
+            "failure plane",
+            "failure wedge",
+            "slip plane angle",
+            "failure surface angle"
+          ],
+          "note": "Rankine failure planes at 45 + phi/2 (active) and 45 - phi/2 (passive) from horizontal."
+        },
+        {
+          "name": "Resultant force",
+          "tier": 2,
+          "aliases": [
+            "resultant",
+            "lateral thrust",
+            "resultant thrust",
+            "earth pressure resultant"
+          ]
+        },
+        {
+          "name": "Backfill slope",
+          "tier": 2,
+          "aliases": [
+            "sloping backfill",
+            "backslope",
+            "backfill slope angle",
+            "beta"
+          ]
         },
         {
           "name": "Apparent earth pressure diagram",
@@ -2924,7 +4119,9 @@
           "tier": 3,
           "aliases": [
             "tension crack",
-            "zc"
+            "zc",
+            "tension zone",
+            "negative pressure zone"
           ],
           "note": "Depth of zero active pressure in cohesive soil, 2c/(gamma sqrt Ka)."
         },
@@ -2959,6 +4156,75 @@
           "note": "1970 simplified seismic earth pressure increment."
         },
         {
+          "name": "Wall movement",
+          "tier": 3,
+          "aliases": [
+            "wall rotation",
+            "wall displacement",
+            "wall deflection"
+          ],
+          "note": "Movement needed to mobilize active or passive pressure."
+        },
+        {
+          "name": "Non-yielding wall",
+          "tier": 3,
+          "aliases": [
+            "rigid wall",
+            "unyielding wall",
+            "restrained wall"
+          ]
+        },
+        {
+          "name": "Yielding wall",
+          "tier": 3,
+          "aliases": [
+            "flexible wall"
+          ]
+        },
+        {
+          "name": "Critical height",
+          "tier": 3,
+          "aliases": [
+            "Hcr",
+            "unsupported height",
+            "critical depth of cut"
+          ],
+          "note": "Height a cohesive cut can stand unsupported, about 2 zc."
+        },
+        {
+          "name": "Line load surcharge",
+          "tier": 3,
+          "aliases": [
+            "line load",
+            "line surcharge"
+          ]
+        },
+        {
+          "name": "Strip load surcharge",
+          "tier": 3,
+          "aliases": [
+            "strip load",
+            "strip surcharge"
+          ]
+        },
+        {
+          "name": "Horizontal seismic coefficient",
+          "tier": 3,
+          "aliases": [
+            "kh",
+            "seismic coefficient",
+            "pseudostatic coefficient"
+          ]
+        },
+        {
+          "name": "Seismic active pressure coefficient",
+          "tier": 3,
+          "aliases": [
+            "KAE",
+            "seismic active coefficient"
+          ]
+        },
+        {
           "name": "Caquot-Kerisel tables",
           "tier": 4,
           "aliases": [
@@ -2989,6 +4255,22 @@
             "dynamic increment"
           ],
           "note": "Extra seismic thrust added to static thrust."
+        },
+        {
+          "name": "Point load surcharge",
+          "tier": 4,
+          "aliases": [
+            "point load",
+            "point surcharge"
+          ]
+        },
+        {
+          "name": "Seismic passive pressure coefficient",
+          "tier": 4,
+          "aliases": [
+            "KPE",
+            "seismic passive coefficient"
+          ]
         },
         {
           "name": "Sokolovskii method",
@@ -3106,7 +4388,8 @@
           "name": "Ultimate bearing capacity",
           "tier": 2,
           "aliases": [
-            "qult"
+            "qult",
+            "qu"
           ]
         },
         {
@@ -3115,7 +4398,9 @@
           "aliases": [
             "qall",
             "allowable bearing pressure",
-            "q allowable"
+            "q allowable",
+            "q allow",
+            "qa"
           ]
         },
         {
@@ -3144,7 +4429,11 @@
         },
         {
           "name": "Shape factors",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "sc",
+            "sq"
+          ]
         },
         {
           "name": "Depth factors",
@@ -3170,7 +4459,9 @@
           "name": "Water table correction",
           "tier": 3,
           "aliases": [
-            "groundwater correction"
+            "groundwater correction",
+            "groundwater table",
+            "water table effect"
           ]
         },
         {
@@ -3178,7 +4469,10 @@
           "tier": 3,
           "aliases": [
             "eccentricity",
-            "one-way eccentricity"
+            "one-way eccentricity",
+            "middle third",
+            "kern",
+            "B/6"
           ]
         },
         {
@@ -3189,6 +4483,41 @@
             "surcharge"
           ],
           "note": "Effective stress at the footing base level, gamma times Df."
+        },
+        {
+          "name": "Contact pressure",
+          "tier": 3,
+          "aliases": [
+            "bearing pressure",
+            "soil pressure",
+            "contact stress",
+            "applied bearing pressure"
+          ]
+        },
+        {
+          "name": "Gross bearing capacity",
+          "tier": 3,
+          "aliases": [
+            "gross bearing pressure",
+            "gross allowable bearing"
+          ]
+        },
+        {
+          "name": "Resistance factor",
+          "tier": 3,
+          "aliases": [
+            "phi factor",
+            "bearing resistance factor",
+            "LRFD resistance factor"
+          ],
+          "note": "LRFD factor applied to nominal bearing resistance."
+        },
+        {
+          "name": "Plate load test",
+          "tier": 3,
+          "aliases": [
+            "plate bearing test"
+          ]
         },
         {
           "name": "Prandtl solution",
@@ -3224,6 +4553,14 @@
             "critical rigidity index"
           ],
           "note": "Vesic's measure of soil stiffness to judge local or punching failure."
+        },
+        {
+          "name": "Nominal bearing resistance",
+          "tier": 4,
+          "aliases": [
+            "bearing resistance"
+          ],
+          "note": "AASHTO LRFD name for ultimate capacity; times phi gives factored resistance."
         },
         {
           "name": "Meyerhof-Hanna",
@@ -3273,6 +4610,22 @@
             "compressibility factor"
           ],
           "note": "Vesic's factors reducing capacity for compressible soil."
+        },
+        {
+          "name": "Peck-Hanson-Thornburn",
+          "tier": 5,
+          "aliases": [
+            "Peck chart"
+          ],
+          "note": "Chart relating SPT N to bearing capacity factors."
+        },
+        {
+          "name": "De Beer shape factors",
+          "tier": 5,
+          "aliases": [
+            "De Beer"
+          ],
+          "note": "Shape factors (1970) used in Vesic's bearing capacity equation."
         }
       ]
     },
@@ -3310,6 +4663,14 @@
           ]
         },
         {
+          "name": "Landslide",
+          "tier": 0,
+          "aliases": [
+            "slope failure",
+            "landslip"
+          ]
+        },
+        {
           "name": "Bishop's simplified method",
           "tier": 1,
           "aliases": [
@@ -3335,6 +4696,27 @@
             "Taylor chart",
             "stability number",
             "Taylor's stability number"
+          ]
+        },
+        {
+          "name": "Driving force",
+          "tier": 1,
+          "aliases": [
+            "driving moment"
+          ]
+        },
+        {
+          "name": "Resisting force",
+          "tier": 1,
+          "aliases": [
+            "resisting moment"
+          ]
+        },
+        {
+          "name": "Slope angle",
+          "tier": 1,
+          "aliases": [
+            "slope inclination"
           ]
         },
         {
@@ -3365,7 +4747,10 @@
           "aliases": [
             "circular slip surface",
             "slip circle",
-            "rotational failure"
+            "rotational failure",
+            "rotational slide",
+            "rotational slip",
+            "circular failure"
           ]
         },
         {
@@ -3374,7 +4759,8 @@
           "aliases": [
             "plane failure",
             "translational slide",
-            "planar slip surface"
+            "planar slip surface",
+            "translational failure"
           ]
         },
         {
@@ -3390,7 +4776,10 @@
           "tier": 2,
           "aliases": [
             "critical failure surface",
-            "critical circle"
+            "critical circle",
+            "slip surface",
+            "failure surface",
+            "sliding surface"
           ]
         },
         {
@@ -3400,6 +4789,48 @@
             "pseudostatic",
             "seismic coefficient"
           ]
+        },
+        {
+          "name": "Limit equilibrium",
+          "tier": 2,
+          "aliases": [
+            "limit equilibrium method",
+            "LEM",
+            "limit equilibrium analysis"
+          ]
+        },
+        {
+          "name": "Phreatic surface",
+          "tier": 2,
+          "aliases": [
+            "phreatic line",
+            "piezometric line",
+            "water table"
+          ]
+        },
+        {
+          "name": "Slump",
+          "tier": 2,
+          "aliases": [
+            "rotational slump"
+          ]
+        },
+        {
+          "name": "Rockfall",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Creep",
+          "tier": 2,
+          "aliases": [
+            "soil creep",
+            "slope creep"
+          ]
+        },
+        {
+          "name": "Slope height",
+          "tier": 2
         },
         {
           "name": "Friction circle method",
@@ -3460,6 +4891,103 @@
           "note": "Short-term undrained case right after fill placement."
         },
         {
+          "name": "Total stress analysis",
+          "tier": 3,
+          "aliases": [
+            "undrained analysis",
+            "phi = 0 analysis",
+            "short-term analysis",
+            "short term"
+          ]
+        },
+        {
+          "name": "Effective stress analysis",
+          "tier": 3,
+          "aliases": [
+            "drained analysis",
+            "long-term analysis",
+            "long term"
+          ]
+        },
+        {
+          "name": "Pore pressure ratio",
+          "tier": 3,
+          "aliases": [
+            "ru",
+            "r sub u"
+          ]
+        },
+        {
+          "name": "Seepage force",
+          "tier": 3
+        },
+        {
+          "name": "Interslice forces",
+          "tier": 3,
+          "aliases": [
+            "interslice shear",
+            "side forces"
+          ]
+        },
+        {
+          "name": "Moment equilibrium",
+          "tier": 3
+        },
+        {
+          "name": "Force equilibrium",
+          "tier": 3
+        },
+        {
+          "name": "Noncircular slip surface",
+          "tier": 3,
+          "aliases": [
+            "noncircular",
+            "non-circular surface",
+            "non-circular failure surface"
+          ]
+        },
+        {
+          "name": "Critical height",
+          "tier": 3,
+          "aliases": [
+            "Hcr"
+          ]
+        },
+        {
+          "name": "Residual strength",
+          "tier": 3,
+          "aliases": [
+            "residual shear strength"
+          ]
+        },
+        {
+          "name": "Mudflow",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Debris flow",
+          "tier": 3
+        },
+        {
+          "name": "Earthflow",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Rockslide",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "SLOPE/W",
+          "tier": 3,
+          "aliases": [
+            "Slope W",
+            "GeoStudio"
+          ]
+        },
+        {
           "name": "Corps of Engineers method",
           "tier": 4,
           "aliases": [
@@ -3495,7 +5023,9 @@
           "aliases": [
             "shear strength reduction",
             "finite element strength reduction",
-            "SRM"
+            "SRM",
+            "FEM",
+            "finite element method"
           ],
           "note": "Factors down strength in FEM until the slope fails."
         },
@@ -3520,6 +5050,59 @@
           "name": "Progressive failure",
           "tier": 4,
           "note": "Failure spreading as peak strength drops to residual along the slip."
+        },
+        {
+          "name": "Log spiral",
+          "tier": 4,
+          "aliases": [
+            "log spiral method",
+            "logarithmic spiral"
+          ]
+        },
+        {
+          "name": "Hoek-Brown criterion",
+          "tier": 4,
+          "aliases": [
+            "Hoek-Brown"
+          ]
+        },
+        {
+          "name": "Yield acceleration",
+          "tier": 4,
+          "aliases": [
+            "ky",
+            "yield coefficient",
+            "critical acceleration"
+          ],
+          "note": "Seismic coefficient that brings the factor of safety to 1.0 (Newmark)."
+        },
+        {
+          "name": "Fully softened strength",
+          "tier": 4,
+          "aliases": [
+            "fully softened shear strength",
+            "FSS"
+          ]
+        },
+        {
+          "name": "Flow slide",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "STABL",
+          "tier": 4,
+          "aliases": [
+            "PCSTABL",
+            "XSTABL"
+          ]
+        },
+        {
+          "name": "Slide2",
+          "tier": 4,
+          "aliases": [
+            "Rocscience Slide"
+          ]
         },
         {
           "name": "Janbu generalized",
@@ -3570,6 +5153,13 @@
             "Janbu stability charts"
           ],
           "note": "1968 design charts for simple slopes."
+        },
+        {
+          "name": "UTEXAS",
+          "tier": 5,
+          "aliases": [
+            "UTEXAS4"
+          ]
         }
       ]
     },
@@ -3621,6 +5211,30 @@
           "tier": 1
         },
         {
+          "name": "Effective stress",
+          "tier": 1,
+          "aliases": [
+            "effective stress principle",
+            "sigma prime",
+            "σ'"
+          ]
+        },
+        {
+          "name": "Normal stress",
+          "tier": 1,
+          "aliases": [
+            "effective normal stress",
+            "sigma n"
+          ]
+        },
+        {
+          "name": "Shear stress",
+          "tier": 1,
+          "aliases": [
+            "tau"
+          ]
+        },
+        {
           "name": "Effective friction angle",
           "tier": 2,
           "aliases": [
@@ -3664,7 +5278,8 @@
           "tier": 2,
           "aliases": [
             "deviatoric stress",
-            "principal stress difference"
+            "principal stress difference",
+            "q"
           ]
         },
         {
@@ -3685,12 +5300,55 @@
           ]
         },
         {
+          "name": "Principal stress",
+          "tier": 2,
+          "aliases": [
+            "major principal stress",
+            "minor principal stress",
+            "sigma 1"
+          ]
+        },
+        {
+          "name": "Failure plane angle",
+          "tier": 2,
+          "aliases": [
+            "failure plane",
+            "45 + phi/2",
+            "angle of failure plane"
+          ]
+        },
+        {
+          "name": "Drained strength",
+          "tier": 2,
+          "aliases": [
+            "drained shear strength",
+            "drained",
+            "long-term strength"
+          ]
+        },
+        {
+          "name": "Unconfined compressive strength",
+          "tier": 2,
+          "aliases": [
+            "qu",
+            "UCS"
+          ],
+          "note": "su = qu/2 for a saturated clay."
+        },
+        {
+          "name": "Liquefaction",
+          "tier": 2
+        },
+        {
           "name": "Dilatancy",
           "tier": 3,
           "aliases": [
             "dilation",
             "dilation angle",
-            "psi"
+            "psi",
+            "Dilative behavior",
+            "dilative",
+            "dilatant behavior"
           ],
           "note": "Volume increase of dense soil during shear."
         },
@@ -3707,7 +5365,10 @@
         {
           "name": "Stress path",
           "tier": 3,
-          "note": "Track of stress states during loading, often on a p-q plot."
+          "note": "Track of stress states during loading, often on a p-q plot.",
+          "aliases": [
+            "Lambe stress path"
+          ]
         },
         {
           "name": "Skempton's B parameter",
@@ -3723,7 +5384,9 @@
           "name": "Skempton's A parameter",
           "tier": 3,
           "aliases": [
-            "Af"
+            "Af",
+            "A parameter",
+            "pore pressure parameter A"
           ],
           "note": "Pore pressure response to deviator stress; negative for dense or heavily OC soil."
         },
@@ -3740,7 +5403,8 @@
           "tier": 3,
           "aliases": [
             "p-q plot",
-            "Kf line"
+            "Kf line",
+            "alpha line"
           ],
           "note": "MIT or Cambridge stress plot for stress paths."
         },
@@ -3773,6 +5437,46 @@
           "name": "Angle of repose",
           "tier": 3,
           "note": "Steepest stable slope of loose dry granular soil."
+        },
+        {
+          "name": "Strain hardening",
+          "tier": 3,
+          "aliases": [
+            "hardening"
+          ]
+        },
+        {
+          "name": "Remolded strength",
+          "tier": 3,
+          "aliases": [
+            "remolded shear strength",
+            "remoulded strength"
+          ]
+        },
+        {
+          "name": "Relative density",
+          "tier": 3,
+          "aliases": [
+            "Dr"
+          ]
+        },
+        {
+          "name": "Overconsolidation ratio",
+          "tier": 3,
+          "aliases": [
+            "OCR",
+            "overconsolidation"
+          ]
+        },
+        {
+          "name": "Mean effective stress",
+          "tier": 3,
+          "aliases": [
+            "p'",
+            "p prime",
+            "mean stress",
+            "mean normal stress"
+          ]
         },
         {
           "name": "Total stress analysis",
@@ -3840,6 +5544,26 @@
           "note": "Strength that depends on loading direction."
         },
         {
+          "name": "Fully softened strength",
+          "tier": 4,
+          "aliases": [
+            "fully softened shear strength",
+            "FSS"
+          ]
+        },
+        {
+          "name": "Critical void ratio",
+          "tier": 4
+        },
+        {
+          "name": "Cementation",
+          "tier": 4,
+          "aliases": [
+            "cemented",
+            "cementation bonds"
+          ]
+        },
+        {
           "name": "Stress-dilatancy",
           "tier": 5,
           "aliases": [
@@ -3895,7 +5619,8 @@
           "tier": 0,
           "aliases": [
             "filter fabric",
-            "geofabric"
+            "geofabric",
+            "fabric"
           ]
         },
         {
@@ -3903,18 +5628,27 @@
           "tier": 0,
           "aliases": [
             "geomembrane liner",
-            "HDPE liner"
+            "HDPE liner",
+            "liner",
+            "plastic liner",
+            "pond liner",
+            "HDPE",
+            "HDPE geomembrane"
           ]
         },
         {
           "name": "Geogrid",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "grid"
+          ]
         },
         {
           "name": "Geocell",
           "tier": 2,
           "aliases": [
-            "cellular confinement"
+            "cellular confinement",
+            "Geoweb"
           ]
         },
         {
@@ -3926,7 +5660,11 @@
           "tier": 2,
           "aliases": [
             "drainage composite",
-            "geocomposite drain"
+            "geocomposite drain",
+            "drainage board",
+            "drain board",
+            "dimple board",
+            "sheet drain"
           ]
         },
         {
@@ -3942,7 +5680,10 @@
           "tier": 2,
           "aliases": [
             "EPS geofoam",
-            "expanded polystyrene"
+            "expanded polystyrene",
+            "EPS",
+            "XPS geofoam",
+            "XPS"
           ]
         },
         {
@@ -3958,7 +5699,10 @@
           "tier": 3,
           "aliases": [
             "nonwoven fabric",
-            "needle-punched geotextile"
+            "needle-punched geotextile",
+            "non-woven",
+            "heat-bonded geotextile",
+            "heat bonded"
           ],
           "note": "Felt-like, used for filtration and drainage."
         },
@@ -3998,9 +5742,20 @@
           "name": "Erosion control blanket",
           "tier": 3,
           "aliases": [
-            "ECB"
+            "ECB",
+            "straw blanket",
+            "excelsior blanket",
+            "erosion blanket"
           ],
           "note": "Temporary degradable blanket for slope erosion control."
+        },
+        {
+          "name": "LLDPE geomembrane",
+          "tier": 3,
+          "aliases": [
+            "LLDPE",
+            "LLDPE liner"
+          ]
         },
         {
           "name": "Biaxial geogrid",
@@ -4060,6 +5815,22 @@
           "note": "Polymer strip reinforcement for MSE walls."
         },
         {
+          "name": "Knitted geotextile",
+          "tier": 4,
+          "aliases": [
+            "knitted fabric"
+          ]
+        },
+        {
+          "name": "EPDM geomembrane",
+          "tier": 4,
+          "aliases": [
+            "EPDM",
+            "EPDM liner",
+            "rubber liner"
+          ]
+        },
+        {
           "name": "Geofibers",
           "tier": 5,
           "aliases": [
@@ -4090,7 +5861,8 @@
           "aliases": [
             "coir",
             "jute mesh",
-            "geojute"
+            "geojute",
+            "jute"
           ],
           "note": "Natural-fiber erosion mat."
         },
@@ -4109,6 +5881,33 @@
             "punched and drawn geogrid"
           ],
           "note": "Made by punching and stretching a polymer sheet."
+        },
+        {
+          "name": "CSPE geomembrane",
+          "tier": 5,
+          "aliases": [
+            "CSPE",
+            "Hypalon"
+          ]
+        },
+        {
+          "name": "fPP geomembrane",
+          "tier": 5,
+          "aliases": [
+            "fPP",
+            "flexible polypropylene"
+          ]
+        },
+        {
+          "name": "Geospacer",
+          "tier": 5
+        },
+        {
+          "name": "Geomat",
+          "tier": 5,
+          "aliases": [
+            "erosion control geomat"
+          ]
         }
       ]
     },
@@ -4127,7 +5926,10 @@
           "tier": 0,
           "aliases": [
             "clay consolidation",
-            "consolidation settlement"
+            "consolidation settlement",
+            "soft clay",
+            "soft soil",
+            "compressible soil"
           ]
         },
         {
@@ -4136,7 +5938,8 @@
           "aliases": [
             "expansive clay",
             "swelling clay",
-            "shrink-swell"
+            "shrink-swell",
+            "swelling soil"
           ]
         },
         {
@@ -4145,7 +5948,11 @@
           "aliases": [
             "uncompacted fill",
             "loose fill",
-            "inadequate compaction"
+            "inadequate compaction",
+            "bad compaction",
+            "improper compaction",
+            "undocumented fill",
+            "uncontrolled fill"
           ]
         },
         {
@@ -4168,7 +5975,22 @@
           "name": "Sinkholes",
           "tier": 1,
           "aliases": [
-            "karst"
+            "karst",
+            "voids",
+            "cavities",
+            "subsurface voids"
+          ]
+        },
+        {
+          "name": "Poor surface drainage",
+          "tier": 1,
+          "aliases": [
+            "poor drainage",
+            "poor grading",
+            "negative grading",
+            "downspouts",
+            "roof drainage",
+            "ponding water"
           ]
         },
         {
@@ -4176,7 +5998,9 @@
           "tier": 2,
           "aliases": [
             "lowered water table",
-            "groundwater lowering"
+            "groundwater lowering",
+            "water table drop",
+            "falling water table"
           ]
         },
         {
@@ -4201,7 +6025,8 @@
           "tier": 2,
           "aliases": [
             "trees",
-            "desiccation by trees"
+            "desiccation by trees",
+            "roots"
           ]
         },
         {
@@ -4221,7 +6046,50 @@
           "aliases": [
             "broken water main",
             "plumbing leak",
-            "leaking water line"
+            "leaking water line",
+            "pipe leak",
+            "water leak",
+            "broken pipe"
+          ]
+        },
+        {
+          "name": "Bearing capacity failure",
+          "tier": 2,
+          "aliases": [
+            "bearing failure",
+            "shear failure",
+            "punching shear",
+            "undersized footing",
+            "footing too small"
+          ]
+        },
+        {
+          "name": "Moisture change",
+          "tier": 2,
+          "aliases": [
+            "moisture variation",
+            "wetting",
+            "wetting and drying",
+            "seasonal moisture change"
+          ]
+        },
+        {
+          "name": "Overwatering",
+          "tier": 2,
+          "aliases": [
+            "irrigation",
+            "lawn watering",
+            "landscape irrigation"
+          ]
+        },
+        {
+          "name": "Slope movement",
+          "tier": 2,
+          "aliases": [
+            "landslide",
+            "slope instability",
+            "slope creep",
+            "soil creep"
           ]
         },
         {
@@ -4229,7 +6097,9 @@
           "tier": 3,
           "aliases": [
             "soil shrinkage",
-            "desiccation"
+            "desiccation",
+            "drying",
+            "soil drying"
           ],
           "note": "Drying shrinks clay and drops foundations."
         },
@@ -4257,14 +6127,17 @@
           "tier": 3,
           "aliases": [
             "subsidence",
-            "mine collapse"
+            "mine collapse",
+            "abandoned mine"
           ]
         },
         {
           "name": "Adjacent excavation",
           "tier": 3,
           "aliases": [
-            "nearby excavation"
+            "nearby excavation",
+            "nearby construction",
+            "adjacent construction"
           ]
         },
         {
@@ -4273,7 +6146,8 @@
           "aliases": [
             "pile driving vibration",
             "traffic vibration",
-            "blasting"
+            "blasting",
+            "heavy traffic"
           ],
           "note": "Can densify loose sands under nearby footings."
         },
@@ -4291,6 +6165,32 @@
             "earthquake",
             "seismic compression",
             "earthquake shaking"
+          ]
+        },
+        {
+          "name": "Internal erosion",
+          "tier": 3,
+          "aliases": [
+            "piping",
+            "soil piping",
+            "suffusion"
+          ]
+        },
+        {
+          "name": "Rising groundwater",
+          "tier": 3,
+          "aliases": [
+            "rising water table",
+            "groundwater rise"
+          ]
+        },
+        {
+          "name": "Hydrostatic uplift",
+          "tier": 3,
+          "aliases": [
+            "uplift",
+            "buoyancy",
+            "uplift pressure"
           ]
         },
         {
@@ -4414,7 +6314,9 @@
           "name": "Cutoff wall",
           "tier": 0,
           "aliases": [
-            "cut-off"
+            "cut-off",
+            "positive cutoff",
+            "partial cutoff"
           ]
         },
         {
@@ -4466,7 +6368,10 @@
           "aliases": [
             "slurry wall",
             "bentonite slurry wall",
-            "slurry trench cutoff"
+            "slurry trench cutoff",
+            "bentonite wall",
+            "diaphragm wall",
+            "D-wall"
           ]
         },
         {
@@ -4491,7 +6396,9 @@
           "tier": 2,
           "aliases": [
             "geomembrane liner",
-            "liner"
+            "liner",
+            "upstream membrane",
+            "impervious membrane"
           ]
         },
         {
@@ -4499,7 +6406,9 @@
           "tier": 2,
           "aliases": [
             "wellpoints",
-            "deep wells"
+            "deep wells",
+            "pumping wells",
+            "lowering the water table"
           ]
         },
         {
@@ -4507,6 +6416,13 @@
           "tier": 2,
           "aliases": [
             "chimney filter"
+          ]
+        },
+        {
+          "name": "Cofferdam",
+          "tier": 2,
+          "aliases": [
+            "sheet pile cofferdam"
           ]
         },
         {
@@ -4555,7 +6471,8 @@
           "tier": 3,
           "aliases": [
             "soil mixing",
-            "DSM wall"
+            "DSM wall",
+            "DSM"
           ],
           "note": "Augers mix cement into soil to form a low-permeability wall."
         },
@@ -4565,7 +6482,8 @@
           "aliases": [
             "concrete facing",
             "face slab",
-            "concrete face rockfill"
+            "concrete face rockfill",
+            "CFRD"
           ],
           "note": "Impervious face on a concrete-faced rockfill dam."
         },
@@ -4577,6 +6495,29 @@
             "filter berm"
           ],
           "note": "Graded filter placed over a seepage exit to stop piping."
+        },
+        {
+          "name": "Compacted clay liner",
+          "tier": 3,
+          "aliases": [
+            "CCL",
+            "clay liner"
+          ]
+        },
+        {
+          "name": "Waterstop",
+          "tier": 3,
+          "aliases": [
+            "PVC waterstop"
+          ]
+        },
+        {
+          "name": "Zoned embankment",
+          "tier": 3,
+          "aliases": [
+            "zoned dam",
+            "zoned earthfill"
+          ]
         },
         {
           "name": "Ground freezing",
@@ -4717,7 +6658,10 @@
         },
         {
           "name": "Grouting",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "grout"
+          ]
         },
         {
           "name": "Dynamic compaction",
@@ -4743,14 +6687,21 @@
           "tier": 1,
           "aliases": [
             "vibro replacement",
-            "vibro stone columns"
+            "vibro stone columns",
+            "aggregate columns",
+            "granular columns",
+            "gravel columns",
+            "granular piles",
+            "gravel piles"
           ]
         },
         {
           "name": "Vibro compaction",
           "tier": 2,
           "aliases": [
-            "vibroflotation"
+            "vibroflotation",
+            "vibro densification",
+            "vibratory compaction"
           ]
         },
         {
@@ -4769,14 +6720,19 @@
           "aliases": [
             "soil mixing",
             "DSM",
-            "deep mixing"
+            "deep mixing",
+            "DCM",
+            "deep cement mixing",
+            "CSM",
+            "cutter soil mixing"
           ]
         },
         {
           "name": "Jet grouting",
           "tier": 2,
           "aliases": [
-            "jet grout"
+            "jet grout",
+            "soilcrete"
           ]
         },
         {
@@ -4806,7 +6762,12 @@
           "tier": 2,
           "aliases": [
             "geogrid reinforcement",
-            "reinforced soil"
+            "reinforced soil",
+            "geotextile reinforcement",
+            "geotextile",
+            "geocells",
+            "mechanically stabilized earth",
+            "MSE"
           ]
         },
         {
@@ -4815,7 +6776,19 @@
           "aliases": [
             "over-excavation",
             "soil replacement",
-            "excavate and replace"
+            "excavate and replace",
+            "undercut",
+            "undercut and replace",
+            "undercutting",
+            "replacement"
+          ]
+        },
+        {
+          "name": "Chemical stabilization",
+          "tier": 2,
+          "aliases": [
+            "chemical treatment",
+            "chemical stabilisation"
           ]
         },
         {
@@ -4876,7 +6849,8 @@
           "tier": 3,
           "aliases": [
             "RAP",
-            "aggregate piers"
+            "aggregate piers",
+            "Geopier"
           ],
           "note": "Short stone columns built in rammed lifts."
         },
@@ -4887,7 +6861,8 @@
             "EPS geofoam",
             "geofoam",
             "foamed concrete",
-            "lightweight aggregate fill"
+            "lightweight aggregate fill",
+            "EPS"
           ],
           "note": "Reduces load on soft ground."
         },
@@ -4909,9 +6884,21 @@
           "note": "Mixes binder into the whole volume of soft soil or sludge."
         },
         {
+          "name": "Soil nailing",
+          "tier": 3,
+          "aliases": [
+            "soil nails"
+          ],
+          "note": "In-situ ground reinforcement with grouted steel bars."
+        },
+        {
           "name": "Electro-osmosis",
           "tier": 4,
-          "note": "Draws water out of fine soils with direct current."
+          "note": "Draws water out of fine soils with direct current.",
+          "aliases": [
+            "electrokinetic stabilization",
+            "electrokinetic"
+          ]
         },
         {
           "name": "Blast densification",
@@ -4944,7 +6931,8 @@
           "tier": 4,
           "aliases": [
             "thermal treatment",
-            "ground heating"
+            "ground heating",
+            "thermal stabilization"
           ],
           "note": "Heat fuses soil into a glassy mass."
         },
@@ -4983,6 +6971,33 @@
           "note": "Swells expansive soil before construction."
         },
         {
+          "name": "Rolling dynamic compaction",
+          "tier": 4,
+          "aliases": [
+            "impact roller",
+            "impact rolling"
+          ]
+        },
+        {
+          "name": "Polyurethane injection",
+          "tier": 4,
+          "aliases": [
+            "polyurethane foam",
+            "foam injection",
+            "polyjacking",
+            "expanding resin injection"
+          ]
+        },
+        {
+          "name": "Bituminous stabilization",
+          "tier": 4,
+          "aliases": [
+            "bitumen stabilization",
+            "asphalt stabilization",
+            "emulsion stabilization"
+          ]
+        },
+        {
           "name": "Compaction piles",
           "tier": 5,
           "aliases": [
@@ -5016,6 +7031,24 @@
           "name": "Polymer stabilization",
           "tier": 5,
           "note": "Polymer emulsions bind surface soils."
+        },
+        {
+          "name": "Earthquake drains",
+          "tier": 5,
+          "aliases": [
+            "EQ drains",
+            "prefabricated earthquake drains"
+          ],
+          "note": "Perforated, geotextile-wrapped drain pipes that relieve pore pressure to limit liquefaction."
+        },
+        {
+          "name": "TRD",
+          "tier": 5,
+          "aliases": [
+            "trench remixing",
+            "trench remixing deep wall",
+            "trench cutting re-mixing deep wall"
+          ]
         }
       ]
     },
@@ -5034,12 +7067,17 @@
           "name": "Tunnel boring machine",
           "tier": 0,
           "aliases": [
-            "TBM"
+            "TBM",
+            "bored tunnel",
+            "bored tunneling"
           ]
         },
         {
           "name": "Cut and cover",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "open cut"
+          ]
         },
         {
           "name": "Drill and blast",
@@ -5092,7 +7130,10 @@
           "tier": 2,
           "aliases": [
             "auger boring",
-            "bore and jack"
+            "bore and jack",
+            "HAB",
+            "horizontal auger boring",
+            "horizontal boring"
           ]
         },
         {
@@ -5113,7 +7154,8 @@
           "tier": 2,
           "aliases": [
             "slurry shield",
-            "slurry shield TBM"
+            "slurry shield TBM",
+            "Mixshield"
           ]
         },
         {
@@ -5154,7 +7196,8 @@
           "name": "Box jacking",
           "tier": 3,
           "aliases": [
-            "jacked box"
+            "jacked box",
+            "tunnel jacking"
           ],
           "note": "Precast box pushed under rail or road embankments."
         },
@@ -5185,6 +7228,31 @@
           "tier": 3,
           "aliases": [
             "tunneling shield"
+          ]
+        },
+        {
+          "name": "Segmental lining",
+          "tier": 3,
+          "aliases": [
+            "precast segments",
+            "precast segmental lining",
+            "segmental tunnel lining"
+          ]
+        },
+        {
+          "name": "Rock bolting",
+          "tier": 3,
+          "aliases": [
+            "rock bolts",
+            "rock bolt support"
+          ]
+        },
+        {
+          "name": "Full face excavation",
+          "tier": 3,
+          "aliases": [
+            "full face",
+            "full-face method"
           ]
         },
         {
@@ -5232,7 +7300,9 @@
           "aliases": [
             "pneumatic piercing",
             "impact mole",
-            "piercing tool"
+            "piercing tool",
+            "mole",
+            "moling"
           ],
           "note": "Pneumatic torpedo that compacts soil to make a small bore."
         },
@@ -5255,7 +7325,10 @@
         },
         {
           "name": "Shaft sinking",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "vertical shaft"
+          ]
         },
         {
           "name": "Bottom-up construction",
@@ -5264,6 +7337,54 @@
             "bottom up"
           ],
           "note": "Cut-and-cover built from the base slab up."
+        },
+        {
+          "name": "Multiple drift method",
+          "tier": 4,
+          "aliases": [
+            "side drift",
+            "sidewall drift",
+            "multiple drift"
+          ]
+        },
+        {
+          "name": "Pipe reaming",
+          "tier": 4,
+          "note": "Trenchless replacement that grinds out the old pipe with an HDD reamer."
+        },
+        {
+          "name": "Spray-on lining",
+          "tier": 4,
+          "aliases": [
+            "spray lining",
+            "spray applied lining",
+            "SAPL"
+          ]
+        },
+        {
+          "name": "Spiral wound lining",
+          "tier": 4,
+          "aliases": [
+            "spiral wound pipe",
+            "spiral wound liner"
+          ]
+        },
+        {
+          "name": "Fold and form",
+          "tier": 4,
+          "aliases": [
+            "deform reform",
+            "fold-and-form pipe"
+          ]
+        },
+        {
+          "name": "Point repair",
+          "tier": 4,
+          "aliases": [
+            "spot repair",
+            "sectional liner",
+            "localized repair"
+          ]
         },
         {
           "name": "Pipe splitting",
@@ -5303,6 +7424,19 @@
           "name": "Fire-setting",
           "tier": 5,
           "note": "Ancient method: heat rock with fire, then quench it to crack it."
+        },
+        {
+          "name": "Swagelining",
+          "tier": 5,
+          "aliases": [
+            "die drawing",
+            "close fit lining"
+          ]
+        },
+        {
+          "name": "Pipe eating",
+          "tier": 5,
+          "note": "Microtunneling machine that crushes and removes an old pipe while installing a new one."
         }
       ]
     },
@@ -5369,11 +7503,53 @@
           ]
         },
         {
+          "name": "Moment magnitude",
+          "tier": 1,
+          "aliases": [
+            "Mw",
+            "magnitude"
+          ]
+        },
+        {
+          "name": "Richter magnitude",
+          "tier": 1,
+          "aliases": [
+            "Richter",
+            "Richter scale",
+            "local magnitude"
+          ]
+        },
+        {
+          "name": "Epicenter",
+          "tier": 1,
+          "aliases": [
+            "epicentre"
+          ]
+        },
+        {
+          "name": "P wave",
+          "tier": 1,
+          "aliases": [
+            "primary wave",
+            "compression wave"
+          ]
+        },
+        {
+          "name": "S wave",
+          "tier": 1,
+          "aliases": [
+            "shear wave",
+            "secondary wave"
+          ]
+        },
+        {
           "name": "Surface fault rupture",
           "tier": 2,
           "aliases": [
             "fault rupture",
-            "surface rupture"
+            "surface rupture",
+            "fault slip",
+            "fault displacement"
           ]
         },
         {
@@ -5428,6 +7604,111 @@
           "tier": 2,
           "aliases": [
             "design response spectrum"
+          ]
+        },
+        {
+          "name": "Tsunami",
+          "tier": 2
+        },
+        {
+          "name": "Rockfall",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Modified Mercalli intensity",
+          "tier": 2,
+          "aliases": [
+            "Mercalli",
+            "MMI",
+            "intensity",
+            "Mercalli scale"
+          ]
+        },
+        {
+          "name": "Hypocenter",
+          "tier": 2,
+          "aliases": [
+            "focus",
+            "hypocentre"
+          ]
+        },
+        {
+          "name": "Surface waves",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Body waves",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Return period",
+          "tier": 2,
+          "aliases": [
+            "recurrence interval",
+            "2475-year return period",
+            "475-year return period"
+          ]
+        },
+        {
+          "name": "Design earthquake",
+          "tier": 2,
+          "aliases": [
+            "design basis earthquake",
+            "DBE"
+          ]
+        },
+        {
+          "name": "Normal fault",
+          "tier": 2
+        },
+        {
+          "name": "Reverse fault",
+          "tier": 2,
+          "aliases": [
+            "thrust fault"
+          ]
+        },
+        {
+          "name": "Strike-slip fault",
+          "tier": 2,
+          "aliases": [
+            "strike slip",
+            "transform fault"
+          ]
+        },
+        {
+          "name": "Active fault",
+          "tier": 2
+        },
+        {
+          "name": "Ground failure",
+          "tier": 2,
+          "aliases": [
+            "seismic ground failure"
+          ]
+        },
+        {
+          "name": "Aftershock",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Seismometer",
+          "tier": 2,
+          "aliases": [
+            "seismograph",
+            "accelerometer",
+            "strong motion instrument"
+          ]
+        },
+        {
+          "name": "Liquefaction triggering",
+          "tier": 2,
+          "aliases": [
+            "triggering"
           ]
         },
         {
@@ -5519,6 +7800,96 @@
           "note": "Peak response of an oscillator with a given period."
         },
         {
+          "name": "Focal depth",
+          "tier": 3
+        },
+        {
+          "name": "Love wave",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Rayleigh wave",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Peak ground velocity",
+          "tier": 3,
+          "aliases": [
+            "PGV"
+          ]
+        },
+        {
+          "name": "Strong motion duration",
+          "tier": 3,
+          "aliases": [
+            "duration",
+            "significant duration",
+            "duration of shaking"
+          ]
+        },
+        {
+          "name": "PSHA",
+          "tier": 3,
+          "aliases": [
+            "probabilistic seismic hazard analysis",
+            "seismic hazard analysis",
+            "seismic hazard"
+          ]
+        },
+        {
+          "name": "Probability of exceedance",
+          "tier": 3,
+          "aliases": [
+            "2% in 50 years",
+            "10% in 50 years"
+          ]
+        },
+        {
+          "name": "MCE",
+          "tier": 3,
+          "aliases": [
+            "MCER",
+            "maximum considered earthquake",
+            "risk-targeted MCE"
+          ]
+        },
+        {
+          "name": "Acceleration time history",
+          "tier": 3,
+          "aliases": [
+            "time history",
+            "accelerogram",
+            "ground motion record"
+          ]
+        },
+        {
+          "name": "Liquefaction susceptibility",
+          "tier": 3
+        },
+        {
+          "name": "Seismic earth pressure",
+          "tier": 3,
+          "aliases": [
+            "Mononobe-Okabe",
+            "dynamic earth pressure"
+          ]
+        },
+        {
+          "name": "Ground cracking",
+          "tier": 3,
+          "aliases": [
+            "ground cracks",
+            "ground fissures"
+          ]
+        },
+        {
+          "name": "Foreshock",
+          "tier": 3,
+          "aliases": []
+        },
+        {
           "name": "Damping ratio",
           "tier": 4,
           "aliases": [
@@ -5591,7 +7962,9 @@
           "aliases": [
             "directivity",
             "forward directivity",
-            "pulse-like ground motion"
+            "pulse-like ground motion",
+            "near field",
+            "near-fault ground motion"
           ],
           "note": "Rupture toward a site produces a strong velocity pulse."
         },
@@ -5603,6 +7976,92 @@
             "Ts"
           ],
           "note": "Natural period of the soil column, about 4H/Vs."
+        },
+        {
+          "name": "Peak ground displacement",
+          "tier": 4,
+          "aliases": [
+            "PGD"
+          ]
+        },
+        {
+          "name": "GMPE",
+          "tier": 4,
+          "aliases": [
+            "ground motion prediction equation",
+            "attenuation relationship",
+            "ground motion model",
+            "attenuation"
+          ]
+        },
+        {
+          "name": "DSHA",
+          "tier": 4,
+          "aliases": [
+            "deterministic seismic hazard analysis",
+            "deterministic"
+          ]
+        },
+        {
+          "name": "Seismic hazard curve",
+          "tier": 4,
+          "aliases": [
+            "hazard curve"
+          ]
+        },
+        {
+          "name": "Deaggregation",
+          "tier": 4,
+          "aliases": [
+            "disaggregation",
+            "hazard deaggregation"
+          ]
+        },
+        {
+          "name": "Seiche",
+          "tier": 4
+        },
+        {
+          "name": "Tectonic subsidence",
+          "tier": 4,
+          "aliases": [
+            "subsidence",
+            "ground subsidence",
+            "coseismic subsidence"
+          ]
+        },
+        {
+          "name": "Soil-structure interaction",
+          "tier": 4,
+          "aliases": [
+            "SSI",
+            "kinematic interaction",
+            "inertial interaction"
+          ]
+        },
+        {
+          "name": "Nonlinear site response",
+          "tier": 4,
+          "aliases": [
+            "nonlinear analysis",
+            "fully nonlinear analysis"
+          ]
+        },
+        {
+          "name": "Static shear stress correction",
+          "tier": 4,
+          "aliases": [
+            "K alpha"
+          ]
+        },
+        {
+          "name": "Clean sand equivalent",
+          "tier": 4,
+          "aliases": [
+            "N160cs",
+            "qc1Ncs",
+            "fines correction"
+          ]
         },
         {
           "name": "Liquefaction severity number",
@@ -5635,6 +8094,13 @@
             "residual strength of liquefied soil"
           ],
           "note": "Post-liquefaction strength used in flow-slide checks."
+        },
+        {
+          "name": "Fling step",
+          "tier": 5,
+          "aliases": [
+            "fling"
+          ]
         }
       ]
     }

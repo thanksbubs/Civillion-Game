@@ -62,3 +62,24 @@ Verified:
 - Spot check: "Super 2" (Texas two-lane highway with periodic passing lanes): https://en.wikipedia.org/wiki/2%2B1_road
 - Spot check: "Exclusive pedestrian phase" / "Barnes dance" (Henry Barnes): https://en.wikipedia.org/wiki/Pedestrian_scramble
 - Spot check: "Telford base" (hand-pitched large stones under smaller stone): https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/telfords-roads
+
+## Answer-gap pass, December 2026 (review)
+
+Reviewed 395 added answers and 213 added aliases: 8 answers cut, 1 renamed, 0 retiered, 7 aliases cut.
+
+- tra-pavement-type-layer, "Fog seal": cut. A diluted emulsion spray is a preservation treatment (already on tra-pavement-preservation-rehab), not a pavement type or layer.
+- tra-traffic-control-device, "No left turn sign": renamed "Turn prohibition sign". It carried "no right turn" and "no U-turn" as aliases, so the old display name was wrong for those inputs (MUTCD R3-1 to R3-4 are one family). Added "no left turn sign" as an alias.
+- tra-traffic-control-device, "Street name sign" alias "street sign name": cut as a garbled phrase.
+- tra-road-functional-class, "Avenue": cut. It is a street-name suffix, not a functional class or road type.
+- tra-road-functional-class, "Connector": cut. A freeway connector is a ramp (already listed), and bare "connector" is vague next to "Collector".
+- tra-traffic-flow-parameter, "Per-lane flow rate": cut. It is a near-synonym of "Flow rate".
+- tra-hcm-concept, "Heavy vehicles": cut. It is a near-synonym of the existing "Heavy vehicle adjustment factor", which partial matching already reaches.
+- tra-hcm-concept, "Space mean speed" alias "speed": cut. Bare "speed" is a vague guess.
+- tra-signal-timing-term, "Conflict monitor": cut. The MMU is cabinet hardware, not a timing term.
+- tra-pavement-distress, "D-cracking" alias "freeze-thaw damage": cut. Freeze-thaw also causes scaling, so the alias is broader than D-cracking.
+- tra-traffic-study, "Location-based services data" alias "big data": cut as too generic.
+- tra-travel-demand, "Time-of-day factor" alias "peak hour factor": cut. The PHF is a different HCM quantity (hourly volume over 4 x peak 15-minute volume).
+- tra-crash-safety-term, "Driver error", "Crash data": cut as padding on a 91-answer prompt. "Driver error" is a near-synonym of "Human factors" and "Contributing factor"; "Crash data" is generic.
+- tra-roundabout-feature, "Design speed" alias "speed": cut. Bare "speed" is a vague guess.
+- tra-railroad-track-component, "Elastic fastener" alias "fastener": cut. Spikes and direct-fixation fasteners are fasteners too.
+- Verified: "Michigan urban diamond" is in FHWA's Alternative Intersections/Interchanges report (FHWA-HRT-09-060) as an interchange form evolved from the median U-turn.

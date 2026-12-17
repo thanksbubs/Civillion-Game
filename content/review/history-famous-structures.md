@@ -64,3 +64,33 @@ Verified:
 - Spot check: "Jawa Dam" (note fixed): https://en.wikipedia.org/wiki/History_of_dams and https://jordantimes.com/node/299667
 - Spot check: "Duge Bridge" (opened 2016, about 565 m; world's highest at opening): https://en.wikipedia.org/wiki/Duge_Bridge
 - Spot check: "Seoul Olympic Gymnastics Arena" (first cable dome, Geiger, completed 1986): https://en.wikipedia.org/wiki/Olympic_Gymnastics_Arena
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 818 added answers and 36 aliases added to existing answers: 6 answers cut, 0 retiered, 5 aliases cut (3 on existing answers, 2 on added ones), 1 alias set replaced, 7 notes fixed or added. Every added ASCE landmark was checked against the Wikipedia list; all 91 are on it, but one alias pointed at the wrong bridge.
+
+- **CUT** `his-famous-stadium` / "Sphere": the Las Vegas Sphere is a concert and entertainment venue, not a stadium or sports arena.
+- **CUT** `his-famous-skyscraper` / "Bank of America Plaza": padding. The name is shared by towers in Atlanta, Dallas and Los Angeles, and none of them is famous outside its city.
+- **CUT** `his-famous-dam` / "Davis Dam", "Morrow Point Dam", "Trinity Dam", "Fort Randall Dam": padding. These are real but little-known dams on a 100-answer list, with no record or story that would make a player name them. The better-known mainstem and Reclamation dams added alongside them stay.
+- **ALIAS CUT** `his-famous-dam` / "Hoover Dam": "Lake Mead". `his-famous-dam` / "Glen Canyon Dam": "Lake Powell". `his-1930s-us-project` / "Hoover Dam": "Lake Mead". A reservoir is not the dam that impounds it, so naming the lake should not score as naming a dam.
+- **ALIAS CUT** `his-structural-engineer` / "Thomas Pratt": "Caleb Pratt". Caleb was Thomas's father and co-patentee, a different person; the note still credits him.
+- **FIX** `his-asce-landmark` / "High Bridge": the alias "High Bridge New York" was wrong. ASCE's "High Bridge" landmark is the 1877 High Bridge of Kentucky over the Kentucky River; New York's High Bridge belongs to the Croton system. Aliases are now "High Bridge of Kentucky" and "Kentucky High Bridge", and a note was added. Source: https://en.wikipedia.org/wiki/List_of_Historic_Civil_Engineering_Landmarks (row "High Bridge", Jessamine and Mercer counties, Kentucky).
+- **FIX** `his-concrete-pioneer` / "Gustave Magnel": the note said "Walnut Lane Bridge (1950)". The Walnut Lane Bridge is a 1906–1908 plain-concrete arch; Magnel's 1950 prestressed bridge is the Walnut Lane *Memorial* Bridge. Note corrected. Source: https://en.wikipedia.org/wiki/Walnut_Lane_Bridge
+- **FIX** `his-structural-engineer` / "Octave Chanute": the note said the Hannibal Bridge was "the first over the Missouri River". Wikipedia says it was the first *permanent rail* crossing of the Missouri (1869). Note corrected. Sources: https://en.wikipedia.org/wiki/Hannibal_Bridge and https://en.wikipedia.org/wiki/Octave_Chanute
+- **FIX** `his-iron-steel-landmark` / "Williamsburg Bridge": I could not confirm the claim "the first large suspension bridge with steel towers". The note now gives the supported facts: steel towers, and the world's longest suspension span until 1924. Source: https://en.wikipedia.org/wiki/Williamsburg_Bridge
+- **FIX** `his-famous-failure` / "Citicorp Center crisis": the note said "connections were secretly welded". The connections had been built bolted instead of welded, and the 1978 fix welded steel plates over the bolted joints. Note reworded. Source: https://en.wikipedia.org/wiki/Citigroup_Center
+- **FIX** `his-ancient-marvel` / "Salisbury Cathedral": the note said "13th-14th century spire". The tower and spire were finished by about 1330, and the spire, at 123 m, is the tallest in England. Note corrected. Source: https://en.wikipedia.org/wiki/Salisbury_Cathedral
+- **FIX** `his-ancient-marvel` / "Barbegal mills": the note said "16 wheels in series". The 16 wheels ran in two parallel sets of eight. Note corrected. Source: https://en.wikipedia.org/wiki/Barbegal_aqueduct_and_mills
+
+Checked and kept:
+- **Failures:** Hotel New World (dead load omitted), Skyline Plaza, Harbour Cay, Big Bayou Canot, Hintze Ribeiro (scour), Cleddau, Willow Island (51 killed), Kinzua (tornado during restoration), Brumadinho (270), Aberfan, Buffalo Creek, Lawn Lake, Ka Loko, Banqiao (Typhoon Nina), Morbi, Seongsu.
+- **Dams:** Fontana (tallest dam in the eastern US), Parker (deepest dam), Dworshak (tallest straight-axis concrete dam in the Western Hemisphere), Edenville (2020).
+- **Tunnels:** Mount Baker Ridge (largest-diameter soft-ground tunnel), Cascade Tunnel (7.8 mi, 1929), St. Clair (1891).
+- **Concrete:** Water Tower Place (tallest reinforced concrete building when built), Natchez Trace double arch (first US segmental concrete arch), Lambert terminal (Yamasaki, 1956), Linn Cove (Figg and Muller, segments set from above).
+- **Iron and steel:** Pont des Arts (1804, first metal bridge in Paris), Haughwout Building (first passenger elevator, 1857).
+- **Bridges:** Evergreen Point (longest floating bridge), Chenab (highest rail bridge).
+- **Other records and dates:** Warsaw radio mast (tallest structure until the Burj Khalifa), Torre Latinoamericana, Silverdome (1975 air-supported roof), Carrier Dome (renamed 2022), Katy Freeway (26 lanes), I-90 (longest Interstate), Four Level Interchange (first stack, 1949), Quabbin, Water Tunnel No. 3 (begun 1970), Dujiangyan (about 256 BC), Lingqu, Kallanai, Treasure Island (1936–37), 1939 World's Fair (construction from 1936), Washington National Airport.
+- **ASCE landmarks:** every added `his-asce-landmark` answer is on the list, including US Capitol, Petra, Blue Ridge Parkway, Manhattan, Queensboro and Williamsburg bridges, Union Pacific Railroad, Houston Ship Channel, Huey P. Long Bridge, Bonnet Carre Spillway, Duluth Aerial Lift Bridge, Afsluitdijk and Stone Arch Bridge.
+
+Not verified online, kept on the strength of standard references: Two Union Square's 19,000 psi concrete (the Wikipedia page does not give a strength).
+
+Sources checked: the Wikipedia articles named above, plus Fort Peck Dam, Kinzua Bridge, Skyline Plaza collapse, Harbor Cay condominium collapse, Collapse of Hotel New World, Mount Polley mine, Cascade Tunnel, Pontiac Silverdome, JMA Wireless Dome, Interstate 10 in Texas, Interstate 90, Four Level Interchange, Evergreen Point Floating Bridge, Chenab Rail Bridge, Kallanai Dam, Pont des Arts, E. V. Haughwout Building, Dworshak Dam, Mount Baker Tunnel, Water Tower Place, Parker Dam, Fontana Dam, Warsaw radio mast, Torre Latinoamericana and Natchez Trace Parkway Bridge.

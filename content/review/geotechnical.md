@@ -51,3 +51,12 @@ Verified:
 - Spot check: "Steady state of deformation" (Castro and Poulos): https://nehrpsearch.nist.gov/article/PB82-235508/XAB
 - Spot check: "Franki pile" (pressure-injected footing, rammed dry-concrete base): https://en.wikipedia.org/wiki/Franki_piling_system
 - Spot check: "Becker penetration test" (closed-end casing in gravels): https://research.engineering.ucdavis.edu/gpa/site-characterization/becker-drilling-penetration-testing
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 284 added answers and 249 added aliases: 1 answer cut, 1 folded into an existing answer as aliases, 1 retiered, 1 alias cut, 2 notes corrected.
+- geo-earthquake, "Volumetric strain": cut. A general mechanics quantity used inside seismic-settlement procedures, not a geotechnical earthquake term in its own right; too loose for an 86-answer prompt.
+- geo-shear-strength, "Dilative behavior": removed as a separate answer; its name and aliases ("dilative", "dilatant behavior") are now aliases of the existing "Dilatancy" (same tier). Near-synonym of an existing answer.
+- geo-rock-types, "Travertine": retiered 3 to 2. A familiar building and tile stone, as well known as obsidian or pumice.
+- geo-bearing-capacity, "Nominal bearing resistance": cut alias "factored bearing resistance". Factored resistance is phi times nominal, a different quantity (the note already says so).
+- geo-bearing-capacity, "De Beer shape factors": note softened to "Shape factors (1970) used in Vesic's bearing capacity equation." The old note said Hansen adopted them, which overstates the attribution.
+- geo-ground-improvement, "Earthquake drains": note corrected. EQ drains are perforated geotextile-wrapped pipes of roughly 75 to 200 mm, not "large-diameter" drains.

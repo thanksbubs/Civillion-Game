@@ -1,0 +1,938 @@
+# history-famous-structures: answer-gap fill report
+
+Totals: +818 answers, +36 aliases (783 → 1601 answers). No existing answer removed or retiered; no prompt fields changed.
+Checks: `content:validate --topic history-famous-structures` 0 errors, 0 warnings. `content:sweep` 0 flagged. vitest content/match/sweep pass.
+
+## Facts verified online
+- en.wikipedia.org "List of Historic Civil Engineering Landmarks": read all 297 entries; every ASCE landmark answer added is on that list.
+- Other structure names, dates and designers (bridges, dams, skyscrapers, tunnels, canals, domes, stadiums, aqueducts, railways, roads) are mostly from domain knowledge of well-documented structures, with individual look-ups for doubtful ones. Answers are names only; notes that state a fact were reviewed and several were corrected (below). A spot-check of the newly added T4–T5 names would be a reasonable follow-up.
+- I left out anything I could not place with confidence.
+
+## Edits made during review of my own additions
+- Notes reworded for accuracy: Skagit River Bridge, Guy Nordenson, Man-Chung Tang, Warsaw Radio Mast, Salisbury Cathedral, Pontiac Silverdome.
+- "Basilica of Our Lady of Peace" renamed "Our Lady of Peace Basilica" (5-word limit).
+- "Union Pacific" made its own ASCE landmark answer instead of an alias on the Transcontinental Railroad.
+- Sweep fixes: removed alias "The World"; renamed "The Strat" to "Stratosphere Tower" (aliases Stratosphere, STRAT Hotel) because "strat" fuzzy-matched "start"; renamed "Nilgiri Mountain Railway" to "Nilgiri Railway" and "Snowdon Mountain Railway" to "Snowdon Railway" ("mountain" sweep hit); removed bare "Otto" from Frei Otto.
+
+## Existing answers the coordinator may want to review
+- None found wrong. Several prompts are now well over 60 answers (bridges, skyscrapers, stadiums, landmarks). The validator does not warn above 60; these are broad, open prompts where players type many valid names.
+
+## Per-prompt changes
+### his-famous-failure (42 → 76)
+Added answers:
+- T1 World Trade Center collapse (Twin Towers collapse; WTC collapse; 9/11; Twin Towers; World Trade Center) — 2001: aircraft impact and fire brought down both towers; studied in depth by NIST.
+- T2 Citicorp Center crisis (Citicorp Center; Citigroup Center; Citicorp) — 1978: quartering wind loads were found unaccounted for; connections were secretly welded.
+- T2 Millennium Bridge wobble (Millennium Bridge; wobbly bridge; London Millennium Bridge) — 2000: lateral sway from pedestrians walking in step closed the footbridge two days after opening.
+- T2 Grenfell Tower fire (Grenfell; Grenfell Tower) — 2017 London fire spread up combustible cladding; 72 killed.
+- T3 7 World Trade Center (WTC 7; Building 7) — Collapsed in 2001 from fire; NIST called it the first tall building collapse caused mainly by fire.
+- T3 Millennium Tower settlement (Millennium Tower; leaning tower of San Francisco) — San Francisco tower that settled and tilted on friction piles.
+- T3 Banqiao Dam (Banqiao) — 1975 failure in China during Typhoon Nina; one of the deadliest dam failures.
+- T3 Hard Rock Hotel collapse (Hard Rock Hotel; Hard Rock Hotel New Orleans) — 2019 partial collapse during construction in New Orleans.
+- T3 Brumadinho dam (Brumadinho; Brumadinho tailings dam) — 2019 tailings dam failure in Brazil; about 270 killed.
+- T4 Kinzua Viaduct (Kinzua) — Iron-steel rail viaduct knocked down by a tornado in 2003 while under repair.
+- T4 Seongsu Bridge (Seongsu) — 1994 Seoul truss span collapse traced to poor welding and inspection.
+- T4 Hanshin Expressway collapse (Hanshin Expressway; Kobe expressway collapse) — Elevated expressway toppled in the 1995 Kobe earthquake.
+- T4 Skagit River Bridge (I-5 Skagit River Bridge; Skagit bridge collapse) — 2013 truss span collapse after an oversize load struck its overhead truss members.
+- T4 Willow Island disaster (Willow Island; Willow Island cooling tower) — 1978 cooling tower scaffold collapse in West Virginia; 51 killed.
+- T4 Ferrybridge cooling towers (Ferrybridge) — Three cooling towers collapsed in high winds in 1965.
+- T4 Buffalo Creek flood (Buffalo Creek) — 1972 coal slurry impoundment failure in West Virginia.
+- T4 Aberfan disaster (Aberfan) — 1966 colliery spoil tip slide onto a Welsh school.
+- T4 Mariana dam disaster (Fundao dam; Mariana dam; Bento Rodrigues) — 2015 Fundao tailings dam failure in Brazil.
+- T4 Taum Sauk reservoir (Taum Sauk) — 2005 overtopping and breach of a pumped-storage upper reservoir in Missouri.
+- T4 Fort Peck Dam slide (Fort Peck slide) — 1938 slide of the hydraulic-fill embankment during construction.
+- T5 Machchhu dam failure (Morvi dam; Machhu dam; Machchhu II) — 1979 dam failure that flooded Morvi, India.
+- T5 Morbi bridge collapse (Morbi bridge; Morbi) — 2022 suspension footbridge collapse in Gujarat, India.
+- T5 Skyline Plaza (Bailey's Crossroads) — 1973 collapse in Virginia after shores were removed too early.
+- T5 Harbour Cay Condominium (Harbour Cay; Cocoa Beach condo collapse) — 1981 Florida collapse during construction from punching shear.
+- T5 Hotel New World — 1986 Singapore collapse; the structural engineer omitted the building's dead load.
+- T5 Big Bayou Canot (Sunset Limited derailment) — 1993: a barge knocked a rail bridge out of line before an Amtrak train crossed.
+- T5 Hintze Ribeiro Bridge (Hintze Ribeiro) — 2001 Portuguese bridge collapse caused by pier scour.
+- T5 Cleddau Bridge (Milford Haven bridge) — 1970 box girder collapse during construction in Wales.
+- T5 Stava dam (Stava) — 1985 tailings dam failure in northern Italy.
+- T5 Mount Polley (Mount Polley tailings dam) — 2014 tailings dam failure in British Columbia from a weak foundation layer.
+- T5 Austin Dam (Austin Pennsylvania dam) — 1911 concrete dam failure in Austin, Pennsylvania.
+- T5 Sgt. Aubrey Cosens Bridge (Aubrey Cosens Bridge) — 2003 Ontario tied-arch hanger fatigue failure.
+- T5 Ka Loko Dam — 2006 earthen dam breach on Kauai.
+- T5 Lawn Lake Dam — 1982 earthen dam failure in Rocky Mountain National Park.
+Aliases added:
+- I-35W Mississippi River bridge: Interstate 35W bridge
+- FIU pedestrian bridge: FIU; Miami bridge collapse
+- Johnstown Flood: South Fork Dam failure
+
+### his-famous-bridge (42 → 109)
+Added answers:
+- T1 Tacoma Narrows Bridge (Tacoma Narrows; Galloping Gertie) — The 1940 bridge failed in wind; its replacements still span the Narrows.
+- T2 Pont du Gard — Roman aqueduct bridge in southern France.
+- T2 Millennium Bridge (London Millennium Bridge; wobbly bridge)
+- T2 Seven Mile Bridge (Seven Mile)
+- T2 Sunshine Skyway Bridge (Sunshine Skyway)
+- T2 Manhattan Bridge
+- T2 Queensboro Bridge (59th Street Bridge; Ed Koch Queensboro Bridge)
+- T2 Zakim Bridge (Leonard P. Zakim Bridge; Zakim)
+- T2 Bridge of Sighs
+- T2 Francis Scott Key Bridge (Key Bridge) — Baltimore truss bridge that collapsed in 2024 after a ship strike.
+- T3 Quebec Bridge (Pont de Quebec)
+- T3 Williamsburg Bridge
+- T3 Hell Gate Bridge (Hell Gate)
+- T3 Bayonne Bridge
+- T3 Triborough Bridge (RFK Bridge; Robert F. Kennedy Bridge)
+- T3 Bronx-Whitestone Bridge (Whitestone Bridge)
+- T3 Ambassador Bridge
+- T3 Royal Gorge Bridge
+- T3 Confederation Bridge
+- T3 Bosphorus Bridge (15 July Martyrs Bridge)
+- T3 Tsing Ma Bridge (Tsing Ma)
+- T3 Pont Neuf
+- T3 Ponte Morandi (Morandi Bridge; Polcevera Viaduct)
+- T3 Gateshead Millennium Bridge (blinking eye bridge)
+- T3 Sundial Bridge
+- T3 Arthur Ravenel Jr. Bridge (Ravenel Bridge; Cooper River Bridge)
+- T3 Queensferry Crossing
+- T3 Erasmus Bridge
+- T3 Pont Alexandre III
+- T3 Lions Gate Bridge
+- T3 Victoria Falls Bridge
+- T3 Howrah Bridge (Rabindra Setu)
+- T3 25 de Abril Bridge (Ponte 25 de Abril)
+- T3 Vasco da Gama Bridge
+- T3 Benjamin Franklin Bridge (Ben Franklin Bridge)
+- T3 Delaware Memorial Bridge
+- T3 Astoria-Megler Bridge (Astoria Bridge)
+- T3 Evergreen Point Floating Bridge (SR 520 floating bridge; 520 bridge) — The longest floating bridge in the world, across Lake Washington.
+- T3 St. Johns Bridge
+- T3 Golden Bridge (Cau Vang; hands bridge Vietnam) — Footbridge held up by giant stone hands near Da Nang.
+- T4 Sutong Bridge
+- T4 Russky Bridge
+- T4 Stonecutters Bridge
+- T4 Throgs Neck Bridge
+- T4 Story Bridge
+- T4 Severn Bridge
+- T4 Alamillo Bridge (Puente del Alamillo)
+- T4 Puente de la Mujer
+- T4 Ponte Sant'Angelo (Pons Aelius)
+- T4 Khaju Bridge
+- T4 Si-o-se-pol (Allahverdi Khan Bridge; 33 Arches Bridge)
+- T4 Navajo Bridge
+- T4 Natchez Trace Parkway Bridge — 1994 Tennessee precast segmental concrete double arch.
+- T4 Britannia Bridge — Robert Stephenson's 1850 wrought iron tubular bridge in Wales.
+- T4 Bandra-Worli Sea Link (Rajiv Gandhi Sea Link)
+- T4 Chenab Bridge — Steel arch rail bridge in India, the highest railway bridge in the world.
+- T4 Storseisundet Bridge (Atlantic Road bridge)
+- T4 Helix Bridge
+- T4 Woodrow Wilson Bridge
+- T4 Hood Canal Bridge
+- T4 Roebling Suspension Bridge (John A. Roebling Suspension Bridge; Cincinnati suspension bridge)
+- T4 Wheeling Suspension Bridge
+- T4 Smithfield Street Bridge
+- T4 Kintai Bridge (Kintaikyo)
+- T4 Pont d'Avignon (Pont Saint-Benezet)
+- T5 Chengyang Bridge (Chengyang Wind and Rain Bridge)
+- T5 Chaotianmen Bridge
+
+### his-structural-engineer (42 → 76)
+Added answers:
+- T2 Ove Arup (Arup; Sir Ove Arup) — Founded Arup; engineered the Sydney Opera House.
+- T3 Otto Mohr (Mohr; Christian Otto Mohr) — Mohr's circle; also designed steel truss railway bridges.
+- T3 Stephen Timoshenko (Timoshenko) — Father of modern engineering mechanics: elastic stability, Timoshenko beam.
+- T3 Robert Stephenson — Britannia and High Level bridges; designer of the failed Dee Bridge.
+- T3 William Baker (Bill Baker) — SOM engineer of the Burj Khalifa's buttressed core.
+- T3 Filippo Brunelleschi (Brunelleschi) — Built Florence Cathedral's dome without centering (1436).
+- T4 Claude-Louis Navier (Navier) — Founded elastic beam theory; designed an early Paris suspension bridge.
+- T4 Karl Culmann (Culmann) — Developed graphic statics; railway bridge engineer.
+- T4 Hal Iyengar (Srinivasa Iyengar; Srinivasa Hal Iyengar) — SOM structural engineer who worked with Fazlur Khan on Chicago's tube towers.
+- T4 Jean Muller (Jean M. Muller) — Pioneer of precast segmental concrete bridges.
+- T4 Eugene Figg (Gene Figg; Figg) — Figg Engineering: Sunshine Skyway and Linn Cove Viaduct.
+- T4 John Rennie (Rennie) — Waterloo Bridge and the 1831 London Bridge.
+- T4 John Fowler (Sir John Fowler) — Forth Bridge co-designer with Benjamin Baker.
+- T4 William Howe (Howe) — Patented the Howe truss (1840).
+- T4 Thomas Pratt (Pratt; Caleb Pratt) — With his father Caleb, patented the Pratt truss (1844).
+- T4 George Ferris (George Washington Gale Ferris; Ferris) — Bridge engineer who built the 1893 Ferris wheel.
+- T4 J. A. L. Waddell (John Alexander Low Waddell; Waddell) — Pioneer of the modern vertical lift bridge.
+- T4 Conde McCullough (McCullough) — Designed Oregon's Coast Highway bridges.
+- T4 Mimar Sinan (Sinan) — Ottoman chief architect-engineer of mosques and bridges like Mehmed Pasa Sokolovic.
+- T4 Emil Morsch (Emil Moersch; Morsch) — Early reinforced concrete theory and the shear truss analogy.
+- T4 Ted Happold (Happold) — Founded Buro Happold; lightweight and tensile structures.
+- T4 Cecil Balmond (Balmond) — Arup engineer of CCTV Headquarters and the ArcelorMittal Orbit.
+- T4 Frei Otto — Lightweight tensile and cable-net structures, like the Munich Olympic roofs.
+- T5 Man-Chung Tang — Cable-stayed and segmental concrete bridge designer.
+- T5 Anton Tedesko (Tedesko) — Brought thin-shell concrete roofs to the US.
+- T5 Heinrich Gerber (Gerber) — Patented the Gerber (hinged cantilever) beam.
+- T5 Herman Haupt (Haupt; Hermann Haupt) — Civil War railroad bridge builder; Haupt truss.
+- T5 Theodore Burr (Burr) — Burr arch truss for covered bridges.
+- T5 Lewis Wernwag (Wernwag) — Builder of the Colossus Bridge over the Schuylkill (1812).
+- T5 Octave Chanute (Chanute) — Built the Hannibal Bridge, the first over the Missouri River.
+- T5 Leffert Buck (Leffert L. Buck) — Chief engineer of the Williamsburg Bridge.
+- T5 John B. Jervis (John Jervis; Jervis) — Old Croton Aqueduct and High Bridge.
+- T5 Guy Nordenson (Nordenson) — Structural engineer and Princeton professor.
+- T5 Jacques Heyman (Heyman) — Plastic theory of masonry arches and vaults.
+
+### his-famous-skyscraper (42 → 105)
+Added answers:
+- T2 Washington Monument — The world's tallest structure from 1884 until the Eiffel Tower.
+- T2 Leaning Tower of Pisa (Tower of Pisa; Pisa)
+- T3 Trump Tower (Trump Tower New York)
+- T3 Trump International Hotel and Tower (Trump Tower Chicago)
+- T3 One Vanderbilt
+- T3 Steinway Tower (111 West 57th Street; 111 West 57th)
+- T3 Salesforce Tower
+- T3 Marina City
+- T3 200 Clarendon Street (John Hancock Tower; Hancock Tower Boston; 200 Clarendon) — Boston tower known for its falling windows and wind-motion fix in the 1970s.
+- T3 Lakhta Center
+- T3 Canton Tower (Guangzhou TV Tower)
+- T3 Oriental Pearl Tower (Oriental Pearl)
+- T3 Sky Tower (Auckland Sky Tower)
+- T3 Berlin TV Tower (Fernsehturm; Berliner Fernsehturm)
+- T3 Stratosphere Tower (Stratosphere; STRAT Hotel)
+- T3 Turning Torso
+- T3 Ryugyong Hotel
+- T3 Tokyo Tower
+- T3 20 Fenchurch Street (Walkie-Talkie) — Its concave facade focused sunlight onto the street below.
+- T3 Leadenhall Building (Cheesegrater)
+- T3 Elizabeth Tower (Big Ben)
+- T4 Wilshire Grand Center (Wilshire Grand)
+- T4 US Bank Tower (Library Tower)
+- T4 Aon Center (Standard Oil Building)
+- T4 St. Regis Chicago (Vista Tower)
+- T4 Aqua (Aqua Tower)
+- T4 Lake Point Tower
+- T4 Bank of America Tower (One Bryant Park)
+- T4 30 Hudson Yards
+- T4 Comcast Technology Center
+- T4 Renaissance Center (RenCen)
+- T4 Smith Tower
+- T4 Columbia Center
+- T4 Prudential Tower
+- T4 IDS Center
+- T4 Bank of America Plaza
+- T4 JPMorgan Chase Tower (Chase Tower Houston; Texas Commerce Tower)
+- T4 Federation Tower
+- T4 Milad Tower
+- T4 KL Tower (Menara Kuala Lumpur; Menara KL)
+- T4 Tower of the Americas
+- T4 Reunion Tower
+- T4 Torre Glories (Torre Agbar)
+- T4 Tour Montparnasse (Montparnasse Tower)
+- T4 Torre Latinoamericana (Latin American Tower) — Mexico City tower that came through the 1957 and 1985 earthquakes.
+- T4 International Commerce Centre (ICC Hong Kong)
+- T4 Two International Finance Centre (2IFC; Two IFC)
+- T4 CTF Finance Centre (Guangzhou CTF Finance Centre)
+- T4 CITIC Tower (China Zun)
+- T4 Emirates Towers
+- T4 Cayan Tower
+- T4 Kingdom Centre
+- T4 Abeno Harukas
+- T4 Yokohama Landmark Tower
+- T4 Commerzbank Tower
+- T4 One Canada Square (Canary Wharf tower)
+- T4 San Jacinto Monument
+- T5 53W53 (53 West 53rd)
+- T5 Goldin Finance 117
+- T5 Messeturm
+- T5 Al Hamra Tower
+- T5 22 Bishopsgate
+- T5 Warsaw radio mast (Konstantynow radio mast) — The tallest structure ever built until the Burj Khalifa; collapsed in 1991.
+
+### his-famous-dam (42 → 101)
+Added answers:
+- T3 Folsom Dam
+- T3 Fontana Dam (Fontana) — Tallest dam in the eastern US, built by TVA during World War II.
+- T3 Flaming Gorge Dam (Flaming Gorge)
+- T3 O'Shaughnessy Dam (Hetch Hetchy Dam) — Dams the Hetch Hetchy Valley for San Francisco's water supply.
+- T3 Sayano-Shushenskaya Dam (Sayano-Shushenskaya; Sayano) — Russian arch-gravity dam; its powerhouse was wrecked in a 2009 turbine failure.
+- T3 Banqiao Dam (Banqiao) — Failed in 1975 during Typhoon Nina.
+- T3 South Fork Dam (Johnstown dam) — Its 1889 failure caused the Johnstown Flood.
+- T3 Baihetan Dam (Baihetan)
+- T3 Bhakra Dam (Bhakra Nangal; Bhakra)
+- T4 Dworshak Dam (Dworshak) — Tallest straight-axis concrete gravity dam in the Western Hemisphere.
+- T4 Hungry Horse Dam
+- T4 Chief Joseph Dam
+- T4 John Day Dam
+- T4 The Dalles Dam
+- T4 Wilson Dam
+- T4 Parker Dam — Often called the deepest dam in the world: most of its height is below the riverbed.
+- T4 Oahe Dam
+- T4 Garrison Dam
+- T4 San Luis Dam (B. F. Sisk Dam)
+- T4 Mulholland Dam
+- T4 Baldwin Hills Dam
+- T4 Arrowrock Dam
+- T4 Owyhee Dam
+- T4 Xiluodu Dam (Xiluodu)
+- T4 Xiaowan Dam (Xiaowan)
+- T4 Krasnoyarsk Dam
+- T4 Ataturk Dam
+- T4 Tehri Dam (Tehri)
+- T4 Sardar Sarovar Dam (Sardar Sarovar)
+- T4 Hirakud Dam (Hirakud)
+- T4 Mangla Dam (Mangla)
+- T4 Akosombo Dam (Akosombo)
+- T4 Cahora Bassa Dam (Cahora Bassa)
+- T4 Gordon Dam
+- T4 W. A. C. Bennett Dam (Bennett Dam; WAC Bennett Dam)
+- T4 Mica Dam
+- T4 Yacyreta Dam (Yacyreta)
+- T4 Tucurui Dam (Tucurui)
+- T4 Gibe III Dam (Gibe III)
+- T4 Afsluitdijk — 1932 Dutch enclosure dam that closed off the Zuiderzee.
+- T5 Libby Dam
+- T5 McNary Dam
+- T5 Morrow Point Dam
+- T5 Yellowtail Dam
+- T5 Davis Dam
+- T5 Fort Randall Dam (Fort Randall)
+- T5 Gavins Point Dam (Gavins Point)
+- T5 New Melones Dam (New Melones)
+- T5 New Bullards Bar Dam (New Bullards Bar)
+- T5 Don Pedro Dam
+- T5 Trinity Dam
+- T5 Pathfinder Dam
+- T5 Taum Sauk Dam (Taum Sauk)
+- T5 Wolf Creek Dam
+- T5 Edenville Dam — Michigan dam that failed in 2020.
+- T5 Bratsk Dam
+- T5 Inga dams (Inga)
+- T5 Site C Dam (Site C)
+- T5 Robert-Bourassa Dam (La Grande-2; Robert-Bourassa)
+Aliases added:
+- Hoover Dam: Lake Mead
+- Glen Canyon Dam: Lake Powell
+
+### his-ancient-marvel (42 → 80)
+Added answers:
+- T1 Taj Mahal
+- T2 Hanging Gardens of Babylon (Hanging Gardens)
+- T2 Colossus of Rhodes (Colossus)
+- T2 Grand Canal (Beijing-Hangzhou Grand Canal; China Grand Canal)
+- T2 Leaning Tower of Pisa (Tower of Pisa; Pisa)
+- T2 St. Peter's Basilica (St Peter's; Saint Peter's Basilica)
+- T3 Temple of Artemis (Temple of Artemis at Ephesus)
+- T3 Forbidden City
+- T3 Karnak (Karnak Temple)
+- T3 Abu Simbel
+- T3 Ziggurat of Ur (ziggurat; Great Ziggurat of Ur)
+- T3 Borobudur
+- T3 Cologne Cathedral
+- T3 Chartres Cathedral
+- T3 Mont-Saint-Michel
+- T3 Alhambra
+- T3 Persepolis
+- T3 Walls of Constantinople (Theodosian Walls)
+- T3 Canal du Midi — 1681 French canal over a summit, with its own feeder reservoir system.
+- T3 Tenochtitlan (Tenochtitlan causeways) — Aztec island capital with causeways, dikes and aqueducts.
+- T3 Archimedes' screw
+- T3 Moai (Easter Island statues; Easter Island)
+- T4 Salisbury Cathedral — Its 13th-14th century spire is the tallest church spire in Britain.
+- T4 Ishtar Gate
+- T4 Chinampas — Aztec raised-field agriculture built in shallow lakes.
+- T4 Sigiriya — Sri Lankan rock fortress with hydraulic gardens.
+- T4 Kailasa Temple (Ellora Kailasa; Ellora) — Carved top-down out of a single rock at Ellora.
+- T4 Brihadeeswarar Temple (Brihadisvara Temple)
+- T4 Moray terraces (Moray; Inca terraces)
+- T4 Cahokia (Monks Mound)
+- T4 Mesa Verde (Mesa Verde reservoirs)
+- T4 Chaco Canyon (Pueblo Bonito; Chaco roads)
+- T4 Tikal
+- T4 Red Pyramid
+- T4 Lingqu Canal (Lingqu) — 214 BC Chinese canal linking the Yangtze and Pearl river systems.
+- T4 Antikythera mechanism
+- T5 Tiwanaku
+- T5 Barbegal mills (Barbegal) — Roman water-mill complex with 16 wheels in series.
+Aliases added:
+- Great Pyramid of Giza: Pyramid of Khufu; Khufu; Cheops
+
+### his-famous-tunnel (42 → 71)
+Added answers:
+- T3 Queens-Midtown Tunnel (Queens Midtown)
+- T3 Crossrail (Elizabeth line)
+- T3 Transbay Tube (BART Transbay Tube) — Immersed-tube BART tunnel under San Francisco Bay (1974).
+- T4 Cascade Tunnel (New Cascade Tunnel) — Great Northern's 7.8-mile tunnel under Stevens Pass (1929).
+- T4 Caldecott Tunnel
+- T4 East Side Access
+- T4 Second Avenue Subway
+- T4 Spiral Tunnels (Kicking Horse spiral tunnels)
+- T4 Tunnel of Eupalinos (Eupalinian aqueduct)
+- T4 Hezekiah's Tunnel (Siloam tunnel)
+- T4 Mount Baker Ridge Tunnel (Mount Baker Tunnel; Mt. Baker Ridge Tunnel) — I-90 Seattle tunnel; once the largest-diameter soft-ground tunnel in the world.
+- T4 North River Tunnels
+- T4 City Water Tunnel No. 3 (Water Tunnel No. 3; NYC Water Tunnel 3)
+- T4 Sumner Tunnel
+- T4 Baltimore Harbor Tunnel
+- T4 Sydney Harbour Tunnel
+- T4 Cross-Harbour Tunnel (Hong Kong Cross-Harbour Tunnel)
+- T4 Yerba Buena Island Tunnel (Yerba Buena Tunnel)
+- T4 Ceneri Base Tunnel
+- T4 Gran Sasso Tunnel (Gran Sasso)
+- T4 Zion-Mount Carmel Tunnel (Zion tunnel)
+- T4 Guoliang Tunnel (Guoliang) — Cliffside road tunnel cut largely by hand by villagers in the 1970s.
+- T5 Mount Macdonald Tunnel
+- T5 Connaught Tunnel
+- T5 Cumberland Gap Tunnel
+- T5 Posey Tube
+- T5 St. Clair Tunnel — 1891 rail tunnel under the St. Clair River, dug with a shield.
+- T5 Louis-Hippolyte Lafontaine Tunnel (Lafontaine Tunnel)
+- T5 Callahan Tunnel
+
+### his-famous-concrete-structure (39 → 69)
+Added answers:
+- T2 Colosseum (Roman Colosseum; Coliseum) — Roman concrete vaults and foundations behind the stone facade.
+- T3 Glen Canyon Dam
+- T3 Hoover Dam Bypass Bridge (Mike O'Callaghan-Pat Tillman Memorial Bridge; O'Callaghan-Tillman Bridge) — Concrete arch over the Colorado below Hoover Dam (2010).
+- T3 Bixby Creek Bridge (Bixby Bridge)
+- T3 Sunshine Skyway Bridge (Sunshine Skyway)
+- T3 432 Park Avenue — Slender supertall with a concrete frame.
+- T3 Boston City Hall
+- T3 Kingdome — Seattle's concrete-shell dome stadium (1976-2000).
+- T3 Villa Savoye
+- T4 Linn Cove Viaduct — Precast segmental viaduct on the Blue Ridge Parkway built from the top down.
+- T4 Tunkhannock Viaduct
+- T4 Natchez Trace Parkway Bridge
+- T4 Dworshak Dam
+- T4 Water Tower Place — Chicago's 1976 concrete tower, then the tallest reinforced concrete building.
+- T4 Lake Point Tower
+- T4 Breuer Building (Whitney Museum (Breuer); Met Breuer)
+- T4 National Theatre London (Royal National Theatre)
+- T4 Lambert Airport terminal (St. Louis Lambert terminal) — Yamasaki's thin-shell concrete vaults (1956).
+- T4 Lotus Temple
+- T4 Church of the Light
+- T4 Palace of Assembly (Chandigarh Palace of Assembly)
+- T4 Trump International Hotel and Tower (Trump Tower Chicago) — Reinforced concrete supertall in Chicago (2009).
+- T4 Aqua Tower (Aqua)
+- T5 Two Union Square — Seattle tower with record 19,000 psi concrete-filled steel pipe columns.
+- T5 Rudolph Hall (Yale Art and Architecture Building)
+- T5 Plougastel Bridge (Pont Albert-Louppe) — Freyssinet's 1930 concrete arches over the Elorn.
+- T5 Ponte del Risorgimento (Risorgimento Bridge) — Hennebique system concrete arch in Rome (1911).
+- T5 Schwandbach Bridge — Maillart's 1933 deck-stiffened concrete arch.
+- T5 Notre-Dame du Raincy (Le Raincy) — Auguste Perret's 1923 exposed-concrete church.
+- T5 Sainte Marie de La Tourette (La Tourette)
+Aliases added:
+- Cathedral of Brasilia: Brasilia Cathedral
+
+### his-concrete-pioneer (38 → 52)
+Added answers:
+- T3 Le Corbusier — Dom-ino frame (1914): a slab-and-column concrete system for building.
+- T3 Heinz Isler (Isler) — Form-found thin concrete shells.
+- T4 Gustave Magnel (Magnel) — Belgian prestressing pioneer; designed Philadelphia's Walnut Lane Bridge (1950).
+- T4 Anton Tedesko (Tedesko) — Brought thin-shell concrete roofs to the US.
+- T4 Franz Dischinger (Dischinger) — Zeiss-Dywidag shells and early external prestressing.
+- T4 Ulrich Finsterwalder (Finsterwalder) — Dywidag shells and balanced cantilever concrete bridges.
+- T4 Jean Muller — Precast segmental concrete bridges.
+- T4 William Aspdin — Joseph's son; made early true portland cement clinker in the 1840s.
+- T5 P. H. Jackson (Peter H. Jackson) — San Francisco engineer who patented tensioned tie rods in concrete (1886).
+- T5 Emil Hoyer (Hoyer) — Pretensioned concrete with small-diameter wires (Hoyer effect).
+- T5 Fritz von Emperger (Emperger) — Austrian reinforced concrete pioneer and editor of Beton und Eisen.
+- T5 George Bartholomew (Bartholomew) — Laid the first US concrete pavement in Bellefontaine, Ohio.
+- T5 Chester Siess (Siess) — Illinois researcher who shaped ACI 318.
+- T5 Mete Sozen (Sozen) — Pioneer of reinforced concrete seismic behavior research.
+Aliases added:
+- Ernest Ransome: Ransome twisted bar
+- Joseph-Louis Lambot: Jean-Louis Lambot
+- C. A. P. Turner: CAP Turner
+
+### his-famous-canal (40 → 74)
+Added answers:
+- T2 Soo Locks (Sault Ste. Marie locks; St. Marys Falls Canal)
+- T2 Canals of Venice (Venice canals; Grand Canal of Venice; Canal Grande)
+- T3 All-American Canal — Carries Colorado River water to California's Imperial Valley.
+- T3 California Aqueduct — Main canal of the State Water Project.
+- T3 Amsterdam canals (Grachtengordel; canal ring of Amsterdam)
+- T3 Lake Washington Ship Canal (Ballard Locks; Hiram M. Chittenden Locks)
+- T4 Central Arizona Project (CAP canal)
+- T4 McClellan-Kerr Arkansas River Navigation System (McClellan-Kerr; Arkansas River navigation)
+- T4 New York State Barge Canal (Barge Canal)
+- T4 Illinois Waterway
+- T4 Delaware and Hudson Canal (D&H Canal)
+- T4 Ohio and Erie Canal
+- T4 Pennsylvania Main Line Canal (Main Line of Public Works)
+- T4 Forth and Clyde Canal
+- T4 Kennet and Avon Canal
+- T4 Grand Union Canal
+- T4 Leeds and Liverpool Canal
+- T4 Llangollen Canal
+- T4 Regent's Canal
+- T4 North Sea Canal (Noordzeekanaal)
+- T4 Volga-Don Canal
+- T4 Lingqu Canal (Lingqu) — 214 BC canal linking the Yangtze and Pearl river systems.
+- T4 Karakum Canal
+- T4 Indira Gandhi Canal
+- T4 Canal Saint-Martin
+- T5 Champlain Canal
+- T5 Miami and Erie Canal
+- T5 Wabash and Erie Canal
+- T5 James River and Kanawha Canal
+- T5 Augusta Canal
+- T5 Santee Canal
+- T5 Blackstone Canal
+- T5 Moscow Canal
+- T5 Mittellandkanal (Mittelland Canal)
+
+### his-famous-dome (33 → 65)
+Added answers:
+- T3 Jefferson Memorial
+- T3 Texas State Capitol
+- T3 Royal Albert Hall (Albert Hall)
+- T3 Sacre-Coeur (Basilica of the Sacred Heart)
+- T3 St. Basil's Cathedral (St Basil's; Saint Basil's Cathedral)
+- T3 St. Mark's Basilica (San Marco; Basilica di San Marco)
+- T3 Rogers Centre (SkyDome) — Toronto's 1989 retractable roof dome.
+- T3 Silverdome (Pontiac Silverdome) — Air-supported fabric roof (1975) over the Pontiac stadium.
+- T4 Griffith Observatory
+- T4 Monticello
+- T4 Massachusetts State House
+- T4 Wisconsin State Capitol
+- T4 British Museum Reading Room (Reading Room)
+- T4 Galleria Vittorio Emanuele II (Galleria Vittorio Emanuele)
+- T4 Berlin Cathedral (Berliner Dom)
+- T4 Cathedral of Christ the Saviour
+- T4 Selimiye Mosque — Mimar Sinan's masterpiece in Edirne.
+- T4 Shah Mosque (Imam Mosque)
+- T4 Sheikh Zayed Grand Mosque (Sheikh Zayed Mosque)
+- T4 Santa Maria della Salute (La Salute)
+- T4 St. Stephen's Basilica
+- T4 Our Lady of Peace Basilica (Our Lady of Peace Yamoussoukro; Yamoussoukro basilica)
+- T4 Grand Palais
+- T4 Carrier Dome (JMA Wireless Dome) — Air-supported roof until a fixed roof replaced it in 2022.
+- T4 RCA Dome (Hoosier Dome)
+- T4 Edward Jones Dome (Trans World Dome; Dome at America's Center)
+- T4 Fukuoka Dome (Fukuoka PayPay Dome)
+- T5 Nagoya Dome
+- T5 Sapporo Dome
+- T5 Alamodome
+- T5 San Vitale (Basilica of San Vitale)
+- T5 Esztergom Basilica
+
+### his-famous-stadium (36 → 99)
+Added answers:
+- T2 Lambeau Field (Lambeau)
+- T2 Soldier Field
+- T2 Dodger Stadium
+- T2 Arrowhead Stadium (Arrowhead; GEHA Field at Arrowhead)
+- T2 MetLife Stadium
+- T2 Michigan Stadium (The Big House)
+- T2 LA Memorial Coliseum (Los Angeles Memorial Coliseum; Memorial Coliseum)
+- T2 Oriole Park at Camden Yards (Camden Yards)
+- T2 Rogers Centre (SkyDome)
+- T2 Old Trafford
+- T2 Anfield
+- T2 Santiago Bernabeu (Bernabeu)
+- T3 Sphere (Las Vegas Sphere)
+- T3 Allegiant Stadium
+- T3 Lucas Oil Stadium
+- T3 U.S. Bank Stadium
+- T3 Levi's Stadium
+- T3 Gillette Stadium
+- T3 Ohio Stadium (The Horseshoe)
+- T3 Beaver Stadium
+- T3 Neyland Stadium
+- T3 Kyle Field
+- T3 Oracle Park (AT&T Park)
+- T3 PNC Park
+- T3 Citi Field
+- T3 Shea Stadium
+- T3 Ebbets Field
+- T3 Busch Stadium
+- T3 Chase Field
+- T3 Minute Maid Park (Daikin Park)
+- T3 T-Mobile Park (Safeco Field)
+- T3 Candlestick Park
+- T3 Crypto.com Arena (Staples Center)
+- T3 United Center
+- T3 TD Garden
+- T3 London Stadium (London Olympic Stadium)
+- T3 Emirates Stadium
+- T3 San Siro (Stadio Giuseppe Meazza)
+- T3 Signal Iduna Park (Westfalenstadion)
+- T3 Melbourne Cricket Ground (MCG)
+- T3 Lusail Stadium (Lusail)
+- T3 Narendra Modi Stadium (Motera)
+- T3 La Bombonera (Bombonera)
+- T3 Olympiastadion Berlin (Berlin Olympic Stadium)
+- T4 Polo Grounds
+- T4 Boston Garden
+- T4 The Forum (Great Western Forum)
+- T4 Kemper Arena — Its roof collapsed in a 1979 storm.
+- T4 Hartford Civic Center — Its space-frame roof collapsed under snow in 1978.
+- T4 Stadium 974 (Ras Abu Aboud Stadium) — Demountable 2022 World Cup stadium built partly from shipping containers.
+- T4 Al Bayt Stadium
+- T4 Japan National Stadium
+- T4 Rungrado May Day Stadium (May Day Stadium)
+- T4 FNB Stadium (Soccer City)
+- T4 Stadium Australia (Accor Stadium)
+- T4 Optus Stadium
+- T4 Hippodrome of Constantinople
+- T4 Stadium at Olympia (Olympia stadium)
+- T4 Arena of Nimes (Nimes Arena; Arenes de Nimes)
+- T4 Amphitheatre of El Jem (El Jem)
+- T4 Pula Arena
+- T4 Cotton Bowl
+- T5 Cow Palace
+
+### his-aqueduct-water-supply (39 → 68)
+Added answers:
+- T3 All-American Canal
+- T3 Quabbin Reservoir (Quabbin) — Boston's water supply; four towns were cleared to make it.
+- T3 City Water Tunnel No. 3 (Water Tunnel No. 3; NYC Water Tunnel 3; third water tunnel) — New York City water tunnel under construction since 1970.
+- T3 Mokelumne Aqueduct (EBMUD aqueduct)
+- T3 Salt River Project (SRP; Roosevelt Dam; Theodore Roosevelt Dam)
+- T3 Lesotho Highlands Water Project (Lesotho Highlands)
+- T3 Dujiangyan — Sichuan irrigation system from about 256 BC, still in use.
+- T4 Wachusett Reservoir (Wachusett Aqueduct)
+- T4 San Diego Aqueduct
+- T4 Carlsbad Desalination Plant (Carlsbad desal)
+- T4 NEWater — Singapore's reclaimed-water supply.
+- T4 Thames Water Ring Main (London Ring Main)
+- T4 Aqua Traiana
+- T4 Aqua Anio Novus (Anio Novus)
+- T4 Aqua Anio Vetus (Anio Vetus)
+- T4 Caesarea aqueduct
+- T4 Les Ferreres Aqueduct (Pont del Diable; Tarragona aqueduct)
+- T4 Aqueduct of Los Milagros (Los Milagros; Merida aqueduct)
+- T4 Shushtar Hydraulic System (Shushtar)
+- T4 Falaj (aflaj) — Omani gravity water channels, related to qanats.
+- T4 Stepwells (Chand Baori; Rani ki Vav)
+- T5 Coachella Canal
+- T5 Aqua Tepula
+- T5 Aqua Julia
+- T5 Aqua Alsietina
+- T5 Aqua Alexandrina
+- T5 Aspendos aqueduct
+- T5 Sorek desalination plant (Sorek)
+- T5 Kallanai (Grand Anicut; Kallanai Dam) — Ancient Chola-era weir on the Kaveri River diverting water for irrigation.
+Aliases added:
+- Pont du Gard: Nimes aqueduct; Aqueduct of Nimes
+- Acequias of San Antonio: acequias
+
+### his-asce-landmark (42 → 133)
+Added answers:
+- T2 San Francisco-Oakland Bay Bridge (Bay Bridge; SF Bay Bridge)
+- T2 US Capitol (Capitol Building; Capitol dome)
+- T3 Forth Railway Bridge (Forth Bridge; Forth Rail Bridge)
+- T3 Iron Bridge
+- T3 Grand Central Terminal (Grand Central)
+- T3 Canal du Midi
+- T3 Aqueduct of Segovia (Acueducto de Segovia; Segovia aqueduct)
+- T3 Quebec Bridge
+- T3 Petra
+- T3 Blue Ridge Parkway
+- T3 Fort Peck Dam
+- T3 Bonneville Dam (Bonneville Dam, Columbia River System)
+- T3 Norris Dam
+- T3 Croton Water Supply System (Croton Aqueduct; Old Croton Aqueduct)
+- T3 Los Angeles Aqueduct (First Owens River-Los Angeles Aqueduct; LA Aqueduct)
+- T3 Colorado River Aqueduct
+- T3 Bayonne Bridge
+- T3 Manhattan Bridge
+- T3 Queensboro Bridge (59th Street Bridge)
+- T3 Williamsburg Bridge
+- T3 Triborough Bridge Project (Triborough Bridge; RFK Bridge)
+- T3 First New York Subway (New York subway; NYC subway)
+- T3 Mason-Dixon Line
+- T3 Union Pacific Railroad (Union Pacific)
+- T4 Victoria Falls Bridge
+- T4 San Jacinto Monument
+- T4 Cape Hatteras Lighthouse
+- T4 Afsluitdijk (Zuiderzee Enclosure Dam)
+- T4 Menai Suspension Bridge (Menai Bridge)
+- T4 Snowy Mountains Scheme (Snowy Hydro)
+- T4 Arroyo Seco Parkway (Pasadena Freeway)
+- T4 Houston Ship Channel
+- T4 Cape Cod Canal
+- T4 Chesapeake and Delaware Canal (C&D Canal)
+- T4 Boston Subway (Tremont Street Subway)
+- T4 Hudson and Manhattan Railroad Tunnel (PATH tunnels; Hudson Tubes)
+- T4 Detroit-Windsor Tunnel
+- T4 Moffat Tunnel
+- T4 Kinzua Railway Viaduct (Kinzua Viaduct; Kinzua Bridge)
+- T4 Tunkhannock Viaduct
+- T4 Wheeling Suspension Bridge
+- T4 Roebling's Delaware Aqueduct (Delaware Aqueduct)
+- T4 Theodore Roosevelt Dam (Roosevelt Dam; Salt River Project)
+- T4 Elephant Butte Dam
+- T4 Eads South Pass jetties (South Pass jetties; Eads South Pass Navigation Works)
+- T4 Tehachapi Pass Railroad Line (Tehachapi Loop)
+- T4 Allegheny Portage Railroad
+- T4 Liverpool and Manchester Railway
+- T4 Great Western Railway (GWR)
+- T4 Durango-Silverton Branch (Durango and Silverton)
+- T4 Cumbres and Toltec Scenic Railroad (Cumbres and Toltec)
+- T4 White Pass and Yukon Route
+- T4 Ingalls Building
+- T4 Dorton Arena
+- T4 Qhapaq Nan (Inca road system; Great Inka Road)
+- T4 Tunnel of Eupalinos
+- T4 Caledonian Canal
+- T4 Goldfields Water Supply (Goldfields pipeline)
+- T4 Lacey V. Murrow Bridge (Lake Washington floating bridge)
+- T4 Huey P. Long Bridge
+- T4 Bonnet Carre Spillway
+- T4 New Orleans Drainage System
+- T4 Lake Washington Ship Canal (Hiram M. Chittenden Locks; Ballard Locks)
+- T4 Hanford B Reactor
+- T4 Duluth Aerial Lift Bridge (Duluth Aerial Ferry Bridge)
+- T4 Stone Arch Bridge
+- T4 Mormon Tabernacle (Salt Lake Tabernacle)
+- T4 High Bridge (High Bridge New York)
+- T4 Cabin John Aqueduct (Cabin John Bridge)
+- T4 Columbia River Scenic Highway (Columbia River Highway; Historic Columbia River Highway)
+- T5 Carrollton Viaduct
+- T5 Thomas Viaduct (Thomas Viaduct Railroad Bridge)
+- T5 Smithfield Street Bridge
+- T5 Cornish-Windsor Covered Bridge (Cornish Windsor Bridge)
+- T5 Bollman Truss Bridge
+- T5 Arrowrock Dam
+- T5 Granite Railway
+- T5 Charleston-Hamburg Railroad
+- T5 Crozet's Blue Ridge Tunnel (Blue Ridge Tunnel)
+- T5 St. Clair Tunnel
+- T5 Utica Memorial Auditorium
+- T5 Atlantic City Convention Hall (Boardwalk Hall)
+- T5 Goodyear Airdock
+- T5 Hwaseong Fortress
+- T5 Waldo-Hancock Bridge
+- T5 Beginning Point of the PLSS (Public Land Survey beginning point)
+- T5 Hohokam Canal System
+- T5 Kentucky Dam
+- T5 Navajo Bridge
+- T5 Stevens Pass Railroad Tunnels (Cascade Tunnel; Stevens Pass tunnels)
+- T5 Alvord Lake Bridge
+Aliases added:
+- Reversal of the Chicago River: Chicago Sanitary and Ship Canal
+
+### his-famous-railway (41 → 91)
+Added answers:
+- T2 Channel Tunnel (Chunnel; Eurotunnel; Eurostar)
+- T2 Union Pacific Railroad (Union Pacific)
+- T2 Shanghai Maglev (maglev; Shanghai Transrapid)
+- T3 Gotthard Base Tunnel (Gotthard)
+- T3 Seikan Tunnel
+- T3 Northeast Corridor (Acela)
+- T3 Grand Central Terminal (Grand Central)
+- T3 Pennsylvania Station (Penn Station)
+- T3 Pennsylvania Railroad (PRR; Pennsy)
+- T3 Great Northern Railway (Great Northern)
+- T3 Santa Fe Railway (Atchison, Topeka and Santa Fe; Santa Fe)
+- T3 Moffat Tunnel
+- T3 Hoosac Tunnel
+- T3 Paris Metro
+- T3 Moscow Metro
+- T3 Chicago L (the L; Chicago elevated; Chicago Loop L)
+- T3 Tremont Street Subway (Boston subway) — 1897: the first subway in the US.
+- T3 BART (Bay Area Rapid Transit)
+- T4 Washington Metro (DC Metro)
+- T4 Wuppertal Schwebebahn (Wuppertal Suspension Railway; Schwebebahn)
+- T4 Cascade Tunnel
+- T4 Lotschberg Tunnel (Lotschberg)
+- T4 Northern Pacific Railway (Northern Pacific)
+- T4 Southern Pacific (Southern Pacific Railroad)
+- T4 New York Central Railroad (New York Central)
+- T4 Trans-Andean Railway (Transandine Railway)
+- T4 Cape to Cairo Railway (Cape to Cairo)
+- T4 Konkan Railway
+- T4 Nilgiri Railway (Nilgiri; Ooty railway)
+- T4 The Ghan
+- T4 Indian Pacific
+- T4 Trans-Mongolian Railway
+- T4 Baikal-Amur Mainline (BAM)
+- T4 Beijing-Shanghai High-Speed Railway
+- T4 Duquesne Incline
+- T4 Georgetown Loop
+- T4 Flam Railway (Flåmsbana)
+- T4 Bergen Line (Bergensbanen)
+- T4 Glacier Express
+- T4 Ffestiniog Railway
+- T4 Settle-Carlisle Railway (Settle-Carlisle; Ribblehead Viaduct)
+- T4 West Highland Line
+- T4 Royal Gorge Route (Royal Gorge Hanging Bridge)
+- T4 Alaska Railroad
+- T5 Snowdon Railway (Snowdon)
+- T5 Mount Lowe Railway
+- T5 Cass Scenic Railroad
+- T5 Benguela Railway
+- T5 Copper River and Northwestern
+- T5 Matheran Hill Railway (Matheran)
+Aliases added:
+- Transcontinental Railroad: Golden Spike; Central Pacific Railroad
+- Great Western Railway: GWR
+
+### his-famous-road-highway (41 → 91)
+Added answers:
+- T2 New Jersey Turnpike (NJ Turnpike)
+- T2 Big Dig (Central Artery/Tunnel Project; Central Artery)
+- T2 I-95 (Interstate 95)
+- T3 I-90 (Interstate 90) — The longest Interstate, Seattle to Boston.
+- T3 Glenwood Canyon I-70 (Glenwood Canyon; I-70 Glenwood Canyon) — Completed in 1992 with viaducts and tunnels squeezed into the canyon.
+- T3 I-10 (Interstate 10)
+- T3 Katy Freeway — Houston freeway that is among the widest in the world.
+- T3 Garden State Parkway
+- T3 Long Island Expressway (LIE)
+- T3 Cross Bronx Expressway
+- T3 Lake Shore Drive
+- T3 I-405 (the 405; San Diego Freeway)
+- T3 Skyline Drive
+- T3 Champs-Elysees (Avenue des Champs-Elysees)
+- T3 Trail Ridge Road
+- T3 I-80 (Interstate 80)
+- T3 I-5 (Interstate 5)
+- T4 Four Level Interchange (Four Level) — Los Angeles, 1949: the first stack interchange.
+- T4 Alaskan Way Viaduct
+- T4 Embarcadero Freeway
+- T4 Dan Ryan Expressway
+- T4 FDR Drive
+- T4 West Side Highway
+- T4 Million Dollar Highway
+- T4 Beartooth Highway
+- T4 Tail of the Dragon (Deals Gap)
+- T4 Road to Hana (Hana Highway)
+- T4 Mulholland Drive
+- T4 Broadway
+- T4 Cabot Trail
+- T4 Icefields Parkway
+- T4 Sea-to-Sky Highway
+- T4 Kolyma Highway (Road of Bones)
+- T4 North Yungas Road (Death Road; Road of Death)
+- T4 Iceland Ring Road (Route 1 Iceland; Ring Road)
+- T4 Autostrada del Sole
+- T4 M1 motorway (M1)
+- T4 M25 (M25 motorway)
+- T4 Sunset Boulevard
+- T4 Fifth Avenue
+- T4 Las Vegas Strip
+- T4 Hollywood Freeway
+- T4 Santa Monica Freeway
+- T4 Oregon Trail
+- T4 Santa Fe Trail
+- T5 Stuart Highway
+- T5 Eyre Highway (Nullarbor)
+- T5 Kancamagus Highway
+- T5 Tioga Road (Tioga Pass)
+- T5 Pikes Peak Highway
+Aliases added:
+- Pacific Coast Highway: Highway 1
+
+### his-1930s-us-project (40 → 77)
+Added answers:
+- T3 Detroit-Windsor Tunnel — Built 1928-1930 under the Detroit River.
+- T3 Pulaski Skyway — New Jersey cantilever truss highway viaduct, 1930-1932.
+- T3 Bixby Creek Bridge (Bixby Bridge) — Concrete arch on the California coast, 1931-1932.
+- T3 Bourne and Sagamore Bridges (Bourne Bridge; Sagamore Bridge) — Twin Cape Cod Canal arch bridges, 1933-1935.
+- T3 Lake Washington Floating Bridge (Lacey V. Murrow Bridge) — First concrete floating bridge, built 1939-1940.
+- T3 Upper Mississippi locks and dams (Mississippi River locks and dams; nine-foot channel project) — Most of the 9-ft channel locks and dams were built in the 1930s.
+- T4 Washington National Airport (National Airport; Reagan National Airport) — Built on reclaimed Potomac flats starting in 1938.
+- T4 1939 New York World's Fair (Flushing Meadows; 1939 World's Fair) — Built 1936-1939 on the filled Corona ash dumps.
+- T4 Treasure Island — Artificial island filled in 1936-1937 for the 1939 Golden Gate exposition.
+- T4 Kentucky Dam — TVA dam begun in 1938.
+- T4 Chickamauga Dam
+- T4 Guntersville Dam
+- T4 Mansfield Dam (Marshall Ford Dam)
+- T4 Friant Dam
+- T4 Henry Hudson Parkway
+- T4 Grand Central Parkway
+- T4 West Side Elevated Highway (West Side Highway)
+- T4 FDR Drive (East River Drive)
+- T4 Outer Drive Bridge (Lake Shore Drive bridge)
+- T4 Natchez Trace Parkway — Construction began in 1937.
+- T4 30th Street Station — Philadelphia, 1927-1933.
+- T4 Cincinnati Union Terminal
+- T4 Los Angeles Union Station (LA Union Station; Union Station Los Angeles)
+- T4 Caldecott Tunnel
+- T4 Yerba Buena Island Tunnel (Yerba Buena Tunnel)
+- T4 State Street Subway (Chicago subway)
+- T5 Hiwassee Dam
+- T5 Buchanan Dam
+- T5 Pensacola Dam (Grand River Dam)
+- T5 Santee Cooper Project (Santee Cooper)
+- T5 Seminoe Dam
+- T5 Contra Costa Canal
+- T5 Mid-Hudson Bridge
+- T5 Deer Isle Bridge
+- T5 Marine Parkway Bridge
+- T5 Bankhead Tunnel
+- T5 Supreme Court Building — Built 1932-1935.
+Aliases added:
+- Hoover Dam: Lake Mead
+
+### his-coastal-flood-work (34 → 61)
+Added answers:
+- T1 New Orleans levee system (New Orleans levees; HSDRRS; Katrina levees; New Orleans flood walls; 17th Street Canal) — Rebuilt after Katrina as the Hurricane and Storm Damage Risk Reduction System.
+- T1 Dutch dikes (dikes of the Netherlands; Netherlands dikes; Dutch dykes)
+- T3 Port of Rotterdam
+- T3 The World islands (World Islands Dubai)
+- T3 Houston Ship Channel
+- T4 West Closure Complex — New Orleans pump station and gates; among the largest drainage pump stations in the world.
+- T4 Haringvlietdam (Haringvliet sluices; Haringvliet)
+- T4 Maasvlakte 2
+- T4 Marina Barrage
+- T4 Fox Point Hurricane Barrier (Providence hurricane barrier)
+- T4 New Bedford Hurricane Barrier
+- T4 Odaiba
+- T4 Port Island (Kobe Port Island)
+- T4 Battery Park City
+- T4 East Side Coastal Resiliency (ESCR; Big U)
+- T4 Embarcadero Seawall (San Francisco seawall)
+- T4 San Pedro Breakwater (Los Angeles breakwater)
+- T4 Port of Dover (Dover harbour; Admiralty Pier)
+- T4 West India Docks
+- T4 Albert Dock
+- T4 Yellow River dikes (Yellow River levees)
+- T4 Port of Los Angeles
+- T4 Port of Long Beach
+- T5 Seabrook Floodgate
+- T5 Stamford Hurricane Barrier
+- T5 Brouwersdam
+- T5 Houtribdijk
+Aliases added:
+- Mississippi River and Tributaries Project: MR&T; Mississippi River levees
+- Saint Petersburg Dam: St. Petersburg Dam
+
+### his-seven-wonders (27 → 27)
+Aliases added:
+- Taj Mahal: Taj
+- Chichen Itza: El Castillo
+- Christ the Redeemer: Cristo Redentor
+- Temple of Artemis: Temple of Artemis at Ephesus; Temple of Diana
+- Statue of Zeus at Olympia: Zeus
+- Mausoleum at Halicarnassus: Tomb of Mausolus
+- Transcontinental Railroad: Pacific Railroad
+
+### his-iron-steel-landmark (39 → 76)
+Added answers:
+- T2 George Washington Bridge (GWB)
+- T2 New River Gorge Bridge (New River Gorge)
+- T2 John Hancock Center (875 North Michigan Avenue; Hancock Center) — Fazlur Khan's X-braced steel tube (1969).
+- T2 World Trade Center Twin Towers (Twin Towers; original World Trade Center)
+- T3 Williamsburg Bridge — 1903: the first large suspension bridge with steel towers.
+- T3 Queensboro Bridge (59th Street Bridge)
+- T3 Seagram Building
+- T3 Bank of China Tower
+- T3 HSBC Main Building (HSBC Building)
+- T3 CCTV Headquarters (CCTV tower)
+- T3 30 St Mary Axe (the Gherkin)
+- T3 Tokyo Skytree (Skytree)
+- T3 Canton Tower
+- T4 Grand Palais
+- T4 Galleria Vittorio Emanuele II (Galleria Vittorio Emanuele)
+- T4 Musee d'Orsay (Gare d'Orsay)
+- T4 Pont des Arts — 1804: the first iron bridge in Paris.
+- T4 Pont Alexandre III
+- T4 Maria Pia Bridge
+- T4 Ponte Luiz I (Luiz I Bridge; Dom Luis I Bridge)
+- T4 Britannia Bridge
+- T4 Royal Albert Bridge (Saltash bridge)
+- T4 Kinzua Viaduct
+- T4 Roebling Suspension Bridge (Cincinnati suspension bridge)
+- T4 Smithfield Street Bridge
+- T4 Haughwout Building — 1857 cast-iron facade; the first commercial passenger elevator.
+- T4 Leadenhall Building (Cheesegrater)
+- T4 ArcelorMittal Orbit (Orbit)
+- T4 KVLY-TV mast (KVLY mast)
+- T4 Crystal Cathedral
+- T4 Wheeling Suspension Bridge
+- T5 Bradbury Building
+- T5 Bibliotheque Sainte-Genevieve — Labrouste's 1851 library with an exposed cast-iron vault.
+- T5 High Level Bridge — Robert Stephenson's 1849 cast iron bridge in Newcastle.
+- T5 Conwy Tubular Bridge
+- T5 Cleveland Arcade
+- T5 Warsaw radio mast
+Aliases added:
+- Iron Bridge: Coalbrookdale bridge
+- Forth Bridge: Firth of Forth bridge
+- Statue of Liberty: Statue of Liberty armature

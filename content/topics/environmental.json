@@ -18,7 +18,11 @@
             "pipe",
             "main",
             "water pipe",
-            "pipeline"
+            "pipeline",
+            "ductile iron pipe",
+            "ductile iron main",
+            "cast iron main",
+            "distribution main"
           ]
         },
         {
@@ -95,12 +99,25 @@
           "tier": 2,
           "aliases": [
             "PRV",
-            "pressure regulating valve"
+            "pressure regulating valve",
+            "PRVs"
           ]
         },
         {
           "name": "Check valve",
           "tier": 2
+        },
+        {
+          "name": "Pipe fittings",
+          "tier": 2,
+          "aliases": [
+            "fittings",
+            "tee",
+            "elbow",
+            "bend",
+            "reducer",
+            "coupling"
+          ]
         },
         {
           "name": "Backflow preventer",
@@ -110,7 +127,9 @@
             "backflow preventer assembly",
             "RPZ",
             "reduced pressure zone assembly",
-            "double check valve assembly"
+            "double check valve assembly",
+            "RPZ valve",
+            "backflow prevention"
           ],
           "note": "Keeps used or contaminated water from flowing back into the public system."
         },
@@ -121,7 +140,10 @@
             "air valve",
             "ARV",
             "air vacuum valve",
-            "combination air valve"
+            "combination air valve",
+            "air vac",
+            "air/vac valve",
+            "air relief valve"
           ],
           "note": "Bleeds trapped air from high points in a main."
         },
@@ -176,6 +198,15 @@
             "sectionalizing valve"
           ],
           "note": "Lets crews shut down a short section of main for repairs."
+        },
+        {
+          "name": "Pipe joint",
+          "tier": 3,
+          "aliases": [
+            "mechanical joint",
+            "push-on joint",
+            "joints"
+          ]
         },
         {
           "name": "Corporation stop",
@@ -250,7 +281,9 @@
           "tier": 4,
           "aliases": [
             "sample station",
-            "water quality sampling station"
+            "water quality sampling station",
+            "sample tap",
+            "sampling tap"
           ],
           "note": "Dedicated tap for compliance samples, such as total coliform."
         },
@@ -261,6 +294,30 @@
             "surge chamber"
           ],
           "note": "Absorbs pressure transients (water hammer)."
+        },
+        {
+          "name": "Pressure sustaining valve",
+          "tier": 4,
+          "aliases": [
+            "PSV"
+          ]
+        },
+        {
+          "name": "Pressure relief valve",
+          "tier": 4,
+          "aliases": [
+            "relief valve"
+          ]
+        },
+        {
+          "name": "Advanced metering infrastructure",
+          "tier": 4,
+          "aliases": [
+            "AMI",
+            "AMR",
+            "automated meter reading",
+            "smart meter"
+          ]
         },
         {
           "name": "Tapping saddle",
@@ -320,6 +377,13 @@
             "pressure vacuum breaker"
           ],
           "note": "Simple backflow device that admits air to break a siphon."
+        },
+        {
+          "name": "District metered area",
+          "tier": 5,
+          "aliases": [
+            "DMA"
+          ]
         }
       ]
     },
@@ -342,7 +406,10 @@
             "sand filtration",
             "rapid sand filtration",
             "sand filter",
-            "rapid sand filter"
+            "rapid sand filter",
+            "dual media filtration",
+            "multimedia filtration",
+            "granular media filtration"
           ]
         },
         {
@@ -367,7 +434,8 @@
             "settling",
             "clarification",
             "settling basin",
-            "sedimentation basin"
+            "sedimentation basin",
+            "clarifier"
           ]
         },
         {
@@ -375,7 +443,10 @@
           "tier": 1,
           "aliases": [
             "rapid mix",
-            "flash mix"
+            "flash mix",
+            "coag",
+            "rapid mixing",
+            "flash mixing"
           ]
         },
         {
@@ -415,7 +486,9 @@
             "PAC",
             "granular activated carbon",
             "carbon adsorption",
-            "powdered activated carbon"
+            "powdered activated carbon",
+            "GAC filter",
+            "GAC contactor"
           ]
         },
         {
@@ -460,6 +533,14 @@
           ]
         },
         {
+          "name": "Boiling",
+          "tier": 2,
+          "aliases": [
+            "boil water",
+            "boiling water"
+          ]
+        },
+        {
           "name": "Screening",
           "tier": 3,
           "aliases": [
@@ -490,7 +571,12 @@
           "tier": 3,
           "aliases": [
             "corrosion control treatment",
-            "pH adjustment"
+            "pH adjustment",
+            "stabilization",
+            "remineralization",
+            "pH correction",
+            "phosphate addition",
+            "orthophosphate addition"
           ],
           "note": "Raises pH or adds inhibitor to limit lead and copper leaching."
         },
@@ -508,7 +594,9 @@
           "name": "Air stripping",
           "tier": 3,
           "aliases": [
-            "packed tower aeration"
+            "packed tower aeration",
+            "degasification",
+            "decarbonation"
           ],
           "note": "Transfers volatile compounds (VOCs, radon) from water to air."
         },
@@ -516,7 +604,9 @@
           "name": "Pre-oxidation",
           "tier": 3,
           "aliases": [
-            "pre-chlorination"
+            "pre-chlorination",
+            "oxidation",
+            "permanganate oxidation"
           ],
           "note": "Oxidant added early to control taste, odor, iron, manganese or algae."
         },
@@ -542,6 +632,15 @@
             "chloramines"
           ],
           "note": "Adds ammonia after chlorine for a longer-lasting residual with fewer DBPs."
+        },
+        {
+          "name": "Presedimentation",
+          "tier": 3,
+          "aliases": [
+            "presed",
+            "presettling",
+            "grit removal"
+          ]
         },
         {
           "name": "Riverbank filtration",
@@ -621,6 +720,16 @@
           "note": "CO2 added after lime softening to lower pH and stabilize water."
         },
         {
+          "name": "Solids contact clarification",
+          "tier": 4,
+          "aliases": [
+            "solids contact clarifier",
+            "upflow clarifier",
+            "sludge blanket clarifier",
+            "upflow solids contact clarifier"
+          ]
+        },
+        {
           "name": "Cartridge filtration",
           "tier": 5,
           "aliases": [
@@ -666,7 +775,9 @@
           "aliases": [
             "plate settlers",
             "lamella settlers",
-            "inclined plate settlers"
+            "inclined plate settlers",
+            "lamella clarifier",
+            "inclined plate clarifier"
           ],
           "note": "Inclined plates or tubes shorten settling depth in a clarifier."
         }
@@ -793,7 +904,8 @@
           "aliases": [
             "free chlorine",
             "residual chlorine",
-            "total chlorine"
+            "total chlorine",
+            "chlorine"
           ]
         },
         {
@@ -803,7 +915,31 @@
             "total coliform",
             "fecal coliform",
             "coliforms",
-            "E. coli"
+            "E. coli",
+            "fecal bacteria",
+            "fecal indicator bacteria"
+          ]
+        },
+        {
+          "name": "Total solids",
+          "tier": 2,
+          "aliases": [
+            "TS"
+          ]
+        },
+        {
+          "name": "Heavy metals",
+          "tier": 2,
+          "aliases": [
+            "metals",
+            "trace metals"
+          ]
+        },
+        {
+          "name": "Iron",
+          "tier": 2,
+          "aliases": [
+            "Fe"
           ]
         },
         {
@@ -828,7 +964,8 @@
           "tier": 3,
           "aliases": [
             "true color",
-            "apparent color"
+            "apparent color",
+            "colour"
           ],
           "note": "Measured in platinum-cobalt color units."
         },
@@ -870,7 +1007,8 @@
           "tier": 3,
           "aliases": [
             "threshold odor number",
-            "TON"
+            "TON",
+            "odour"
           ],
           "note": "Threshold odor number: dilution at which odor is barely detectable."
         },
@@ -884,6 +1022,118 @@
         {
           "name": "Arsenic",
           "tier": 3
+        },
+        {
+          "name": "Nitrite",
+          "tier": 3,
+          "aliases": [
+            "NO2",
+            "nitrite nitrogen"
+          ]
+        },
+        {
+          "name": "Carbonaceous BOD",
+          "tier": 3,
+          "aliases": [
+            "CBOD",
+            "CBOD5",
+            "carbonaceous biochemical oxygen demand"
+          ]
+        },
+        {
+          "name": "Manganese",
+          "tier": 3,
+          "aliases": [
+            "Mn"
+          ]
+        },
+        {
+          "name": "Copper",
+          "tier": 3,
+          "aliases": [
+            "Cu"
+          ]
+        },
+        {
+          "name": "Sulfate",
+          "tier": 3,
+          "aliases": [
+            "SO4",
+            "sulphate"
+          ]
+        },
+        {
+          "name": "Sodium",
+          "tier": 3,
+          "aliases": [
+            "Na"
+          ]
+        },
+        {
+          "name": "Calcium",
+          "tier": 3,
+          "aliases": [
+            "Ca"
+          ]
+        },
+        {
+          "name": "Magnesium",
+          "tier": 3,
+          "aliases": [
+            "Mg"
+          ]
+        },
+        {
+          "name": "Taste",
+          "tier": 3,
+          "aliases": [
+            "taste and odor",
+            "flavor"
+          ]
+        },
+        {
+          "name": "Algae",
+          "tier": 3,
+          "aliases": [
+            "algal count",
+            "algae count"
+          ]
+        },
+        {
+          "name": "PFAS",
+          "tier": 3,
+          "aliases": [
+            "PFOA",
+            "PFOS",
+            "forever chemicals",
+            "per- and polyfluoroalkyl substances"
+          ]
+        },
+        {
+          "name": "Pesticides",
+          "tier": 3,
+          "aliases": [
+            "herbicides",
+            "atrazine"
+          ]
+        },
+        {
+          "name": "Total trihalomethanes",
+          "tier": 3,
+          "aliases": [
+            "TTHM",
+            "TTHMs",
+            "trihalomethanes",
+            "THMs"
+          ]
+        },
+        {
+          "name": "Enterococci",
+          "tier": 3,
+          "aliases": [
+            "enterococcus",
+            "fecal streptococci"
+          ]
         },
         {
           "name": "Oxidation-reduction potential",
@@ -904,7 +1154,10 @@
           "tier": 4,
           "aliases": [
             "Secchi disk",
-            "Secchi disc"
+            "Secchi disc",
+            "transparency",
+            "water clarity",
+            "clarity"
           ],
           "note": "Depth at which a black-and-white disk disappears from view."
         },
@@ -924,7 +1177,8 @@
           "name": "Total nitrogen",
           "tier": 4,
           "aliases": [
-            "TN"
+            "TN",
+            "nitrogen"
           ]
         },
         {
@@ -935,6 +1189,62 @@
             "soluble reactive phosphorus"
           ],
           "note": "The reactive, bioavailable form of phosphorus."
+        },
+        {
+          "name": "Mercury",
+          "tier": 4,
+          "aliases": [
+            "Hg"
+          ]
+        },
+        {
+          "name": "Radionuclides",
+          "tier": 4,
+          "aliases": [
+            "gross alpha",
+            "radioactivity",
+            "radium",
+            "uranium",
+            "radon"
+          ]
+        },
+        {
+          "name": "Haloacetic acids",
+          "tier": 4,
+          "aliases": [
+            "HAA5",
+            "HAAs"
+          ]
+        },
+        {
+          "name": "Dissolved organic carbon",
+          "tier": 4,
+          "aliases": [
+            "DOC"
+          ]
+        },
+        {
+          "name": "Silica",
+          "tier": 4,
+          "aliases": [
+            "SiO2"
+          ]
+        },
+        {
+          "name": "Bromide",
+          "tier": 4
+        },
+        {
+          "name": "Cyanide",
+          "tier": 4
+        },
+        {
+          "name": "Hydrogen sulfide",
+          "tier": 4,
+          "aliases": [
+            "H2S",
+            "sulfide"
+          ]
         },
         {
           "name": "Theoretical oxygen demand",
@@ -983,6 +1293,14 @@
             "SUVA"
           ],
           "note": "UV254 divided by DOC; high values flag humic, DBP-forming organic matter."
+        },
+        {
+          "name": "Langelier saturation index",
+          "tier": 5,
+          "aliases": [
+            "LSI",
+            "Langelier index"
+          ]
         }
       ]
     },
@@ -1020,7 +1338,9 @@
             "PM2.5",
             "PM10",
             "particulates",
-            "fine particles"
+            "fine particles",
+            "dust",
+            "fly ash"
           ]
         },
         {
@@ -1039,7 +1359,8 @@
           "aliases": [
             "NO2",
             "nitrogen oxides",
-            "NOx"
+            "NOx",
+            "nitric oxide"
           ]
         },
         {
@@ -1056,6 +1377,22 @@
             "CO2"
           ],
           "note": "Greenhouse gas; the Supreme Court held in 2007 that GHGs are air pollutants under the Clean Air Act."
+        },
+        {
+          "name": "Greenhouse gases",
+          "tier": 1,
+          "aliases": [
+            "GHG",
+            "GHGs",
+            "greenhouse gas"
+          ]
+        },
+        {
+          "name": "Smoke",
+          "tier": 1,
+          "aliases": [
+            "wildfire smoke"
+          ]
         },
         {
           "name": "Volatile organic compounds",
@@ -1098,7 +1435,18 @@
           "tier": 2,
           "aliases": [
             "CFCs",
-            "freon"
+            "freon",
+            "CFC",
+            "ozone depleting substances",
+            "ODS"
+          ]
+        },
+        {
+          "name": "Hydrocarbons",
+          "tier": 2,
+          "aliases": [
+            "HC",
+            "unburned hydrocarbons"
           ]
         },
         {
@@ -1173,6 +1521,10 @@
           ]
         },
         {
+          "name": "Toluene",
+          "tier": 3
+        },
+        {
           "name": "Peroxyacetyl nitrate",
           "tier": 4,
           "aliases": [
@@ -1217,7 +1569,9 @@
           "name": "Hydrofluorocarbons",
           "tier": 4,
           "aliases": [
-            "HFCs"
+            "HFCs",
+            "fluorinated gases",
+            "F-gases"
           ],
           "note": "CFC replacements with high global warming potential."
         },
@@ -1229,6 +1583,70 @@
             "PM0.1"
           ],
           "note": "Particles under 0.1 micrometer; not separately regulated."
+        },
+        {
+          "name": "Xylene",
+          "tier": 4
+        },
+        {
+          "name": "Hydrogen fluoride",
+          "tier": 4,
+          "aliases": [
+            "HF",
+            "hydrofluoric acid"
+          ]
+        },
+        {
+          "name": "Chlorine",
+          "tier": 4,
+          "aliases": [
+            "Cl2",
+            "chlorine gas"
+          ]
+        },
+        {
+          "name": "Cadmium",
+          "tier": 4,
+          "aliases": [
+            "Cd"
+          ]
+        },
+        {
+          "name": "Hexavalent chromium",
+          "tier": 4,
+          "aliases": [
+            "chromium",
+            "chromium VI",
+            "Cr(VI)",
+            "chrome 6"
+          ]
+        },
+        {
+          "name": "Perchloroethylene",
+          "tier": 4,
+          "aliases": [
+            "perc",
+            "PCE",
+            "tetrachloroethylene"
+          ]
+        },
+        {
+          "name": "Trichloroethylene",
+          "tier": 4,
+          "aliases": [
+            "TCE"
+          ]
+        },
+        {
+          "name": "Halons",
+          "tier": 4
+        },
+        {
+          "name": "Arsenic",
+          "tier": 4,
+          "aliases": [
+            "arsenic compounds"
+          ]
         },
         {
           "name": "Ethylene oxide",
@@ -1313,7 +1731,8 @@
             "sewer lateral",
             "service lateral",
             "house connection",
-            "building sewer"
+            "building sewer",
+            "service connection"
           ]
         },
         {
@@ -1375,7 +1794,8 @@
           "tier": 2,
           "aliases": [
             "submersible pump",
-            "wastewater pump"
+            "wastewater pump",
+            "pump"
           ]
         },
         {
@@ -1441,7 +1861,9 @@
           "tier": 3,
           "aliases": [
             "wye",
-            "tee fitting"
+            "tee fitting",
+            "tee",
+            "sanitary tee"
           ],
           "note": "Fitting where a lateral joins the main."
         },
@@ -1454,6 +1876,80 @@
             "flume"
           ],
           "note": "Monitors flow for capacity and inflow and infiltration studies."
+        },
+        {
+          "name": "Manhole invert",
+          "tier": 3,
+          "aliases": [
+            "invert",
+            "manhole channel",
+            "invert channel",
+            "flow channel"
+          ]
+        },
+        {
+          "name": "Manhole base",
+          "tier": 3,
+          "aliases": [
+            "base section",
+            "manhole base slab"
+          ]
+        },
+        {
+          "name": "Manhole riser",
+          "tier": 3,
+          "aliases": [
+            "manhole barrel",
+            "riser section",
+            "barrel section",
+            "riser"
+          ]
+        },
+        {
+          "name": "Pipe joint",
+          "tier": 3,
+          "aliases": [
+            "joints",
+            "gasket",
+            "bell and spigot joint"
+          ]
+        },
+        {
+          "name": "Check valve",
+          "tier": 3,
+          "aliases": [
+            "swing check valve"
+          ]
+        },
+        {
+          "name": "Gate valve",
+          "tier": 3
+        },
+        {
+          "name": "Level controls",
+          "tier": 3,
+          "aliases": [
+            "float switch",
+            "floats",
+            "level sensor",
+            "level transducer"
+          ]
+        },
+        {
+          "name": "Standby generator",
+          "tier": 3,
+          "aliases": [
+            "backup generator",
+            "emergency generator",
+            "generator"
+          ]
+        },
+        {
+          "name": "Pump control panel",
+          "tier": 3,
+          "aliases": [
+            "control panel"
+          ]
         },
         {
           "name": "Manhole chimney",
@@ -1479,7 +1975,8 @@
           "tier": 4,
           "aliases": [
             "eccentric cone",
-            "concentric cone"
+            "concentric cone",
+            "cone"
           ],
           "note": "Tapered top section that narrows the barrel to the frame opening."
         },
@@ -1489,7 +1986,8 @@
           "aliases": [
             "biofilter",
             "carbon scrubber",
-            "odor scrubber"
+            "odor scrubber",
+            "odor control"
           ],
           "note": "Treats H2S-laden air from lift stations and manholes."
         },
@@ -1526,6 +2024,21 @@
           "note": "Granular material supporting the pipe; key to its load capacity."
         },
         {
+          "name": "Plug valve",
+          "tier": 4,
+          "aliases": [
+            "eccentric plug valve"
+          ]
+        },
+        {
+          "name": "SCADA",
+          "tier": 4,
+          "aliases": [
+            "telemetry",
+            "supervisory control and data acquisition"
+          ]
+        },
+        {
           "name": "Chimney seal",
           "tier": 5,
           "aliases": [
@@ -1556,7 +2069,8 @@
           "name": "Junction chamber",
           "tier": 5,
           "aliases": [
-            "junction structure"
+            "junction structure",
+            "junction box"
           ],
           "note": "Vault where large sewers meet."
         },
@@ -1587,7 +2101,8 @@
           "tier": 0,
           "aliases": [
             "aeration basin",
-            "aeration tank"
+            "aeration tank",
+            "aeration"
           ]
         },
         {
@@ -1623,7 +2138,8 @@
           "aliases": [
             "grit removal",
             "grit tank",
-            "vortex grit chamber"
+            "vortex grit chamber",
+            "degritting"
           ]
         },
         {
@@ -1632,12 +2148,21 @@
           "aliases": [
             "chlorination",
             "chlorine contact tank",
-            "chlorine contact basin"
+            "chlorine contact basin",
+            "chlorine contact chamber"
           ]
         },
         {
           "name": "Trickling filter",
           "tier": 1
+        },
+        {
+          "name": "Preliminary treatment",
+          "tier": 1,
+          "aliases": [
+            "headworks",
+            "preliminaries"
+          ]
         },
         {
           "name": "UV disinfection",
@@ -1663,7 +2188,10 @@
             "stabilization pond",
             "oxidation pond",
             "waste stabilization pond",
-            "facultative lagoon"
+            "facultative lagoon",
+            "facultative pond",
+            "polishing pond",
+            "maturation pond"
           ]
         },
         {
@@ -1697,6 +2225,37 @@
           ]
         },
         {
+          "name": "Nitrification",
+          "tier": 2,
+          "aliases": [
+            "nitrifying"
+          ]
+        },
+        {
+          "name": "Denitrification",
+          "tier": 2,
+          "aliases": [
+            "denite"
+          ]
+        },
+        {
+          "name": "Biological nutrient removal",
+          "tier": 2,
+          "aliases": [
+            "BNR",
+            "nutrient removal"
+          ]
+        },
+        {
+          "name": "Influent pump station",
+          "tier": 2,
+          "aliases": [
+            "influent pumping",
+            "raw sewage pumping",
+            "lift station"
+          ]
+        },
+        {
           "name": "Membrane bioreactor",
           "tier": 3,
           "aliases": [
@@ -1710,7 +2269,11 @@
           "aliases": [
             "effluent filtration",
             "cloth media filter",
-            "disk filter"
+            "disk filter",
+            "sand filtration",
+            "sand filter",
+            "deep bed filter",
+            "granular media filtration"
           ],
           "note": "Polishing filters after secondary treatment."
         },
@@ -1772,6 +2335,67 @@
             "reaeration"
           ],
           "note": "Raises effluent DO before discharge."
+        },
+        {
+          "name": "Chemical phosphorus removal",
+          "tier": 3,
+          "aliases": [
+            "phosphorus removal",
+            "chemical precipitation",
+            "P removal"
+          ]
+        },
+        {
+          "name": "Anoxic zone",
+          "tier": 3,
+          "aliases": [
+            "anoxic tank",
+            "anoxic basin"
+          ]
+        },
+        {
+          "name": "Selector",
+          "tier": 3,
+          "aliases": [
+            "anaerobic selector",
+            "aerobic selector",
+            "anoxic selector"
+          ]
+        },
+        {
+          "name": "Scum removal",
+          "tier": 3,
+          "aliases": [
+            "skimming",
+            "scum skimmer",
+            "skimmer"
+          ]
+        },
+        {
+          "name": "Flow measurement",
+          "tier": 3,
+          "aliases": [
+            "Parshall flume",
+            "flow meter",
+            "flume"
+          ]
+        },
+        {
+          "name": "Coagulation and flocculation",
+          "tier": 3,
+          "aliases": [
+            "coagulation",
+            "flocculation",
+            "chemical coagulation"
+          ]
+        },
+        {
+          "name": "Outfall",
+          "tier": 3,
+          "aliases": [
+            "effluent outfall",
+            "outfall diffuser"
+          ]
         },
         {
           "name": "IFAS",
@@ -1837,6 +2461,66 @@
             "band screen"
           ],
           "note": "Openings of a few millimeters; required ahead of most MBRs."
+        },
+        {
+          "name": "Ozonation",
+          "tier": 4,
+          "aliases": [
+            "ozone",
+            "ozone disinfection"
+          ]
+        },
+        {
+          "name": "Reverse osmosis",
+          "tier": 4,
+          "aliases": [
+            "RO"
+          ]
+        },
+        {
+          "name": "Activated carbon adsorption",
+          "tier": 4,
+          "aliases": [
+            "carbon adsorption",
+            "GAC",
+            "activated carbon"
+          ]
+        },
+        {
+          "name": "Denitrification filter",
+          "tier": 4,
+          "aliases": [
+            "denite filter",
+            "denitrifying filter"
+          ]
+        },
+        {
+          "name": "pH adjustment",
+          "tier": 4,
+          "aliases": [
+            "neutralization",
+            "alkalinity addition",
+            "pH control"
+          ]
+        },
+        {
+          "name": "Bardenpho",
+          "tier": 4,
+          "aliases": [
+            "five-stage Bardenpho",
+            "four-stage Bardenpho",
+            "5-stage Bardenpho",
+            "4-stage Bardenpho"
+          ]
+        },
+        {
+          "name": "A2O process",
+          "tier": 4,
+          "aliases": [
+            "A2O",
+            "A2/O",
+            "anaerobic-anoxic-oxic"
+          ]
         },
         {
           "name": "Trickling filter/solids contact",
@@ -1918,7 +2602,8 @@
           "aliases": [
             "F/M",
             "F:M",
-            "F to M ratio"
+            "F to M ratio",
+            "food to mass ratio"
           ]
         },
         {
@@ -1959,7 +2644,11 @@
           "aliases": [
             "RAS",
             "return sludge",
-            "RAS rate"
+            "RAS rate",
+            "Xr",
+            "Qr",
+            "recycle flow",
+            "return sludge concentration"
           ]
         },
         {
@@ -1968,14 +2657,18 @@
           "aliases": [
             "WAS",
             "sludge wasting",
-            "wasting rate"
+            "wasting rate",
+            "Qw",
+            "wasting flow"
           ]
         },
         {
           "name": "Mixed liquor volatile suspended solids",
           "tier": 2,
           "aliases": [
-            "MLVSS"
+            "MLVSS",
+            "X",
+            "biomass concentration"
           ]
         },
         {
@@ -2003,7 +2696,32 @@
             "SSV",
             "SSV30",
             "30-minute settling",
-            "settleometer"
+            "settleometer",
+            "settleability",
+            "SV30",
+            "30-minute settleability"
+          ]
+        },
+        {
+          "name": "Temperature",
+          "tier": 2,
+          "aliases": [
+            "temp",
+            "mixed liquor temperature"
+          ]
+        },
+        {
+          "name": "pH",
+          "tier": 2
+        },
+        {
+          "name": "Aeration tank volume",
+          "tier": 2,
+          "aliases": [
+            "aeration volume",
+            "tank volume",
+            "reactor volume",
+            "aeration basin volume"
           ]
         },
         {
@@ -2012,7 +2730,8 @@
           "aliases": [
             "Y",
             "biomass yield",
-            "true yield"
+            "true yield",
+            "yield"
           ],
           "note": "Mass of biomass produced per mass of substrate used."
         },
@@ -2040,7 +2759,8 @@
           "tier": 3,
           "aliases": [
             "Ks",
-            "half velocity constant"
+            "half velocity constant",
+            "Monod constant"
           ],
           "note": "Substrate concentration at which growth runs at half its maximum."
         },
@@ -2066,7 +2786,8 @@
           "tier": 3,
           "aliases": [
             "overflow rate",
-            "SOR"
+            "SOR",
+            "surface loading rate"
           ],
           "note": "Clarifier flow per unit surface area."
         },
@@ -2088,6 +2809,68 @@
             "sludge blanket"
           ],
           "note": "Depth of settled solids in the clarifier."
+        },
+        {
+          "name": "Alkalinity",
+          "tier": 3
+        },
+        {
+          "name": "Substrate concentration",
+          "tier": 3,
+          "aliases": [
+            "S",
+            "S0",
+            "So",
+            "influent BOD",
+            "effluent BOD",
+            "soluble BOD"
+          ]
+        },
+        {
+          "name": "Nutrient ratio",
+          "tier": 3,
+          "aliases": [
+            "BOD:N:P",
+            "100:5:1",
+            "C:N:P",
+            "nutrients",
+            "nutrient requirement"
+          ]
+        },
+        {
+          "name": "Ammonia",
+          "tier": 3,
+          "aliases": [
+            "NH3",
+            "ammonia-N",
+            "ammonium"
+          ]
+        },
+        {
+          "name": "Nitrate",
+          "tier": 3,
+          "aliases": [
+            "NO3",
+            "nitrate-N"
+          ]
+        },
+        {
+          "name": "Air flow rate",
+          "tier": 3,
+          "aliases": [
+            "airflow",
+            "aeration rate",
+            "blower airflow",
+            "scfm"
+          ]
+        },
+        {
+          "name": "Weir loading rate",
+          "tier": 3,
+          "aliases": [
+            "WLR",
+            "weir overflow rate"
+          ]
         },
         {
           "name": "Specific oxygen uptake rate",
@@ -2154,6 +2937,45 @@
           "note": "SRT below which organisms wash out faster than they grow."
         },
         {
+          "name": "Oxygen transfer rate",
+          "tier": 4,
+          "aliases": [
+            "OTR",
+            "SOTR",
+            "standard oxygen transfer rate"
+          ]
+        },
+        {
+          "name": "Internal recycle ratio",
+          "tier": 4,
+          "aliases": [
+            "internal recycle",
+            "IMLR",
+            "IR",
+            "mixed liquor recycle",
+            "nitrate recycle"
+          ]
+        },
+        {
+          "name": "Nitrification rate",
+          "tier": 4,
+          "aliases": [
+            "AUR",
+            "ammonia uptake rate",
+            "specific nitrification rate"
+          ]
+        },
+        {
+          "name": "VSS/TSS ratio",
+          "tier": 4,
+          "aliases": [
+            "volatile fraction",
+            "MLVSS/MLSS",
+            "VSS/TSS",
+            "percent volatile"
+          ]
+        },
+        {
           "name": "Beta factor",
           "tier": 5,
           "aliases": [
@@ -2204,6 +3026,13 @@
             "safety factor"
           ],
           "note": "Design SRT divided by minimum SRT; often 1.5 to 2+ for nitrification."
+        },
+        {
+          "name": "Specific denitrification rate",
+          "tier": 5,
+          "aliases": [
+            "SDNR"
+          ]
         }
       ]
     },
@@ -2223,7 +3052,8 @@
           "aliases": [
             "aluminum sulfate",
             "aluminium sulfate",
-            "aluminum sulphate"
+            "aluminum sulphate",
+            "aluminum salts"
           ]
         },
         {
@@ -2241,7 +3071,8 @@
           "name": "Ferric chloride",
           "tier": 0,
           "aliases": [
-            "FeCl3"
+            "FeCl3",
+            "iron salts"
           ]
         },
         {
@@ -2252,7 +3083,8 @@
             "coagulant aid",
             "flocculant",
             "cationic polymer",
-            "anionic polymer"
+            "anionic polymer",
+            "poly"
           ]
         },
         {
@@ -2322,6 +3154,25 @@
           "note": "Carbon source for denitrification."
         },
         {
+          "name": "Salt",
+          "tier": 2,
+          "aliases": [
+            "sodium chloride",
+            "NaCl",
+            "brine"
+          ]
+        },
+        {
+          "name": "Ammonia",
+          "tier": 2,
+          "aliases": [
+            "anhydrous ammonia",
+            "aqua ammonia",
+            "ammonium sulfate",
+            "NH3"
+          ]
+        },
+        {
           "name": "Ferrous sulfate",
           "tier": 3,
           "aliases": [
@@ -2339,7 +3190,9 @@
           "tier": 3,
           "aliases": [
             "phosphoric acid",
-            "zinc orthophosphate"
+            "zinc orthophosphate",
+            "phosphate",
+            "phosphate inhibitor"
           ],
           "note": "Builds a scale that limits lead and copper release."
         },
@@ -2356,7 +3209,8 @@
           "tier": 3,
           "aliases": [
             "sodium metabisulfite",
-            "bisulfite"
+            "bisulfite",
+            "SBS"
           ],
           "note": "Common dechlorination chemical."
         },
@@ -2389,7 +3243,8 @@
           "name": "Sodium bicarbonate",
           "tier": 3,
           "aliases": [
-            "baking soda"
+            "baking soda",
+            "bicarb"
           ],
           "note": "Adds alkalinity, for example to support nitrification."
         },
@@ -2401,6 +3256,14 @@
             "peroxide"
           ],
           "note": "Oxidant for odor control and advanced oxidation."
+        },
+        {
+          "name": "Hydrochloric acid",
+          "tier": 3,
+          "aliases": [
+            "HCl",
+            "muriatic acid"
+          ]
         },
         {
           "name": "Aluminum chlorohydrate",
@@ -2473,6 +3336,42 @@
           "note": "Sequesters iron and manganese to prevent red or black water."
         },
         {
+          "name": "Calcite",
+          "tier": 4,
+          "aliases": [
+            "limestone",
+            "calcium carbonate",
+            "calcite contactor"
+          ]
+        },
+        {
+          "name": "Citric acid",
+          "tier": 4
+        },
+        {
+          "name": "Defoamer",
+          "tier": 4,
+          "aliases": [
+            "antifoam",
+            "antifoaming agent"
+          ]
+        },
+        {
+          "name": "Supplemental carbon",
+          "tier": 4,
+          "aliases": [
+            "carbon source",
+            "external carbon source",
+            "sugar",
+            "molasses",
+            "ethanol"
+          ]
+        },
+        {
+          "name": "Sodium sulfite",
+          "tier": 4
+        },
+        {
           "name": "PolyDADMAC",
           "tier": 5,
           "aliases": [
@@ -2505,6 +3404,14 @@
           "name": "Calcium thiosulfate",
           "tier": 5,
           "note": "Dechlorination chemical that also removes chloramine."
+        },
+        {
+          "name": "Ascorbic acid",
+          "tier": 5,
+          "aliases": [
+            "vitamin C",
+            "sodium ascorbate"
+          ]
         }
       ]
     },
@@ -2568,7 +3475,8 @@
           "aliases": [
             "THMs",
             "TTHM",
-            "total trihalomethanes"
+            "total trihalomethanes",
+            "THM"
           ]
         },
         {
@@ -2690,10 +3598,29 @@
           "note": "One of the five regulated haloacetic acids."
         },
         {
+          "name": "Heat",
+          "tier": 3,
+          "aliases": [
+            "boiling",
+            "pasteurization",
+            "thermal disinfection"
+          ]
+        },
+        {
+          "name": "Iodine",
+          "tier": 3
+        },
+        {
+          "name": "Bromine",
+          "tier": 3
+        },
+        {
           "name": "Haloacetonitriles",
           "tier": 4,
           "aliases": [
-            "HANs"
+            "HANs",
+            "dichloroacetonitrile",
+            "dibromoacetonitrile"
           ],
           "note": "Unregulated nitrogenous DBPs, often more toxic than THMs."
         },
@@ -2757,6 +3684,21 @@
           "note": "Used in building water systems to control Legionella."
         },
         {
+          "name": "Hydrogen peroxide",
+          "tier": 4,
+          "aliases": [
+            "H2O2",
+            "peroxide"
+          ]
+        },
+        {
+          "name": "Dichloramine",
+          "tier": 4,
+          "aliases": [
+            "NHCl2"
+          ]
+        },
+        {
           "name": "Haloketones",
           "tier": 5,
           "aliases": [
@@ -2797,6 +3739,35 @@
             "mixed oxidant solution"
           ],
           "note": "Brine electrolyzed on site into a chlorine-based oxidant blend."
+        },
+        {
+          "name": "Trichloramine",
+          "tier": 5,
+          "aliases": [
+            "nitrogen trichloride",
+            "NCl3"
+          ]
+        },
+        {
+          "name": "Halonitromethanes",
+          "tier": 5,
+          "aliases": [
+            "HNMs"
+          ]
+        },
+        {
+          "name": "Haloacetaldehydes",
+          "tier": 5,
+          "aliases": [
+            "HALs"
+          ]
+        },
+        {
+          "name": "MX",
+          "tier": 5,
+          "aliases": [
+            "mutagen X"
+          ]
         }
       ]
     },
@@ -2837,7 +3808,8 @@
           "tier": 1,
           "aliases": [
             "National Pollutant Discharge Elimination System",
-            "NPDES permit"
+            "NPDES permit",
+            "Section 402"
           ]
         },
         {
@@ -2909,7 +3881,33 @@
           "name": "Maximum contaminant level",
           "tier": 2,
           "aliases": [
-            "MCL"
+            "MCL",
+            "MCLs"
+          ]
+        },
+        {
+          "name": "Water quality standards",
+          "tier": 2,
+          "aliases": [
+            "WQS"
+          ]
+        },
+        {
+          "name": "Phase I ESA",
+          "tier": 2,
+          "aliases": [
+            "Phase I environmental site assessment",
+            "Phase I",
+            "Phase 1 ESA"
+          ]
+        },
+        {
+          "name": "Erosion and sediment control plan",
+          "tier": 2,
+          "aliases": [
+            "ESC plan",
+            "E&S plan",
+            "erosion control plan"
           ]
         },
         {
@@ -2962,7 +3960,8 @@
           "name": "SWPPP",
           "tier": 3,
           "aliases": [
-            "stormwater pollution prevention plan"
+            "stormwater pollution prevention plan",
+            "SWPP"
           ],
           "note": "Required plan for construction and industrial stormwater permits."
         },
@@ -3001,6 +4000,107 @@
           "note": "NPDES permit covering construction sites disturbing 1 acre or more."
         },
         {
+          "name": "FONSI",
+          "tier": 3,
+          "aliases": [
+            "finding of no significant impact"
+          ]
+        },
+        {
+          "name": "Categorical exclusion",
+          "tier": 3,
+          "aliases": [
+            "CATEX"
+          ]
+        },
+        {
+          "name": "Title V permit",
+          "tier": 3,
+          "aliases": [
+            "Title V",
+            "Title V operating permit",
+            "Part 70 permit"
+          ]
+        },
+        {
+          "name": "Section 401 certification",
+          "tier": 3,
+          "aliases": [
+            "Section 401",
+            "401 certification",
+            "water quality certification"
+          ]
+        },
+        {
+          "name": "303(d) list",
+          "tier": 3,
+          "aliases": [
+            "Section 303(d)",
+            "303(d)",
+            "impaired waters list"
+          ]
+        },
+        {
+          "name": "WOTUS",
+          "tier": 3,
+          "aliases": [
+            "waters of the United States",
+            "WOTUS rule"
+          ]
+        },
+        {
+          "name": "National Historic Preservation Act",
+          "tier": 3,
+          "aliases": [
+            "NHPA",
+            "Section 106",
+            "Section 106 review"
+          ]
+        },
+        {
+          "name": "Phase II ESA",
+          "tier": 3,
+          "aliases": [
+            "Phase II environmental site assessment",
+            "Phase II",
+            "Phase 2 ESA"
+          ]
+        },
+        {
+          "name": "MCLG",
+          "tier": 3,
+          "aliases": [
+            "maximum contaminant level goal"
+          ]
+        },
+        {
+          "name": "National Priorities List",
+          "tier": 3,
+          "aliases": [
+            "NPL"
+          ]
+        },
+        {
+          "name": "Consumer confidence report",
+          "tier": 3,
+          "aliases": [
+            "CCR",
+            "CCR rule"
+          ]
+        },
+        {
+          "name": "Stormwater management plan",
+          "tier": 3,
+          "aliases": [
+            "SWMP",
+            "stormwater management program"
+          ]
+        },
+        {
+          "name": "Wetland delineation",
+          "tier": 3
+        },
+        {
           "name": "Disinfection Byproducts Rule",
           "tier": 4,
           "aliases": [
@@ -3008,7 +4108,8 @@
             "Stage 1 DBPR",
             "DBP rule",
             "Stage 2 DBP Rule",
-            "D/DBPR"
+            "D/DBPR",
+            "DBPR"
           ],
           "note": "Sets MCLs for TTHM, HAA5, bromate and chlorite."
         },
@@ -3092,6 +4193,120 @@
           "note": "Federal standards for use and disposal of sewage sludge (biosolids)."
         },
         {
+          "name": "Secondary drinking water standards",
+          "tier": 4,
+          "aliases": [
+            "SMCL",
+            "secondary MCL",
+            "secondary standards"
+          ]
+        },
+        {
+          "name": "PFAS drinking water rule",
+          "tier": 4,
+          "aliases": [
+            "PFAS rule",
+            "PFAS MCL",
+            "PFAS NPDWR"
+          ]
+        },
+        {
+          "name": "UCMR",
+          "tier": 4,
+          "aliases": [
+            "unregulated contaminant monitoring rule"
+          ]
+        },
+        {
+          "name": "Antidegradation policy",
+          "tier": 4,
+          "aliases": [
+            "antidegradation"
+          ]
+        },
+        {
+          "name": "Record of Decision",
+          "tier": 4,
+          "aliases": [
+            "ROD"
+          ]
+        },
+        {
+          "name": "RI/FS",
+          "tier": 4,
+          "aliases": [
+            "remedial investigation",
+            "feasibility study",
+            "remedial investigation/feasibility study"
+          ]
+        },
+        {
+          "name": "Risk Management Plan",
+          "tier": 4,
+          "aliases": [
+            "RMP",
+            "Section 112(r)"
+          ]
+        },
+        {
+          "name": "Notice of intent",
+          "tier": 4,
+          "aliases": [
+            "NOI"
+          ]
+        },
+        {
+          "name": "Biological assessment",
+          "tier": 4,
+          "aliases": [
+            "Section 7 consultation",
+            "biological opinion"
+          ]
+        },
+        {
+          "name": "Section 4(f)",
+          "tier": 4,
+          "aliases": [
+            "4(f)"
+          ]
+        },
+        {
+          "name": "Brownfields Act",
+          "tier": 4,
+          "aliases": [
+            "Brownfields"
+          ]
+        },
+        {
+          "name": "Coastal Zone Management Act",
+          "tier": 4,
+          "aliases": [
+            "CZMA"
+          ]
+        },
+        {
+          "name": "Marine Mammal Protection Act",
+          "tier": 4,
+          "aliases": [
+            "MMPA"
+          ]
+        },
+        {
+          "name": "Migratory Bird Treaty Act",
+          "tier": 4,
+          "aliases": [
+            "MBTA"
+          ]
+        },
+        {
+          "name": "CEQA",
+          "tier": 4,
+          "aliases": [
+            "California Environmental Quality Act"
+          ],
+          "note": "California's state counterpart to NEPA"
+        },
+        {
           "name": "Rivers and Harbors Act",
           "tier": 5,
           "aliases": [
@@ -3144,6 +4359,28 @@
             "PSD permit"
           ],
           "note": "Clean Air Act preconstruction permits: PSD in attainment areas, nonattainment NSR elsewhere."
+        },
+        {
+          "name": "Wild and Scenic Rivers Act",
+          "tier": 5
+        },
+        {
+          "name": "Fish and Wildlife Coordination Act",
+          "tier": 5,
+          "aliases": [
+            "FWCA"
+          ]
+        },
+        {
+          "name": "Farmland Protection Policy Act",
+          "tier": 5,
+          "aliases": [
+            "FPPA"
+          ]
+        },
+        {
+          "name": "Noise Control Act",
+          "tier": 5
         }
       ]
     },
@@ -3232,7 +4469,8 @@
           "tier": 2,
           "aliases": [
             "Enterococcus",
-            "enterococcus faecalis"
+            "enterococcus faecalis",
+            "fecal streptococci"
           ]
         },
         {
@@ -3240,7 +4478,8 @@
           "tier": 2,
           "aliases": [
             "hepatitis A",
-            "HAV"
+            "HAV",
+            "hep A"
           ]
         },
         {
@@ -3259,6 +4498,23 @@
           "tier": 2,
           "aliases": [
             "Campylobacter jejuni"
+          ]
+        },
+        {
+          "name": "Enteric viruses",
+          "tier": 2,
+          "aliases": [
+            "viruses",
+            "virus",
+            "enteric virus"
+          ]
+        },
+        {
+          "name": "Protozoa",
+          "tier": 2,
+          "aliases": [
+            "protozoan",
+            "protozoan cysts"
           ]
         },
         {
@@ -3322,6 +4578,17 @@
           "note": "General bacteria count used to judge distribution system condition."
         },
         {
+          "name": "Cyanobacteria",
+          "tier": 3,
+          "aliases": [
+            "blue-green algae",
+            "cyanotoxins",
+            "microcystin",
+            "harmful algal bloom",
+            "HABs"
+          ]
+        },
+        {
           "name": "Clostridium perfringens",
           "tier": 4,
           "aliases": [
@@ -3343,7 +4610,9 @@
           "aliases": [
             "helminth eggs",
             "Ascaris",
-            "roundworm"
+            "roundworm",
+            "worms",
+            "parasitic worms"
           ],
           "note": "Parasitic worm eggs; a key reuse and biosolids criterion."
         },
@@ -3371,6 +4640,54 @@
           "aliases": [
             "hepatitis E",
             "HEV"
+          ]
+        },
+        {
+          "name": "Klebsiella",
+          "tier": 4,
+          "note": "A coliform genus"
+        },
+        {
+          "name": "Enterobacter",
+          "tier": 4,
+          "note": "A coliform genus"
+        },
+        {
+          "name": "Aeromonas",
+          "tier": 4,
+          "aliases": [
+            "Aeromonas hydrophila"
+          ]
+        },
+        {
+          "name": "Helicobacter pylori",
+          "tier": 4,
+          "aliases": [
+            "H. pylori"
+          ]
+        },
+        {
+          "name": "Leptospira",
+          "tier": 4,
+          "aliases": [
+            "leptospirosis"
+          ]
+        },
+        {
+          "name": "Schistosoma",
+          "tier": 4,
+          "aliases": [
+            "schistosomiasis",
+            "bilharzia"
+          ]
+        },
+        {
+          "name": "Guinea worm",
+          "tier": 4,
+          "aliases": [
+            "Dracunculus",
+            "Dracunculus medinensis",
+            "dracunculiasis"
           ]
         },
         {
@@ -3416,6 +4733,19 @@
             "PMMoV"
           ],
           "note": "Plant virus shed in human feces; a viral fecal indicator."
+        },
+        {
+          "name": "Citrobacter",
+          "tier": 5,
+          "note": "A coliform genus"
+        },
+        {
+          "name": "Sapovirus",
+          "tier": 5
+        },
+        {
+          "name": "Microsporidia",
+          "tier": 5
         }
       ]
     },
@@ -3498,7 +4828,8 @@
           "aliases": [
             "critical time",
             "tc",
-            "critical distance"
+            "critical distance",
+            "xc"
           ]
         },
         {
@@ -3533,7 +4864,8 @@
             "DO saturation",
             "saturated dissolved oxygen",
             "DOsat",
-            "Cs"
+            "Cs",
+            "saturation concentration"
           ]
         },
         {
@@ -3550,6 +4882,90 @@
           "aliases": [
             "CBOD",
             "CBOD5"
+          ]
+        },
+        {
+          "name": "Incubation",
+          "tier": 2,
+          "aliases": [
+            "incubation period",
+            "incubator",
+            "20 degrees C",
+            "five-day incubation"
+          ]
+        },
+        {
+          "name": "BOD exerted",
+          "tier": 2,
+          "aliases": [
+            "BODt",
+            "yt",
+            "BOD at time t"
+          ]
+        },
+        {
+          "name": "BOD remaining",
+          "tier": 2,
+          "aliases": [
+            "Lt",
+            "remaining BOD"
+          ]
+        },
+        {
+          "name": "DO depletion",
+          "tier": 2,
+          "aliases": [
+            "depletion",
+            "oxygen depletion"
+          ]
+        },
+        {
+          "name": "Initial DO",
+          "tier": 2,
+          "aliases": [
+            "DOi",
+            "D1",
+            "initial dissolved oxygen"
+          ]
+        },
+        {
+          "name": "Final DO",
+          "tier": 2,
+          "aliases": [
+            "DOf",
+            "D2",
+            "final dissolved oxygen"
+          ]
+        },
+        {
+          "name": "Stream velocity",
+          "tier": 2,
+          "aliases": [
+            "velocity",
+            "river velocity"
+          ]
+        },
+        {
+          "name": "Travel time",
+          "tier": 2,
+          "aliases": [
+            "time of travel"
+          ]
+        },
+        {
+          "name": "Stream flow",
+          "tier": 2,
+          "aliases": [
+            "river flow",
+            "Qr"
+          ]
+        },
+        {
+          "name": "Wastewater flow",
+          "tier": 2,
+          "aliases": [
+            "Qw",
+            "effluent flow"
           ]
         },
         {
@@ -3585,7 +5001,10 @@
           "aliases": [
             "theta",
             "van 't Hoff-Arrhenius",
-            "Arrhenius"
+            "Arrhenius",
+            "1.047",
+            "1.024",
+            "temperature"
           ],
           "note": "Adjusts k1 or k2 from 20 °C; theta is about 1.047 for k1."
         },
@@ -3614,6 +5033,34 @@
             "self purification of streams"
           ],
           "note": "A stream's natural recovery from organic pollution."
+        },
+        {
+          "name": "Anaerobic conditions",
+          "tier": 3,
+          "aliases": [
+            "anaerobic",
+            "anoxic",
+            "septic conditions"
+          ]
+        },
+        {
+          "name": "Winkler method",
+          "tier": 3,
+          "aliases": [
+            "Winkler",
+            "Winkler titration",
+            "iodometric method"
+          ]
+        },
+        {
+          "name": "DO probe",
+          "tier": 3,
+          "aliases": [
+            "DO meter",
+            "membrane electrode",
+            "luminescent DO probe",
+            "LDO"
+          ]
         },
         {
           "name": "O'Connor-Dobbins equation",
@@ -3685,6 +5132,28 @@
           "note": "Delay before microbes begin exerting BOD."
         },
         {
+          "name": "Photosynthesis",
+          "tier": 4,
+          "aliases": [
+            "algal photosynthesis",
+            "algae"
+          ]
+        },
+        {
+          "name": "Respiration",
+          "tier": 4,
+          "aliases": [
+            "algal respiration"
+          ]
+        },
+        {
+          "name": "Dilution water blank",
+          "tier": 4,
+          "aliases": [
+            "blank"
+          ]
+        },
+        {
           "name": "Glucose-glutamic acid check",
           "tier": 5,
           "aliases": [
@@ -3749,7 +5218,12 @@
           "name": "Alkalinity",
           "tier": 0,
           "aliases": [
-            "total alkalinity"
+            "total alkalinity",
+            "buffer capacity",
+            "buffering capacity",
+            "acid neutralizing capacity",
+            "ANC",
+            "buffer"
           ]
         },
         {
@@ -3780,8 +5254,41 @@
           "aliases": [
             "lime softening",
             "lime-soda ash softening",
-            "lime-soda process"
+            "lime-soda process",
+            "precipitative softening",
+            "precipitation softening"
           ]
+        },
+        {
+          "name": "Calcium carbonate",
+          "tier": 1,
+          "aliases": [
+            "CaCO3"
+          ]
+        },
+        {
+          "name": "Lime",
+          "tier": 1,
+          "aliases": [
+            "Ca(OH)2",
+            "quicklime",
+            "CaO",
+            "slaked lime",
+            "hydrated lime",
+            "calcium hydroxide"
+          ]
+        },
+        {
+          "name": "Soda ash",
+          "tier": 1,
+          "aliases": [
+            "sodium carbonate",
+            "Na2CO3"
+          ]
+        },
+        {
+          "name": "Hard water",
+          "tier": 1
         },
         {
           "name": "Carbonate hardness",
@@ -3858,6 +5365,20 @@
             "scale",
             "limescale",
             "calcium carbonate scale"
+          ]
+        },
+        {
+          "name": "Soft water",
+          "tier": 2,
+          "aliases": [
+            "softened water"
+          ]
+        },
+        {
+          "name": "Carbon dioxide",
+          "tier": 2,
+          "aliases": [
+            "CO2"
           ]
         },
         {
@@ -3947,6 +5468,80 @@
           "note": "First species of the carbonate system."
         },
         {
+          "name": "Softening sludge",
+          "tier": 3,
+          "aliases": [
+            "lime sludge",
+            "sludge"
+          ]
+        },
+        {
+          "name": "Lime dose",
+          "tier": 3,
+          "aliases": [
+            "lime requirement",
+            "lime demand",
+            "soda ash dose",
+            "soda ash requirement"
+          ]
+        },
+        {
+          "name": "Magnesium hydroxide",
+          "tier": 3,
+          "aliases": [
+            "Mg(OH)2"
+          ]
+        },
+        {
+          "name": "Titration endpoint",
+          "tier": 3,
+          "aliases": [
+            "endpoint",
+            "equivalence point"
+          ]
+        },
+        {
+          "name": "Acidity",
+          "tier": 3
+        },
+        {
+          "name": "Corrosivity",
+          "tier": 3,
+          "aliases": [
+            "corrosive water",
+            "aggressive water"
+          ]
+        },
+        {
+          "name": "Sodium",
+          "tier": 3,
+          "aliases": [
+            "Na"
+          ]
+        },
+        {
+          "name": "Sulfate",
+          "tier": 3,
+          "aliases": [
+            "SO4",
+            "sulphate"
+          ]
+        },
+        {
+          "name": "Chloride",
+          "tier": 3,
+          "aliases": [
+            "Cl"
+          ]
+        },
+        {
+          "name": "Total dissolved solids",
+          "tier": 3,
+          "aliases": [
+            "TDS"
+          ]
+        },
+        {
           "name": "Ryznar stability index",
           "tier": 4,
           "aliases": [
@@ -4014,6 +5609,47 @@
           "note": "Speciation of CO2, HCO3 and CO3 versus pH."
         },
         {
+          "name": "Iron",
+          "tier": 4,
+          "aliases": [
+            "Fe"
+          ],
+          "note": "Divalent iron counts toward hardness"
+        },
+        {
+          "name": "Manganese",
+          "tier": 4,
+          "aliases": [
+            "Mn"
+          ],
+          "note": "Divalent manganese counts toward hardness"
+        },
+        {
+          "name": "Nanofiltration",
+          "tier": 4,
+          "aliases": [
+            "NF",
+            "membrane softening"
+          ]
+        },
+        {
+          "name": "Acid dissociation constant",
+          "tier": 4,
+          "aliases": [
+            "pKa",
+            "pK1",
+            "pK2",
+            "Ka"
+          ]
+        },
+        {
+          "name": "Solubility product",
+          "tier": 4,
+          "aliases": [
+            "Ksp"
+          ]
+        },
+        {
           "name": "German degrees of hardness",
           "tier": 5,
           "aliases": [
@@ -4056,6 +5692,14 @@
             "caustic softening"
           ],
           "note": "Softening with NaOH instead of lime, producing less sludge."
+        },
+        {
+          "name": "Strontium",
+          "tier": 5,
+          "aliases": [
+            "Sr"
+          ],
+          "note": "A divalent cation that counts toward hardness"
         }
       ]
     },
@@ -4105,7 +5749,10 @@
         },
         {
           "name": "Daily cover",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "cover soil"
+          ]
         },
         {
           "name": "Final cover",
@@ -4117,12 +5764,33 @@
           ]
         },
         {
+          "name": "Compaction",
+          "tier": 1,
+          "aliases": [
+            "waste compaction",
+            "compacting"
+          ]
+        },
+        {
+          "name": "Reuse",
+          "tier": 1
+        },
+        {
+          "name": "Reduce, reuse, recycle",
+          "tier": 1,
+          "aliases": [
+            "3 Rs",
+            "three Rs"
+          ]
+        },
+        {
           "name": "Leachate collection system",
           "tier": 2,
           "aliases": [
             "LCRS",
             "leachate collection layer",
-            "leachate collection and removal system"
+            "leachate collection and removal system",
+            "leachate collection"
           ]
         },
         {
@@ -4131,7 +5799,8 @@
           "aliases": [
             "HDPE liner",
             "FML",
-            "flexible membrane liner"
+            "flexible membrane liner",
+            "HDPE"
           ]
         },
         {
@@ -4152,7 +5821,9 @@
           "aliases": [
             "MSW",
             "trash",
-            "garbage"
+            "garbage",
+            "refuse",
+            "solid waste"
           ]
         },
         {
@@ -4186,6 +5857,87 @@
           "tier": 2,
           "aliases": [
             "monitoring well"
+          ]
+        },
+        {
+          "name": "Geotextile",
+          "tier": 2,
+          "aliases": [
+            "filter fabric"
+          ]
+        },
+        {
+          "name": "Drainage layer",
+          "tier": 2,
+          "aliases": [
+            "geonet",
+            "geocomposite",
+            "drainage geocomposite",
+            "leachate drainage layer"
+          ]
+        },
+        {
+          "name": "Gas collection system",
+          "tier": 2,
+          "aliases": [
+            "GCCS",
+            "gas collection and control system",
+            "LFG collection system"
+          ]
+        },
+        {
+          "name": "Landfill compactor",
+          "tier": 2,
+          "aliases": [
+            "compactor",
+            "sheepsfoot compactor"
+          ]
+        },
+        {
+          "name": "Construction and demolition waste",
+          "tier": 2,
+          "aliases": [
+            "C&D waste",
+            "C&D",
+            "C&D debris",
+            "demolition debris",
+            "C&D landfill"
+          ]
+        },
+        {
+          "name": "Yard waste",
+          "tier": 2,
+          "aliases": [
+            "green waste"
+          ]
+        },
+        {
+          "name": "Food scraps",
+          "tier": 2,
+          "aliases": [
+            "organics",
+            "organic waste"
+          ]
+        },
+        {
+          "name": "Curbside collection",
+          "tier": 2,
+          "aliases": [
+            "curbside pickup",
+            "curbside recycling",
+            "collection",
+            "waste collection"
+          ]
+        },
+        {
+          "name": "Waste generation rate",
+          "tier": 2,
+          "aliases": [
+            "generation rate",
+            "per capita generation",
+            "pounds per capita per day",
+            "lb/cap/day",
+            "lb per capita per day"
           ]
         },
         {
@@ -4254,7 +6006,9 @@
           "name": "RCRA Subtitle D",
           "tier": 3,
           "aliases": [
-            "Subtitle D"
+            "Subtitle D",
+            "40 CFR 258",
+            "Part 258"
           ],
           "note": "Federal criteria for municipal solid waste landfills."
         },
@@ -4274,6 +6028,186 @@
             "postclosure"
           ],
           "note": "Monitoring and maintenance, typically 30 years after closure."
+        },
+        {
+          "name": "Landfill closure",
+          "tier": 3,
+          "aliases": [
+            "closure",
+            "closure plan"
+          ]
+        },
+        {
+          "name": "Leachate sump",
+          "tier": 3,
+          "aliases": [
+            "sump",
+            "collection sump"
+          ]
+        },
+        {
+          "name": "Leachate treatment",
+          "tier": 3
+        },
+        {
+          "name": "Gas vents",
+          "tier": 3,
+          "aliases": [
+            "passive vents",
+            "vents",
+            "gas venting",
+            "passive gas vents"
+          ]
+        },
+        {
+          "name": "Landfill gas to energy",
+          "tier": 3,
+          "aliases": [
+            "LFGTE",
+            "LFG-to-energy",
+            "gas-to-energy"
+          ]
+        },
+        {
+          "name": "Waste density",
+          "tier": 3,
+          "aliases": [
+            "compaction density",
+            "in-place density",
+            "density"
+          ]
+        },
+        {
+          "name": "Intermediate cover",
+          "tier": 3
+        },
+        {
+          "name": "Perimeter berm",
+          "tier": 3,
+          "aliases": [
+            "berm",
+            "perimeter dike"
+          ]
+        },
+        {
+          "name": "Run-on and runoff control",
+          "tier": 3,
+          "aliases": [
+            "run-on control",
+            "runoff control",
+            "run-on",
+            "stormwater controls"
+          ]
+        },
+        {
+          "name": "Barrier layer",
+          "tier": 3,
+          "aliases": [
+            "infiltration layer",
+            "hydraulic barrier layer"
+          ]
+        },
+        {
+          "name": "Vegetative layer",
+          "tier": 3,
+          "aliases": [
+            "erosion layer",
+            "topsoil",
+            "erosion control layer",
+            "vegetative cover"
+          ]
+        },
+        {
+          "name": "Waste composition",
+          "tier": 3,
+          "aliases": [
+            "waste characterization",
+            "waste characterization study"
+          ]
+        },
+        {
+          "name": "Household hazardous waste",
+          "tier": 3,
+          "aliases": [
+            "HHW"
+          ]
+        },
+        {
+          "name": "E-waste",
+          "tier": 3,
+          "aliases": [
+            "electronic waste"
+          ]
+        },
+        {
+          "name": "Waste hierarchy",
+          "tier": 3,
+          "aliases": [
+            "solid waste hierarchy",
+            "waste management hierarchy"
+          ]
+        },
+        {
+          "name": "Open dump",
+          "tier": 3,
+          "aliases": [
+            "dump",
+            "open dumping"
+          ]
+        },
+        {
+          "name": "Scale house",
+          "tier": 3,
+          "aliases": [
+            "scale",
+            "truck scale",
+            "gatehouse"
+          ]
+        },
+        {
+          "name": "Settlement",
+          "tier": 3,
+          "aliases": [
+            "differential settlement",
+            "waste settlement"
+          ]
+        },
+        {
+          "name": "Tipping floor",
+          "tier": 3,
+          "aliases": [
+            "tip floor"
+          ]
+        },
+        {
+          "name": "Single-stream recycling",
+          "tier": 3,
+          "aliases": [
+            "single stream"
+          ]
+        },
+        {
+          "name": "Diversion rate",
+          "tier": 3,
+          "aliases": [
+            "recycling rate",
+            "waste diversion"
+          ]
+        },
+        {
+          "name": "Heating value",
+          "tier": 3,
+          "aliases": [
+            "BTU content",
+            "energy content",
+            "higher heating value",
+            "HHV",
+            "lower heating value"
+          ]
+        },
+        {
+          "name": "Anaerobic digestion",
+          "tier": 3
         },
         {
           "name": "Bioreactor landfill",
@@ -4342,6 +6276,59 @@
           "note": "Residents pay by volume or weight of trash set out."
         },
         {
+          "name": "Leachate storage",
+          "tier": 4,
+          "aliases": [
+            "leachate pond",
+            "leachate tank",
+            "leachate lagoon"
+          ]
+        },
+        {
+          "name": "Condensate",
+          "tier": 4,
+          "aliases": [
+            "condensate knockout",
+            "condensate trap"
+          ]
+        },
+        {
+          "name": "Field capacity",
+          "tier": 4
+        },
+        {
+          "name": "Refuse-derived fuel",
+          "tier": 4,
+          "aliases": [
+            "RDF"
+          ]
+        },
+        {
+          "name": "Combustion ash",
+          "tier": 4,
+          "aliases": [
+            "bottom ash",
+            "fly ash",
+            "incinerator ash",
+            "ash"
+          ]
+        },
+        {
+          "name": "Pyrolysis",
+          "tier": 4
+        },
+        {
+          "name": "Gasification",
+          "tier": 4
+        },
+        {
+          "name": "Integrated solid waste management",
+          "tier": 4,
+          "aliases": [
+            "ISWM"
+          ]
+        },
+        {
           "name": "Landfill mining",
           "tier": 5,
           "aliases": [
@@ -4400,7 +6387,11 @@
             "TSS",
             "total suspended solids",
             "suspended solids",
-            "silt"
+            "silt",
+            "soil",
+            "dirt",
+            "sand",
+            "grit"
           ]
         },
         {
@@ -4420,7 +6411,19 @@
           "aliases": [
             "litter",
             "floatables",
-            "garbage"
+            "garbage",
+            "plastic",
+            "plastic bags",
+            "debris",
+            "cigarette butts"
+          ]
+        },
+        {
+          "name": "Nutrients",
+          "tier": 0,
+          "aliases": [
+            "nutrient pollution",
+            "nutrient loading"
           ]
         },
         {
@@ -4428,7 +6431,9 @@
           "tier": 1,
           "aliases": [
             "nitrate",
-            "nitrogen compounds"
+            "nitrogen compounds",
+            "ammonia",
+            "NH3"
           ]
         },
         {
@@ -4456,13 +6461,24 @@
           ]
         },
         {
+          "name": "Fuel",
+          "tier": 1,
+          "aliases": [
+            "gasoline",
+            "diesel",
+            "fuel spills"
+          ]
+        },
+        {
           "name": "Road salt",
           "tier": 2,
           "aliases": [
             "chloride",
             "deicing salt",
             "salt",
-            "sodium chloride"
+            "sodium chloride",
+            "deicer",
+            "deicing chemicals"
           ]
         },
         {
@@ -4517,7 +6533,9 @@
           "tier": 2,
           "aliases": [
             "dog waste",
-            "animal waste"
+            "animal waste",
+            "dog poop",
+            "manure"
           ]
         },
         {
@@ -4527,7 +6545,28 @@
             "leaves",
             "yard waste",
             "grass clippings",
-            "oxygen-demanding substances"
+            "oxygen-demanding substances",
+            "BOD"
+          ]
+        },
+        {
+          "name": "Automotive fluids",
+          "tier": 2,
+          "aliases": [
+            "hydraulic fluid",
+            "brake fluid",
+            "transmission fluid",
+            "vehicle fluids"
+          ]
+        },
+        {
+          "name": "Sewage",
+          "tier": 2,
+          "aliases": [
+            "sanitary sewage",
+            "illicit discharges",
+            "sewer overflows",
+            "septic leakage"
           ]
         },
         {
@@ -4565,7 +6604,8 @@
           "aliases": [
             "tire dust",
             "tire particles",
-            "tire wear"
+            "tire wear",
+            "rubber"
           ],
           "note": "Rubber fragments from tire abrasion, a major microplastic source."
         },
@@ -4576,6 +6616,28 @@
             "soap",
             "surfactants",
             "car wash water"
+          ]
+        },
+        {
+          "name": "Paint",
+          "tier": 3,
+          "aliases": [
+            "paint waste"
+          ]
+        },
+        {
+          "name": "Solvents",
+          "tier": 3,
+          "aliases": [
+            "degreasers"
+          ]
+        },
+        {
+          "name": "Concrete washout",
+          "tier": 3,
+          "aliases": [
+            "concrete wash water",
+            "cement"
           ]
         },
         {
@@ -4633,6 +6695,13 @@
           "aliases": [
             "MgCl2",
             "liquid deicer"
+          ]
+        },
+        {
+          "name": "Volatile organic compounds",
+          "tier": 4,
+          "aliases": [
+            "VOCs"
           ]
         },
         {
@@ -4704,7 +6773,18 @@
             "chemical precipitation",
             "alum addition",
             "ferric addition",
-            "chemical P removal"
+            "chemical P removal",
+            "alum",
+            "ferric"
+          ]
+        },
+        {
+          "name": "Anoxic zone",
+          "tier": 1,
+          "aliases": [
+            "anoxic",
+            "anoxic tank",
+            "anoxic selector"
           ]
         },
         {
@@ -4721,7 +6801,8 @@
           "aliases": [
             "EBPR",
             "bio-P",
-            "biological phosphorus removal"
+            "biological phosphorus removal",
+            "luxury uptake"
           ]
         },
         {
@@ -4749,6 +6830,50 @@
             "anaerobic ammonium oxidation"
           ],
           "note": "Bacteria convert ammonium and nitrite straight to N2 gas."
+        },
+        {
+          "name": "Anaerobic zone",
+          "tier": 2,
+          "aliases": [
+            "anaerobic selector",
+            "anaerobic tank"
+          ]
+        },
+        {
+          "name": "Internal recycle",
+          "tier": 2,
+          "aliases": [
+            "nitrate recycle",
+            "IR",
+            "IMLR",
+            "mixed liquor recycle"
+          ]
+        },
+        {
+          "name": "Supplemental carbon addition",
+          "tier": 2,
+          "aliases": [
+            "methanol addition",
+            "carbon addition",
+            "supplemental carbon",
+            "methanol",
+            "external carbon"
+          ]
+        },
+        {
+          "name": "Oxidation ditch",
+          "tier": 2,
+          "aliases": [
+            "Orbal",
+            "Carrousel"
+          ]
+        },
+        {
+          "name": "Sequencing batch reactor",
+          "tier": 2,
+          "aliases": [
+            "SBR"
+          ]
         },
         {
           "name": "Five-stage Bardenpho",
@@ -4821,7 +6946,11 @@
           "tier": 3,
           "aliases": [
             "struvite",
-            "struvite precipitation"
+            "struvite precipitation",
+            "nutrient recovery",
+            "phosphorus recovery",
+            "Ostara",
+            "Pearl process"
           ],
           "note": "Recovers magnesium ammonium phosphate as fertilizer."
         },
@@ -4832,6 +6961,54 @@
             "step feed"
           ],
           "note": "Influent split among anoxic zones for nitrogen removal."
+        },
+        {
+          "name": "IFAS",
+          "tier": 3,
+          "aliases": [
+            "integrated fixed-film activated sludge"
+          ]
+        },
+        {
+          "name": "MBBR",
+          "tier": 3,
+          "aliases": [
+            "moving bed biofilm reactor",
+            "denitrifying MBBR"
+          ]
+        },
+        {
+          "name": "Constructed wetlands",
+          "tier": 3,
+          "aliases": [
+            "wetlands",
+            "treatment wetland"
+          ]
+        },
+        {
+          "name": "Tertiary filtration",
+          "tier": 3,
+          "aliases": [
+            "tertiary phosphorus removal",
+            "tertiary P removal"
+          ]
+        },
+        {
+          "name": "Fermentation",
+          "tier": 3,
+          "aliases": [
+            "primary sludge fermentation",
+            "fermenter",
+            "prefermenter",
+            "VFA generation"
+          ]
+        },
+        {
+          "name": "Cyclic aeration",
+          "tier": 3,
+          "aliases": [
+            "intermittent aeration"
+          ]
         },
         {
           "name": "Modified UCT",
@@ -4862,7 +7039,9 @@
           "tier": 4,
           "aliases": [
             "shortcut nitrogen removal",
-            "nitritation-denitritation"
+            "nitritation-denitritation",
+            "nitritation",
+            "denitritation"
           ],
           "note": "Stops at nitrite to save oxygen and carbon."
         },
@@ -4871,7 +7050,8 @@
           "tier": 4,
           "aliases": [
             "sidestream deammonification",
-            "centrate treatment"
+            "centrate treatment",
+            "side stream"
           ],
           "note": "Treats ammonia-rich dewatering liquor separately."
         },
@@ -4879,7 +7059,8 @@
           "name": "Ludzack-Ettinger",
           "tier": 4,
           "aliases": [
-            "LE process"
+            "LE process",
+            "LE"
           ],
           "note": "Original pre-anoxic process without internal recycle."
         },
@@ -4896,9 +7077,37 @@
           "tier": 4,
           "aliases": [
             "clinoptilolite",
-            "zeolite ion exchange"
+            "zeolite ion exchange",
+            "zeolite"
           ],
           "note": "Natural zeolite that selectively removes ammonium."
+        },
+        {
+          "name": "Aerobic granular sludge",
+          "tier": 4,
+          "aliases": [
+            "granular sludge",
+            "Nereda"
+          ]
+        },
+        {
+          "name": "Ballasted flocculation",
+          "tier": 4,
+          "aliases": [
+            "CoMag",
+            "BioMag",
+            "Actiflo"
+          ]
+        },
+        {
+          "name": "Land treatment",
+          "tier": 4,
+          "aliases": [
+            "spray irrigation",
+            "rapid infiltration",
+            "overland flow",
+            "land application"
+          ]
         },
         {
           "name": "Wuhrmann process",
@@ -4937,6 +7146,17 @@
             "S2EBPR"
           ],
           "note": "Fermenting part of the return sludge to stabilize bio-P."
+        },
+        {
+          "name": "DEMON",
+          "tier": 5,
+          "aliases": [
+            "DEMON process"
+          ]
+        },
+        {
+          "name": "ANITA Mox",
+          "tier": 5
         }
       ]
     },
@@ -4955,7 +7175,10 @@
           "tier": 0,
           "aliases": [
             "bulking",
-            "bulking sludge"
+            "bulking sludge",
+            "high SVI",
+            "poor settling",
+            "poor settleability"
           ]
         },
         {
@@ -4981,7 +7204,8 @@
           "aliases": [
             "floating sludge",
             "clumping",
-            "denitrification in clarifier"
+            "denitrification in clarifier",
+            "denitrification"
           ]
         },
         {
@@ -4989,7 +7213,8 @@
           "tier": 2,
           "aliases": [
             "pinpoint floc",
-            "pin flock"
+            "pin flock",
+            "over-oxidized sludge"
           ]
         },
         {
@@ -4998,21 +7223,26 @@
           "aliases": [
             "Nocardia",
             "nocardioforms",
-            "Nocardia foam"
+            "Nocardia foam",
+            "actinomycetes",
+            "Mycolata"
           ]
         },
         {
           "name": "Dispersed growth",
           "tier": 2,
           "aliases": [
-            "dispersed floc"
+            "dispersed floc",
+            "deflocculation",
+            "floc breakup"
           ]
         },
         {
           "name": "Septic sludge",
           "tier": 2,
           "aliases": [
-            "septicity"
+            "septicity",
+            "black sludge"
           ]
         },
         {
@@ -5026,12 +7256,31 @@
           ]
         },
         {
+          "name": "High sludge blanket",
+          "tier": 2,
+          "aliases": [
+            "high blanket",
+            "rising blanket"
+          ]
+        },
+        {
+          "name": "Turbid effluent",
+          "tier": 2,
+          "aliases": [
+            "cloudy effluent",
+            "high effluent TSS"
+          ]
+        },
+        {
           "name": "Viscous bulking",
           "tier": 3,
           "aliases": [
             "zoogloeal bulking",
             "nonfilamentous bulking",
-            "slime bulking"
+            "slime bulking",
+            "polysaccharide",
+            "excess EPS",
+            "EPS"
           ],
           "note": "Excess extracellular slime holds water in the floc."
         },
@@ -5087,7 +7336,9 @@
           "tier": 3,
           "aliases": [
             "old sludge",
-            "old sludge foam"
+            "old sludge foam",
+            "dark foam",
+            "brown foam"
           ],
           "note": "Thick brown scum from high SRT."
         },
@@ -5100,10 +7351,20 @@
           "note": "Too little oxygen favors filaments."
         },
         {
+          "name": "Low F/M bulking",
+          "tier": 3,
+          "aliases": [
+            "low F/M",
+            "low F:M"
+          ]
+        },
+        {
           "name": "Gordonia amarae",
           "tier": 4,
           "aliases": [
-            "Gordonia"
+            "Gordonia",
+            "GALO",
+            "Gordonia amarae-like organisms"
           ],
           "note": "Formerly Nocardia amarae; mycolata filament behind stable brown foam."
         },
@@ -5163,6 +7424,15 @@
           "note": "Toxic influent kills biomass, giving turbid effluent."
         },
         {
+          "name": "Low pH bulking",
+          "tier": 4,
+          "aliases": [
+            "low pH",
+            "fungal bulking",
+            "fungi"
+          ]
+        },
+        {
           "name": "Nostocoida limicola",
           "tier": 5,
           "aliases": [
@@ -5209,6 +7479,30 @@
             "0092"
           ],
           "note": "Filament linked to low F/M."
+        },
+        {
+          "name": "Skermania piniformis",
+          "tier": 5,
+          "aliases": [
+            "Skermania",
+            "pine tree-like organism",
+            "PTLO",
+            "Nocardia pinensis"
+          ]
+        },
+        {
+          "name": "Type 1863",
+          "tier": 5,
+          "aliases": [
+            "1863"
+          ]
+        },
+        {
+          "name": "Type 0803",
+          "tier": 5,
+          "aliases": [
+            "0803"
+          ]
         }
       ]
     },
@@ -5227,7 +7521,8 @@
           "tier": 0,
           "aliases": [
             "anaerobic digester",
-            "digester"
+            "digester",
+            "digestion"
           ]
         },
         {
@@ -5279,7 +7574,9 @@
           "tier": 2,
           "aliases": [
             "sand drying beds",
-            "sludge drying beds"
+            "sludge drying beds",
+            "air drying",
+            "drying"
           ]
         },
         {
@@ -5317,7 +7614,8 @@
           "aliases": [
             "dissolved air flotation thickening",
             "DAFT",
-            "DAF thickener"
+            "DAF thickener",
+            "DAF"
           ],
           "note": "Floats sludge with fine bubbles; common for WAS."
         },
@@ -5357,7 +7655,12 @@
           "tier": 3,
           "aliases": [
             "thermal drying",
-            "rotary drum dryer"
+            "rotary drum dryer",
+            "dryer",
+            "sludge dryer",
+            "belt dryer",
+            "pelletizing",
+            "pellets"
           ],
           "note": "Produces Class A pellets."
         },
@@ -5390,6 +7693,46 @@
           "name": "Co-digestion",
           "tier": 3,
           "note": "Digesting outside high-strength wastes such as FOG to boost biogas."
+        },
+        {
+          "name": "Windrow composting",
+          "tier": 3,
+          "aliases": [
+            "windrow"
+          ]
+        },
+        {
+          "name": "Aerated static pile",
+          "tier": 3,
+          "aliases": [
+            "ASP",
+            "static pile"
+          ]
+        },
+        {
+          "name": "Sludge lagoon",
+          "tier": 3,
+          "aliases": [
+            "lagoon",
+            "anaerobic lagoon"
+          ]
+        },
+        {
+          "name": "Sludge blending",
+          "tier": 3,
+          "aliases": [
+            "blending"
+          ]
+        },
+        {
+          "name": "Biogas recovery",
+          "tier": 3,
+          "aliases": [
+            "biogas",
+            "CHP",
+            "cogeneration",
+            "combined heat and power"
+          ]
         },
         {
           "name": "Thermal hydrolysis",
@@ -5428,7 +7771,10 @@
         {
           "name": "Pyrolysis",
           "tier": 4,
-          "note": "Heating without oxygen to make biochar."
+          "note": "Heating without oxygen to make biochar.",
+          "aliases": [
+            "biochar"
+          ]
         },
         {
           "name": "Gasification",
@@ -5460,6 +7806,74 @@
           "note": "Stacked hearths with rabble arms raking sludge downward."
         },
         {
+          "name": "In-vessel composting",
+          "tier": 4
+        },
+        {
+          "name": "Fluidized bed incinerator",
+          "tier": 4,
+          "aliases": [
+            "FBI",
+            "fluidized bed combustion"
+          ]
+        },
+        {
+          "name": "Solar drying",
+          "tier": 4,
+          "aliases": [
+            "greenhouse drying",
+            "solar dryer"
+          ]
+        },
+        {
+          "name": "PFRP",
+          "tier": 4,
+          "aliases": [
+            "process to further reduce pathogens",
+            "Class A treatment",
+            "Class A"
+          ]
+        },
+        {
+          "name": "PSRP",
+          "tier": 4,
+          "aliases": [
+            "process to significantly reduce pathogens",
+            "Class B treatment",
+            "Class B"
+          ]
+        },
+        {
+          "name": "Vector attraction reduction",
+          "tier": 4,
+          "aliases": [
+            "VAR"
+          ]
+        },
+        {
+          "name": "Sludge grinding",
+          "tier": 4,
+          "aliases": [
+            "grinding",
+            "sludge grinder"
+          ]
+        },
+        {
+          "name": "Sludge degritting",
+          "tier": 4,
+          "aliases": [
+            "degritting",
+            "cyclone degritter"
+          ]
+        },
+        {
+          "name": "Sludge screening",
+          "tier": 4,
+          "aliases": [
+            "screening"
+          ]
+        },
+        {
           "name": "Hydrothermal liquefaction",
           "tier": 5,
           "aliases": [
@@ -5479,7 +7893,8 @@
           "name": "Supercritical water oxidation",
           "tier": 5,
           "aliases": [
-            "SCWO"
+            "SCWO",
+            "supercritical"
           ],
           "note": "Oxidation above water's critical point."
         },
@@ -5511,6 +7926,37 @@
           "aliases": [
             "worm composting"
           ]
+        },
+        {
+          "name": "Freeze-thaw conditioning",
+          "tier": 5,
+          "aliases": [
+            "freeze-thaw"
+          ]
+        },
+        {
+          "name": "Hydrothermal carbonization",
+          "tier": 5,
+          "aliases": [
+            "HTC"
+          ]
+        },
+        {
+          "name": "Ultrasonic treatment",
+          "tier": 5,
+          "aliases": [
+            "ultrasonication",
+            "sonication",
+            "ultrasonic"
+          ]
+        },
+        {
+          "name": "Electro-dewatering",
+          "tier": 5,
+          "aliases": [
+            "electrical dewatering",
+            "electro-osmotic dewatering"
+          ]
         }
       ]
     },
@@ -5526,7 +7972,13 @@
       "answers": [
         {
           "name": "Pump and treat",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "P&T",
+            "groundwater extraction",
+            "extraction wells",
+            "groundwater extraction and treatment"
+          ]
         },
         {
           "name": "Excavation",
@@ -5534,12 +7986,20 @@
           "aliases": [
             "dig and haul",
             "excavation and disposal",
-            "excavate and dispose"
+            "excavate and dispose",
+            "dig and dump",
+            "off-site disposal",
+            "landfill disposal"
           ]
         },
         {
           "name": "Bioremediation",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "in situ bioremediation",
+            "ex situ bioremediation",
+            "biodegradation"
+          ]
         },
         {
           "name": "Soil vapor extraction",
@@ -5580,7 +8040,13 @@
           "tier": 2,
           "aliases": [
             "ISCO",
-            "chemical oxidation"
+            "chemical oxidation",
+            "permanganate injection",
+            "persulfate",
+            "Fenton's reagent",
+            "Fenton's",
+            "hydrogen peroxide",
+            "ozone sparging"
           ]
         },
         {
@@ -5621,6 +8087,16 @@
           ]
         },
         {
+          "name": "Activated carbon adsorption",
+          "tier": 2,
+          "aliases": [
+            "GAC",
+            "carbon adsorption",
+            "granular activated carbon",
+            "activated carbon"
+          ]
+        },
+        {
           "name": "Bioventing",
           "tier": 3,
           "note": "Low-rate air injection to feed aerobic degradation in the vadose zone."
@@ -5636,7 +8112,8 @@
           "aliases": [
             "MPE",
             "dual-phase extraction",
-            "DPE"
+            "DPE",
+            "high vacuum extraction"
           ],
           "note": "Pulls vapor, groundwater and free product together."
         },
@@ -5653,7 +8130,11 @@
           "tier": 3,
           "aliases": [
             "ERD",
-            "anaerobic bioremediation"
+            "anaerobic bioremediation",
+            "EVO",
+            "emulsified vegetable oil",
+            "molasses injection",
+            "lactate injection"
           ],
           "note": "Electron donor drives microbes to dechlorinate solvents."
         },
@@ -5694,6 +8175,101 @@
             "packed tower"
           ],
           "note": "Treats extracted groundwater by volatilizing VOCs."
+        },
+        {
+          "name": "In situ thermal treatment",
+          "tier": 3,
+          "aliases": [
+            "ISTT",
+            "ISTR",
+            "in situ thermal",
+            "thermal remediation",
+            "thermal treatment"
+          ]
+        },
+        {
+          "name": "Incineration",
+          "tier": 3,
+          "aliases": [
+            "thermal destruction"
+          ]
+        },
+        {
+          "name": "Vertical barrier",
+          "tier": 3,
+          "aliases": [
+            "barrier wall",
+            "sheet pile wall",
+            "grout curtain"
+          ]
+        },
+        {
+          "name": "Interceptor trench",
+          "tier": 3,
+          "aliases": [
+            "collection trench",
+            "French drain",
+            "interception trench"
+          ]
+        },
+        {
+          "name": "Free product recovery",
+          "tier": 3,
+          "aliases": [
+            "LNAPL recovery",
+            "product recovery",
+            "product skimming",
+            "skimming",
+            "NAPL recovery",
+            "dual pump recovery"
+          ]
+        },
+        {
+          "name": "Sub-slab depressurization",
+          "tier": 3,
+          "aliases": [
+            "SSD",
+            "SSDS",
+            "vapor intrusion mitigation",
+            "vapor mitigation"
+          ]
+        },
+        {
+          "name": "Vapor barrier",
+          "tier": 3,
+          "aliases": [
+            "vapor membrane"
+          ]
+        },
+        {
+          "name": "Institutional controls",
+          "tier": 3,
+          "aliases": [
+            "land use controls",
+            "ICs",
+            "LUCs",
+            "deed restriction"
+          ]
+        },
+        {
+          "name": "Engineering controls",
+          "tier": 3
+        },
+        {
+          "name": "Advanced oxidation",
+          "tier": 3,
+          "aliases": [
+            "AOP",
+            "UV oxidation",
+            "UV/peroxide"
+          ]
+        },
+        {
+          "name": "Composting",
+          "tier": 3,
+          "aliases": [
+            "soil composting"
+          ]
         },
         {
           "name": "Electrical resistance heating",
@@ -5769,6 +8345,34 @@
           "note": "Low-flow air injection below the water table to boost biodegradation."
         },
         {
+          "name": "Bioslurping",
+          "tier": 4
+        },
+        {
+          "name": "Enhanced aerobic bioremediation",
+          "tier": 4,
+          "aliases": [
+            "oxygen release compound",
+            "ORC",
+            "oxygen injection"
+          ]
+        },
+        {
+          "name": "Slurry-phase bioreactor",
+          "tier": 4,
+          "aliases": [
+            "bioreactor",
+            "slurry bioreactor"
+          ]
+        },
+        {
+          "name": "Solvent extraction",
+          "tier": 4,
+          "aliases": [
+            "chemical extraction"
+          ]
+        },
+        {
           "name": "Electrokinetic remediation",
           "tier": 5,
           "aliases": [
@@ -5806,6 +8410,15 @@
             "ISS"
           ],
           "note": "Augers blend reagents into soil in place."
+        },
+        {
+          "name": "Environmental fracturing",
+          "tier": 5,
+          "aliases": [
+            "pneumatic fracturing",
+            "hydraulic fracturing",
+            "fracturing"
+          ]
         }
       ]
     },
@@ -5860,6 +8473,13 @@
           "aliases": [
             "product water",
             "filtrate"
+          ]
+        },
+        {
+          "name": "Desalination",
+          "tier": 1,
+          "aliases": [
+            "desal"
           ]
         },
         {
@@ -5939,6 +8559,31 @@
           ]
         },
         {
+          "name": "Membrane module",
+          "tier": 2,
+          "aliases": [
+            "module",
+            "membrane element",
+            "element",
+            "cassette"
+          ]
+        },
+        {
+          "name": "Pretreatment",
+          "tier": 2,
+          "aliases": [
+            "membrane pretreatment"
+          ]
+        },
+        {
+          "name": "Pore size",
+          "tier": 2,
+          "aliases": [
+            "nominal pore size",
+            "absolute pore size"
+          ]
+        },
+        {
           "name": "Salt rejection",
           "tier": 3,
           "aliases": [
@@ -5961,7 +8606,8 @@
           "tier": 3,
           "aliases": [
             "CIP",
-            "chemical cleaning"
+            "chemical cleaning",
+            "recovery clean"
           ],
           "note": "Recirculating acid or caustic cleaners through the modules."
         },
@@ -6019,6 +8665,100 @@
             "membrane integrity test"
           ],
           "note": "Confirms there are no broken fibers."
+        },
+        {
+          "name": "Salt passage",
+          "tier": 3
+        },
+        {
+          "name": "Pressure vessel",
+          "tier": 3,
+          "aliases": [
+            "membrane housing"
+          ]
+        },
+        {
+          "name": "Membrane train",
+          "tier": 3,
+          "aliases": [
+            "train",
+            "skid",
+            "rack"
+          ]
+        },
+        {
+          "name": "Array",
+          "tier": 3,
+          "aliases": [
+            "staging",
+            "stage",
+            "two-stage array"
+          ]
+        },
+        {
+          "name": "Cartridge filter",
+          "tier": 3,
+          "aliases": [
+            "cartridge filtration",
+            "prefilter"
+          ]
+        },
+        {
+          "name": "Antiscalant",
+          "tier": 3,
+          "aliases": [
+            "scale inhibitor"
+          ]
+        },
+        {
+          "name": "Air scour",
+          "tier": 3,
+          "aliases": [
+            "air scouring"
+          ]
+        },
+        {
+          "name": "Seawater RO",
+          "tier": 3,
+          "aliases": [
+            "SWRO",
+            "seawater reverse osmosis"
+          ]
+        },
+        {
+          "name": "Brackish water RO",
+          "tier": 3,
+          "aliases": [
+            "BWRO",
+            "brackish water reverse osmosis"
+          ]
+        },
+        {
+          "name": "Feed pressure",
+          "tier": 3,
+          "aliases": [
+            "applied pressure"
+          ]
+        },
+        {
+          "name": "Net driving pressure",
+          "tier": 3,
+          "aliases": [
+            "NDP",
+            "net driving force"
+          ]
+        },
+        {
+          "name": "Size exclusion",
+          "tier": 3,
+          "aliases": [
+            "sieving",
+            "straining"
+          ]
+        },
+        {
+          "name": "Pressurized membrane",
+          "tier": 3
         },
         {
           "name": "Molecular weight cutoff",
@@ -6096,6 +8836,108 @@
           "note": "Vapor passes a hydrophobic membrane driven by temperature difference."
         },
         {
+          "name": "Tubular membrane",
+          "tier": 4,
+          "aliases": [
+            "tubular",
+            "tubular module"
+          ]
+        },
+        {
+          "name": "Plate-and-frame module",
+          "tier": 4,
+          "aliases": [
+            "plate and frame"
+          ]
+        },
+        {
+          "name": "Cake layer",
+          "tier": 4,
+          "aliases": [
+            "cake formation",
+            "filter cake"
+          ]
+        },
+        {
+          "name": "Membrane life",
+          "tier": 4,
+          "aliases": [
+            "membrane replacement",
+            "membrane lifespan"
+          ]
+        },
+        {
+          "name": "Relaxation",
+          "tier": 4,
+          "aliases": [
+            "membrane relaxation"
+          ]
+        },
+        {
+          "name": "Maintenance clean",
+          "tier": 4,
+          "aliases": [
+            "maintenance wash",
+            "enhanced flux maintenance",
+            "EFM",
+            "chemically enhanced backwash",
+            "CEB"
+          ]
+        },
+        {
+          "name": "Boron rejection",
+          "tier": 4,
+          "aliases": [
+            "boron"
+          ]
+        },
+        {
+          "name": "Solution-diffusion model",
+          "tier": 4,
+          "aliases": [
+            "solution diffusion"
+          ]
+        },
+        {
+          "name": "Hydrophobicity",
+          "tier": 4,
+          "aliases": [
+            "hydrophobic",
+            "hydrophilic",
+            "hydrophilicity"
+          ]
+        },
+        {
+          "name": "PVDF",
+          "tier": 4,
+          "aliases": [
+            "polyvinylidene fluoride"
+          ]
+        },
+        {
+          "name": "Polysulfone",
+          "tier": 4,
+          "aliases": [
+            "PSf",
+            "polyethersulfone",
+            "PES"
+          ]
+        },
+        {
+          "name": "Inside-out flow",
+          "tier": 4,
+          "aliases": [
+            "inside-out"
+          ]
+        },
+        {
+          "name": "Outside-in flow",
+          "tier": 4,
+          "aliases": [
+            "outside-in"
+          ]
+        },
+        {
           "name": "Zero liquid discharge",
           "tier": 5,
           "aliases": [
@@ -6131,6 +8973,39 @@
             "second pass"
           ],
           "note": "Permeate of the first pass treated again, e.g. for boron."
+        },
+        {
+          "name": "Water permeability coefficient",
+          "tier": 5,
+          "aliases": [
+            "A value",
+            "A coefficient",
+            "water permeability"
+          ]
+        },
+        {
+          "name": "Salt permeability coefficient",
+          "tier": 5,
+          "aliases": [
+            "B value",
+            "B coefficient",
+            "salt permeability"
+          ]
+        },
+        {
+          "name": "Donnan exclusion",
+          "tier": 5,
+          "aliases": [
+            "charge repulsion",
+            "Donnan effect"
+          ]
+        },
+        {
+          "name": "Bubble point test",
+          "tier": 5,
+          "aliases": [
+            "bubble point"
+          ]
         }
       ]
     }

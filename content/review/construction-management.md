@@ -72,3 +72,30 @@ Verified:
 - Spot check: "C/SCSC" and "ANSI/EIA-748" (see above)
 - Spot check: "Critical ratio" (see above)
 - Spot check: "Earned schedule" (see above)
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 508 added answers and 190 aliases added to existing answers (plus the aliases on the new answers): 7 answers cut, 0 retiered, 15 aliases cut, 1 note added. Alias cuts that the matcher would still have reached through a partial match on another alias were not made.
+
+- `cm-estimate-type-cost-component` / "Quantity takeoff": cut. A takeoff is an estimating step, not a type of estimate or a cost component.
+- `cm-estimate-type-cost-component` / "Productivity": cut. A rate used to price labor, not a type of estimate or a cost component.
+- `cm-construction-admin-document` / "Attic stock": cut. Spare materials turned over at closeout, not a document or log.
+- `cm-green-building-rating-system` / "GHG Protocol": cut. Corporate greenhouse-gas accounting standard, not a green building or infrastructure rating system or tool.
+- `cm-project-party-role` / "Public": cut. A stakeholder, not a party or role on the project.
+- `cm-project-party-role` / "Stakeholders": cut. A category, not a party or role.
+- `cm-lean-construction-term` / "DMAIC": cut. Six Sigma improvement cycle, not a lean construction tool or term.
+- `cm-project-delivery-contract-type` / "Agency CM": cut alias "CM". Too generic: "CM" is as likely to mean CM at risk.
+- `cm-bid-process-document-event` / "Bid leveling": cut alias "scope review". Too generic; not a synonym for bid leveling.
+- `cm-earned-value-term` / "Rebaselining": cut alias "replanning". Replanning (changes within the baseline) is not the same as rebaselining.
+- `cm-construction-admin-document` / "Field order": cut alias "work directive change". EJCDC's Work Change Directive is the counterpart of a construction change directive, not a field order.
+- `cm-construction-admin-document` / "Field order": cut alias "WDC". Same reason as "work directive change".
+- `cm-construction-admin-document` / "Field order": cut alias "work directive". Same reason as "work directive change".
+- `cm-construction-admin-document` / "Final pay application": cut alias "retainage release". An event paid through the final application, not the document.
+- `cm-construction-admin-document` / "Final pay application": cut alias "release of retainage". Same reason as "retainage release".
+- `cm-construction-admin-document` / "Compaction test report": cut alias "proctor report". A Proctor report is the lab moisture-density curve, not a field compaction test report.
+- `cm-earthwork-mass-haul-term` / "Earthwork volume": cut alias "volume". Bare word too vague to award the answer.
+- `cm-temporary-structure-work` / "Guardrail system": cut alias "handrail". A handrail is a different component from a guardrail system.
+- `cm-claim-delay-dispute-resolution` / "Arbitration": cut alias "AAA". A provider (which also runs mediation), not the method.
+- `cm-claim-delay-dispute-resolution` / "Arbitration": cut alias "American Arbitration Association". A provider, not the method.
+- `cm-claim-delay-dispute-resolution` / "Arbitration": cut alias "JAMS". A provider (arbitration and mediation), not the method.
+- `cm-claim-delay-dispute-resolution` / "Dispute review board": cut alias "DRAB". Not a standard abbreviation for a dispute review board; could not confirm.
+- `cm-claim-delay-dispute-resolution` / "Stop notice": note set to "Statutory remedy in some states, such as California's stop payment notice on public works." Remedy exists only in some states; note added so it does not read as universal.

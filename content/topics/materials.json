@@ -33,7 +33,10 @@
           "aliases": [
             "gravel",
             "crushed stone",
-            "aggregate"
+            "aggregate",
+            "rock",
+            "crushed rock",
+            "river rock"
           ]
         },
         {
@@ -59,12 +62,23 @@
           ]
         },
         {
+          "name": "Supplementary cementitious material",
+          "tier": 1,
+          "aliases": [
+            "SCM",
+            "SCMs",
+            "mineral admixture"
+          ],
+          "note": "Fly ash, slag cement, silica fume and natural pozzolans as a group (ASTM C618, C989, C1240)."
+        },
+        {
           "name": "Slag cement",
           "tier": 2,
           "aliases": [
             "slag",
             "GGBFS",
-            "ground granulated blast-furnace slag"
+            "ground granulated blast-furnace slag",
+            "GGBS"
           ]
         },
         {
@@ -107,7 +121,8 @@
           "aliases": [
             "accelerating admixture",
             "calcium chloride",
-            "set accelerator"
+            "set accelerator",
+            "CaCl2"
           ]
         },
         {
@@ -163,7 +178,8 @@
             "pozzolan",
             "volcanic ash",
             "pumice",
-            "calcined shale"
+            "calcined shale",
+            "calcined clay"
           ],
           "note": "ASTM C618 Class N: raw or calcined natural materials such as volcanic ash, pumice or calcined clays and shales."
         },
@@ -219,7 +235,10 @@
           "aliases": [
             "iron oxide pigment",
             "coloring admixture",
-            "colorant"
+            "colorant",
+            "integral color",
+            "integral colour",
+            "color"
           ],
           "note": "Usually iron oxides, dosed as a percentage of cement for colored concrete."
         },
@@ -284,6 +303,15 @@
           "note": "A strong VMA that keeps concrete from washing out when placed underwater."
         },
         {
+          "name": "Expansive admixture",
+          "tier": 4,
+          "aliases": [
+            "expansive agent",
+            "expansive component"
+          ],
+          "note": "Calcium sulfoaluminate or lime-based component used in shrinkage-compensating concrete (ACI 223)."
+        },
+        {
           "name": "Lithium nitrate",
           "tier": 5,
           "aliases": [
@@ -339,6 +367,17 @@
             "gas-forming admixture"
           ],
           "note": "Reacts with the alkaline paste to release hydrogen gas; makes autoclaved aerated concrete."
+        },
+        {
+          "name": "Carbon dioxide",
+          "tier": 5,
+          "aliases": [
+            "CO2",
+            "injected CO2",
+            "CO2 injection",
+            "CarbonCure"
+          ],
+          "note": "CO2 injected into fresh concrete during mixing mineralizes as calcium carbonate."
         }
       ]
     },
@@ -435,7 +474,9 @@
           "tier": 2,
           "aliases": [
             "FRC",
-            "fibre reinforced concrete"
+            "fibre reinforced concrete",
+            "SFRC",
+            "steel fiber reinforced concrete"
           ]
         },
         {
@@ -471,6 +512,44 @@
             "HPC"
           ],
           "note": "Engineered for special performance such as durability or early strength, not just high strength."
+        },
+        {
+          "name": "Normalweight concrete",
+          "tier": 2,
+          "aliases": [
+            "normalweight",
+            "NWC"
+          ],
+          "note": "Ordinary-density concrete, about 145-150 pcf; the default in ACI 318."
+        },
+        {
+          "name": "High-early-strength concrete",
+          "tier": 2,
+          "aliases": [
+            "HES concrete",
+            "fast-track concrete"
+          ],
+          "note": "Gains strength quickly via Type III cement, accelerators or low w/cm."
+        },
+        {
+          "name": "Tilt-up concrete",
+          "tier": 2,
+          "aliases": [
+            "tilt-up",
+            "tilt-wall",
+            "tilt-up construction"
+          ],
+          "note": "Wall panels cast flat on the slab, then tilted up by crane."
+        },
+        {
+          "name": "Stamped concrete",
+          "tier": 2,
+          "aliases": [
+            "stamped",
+            "imprinted concrete",
+            "pattern stamped concrete"
+          ],
+          "note": "Fresh slab imprinted with patterned mats, usually with color."
         },
         {
           "name": "Roller-compacted concrete",
@@ -557,6 +636,67 @@
           "note": "Aggregate bound by asphalt binder: the 'blacktop' mix."
         },
         {
+          "name": "Lean concrete",
+          "tier": 3,
+          "aliases": [
+            "lean mix",
+            "lean-mix concrete",
+            "mud mat",
+            "mud slab",
+            "lean concrete base"
+          ],
+          "note": "Low-cement concrete for blinding layers, bases and fill."
+        },
+        {
+          "name": "Architectural concrete",
+          "tier": 3,
+          "aliases": [
+            "decorative concrete",
+            "colored concrete",
+            "coloured concrete",
+            "exposed aggregate concrete"
+          ],
+          "note": "Concrete whose finished surface is the visible architecture (ACI 303)."
+        },
+        {
+          "name": "Recycled aggregate concrete",
+          "tier": 3,
+          "aliases": [
+            "RAC",
+            "recycled concrete"
+          ],
+          "note": "Concrete made with crushed recycled concrete as aggregate."
+        },
+        {
+          "name": "Latex-modified concrete",
+          "tier": 3,
+          "aliases": [
+            "LMC",
+            "polymer-modified concrete",
+            "PMC"
+          ],
+          "note": "Portland cement concrete with SB latex; common in bridge deck overlays."
+        },
+        {
+          "name": "Slipformed concrete",
+          "tier": 3,
+          "aliases": [
+            "slipform concrete",
+            "slipform"
+          ],
+          "note": "Placed continuously by a moving form (pavements, barriers, cores)."
+        },
+        {
+          "name": "Insulating concrete form",
+          "tier": 3,
+          "aliases": [
+            "ICF",
+            "insulated concrete forms",
+            "ICF construction"
+          ],
+          "note": "Concrete cast between stay-in-place foam forms."
+        },
+        {
           "name": "Engineered cementitious composite",
           "tier": 4,
           "aliases": [
@@ -618,6 +758,43 @@
           "note": "Bacteria or encapsulated agents seal cracks by depositing calcium carbonate."
         },
         {
+          "name": "Silica fume concrete",
+          "tier": 4,
+          "aliases": [
+            "microsilica concrete"
+          ],
+          "note": "Very low permeability concrete; used for decks, overlays and parking structures."
+        },
+        {
+          "name": "Refractory concrete",
+          "tier": 4,
+          "aliases": [
+            "castable refractory",
+            "heat-resistant concrete",
+            "refractory castable"
+          ],
+          "note": "Usually calcium aluminate cement concrete for high-temperature service."
+        },
+        {
+          "name": "Insulating concrete",
+          "tier": 4,
+          "aliases": [
+            "lightweight insulating concrete",
+            "LWIC"
+          ],
+          "note": "Very low density concrete for roof decks and insulating fill."
+        },
+        {
+          "name": "Dry-cast concrete",
+          "tier": 4,
+          "aliases": [
+            "dry cast",
+            "zero-slump concrete",
+            "no-slump concrete"
+          ],
+          "note": "Zero-slump precast mix compacted by vibration and pressure (pipe, block)."
+        },
+        {
           "name": "Roman concrete",
           "tier": 5,
           "aliases": [
@@ -665,6 +842,17 @@
             "vacuum dewatered concrete"
           ],
           "note": "Excess water is sucked out of slabs with vacuum mats to raise strength."
+        },
+        {
+          "name": "Spun concrete",
+          "tier": 5,
+          "aliases": [
+            "centrifugally cast concrete",
+            "spun-cast concrete",
+            "spun cast",
+            "centrifugal concrete"
+          ],
+          "note": "Spun in a rotating mold; poles, piles and pipe."
         }
       ]
     },
@@ -705,7 +893,8 @@
           "aliases": [
             "concrete age",
             "curing time",
-            "days of curing"
+            "days of curing",
+            "cure time"
           ]
         },
         {
@@ -714,7 +903,8 @@
           "aliases": [
             "air entrainment",
             "entrained air",
-            "air voids"
+            "air voids",
+            "air"
           ]
         },
         {
@@ -732,6 +922,17 @@
             "temperature",
             "curing temp"
           ]
+        },
+        {
+          "name": "Mix proportions",
+          "tier": 1,
+          "aliases": [
+            "mix design",
+            "mix proportioning",
+            "mix ratio",
+            "proportions"
+          ],
+          "note": "How much cement, water, aggregate and admixture go into the batch."
         },
         {
           "name": "Moisture during curing",
@@ -866,6 +1067,25 @@
           ]
         },
         {
+          "name": "Segregation",
+          "tier": 3,
+          "aliases": [
+            "segregated concrete"
+          ],
+          "note": "Separated paste and aggregate leaves weak, porous zones."
+        },
+        {
+          "name": "Mixing",
+          "tier": 3,
+          "aliases": [
+            "mixing time",
+            "mixing duration",
+            "adequacy of mixing",
+            "mixing efficiency"
+          ],
+          "note": "Too little mixing leaves the batch nonuniform and weaker."
+        },
+        {
           "name": "Moisture condition at testing",
           "tier": 4,
           "aliases": [
@@ -939,6 +1159,24 @@
             "autoclave curing",
             "autoclaving"
           ]
+        },
+        {
+          "name": "Bleeding",
+          "tier": 4,
+          "aliases": [
+            "bleed water",
+            "internal bleeding"
+          ],
+          "note": "Rising bleed water raises the local w/c near the top and under aggregate."
+        },
+        {
+          "name": "Aggregate-cement ratio",
+          "tier": 4,
+          "aliases": [
+            "aggregate/cement ratio",
+            "a/c ratio"
+          ],
+          "note": "At fixed w/c, leaner mixes can be slightly stronger (Neville)."
         },
         {
           "name": "Maturity",
@@ -1049,7 +1287,9 @@
           "name": "Type IA",
           "tier": 2,
           "aliases": [
-            "Type 1A"
+            "Type 1A",
+            "air-entraining cement",
+            "air entraining portland cement"
           ],
           "note": "The 'A' means air-entraining."
         },
@@ -1085,7 +1325,9 @@
           "name": "Type II(MH)",
           "tier": 3,
           "aliases": [
-            "Type 2 MH"
+            "Type 2 MH",
+            "moderate heat",
+            "moderate heat of hydration"
           ],
           "note": "ASTM C150 moderate sulfate resistance with moderate heat of hydration."
         },
@@ -1100,6 +1342,11 @@
         {
           "name": "Masonry cement",
           "tier": 3,
+          "aliases": [
+            "Type N masonry cement",
+            "Type S masonry cement",
+            "Type M masonry cement"
+          ],
           "note": "Portland cement plus plasticizing materials, sold for mortar."
         },
         {
@@ -1188,6 +1435,23 @@
           "note": "API classes A through H; G and H are the common basic well cements."
         },
         {
+          "name": "Low-alkali cement",
+          "tier": 4,
+          "aliases": [
+            "low alkali"
+          ],
+          "note": "Portland cement meeting the optional ASTM C150 limit on equivalent alkalies."
+        },
+        {
+          "name": "Plastic cement",
+          "tier": 4,
+          "aliases": [
+            "stucco cement",
+            "plastic stucco cement"
+          ],
+          "note": "Hydraulic cement for stucco and plaster (ASTM C1328)."
+        },
+        {
           "name": "Expansive cement",
           "tier": 5,
           "aliases": [
@@ -1230,6 +1494,15 @@
           "name": "Mortar cement",
           "tier": 5,
           "note": "ASTM C1329 cement for mortar with bond-strength requirements."
+        },
+        {
+          "name": "Rapid hardening hydraulic cement",
+          "tier": 5,
+          "aliases": [
+            "rapid hardening cement",
+            "rapid setting cement"
+          ],
+          "note": "Fast-setting hydraulic cements for repairs (ASTM C1600)."
         }
       ]
     },
@@ -1248,7 +1521,8 @@
           "tier": 0,
           "aliases": [
             "slump test",
-            "slump cone"
+            "slump cone",
+            "consistency"
           ]
         },
         {
@@ -1258,7 +1532,9 @@
             "cylinder test",
             "cylinder break",
             "f'c",
-            "ASTM C39"
+            "ASTM C39",
+            "cube test",
+            "cube strength"
           ]
         },
         {
@@ -1302,7 +1578,9 @@
           "aliases": [
             "flexural strength",
             "beam test",
-            "third-point loading"
+            "third-point loading",
+            "MOR",
+            "beam break"
           ]
         },
         {
@@ -1411,6 +1689,72 @@
           "tier": 3
         },
         {
+          "name": "Surface hardness",
+          "tier": 3,
+          "aliases": [
+            "rebound hammer",
+            "Schmidt hammer",
+            "rebound number",
+            "rebound hammer test"
+          ],
+          "note": "Rebound hammer test (ASTM C805)."
+        },
+        {
+          "name": "Pulse velocity",
+          "tier": 3,
+          "aliases": [
+            "UPV",
+            "ultrasonic pulse velocity",
+            "pulse velocity test"
+          ],
+          "note": "Ultrasonic pulse velocity through hardened concrete (ASTM C597)."
+        },
+        {
+          "name": "Yield",
+          "tier": 3,
+          "aliases": [
+            "relative yield",
+            "concrete yield"
+          ],
+          "note": "Volume of concrete per batch, from fresh density (ASTM C138)."
+        },
+        {
+          "name": "Absorption",
+          "tier": 3,
+          "aliases": [
+            "water absorption",
+            "density absorption and voids",
+            "ASTM C642"
+          ],
+          "note": "Absorption and permeable voids of hardened concrete (ASTM C642)."
+        },
+        {
+          "name": "Chloride content",
+          "tier": 3,
+          "aliases": [
+            "chloride ion content",
+            "water-soluble chloride",
+            "acid-soluble chloride",
+            "chlorides"
+          ],
+          "note": "Chloride in hardened concrete or its materials (ASTM C1152, C1218)."
+        },
+        {
+          "name": "Poisson's ratio",
+          "tier": 3,
+          "note": "Measured with modulus of elasticity in ASTM C469."
+        },
+        {
+          "name": "Coefficient of thermal expansion",
+          "tier": 3,
+          "aliases": [
+            "CTE",
+            "thermal expansion",
+            "CoTE"
+          ],
+          "note": "Used in pavement design (AASHTO T 336)."
+        },
+        {
           "name": "J-ring",
           "tier": 4,
           "aliases": [
@@ -1472,7 +1816,8 @@
           "tier": 4,
           "aliases": [
             "ASTM C1260",
-            "accelerated mortar bar"
+            "accelerated mortar bar",
+            "ASR test"
           ],
           "note": "Accelerated alkali-silica reactivity screening of aggregate."
         },
@@ -1491,6 +1836,26 @@
             "scaling resistance",
             "deicer scaling"
           ]
+        },
+        {
+          "name": "Flexural toughness",
+          "tier": 4,
+          "aliases": [
+            "residual strength",
+            "toughness",
+            "ASTM C1609"
+          ],
+          "note": "Post-cracking performance of fiber-reinforced concrete beams."
+        },
+        {
+          "name": "Compacting factor test",
+          "tier": 4,
+          "aliases": [
+            "compacting factor",
+            "compaction factor",
+            "compaction factor test"
+          ],
+          "note": "British workability test for low-slump concrete."
         },
         {
           "name": "Air void analysis",
@@ -1637,7 +2002,9 @@
             "deicing salts",
             "road salt",
             "chloride attack",
-            "chloride ingress"
+            "chloride ingress",
+            "salt",
+            "salt damage"
           ]
         },
         {
@@ -1670,6 +2037,14 @@
             "wear",
             "erosion"
           ]
+        },
+        {
+          "name": "Delamination",
+          "tier": 2,
+          "aliases": [
+            "delaminated concrete"
+          ],
+          "note": "Planar separation near the surface, often over corroding rebar in decks."
         },
         {
           "name": "Delayed ettringite formation",
@@ -1744,6 +2119,43 @@
           "note": "Conical surface pits from expansive or porous aggregate particles near the surface."
         },
         {
+          "name": "Impact damage",
+          "tier": 3,
+          "aliases": [
+            "impact",
+            "vehicle impact",
+            "collision damage"
+          ],
+          "note": "Vehicle, ship or debris strikes."
+        },
+        {
+          "name": "Earthquake",
+          "tier": 3,
+          "aliases": [
+            "seismic",
+            "seismic damage",
+            "earthquake damage"
+          ],
+          "note": "Cyclic lateral loading cracks and spalls members."
+        },
+        {
+          "name": "Curling",
+          "tier": 3,
+          "aliases": [
+            "slab curling",
+            "warping"
+          ],
+          "note": "Differential drying or temperature makes slab edges lift and crack."
+        },
+        {
+          "name": "Dusting",
+          "tier": 3,
+          "aliases": [
+            "dusty surface"
+          ],
+          "note": "Weak, powdery surface from finishing bleed water in or poor curing."
+        },
+        {
           "name": "Alkali-carbonate reaction",
           "tier": 4,
           "aliases": [
@@ -1803,6 +2215,34 @@
           "aliases": [
             "cyclic loading"
           ]
+        },
+        {
+          "name": "Wetting and drying",
+          "tier": 4,
+          "aliases": [
+            "wet-dry cycles",
+            "wet dry cycling",
+            "wetting-drying cycles"
+          ],
+          "note": "Cycles concentrate chlorides and salts near the surface."
+        },
+        {
+          "name": "Salt crystallization",
+          "tier": 4,
+          "aliases": [
+            "physical salt attack",
+            "salt weathering",
+            "salt hydration distress"
+          ],
+          "note": "Salts crystallizing in pores near an evaporative surface."
+        },
+        {
+          "name": "Blistering",
+          "tier": 4,
+          "aliases": [
+            "blisters"
+          ],
+          "note": "Bumps from air or bleed water trapped under a prematurely sealed surface."
         },
         {
           "name": "Pyrrhotite",
@@ -2177,7 +2617,9 @@
             "SG",
             "bulk specific gravity",
             "apparent specific gravity",
-            "SSD specific gravity"
+            "SSD specific gravity",
+            "relative density",
+            "density"
           ]
         },
         {
@@ -2257,7 +2699,8 @@
           "aliases": [
             "Los Angeles abrasion",
             "L.A. abrasion",
-            "abrasion resistance"
+            "abrasion resistance",
+            "toughness"
           ]
         },
         {
@@ -2278,12 +2721,26 @@
           ]
         },
         {
+          "name": "Fines content",
+          "tier": 2,
+          "aliases": [
+            "material finer than No. 200",
+            "percent passing No. 200",
+            "minus 200",
+            "P200",
+            "wash test",
+            "ASTM C117"
+          ],
+          "note": "Material finer than the 75-um (No. 200) sieve, by washing."
+        },
+        {
           "name": "Alkali-silica reactivity",
           "tier": 3,
           "aliases": [
             "alkali reactivity",
             "reactivity",
-            "alkali-aggregate reactivity"
+            "alkali-aggregate reactivity",
+            "ASR"
           ]
         },
         {
@@ -2292,7 +2749,9 @@
           "aliases": [
             "deleterious substances",
             "clay lumps",
-            "friable particles"
+            "friable particles",
+            "cleanliness",
+            "cleanness"
           ]
         },
         {
@@ -2341,7 +2800,9 @@
           "tier": 3,
           "aliases": [
             "frost resistance",
-            "freeze-thaw resistance"
+            "freeze-thaw resistance",
+            "D-cracking susceptibility",
+            "D-cracking"
           ]
         },
         {
@@ -2351,6 +2812,32 @@
             "rock type",
             "lithology"
           ]
+        },
+        {
+          "name": "Strength",
+          "tier": 3,
+          "aliases": [
+            "aggregate strength",
+            "compressive strength",
+            "crushing strength"
+          ],
+          "note": "Strength of the parent rock or particles."
+        },
+        {
+          "name": "Hardness",
+          "tier": 3,
+          "aliases": [
+            "Mohs hardness"
+          ],
+          "note": "Resistance to scratching and wear."
+        },
+        {
+          "name": "Porosity",
+          "tier": 3,
+          "aliases": [
+            "pore structure"
+          ],
+          "note": "Pore volume, which drives absorption and frost resistance."
         },
         {
           "name": "Micro-Deval",
@@ -2408,6 +2895,16 @@
             "thermal expansion",
             "CTE"
           ]
+        },
+        {
+          "name": "Modulus of elasticity",
+          "tier": 4,
+          "aliases": [
+            "elastic modulus",
+            "stiffness",
+            "aggregate stiffness"
+          ],
+          "note": "Aggregate stiffness strongly sets concrete's Ec."
         },
         {
           "name": "Aggregate crushing value",
@@ -2507,6 +3004,27 @@
           ]
         },
         {
+          "name": "Hardness",
+          "tier": 1,
+          "aliases": [
+            "Rockwell hardness",
+            "Brinell hardness",
+            "HRC",
+            "Vickers hardness"
+          ],
+          "note": "The property quenching raises and tempering trades back for toughness."
+        },
+        {
+          "name": "Cooling rate",
+          "tier": 1,
+          "aliases": [
+            "quench rate",
+            "cooling speed",
+            "rate of cooling"
+          ],
+          "note": "Sets which phases form; read off CCT diagrams."
+        },
+        {
           "name": "Ferrite",
           "tier": 2,
           "aliases": [
@@ -2554,7 +3072,8 @@
           "aliases": [
             "iron carbon diagram",
             "Fe-C diagram",
-            "iron-cementite diagram"
+            "iron-cementite diagram",
+            "phase diagram"
           ]
         },
         {
@@ -2564,6 +3083,43 @@
             "eutectoid point",
             "eutectoid steel"
           ]
+        },
+        {
+          "name": "Body-centered cubic",
+          "tier": 2,
+          "aliases": [
+            "BCC",
+            "body centred cubic"
+          ],
+          "note": "Crystal structure of ferrite (alpha iron)."
+        },
+        {
+          "name": "Face-centered cubic",
+          "tier": 2,
+          "aliases": [
+            "FCC",
+            "face centred cubic"
+          ],
+          "note": "Crystal structure of austenite (gamma iron)."
+        },
+        {
+          "name": "Strain hardening",
+          "tier": 2,
+          "aliases": [
+            "work hardening",
+            "cold working",
+            "cold work"
+          ],
+          "note": "Plastic deformation raises strength; annealing removes it."
+        },
+        {
+          "name": "Carbon content",
+          "tier": 2,
+          "aliases": [
+            "percent carbon",
+            "carbon percentage"
+          ],
+          "note": "Sets eutectoid composition and hardenability (0.76-0.8% C eutectoid)."
         },
         {
           "name": "Bainite",
@@ -2639,6 +3195,49 @@
           "note": "Less than about 0.76% carbon; proeutectoid ferrite plus pearlite."
         },
         {
+          "name": "Recrystallization",
+          "tier": 3,
+          "aliases": [
+            "recrystallisation",
+            "recrystallization temperature"
+          ],
+          "note": "New strain-free grains form during annealing."
+        },
+        {
+          "name": "Grain growth",
+          "tier": 3,
+          "aliases": [
+            "grain coarsening"
+          ],
+          "note": "Grains enlarge with time at high temperature."
+        },
+        {
+          "name": "Heat-affected zone",
+          "tier": 3,
+          "aliases": [
+            "HAZ"
+          ],
+          "note": "Base metal next to a weld whose microstructure changed."
+        },
+        {
+          "name": "Lever rule",
+          "tier": 3,
+          "aliases": [
+            "lever law"
+          ],
+          "note": "Gives phase fractions in a two-phase field of the phase diagram."
+        },
+        {
+          "name": "Grain boundary",
+          "tier": 3,
+          "note": "Interface between crystals; strengthens steel (Hall-Petch)."
+        },
+        {
+          "name": "Dislocations",
+          "tier": 3,
+          "note": "Line defects whose motion is plastic slip."
+        },
+        {
           "name": "Austempering",
           "tier": 4,
           "note": "Isothermal hold above the martensite start temperature to form bainite."
@@ -2685,6 +3284,68 @@
             "Ac1"
           ],
           "note": "About 727 C (1341 F), where austenite starts to form on heating."
+        },
+        {
+          "name": "Upper critical temperature",
+          "tier": 4,
+          "aliases": [
+            "A3",
+            "A3 line",
+            "Ac3"
+          ],
+          "note": "Above it, hypoeutectoid steel is fully austenite."
+        },
+        {
+          "name": "Temper embrittlement",
+          "tier": 4,
+          "aliases": [
+            "temper brittleness"
+          ],
+          "note": "Toughness loss from tempering in roughly the 375-575 C range."
+        },
+        {
+          "name": "Decarburization",
+          "tier": 4,
+          "aliases": [
+            "decarburisation",
+            "decarb"
+          ],
+          "note": "Carbon lost from the surface during heating."
+        },
+        {
+          "name": "Body-centered tetragonal",
+          "tier": 4,
+          "aliases": [
+            "BCT",
+            "body centred tetragonal"
+          ],
+          "note": "Distorted lattice of martensite."
+        },
+        {
+          "name": "Solution treatment",
+          "tier": 4,
+          "aliases": [
+            "solution heat treatment",
+            "solution annealing"
+          ],
+          "note": "Dissolving precipitates before quenching and aging."
+        },
+        {
+          "name": "Allotropy",
+          "tier": 4,
+          "aliases": [
+            "allotropic transformation",
+            "polymorphism"
+          ],
+          "note": "Iron changes crystal structure with temperature."
+        },
+        {
+          "name": "Quench cracking",
+          "tier": 4,
+          "aliases": [
+            "quench cracks"
+          ],
+          "note": "Cracks from stresses during rapid cooling."
         },
         {
           "name": "Retained austenite",
@@ -2959,6 +3620,19 @@
             "Bi"
           ],
           "note": "A lead substitute in free-machining steels."
+        },
+        {
+          "name": "Antimony",
+          "tier": 5,
+          "aliases": [
+            "Sb"
+          ],
+          "note": "Residual (tramp) element that promotes temper embrittlement."
+        },
+        {
+          "name": "Arsenic",
+          "tier": 5,
+          "note": "Residual (tramp) element from scrap and ore."
         }
       ]
     },
@@ -3053,7 +3727,10 @@
           "aliases": [
             "epoxy coated reinforcing",
             "ECR",
-            "green rebar"
+            "green rebar",
+            "fusion-bonded epoxy",
+            "FBE",
+            "fusion bonded epoxy coating"
           ]
         },
         {
@@ -3087,6 +3764,9 @@
         {
           "name": "Erosion corrosion",
           "tier": 3,
+          "aliases": [
+            "cavitation corrosion"
+          ],
           "note": "Flow wears off the protective film, then corrodes the fresh metal."
         },
         {
@@ -3141,6 +3821,63 @@
             "inorganic zinc"
           ],
           "note": "Zinc dust in the primer gives sacrificial protection."
+        },
+        {
+          "name": "Powder coating",
+          "tier": 3,
+          "aliases": [
+            "powder coat",
+            "powder coated"
+          ],
+          "note": "Electrostatically applied, oven-cured polymer coating."
+        },
+        {
+          "name": "Concrete encasement",
+          "tier": 3,
+          "aliases": [
+            "encasement",
+            "encased in concrete"
+          ],
+          "note": "Alkaline concrete cover keeps embedded steel passive."
+        },
+        {
+          "name": "Electroplating",
+          "tier": 3,
+          "aliases": [
+            "plating",
+            "zinc plating",
+            "electrogalvanizing",
+            "electrogalvanized",
+            "chrome plating"
+          ],
+          "note": "Metal coating deposited electrolytically."
+        },
+        {
+          "name": "Chloride-induced corrosion",
+          "tier": 3,
+          "aliases": [
+            "chloride corrosion",
+            "chloride-induced"
+          ],
+          "note": "Chlorides break down the passive film on steel."
+        },
+        {
+          "name": "Carbonation-induced corrosion",
+          "tier": 3,
+          "aliases": [
+            "carbonation corrosion"
+          ],
+          "note": "Carbonated concrete loses the pH that keeps rebar passive."
+        },
+        {
+          "name": "Corrosion allowance",
+          "tier": 3,
+          "aliases": [
+            "sacrificial thickness",
+            "sacrificial steel",
+            "extra thickness"
+          ],
+          "note": "Extra steel thickness provided to be lost over the design life."
         },
         {
           "name": "Fretting corrosion",
@@ -3203,6 +3940,27 @@
           "note": "A thin oxide film that stops further corrosion."
         },
         {
+          "name": "Drainage detailing",
+          "tier": 4,
+          "aliases": [
+            "drainage",
+            "design detailing",
+            "avoiding water traps"
+          ],
+          "note": "Detailing so water and debris do not collect on steel."
+        },
+        {
+          "name": "Wrapping",
+          "tier": 4,
+          "aliases": [
+            "tape wrap",
+            "petrolatum tape",
+            "Denso tape",
+            "pile wrap"
+          ],
+          "note": "Petrolatum or polymer tape wraps on piles and pipes."
+        },
+        {
           "name": "Accelerated low water corrosion",
           "tier": 5,
           "aliases": [
@@ -3239,6 +3997,14 @@
             "dry air system"
           ],
           "note": "Dry air blown through suspension bridge main cables to stop wire corrosion."
+        },
+        {
+          "name": "Sherardizing",
+          "tier": 5,
+          "aliases": [
+            "sherardising"
+          ],
+          "note": "Diffusion zinc coating applied in a heated drum of zinc dust."
         }
       ]
     },
@@ -3281,7 +4047,8 @@
           "aliases": [
             "MOE",
             "E",
-            "Young's modulus"
+            "Young's modulus",
+            "stiffness"
           ]
         },
         {
@@ -3375,6 +4142,15 @@
             "impact strength",
             "impact bending"
           ]
+        },
+        {
+          "name": "Strength-to-weight ratio",
+          "tier": 2,
+          "aliases": [
+            "specific strength",
+            "strength to weight"
+          ],
+          "note": "Wood's is high, one reason it is used in framing."
         },
         {
           "name": "Tension perpendicular to grain",
@@ -3532,6 +4308,24 @@
           ]
         },
         {
+          "name": "Flame spread",
+          "tier": 4,
+          "aliases": [
+            "flame spread index",
+            "FSI",
+            "flame spread rating"
+          ],
+          "note": "Surface burning characteristic (ASTM E84)."
+        },
+        {
+          "name": "Porosity",
+          "tier": 4,
+          "aliases": [
+            "void volume"
+          ],
+          "note": "Fraction of wood volume that is cell cavity."
+        },
+        {
           "name": "Damping",
           "tier": 5,
           "aliases": [
@@ -3561,6 +4355,14 @@
             "treatability"
           ],
           "note": "Governs how easily preservatives penetrate; heartwood of many species resists treatment."
+        },
+        {
+          "name": "Specific heat",
+          "tier": 5,
+          "aliases": [
+            "heat capacity"
+          ],
+          "note": "Heat needed to warm wood; rises with moisture content."
         }
       ]
     },
@@ -3597,14 +4399,16 @@
           "name": "Cross-laminated timber",
           "tier": 1,
           "aliases": [
-            "CLT"
+            "CLT",
+            "cross lam"
           ]
         },
         {
           "name": "Laminated veneer lumber",
           "tier": 1,
           "aliases": [
-            "LVL"
+            "LVL",
+            "Microllam"
           ]
         },
         {
@@ -3612,7 +4416,9 @@
           "tier": 1,
           "aliases": [
             "wood I-joist",
-            "TJI"
+            "TJI",
+            "I-beam",
+            "wood I-beam"
           ]
         },
         {
@@ -3717,7 +4523,8 @@
           "aliases": [
             "wood truss",
             "prefabricated wood truss",
-            "metal plate connected truss"
+            "metal plate connected truss",
+            "truss"
           ]
         },
         {
@@ -3738,6 +4545,17 @@
         {
           "name": "Rim board",
           "tier": 3
+        },
+        {
+          "name": "Open-web wood joist",
+          "tier": 3,
+          "aliases": [
+            "open web joist",
+            "open-web truss",
+            "floor truss",
+            "wood floor truss"
+          ],
+          "note": "Parallel-chord joist with wood or metal webs."
         },
         {
           "name": "Medium-density overlay",
@@ -3796,6 +4614,15 @@
           "note": "Hard resin-fiber face on plywood for high-reuse concrete forms."
         },
         {
+          "name": "Engineered wood flooring",
+          "tier": 4,
+          "aliases": [
+            "engineered flooring",
+            "engineered hardwood"
+          ],
+          "note": "Hardwood wear layer over a plywood or fiberboard core."
+        },
+        {
           "name": "Scrimber",
           "tier": 5,
           "note": "Crushed logs re-glued into large structural sections."
@@ -3817,6 +4644,11 @@
             "excelsior board"
           ],
           "note": "Wood strands bound with cement; acoustic and fire-resistant."
+        },
+        {
+          "name": "Blockboard",
+          "tier": 5,
+          "note": "Core of solid wood strips faced with veneer."
         }
       ]
     },
@@ -3888,7 +4720,8 @@
           "tier": 2,
           "aliases": [
             "crooked",
-            "spring"
+            "spring",
+            "crooking"
           ]
         },
         {
@@ -3985,7 +4818,8 @@
           "aliases": [
             "blue stain",
             "sap stain",
-            "mold"
+            "mold",
+            "mould"
           ],
           "note": "Fungal discoloration; little effect on strength."
         },
@@ -4074,6 +4908,16 @@
           "note": "Abnormally brittle wood that fails suddenly with little splintering."
         },
         {
+          "name": "Kink",
+          "tier": 4,
+          "note": "An abrupt, localized crook, usually at a knot."
+        },
+        {
+          "name": "Tension wood",
+          "tier": 4,
+          "note": "Reaction wood in hardwoods; shrinks abnormally lengthwise."
+        },
+        {
           "name": "Compression failures",
           "tier": 5,
           "aliases": [
@@ -4126,7 +4970,8 @@
           "aliases": [
             "pressure treated",
             "pressure-treated lumber",
-            "PT lumber"
+            "PT lumber",
+            "vacuum pressure impregnation"
           ]
         },
         {
@@ -4173,7 +5018,8 @@
           "aliases": [
             "boric acid",
             "DOT",
-            "disodium octaborate tetrahydrate"
+            "disodium octaborate tetrahydrate",
+            "boron"
           ]
         },
         {
@@ -4289,7 +5135,9 @@
           "tier": 4,
           "aliases": [
             "brush and spray",
-            "field treatment"
+            "field treatment",
+            "brushing",
+            "brush-on"
           ],
           "note": "For cut ends and field-drilled holes."
         },
@@ -4300,6 +5148,41 @@
             "TimberSIL"
           ],
           "note": "Mineralizes the wood."
+        },
+        {
+          "name": "Diffusion treatment",
+          "tier": 4,
+          "aliases": [
+            "diffusion"
+          ],
+          "note": "Waterborne preservative (often borate) diffuses into green wood."
+        },
+        {
+          "name": "Hot and cold bath",
+          "tier": 4,
+          "aliases": [
+            "thermal process",
+            "hot and cold bath process"
+          ],
+          "note": "Nonpressure process: heat wood in preservative, then cool it."
+        },
+        {
+          "name": "Copper HDO",
+          "tier": 4,
+          "aliases": [
+            "CX-A",
+            "copper bis-(N-cyclohexyldiazeniumdioxy)"
+          ],
+          "note": "Waterborne copper preservative listed in AWPA standards."
+        },
+        {
+          "name": "Water-repellent preservative",
+          "tier": 4,
+          "aliases": [
+            "WRP",
+            "water repellent"
+          ],
+          "note": "Preservative with a water repellent, for millwork and nonpressure use."
         },
         {
           "name": "Boucherie process",
@@ -4335,7 +5218,8 @@
           "tier": 5,
           "aliases": [
             "fumigants",
-            "MITC"
+            "MITC",
+            "fumigation"
           ],
           "note": "Fumigants applied in holes to arrest internal decay in poles and piles."
         },
@@ -4347,6 +5231,39 @@
             "groundline wrap"
           ],
           "note": "Wraps applied at groundline on in-service utility poles."
+        },
+        {
+          "name": "Zinc naphthenate",
+          "tier": 5,
+          "aliases": [
+            "ZnNap"
+          ],
+          "note": "Field-treatment preservative for cut ends."
+        },
+        {
+          "name": "Propiconazole",
+          "tier": 5,
+          "aliases": [
+            "PTI",
+            "propiconazole tebuconazole imidacloprid"
+          ],
+          "note": "Organic triazole fungicide used in copper azole and PTI."
+        },
+        {
+          "name": "Double vacuum process",
+          "tier": 5,
+          "aliases": [
+            "double vacuum"
+          ],
+          "note": "Low-pressure vacuum process for light organic solvent preservatives."
+        },
+        {
+          "name": "TBTO",
+          "tier": 5,
+          "aliases": [
+            "tributyltin oxide"
+          ],
+          "note": "Former light organic solvent preservative."
         }
       ]
     },
@@ -4374,7 +5291,9 @@
           "aliases": [
             "vibrator",
             "consolidation",
-            "consolidating"
+            "consolidating",
+            "compaction",
+            "compacting"
           ]
         },
         {
@@ -4386,7 +5305,9 @@
           "tier": 0,
           "aliases": [
             "screed",
-            "strike off"
+            "strike off",
+            "striking off",
+            "leveling"
           ]
         },
         {
@@ -4442,7 +5363,10 @@
             "wet burlap",
             "burlap",
             "ponding",
-            "fogging"
+            "fogging",
+            "misting",
+            "sprinkling",
+            "water curing"
           ]
         },
         {
@@ -4459,7 +5383,9 @@
           "aliases": [
             "pump truck",
             "boom pump",
-            "pumping"
+            "pumping",
+            "pump",
+            "placing boom"
           ]
         },
         {
@@ -4469,8 +5395,32 @@
             "groover",
             "control joint cutting",
             "saw cutting",
-            "saw-cut joints"
+            "saw-cut joints",
+            "jointer",
+            "joint cutting",
+            "grooving",
+            "early entry saw",
+            "Soff-Cut"
           ]
+        },
+        {
+          "name": "Wheelbarrow",
+          "tier": 2,
+          "aliases": [
+            "buggy",
+            "power buggy",
+            "concrete buggy"
+          ],
+          "note": "Short-haul placement on small jobs."
+        },
+        {
+          "name": "Shovel",
+          "tier": 2,
+          "aliases": [
+            "square shovel",
+            "shoveling"
+          ],
+          "note": "For spreading; rakes are avoided because they can segregate the mix."
         },
         {
           "name": "Darby",
@@ -4489,7 +5439,9 @@
           "name": "Chute",
           "tier": 3,
           "aliases": [
-            "chuting"
+            "chuting",
+            "drop chute",
+            "elephant trunk"
           ]
         },
         {
@@ -4534,6 +5486,45 @@
           ]
         },
         {
+          "name": "Come-along",
+          "tier": 3,
+          "aliases": [
+            "concrete rake",
+            "rake",
+            "raking"
+          ],
+          "note": "Hoe-like tool for spreading fresh concrete."
+        },
+        {
+          "name": "Conveyor",
+          "tier": 3,
+          "aliases": [
+            "belt conveyor",
+            "conveyor belt"
+          ],
+          "note": "Belt placement over distance."
+        },
+        {
+          "name": "Rodding",
+          "tier": 3,
+          "aliases": [
+            "hand rodding",
+            "tamping rod"
+          ],
+          "note": "Hand consolidation with a rod."
+        },
+        {
+          "name": "Tining",
+          "tier": 3,
+          "aliases": [
+            "tine finish",
+            "texturing",
+            "carpet drag",
+            "turf drag"
+          ],
+          "note": "Pavement texturing for skid resistance."
+        },
+        {
           "name": "Fresno trowel",
           "tier": 4,
           "aliases": [
@@ -4549,7 +5540,9 @@
           "name": "Jitterbug",
           "tier": 4,
           "aliases": [
-            "grate tamper"
+            "grate tamper",
+            "tamping",
+            "tamper"
           ],
           "note": "Tamper that pushes coarse aggregate down to bring up paste."
         },
@@ -4576,7 +5569,8 @@
           "name": "Pan float",
           "tier": 4,
           "aliases": [
-            "pan floating"
+            "pan floating",
+            "power floating"
           ]
         },
         {
@@ -4685,7 +5679,15 @@
             "PG 58-28",
             "PG 64-28",
             "PG 70-22",
-            "PG 76-22"
+            "PG 76-22",
+            "PG 52-34",
+            "PG 58-22",
+            "PG 58-34",
+            "PG 64-16",
+            "PG 64-34",
+            "PG 67-22",
+            "PG 70-28",
+            "PG 76-28"
           ]
         },
         {
@@ -4713,7 +5715,8 @@
             "rapid curing",
             "RC cutback",
             "RC-70",
-            "RC-250"
+            "RC-250",
+            "RC"
           ]
         },
         {
@@ -4724,7 +5727,8 @@
             "MC cutback",
             "MC-30",
             "MC-70",
-            "MC-250"
+            "MC-250",
+            "MC"
           ]
         },
         {
@@ -4733,7 +5737,8 @@
           "aliases": [
             "slow curing",
             "SC cutback",
-            "road oil"
+            "road oil",
+            "SC"
           ]
         },
         {
@@ -4872,6 +5877,18 @@
           "note": "Old western US grading by viscosity after aging."
         },
         {
+          "name": "MSCR grade",
+          "tier": 3,
+          "aliases": [
+            "PG 64S-22",
+            "PG 64H-22",
+            "PG 64V-22",
+            "PG 64E-22",
+            "AASHTO M 332"
+          ],
+          "note": "PG grade with S/H/V/E traffic letter from the MSCR test."
+        },
+        {
           "name": "Trinidad Lake asphalt",
           "tier": 4,
           "aliases": [
@@ -4957,6 +5974,14 @@
             "highly polymer modified"
           ],
           "note": "About 7.5% SBS for heavy-duty, thin pavements."
+        },
+        {
+          "name": "Rock asphalt",
+          "tier": 5,
+          "aliases": [
+            "natural rock asphalt"
+          ],
+          "note": "Porous rock naturally impregnated with asphalt."
         }
       ]
     },
@@ -4976,7 +6001,8 @@
           "aliases": [
             "Marshall test",
             "Marshall stability",
-            "Marshall"
+            "Marshall",
+            "Marshall flow"
           ]
         },
         {
@@ -4984,7 +6010,8 @@
           "tier": 0,
           "aliases": [
             "penetration",
-            "needle penetration"
+            "needle penetration",
+            "pen test"
           ]
         },
         {
@@ -5023,7 +6050,8 @@
           "aliases": [
             "RV",
             "Brookfield viscometer",
-            "rotational viscosity"
+            "rotational viscosity",
+            "viscosity"
           ]
         },
         {
@@ -5071,6 +6099,39 @@
           "aliases": [
             "capillary viscometer"
           ]
+        },
+        {
+          "name": "Nuclear density gauge",
+          "tier": 2,
+          "aliases": [
+            "nuke gauge",
+            "nuclear gauge",
+            "nuclear density",
+            "nuclear density test"
+          ],
+          "note": "In-place density of compacted asphalt."
+        },
+        {
+          "name": "Bulk specific gravity",
+          "tier": 2,
+          "aliases": [
+            "Gmb",
+            "AASHTO T 166",
+            "core density",
+            "density",
+            "cores"
+          ],
+          "note": "Compacted-specimen or core density (Gmb)."
+        },
+        {
+          "name": "Gradation",
+          "tier": 2,
+          "aliases": [
+            "sieve analysis",
+            "extracted gradation",
+            "washed gradation"
+          ],
+          "note": "Aggregate gradation of the mix after ignition or extraction."
         },
         {
           "name": "Direct tension test",
@@ -5168,6 +6229,23 @@
           "note": "Capillary viscometer test of binder at 275 F (135 C), reported in centistokes."
         },
         {
+          "name": "Solubility test",
+          "tier": 3,
+          "aliases": [
+            "solubility",
+            "solubility in trichloroethylene"
+          ],
+          "note": "Binder purity check: percent soluble in trichloroethylene."
+        },
+        {
+          "name": "Elastic recovery",
+          "tier": 3,
+          "aliases": [
+            "elastic recovery test"
+          ],
+          "note": "Ductilometer test for polymer modification."
+        },
+        {
           "name": "Dynamic modulus",
           "tier": 4,
           "aliases": [
@@ -5245,6 +6323,24 @@
           "note": "Checks binder draining out of SMA and open-graded mixes."
         },
         {
+          "name": "Permeability test",
+          "tier": 4,
+          "aliases": [
+            "permeability",
+            "permeameter"
+          ],
+          "note": "Water flow through compacted mixes."
+        },
+        {
+          "name": "CoreLok",
+          "tier": 4,
+          "aliases": [
+            "vacuum sealing",
+            "AASHTO T 331"
+          ],
+          "note": "Vacuum-sealing method for Gmb of open or coarse mixes."
+        },
+        {
           "name": "Disk-shaped compact tension",
           "tier": 5,
           "aliases": [
@@ -5300,6 +6396,28 @@
             "TSRST"
           ],
           "note": "Cools a restrained beam until it cracks."
+        },
+        {
+          "name": "Separation test",
+          "tier": 5,
+          "aliases": [
+            "cigar tube test",
+            "storage stability"
+          ],
+          "note": "Checks polymer-modified binder for separation in storage."
+        },
+        {
+          "name": "Spot test",
+          "tier": 5,
+          "aliases": [
+            "Oliensis spot test"
+          ],
+          "note": "Old test for cracked (overheated) asphalt."
+        },
+        {
+          "name": "Float test",
+          "tier": 5,
+          "note": "Old consistency test for semi-solid bitumen."
         }
       ]
     },
@@ -5365,6 +6483,27 @@
           ]
         },
         {
+          "name": "Nominal maximum aggregate size",
+          "tier": 1,
+          "aliases": [
+            "NMAS",
+            "nominal max size",
+            "nominal maximum size"
+          ],
+          "note": "One sieve larger than the first sieve retaining over 10%."
+        },
+        {
+          "name": "Aggregate gradation",
+          "tier": 1,
+          "aliases": [
+            "gradation",
+            "design aggregate structure",
+            "gradation curve",
+            "blend gradation"
+          ],
+          "note": "The blend's particle size distribution."
+        },
+        {
           "name": "Mix bulk specific gravity",
           "tier": 2,
           "aliases": [
@@ -5422,7 +6561,9 @@
             "Ndesign",
             "Ninitial",
             "Nmax",
-            "gyrations"
+            "gyrations",
+            "Nini",
+            "Ndes"
           ]
         },
         {
@@ -5448,12 +6589,32 @@
           ]
         },
         {
+          "name": "Binder grade",
+          "tier": 2,
+          "aliases": [
+            "PG grade",
+            "binder selection",
+            "asphalt grade"
+          ],
+          "note": "Binder chosen for climate and traffic."
+        },
+        {
+          "name": "Reclaimed asphalt pavement",
+          "tier": 2,
+          "aliases": [
+            "RAP",
+            "RAP content"
+          ],
+          "note": "Recycled asphalt in the mix."
+        },
+        {
           "name": "Dust-to-binder ratio",
           "tier": 3,
           "aliases": [
             "dust proportion",
             "dust to binder",
-            "filler-binder ratio"
+            "filler-binder ratio",
+            "dust ratio"
           ],
           "note": "Mass of material passing the No. 200 sieve over effective binder content."
         },
@@ -5463,7 +6624,8 @@
           "aliases": [
             "0.45 power curve",
             "maximum density line",
-            "max density line"
+            "max density line",
+            "Fuller curve"
           ],
           "note": "Gradation chart whose straight line through the origin is maximum density."
         },
@@ -5516,7 +6678,8 @@
           "name": "Mineral filler",
           "tier": 3,
           "aliases": [
-            "baghouse fines"
+            "baghouse fines",
+            "filler"
           ]
         },
         {
@@ -5533,6 +6696,34 @@
             "aggregate consensus properties"
           ],
           "note": "Superpave aggregate criteria: angularity, flat and elongated, clay content."
+        },
+        {
+          "name": "Tensile strength ratio",
+          "tier": 3,
+          "aliases": [
+            "TSR",
+            "moisture sensitivity",
+            "moisture susceptibility"
+          ],
+          "note": "Moisture-damage check in Superpave design (AASHTO T 283)."
+        },
+        {
+          "name": "Maximum aggregate size",
+          "tier": 3,
+          "aliases": [
+            "max aggregate size",
+            "MAS"
+          ],
+          "note": "One sieve larger than the NMAS."
+        },
+        {
+          "name": "Binder specific gravity",
+          "tier": 3,
+          "aliases": [
+            "Gb",
+            "specific gravity of binder"
+          ],
+          "note": "Used in volumetric calculations."
         },
         {
           "name": "Primary control sieve",
@@ -5650,7 +6841,9 @@
           "aliases": [
             "UT",
             "ultrasound",
-            "ultrasonic"
+            "ultrasonic",
+            "ultrasonic thickness gauge",
+            "thickness gauge"
           ]
         },
         {
@@ -5658,7 +6851,8 @@
           "tier": 0,
           "aliases": [
             "VT",
-            "visual"
+            "visual",
+            "borescope"
           ]
         },
         {
@@ -5695,7 +6889,8 @@
             "radiographic testing",
             "RT",
             "X-ray",
-            "gamma radiography"
+            "gamma radiography",
+            "gamma ray"
           ]
         },
         {
@@ -5711,7 +6906,9 @@
           "tier": 2,
           "aliases": [
             "pachometer",
-            "rebar locator"
+            "rebar locator",
+            "Profometer",
+            "Ferroscan"
           ]
         },
         {
@@ -5740,7 +6937,8 @@
           "aliases": [
             "thermography",
             "infrared",
-            "IR thermography"
+            "IR thermography",
+            "thermal imaging"
           ]
         },
         {
@@ -5748,7 +6946,10 @@
           "tier": 2,
           "aliases": [
             "sounding",
-            "hammer sounding"
+            "hammer sounding",
+            "tap test",
+            "tap testing",
+            "coin tap"
           ],
           "note": "Dragging chains over a deck: delaminations sound hollow."
         },
@@ -5783,7 +6984,8 @@
           "aliases": [
             "sonic echo",
             "low strain integrity test",
-            "PIT"
+            "PIT",
+            "pulse echo"
           ],
           "note": "Hammer tap at pile head; reflections show defects."
         },
@@ -5868,6 +7070,17 @@
           "note": "Electrochemical estimate of the present corrosion rate."
         },
         {
+          "name": "Holiday testing",
+          "tier": 4,
+          "aliases": [
+            "holiday detection",
+            "spark testing",
+            "jeep testing",
+            "holiday test"
+          ],
+          "note": "Finds pinholes in coatings on steel."
+        },
+        {
           "name": "Spectral analysis of surface waves",
           "tier": 5,
           "aliases": [
@@ -5907,6 +7120,15 @@
             "ACFM"
           ],
           "note": "Detects surface cracks through paint, often at welds."
+        },
+        {
+          "name": "Galvanostatic pulse",
+          "tier": 5,
+          "aliases": [
+            "galvanostatic pulse method",
+            "GPM"
+          ],
+          "note": "In-place corrosion-rate measurement of rebar."
         }
       ]
     },
@@ -5933,7 +7155,8 @@
           "tier": 0,
           "aliases": [
             "patch repair",
-            "concrete patching"
+            "concrete patching",
+            "patch"
           ]
         },
         {
@@ -5952,7 +7175,10 @@
             "CFRP wrap",
             "fiber wrap",
             "FRP strengthening",
-            "carbon fiber"
+            "carbon fiber",
+            "FRP",
+            "CFRP",
+            "FRP jacket"
           ]
         },
         {
@@ -5967,7 +7193,10 @@
           "tier": 1,
           "aliases": [
             "rout and seal",
-            "crack filling"
+            "crack filling",
+            "sealant",
+            "joint sealing",
+            "joint resealing"
           ]
         },
         {
@@ -5975,7 +7204,8 @@
           "tier": 2,
           "aliases": [
             "overlay",
-            "concrete overlay"
+            "concrete overlay",
+            "resurfacing"
           ]
         },
         {
@@ -6034,6 +7264,57 @@
             "DBR"
           ],
           "note": "Slots cut across joints to add dowels and restore load transfer."
+        },
+        {
+          "name": "Remove and replace",
+          "tier": 2,
+          "aliases": [
+            "removal and replacement",
+            "demolition and replacement",
+            "replacement"
+          ],
+          "note": "Cut out the bad concrete and recast it."
+        },
+        {
+          "name": "Grouting",
+          "tier": 2,
+          "aliases": [
+            "grout",
+            "grout injection",
+            "pressure grouting"
+          ],
+          "note": "Cementitious or chemical grout to fill voids and cracks."
+        },
+        {
+          "name": "Repair mortar",
+          "tier": 2,
+          "aliases": [
+            "mortar",
+            "patching mortar",
+            "polymer-modified mortar",
+            "epoxy mortar"
+          ],
+          "note": "Bagged mortars for shallow patches."
+        },
+        {
+          "name": "Waterproofing membrane",
+          "tier": 2,
+          "aliases": [
+            "membrane",
+            "deck membrane",
+            "waterproofing"
+          ],
+          "note": "Sheet or fluid membrane over decks and walls."
+        },
+        {
+          "name": "Protective coating",
+          "tier": 2,
+          "aliases": [
+            "coating",
+            "anti-carbonation coating",
+            "elastomeric coating"
+          ],
+          "note": "Film-forming coating that blocks water, chlorides or CO2."
         },
         {
           "name": "Silane sealer",
@@ -6115,6 +7396,25 @@
           "note": "Adds concrete and reinforcement to increase capacity."
         },
         {
+          "name": "Bonding agent",
+          "tier": 3,
+          "aliases": [
+            "bond coat",
+            "epoxy bonding agent",
+            "bonding adhesive"
+          ],
+          "note": "Applied to the substrate so new material bonds to old."
+        },
+        {
+          "name": "Dry packing",
+          "tier": 3,
+          "aliases": [
+            "dry pack",
+            "dry-pack mortar"
+          ],
+          "note": "Stiff mortar tamped into small, deep holes."
+        },
+        {
           "name": "Electrochemical chloride extraction",
           "tier": 4,
           "aliases": [
@@ -6173,6 +7473,16 @@
           "aliases": [
             "preplaced aggregate"
           ]
+        },
+        {
+          "name": "Densifier",
+          "tier": 4,
+          "aliases": [
+            "lithium silicate",
+            "sodium silicate densifier",
+            "concrete hardener"
+          ],
+          "note": "Silicate treatment that hardens and dustproofs floors."
         },
         {
           "name": "UHPC overlay",

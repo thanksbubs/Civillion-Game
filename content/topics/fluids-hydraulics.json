@@ -52,6 +52,14 @@
           ]
         },
         {
+          "name": "Pressure",
+          "tier": 1,
+          "aliases": [
+            "fluid pressure",
+            "static pressure"
+          ]
+        },
+        {
           "name": "Surface tension",
           "tier": 2,
           "aliases": [
@@ -71,7 +79,11 @@
           "tier": 2,
           "aliases": [
             "bulk modulus of elasticity",
-            "Ev"
+            "Ev",
+            "K",
+            "elasticity",
+            "elastic modulus",
+            "modulus of elasticity"
           ]
         },
         {
@@ -88,6 +100,22 @@
         {
           "name": "Specific volume",
           "tier": 2
+        },
+        {
+          "name": "Capillarity",
+          "tier": 2,
+          "aliases": [
+            "capillary action",
+            "capillary rise",
+            "capillary effect"
+          ]
+        },
+        {
+          "name": "Boiling point",
+          "tier": 2,
+          "aliases": [
+            "boiling temperature"
+          ]
         },
         {
           "name": "Speed of sound",
@@ -124,7 +152,8 @@
           "name": "Contact angle",
           "tier": 3,
           "aliases": [
-            "wetting angle"
+            "wetting angle",
+            "wettability"
           ],
           "note": "Sets whether a liquid rises (water in glass) or falls (mercury) in a capillary tube."
         },
@@ -133,12 +162,35 @@
           "tier": 3
         },
         {
+          "name": "Freezing point",
+          "tier": 3,
+          "aliases": [
+            "freezing temperature",
+            "melting point"
+          ]
+        },
+        {
+          "name": "Cohesion",
+          "tier": 3,
+          "aliases": [
+            "cohesive forces"
+          ]
+        },
+        {
+          "name": "Adhesion",
+          "tier": 3,
+          "aliases": [
+            "adhesive forces"
+          ]
+        },
+        {
           "name": "Coefficient of thermal expansion",
           "tier": 4,
           "aliases": [
             "thermal expansion coefficient",
             "volume expansion coefficient",
-            "volumetric thermal expansion"
+            "volumetric thermal expansion",
+            "beta"
           ]
         },
         {
@@ -162,6 +214,48 @@
             "R"
           ],
           "note": "287 J/(kg·K) or 1716 ft·lb/(slug·°R) for air."
+        },
+        {
+          "name": "Latent heat",
+          "tier": 4,
+          "aliases": [
+            "heat of vaporization",
+            "latent heat of vaporization",
+            "enthalpy of vaporization"
+          ]
+        },
+        {
+          "name": "Prandtl number",
+          "tier": 4,
+          "aliases": [
+            "Pr"
+          ],
+          "note": "Ratio of momentum to thermal diffusivity; depends only on the fluid and its state."
+        },
+        {
+          "name": "Electrical conductivity",
+          "tier": 4,
+          "aliases": [
+            "specific conductance"
+          ]
+        },
+        {
+          "name": "Salinity",
+          "tier": 4
+        },
+        {
+          "name": "Solubility",
+          "tier": 4,
+          "aliases": [
+            "gas solubility"
+          ]
+        },
+        {
+          "name": "API gravity",
+          "tier": 4,
+          "aliases": [
+            "degrees API"
+          ]
         },
         {
           "name": "Bulk viscosity",
@@ -201,6 +295,42 @@
           "name": "Flash point",
           "tier": 5,
           "note": "Lowest temperature at which a liquid's vapor ignites in air."
+        },
+        {
+          "name": "Critical point",
+          "tier": 5,
+          "aliases": [
+            "critical temperature",
+            "critical pressure"
+          ]
+        },
+        {
+          "name": "Triple point",
+          "tier": 5
+        },
+        {
+          "name": "Mass diffusivity",
+          "tier": 5,
+          "aliases": [
+            "diffusion coefficient",
+            "molecular diffusivity"
+          ]
+        },
+        {
+          "name": "Power-law index",
+          "tier": 5,
+          "aliases": [
+            "flow behavior index",
+            "flow index"
+          ]
+        },
+        {
+          "name": "Baume gravity",
+          "tier": 5,
+          "aliases": [
+            "Baume",
+            "degrees Baume"
+          ]
         }
       ]
     },
@@ -228,7 +358,8 @@
           "tier": 0,
           "aliases": [
             "pounds per square inch",
-            "lb/in2"
+            "lb/in2",
+            "pounds/square inch"
           ]
         },
         {
@@ -249,14 +380,17 @@
           "aliases": [
             "kPa",
             "kN/m2",
-            "kilonewtons per square meter"
+            "kilonewtons per square meter",
+            "kPag",
+            "kPaa"
           ]
         },
         {
           "name": "Megapascal",
           "tier": 2,
           "aliases": [
-            "MPa"
+            "MPa",
+            "N/mm2"
           ]
         },
         {
@@ -309,7 +443,8 @@
           "aliases": [
             "m H2O",
             "meters of head",
-            "metres of water"
+            "metres of water",
+            "m of water"
           ]
         },
         {
@@ -381,7 +516,8 @@
           "tier": 4,
           "aliases": [
             "kgf/cm2",
-            "kilogram-force per square centimeter"
+            "kilogram-force per square centimeter",
+            "kg/cm2"
           ],
           "note": "1 kgf/cm2, about 98.07 kPa."
         },
@@ -398,6 +534,38 @@
           "tier": 4,
           "aliases": [
             "kbar"
+          ]
+        },
+        {
+          "name": "psid",
+          "tier": 4,
+          "aliases": [
+            "pounds per square inch differential"
+          ]
+        },
+        {
+          "name": "Millimeters of water",
+          "tier": 4,
+          "aliases": [
+            "mmH2O",
+            "mm WC",
+            "millimetres of water",
+            "millimeters of water column"
+          ]
+        },
+        {
+          "name": "barg",
+          "tier": 4,
+          "aliases": [
+            "bar gauge",
+            "bar gage"
+          ]
+        },
+        {
+          "name": "bara",
+          "tier": 4,
+          "aliases": [
+            "bar absolute"
           ]
         },
         {
@@ -440,6 +608,26 @@
             "pdl/ft2"
           ],
           "note": "Absolute English (FPS) unit, about 1.49 Pa."
+        },
+        {
+          "name": "Micropascal",
+          "tier": 5,
+          "aliases": [
+            "μPa"
+          ]
+        },
+        {
+          "name": "Megabar",
+          "tier": 5
+        },
+        {
+          "name": "Tonne-force per square meter",
+          "tier": 5,
+          "aliases": [
+            "t/m2",
+            "tonnes per square meter",
+            "tf/m2"
+          ]
         }
       ]
     },
@@ -458,7 +646,12 @@
           "tier": 0,
           "aliases": [
             "U tube",
-            "U-tube gauge"
+            "U-tube gauge",
+            "simple manometer",
+            "open manometer",
+            "open-ended manometer",
+            "mercury manometer",
+            "water manometer"
           ]
         },
         {
@@ -478,7 +671,19 @@
           "aliases": [
             "Bourdon tube",
             "Bourdon",
-            "Bourdon pressure gauge"
+            "Bourdon pressure gauge",
+            "pressure gauge",
+            "pressure gage",
+            "dial pressure gauge"
+          ]
+        },
+        {
+          "name": "Tire pressure gauge",
+          "tier": 1,
+          "aliases": [
+            "tire gauge",
+            "tyre gauge",
+            "tyre pressure gauge"
           ]
         },
         {
@@ -497,19 +702,32 @@
           "name": "Inclined manometer",
           "tier": 2,
           "aliases": [
-            "inclined-tube manometer"
+            "inclined-tube manometer",
+            "slant tube manometer",
+            "slant manometer"
           ]
         },
         {
           "name": "Pressure transducer",
           "tier": 2,
           "aliases": [
-            "transducer"
+            "transducer",
+            "pressure sensor"
           ]
         },
         {
           "name": "Mercury barometer",
           "tier": 2
+        },
+        {
+          "name": "Pitot tube",
+          "tier": 2,
+          "aliases": [
+            "pitot",
+            "stagnation tube",
+            "total pressure tube"
+          ],
+          "note": "Measures stagnation (total) pressure."
         },
         {
           "name": "Well-type manometer",
@@ -552,6 +770,29 @@
           "tier": 3
         },
         {
+          "name": "Vacuum gauge",
+          "tier": 3,
+          "aliases": [
+            "vacuum gage"
+          ]
+        },
+        {
+          "name": "Differential pressure transmitter",
+          "tier": 3,
+          "aliases": [
+            "DP cell",
+            "DP transmitter"
+          ]
+        },
+        {
+          "name": "Sphygmomanometer",
+          "tier": 3,
+          "aliases": [
+            "blood pressure cuff",
+            "blood pressure gauge"
+          ]
+        },
+        {
           "name": "Micromanometer",
           "tier": 4,
           "note": "Measures very small pressure differences, e.g. in wind tunnels."
@@ -584,6 +825,33 @@
           "name": "Vibrating wire piezometer",
           "tier": 4,
           "note": "Geotechnical instrument for pore water pressure."
+        },
+        {
+          "name": "Compound gauge",
+          "tier": 4,
+          "aliases": [
+            "compound gage",
+            "compound pressure gauge"
+          ],
+          "note": "Reads both vacuum and positive gauge pressure."
+        },
+        {
+          "name": "Closed-end manometer",
+          "tier": 4,
+          "aliases": [
+            "closed manometer"
+          ]
+        },
+        {
+          "name": "Magnehelic gauge",
+          "tier": 4,
+          "aliases": [
+            "Magnehelic"
+          ]
+        },
+        {
+          "name": "Barograph",
+          "tier": 4
         },
         {
           "name": "McLeod gauge",
@@ -632,6 +900,35 @@
             "open standpipe piezometer"
           ],
           "note": "Open standpipe with a porous tip, read with a water level meter."
+        },
+        {
+          "name": "Thermocouple gauge",
+          "tier": 5,
+          "aliases": [
+            "thermocouple vacuum gauge"
+          ]
+        },
+        {
+          "name": "Penning gauge",
+          "tier": 5,
+          "aliases": [
+            "cold cathode gauge"
+          ]
+        },
+        {
+          "name": "MEMS pressure sensor",
+          "tier": 5,
+          "aliases": [
+            "MEMS sensor"
+          ]
+        },
+        {
+          "name": "Fiber optic pressure sensor",
+          "tier": 5,
+          "aliases": [
+            "optical pressure sensor",
+            "fibre optic pressure sensor"
+          ]
         }
       ]
     },
@@ -649,7 +946,11 @@
           "name": "PVC",
           "tier": 0,
           "aliases": [
-            "polyvinyl chloride"
+            "polyvinyl chloride",
+            "C900",
+            "C900 PVC",
+            "uPVC",
+            "unplasticized PVC"
           ]
         },
         {
@@ -668,7 +969,9 @@
           "name": "Cast iron",
           "tier": 0,
           "aliases": [
-            "CI"
+            "CI",
+            "no-hub cast iron",
+            "no hub"
           ]
         },
         {
@@ -693,7 +996,9 @@
           "aliases": [
             "high density polyethylene",
             "polyethylene",
-            "PE"
+            "PE",
+            "corrugated plastic",
+            "corrugated HDPE"
           ]
         },
         {
@@ -718,7 +1023,8 @@
           "aliases": [
             "CMP",
             "corrugated steel pipe",
-            "corrugated steel"
+            "corrugated steel",
+            "spiral rib pipe"
           ]
         },
         {
@@ -732,7 +1038,10 @@
             "clay",
             "VCP",
             "vitrified clay pipe",
-            "terra cotta"
+            "terra cotta",
+            "ceramic",
+            "stoneware",
+            "salt-glazed clay"
           ],
           "note": "Traditional gravity sewer pipe, resistant to acid attack."
         },
@@ -803,9 +1112,34 @@
           "name": "Prestressed concrete cylinder pipe",
           "tier": 3,
           "aliases": [
-            "PCCP"
+            "PCCP",
+            "concrete cylinder pipe"
           ],
           "note": "Large-diameter water transmission pipe."
+        },
+        {
+          "name": "Welded steel pipe",
+          "tier": 3,
+          "aliases": [
+            "WSP",
+            "welded steel"
+          ]
+        },
+        {
+          "name": "Aluminized steel",
+          "tier": 3,
+          "aliases": [
+            "aluminized steel pipe",
+            "aluminized CMP"
+          ]
+        },
+        {
+          "name": "Structural plate pipe",
+          "tier": 3,
+          "aliases": [
+            "structural plate",
+            "multi-plate"
+          ]
         },
         {
           "name": "Fiberglass",
@@ -814,7 +1148,9 @@
             "FRP",
             "GRP",
             "fiberglass reinforced plastic",
-            "fibreglass"
+            "fibreglass",
+            "GRE",
+            "glass reinforced epoxy"
           ]
         },
         {
@@ -862,6 +1198,49 @@
           "note": "Residential plumbing pipe of the 1980s-90s, known for failures."
         },
         {
+          "name": "PVCO",
+          "tier": 4,
+          "aliases": [
+            "molecularly oriented PVC",
+            "oriented PVC"
+          ]
+        },
+        {
+          "name": "Cured-in-place pipe",
+          "tier": 4,
+          "aliases": [
+            "CIPP",
+            "resin liner"
+          ]
+        },
+        {
+          "name": "PEX-AL-PEX",
+          "tier": 4,
+          "aliases": [
+            "Kitec",
+            "composite PEX",
+            "PEX aluminum PEX"
+          ]
+        },
+        {
+          "name": "LDPE",
+          "tier": 4,
+          "aliases": [
+            "low density polyethylene"
+          ]
+        },
+        {
+          "name": "MDPE",
+          "tier": 4,
+          "aliases": [
+            "medium density polyethylene"
+          ]
+        },
+        {
+          "name": "Bronze",
+          "tier": 4
+        },
+        {
           "name": "Orangeburg pipe",
           "tier": 5,
           "aliases": [
@@ -895,6 +1274,52 @@
             "drain tile"
           ],
           "note": "Short fired-clay sections used for agricultural subsurface drainage."
+        },
+        {
+          "name": "Bar-wrapped cylinder pipe",
+          "tier": 5,
+          "aliases": [
+            "bar wrapped",
+            "bar-wrapped concrete cylinder pipe"
+          ]
+        },
+        {
+          "name": "Reinforced plastic mortar",
+          "tier": 5,
+          "aliases": [
+            "RPM pipe",
+            "RPM"
+          ]
+        },
+        {
+          "name": "PVDF",
+          "tier": 5,
+          "aliases": [
+            "polyvinylidene fluoride",
+            "Kynar"
+          ]
+        },
+        {
+          "name": "PTFE",
+          "tier": 5,
+          "aliases": [
+            "Teflon",
+            "PTFE-lined pipe"
+          ]
+        },
+        {
+          "name": "Titanium",
+          "tier": 5
+        },
+        {
+          "name": "Nickel alloy",
+          "tier": 5,
+          "aliases": [
+            "Monel",
+            "Inconel",
+            "Hastelloy",
+            "nickel"
+          ]
         }
       ]
     },
@@ -1083,6 +1508,52 @@
           ]
         },
         {
+          "name": "Kaplan",
+          "tier": 3,
+          "aliases": [
+            "Viktor Kaplan"
+          ]
+        },
+        {
+          "name": "Parshall",
+          "tier": 3,
+          "aliases": [
+            "Ralph Parshall",
+            "Ralph L. Parshall"
+          ]
+        },
+        {
+          "name": "Coriolis",
+          "tier": 3,
+          "aliases": [
+            "Gaspard-Gustave de Coriolis",
+            "Gaspard Coriolis"
+          ]
+        },
+        {
+          "name": "Kelvin",
+          "tier": 3,
+          "aliases": [
+            "Lord Kelvin",
+            "William Thomson"
+          ]
+        },
+        {
+          "name": "Theis",
+          "tier": 3,
+          "aliases": [
+            "Charles Theis",
+            "C. V. Theis"
+          ]
+        },
+        {
+          "name": "Dupuit",
+          "tier": 3,
+          "aliases": [
+            "Jules Dupuit"
+          ]
+        },
+        {
           "name": "Gardner Williams",
           "tier": 4,
           "aliases": [
@@ -1173,6 +1644,140 @@
           "note": "Sketched turbulent eddies and studied river flow."
         },
         {
+          "name": "Herschel",
+          "tier": 4,
+          "aliases": [
+            "Clemens Herschel"
+          ],
+          "note": "Developed and named the Venturi meter; first tested in 1886, patented 1888."
+        },
+        {
+          "name": "G. I. Taylor",
+          "tier": 4,
+          "aliases": [
+            "Taylor",
+            "Geoffrey Ingram Taylor"
+          ]
+        },
+        {
+          "name": "Bazin",
+          "tier": 4,
+          "aliases": [
+            "Henri Bazin"
+          ]
+        },
+        {
+          "name": "Strickler",
+          "tier": 4,
+          "aliases": [
+            "Albert Strickler"
+          ]
+        },
+        {
+          "name": "Fanning",
+          "tier": 4,
+          "aliases": [
+            "John Fanning",
+            "John Thomas Fanning"
+          ]
+        },
+        {
+          "name": "Lagrange",
+          "tier": 4,
+          "aliases": [
+            "Joseph-Louis Lagrange"
+          ]
+        },
+        {
+          "name": "d'Alembert",
+          "tier": 4,
+          "aliases": [
+            "Jean le Rond d'Alembert"
+          ]
+        },
+        {
+          "name": "Helmholtz",
+          "tier": 4,
+          "aliases": [
+            "Hermann von Helmholtz"
+          ]
+        },
+        {
+          "name": "Kutta",
+          "tier": 4,
+          "aliases": [
+            "Martin Kutta",
+            "Wilhelm Kutta"
+          ]
+        },
+        {
+          "name": "Rankine",
+          "tier": 4,
+          "aliases": [
+            "William Rankine",
+            "W. J. M. Rankine"
+          ]
+        },
+        {
+          "name": "Cauchy",
+          "tier": 4,
+          "aliases": [
+            "Augustin-Louis Cauchy"
+          ]
+        },
+        {
+          "name": "Weber",
+          "tier": 4,
+          "aliases": [
+            "Moritz Weber"
+          ]
+        },
+        {
+          "name": "Strouhal",
+          "tier": 4,
+          "aliases": [
+            "Vincenc Strouhal"
+          ]
+        },
+        {
+          "name": "Lamb",
+          "tier": 4,
+          "aliases": [
+            "Horace Lamb"
+          ]
+        },
+        {
+          "name": "Thiem",
+          "tier": 4,
+          "aliases": [
+            "Adolf Thiem",
+            "Gunther Thiem"
+          ]
+        },
+        {
+          "name": "Forchheimer",
+          "tier": 4,
+          "aliases": [
+            "Philipp Forchheimer"
+          ]
+        },
+        {
+          "name": "Frontinus",
+          "tier": 4,
+          "aliases": [
+            "Sextus Julius Frontinus"
+          ],
+          "note": "Roman water commissioner who wrote De Aquaeductu."
+        },
+        {
+          "name": "Hero of Alexandria",
+          "tier": 4,
+          "aliases": [
+            "Heron",
+            "Heron of Alexandria"
+          ]
+        },
+        {
           "name": "Belanger",
           "tier": 5,
           "aliases": [
@@ -1237,6 +1842,160 @@
             "Boris Bakhmeteff"
           ],
           "note": "Early theory of varied flow in open channels."
+        },
+        {
+          "name": "Kutter",
+          "tier": 5,
+          "aliases": [
+            "Wilhelm Kutter",
+            "Ganguillet-Kutter"
+          ]
+        },
+        {
+          "name": "Ganguillet",
+          "tier": 5,
+          "aliases": [
+            "Emile Ganguillet"
+          ]
+        },
+        {
+          "name": "Gauckler",
+          "tier": 5,
+          "aliases": [
+            "Philippe Gauckler",
+            "Gauckler-Manning"
+          ]
+        },
+        {
+          "name": "Allievi",
+          "tier": 5,
+          "aliases": [
+            "Lorenzo Allievi"
+          ],
+          "note": "Published a fundamental theory of water hammer in 1902."
+        },
+        {
+          "name": "Bidone",
+          "tier": 5,
+          "aliases": [
+            "Giorgio Bidone"
+          ],
+          "note": "First experiments on the hydraulic jump (1820)."
+        },
+        {
+          "name": "Mariotte",
+          "tier": 5,
+          "aliases": [
+            "Edme Mariotte"
+          ]
+        },
+        {
+          "name": "Prony",
+          "tier": 5,
+          "aliases": [
+            "Gaspard de Prony"
+          ]
+        },
+        {
+          "name": "Stevin",
+          "tier": 5,
+          "aliases": [
+            "Simon Stevin"
+          ]
+        },
+        {
+          "name": "Thoma",
+          "tier": 5,
+          "aliases": [
+            "Dieter Thoma"
+          ]
+        },
+        {
+          "name": "Richardson",
+          "tier": 5,
+          "aliases": [
+            "Lewis Fry Richardson"
+          ]
+        },
+        {
+          "name": "Schlichting",
+          "tier": 5,
+          "aliases": [
+            "Hermann Schlichting"
+          ]
+        },
+        {
+          "name": "Ippen",
+          "tier": 5,
+          "aliases": [
+            "Arthur Ippen"
+          ]
+        },
+        {
+          "name": "Lane",
+          "tier": 5,
+          "aliases": [
+            "Emory Lane",
+            "E. W. Lane"
+          ]
+        },
+        {
+          "name": "Lacey",
+          "tier": 5,
+          "aliases": [
+            "Gerald Lacey"
+          ]
+        },
+        {
+          "name": "Meyer-Peter",
+          "tier": 5,
+          "aliases": [
+            "Eugen Meyer-Peter",
+            "Meyer-Peter and Muller"
+          ]
+        },
+        {
+          "name": "du Boys",
+          "tier": 5,
+          "aliases": [
+            "Paul du Boys"
+          ]
+        },
+        {
+          "name": "Bagnold",
+          "tier": 5,
+          "aliases": [
+            "Ralph Bagnold"
+          ]
+        },
+        {
+          "name": "Hjulstrom",
+          "tier": 5,
+          "aliases": [
+            "Filip Hjulstrom"
+          ]
+        },
+        {
+          "name": "Keulegan",
+          "tier": 5,
+          "aliases": [
+            "Garbis Keulegan"
+          ]
+        },
+        {
+          "name": "Swamee",
+          "tier": 5,
+          "aliases": [
+            "Prabhata Swamee",
+            "Swamee-Jain"
+          ]
+        },
+        {
+          "name": "Haaland",
+          "tier": 5,
+          "aliases": [
+            "S. E. Haaland"
+          ]
         }
       ]
     },
@@ -1367,6 +2126,40 @@
           "note": "Margin of local pressure above vapor pressure, scaled by dynamic pressure."
         },
         {
+          "name": "Kinetic energy correction factor",
+          "tier": 3,
+          "aliases": [
+            "alpha",
+            "energy correction factor",
+            "Coriolis coefficient"
+          ]
+        },
+        {
+          "name": "Skin friction coefficient",
+          "tier": 3,
+          "aliases": [
+            "Cf",
+            "local friction coefficient"
+          ]
+        },
+        {
+          "name": "Specific speed",
+          "tier": 3,
+          "aliases": [
+            "Ns"
+          ],
+          "note": "Dimensionless when written in consistent units."
+        },
+        {
+          "name": "Pi group",
+          "tier": 3,
+          "aliases": [
+            "Buckingham pi",
+            "pi term",
+            "pi parameter"
+          ]
+        },
+        {
           "name": "Cauchy number",
           "tier": 4,
           "aliases": [
@@ -1417,6 +2210,70 @@
             "Fanning"
           ],
           "note": "One quarter of the Darcy friction factor."
+        },
+        {
+          "name": "Momentum correction factor",
+          "tier": 4,
+          "aliases": [
+            "beta",
+            "Boussinesq coefficient"
+          ]
+        },
+        {
+          "name": "Nusselt number",
+          "tier": 4,
+          "aliases": [
+            "Nu"
+          ]
+        },
+        {
+          "name": "Stokes number",
+          "tier": 4,
+          "aliases": [
+            "Stk"
+          ]
+        },
+        {
+          "name": "Specific heat ratio",
+          "tier": 4,
+          "aliases": [
+            "ratio of specific heats"
+          ]
+        },
+        {
+          "name": "Head coefficient",
+          "tier": 4,
+          "aliases": [
+            "CH"
+          ]
+        },
+        {
+          "name": "Flow coefficient",
+          "tier": 4,
+          "aliases": [
+            "capacity coefficient",
+            "CQ"
+          ]
+        },
+        {
+          "name": "Power coefficient",
+          "tier": 4
+        },
+        {
+          "name": "Densimetric Froude number",
+          "tier": 4,
+          "aliases": [
+            "internal Froude number"
+          ]
+        },
+        {
+          "name": "Roughness Reynolds number",
+          "tier": 4,
+          "aliases": [
+            "shear Reynolds number",
+            "boundary Reynolds number",
+            "Reynolds roughness number"
+          ]
         },
         {
           "name": "Bond number",
@@ -1494,6 +2351,81 @@
           "aliases": [
             "Pe"
           ]
+        },
+        {
+          "name": "Schmidt number",
+          "tier": 5,
+          "aliases": [
+            "Sc"
+          ]
+        },
+        {
+          "name": "Sherwood number",
+          "tier": 5,
+          "aliases": [
+            "Sh"
+          ]
+        },
+        {
+          "name": "Stanton number",
+          "tier": 5
+        },
+        {
+          "name": "Rayleigh number",
+          "tier": 5,
+          "aliases": [
+            "Ra"
+          ]
+        },
+        {
+          "name": "Eckert number",
+          "tier": 5,
+          "aliases": [
+            "Ec"
+          ]
+        },
+        {
+          "name": "Lewis number",
+          "tier": 5,
+          "aliases": [
+            "Le"
+          ]
+        },
+        {
+          "name": "Archimedes number",
+          "tier": 5
+        },
+        {
+          "name": "Power number",
+          "tier": 5,
+          "aliases": [
+            "Np"
+          ]
+        },
+        {
+          "name": "Dean number",
+          "tier": 5,
+          "aliases": [
+            "De"
+          ]
+        },
+        {
+          "name": "Deborah number",
+          "tier": 5
+        },
+        {
+          "name": "Ekman number",
+          "tier": 5,
+          "aliases": [
+            "Ek"
+          ]
+        },
+        {
+          "name": "Ohnesorge number",
+          "tier": 5,
+          "aliases": [
+            "Oh"
+          ]
         }
       ]
     },
@@ -1544,7 +2476,19 @@
           "aliases": [
             "sharp-crested weir",
             "V-notch weir",
-            "broad-crested weir"
+            "broad-crested weir",
+            "Cipolletti weir",
+            "Cipolletti",
+            "rectangular weir",
+            "trapezoidal weir"
+          ]
+        },
+        {
+          "name": "Water meter",
+          "tier": 1,
+          "aliases": [
+            "residential water meter",
+            "domestic water meter"
           ]
         },
         {
@@ -1566,7 +2510,8 @@
           "name": "Parshall flume",
           "tier": 2,
           "aliases": [
-            "Parshall"
+            "Parshall",
+            "flume"
           ]
         },
         {
@@ -1585,12 +2530,32 @@
           ]
         },
         {
+          "name": "Float method",
+          "tier": 2,
+          "aliases": [
+            "float",
+            "floating object",
+            "surface float"
+          ]
+        },
+        {
+          "name": "Stream gage",
+          "tier": 2,
+          "aliases": [
+            "stream gauge",
+            "gaging station",
+            "gauging station"
+          ]
+        },
+        {
           "name": "Ultrasonic flowmeter",
           "tier": 3,
           "aliases": [
             "ultrasonic meter",
             "transit-time flowmeter",
-            "Doppler flowmeter"
+            "Doppler flowmeter",
+            "clamp-on meter",
+            "clamp-on ultrasonic"
           ]
         },
         {
@@ -1631,6 +2596,14 @@
           "note": "Time how long it takes to fill a known volume or weight."
         },
         {
+          "name": "Paddle wheel meter",
+          "tier": 3,
+          "aliases": [
+            "paddle wheel",
+            "paddle wheel flowmeter"
+          ]
+        },
+        {
           "name": "Coriolis flowmeter",
           "tier": 4,
           "aliases": [
@@ -1651,7 +2624,8 @@
           "tier": 4,
           "aliases": [
             "nutating disk meter",
-            "PD meter"
+            "PD meter",
+            "oval gear meter"
           ],
           "note": "The common residential water meter type."
         },
@@ -1678,6 +2652,88 @@
             "area velocity meter"
           ],
           "note": "Depth plus Doppler velocity in sewers and partially full pipes."
+        },
+        {
+          "name": "Wedge meter",
+          "tier": 4,
+          "aliases": [
+            "wedge flowmeter"
+          ]
+        },
+        {
+          "name": "V-cone meter",
+          "tier": 4,
+          "aliases": [
+            "V-cone",
+            "cone meter"
+          ]
+        },
+        {
+          "name": "Annubar",
+          "tier": 4,
+          "aliases": [
+            "averaging pitot tube",
+            "averaging pitot"
+          ]
+        },
+        {
+          "name": "H flume",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Trapezoidal flume",
+          "tier": 4
+        },
+        {
+          "name": "Cutthroat flume",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Palmer-Bowlus flume",
+          "tier": 4,
+          "aliases": [
+            "Palmer-Bowlus"
+          ]
+        },
+        {
+          "name": "Acoustic Doppler velocimeter",
+          "tier": 4,
+          "aliases": [
+            "ADV"
+          ]
+        },
+        {
+          "name": "Acoustic velocity meter",
+          "tier": 4,
+          "aliases": [
+            "AVM",
+            "index velocity meter"
+          ]
+        },
+        {
+          "name": "Diaphragm gas meter",
+          "tier": 4,
+          "aliases": [
+            "gas meter",
+            "diaphragm meter"
+          ]
+        },
+        {
+          "name": "Insertion meter",
+          "tier": 4,
+          "aliases": [
+            "insertion flowmeter"
+          ]
+        },
+        {
+          "name": "Radar flowmeter",
+          "tier": 4,
+          "aliases": [
+            "radar velocity sensor",
+            "surface velocity radar"
+          ]
         },
         {
           "name": "Laser Doppler velocimeter",
@@ -1728,6 +2784,21 @@
           "name": "Compound meter",
           "tier": 5,
           "note": "Utility meter combining a large and a small meter for widely varying flows."
+        },
+        {
+          "name": "Target meter",
+          "tier": 5,
+          "aliases": [
+            "target flowmeter",
+            "drag plate meter"
+          ]
+        },
+        {
+          "name": "LSPIV",
+          "tier": 5,
+          "aliases": [
+            "large-scale particle image velocimetry"
+          ]
         }
       ]
     },
@@ -1745,14 +2816,17 @@
           "name": "Atmospheric pressure",
           "tier": 0,
           "aliases": [
-            "barometric pressure"
+            "barometric pressure",
+            "sea level pressure",
+            "air pressure"
           ]
         },
         {
           "name": "Gage pressure",
           "tier": 0,
           "aliases": [
-            "gauge pressure"
+            "gauge pressure",
+            "gauge"
           ]
         },
         {
@@ -1761,7 +2835,10 @@
         },
         {
           "name": "Hydrostatic pressure",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "water pressure"
+          ]
         },
         {
           "name": "Velocity head",
@@ -1800,35 +2877,52 @@
           "aliases": [
             "vacuum",
             "negative pressure",
-            "suction pressure"
+            "suction pressure",
+            "suction"
           ]
         },
         {
           "name": "Total head",
           "tier": 2,
           "aliases": [
-            "energy head"
+            "energy head",
+            "EGL",
+            "energy grade line"
+          ]
+        },
+        {
+          "name": "Differential pressure",
+          "tier": 2,
+          "aliases": [
+            "pressure difference",
+            "delta P"
           ]
         },
         {
           "name": "Stagnation pressure",
           "tier": 3,
           "aliases": [
-            "total pressure"
+            "total pressure",
+            "impact pressure",
+            "ram pressure",
+            "pitot pressure"
           ]
         },
         {
           "name": "Piezometric head",
           "tier": 3,
           "aliases": [
-            "hydraulic head"
+            "hydraulic head",
+            "HGL",
+            "hydraulic grade line"
           ]
         },
         {
           "name": "Vapor pressure",
           "tier": 3,
           "aliases": [
-            "vapour pressure"
+            "vapour pressure",
+            "saturation pressure"
           ]
         },
         {
@@ -1866,6 +2960,64 @@
           "note": "Pressure rise from sudden valve closure, about rho·c·ΔV."
         },
         {
+          "name": "Static suction head",
+          "tier": 3,
+          "aliases": [
+            "suction head",
+            "static suction lift",
+            "suction lift"
+          ]
+        },
+        {
+          "name": "Static discharge head",
+          "tier": 3,
+          "aliases": [
+            "discharge head"
+          ]
+        },
+        {
+          "name": "Total static head",
+          "tier": 3,
+          "aliases": [
+            "static head",
+            "static lift"
+          ]
+        },
+        {
+          "name": "System head",
+          "tier": 3
+        },
+        {
+          "name": "Net head",
+          "tier": 3,
+          "aliases": [
+            "effective head"
+          ]
+        },
+        {
+          "name": "Gross head",
+          "tier": 3
+        },
+        {
+          "name": "Residual pressure",
+          "tier": 3
+        },
+        {
+          "name": "Artesian pressure",
+          "tier": 3,
+          "aliases": [
+            "artesian head"
+          ]
+        },
+        {
+          "name": "Working pressure",
+          "tier": 3,
+          "aliases": [
+            "operating pressure",
+            "line pressure"
+          ]
+        },
+        {
           "name": "Turbine head",
           "tier": 4,
           "aliases": [
@@ -1882,7 +3034,11 @@
           "name": "Net positive suction head",
           "tier": 4,
           "aliases": [
-            "NPSH"
+            "NPSH",
+            "NPSHa",
+            "NPSHr",
+            "NPSH available",
+            "NPSH required"
           ],
           "note": "Absolute suction head above vapor pressure; guards against cavitation."
         },
@@ -1901,6 +3057,14 @@
             "uplift"
           ],
           "note": "Upward water pressure under a dam or slab."
+        },
+        {
+          "name": "Seepage pressure",
+          "tier": 4
+        },
+        {
+          "name": "Partial pressure",
+          "tier": 4
         },
         {
           "name": "Osmotic pressure",
@@ -1938,7 +3102,9 @@
           "name": "Laminar",
           "tier": 0,
           "aliases": [
-            "laminar flow"
+            "laminar flow",
+            "streamline flow",
+            "layered flow"
           ]
         },
         {
@@ -2013,14 +3179,19 @@
           "name": "Viscous",
           "tier": 2,
           "aliases": [
-            "viscous flow"
+            "viscous flow",
+            "real flow",
+            "real fluid"
           ]
         },
         {
           "name": "Open channel flow",
           "tier": 2,
           "aliases": [
-            "free surface flow"
+            "free surface flow",
+            "gravity flow",
+            "partially full flow",
+            "partially full"
           ]
         },
         {
@@ -2029,7 +3200,9 @@
           "aliases": [
             "pipe flow",
             "closed conduit flow",
-            "pressure flow"
+            "pressure flow",
+            "full flow",
+            "full pipe flow"
           ]
         },
         {
@@ -2088,6 +3261,20 @@
           "aliases": [
             "3D",
             "three dimensional flow"
+          ]
+        },
+        {
+          "name": "Natural flow",
+          "tier": 3,
+          "aliases": [
+            "natural"
+          ]
+        },
+        {
+          "name": "Forced flow",
+          "tier": 3,
+          "aliases": [
+            "forced"
           ]
         },
         {
@@ -2153,6 +3340,124 @@
           "note": "Reynolds number much less than 1."
         },
         {
+          "name": "Developing flow",
+          "tier": 4,
+          "aliases": [
+            "developing",
+            "entrance region flow",
+            "entrance region"
+          ]
+        },
+        {
+          "name": "Multiphase flow",
+          "tier": 4,
+          "aliases": [
+            "multiphase",
+            "two-phase flow",
+            "two phase"
+          ]
+        },
+        {
+          "name": "Single-phase flow",
+          "tier": 4,
+          "aliases": [
+            "single phase"
+          ]
+        },
+        {
+          "name": "Stratified flow",
+          "tier": 4,
+          "aliases": [
+            "stratified",
+            "density-stratified flow"
+          ]
+        },
+        {
+          "name": "Jet flow",
+          "tier": 4,
+          "aliases": [
+            "free jet",
+            "jet"
+          ]
+        },
+        {
+          "name": "Separated flow",
+          "tier": 4,
+          "aliases": [
+            "separated",
+            "flow separation"
+          ]
+        },
+        {
+          "name": "Boundary layer flow",
+          "tier": 4,
+          "aliases": [
+            "boundary layer"
+          ]
+        },
+        {
+          "name": "Submerged flow",
+          "tier": 4,
+          "aliases": [
+            "submerged"
+          ]
+        },
+        {
+          "name": "Choked flow",
+          "tier": 4,
+          "aliases": [
+            "choked"
+          ]
+        },
+        {
+          "name": "Radial flow",
+          "tier": 4,
+          "aliases": [
+            "radial"
+          ]
+        },
+        {
+          "name": "Axial flow",
+          "tier": 4,
+          "aliases": [
+            "axial"
+          ]
+        },
+        {
+          "name": "Swirling flow",
+          "tier": 4,
+          "aliases": [
+            "vortex flow",
+            "swirl"
+          ]
+        },
+        {
+          "name": "Periodic flow",
+          "tier": 4,
+          "aliases": [
+            "periodic",
+            "oscillating flow"
+          ]
+        },
+        {
+          "name": "Hydraulically smooth",
+          "tier": 4,
+          "aliases": [
+            "smooth pipe flow",
+            "smooth"
+          ]
+        },
+        {
+          "name": "Hydraulically rough",
+          "tier": 4,
+          "aliases": [
+            "fully rough",
+            "rough",
+            "rough pipe flow",
+            "wholly rough"
+          ]
+        },
+        {
           "name": "Hypersonic",
           "tier": 5,
           "aliases": [
@@ -2194,6 +3499,32 @@
             "Hagen-Poiseuille flow"
           ],
           "note": "Pressure-driven laminar flow with a parabolic profile."
+        },
+        {
+          "name": "Adiabatic flow",
+          "tier": 5,
+          "aliases": [
+            "adiabatic",
+            "Fanno flow"
+          ]
+        },
+        {
+          "name": "Isothermal flow",
+          "tier": 5,
+          "aliases": [
+            "isothermal"
+          ]
+        },
+        {
+          "name": "Secondary flow",
+          "tier": 5
+        },
+        {
+          "name": "Wake flow",
+          "tier": 5,
+          "aliases": [
+            "wake"
+          ]
         }
       ]
     },
@@ -2228,7 +3559,10 @@
           "name": "Archimedes' principle",
           "tier": 0,
           "aliases": [
-            "Archimedes"
+            "Archimedes",
+            "buoyancy",
+            "buoyancy principle",
+            "law of buoyancy"
           ]
         },
         {
@@ -2236,7 +3570,8 @@
           "tier": 1,
           "aliases": [
             "conservation of mass",
-            "continuity"
+            "continuity",
+            "Q = VA"
           ]
         },
         {
@@ -2301,7 +3636,33 @@
           "name": "Manning's equation",
           "tier": 2,
           "aliases": [
-            "Manning"
+            "Manning",
+            "Gauckler-Manning",
+            "Gauckler-Manning-Strickler",
+            "Manning-Strickler",
+            "Strickler"
+          ]
+        },
+        {
+          "name": "Venturi effect",
+          "tier": 2,
+          "aliases": [
+            "Venturi"
+          ]
+        },
+        {
+          "name": "Orifice equation",
+          "tier": 2,
+          "aliases": [
+            "orifice formula",
+            "orifice flow equation"
+          ]
+        },
+        {
+          "name": "Weir equation",
+          "tier": 2,
+          "aliases": [
+            "weir formula"
           ]
         },
         {
@@ -2367,11 +3728,29 @@
           ]
         },
         {
+          "name": "Swamee-Jain equation",
+          "tier": 3,
+          "aliases": [
+            "Swamee-Jain"
+          ]
+        },
+        {
+          "name": "Similitude",
+          "tier": 3,
+          "aliases": [
+            "dynamic similarity",
+            "model similitude",
+            "similarity laws"
+          ]
+        },
+        {
           "name": "Moment of momentum",
           "tier": 4,
           "aliases": [
             "angular momentum equation",
-            "Euler turbomachine equation"
+            "Euler turbomachine equation",
+            "Euler turbine equation",
+            "Euler pump equation"
           ],
           "note": "Basis of pump and turbine theory."
         },
@@ -2402,7 +3781,8 @@
           "name": "Belanger equation",
           "tier": 4,
           "aliases": [
-            "sequent depth equation"
+            "sequent depth equation",
+            "hydraulic jump equation"
           ],
           "note": "Relates depths on either side of a hydraulic jump."
         },
@@ -2413,6 +3793,135 @@
             "Francis formula"
           ],
           "note": "Classic formula for flow over a contracted rectangular weir."
+        },
+        {
+          "name": "Haaland equation",
+          "tier": 4,
+          "aliases": [
+            "Haaland"
+          ]
+        },
+        {
+          "name": "Laplace equation",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Boyle's law",
+          "tier": 4,
+          "aliases": [
+            "Boyle"
+          ]
+        },
+        {
+          "name": "Coanda effect",
+          "tier": 4,
+          "aliases": [
+            "Coanda"
+          ]
+        },
+        {
+          "name": "Magnus effect",
+          "tier": 4,
+          "aliases": [
+            "Magnus"
+          ]
+        },
+        {
+          "name": "Boundary layer theory",
+          "tier": 4,
+          "aliases": [
+            "Prandtl boundary layer theory",
+            "Prandtl boundary layer"
+          ]
+        },
+        {
+          "name": "Saint-Venant equations",
+          "tier": 4,
+          "aliases": [
+            "St. Venant equations",
+            "shallow water equations",
+            "de Saint-Venant equations",
+            "St Venant"
+          ]
+        },
+        {
+          "name": "Dupuit equation",
+          "tier": 4,
+          "aliases": [
+            "Dupuit",
+            "Dupuit-Forchheimer",
+            "Dupuit assumption"
+          ]
+        },
+        {
+          "name": "Thiem equation",
+          "tier": 4,
+          "aliases": [
+            "Thiem"
+          ]
+        },
+        {
+          "name": "Theis equation",
+          "tier": 4,
+          "aliases": [
+            "Theis"
+          ]
+        },
+        {
+          "name": "Kozeny-Carman equation",
+          "tier": 4,
+          "aliases": [
+            "Kozeny-Carman",
+            "Carman-Kozeny"
+          ]
+        },
+        {
+          "name": "Shields criterion",
+          "tier": 4,
+          "aliases": [
+            "Shields",
+            "Shields diagram"
+          ]
+        },
+        {
+          "name": "Cipolletti formula",
+          "tier": 4,
+          "aliases": [
+            "Cipolletti weir equation"
+          ]
+        },
+        {
+          "name": "Fanning equation",
+          "tier": 4,
+          "aliases": [
+            "Fanning friction equation"
+          ]
+        },
+        {
+          "name": "Lane's balance",
+          "tier": 4,
+          "aliases": [
+            "Lane's relation",
+            "Lane's principle"
+          ]
+        },
+        {
+          "name": "Froude similarity",
+          "tier": 4,
+          "aliases": [
+            "Froude's law",
+            "Froude scaling",
+            "Froude model law"
+          ]
+        },
+        {
+          "name": "Reynolds similarity",
+          "tier": 4,
+          "aliases": [
+            "Reynolds model law",
+            "Reynolds scaling"
+          ]
         },
         {
           "name": "d'Alembert's paradox",
@@ -2466,6 +3975,87 @@
             "log law",
             "logarithmic velocity profile"
           ]
+        },
+        {
+          "name": "Jurin's law",
+          "tier": 5,
+          "aliases": [
+            "Jurin"
+          ]
+        },
+        {
+          "name": "Prandtl-Glauert rule",
+          "tier": 5,
+          "aliases": [
+            "Prandtl-Glauert"
+          ]
+        },
+        {
+          "name": "Kolmogorov's theory",
+          "tier": 5,
+          "aliases": [
+            "Kolmogorov",
+            "Kolmogorov -5/3 law",
+            "K41"
+          ]
+        },
+        {
+          "name": "Forchheimer equation",
+          "tier": 5,
+          "aliases": [
+            "Forchheimer"
+          ]
+        },
+        {
+          "name": "Bresse equation",
+          "tier": 5,
+          "aliases": [
+            "Bresse"
+          ]
+        },
+        {
+          "name": "Kindsvater-Carter equation",
+          "tier": 5,
+          "aliases": [
+            "Kindsvater-Carter"
+          ]
+        },
+        {
+          "name": "Rehbock formula",
+          "tier": 5,
+          "aliases": [
+            "Rehbock"
+          ]
+        },
+        {
+          "name": "Kutter formula",
+          "tier": 5,
+          "aliases": [
+            "Ganguillet-Kutter formula",
+            "Ganguillet-Kutter"
+          ]
+        },
+        {
+          "name": "Bazin formula",
+          "tier": 5,
+          "aliases": [
+            "Bazin"
+          ]
+        },
+        {
+          "name": "Lacey regime equations",
+          "tier": 5,
+          "aliases": [
+            "Lacey regime",
+            "Lacey"
+          ]
+        },
+        {
+          "name": "Allievi equations",
+          "tier": 5,
+          "aliases": [
+            "Allievi"
+          ]
         }
       ]
     },
@@ -2487,7 +4077,11 @@
             "90 degree elbow",
             "bend",
             "pipe bend",
-            "90 elbow"
+            "90 elbow",
+            "90 degree bend",
+            "90",
+            "short radius elbow",
+            "standard elbow"
           ]
         },
         {
@@ -2536,7 +4130,8 @@
             "tee junction",
             "T fitting",
             "branch",
-            "tee fitting"
+            "tee fitting",
+            "T"
           ]
         },
         {
@@ -2545,15 +4140,24 @@
         },
         {
           "name": "Gate valve",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "gate"
+          ]
         },
         {
           "name": "Check valve",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "check"
+          ]
         },
         {
           "name": "Ball valve",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "ball"
+          ]
         },
         {
           "name": "Butterfly valve",
@@ -2573,7 +4177,8 @@
           "tier": 3,
           "aliases": [
             "45 elbow",
-            "45 bend"
+            "45 bend",
+            "45"
           ]
         },
         {
@@ -2581,7 +4186,9 @@
           "tier": 3,
           "aliases": [
             "gradual contraction",
-            "concentric reducer"
+            "concentric reducer",
+            "bushing",
+            "reducing bushing"
           ]
         },
         {
@@ -2606,6 +4213,24 @@
           "name": "Coupling",
           "tier": 3,
           "note": "Usually a very small loss."
+        },
+        {
+          "name": "Long radius elbow",
+          "tier": 3,
+          "aliases": [
+            "long sweep",
+            "sweep",
+            "long radius bend"
+          ]
+        },
+        {
+          "name": "Faucet",
+          "tier": 3,
+          "aliases": [
+            "tap",
+            "spigot",
+            "hose bib"
+          ]
         },
         {
           "name": "Union",
@@ -2672,6 +4297,31 @@
           ]
         },
         {
+          "name": "Venturi meter",
+          "tier": 4,
+          "aliases": [
+            "venturi"
+          ]
+        },
+        {
+          "name": "Nozzle",
+          "tier": 4,
+          "aliases": [
+            "flow nozzle",
+            "spray nozzle"
+          ]
+        },
+        {
+          "name": "Manhole",
+          "tier": 4,
+          "aliases": [
+            "junction box",
+            "manhole junction",
+            "access hole"
+          ],
+          "note": "Junction and manhole losses in storm sewer design (e.g., FHWA HEC-22)."
+        },
+        {
           "name": "Plug valve",
           "tier": 5
         },
@@ -2715,6 +4365,20 @@
           "aliases": [
             "cross"
           ]
+        },
+        {
+          "name": "Corporation stop",
+          "tier": 5,
+          "aliases": [
+            "corp stop"
+          ]
+        },
+        {
+          "name": "Curb stop",
+          "tier": 5,
+          "aliases": [
+            "curb valve"
+          ]
         }
       ]
     },
@@ -2730,14 +4394,45 @@
       "answers": [
         {
           "name": "Hydraulic jump",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "jump"
+          ]
         },
         {
           "name": "Manning's n",
           "tier": 0,
           "aliases": [
             "Manning roughness coefficient",
-            "Manning's roughness"
+            "Manning's roughness",
+            "n value",
+            "n"
+          ]
+        },
+        {
+          "name": "Flow depth",
+          "tier": 0,
+          "aliases": [
+            "depth",
+            "y",
+            "water depth"
+          ]
+        },
+        {
+          "name": "Average velocity",
+          "tier": 0,
+          "aliases": [
+            "velocity",
+            "mean velocity",
+            "V"
+          ]
+        },
+        {
+          "name": "Discharge",
+          "tier": 0,
+          "aliases": [
+            "flow rate",
+            "volumetric flow rate"
           ]
         },
         {
@@ -2769,6 +4464,55 @@
           "tier": 1,
           "aliases": [
             "Fr"
+          ]
+        },
+        {
+          "name": "Uniform flow",
+          "tier": 1
+        },
+        {
+          "name": "Subcritical flow",
+          "tier": 1,
+          "aliases": [
+            "subcritical",
+            "tranquil flow"
+          ]
+        },
+        {
+          "name": "Supercritical flow",
+          "tier": 1,
+          "aliases": [
+            "supercritical",
+            "rapid flow",
+            "shooting flow"
+          ]
+        },
+        {
+          "name": "Critical flow",
+          "tier": 1
+        },
+        {
+          "name": "Flow area",
+          "tier": 1,
+          "aliases": [
+            "area",
+            "cross-sectional area",
+            "A",
+            "wetted area"
+          ]
+        },
+        {
+          "name": "Trapezoidal channel",
+          "tier": 1,
+          "aliases": [
+            "trapezoidal section"
+          ]
+        },
+        {
+          "name": "Rectangular channel",
+          "tier": 1,
+          "aliases": [
+            "rectangular section"
           ]
         },
         {
@@ -2824,6 +4568,93 @@
             "q",
             "discharge per unit width",
             "unit flow rate"
+          ]
+        },
+        {
+          "name": "Water surface profile",
+          "tier": 2,
+          "aliases": [
+            "GVF profile",
+            "free surface profile",
+            "water surface"
+          ]
+        },
+        {
+          "name": "Critical velocity",
+          "tier": 2,
+          "aliases": [
+            "Vc"
+          ]
+        },
+        {
+          "name": "Critical slope",
+          "tier": 2,
+          "aliases": [
+            "Sc"
+          ]
+        },
+        {
+          "name": "Stage",
+          "tier": 2,
+          "aliases": [
+            "water surface elevation",
+            "WSE",
+            "water level"
+          ]
+        },
+        {
+          "name": "Tailwater",
+          "tier": 2,
+          "aliases": [
+            "TW",
+            "tailwater depth"
+          ]
+        },
+        {
+          "name": "Headwater",
+          "tier": 2,
+          "aliases": [
+            "HW",
+            "headwater depth"
+          ]
+        },
+        {
+          "name": "Side slope",
+          "tier": 2,
+          "aliases": [
+            "side slope ratio"
+          ]
+        },
+        {
+          "name": "Triangular channel",
+          "tier": 2,
+          "aliases": [
+            "triangular section",
+            "V-shaped channel"
+          ]
+        },
+        {
+          "name": "Rating curve",
+          "tier": 2,
+          "aliases": [
+            "stage-discharge curve",
+            "stage-discharge",
+            "rating"
+          ]
+        },
+        {
+          "name": "Weir",
+          "tier": 2,
+          "aliases": [
+            "broad-crested weir",
+            "sharp-crested weir"
+          ]
+        },
+        {
+          "name": "Sluice gate",
+          "tier": 2,
+          "aliases": [
+            "underflow gate"
           ]
         },
         {
@@ -2889,6 +4720,98 @@
           ]
         },
         {
+          "name": "Gradually varied flow",
+          "tier": 3,
+          "aliases": [
+            "GVF"
+          ]
+        },
+        {
+          "name": "Rapidly varied flow",
+          "tier": 3,
+          "aliases": [
+            "RVF"
+          ]
+        },
+        {
+          "name": "Hydraulic grade line",
+          "tier": 3,
+          "aliases": [
+            "HGL"
+          ]
+        },
+        {
+          "name": "Head loss in jump",
+          "tier": 3,
+          "aliases": [
+            "jump energy loss",
+            "energy loss across jump",
+            "head loss across jump",
+            "energy dissipation"
+          ]
+        },
+        {
+          "name": "Drawdown curve",
+          "tier": 3,
+          "aliases": [
+            "drawdown",
+            "drawdown profile"
+          ]
+        },
+        {
+          "name": "Stilling basin",
+          "tier": 3
+        },
+        {
+          "name": "Channel lining",
+          "tier": 3,
+          "aliases": [
+            "lining",
+            "riprap lining",
+            "riprap"
+          ]
+        },
+        {
+          "name": "Circular channel",
+          "tier": 3,
+          "aliases": [
+            "partially full pipe",
+            "circular section"
+          ]
+        },
+        {
+          "name": "Invert",
+          "tier": 3,
+          "aliases": [
+            "channel invert",
+            "invert elevation"
+          ]
+        },
+        {
+          "name": "Overbank",
+          "tier": 3,
+          "aliases": [
+            "overbank flow"
+          ]
+        },
+        {
+          "name": "Channel transition",
+          "tier": 3,
+          "aliases": [
+            "transition",
+            "contraction",
+            "expansion"
+          ]
+        },
+        {
+          "name": "Flume",
+          "tier": 3,
+          "aliases": [
+            "Parshall flume",
+            "critical depth flume"
+          ]
+        },
+        {
           "name": "Section factor",
           "tier": 4,
           "aliases": [
@@ -2941,6 +4864,31 @@
             "kinetic energy correction factor"
           ],
           "note": "Corrects velocity head for a nonuniform velocity distribution."
+        },
+        {
+          "name": "Length of jump",
+          "tier": 4,
+          "aliases": [
+            "jump length"
+          ]
+        },
+        {
+          "name": "Thalweg",
+          "tier": 4
+        },
+        {
+          "name": "Velocity distribution",
+          "tier": 4,
+          "aliases": [
+            "velocity profile"
+          ]
+        },
+        {
+          "name": "Superelevation",
+          "tier": 4,
+          "aliases": [
+            "banking"
+          ]
         },
         {
           "name": "Momentum coefficient",
@@ -3001,6 +4949,18 @@
           "aliases": [
             "Chezy coefficient"
           ]
+        },
+        {
+          "name": "Secondary currents",
+          "tier": 5,
+          "aliases": [
+            "secondary flow",
+            "helical flow"
+          ]
+        },
+        {
+          "name": "Hydraulic exponent",
+          "tier": 5
         }
       ]
     },
@@ -3029,7 +4989,8 @@
           "tier": 0,
           "aliases": [
             "mild",
-            "mild channel"
+            "mild channel",
+            "subcritical slope"
           ]
         },
         {
@@ -3047,7 +5008,8 @@
           "tier": 1,
           "aliases": [
             "steep",
-            "steep channel"
+            "steep channel",
+            "supercritical slope"
           ]
         },
         {
@@ -3064,7 +5026,8 @@
           "aliases": [
             "horizontal",
             "horizontal channel",
-            "zero slope"
+            "zero slope",
+            "flat slope"
           ]
         },
         {
@@ -3073,7 +5036,8 @@
           "aliases": [
             "adverse",
             "adverse channel",
-            "negative slope"
+            "negative slope",
+            "uphill slope"
           ]
         },
         {
@@ -3189,7 +5153,9 @@
           "name": "Hazen-Williams equation",
           "tier": 0,
           "aliases": [
-            "Hazen-Williams"
+            "Hazen-Williams",
+            "C factor",
+            "Hazen-Williams C"
           ]
         },
         {
@@ -3198,7 +5164,9 @@
           "aliases": [
             "Hardy Cross",
             "method of balancing heads",
-            "balancing heads"
+            "balancing heads",
+            "loop method",
+            "loop equations"
           ]
         },
         {
@@ -3223,6 +5191,32 @@
           "aliases": [
             "conservation of mass",
             "continuity"
+          ]
+        },
+        {
+          "name": "Minor loss coefficients",
+          "tier": 1,
+          "aliases": [
+            "minor losses",
+            "K values",
+            "K factor",
+            "loss coefficient",
+            "K method"
+          ]
+        },
+        {
+          "name": "Friction factor",
+          "tier": 1,
+          "aliases": [
+            "Darcy friction factor",
+            "f"
+          ]
+        },
+        {
+          "name": "Reynolds number",
+          "tier": 1,
+          "aliases": [
+            "Re"
           ]
         },
         {
@@ -3275,6 +5269,27 @@
           "aliases": [
             "HGL",
             "piezometric line"
+          ]
+        },
+        {
+          "name": "Relative roughness",
+          "tier": 2,
+          "aliases": [
+            "e/D"
+          ]
+        },
+        {
+          "name": "System curve",
+          "tier": 2,
+          "aliases": [
+            "system head curve"
+          ]
+        },
+        {
+          "name": "Pump curve",
+          "tier": 2,
+          "aliases": [
+            "pump characteristic curve"
           ]
         },
         {
@@ -3333,6 +5348,40 @@
           ]
         },
         {
+          "name": "Transient analysis",
+          "tier": 3,
+          "aliases": [
+            "surge analysis",
+            "water hammer analysis",
+            "hydraulic transient analysis"
+          ]
+        },
+        {
+          "name": "Fire flow analysis",
+          "tier": 3,
+          "aliases": [
+            "fire flow"
+          ]
+        },
+        {
+          "name": "Spreadsheet solver",
+          "tier": 3,
+          "aliases": [
+            "Excel",
+            "Excel Solver",
+            "Goal Seek",
+            "spreadsheet"
+          ]
+        },
+        {
+          "name": "Nomograph",
+          "tier": 3,
+          "aliases": [
+            "nomogram",
+            "pipe flow nomograph"
+          ]
+        },
+        {
           "name": "Newton-Raphson method",
           "tier": 4,
           "aliases": [
@@ -3365,7 +5414,8 @@
           "aliases": [
             "fire flow test",
             "flow test",
-            "hydrant test"
+            "hydrant test",
+            "pitot gauge"
           ],
           "note": "Field static/residual pressure test used to calibrate models."
         },
@@ -3382,7 +5432,10 @@
           "tier": 4,
           "aliases": [
             "nodal method",
-            "node equations"
+            "node equations",
+            "continuity at nodes",
+            "junction equation",
+            "node continuity"
           ]
         },
         {
@@ -3399,6 +5452,80 @@
             "Bentley WaterCAD"
           ],
           "note": "Bentley's water distribution modeling program; WaterGEMS is its GIS-integrated sibling."
+        },
+        {
+          "name": "Kirchhoff's laws",
+          "tier": 4,
+          "aliases": [
+            "Kirchhoff"
+          ]
+        },
+        {
+          "name": "Hunter's curve",
+          "tier": 4,
+          "aliases": [
+            "fixture units",
+            "fixture unit method",
+            "Hunter's method",
+            "WSFU"
+          ]
+        },
+        {
+          "name": "Crane TP-410",
+          "tier": 4,
+          "aliases": [
+            "Crane",
+            "Crane Technical Paper 410",
+            "TP-410"
+          ],
+          "note": "Standard reference for valve and fitting K values."
+        },
+        {
+          "name": "Model calibration",
+          "tier": 4,
+          "aliases": [
+            "calibration",
+            "pipe calibration"
+          ]
+        },
+        {
+          "name": "C-factor test",
+          "tier": 4,
+          "aliases": [
+            "pipe roughness test"
+          ]
+        },
+        {
+          "name": "Water quality modeling",
+          "tier": 4,
+          "aliases": [
+            "water age",
+            "quality modeling",
+            "water quality analysis"
+          ]
+        },
+        {
+          "name": "Fanning friction factor",
+          "tier": 4,
+          "aliases": [
+            "Fanning",
+            "Fanning equation"
+          ]
+        },
+        {
+          "name": "InfoWater",
+          "tier": 4,
+          "aliases": [
+            "InfoWater Pro"
+          ]
+        },
+        {
+          "name": "SewerGEMS",
+          "tier": 4
+        },
+        {
+          "name": "StormCAD",
+          "tier": 4
         },
         {
           "name": "Method of balancing flows",
@@ -3444,6 +5571,25 @@
           "name": "KYPipe",
           "tier": 5,
           "note": "Network software from the University of Kentucky."
+        },
+        {
+          "name": "AFT Fathom",
+          "tier": 5,
+          "aliases": [
+            "Fathom"
+          ]
+        },
+        {
+          "name": "PIPE-FLO",
+          "tier": 5,
+          "aliases": []
+        },
+        {
+          "name": "Serghides equation",
+          "tier": 5,
+          "aliases": [
+            "Serghides"
+          ]
         }
       ]
     },
@@ -3479,6 +5625,16 @@
           ]
         },
         {
+          "name": "Flow rate",
+          "tier": 0,
+          "aliases": [
+            "capacity",
+            "discharge",
+            "Q",
+            "pump capacity"
+          ]
+        },
+        {
           "name": "System curve",
           "tier": 1,
           "aliases": [
@@ -3504,6 +5660,13 @@
           ]
         },
         {
+          "name": "Centrifugal pump",
+          "tier": 1,
+          "aliases": [
+            "centrifugal"
+          ]
+        },
+        {
           "name": "Best efficiency point",
           "tier": 2,
           "aliases": [
@@ -3515,7 +5678,9 @@
           "tier": 2,
           "aliases": [
             "TDH",
-            "total head"
+            "total head",
+            "head",
+            "pump head"
           ]
         },
         {
@@ -3524,7 +5689,8 @@
           "aliases": [
             "BHP",
             "shaft power",
-            "brake power"
+            "brake power",
+            "horsepower"
           ]
         },
         {
@@ -3537,7 +5703,10 @@
         },
         {
           "name": "Shutoff head",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "dead head"
+          ]
         },
         {
           "name": "Static head",
@@ -3562,6 +5731,56 @@
           ]
         },
         {
+          "name": "Friction head",
+          "tier": 2,
+          "aliases": [
+            "friction loss",
+            "head loss",
+            "major losses"
+          ]
+        },
+        {
+          "name": "Minor losses",
+          "tier": 2,
+          "aliases": [
+            "fitting losses"
+          ]
+        },
+        {
+          "name": "Pump speed",
+          "tier": 2,
+          "aliases": [
+            "rpm",
+            "speed",
+            "rotational speed"
+          ]
+        },
+        {
+          "name": "Motor horsepower",
+          "tier": 2,
+          "aliases": [
+            "motor size",
+            "motor power"
+          ]
+        },
+        {
+          "name": "Positive displacement pump",
+          "tier": 2,
+          "aliases": [
+            "positive displacement",
+            "PD pump"
+          ]
+        },
+        {
+          "name": "Pump station",
+          "tier": 2,
+          "aliases": [
+            "lift station",
+            "pumping station",
+            "booster station"
+          ]
+        },
+        {
           "name": "Specific speed",
           "tier": 3,
           "aliases": [
@@ -3575,7 +5794,8 @@
           "aliases": [
             "hydraulic horsepower",
             "WHP",
-            "water power"
+            "water power",
+            "hydraulic power"
           ]
         },
         {
@@ -3589,7 +5809,10 @@
         },
         {
           "name": "Priming",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "prime"
+          ]
         },
         {
           "name": "Variable frequency drive",
@@ -3614,6 +5837,67 @@
           "tier": 3
         },
         {
+          "name": "Velocity head",
+          "tier": 3
+        },
+        {
+          "name": "Vapor pressure",
+          "tier": 3,
+          "aliases": [
+            "vapour pressure"
+          ]
+        },
+        {
+          "name": "Discharge head",
+          "tier": 3,
+          "aliases": [
+            "static discharge head"
+          ]
+        },
+        {
+          "name": "Suction head",
+          "tier": 3,
+          "aliases": [
+            "static suction head",
+            "flooded suction"
+          ]
+        },
+        {
+          "name": "Water hammer",
+          "tier": 3,
+          "aliases": [
+            "surge",
+            "hydraulic transient",
+            "pressure surge"
+          ]
+        },
+        {
+          "name": "Check valve",
+          "tier": 3
+        },
+        {
+          "name": "Throttling",
+          "tier": 3,
+          "aliases": [
+            "throttle valve",
+            "throttling valve",
+            "throttle"
+          ]
+        },
+        {
+          "name": "Motor efficiency",
+          "tier": 3
+        },
+        {
+          "name": "Pump selection chart",
+          "tier": 3,
+          "aliases": [
+            "coverage chart",
+            "tombstone chart",
+            "selection chart"
+          ]
+        },
+        {
           "name": "Suction specific speed",
           "tier": 4,
           "aliases": [
@@ -3625,7 +5909,10 @@
         {
           "name": "Wire-to-water efficiency",
           "tier": 4,
-          "note": "Overall motor-plus-pump efficiency."
+          "note": "Overall motor-plus-pump efficiency.",
+          "aliases": [
+            "overall efficiency"
+          ]
         },
         {
           "name": "Minimum submergence",
@@ -3661,6 +5948,82 @@
         {
           "name": "Dry well",
           "tier": 4
+        },
+        {
+          "name": "Foot valve",
+          "tier": 4
+        },
+        {
+          "name": "Vortexing",
+          "tier": 4,
+          "aliases": [
+            "vortex formation",
+            "air-entraining vortex"
+          ]
+        },
+        {
+          "name": "Air binding",
+          "tier": 4,
+          "aliases": [
+            "air lock"
+          ]
+        },
+        {
+          "name": "Air entrainment",
+          "tier": 4
+        },
+        {
+          "name": "Service factor",
+          "tier": 4
+        },
+        {
+          "name": "Mechanical seal",
+          "tier": 4,
+          "aliases": [
+            "seal",
+            "shaft seal"
+          ]
+        },
+        {
+          "name": "Volute",
+          "tier": 4,
+          "aliases": [
+            "volute casing"
+          ]
+        },
+        {
+          "name": "Eccentric reducer",
+          "tier": 4,
+          "aliases": [
+            "flat-on-top reducer"
+          ]
+        },
+        {
+          "name": "Pump intake design",
+          "tier": 4,
+          "aliases": [
+            "pump sump",
+            "sump design",
+            "intake design",
+            "intake"
+          ]
+        },
+        {
+          "name": "Cycle time",
+          "tier": 4,
+          "aliases": [
+            "starts per hour",
+            "pump cycling"
+          ]
+        },
+        {
+          "name": "Control levels",
+          "tier": 4,
+          "aliases": [
+            "pump on level",
+            "pump off level",
+            "float switch"
+          ]
         },
         {
           "name": "Firm capacity",
@@ -3703,6 +6066,22 @@
             "NPSH margin ratio"
           ],
           "note": "NPSH available minus NPSH required, often stated as the ratio NPSHA/NPSHR."
+        },
+        {
+          "name": "Radial thrust",
+          "tier": 5
+        },
+        {
+          "name": "Axial thrust",
+          "tier": 5
+        },
+        {
+          "name": "Power factor",
+          "tier": 5
+        },
+        {
+          "name": "Inducer",
+          "tier": 5
         }
       ]
     },
@@ -3763,7 +6142,9 @@
           "name": "Ogee weir",
           "tier": 2,
           "aliases": [
-            "ogee"
+            "ogee",
+            "Creager profile",
+            "Creager"
           ]
         },
         {
@@ -3829,6 +6210,40 @@
           ]
         },
         {
+          "name": "Fixed weir",
+          "tier": 3,
+          "aliases": [
+            "fixed crest weir"
+          ]
+        },
+        {
+          "name": "Effluent weir",
+          "tier": 3,
+          "aliases": [
+            "clarifier weir",
+            "clarifier effluent weir",
+            "effluent launder weir"
+          ]
+        },
+        {
+          "name": "Low-head dam",
+          "tier": 3,
+          "aliases": [
+            "run-of-river dam"
+          ]
+        },
+        {
+          "name": "Rock weir",
+          "tier": 3,
+          "aliases": [
+            "boulder weir"
+          ]
+        },
+        {
+          "name": "Check dam",
+          "tier": 3
+        },
+        {
           "name": "Duckbill weir",
           "tier": 4
         },
@@ -3875,6 +6290,63 @@
           "tier": 4
         },
         {
+          "name": "Long-crested weir",
+          "tier": 4,
+          "aliases": [
+            "long crested"
+          ]
+        },
+        {
+          "name": "Inflatable weir",
+          "tier": 4,
+          "aliases": [
+            "rubber weir",
+            "rubber dam",
+            "inflatable dam"
+          ]
+        },
+        {
+          "name": "Movable weir",
+          "tier": 4,
+          "aliases": [
+            "crest gate",
+            "gated weir"
+          ]
+        },
+        {
+          "name": "CSO weir",
+          "tier": 4,
+          "aliases": [
+            "combined sewer overflow weir",
+            "sewer overflow weir",
+            "overflow weir"
+          ]
+        },
+        {
+          "name": "Drop structure",
+          "tier": 4,
+          "aliases": [
+            "drop weir",
+            "grade control structure"
+          ]
+        },
+        {
+          "name": "Narrow-crested weir",
+          "tier": 4,
+          "aliases": [
+            "narrow crested"
+          ]
+        },
+        {
+          "name": "Oblique weir",
+          "tier": 4,
+          "aliases": [
+            "skew weir",
+            "skewed weir",
+            "diagonal weir"
+          ]
+        },
+        {
           "name": "Parabolic weir",
           "tier": 5
         },
@@ -3884,12 +6356,31 @@
         },
         {
           "name": "Circular weir",
-          "tier": 5
+          "tier": 5,
+          "aliases": [
+            "morning glory"
+          ]
         },
         {
           "name": "Fish weir",
           "tier": 5,
           "note": "Ancient fish trap made of stakes or stones across a stream."
+        },
+        {
+          "name": "Needle weir",
+          "tier": 5,
+          "aliases": [
+            "needle dam"
+          ]
+        },
+        {
+          "name": "W-weir",
+          "tier": 5
+        },
+        {
+          "name": "Cross vane",
+          "tier": 5,
+          "aliases": []
         }
       ]
     },
@@ -3919,7 +6410,8 @@
           "name": "Sluice gate",
           "tier": 1,
           "aliases": [
-            "sluice"
+            "sluice",
+            "gate"
           ]
         },
         {
@@ -3952,7 +6444,10 @@
         },
         {
           "name": "Stilling basin",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "hydraulic jump basin"
+          ]
         },
         {
           "name": "Tainter gate",
@@ -3980,6 +6475,36 @@
         {
           "name": "Check dam",
           "tier": 2
+        },
+        {
+          "name": "Outlet works",
+          "tier": 2,
+          "aliases": [
+            "outlet structure",
+            "outlet"
+          ]
+        },
+        {
+          "name": "Floodwall",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Detention pond",
+          "tier": 2,
+          "aliases": [
+            "detention basin",
+            "retention pond",
+            "stormwater pond"
+          ]
+        },
+        {
+          "name": "Orifice",
+          "tier": 2,
+          "aliases": [
+            "orifice plate",
+            "outlet orifice"
+          ]
         },
         {
           "name": "Energy dissipator",
@@ -4030,6 +6555,84 @@
           "tier": 3
         },
         {
+          "name": "Morning glory spillway",
+          "tier": 3,
+          "aliases": [
+            "shaft spillway",
+            "glory hole",
+            "bell-mouth spillway"
+          ]
+        },
+        {
+          "name": "Diversion tunnel",
+          "tier": 3
+        },
+        {
+          "name": "Aqueduct",
+          "tier": 3
+        },
+        {
+          "name": "Cofferdam",
+          "tier": 3
+        },
+        {
+          "name": "Outlet valve",
+          "tier": 3,
+          "aliases": [
+            "valve",
+            "gate valve",
+            "needle valve"
+          ]
+        },
+        {
+          "name": "Trash rack",
+          "tier": 3,
+          "aliases": [
+            "bar screen"
+          ]
+        },
+        {
+          "name": "Headworks",
+          "tier": 3,
+          "aliases": [
+            "canal headworks"
+          ]
+        },
+        {
+          "name": "Cross regulator",
+          "tier": 3,
+          "aliases": [
+            "regulator",
+            "check structure",
+            "canal check"
+          ]
+        },
+        {
+          "name": "Turnout",
+          "tier": 3,
+          "aliases": [
+            "canal turnout",
+            "farm turnout"
+          ]
+        },
+        {
+          "name": "Riser structure",
+          "tier": 3,
+          "aliases": [
+            "riser",
+            "principal spillway riser",
+            "outlet riser"
+          ]
+        },
+        {
+          "name": "Pump station",
+          "tier": 3,
+          "aliases": [
+            "pumping station",
+            "pumping plant"
+          ]
+        },
+        {
           "name": "Baffle blocks",
           "tier": 4,
           "aliases": [
@@ -4049,7 +6652,10 @@
           "name": "Groin",
           "tier": 4,
           "aliases": [
-            "groyne"
+            "groyne",
+            "wing dam",
+            "wing dike",
+            "spur dike"
           ]
         },
         {
@@ -4073,6 +6679,69 @@
           "name": "Fuse plug",
           "tier": 4,
           "note": "Erodible embankment section that washes out at a set level."
+        },
+        {
+          "name": "Wicket gate",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Crest gate",
+          "tier": 4,
+          "aliases": [
+            "spillway crest gate"
+          ]
+        },
+        {
+          "name": "Ski jump",
+          "tier": 4,
+          "aliases": [
+            "flip bucket",
+            "ski-jump spillway"
+          ]
+        },
+        {
+          "name": "Plunge pool",
+          "tier": 4
+        },
+        {
+          "name": "Baffled chute",
+          "tier": 4,
+          "aliases": [
+            "baffled apron drop",
+            "baffled chute drop"
+          ]
+        },
+        {
+          "name": "Impact basin",
+          "tier": 4,
+          "aliases": [
+            "USBR Type VI",
+            "impact stilling basin"
+          ]
+        },
+        {
+          "name": "Rock vane",
+          "tier": 4,
+          "aliases": [
+            "J-hook vane",
+            "J-hook"
+          ]
+        },
+        {
+          "name": "Training wall",
+          "tier": 4,
+          "aliases": [
+            "guide wall"
+          ]
+        },
+        {
+          "name": "Fish screen",
+          "tier": 4
+        },
+        {
+          "name": "Butterfly valve",
+          "tier": 4
         },
         {
           "name": "Bascule gate",
@@ -4116,6 +6785,30 @@
             "needles"
           ],
           "note": "Removable vertical timbers set against a frame."
+        },
+        {
+          "name": "Howell-Bunger valve",
+          "tier": 5,
+          "aliases": [
+            "fixed cone valve",
+            "Howell Bunger"
+          ]
+        },
+        {
+          "name": "Hollow jet valve",
+          "tier": 5
+        },
+        {
+          "name": "Ring follower gate",
+          "tier": 5
+        },
+        {
+          "name": "Dentated sill",
+          "tier": 5
+        },
+        {
+          "name": "Bendway weir",
+          "tier": 5
         }
       ]
     },
@@ -4157,7 +6850,9 @@
           "tier": 1,
           "aliases": [
             "concrete box culvert",
-            "RCB"
+            "RCB",
+            "cast-in-place box",
+            "CIP box"
           ]
         },
         {
@@ -4166,6 +6861,22 @@
           "aliases": [
             "circular culvert",
             "round culvert"
+          ]
+        },
+        {
+          "name": "Corrugated metal pipe",
+          "tier": 1,
+          "aliases": [
+            "CMP",
+            "corrugated metal",
+            "corrugated steel pipe"
+          ]
+        },
+        {
+          "name": "Reinforced concrete pipe",
+          "tier": 1,
+          "aliases": [
+            "RCP"
           ]
         },
         {
@@ -4224,6 +6935,99 @@
           "tier": 2,
           "aliases": [
             "Ke"
+          ]
+        },
+        {
+          "name": "Square-edge inlet",
+          "tier": 2,
+          "aliases": [
+            "square edge",
+            "square edged",
+            "square-edged inlet",
+            "headwall square edge"
+          ]
+        },
+        {
+          "name": "HW/D ratio",
+          "tier": 2,
+          "aliases": [
+            "HW/D",
+            "headwater-to-diameter ratio"
+          ]
+        },
+        {
+          "name": "HDPE pipe",
+          "tier": 2,
+          "aliases": [
+            "HDPE",
+            "corrugated plastic pipe"
+          ]
+        },
+        {
+          "name": "Critical depth",
+          "tier": 2,
+          "aliases": [
+            "dc",
+            "yc"
+          ]
+        },
+        {
+          "name": "Normal depth",
+          "tier": 2,
+          "aliases": [
+            "yn"
+          ]
+        },
+        {
+          "name": "Culvert slope",
+          "tier": 2,
+          "aliases": [
+            "barrel slope",
+            "slope"
+          ]
+        },
+        {
+          "name": "Exit loss",
+          "tier": 2,
+          "aliases": [
+            "outlet loss"
+          ]
+        },
+        {
+          "name": "Friction loss",
+          "tier": 2,
+          "aliases": [
+            "barrel friction loss"
+          ]
+        },
+        {
+          "name": "Manning's n",
+          "tier": 2,
+          "aliases": [
+            "roughness",
+            "n value"
+          ]
+        },
+        {
+          "name": "Submerged inlet",
+          "tier": 2,
+          "aliases": [
+            "submerged entrance"
+          ]
+        },
+        {
+          "name": "Outlet velocity",
+          "tier": 2,
+          "aliases": [
+            "exit velocity",
+            "velocity"
+          ]
+        },
+        {
+          "name": "Design flow",
+          "tier": 2,
+          "aliases": [
+            "design discharge"
           ]
         },
         {
@@ -4295,6 +7099,134 @@
           ]
         },
         {
+          "name": "Full flow",
+          "tier": 3,
+          "aliases": [
+            "flowing full",
+            "pressure flow"
+          ]
+        },
+        {
+          "name": "Partly full flow",
+          "tier": 3,
+          "aliases": [
+            "part full",
+            "partly full",
+            "partially full"
+          ]
+        },
+        {
+          "name": "Unsubmerged inlet",
+          "tier": 3,
+          "aliases": [
+            "unsubmerged"
+          ]
+        },
+        {
+          "name": "Submerged outlet",
+          "tier": 3
+        },
+        {
+          "name": "Free outlet",
+          "tier": 3,
+          "aliases": [
+            "free outfall"
+          ]
+        },
+        {
+          "name": "Weir flow",
+          "tier": 3
+        },
+        {
+          "name": "Orifice flow",
+          "tier": 3
+        },
+        {
+          "name": "Energy dissipator",
+          "tier": 3,
+          "aliases": [
+            "stilling basin",
+            "outlet energy dissipator"
+          ]
+        },
+        {
+          "name": "Outlet scour",
+          "tier": 3,
+          "aliases": [
+            "scour hole",
+            "scour",
+            "local scour"
+          ]
+        },
+        {
+          "name": "Culvert length",
+          "tier": 3,
+          "aliases": [
+            "barrel length",
+            "length"
+          ]
+        },
+        {
+          "name": "Rise and span",
+          "tier": 3,
+          "aliases": [
+            "rise",
+            "span"
+          ]
+        },
+        {
+          "name": "Freeboard",
+          "tier": 3
+        },
+        {
+          "name": "End treatment",
+          "tier": 3,
+          "aliases": [
+            "safety end treatment",
+            "safety end",
+            "SET"
+          ]
+        },
+        {
+          "name": "Sedimentation",
+          "tier": 3,
+          "aliases": [
+            "sediment",
+            "siltation",
+            "silting"
+          ]
+        },
+        {
+          "name": "Drop inlet",
+          "tier": 3,
+          "aliases": [
+            "drop inlet culvert"
+          ]
+        },
+        {
+          "name": "Hydraulic grade line",
+          "tier": 3,
+          "aliases": [
+            "HGL"
+          ]
+        },
+        {
+          "name": "Energy grade line",
+          "tier": 3,
+          "aliases": [
+            "EGL"
+          ]
+        },
+        {
+          "name": "Culvert nomograph",
+          "tier": 3,
+          "aliases": [
+            "nomograph",
+            "inlet control nomograph",
+            "HDS-5 nomograph"
+          ]
+        },
+        {
           "name": "HY-8",
           "tier": 4,
           "aliases": [
@@ -4350,6 +7282,45 @@
           ]
         },
         {
+          "name": "Safety grate",
+          "tier": 4,
+          "aliases": [
+            "safety bars"
+          ]
+        },
+        {
+          "name": "Trash rack",
+          "tier": 4,
+          "aliases": [
+            "debris rack"
+          ]
+        },
+        {
+          "name": "Low-water crossing",
+          "tier": 4,
+          "aliases": [
+            "dip crossing",
+            "vented ford"
+          ]
+        },
+        {
+          "name": "Skew angle",
+          "tier": 4,
+          "aliases": [
+            "skew",
+            "culvert skew"
+          ]
+        },
+        {
+          "name": "Fall",
+          "tier": 4,
+          "aliases": [
+            "depressed inlet",
+            "inlet depression"
+          ],
+          "note": "Depression of the inlet below the streambed (FHWA HDS-5)."
+        },
+        {
           "name": "Stream simulation",
           "tier": 5,
           "note": "Designing the culvert bed to mimic the natural channel for fish passage."
@@ -4395,7 +7366,9 @@
           "name": "Centrifugal pump",
           "tier": 0,
           "aliases": [
-            "centrifugal"
+            "centrifugal",
+            "Radial flow pump",
+            "radial pump"
           ]
         },
         {
@@ -4471,6 +7444,17 @@
           "tier": 2
         },
         {
+          "name": "Pitcher pump",
+          "tier": 2,
+          "aliases": [
+            "manual pitcher pump"
+          ]
+        },
+        {
+          "name": "Fire pump",
+          "tier": 2
+        },
+        {
           "name": "Mixed flow pump",
           "tier": 3
         },
@@ -4502,7 +7486,9 @@
           "name": "Vertical turbine pump",
           "tier": 3,
           "aliases": [
-            "deep well turbine pump"
+            "deep well turbine pump",
+            "line shaft turbine",
+            "lineshaft pump"
           ],
           "note": "Multistage pump in a column, used in wells and intakes."
         },
@@ -4545,15 +7531,95 @@
         {
           "name": "Bulb turbine",
           "tier": 3,
-          "note": "Low-head axial turbine with the generator in a bulb in the flow."
+          "note": "Low-head axial turbine with the generator in a bulb in the flow.",
+          "aliases": [
+            "pit turbine"
+          ]
         },
         {
           "name": "Water wheel",
           "tier": 3,
           "aliases": [
             "overshot wheel",
-            "undershot wheel"
+            "undershot wheel",
+            "breastshot wheel"
           ]
+        },
+        {
+          "name": "Rotary pump",
+          "tier": 3,
+          "aliases": [
+            "rotary"
+          ]
+        },
+        {
+          "name": "Volute pump",
+          "tier": 3,
+          "aliases": [
+            "volute"
+          ]
+        },
+        {
+          "name": "Multistage pump",
+          "tier": 3,
+          "aliases": [
+            "multistage"
+          ]
+        },
+        {
+          "name": "Double-suction pump",
+          "tier": 3,
+          "aliases": [
+            "double suction"
+          ]
+        },
+        {
+          "name": "Inline pump",
+          "tier": 3,
+          "aliases": [
+            "vertical inline pump"
+          ]
+        },
+        {
+          "name": "Circulator pump",
+          "tier": 3,
+          "aliases": [
+            "circulating pump",
+            "circulator"
+          ]
+        },
+        {
+          "name": "Non-clog pump",
+          "tier": 3,
+          "aliases": [
+            "solids handling pump",
+            "non-clog"
+          ]
+        },
+        {
+          "name": "Slurry pump",
+          "tier": 3
+        },
+        {
+          "name": "Metering pump",
+          "tier": 3,
+          "aliases": [
+            "dosing pump",
+            "chemical feed pump"
+          ]
+        },
+        {
+          "name": "AODD pump",
+          "tier": 3,
+          "aliases": [
+            "AODD",
+            "air-operated double diaphragm pump",
+            "double diaphragm pump"
+          ]
+        },
+        {
+          "name": "Concrete pump",
+          "tier": 3
         },
         {
           "name": "Turgo turbine",
@@ -4612,6 +7678,71 @@
           "tier": 4
         },
         {
+          "name": "Single-stage pump",
+          "tier": 4,
+          "aliases": [
+            "single stage"
+          ]
+        },
+        {
+          "name": "Vane pump",
+          "tier": 4,
+          "aliases": [
+            "sliding vane pump",
+            "rotary vane pump"
+          ]
+        },
+        {
+          "name": "Chopper pump",
+          "tier": 4
+        },
+        {
+          "name": "Vortex pump",
+          "tier": 4,
+          "aliases": [
+            "recessed impeller pump",
+            "recessed impeller"
+          ]
+        },
+        {
+          "name": "Dredge pump",
+          "tier": 4
+        },
+        {
+          "name": "Magnetic drive pump",
+          "tier": 4,
+          "aliases": [
+            "mag drive pump",
+            "mag drive"
+          ]
+        },
+        {
+          "name": "Tubular turbine",
+          "tier": 4,
+          "aliases": [
+            "S-turbine",
+            "tube turbine"
+          ]
+        },
+        {
+          "name": "Hydrokinetic turbine",
+          "tier": 4,
+          "aliases": [
+            "kinetic turbine",
+            "tidal turbine",
+            "in-stream turbine"
+          ]
+        },
+        {
+          "name": "Vacuum pump",
+          "tier": 4
+        },
+        {
+          "name": "Wellpoint pump",
+          "tier": 4,
+          "aliases": []
+        },
+        {
           "name": "Gorlov helical turbine",
           "tier": 5,
           "aliases": [
@@ -4647,6 +7778,46 @@
           "name": "Electromagnetic pump",
           "tier": 5,
           "note": "Moves liquid metals with magnetic fields."
+        },
+        {
+          "name": "Diffuser pump",
+          "tier": 5,
+          "aliases": [
+            "diffuser-type pump"
+          ]
+        },
+        {
+          "name": "Bellows pump",
+          "tier": 5
+        },
+        {
+          "name": "Canned motor pump",
+          "tier": 5,
+          "aliases": [
+            "canned pump"
+          ]
+        },
+        {
+          "name": "Can pump",
+          "tier": 5,
+          "aliases": [
+            "can-type pump"
+          ]
+        },
+        {
+          "name": "Liquid ring pump",
+          "tier": 5,
+          "aliases": [
+            "liquid ring vacuum pump"
+          ]
+        },
+        {
+          "name": "Noria",
+          "tier": 5
+        },
+        {
+          "name": "Chain pump",
+          "tier": 5
         }
       ]
     },
@@ -4666,7 +7837,12 @@
         },
         {
           "name": "Water hammer",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "hammer",
+            "pipe knocking",
+            "hydraulic shock"
+          ]
         },
         {
           "name": "Hydraulic jump",
@@ -4674,6 +7850,42 @@
         },
         {
           "name": "Turbulence",
+          "tier": 1
+        },
+        {
+          "name": "Erosion",
+          "tier": 1,
+          "aliases": [
+            "abrasion",
+            "pipe wear"
+          ]
+        },
+        {
+          "name": "Clogging",
+          "tier": 1,
+          "aliases": [
+            "blockage",
+            "plugging",
+            "clog"
+          ]
+        },
+        {
+          "name": "Backflow",
+          "tier": 1,
+          "aliases": []
+        },
+        {
+          "name": "Head loss",
+          "tier": 1,
+          "aliases": [
+            "pressure drop",
+            "friction loss",
+            "friction",
+            "energy loss"
+          ]
+        },
+        {
+          "name": "Flooding",
           "tier": 1
         },
         {
@@ -4716,6 +7928,70 @@
         {
           "name": "Corrosion",
           "tier": 2
+        },
+        {
+          "name": "FOG buildup",
+          "tier": 2,
+          "aliases": [
+            "FOG",
+            "grease buildup",
+            "grease",
+            "fats oils and grease"
+          ]
+        },
+        {
+          "name": "Root intrusion",
+          "tier": 2,
+          "aliases": [
+            "roots",
+            "tree roots"
+          ]
+        },
+        {
+          "name": "Infiltration and inflow",
+          "tier": 2,
+          "aliases": [
+            "I&I",
+            "I/I",
+            "infiltration",
+            "inflow"
+          ]
+        },
+        {
+          "name": "Low pressure",
+          "tier": 2,
+          "aliases": [
+            "low water pressure",
+            "pressure deficiency"
+          ]
+        },
+        {
+          "name": "Surcharging",
+          "tier": 2,
+          "aliases": [
+            "surcharge",
+            "sewer surcharge",
+            "surcharged pipe"
+          ]
+        },
+        {
+          "name": "Sewer overflow",
+          "tier": 2,
+          "aliases": [
+            "overflow",
+            "SSO",
+            "CSO",
+            "sanitary sewer overflow",
+            "combined sewer overflow"
+          ]
+        },
+        {
+          "name": "Sediment transport",
+          "tier": 2,
+          "aliases": [
+            "bed load",
+            "suspended load"
+          ]
         },
         {
           "name": "Vena contracta",
@@ -4772,6 +8048,106 @@
           ]
         },
         {
+          "name": "Exfiltration",
+          "tier": 3
+        },
+        {
+          "name": "Back-siphonage",
+          "tier": 3,
+          "aliases": [
+            "siphoning"
+          ]
+        },
+        {
+          "name": "Cross connection",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Choked flow",
+          "tier": 3,
+          "aliases": [
+            "choking",
+            "choke"
+          ]
+        },
+        {
+          "name": "Backwater",
+          "tier": 3,
+          "aliases": [
+            "backwater effect"
+          ]
+        },
+        {
+          "name": "Pipe vibration",
+          "tier": 3,
+          "aliases": [
+            "vibration",
+            "noise",
+            "flow-induced vibration"
+          ]
+        },
+        {
+          "name": "Aggradation",
+          "tier": 3
+        },
+        {
+          "name": "Degradation",
+          "tier": 3,
+          "aliases": [
+            "channel degradation",
+            "bed degradation",
+            "incision"
+          ]
+        },
+        {
+          "name": "Meandering",
+          "tier": 3,
+          "aliases": [
+            "meander"
+          ]
+        },
+        {
+          "name": "Bank erosion",
+          "tier": 3
+        },
+        {
+          "name": "Ice jam",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Debris jam",
+          "tier": 3,
+          "aliases": [
+            "debris",
+            "debris accumulation",
+            "drift"
+          ]
+        },
+        {
+          "name": "Eddies",
+          "tier": 3,
+          "aliases": [
+            "eddy currents"
+          ]
+        },
+        {
+          "name": "Drawdown",
+          "tier": 3,
+          "aliases": [
+            "drawdown curve"
+          ]
+        },
+        {
+          "name": "Negative pressure",
+          "tier": 3,
+          "aliases": [
+            "vacuum",
+            "subatmospheric pressure"
+          ]
+        },
+        {
           "name": "Column separation",
           "tier": 4,
           "note": "Pressure drops to vapor pressure during a transient; the collapse causes huge spikes."
@@ -4803,7 +8179,8 @@
           "tier": 4,
           "aliases": [
             "biofouling",
-            "slime"
+            "slime",
+            "fouling"
           ]
         },
         {
@@ -4823,6 +8200,75 @@
             "intake vortex",
             "air-entraining vortex"
           ]
+        },
+        {
+          "name": "Resonance",
+          "tier": 4,
+          "aliases": [
+            "pulsation"
+          ]
+        },
+        {
+          "name": "Stratification",
+          "tier": 4,
+          "aliases": [
+            "density stratification",
+            "thermal stratification"
+          ]
+        },
+        {
+          "name": "Short-circuiting",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Dead zones",
+          "tier": 4,
+          "aliases": [
+            "stagnant zones",
+            "stagnation"
+          ]
+        },
+        {
+          "name": "Water age",
+          "tier": 4
+        },
+        {
+          "name": "Headcut",
+          "tier": 4,
+          "aliases": [
+            "headcutting"
+          ]
+        },
+        {
+          "name": "Pipe flotation",
+          "tier": 4,
+          "aliases": [
+            "flotation",
+            "buoyancy",
+            "uplift",
+            "pipe uplift"
+          ]
+        },
+        {
+          "name": "Standing wave",
+          "tier": 4,
+          "aliases": [
+            "stationary wave"
+          ]
+        },
+        {
+          "name": "Cross waves",
+          "tier": 4,
+          "aliases": [
+            "shock waves",
+            "oblique jump",
+            "oblique hydraulic jump"
+          ]
+        },
+        {
+          "name": "Hydraulic drop",
+          "tier": 4
         },
         {
           "name": "Slug flow",
@@ -4857,6 +8303,10 @@
           "aliases": [
             "pre-rotation"
           ]
+        },
+        {
+          "name": "Frazil ice",
+          "tier": 5
         }
       ]
     }

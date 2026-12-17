@@ -50,3 +50,13 @@ Verified:
 - Spot check: "Basquin's equation" (1910 power law for high-cycle fatigue) and "Neuber's rule" (notch stress and strain): https://arxiv.org/pdf/1909.10741 and https://www.gruppofrattura.it/pdf/fig/numero44/58
 - Spot check: "Reduced modulus" (Engesser-von Karman double modulus): https://faculty.uml.edu/tzuyang_yu/Teaching/documents/SS_LN03_0131_Bucklingofcolumns-II.pdf
 - Spot check: "Curved beam theory" (Winkler-Bach; neutral axis shifts toward the center of curvature): https://www.informit.com/articles/article.aspx?p=2982118&seqNum=14
+
+## Answer-gap pass, December 2026 (review)
+Reviewed 97 added answers and 121 added aliases on existing answers (plus the aliases on new answers): 0 answers cut, 0 retiered, 3 aliases cut, 2 notes rewritten.
+
+- mom-type-stress, "Peak stress": cut aliases "stress concentration" and "local stress". The first is a phenomenon (or factor), not the stress category, and it gave a common phrase T4. "Local stress" is generic and does not specifically mean peak stress. The note was reworded without the code attribution, which could not be checked against an allowed source.
+- mom-type-stress, "Primary stress": note reworded the same way (equilibrium stress that local yielding does not relieve). The answer itself is a standard stress category.
+- mom-type-stress, "Mean stress": cut alias "average stress". That phrase usually means the average normal stress P/A, not the fatigue mean stress σm.
+
+### Answer-gap pass: owner follow-ups
+- mom-type-loading-member: added **Dead load** [T1] (alias "permanent load") beside Live load [T1], and moved the alias "dead load" off Self-weight [T3]. Dead load is one of the first things anyone says; it was scoring as a tier 3 via Self-weight.

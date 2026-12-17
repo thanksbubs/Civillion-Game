@@ -42,3 +42,23 @@ Checked only against secondary sources or professional knowledge (not confirmabl
 ## Curation (after review)
 - `des-nds-adjustment-factor`: all 27 factors and symbols cross-checked against the NDS factor tables (incl. glulam C_I, C_vr, C_c; connection C_g, C_Δ, C_eg, C_tn, C_di, C_st; pole/pile C_ct, C_cs, C_ls). No changes needed.
 - Items the review could not check on official sites (TMS 402-22 empirical design, ACI 318-19 Ie and minimum-stirrup changes) only led to cuts or alias removals, so no unverified answer remains from them.
+
+## Answer-gap pass, December 2026 (review)
+256 added answers and 153 aliases added to existing answers reviewed: 4 answers cut (1 merged into another), 1 renamed, 0 retiered, 5 aliases cut, 4 notes corrected.
+
+- `des-type-reinforcement-concrete` / "U-bars": cut as a duplicate of "Hairpins" (same U-shaped bar); "U-bars" became an alias of "Hairpins" and that note was broadened.
+- `des-type-reinforcement-concrete` / "Deformed wire": renamed "Wire reinforcement" because it carried the alias "plain wire", which is not deformed wire; aliases now include "deformed wire" and "plain wire"; note cites ASTM A1064 (plain and deformed wire and welded wire reinforcement).
+- `des-lateral-system-steel` / "Base isolation": cut; isolation is not a seismic force-resisting system (ASCE 7 Ch. 17 still needs an SFRS above the isolators).
+- `des-lateral-system-steel` / "Supplemental damping": cut; ASCE 7 Ch. 18 damping systems are added to an SFRS and are not one.
+- `des-lateral-system-steel` / "Tuned mass damper": cut; a TMD reduces motion and does not resist lateral force.
+- `des-lateral-system-steel` / "Cold-formed steel shear wall": cut alias "light frame"; too generic (wood light-frame walls are a different system).
+- `des-type-weld-symbol-process` / "Groove angle": cut alias "bevel angle"; AWS A2.4 treats the bevel angle (one member) and the groove angle (included angle) as different dimensions.
+- `des-term-aci-beam-flexure` / "Beam width": cut alias "web width"; for flanged sections b and bw differ.
+- `des-term-aci-beam-flexure` / "Skin reinforcement": note changed from "deep beams" (a defined ACI term) to "beams deeper than 36 in." (ACI 318 9.7.2.3).
+- `des-limit-state-steel-tension-member` / "Slenderness limit": cut added aliases "sag" and "vibration"; they are reasons for the L/r recommendation, not names of a limit state.
+- `des-masonry-design-term` / "Empirical design": note now says it was dropped from TMS 402 in the 2022 edition (Appendix A deleted; TMS 402 2016-to-2022 cross-reference list, masonrysociety.org).
+
+Checked from knowledge and kept: AISC 360 J4.1, ACI 0.80/0.85 Po, r = 0.30h, εt ≥ 0.004, fr = 7.5√f'c, Ec = 57,000√f'c; ASTM C216, C62, C652, C55; modular, Norman and utility brick sizes; Redwood Inspection Service rules (now administered by WWPA).
+
+### Answer-gap pass: owner follow-ups
+- des-term-aci-beam-flexure: moved "As" to Area of tension steel. The old alias "A's" on Compression steel normalizes to "as", so typing As (the commonest ACI symbol) scored Compression steel [T4]. Compression steel keeps "As prime".
