@@ -1,0 +1,258 @@
+/*
+ * Civillion design tokens. Direction "Topping out": the city at dusk as a scoreboard.
+ * Dark first; light mode is "first light" on the same skyline.
+ *
+ * This is the only stylesheet allowed raw colours, px and ms (enforced by scripts/lint-css.ts).
+ * Everything else refers to these custom properties.
+ */
+
+/* ---------- fonts (OFL 1.1, self-hosted, Latin subsets; see public/fonts/README.md) ---------- */
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo.woff2") format("woff2");
+  font-weight: 500 900;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("/fonts/atkinson-hyperlegible-next.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+/* Fallbacks sized to the web fonts' metrics (average glyph width, ascent, descent), so the swap barely moves text. */
+@font-face {
+  font-family: "Archivo Narrow Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
+  size-adjust: 86.13%;
+  ascent-override: 101.94%;
+  descent-override: 24.38%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
+  size-adjust: 104.95%;
+  ascent-override: 83.66%;
+  descent-override: 20.01%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Atkinson Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Helvetica");
+  size-adjust: 99.92%;
+  ascent-override: 98.47%;
+  descent-override: 31.62%;
+  line-gap-override: 0%;
+}
+
+:root {
+  /* ---------- type ---------- */
+  /* Display: Archivo at 75% width for prompts and headings. Numbers: Archivo at 85%, tabular.
+     Text: Atkinson Hyperlegible Next, which keeps 1/l/I and 0/O apart ("R-22", "Type I"). */
+  --font-display: "Archivo", "Archivo Narrow Fallback", sans-serif;
+  --font-num: "Archivo", "Archivo Fallback", sans-serif;
+  --font-text: "Atkinson Hyperlegible Next", "Atkinson Fallback", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --stretch-display: 75%;
+  --stretch-num: 85%;
+
+  --fs-1: 12px; /* labels */
+  --fs-2: 14px; /* secondary text */
+  --fs-3: 16px; /* body */
+  --fs-4: 20px; /* lead, answer names */
+  --fs-5: 26px; /* section titles */
+  --fs-6: 34px; /* prompts on phones, page titles */
+  --fs-7: 48px; /* prompts on desktop, big readouts */
+  --fs-8: 72px; /* the score */
+  --fs-heading: clamp(var(--fs-5), 3.4vw, var(--fs-6));
+  --fs-title: clamp(var(--fs-6), 6vw, var(--fs-7));
+  --fs-display: clamp(var(--fs-7), 11vw, var(--fs-8));
+
+  --lh-tight: 1.02;
+  --lh-snug: 1.2;
+  --lh-body: 1.5;
+  --track-caps: 0.06em;
+
+  /* ---------- space: a 4 px grid ---------- */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+  --s9: 96px;
+
+  /* ---------- shape: three radii, three line weights ---------- */
+  --r1: 2px; /* badges, ticks */
+  --r2: 6px; /* buttons, inputs, rows */
+  --r3: 12px; /* panels, the question box */
+  --bw-1: 1px;
+  --bw-2: 2px;
+  --bw-3: 3px;
+
+  /* ---------- sizes ---------- */
+  --tap: 44px; /* minimum touch target */
+  --tap-lg: 52px; /* the answer input and big buttons */
+  --tap-sm: 36px; /* inline secondary buttons */
+  --maxw: 1120px; /* page column */
+  --measure: 40rem; /* readable line length */
+  --header-h: 60px;
+  --measure-wide: 45rem;
+  --bar-h: 8px; /* progress bars */
+  --bar-h-lg: 12px; /* the timer */
+  --stage-min: 420px; /* play area on desktop */
+  /* column widths for auto-fit grids and sidebars */
+  --col-xs: 128px;
+  --col-sm: 160px;
+  --col-md: 200px;
+  --col-lg: 260px;
+  --col-xl: 300px;
+  --side-min: 280px;
+  --side-max: 380px;
+  --icon: 20px;
+  --icon-lg: 34px;
+  --dot: 12px;
+  --pip: 18px;
+
+  /* ---------- motion ---------- */
+  --dur-1: 120ms; /* hover, press */
+  --dur-2: 200ms; /* the box leaving and returning */
+  --dur-3: 400ms; /* reveals */
+  --dur-4: 600ms; /* the build */
+  --dur-tick: 100ms; /* timer bar steps */
+  --dur-pulse: 1s; /* urgent timer */
+  --dur-none: 0.001ms; /* reduced motion */
+  --ease-ui: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-build: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-pop: cubic-bezier(0.2, 1.4, 0.4, 1);
+
+  /* ---------- neutral ramp: cool, slightly blue (hue ~214) ---------- */
+  --n-0: #ffffff;
+  --n-50: #f3f4f6;
+  --n-100: #e8ebef;
+  --n-150: #dde2e8;
+  --n-200: #c9d0d8;
+  --n-300: #b3bfcb;
+  --n-400: #8fa2b6;
+  --n-450: #93a1b0;
+  --n-500: #5b6875;
+  --n-600: #45525f;
+  --n-700: #2a394a;
+  --n-750: #243344;
+  --n-800: #1c2938;
+  --n-850: #16212e;
+  --n-900: #0e1621;
+  --n-950: #0a1019;
+  --n-1000: #000000;
+
+  /* ---------- tiers (kept from the original game; always shown with their name) ---------- */
+  --t0: #9aa5b1;
+  --t0-ink: #0c1a29;
+  --t1: #f2c230;
+  --t1-ink: #0c1a29;
+  --t2: #34a872;
+  --t2-ink: #0c1a29;
+  --t3: #2f6cd0;
+  --t3-ink: #ffffff;
+  --t4: #6b46e0;
+  --t4-ink: #ffffff;
+  --t5: #ff6b1a;
+  --t5-ink: #1a0b02;
+
+  /* ---------- dusk (default) ---------- */
+  --bg: var(--n-900);
+  --surface: var(--n-850); /* panels, the question box */
+  --surface-2: var(--n-800); /* wells, hover */
+  --surface-3: var(--n-750); /* pressed, selected */
+  --rule: var(--n-700); /* hairlines */
+  --rule-strong: var(--n-400); /* input outlines */
+  --ink: #eef1f4;
+  --ink-2: var(--n-300);
+  --ink-3: var(--n-450);
+  --accent: #ffb23f; /* sodium amber: the one accent */
+  --accent-strong: #ffc266; /* hover */
+  --accent-text: #ffbf5e; /* accent used as text */
+  --accent-ink: #1a1102; /* text on accent */
+  --signal: var(--t5); /* the logo's hard hat */
+  --link: #8ab8ff;
+  --focus: #8ab8ff;
+  --good: #5fd39a;
+  --bad: #ff8a80;
+  --warn: #ffc266;
+  --scrim: color-mix(in srgb, var(--bg) 82%, transparent);
+  --e1: 0 1px 0 rgba(0, 0, 0, 0.45);
+  --e2: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 14px 32px -14px rgba(0, 0, 0, 0.8);
+  /* tier colours used as text on --surface-2 (contrast >= 4.5:1) */
+  --t3-text: #8ab8ff;
+  --t4-text: #b9a3ff;
+  --t5-text: #ff9a57;
+
+  /* scene */
+  --sky-top: #0f1e36;
+  --sky-mid: #2c4868;
+  --sky-bottom: #d9925c;
+  --skyline-far: #405670;
+  --skyline-mid: #2b3d54;
+  --skyline-near: #1a2638;
+  --steel: #0c131c;
+  --glass: #22344a;
+  --glass-2: #2d4560;
+  --lit: #ffc96b;
+  --concrete: #3a4a5c;
+  --concrete-2: #2d3b4b;
+  --planter: #4fae62;
+  --ground: #0d141d;
+  --obstruction: #ff3b30;
+
+  color-scheme: dark;
+}
+
+/* ---------- first light ---------- */
+:root[data-theme="light"] {
+  --bg: var(--n-50);
+  --surface: var(--n-0);
+  --surface-2: var(--n-100);
+  --surface-3: var(--n-150);
+  --rule: var(--n-200);
+  --rule-strong: #22303f;
+  --ink: #141c26;
+  --ink-2: var(--n-600);
+  --ink-3: var(--n-500);
+  --accent: #e89a0c;
+  --accent-strong: #d38a00;
+  --accent-text: #8a5600;
+  --accent-ink: #1a1102;
+  --link: #1f5fb8;
+  --focus: #1f5fb8;
+  --good: #1e7a4c;
+  --bad: #b42318;
+  --warn: #a15c00;
+  --e1: 0 1px 0 rgba(20, 28, 38, 0.1);
+  --e2: 0 1px 0 rgba(20, 28, 38, 0.06), 0 12px 28px -14px rgba(20, 28, 38, 0.35);
+  --t3: #2161b8;
+  --t3-text: #1d55a3;
+  --t4-text: #5a35c9;
+  --t5-text: #b23f00;
+
+  --sky-top: #b9d6ec;
+  --sky-mid: #d9e6ef;
+  --sky-bottom: #fbe3c6;
+  --skyline-far: #cdd7e0;
+  --skyline-mid: #b2c1cf;
+  --skyline-near: #93a5b6;
+  --steel: #22303f;
+  --glass: #a9c9df;
+  --glass-2: #7ea6c4;
+  --lit: #a9c9df;
+  --concrete: #d9d4cb;
+  --concrete-2: #c4beb3;
+  --planter: #3f8f4f;
+  --ground: #7d766a;
+
+  color-scheme: light;
+}

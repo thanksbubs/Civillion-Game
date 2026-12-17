@@ -60,8 +60,8 @@ export function Logo({ size = 34 }: { size?: number }) {
         <rect x="15.5" y="25" width="3" height="3" />
         <rect x="21.5" y="25" width="3" height="3" />
       </g>
-      <path d="M9 14a11 9 0 0 1 22 0z" fill="var(--orange)" />
-      <rect x="7" y="13" width="26" height="3" rx="1.5" fill="var(--orange)" />
+      <path d="M9 14a11 9 0 0 1 22 0z" fill="var(--signal)" />
+      <rect x="7" y="13" width="26" height="3" rx="1.5" fill="var(--signal)" />
       <rect x="18.5" y="5" width="3" height="5" rx="1" fill="var(--accent)" />
     </svg>
   );

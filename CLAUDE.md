@@ -14,6 +14,8 @@ It must be accurate enough that a PE trusts it, approachable enough that a sopho
 | Content report → `CONTENT_REPORT.md` | `npm run content:report` |
 | Common-word sweep | `npm run content:sweep` |
 | Bundle-size budget (after build) | `npm run size` |
+| Design-token lint (part of `npm run lint`) | `npm run lint:css` |
+| Design screenshots → `screenshots/after/` (gitignored) | `npm run build && npm run shots` (`SHOTS_SET=name` for another folder) |
 | Self-contained demo build → `dist-demo/` | `npm run build:demo` (relative paths, `MemoryRouter`, no service worker, no backend) |
 | Everything CI runs | `npm run ci` |
 | Local backend (Postgres + PostgREST + Deno functions, port 54321) | `npm run stack` (needs `DENO_BIN`, `POSTGREST_BIN`, Postgres 16 binaries) |
@@ -25,7 +27,7 @@ Playwright is pinned to the version preinstalled in the cloud container (`@playw
 
 ## Layout
 - `src/engine/` – **pure TS, no DOM, no React, no fetch.** Matching, normalization, daily schedule, scoring, FE weighting, party reducer, share text, seeded RNG. Shared with Supabase Edge Functions (copied into `supabase/functions/_shared/engine` by `content:build`). Keep it dependency-free.
-- `src/app/` – React UI (screens, components, hooks, stores). Every route except Home is lazy-loaded (`App.tsx`); keep heavy imports (supabase-js, party code) out of Home's import graph or `npm run size` fails. `index.html` holds a static copy of the header (and an early theme script) so first paint doesn't wait for JS; `tests/unit/app-shell.test.ts` keeps it in step with `Logo`/`App.tsx`. `src/styles/` – CSS (custom properties, light/dark).
+- `src/app/` – React UI (screens, components, hooks, stores). Every route except Home is lazy-loaded (`App.tsx`); keep heavy imports (supabase-js, party code) out of Home's import graph or `npm run size` fails. `index.html` holds a static copy of the header (and an early theme script) so first paint doesn't wait for JS; `tests/unit/app-shell.test.ts` keeps it in step with `Logo`/`App.tsx`. `src/styles/tokens.css` – the design tokens (direction "Topping out": dusk first, light = "first light"; Archivo + Atkinson Hyperlegible Next, self-hosted with size-adjusted fallbacks). It is the **only** stylesheet allowed raw colours, px, durations or easing curves; `scripts/lint-css.ts` enforces that, keeps font sizes, radii (3), shadows (2) and letter-spacing on their scales, and fails on any `var(--x)` that is never defined. `src/styles/global.css` – everything else, tokens only. Design record: `docs/style-tile/`, audit: `docs/redesign-audit.md`.
 - `content/topics/<topic>.json` – the answer bank, one file per topic. Source of truth. `content/review/<topic>.md` – review logs.
 - `content/milestones.json` – tower milestones with heights and a source URL each.
 - `scripts/` – validator, content build, report, sweep, old-bank import.

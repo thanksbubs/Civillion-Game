@@ -33,7 +33,8 @@ function useAppearance() {
     const el = document.documentElement;
     el.dataset.theme = dark ? "dark" : "light";
     el.dataset.motion = reduce ? "reduce" : "full";
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#0e1722" : "#f3f0e8");
+    const bg = getComputedStyle(el).getPropertyValue("--bg").trim();
+    if (bg) document.querySelector('meta[name="theme-color"]')?.setAttribute("content", bg);
   }, [dark, reduce]);
 }
 

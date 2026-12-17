@@ -169,20 +169,20 @@ export function Tower({ ft, milestones, height, toppedOut = false, compact = fal
           )}
           {/* crane while building, spire when topped out */}
           {crane && (
-            <g className="crane" stroke="var(--orange)" strokeWidth="2" fill="none">
+            <g className="crane" stroke="var(--accent)" strokeWidth="2" fill="none">
               <line x1={bx + bw * 0.5} y1={top} x2={bx + bw * 0.5} y2={top - craneH} />
               <line x1={bx + bw * 0.5 - bw * 0.45} y1={top - craneH + 3} x2={bx + bw * 0.5 + bw * 0.9} y2={top - craneH + 3} />
               <line x1={bx + bw * 0.5} y1={top - craneH - 7} x2={bx + bw * 0.5 + bw * 0.9} y2={top - craneH + 3} strokeWidth="1" />
               <line x1={bx + bw * 0.5} y1={top - craneH - 7} x2={bx + bw * 0.5 - bw * 0.45} y2={top - craneH + 3} strokeWidth="1" />
               <rect x={bx + bw * 0.5 - bw * 0.45} y={top - craneH + 3} width={7} height={5} fill="var(--steel)" stroke="none" />
               <line x1={bx + bw * 0.5 + bw * 0.7} y1={top - craneH + 3} x2={bx + bw * 0.5 + bw * 0.7} y2={top - craneH * 0.35} strokeWidth="1" />
-              <rect x={bx + bw * 0.5 + bw * 0.7 - 3} y={top - craneH * 0.35} width={6} height={4} fill="var(--orange)" stroke="none" />
+              <rect x={bx + bw * 0.5 + bw * 0.7 - 3} y={top - craneH * 0.35} width={6} height={4} fill="var(--accent)" stroke="none" />
             </g>
           )}
           {toppedOut && bh > 4 && (
             <g>
               <line x1={bx + bw / 2} y1={top} x2={bx + bw / 2} y2={top - spireH} stroke="var(--steel)" strokeWidth="2.5" />
-              <path d={`M${bx + bw / 2} ${top - spireH} l14 4 l-14 4 z`} fill="var(--orange)" />
+              <path d={`M${bx + bw / 2} ${top - spireH} l14 4 l-14 4 z`} fill="var(--accent)" />
             </g>
           )}
           {/* ground */}

@@ -18,8 +18,8 @@ export default defineConfig({
         name: "Civillion",
         short_name: "Civillion",
         description: "Name the rarest right answer. A daily civil engineering challenge.",
-        theme_color: "#14202e",
-        background_color: "#14202e",
+        theme_color: "#0e1621",
+        background_color: "#0e1621",
         display: "standalone",
         start_url: "/",
         icons: [
