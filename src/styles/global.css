@@ -1437,6 +1437,14 @@ main.main-play {
   transform-origin: 0 50%;
   animation: flap var(--dur-flag) ease-in-out infinite alternate;
 }
+/* the last five seconds: the wind gets up on the hook and the beacons hurry */
+.stage[data-urgent] .scene .hook {
+  --gust: 4deg;
+  animation: gust-swing var(--dur-swing) ease-in-out infinite;
+}
+.stage[data-urgent] .scene .beacon {
+  animation-duration: calc(var(--dur-blink) / 2);
+}
 /* a spark leaves the weld, falls away and dies */
 @keyframes spark {
   0% {

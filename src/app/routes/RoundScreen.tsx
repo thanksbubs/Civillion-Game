@@ -267,6 +267,7 @@ export function RoundScreen({
       className={`stage ${visibleH ? "stage-kb" : ""}`}
       data-phase={phase}
       data-status={r.status}
+      data-urgent={r.status === "playing" && r.deadline - now <= 5000 ? "" : undefined}
       style={stageStyle}
     >
       <Scene
