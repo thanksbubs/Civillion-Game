@@ -9,6 +9,7 @@ import {
   SLASH,
   VAGUE_WORDS,
   VAGUE_MAX_TIER,
+  confusable,
   isRoman,
   isTransposition,
   keyInfo,
@@ -266,6 +267,7 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
           // No typos in formulas or ratios: one letter is a different quantity ("PL/EI" is not "PL/AE").
           if (slashed) continue;
           const k = key.k;
+          if (confusable(c, k)) continue;
           const n = Math.min(c.length, k.length);
           const t = loneVague ? Math.min(1, tolerance(n)) : tolerance(n);
           if (!t || c[0] !== k[0]) continue;

@@ -288,6 +288,14 @@ describe("typos fix letters, not words", () => {
   });
 });
 
+describe("different real things are never typos of each other", () => {
+  it("'parthenon' is not a misspelt 'pantheon'", () => {
+    const r = mk("Name a structure the ancient Romans built", ["Colosseum", "Pantheon", "Aqueduct", "Roman road", "Baths"]);
+    expect(name(match(r, "parthenon"))).not.toBe("Pantheon");
+    expect(name(match(r, "panthon"))).toBe("Pantheon");
+  });
+});
+
 describe("vague single words never award obscure answers", () => {
   it("stiffness does not award Stiffness matrix", () => {
     expect(name(match(structural, "stiffness"))).not.toBe("Stiffness matrix");

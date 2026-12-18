@@ -602,6 +602,18 @@ export const VAGUE_WORDS: ReadonlySet<string> = stemmedSet([
 export const VAGUE_MAX_TIER = 2;
 
 /** Can a single word stand alone as a (core or partial) key? Exact full-key matches don't need this. */
+/**
+ * Real, different things whose names sit within typo distance of each other. Fuzzy matching never turns one into
+ * the other ("parthenon" is not a misspelt "pantheon"). Normalized keys, both directions.
+ */
+const CONFUSABLE_PAIRS: readonly (readonly [string, string])[] = [
+  ["parthenon", "pantheon"],
+  ["stalactite", "stalagmite"],
+];
+const CONFUSABLE = new Set(CONFUSABLE_PAIRS.flatMap(([a, b]) => [`${a}|${b}`, `${b}|${a}`]));
+/** Are these two keys different real things that only look like a typo of each other? */
+export const confusable = (a: string, b: string): boolean => CONFUSABLE.has(`${a}|${b}`);
+
 export function singleWordOk(w: string): boolean {
   return w.length >= 3 && !BANNED_WORDS.has(w) && !VAGUE_WORDS.has(w);
 }
