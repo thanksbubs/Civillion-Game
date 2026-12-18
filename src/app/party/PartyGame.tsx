@@ -5,7 +5,8 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { leftovers, match, type CompiledAnswer, type CompiledPrompt } from "../../engine/match.ts";
 import { alivePlayers, isAlive, playerById, saidSet, type PartyPlayer, type PartyState } from "../../engine/party.ts";
-import { pointsFor } from "../../engine/scoring.ts";
+import { feetFor, pointsFor } from "../../engine/scoring.ts";
+import { FLOOR_FT } from "../components/Scene.tsx";
 import { topicInfo } from "../../engine/topics.ts";
 import type { Prompt } from "../../engine/types.ts";
 import { Icon } from "../components/Icon.tsx";
@@ -14,7 +15,7 @@ import { TierBadge } from "../components/TierBadge.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { compiled, loadPrompts } from "../lib/content.ts";
-import { playLoseLife, playTick } from "../lib/sound.ts";
+import { playBuild, playLoseLife, playTick, playTier, playToppingOut } from "../lib/sound.ts";
 import type { PartyController } from "./controller.ts";
 
 const FEEDBACK = {
@@ -217,6 +218,21 @@ function Turn({
   useEffect(() => {
     if (mine) input.current?.focus();
   }, [mine, turnKey]);
+  // Every screen in the room hears an accepted answer: its tier, then the floors going on that player's tower.
+  const saidN = s.said.length;
+  const lastIdx = s.said[saidN - 1]?.answerIdx;
+  const heard = useRef(saidN);
+  useEffect(() => {
+    if (saidN <= heard.current) {
+      heard.current = saidN;
+      return;
+    }
+    heard.current = saidN;
+    const a = lastIdx === undefined ? undefined : cp?.answers[lastIdx];
+    if (!a) return;
+    playTier(a.tier);
+    playBuild(feetFor(pointsFor(a.tier)) / FLOOR_FT);
+  }, [saidN, lastIdx, cp]);
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -386,7 +402,12 @@ function GameOver({
 }) {
   const winner = playerById(s, s.winnerId);
   const btn = useRef<HTMLButtonElement>(null);
-  useEffect(() => btn.current?.focus(), []);
+  useEffect(() => {
+    btn.current?.focus();
+    if (winner) playToppingOut();
+    // once, when the game ends
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const youWon = ctrl.me && winner?.id === ctrl.me.id;
   return (
     <section className="card stack game-over" aria-labelledby="go-h">
