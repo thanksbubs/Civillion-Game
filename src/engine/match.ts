@@ -27,6 +27,8 @@ export interface Key {
   r: string;
   /** Number of words in the key. */
   n: number;
+  /** The key's words. */
+  w: readonly string[];
 }
 
 const rootKey = (toks: readonly string[]) => toks.map(root).join("");
@@ -71,13 +73,13 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
     a: CompiledAnswer;
     full: Map<string, string>;
     core: Map<string, string>;
-    roots: Map<string, [string, number]>;
+    roots: Map<string, [string, number, string[]]>;
   };
   const drafts: Draft[] = p.answers.map((ans, i) => {
     const names = [ans.name, ...(ans.aliases ?? [])];
     const full = new Map<string, string>();
     const core = new Map<string, string>();
-    const roots = new Map<string, [string, number]>();
+    const roots = new Map<string, [string, number, string[]]>();
     const toks: string[][] = [];
     const ftoks: string[][] = [];
     const seen = new Set<string>();
@@ -85,10 +87,10 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
       const ki = keyInfo(n, coreWords);
       if (!ki.full) continue;
       full.set(ki.full, ki.sig);
-      roots.set(ki.full, [rootKey(ki.tokens), ki.tokens.length]);
+      roots.set(ki.full, [rootKey(ki.tokens), ki.tokens.length, ki.tokens]);
       if (ki.core && coreKeyOk(ki.coreTokens)) {
         core.set(ki.core, ki.sig);
-        roots.set(ki.core, [rootKey(ki.coreTokens), ki.coreTokens.length]);
+        roots.set(ki.core, [rootKey(ki.coreTokens), ki.coreTokens.length, ki.coreTokens]);
       }
       // Partial matching uses the core words only when they could be a key themselves: "Bid schedule" (prompt word
       // "bid" removed) must not turn every "… schedule" into a hit.
@@ -114,10 +116,10 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
   }
   for (const d of drafts) {
     for (const [k, sig] of d.full)
-      d.a.keys.push({ k, sig, kind: "full", r: d.roots.get(k)![0], n: d.roots.get(k)![1] });
+      d.a.keys.push({ k, sig, kind: "full", r: d.roots.get(k)![0], n: d.roots.get(k)![1], w: d.roots.get(k)![2] });
     for (const [k, sig] of d.core)
       if (!fullOwners.has(k) && coreOwners.get(k) === 1 && !d.full.has(k))
-        d.a.keys.push({ k, sig, kind: "core", r: d.roots.get(k)![0], n: d.roots.get(k)![1] });
+        d.a.keys.push({ k, sig, kind: "core", r: d.roots.get(k)![0], n: d.roots.get(k)![1], w: d.roots.get(k)![2] });
   }
   return { id: p.id, text: p.text, answers: drafts.map((d) => d.a), coreWords };
 }
@@ -131,7 +133,7 @@ const better = (a: CompiledAnswer, b: CompiledAnswer | null) =>
  * different digits, roman numerals or slashes. Deliberately stricter than whole-key fuzzy matching: single
  * words are where common English collides with jargon ("game"/"gate", "case"/"cast").
  */
-export function wordEq(x: string, y: string, roots = true): boolean {
+export function wordEq(x: string, y: string, roots = true, prefix = true): boolean {
   if (x === y) return true;
   if (x === SLASH || y === SLASH || isRoman(x) || isRoman(y)) return false;
   if (roots) {
@@ -139,7 +141,7 @@ export function wordEq(x: string, y: string, roots = true): boolean {
     if (rx.length >= 4 && rx === root(y)) return true;
   }
   if (x.replace(/\D/g, "") !== y.replace(/\D/g, "")) return false;
-  if (x.length >= 5 && y.startsWith(x) && x.length / y.length >= 0.75) return true;
+  if (prefix && x.length >= 5 && y.startsWith(x) && x.length / y.length >= 0.75) return true;
   const n = Math.min(x.length, y.length);
   const t = n >= 10 ? 2 : n >= 6 ? 1 : 0;
   if (!t || x[0] !== y[0] || (n <= 7 && x[1] !== y[1])) return false;
@@ -148,6 +150,21 @@ export function wordEq(x: string, y: string, roots = true): boolean {
 }
 
 const hasDigit = (w: string): boolean => /\d/.test(w);
+
+/** Same number of words (2+): each pair must be the same word, a different ending of it, or a typo of it. */
+function wordsAlike(a: readonly string[], b: readonly string[]): boolean {
+  if (a.length !== b.length || a.length < 2) return true;
+  return a.every((x, i) => {
+    const y = b[i]!;
+    if (x === y) return true;
+    if (x[0] !== y[0]) return false;
+    // word endings: "welded"/"weld", "bracing"/"brace"
+    if (root(x) === root(y) || (Math.min(x.length, y.length) >= 3 && (x.startsWith(y) || y.startsWith(x)))) return true;
+    // up to half the letters of a word may differ (endings), but not a whole different word
+    const t = Math.max(1, Math.ceil(Math.max(x.length, y.length) / 2) - 1);
+    return osa(x, y, t) <= t;
+  });
+}
 
 /**
  * How well typed words fit one answer's words: 0 = no fit.
@@ -168,8 +185,9 @@ export function partialScore(iw: readonly string[], aw: readonly string[], roots
   if (ok && used.size / aw.length >= 0.5) return used.size / aw.length;
   used = new Set<number>();
   ok = true;
+  // A whole name buried in extra words: its words must be typed in full ("moment of inertia" holds no "momentum").
   for (const y of aw) {
-    const j = iw.findIndex((x, k) => !used.has(k) && wordEq(x, y, roots));
+    const j = iw.findIndex((x, k) => !used.has(k) && wordEq(x, y, roots, false));
     if (j < 0) {
       ok = false;
       break;
@@ -259,6 +277,9 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
           const d = osa(c, k, t);
           if (d > t) continue;
           if (d >= 2 && c.slice(0, 2) !== k.slice(0, 2)) continue;
+          // A typo fixes letters, not words: "expansion bolt" is not "expansion joint".
+          const cw = c === ki.full ? ki.tokens : ki.coreTokens;
+          if (!wordsAlike(cw, key.w)) continue;
           if (d < bd || (d === bd && better(a, best))) {
             bd = d;
             best = a;

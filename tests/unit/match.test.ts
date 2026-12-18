@@ -268,6 +268,26 @@ describe("no typo tolerance in formulas", () => {
   });
 });
 
+describe("typos fix letters, not words", () => {
+  const t = mk("Name something where thermal expansion must be accounted for", [
+    "Bridge expansion joint",
+    "Railroad track",
+    "Pipeline",
+    "Concrete pavement",
+  ]);
+  it("'expansion bolt' is not 'expansion joint'", () => {
+    expect(name(match(t, "expansion bolt"))).not.toBe("Bridge expansion joint");
+  });
+  it("still forgives a misspelt word and a different word ending", () => {
+    expect(name(match(t, "bridge expanson joint"))).toBe("Bridge expansion joint");
+    expect(name(match(t, "bridge expansion joints"))).toBe("Bridge expansion joint");
+  });
+  it("a name buried in extra words must be typed in full", () => {
+    const v = mk("Name a vector quantity", ["Force", "Velocity", "Momentum", "Acceleration", "Displacement"]);
+    expect(name(match(v, "moment of inertia"))).not.toBe("Momentum");
+  });
+});
+
 describe("vague single words never award obscure answers", () => {
   it("stiffness does not award Stiffness matrix", () => {
     expect(name(match(structural, "stiffness"))).not.toBe("Stiffness matrix");
