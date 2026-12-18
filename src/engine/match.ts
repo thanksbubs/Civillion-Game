@@ -158,6 +158,8 @@ function wordsAlike(a: readonly string[], b: readonly string[]): boolean {
   return a.every((x, i) => {
     const y = b[i]!;
     if (x === y) return true;
+    // One slip anywhere in a word of 4+ letters, its first letter included ("sydney pera house", "frp ebar").
+    if (Math.min(x.length, y.length) >= 4 && !hasDigit(x + y) && osa(x, y, 1) <= 1) return true;
     if (x[0] !== y[0]) return false;
     // word endings: "welded"/"weld", "bracing"/"brace"
     if (root(x) === root(y) || (Math.min(x.length, y.length) >= 3 && (x.startsWith(y) || y.startsWith(x)))) return true;
@@ -165,6 +167,14 @@ function wordsAlike(a: readonly string[], b: readonly string[]): boolean {
     const t = Math.max(1, Math.ceil(Math.max(x.length, y.length) / 2) - 1);
     return osa(x, y, t) <= t;
   });
+}
+
+/** Same word count, each typed word at most one slip from its own word (words of 4+ letters for a slip). */
+function slipsPerWord(a: readonly string[], b: readonly string[]): boolean {
+  return (
+    a.length === b.length &&
+    a.every((x, i) => x === b[i] || (Math.min(x.length, b[i]!.length) >= 4 && osa(x, b[i]!, 1) <= 1))
+  );
 }
 
 /**
@@ -278,10 +288,12 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
           if (n <= 7 && c[1] !== k[1] && !isTransposition(c, k)) continue;
           const d = osa(c, k, t);
           if (d > t) continue;
-          if (d >= 2 && c.slice(0, 2) !== k.slice(0, 2)) continue;
           // A typo fixes letters, not words: "expansion bolt" is not "expansion joint".
           const cw = c === ki.full ? ki.tokens : ki.coreTokens;
           if (!wordsAlike(cw, key.w)) continue;
+          // Two or more slips: the first two letters must agree, unless the key has several words and each typed
+          // word is within one slip of its own ("cnstant percetage loss").
+          if (d >= 2 && c.slice(0, 2) !== k.slice(0, 2) && !(cw.length >= 2 && slipsPerWord(cw, key.w))) continue;
           if (d < bd || (d === bd && better(a, best))) {
             bd = d;
             best = a;

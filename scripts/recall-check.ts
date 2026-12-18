@@ -14,6 +14,38 @@ type Bucket = { n: number; ok: number; wrong: number; miss: string[]; bad: strin
 const B: Record<string, Bucket> = {};
 const bucket = (k: string) => (B[k] ??= { n: 0, ok: 0, wrong: 0, miss: [], bad: [] });
 
+// Typing slips, applied at a seeded position past the first letter: a dropped, doubled, swapped or wrong letter
+// (a vowel for a vowel, or a key next to it on a QWERTY keyboard).
+const NEAR: Record<string, string> = {
+  a: "s", b: "v", c: "x", d: "s", e: "r", f: "d", g: "f", h: "g", i: "o", j: "h", k: "j", l: "k", m: "n",
+  n: "m", o: "i", p: "o", q: "w", r: "e", s: "a", t: "r", u: "y", v: "c", w: "e", x: "z", y: "t", z: "x",
+};
+const VOWEL: Record<string, string> = { a: "e", e: "a", i: "e", o: "a", u: "o" };
+let seed = 7;
+const rnd = (n: number) => ((seed = (seed * 1103515245 + 12345) % 2147483648), seed % n);
+function slip(s: string, kind: number): string | null {
+  const idx = [...s].map((c, i) => (i > 0 && /[a-z]/.test(c) ? i : -1)).filter((i) => i > 0);
+  if (!idx.length) return null;
+  const i = idx[rnd(idx.length)]!;
+  const c = s[i]!;
+  switch (kind) {
+    case 0:
+      return s.slice(0, i) + s.slice(i + 1);
+    case 1:
+      return s.slice(0, i) + c + s.slice(i);
+    case 2:
+      return /[a-z]/.test(s[i + 1] ?? "") ? s.slice(0, i) + s[i + 1] + c + s.slice(i + 2) : null;
+    case 3:
+      return s.slice(0, i) + (VOWEL[c] ?? NEAR[c] ?? c) + s.slice(i + 1);
+    default: {
+      // two slips in a long name
+      const once = slip(s, rnd(4));
+      return once && s.replace(/\W/g, "").length >= 10 ? slip(once, rnd(4)) : null;
+    }
+  }
+}
+const SLIPS = ["dropped letter", "doubled letter", "swapped letters", "wrong letter", "two slips (10+ letters)"];
+
 const SWAPS: [RegExp, string[]][] = [
   [/ed$/, ["ing", ""]],
   [/ing$/, ["ed", ""]],
@@ -44,6 +76,12 @@ for (const p of loadPrompts()) {
       for (const w of t)
         if (w.length >= 4 && !cp.coreWords.has(w) && wordOwners.get(w)?.size === 1)
           check(`lone word ${w.length >= 5 ? "5+" : "4"} letters`, w);
+    const low = a.name.toLowerCase();
+    if (low.replace(/[^a-z]/g, "").length >= 5 && !/\d/.test(low))
+      SLIPS.forEach((label, kind) => {
+        const v = slip(low, kind);
+        if (v && v !== low) check(`typo: ${label}`, v);
+      });
     const words = a.name.toLowerCase().split(/\s+/);
     words.forEach((w, j) => {
       for (const [re, subs] of SWAPS)

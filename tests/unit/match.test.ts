@@ -288,6 +288,20 @@ describe("typos fix letters, not words", () => {
   });
 });
 
+describe("slips anywhere in a word", () => {
+  const h = mk("Name a famous structure", ["Sydney Opera House", "Golden Gate Bridge", "Hoover Dam", "Constant percentage loss"]);
+  it("forgives a dropped first letter of a later word", () => {
+    expect(name(match(h, "sydney pera house"))).toBe("Sydney Opera House");
+  });
+  it("forgives one slip in each word of a long name", () => {
+    expect(name(match(h, "goldn gat bridge"))).toBe("Golden Gate Bridge");
+    expect(name(match(h, "cnstant percetage loss"))).toBe("Constant percentage loss");
+  });
+  it("a slip never turns into a different word", () => {
+    expect(name(match(h, "hoover tower"))).not.toBe("Hoover Dam");
+  });
+});
+
 describe("different real things are never typos of each other", () => {
   it("'parthenon' is not a misspelt 'pantheon'", () => {
     const r = mk("Name a structure the ancient Romans built", ["Colosseum", "Pantheon", "Aqueduct", "Roman road", "Baths"]);
