@@ -1600,14 +1600,14 @@ main.main-play {
 :root[data-motion="reduce"] .scene * {
   animation: none !important;
 }
-:root[data-motion="reduce"] .scene :is(.floor-new, .sparks, .light-sweep, .burst) {
+:root[data-motion="reduce"] .scene :is(.floor-new, .sparks, .light-sweep, .burst, .wind) {
   display: none;
 }
 @media (prefers-reduced-motion: reduce) {
   :root:not([data-motion="full"]) .scene * {
     animation: none !important;
   }
-  :root:not([data-motion="full"]) .scene :is(.floor-new, .sparks, .light-sweep, .burst) {
+  :root:not([data-motion="full"]) .scene :is(.floor-new, .sparks, .light-sweep, .burst, .wind) {
     display: none;
   }
 }
@@ -2342,6 +2342,61 @@ label > .input {
 .party-haze {
   fill: var(--bg);
   opacity: 0.45;
+}
+.party-heat {
+  transition: opacity var(--dur-4) var(--ease-ui);
+}
+.party-skyline .wind {
+  stroke: var(--cloud);
+  stroke-width: var(--bw-1);
+  stroke-linecap: round;
+  transition: opacity var(--dur-4) var(--ease-ui);
+}
+.party-skyline .wind line {
+  animation: gust var(--dur-gust) linear infinite;
+}
+.party-skyline .phook {
+  transform-box: view-box;
+  animation: gust-swing var(--dur-swing) ease-in-out infinite;
+}
+.party-skyline .ptower,
+.party-skyline .tower-sway {
+  transform-box: view-box;
+}
+.party-skyline .tower-sway {
+  animation: settle var(--dur-settle) var(--ease-ui);
+}
+.party-skyline .ptower-shake {
+  animation: shake var(--dur-shake) linear infinite;
+}
+@keyframes gust {
+  from {
+    translate: calc(-1 * var(--s8)) 0;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  to {
+    translate: var(--s9) 0;
+    opacity: 0;
+  }
+}
+@keyframes gust-swing {
+  25% {
+    rotate: var(--gust);
+  }
+  75% {
+    rotate: calc(-1 * var(--gust));
+  }
+}
+@keyframes shake {
+  25% {
+    rotate: 0.35deg;
+  }
+  75% {
+    rotate: -0.35deg;
+  }
 }
 .ptower-name {
   font-family: var(--font-text);

@@ -464,7 +464,13 @@ export function PartyGame({ ctrl, code, onLeave }: { ctrl: PartyController; code
     return () => ctrl.stopTimer();
   }, [ctrl]);
   const watching = useMemo(() => !!s && ctrl.mode === "online" && !ctrl.inGame && s.phase !== "lobby", [s, ctrl]);
+  const now = useNow(250, s?.phase === "turn") + ctrl.clockOffset;
   if (!s) return null;
+  // Tension for the stage: answers piling up on this prompt, and the clock running down on this turn.
+  const left = s.phase === "turn" ? Math.max(0, s.turnEndsAt - now) / 1000 : s.settings.turnSeconds;
+  const clock = s.phase === "turn" ? Math.min(1, Math.max(0, 1 - left / s.settings.turnSeconds)) : 0;
+  const pressure = Math.min(1, Math.min(1, s.said.length / 12) * 0.5 + clock * clock * 0.5);
+  const urgent = s.phase === "turn" && left > 0 && left <= 5;
   const prompt = loaded?.prompt ?? null;
   const cp = loaded?.cp ?? null;
   return (
@@ -477,6 +483,8 @@ export function PartyGame({ ctrl, code, onLeave }: { ctrl: PartyController; code
       {s.phase !== "lobby" && (
         <PartySkyline
           dusk={Math.min(1, s.promptNo / 8)}
+          pressure={pressure}
+          urgent={urgent}
           players={s.players
             .filter((p) => !p.left)
             .map((p) => ({
