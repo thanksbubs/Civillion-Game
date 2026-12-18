@@ -351,7 +351,8 @@ export function Scene({
   const frameH = building
     ? Math.min(Math.max(bh - podH, 0), Math.max(Math.min(bh * 0.2, floorPx * frameFloors), bareH))
     : 0;
-  const settled = mode === "build" && !rising && swing.n > 0;
+  // After a build (or the Results topping-out) the finish plays once the floors have landed.
+  const settled = (mode === "build" || mode === "done") && !rising && swing.n > 0;
   const tier = settled ? (celebrate ?? -1) : -1;
   const wallTop = top + frameH;
   const bayW = bw / BAYS;

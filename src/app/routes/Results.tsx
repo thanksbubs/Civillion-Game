@@ -101,7 +101,8 @@ export function Results() {
     <div className="results">
       <div className="results-stage">
         <div className="results-scene" ref={stage}>
-          <Scene layout={layout} milestones={MILESTONES} mode="done" />
+          {/* topped out: the lights run up the tower; a big round (three deep cuts' worth) gets the burst too */}
+          <Scene layout={layout} milestones={MILESTONES} mode="done" celebrate={rec.points >= 350 ? 5 : 3} />
         </div>
         <section className="results-summary" style={summaryStyle} aria-labelledby="res-h">
           <p className="results-kicker">
