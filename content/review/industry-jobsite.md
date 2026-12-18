@@ -146,3 +146,31 @@ Skeptical-superintendent review of the 101 answers, 153 aliases and 30 retiers a
 Retiers: all 30 (0→1 or 1→2) were needed to bring each prompt within the tier caps (≤4 at T0, ≤5 at T1). Every move is up one tier among answers that are equally common, so I kept all of them. The doubtful ones were Dump truck 0→1 (still T1) and Gloves 0→1 (Hard hat, vest, boots and glasses stay at T0).
 
 Checked and kept: OSHA excavation aliases (Type A 1.5 tsf, 3/4:1, and 1/2:1 for short-term ≤12 ft per Appendix B; egress at 4 ft; vibration disqualifies Type A; stop logs in 1926.651(f); vehicular traffic in 1926.651(d)); ANSI A14 ladder duty ratings (IAA 375, IA 300, I 250, II 225, III 200 lb; content:try confirms Type 1/1A/1AA/2/3 map correctly); crane aliases (RCL, ATB, Hiab, A-frame gantry); rigging (boomer, padeye/lug, clove hitch); slang (helicopter = power trowel, Visqueen, widowmaker, 100 mph tape); IFC hot-work operational permit; Washington HPA; fasteners (Lenton, GRK, rivnut, gang-nail truss plates); and the logistics, staking and permit aliases.
+
+## New prompts review (2026-12-18)
+Reviewer: skeptical-PE/superintendent pass on content/drafts/industry-jobsite.json.
+- job-superintendent-truck-item: 0 cuts / 0 retiers / 2 added.
+  - Added Cigarettes (T3) and Receipts (T3).
+  - Alias "chew" added on Chewing tobacco; "fast food" added on the wrappers.
+- job-jobsite-truck-trailer: 0 / 0 / 1.
+  - Added Truck crane (T2; "mobile crane", "crane"): "crane" was VAGUE.
+  - Alias "porta potty truck" added on Honey wagon.
+- job-engineering-construction-firm: 0 / 0 / 7.
+  - Kept as the firms prompt. The 56% overlap with the draft cm-construction-company is for the CM reviewer to resolve on that side.
+  - Added CDM Smith (T3), GHD, Hatch, Worley, Tishman and American Bridge (T4), and Garney (T5).
+  - Aliases "WPM" and "Skidmore" added.
+  - Morrison-Knudsen note corrected: MK was one of the Six Companies partners and did not lead the group (Kaiser chaired it).
+  - Acquisition dates checked: AECOM–URS 2014, Jacobs–CH2M 2017, Stantec–MWH 2016, WSP–PB 2014 and WSP–Golder 2021, AtkinsRéalis 2023, Webuild 2020, Weidlinger→TT 2015, Develon 2023.
+- job-equipment-tool-brand: 0 / 0 / 3.
+  - Added Mack (T3), Kenworth and Peterbilt (T4), the vocational truck makers.
+  - Alias "Rigid" (common misspelling) added on Ridgid.
+  - Correctly not scoring: retailers and rental houses (Home Depot, Harbor Freight, United Rentals, Sunbelt).
+- job-equipment-attachment: 0 / 0 / 0. Alias "rake" added on Landscape rake; bare "rake" was core-matching Dozer rake at T5.
+- job-site-sign-notice: 0 / 0 / 3.
+  - Added Work Zone (T2; "construction zone", "construction area"). "construction zone" had fuzzy-matched "Work hours".
+  - Added Watch Your Step (T3) and No Dumping (T4).
+  - Alias "no entry" added on Do Not Enter. OSHA zone signs (CAZ, LAZ Subpart Q, CDZ Subpart R) checked.
+- job-reason-work-stops: 0 / 0 / 1.
+  - Added Unsafe conditions (T2; "safety violation").
+  - Alias "permit" (was VAGUE) added on Permit problem; "materials" added on Material delay.
+- job-construction-milestone-ceremony: 0 / 0 / 0. G704 (AIA Certificate of Substantial Completion) checked. Tiers are fine.

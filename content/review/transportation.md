@@ -94,3 +94,14 @@ Reviewed 15 added answers, 76 added aliases and 22 retiers (Freeway 0 → 1, the
 - tra-intersection-type-control, "Intersection control beacon" alias "flashing yellow": cut. Bare "flashing yellow" more often means the flashing yellow arrow left-turn display. (It still reaches the beacon by partial match on "flashing yellow beacon"; acceptable in this prompt.)
 - tra-hcm-concept, alias "pcphgpl" moved from "Flow rate" to "Saturation flow rate". pc/h/g/ln (per hour of green per lane) is the unit of saturation flow, not of flow rate.
 - Checked and kept: all other added answers and aliases (Channelizing device per MUTCD Part 6, Unsignalized intersection, Cracking at tier 0, airside ATCT/gate/hangar/ARFF, track fastening system, drainage, geotextile, rail weld, gauge 4 ft 8.5 in = 56.5 in = 1435 mm, Cd as the AASHTO 93 rigid drainage coefficient, passage time "max gap", Exposure/VMT, approach half-width, desire lines, crash-term aliases), and the 22 retiers (all forced by the tier-0/1 caps; none moved down). Spot-checked with content:try.
+
+## New prompts review (2026-12-18)
+Sign facts checked against the MUTCD sign tables on Wikipedia (the FHWA MUTCD site isn't reachable from here). These signs were questioned and confirmed: W3-5c Truck Speed Zone Ahead, W9-4 Lanes Merge, W13-20 Speed Feedback, W8-19 Depth Gauge, CW21-2 Fresh Oil, R4-12/13/14 turnouts, R4-10, R6-3, R7-10, R9-13/15/16, R10-12a, R10-28, R11-1, R16-3/5/15.
+- tra-transit-mode: 0 cuts / 0 retiers / 0 added. Added "train" and "passenger train" as aliases on Commuter rail ("train" was vague and scored nothing).
+- tra-warning-sign: 0 cuts / 0 retiers / 0 added. Aliases: construction, construction zone (Road work ahead); kids, children (Children at play). Added a note that Children at play isn't an MUTCD sign but is common. Zipper merge is kept as a state-specific sign. Known matcher limit: "stop sign" and "yield sign" (regulatory) partial-match Stop ahead and Yield ahead because "sign" is a prompt word. Removing aliases doesn't fix it.
+- tra-regulatory-sign: 0 cuts / 0 retiers / 1 added. Added Bicycle passing clearance (T4, R4-19).
+- tra-pavement-marking: 1 cut / 0 retiers / 0 added. Cut Pedestrian safety zone (couldn't confirm it as an MUTCD marking).
+- tra-bike-ped-facility: 0 cuts / 0 retiers / 1 added. Added Traffic calming (T3: speed hump/bump/table, chicane), a FHWA pedestrian countermeasure. "speed bump" scored nothing before.
+- tra-parking-term: 0 cuts / 0 retiers / 1 added. Added Parking ratio (T3); "parking ratio" had fuzzed to Parking fee. Alias: permit (Residential permit parking).
+- tra-its-device-application: 0 cuts / 0 retiers / 0 added. Aliases: transit app, bus tracker (Real-time passenger information).
+- tra-roadside-safety-hardware: 0 cuts / 0 retiers / 1 added. Added Delineator posts (T3).

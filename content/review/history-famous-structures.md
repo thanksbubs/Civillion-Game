@@ -109,3 +109,26 @@ Skeptical-PE review of the 383 answers and 124 aliases added in the obvious-answ
 Considered and left alone: "John Hancock" on the Chicago John Hancock Center (the name fits both towers; tie goes to the lower tier, as in matching rule 6) and "Rotunda" on "UVA Rotunda" (the bare word still reaches it by partial match, so cutting the alias changes nothing).
 
 Checked and kept: **all 163 new `his-asce-landmark` answers** were matched by script against the current Wikipedia "List of Historic Civil Engineering Landmarks" (297 entries). Every one is on the list. Name, place and date were checked by hand for more than 60, including Bidwell Bar, Acequias of San Antonio, Ascutney Mill Dam, Frankford Avenue, Union Canal Tunnel, Bethlehem Waterworks, Druid Lake, Chesbrough, Gunnison Tunnel, Miami Conservancy, Buffalo Bill (Shoshone) Dam, Cheesman, Kansas City boulevards, Milwaukee/Jones Island, Fairmount, Folsom, Castillo de San Marcos, Lawrence Experiment Station, Marlette Lake, Boundary Marker No. 1, King's Road, Savannah plan, Charlestown and Norfolk dry docks, Minot's Ledge, Mullan Road, Vulcan Street, Ward House, Dunlap's Creek, Newark and Cleveland airports, both Fink trusses, Rockville, Morris Canal planes, Borden Base Line, Chain of Rocks, Charles River Basin, Cortland Street, Louisville Water Works, Montgomery Bell's Tunnel, Snoqualmie Falls, St. Louis Union Station, Whipple, Roebling (Cincinnati), Rogue River, Allegan Second Street, Watertown and Watervliet arsenals, Bailey Island, Blenheim, Peavey–Haglin, Sault Ste. Marie, Columbia–Wrightsville, Lowell, Rocky River, Davis Island, White River arch, Cranetown, New Castle Ice Harbor, Sewall's, Keeseville, WES Vicksburg, Kamehameha V Post Office, Frisco, Belle Fourche, ENPC, Keokuk, River des Peres, Salginatobel, Maria Pia, Fritz Lab, Aqua Traiana, Duck Creek, Tustin hangars, Denison, Kavanagh, Red Hill, Malleco, Querétaro, ASB Bridge, Gulf Building, Hangar 9, Göta Canal, Old Wisla (Tczew), Tipon, Woodhead (Cape Town), Guayabo, Titan Clydebank, Waterford (Troy–Waterford) Bridges, Cape Agulhas, Chaffey, BLWTL, ICE, Kaibab "Black Bridge", Norwich, Portage Lake, Salmon Creek, Crystal Springs, Morris Dam, Summit Tunnel and Liberty Tubes. Also checked the non-landmark additions: Northridge (1994 SAC), Bay Bridge 1989, Nicoll Highway 2004, Plasco 2017; Ellet (Fairmount 1842, Wheeling 1849), Bazalgette's bridges, Finley 1801, Zoli (MacArthur 2009); Landmark 81, One57, Comcast Center; Elwha/Glines Canyon removals, Kurobe 186 m, Aswan Low Dam 1902, Kakhovka, Derna, Brumadinho; Ryfylke 14.3 km 2019, SMART 2007, East River Tunnels 1910; Tavanasa 1905, Orly 1923, rue Franklin, St. Mary's SF (Nervi 1971), Wilmette (Earley); Olmsted 2018; Kresge, Assembly Hall 1963; Mount Macdonald 14.7 km, Trans-Australian 478 km straight; Galveston grade raising; Kamaishi 63 m; Brooklyn Bridge steel wire, Angel of the North, US Steel Tower 1970.
+
+## New prompts review (2026-12-18)
+Reviewer: skeptical-PE/superintendent pass on content/drafts/history-famous-structures.json.
+- his-famous-architect: 0 cuts / 0 retiers / 0 added. Aliases "Ando" and "Zaha" added (both were VAGUE), plus "Bjarke Ingels Group" and "BIG architects". Bare "big" stays off: it is a common word.
+- his-castle-fort-wall: 0 / 0 / 0. Alias "San Juan fort" added on El Morro. The flagged "red" → Red Fort core match no longer fires: "red" returns NONE, while "red fort" and "lal qila" still score.
+- his-completed-2000-or-later: 0 / 0 / 2.
+  - Every completion year was checked; all are 2000 or later. Oresund opened July 2000, Millennium Bridge 2000, GERD inaugurated 2025, Huajiang Grand Canyon Bridge opened 2025, and Tideway was fully operational in 2025.
+  - Jinping-I note: the "tallest dam" claim was dropped because a taller dam may now have taken the title.
+  - Hudson Yards note narrowed to the eastern-yard phase (2019).
+  - Added High Line (T3, park conversion 2009–2014) and Apple Park (T4, 2017). Alias "SoFi" added (it was VAGUE).
+  - Correctly not scoring: Panama Canal (1914), Hoover Dam, Channel Tunnel, Burj Al Arab, Jeddah Tower (unfinished), Key Bridge rebuild (unfinished), London Eye (1999/2000, ambiguous), Millennium Dome (1999).
+- his-monument-memorial: 0 / 0 / 1. Added Eiffel Tower (T2); it is a national monument and was a common miss.
+- his-house-of-worship: 0 / 0 / 1.
+  - Added Westminster Cathedral (T4). Before this, "westminster cathedral" partial-matched Westminster Abbey, a different building.
+  - Alias "Ulm" added.
+  - Flagged "well" → Wells Cathedral core match: kept. The key is the city name "Wells" stemmed, the same as typing "wells". No sweep hit, and nobody types "well" at random for a church.
+- his-no-longer-standing: 0 / 2 / 2.
+  - Berlin Wall T1→T0 (a first answer; note says short sections survive as memorials). Lighthouse of Alexandria T0→T1.
+  - Added Teton Dam (T3, failed 1976, never rebuilt) and Hyatt Regency walkways (T2, 1981).
+  - Alias "Shea" added. Gerald Desmond note softened (exact demolition dates not confirmed).
+  - Hanging Gardens left out: no archaeology confirms they existed.
+- his-worlds-fair-structure: 0 / 0 / 0. Facts checked. Statue of Liberty and Gateway Arch correctly do not score.
+- his-planned-city: 0 / 0 / 1. Added NEOM / The Line (T3).

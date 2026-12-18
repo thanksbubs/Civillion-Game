@@ -76,3 +76,19 @@ Skeptical-PE review of the obvious-answer pass (9 answers and 53 aliases added, 
 - sta-kinetics-principle-method, "Conservation of angular momentum": cut alias "angular momentum". It is a quantity; "conservation of angular momentum" and "angular impulse and momentum" remain.
 
 Checked and kept: the new answers Neutral axis, Law of sines / Law of cosines / Pythagorean theorem (law prompt), Impact factor (ratio of dynamic to static response is the mechanics-of-materials sense, n = 2 for a suddenly applied load is right), Overturning (crane), Door closer, Garage door mechanism, Shear wall; the remaining added aliases; and the 5 retiers up (Applied force, Acceleration due to gravity, Kinematic equations, Weather, Tilt-up panel), all needed to hold the T0/T1 caps.
+
+## New prompts review (2026-12-18)
+Skeptical-PE review of the 6 draft prompts in content/drafts/statics-dynamics.json. Every prompt run through `content:try` with typical, misspelled and wrong inputs. Redundant aliases (same key as another form) removed throughout.
+
+- sta-amusement-ride-playground: 0 cuts, 2 retiers, 2 added (Monkey bars T2, Octopus ride T4).
+  - Tilt-A-Whirl T4 → T3: a familiar ride; the chaos note is the deep part, not the name.
+  - Giant pendulum T4 → T3: a bare "pendulum" lands here via core match, so T4 overpaid a common guess.
+  - Alias cuts: "round up ride" on Rotor (the Round Up is a different ride, no floor drop); "turbo drop" on Space Shot (Turbo Drop is a launch-down drop tower, not an up-shot).
+- sta-projectile-sport: 0 cuts, 0 retiers, 3 added (Ultimate frisbee T2, Disc golf T3, Parkour T4). Alias cut: "lawn bowls" on Bocce (bowls are rolled, never lofted).
+- sta-energy-power-unit: 0 cuts, 2 retiers, 0 added. Erg T2 → T3 (CGS unit few civil students meet); Ton of refrigeration T2 → T3 (HVAC unit, not a civil staple). Added aliases "newton meter", "N-m", "Nm" (none scored before).
+- sta-vibration-term: 0 cuts, 0 retiers, 5 added (Spectral acceleration T2, Damping coefficient T2, Time history analysis T3, Higher modes T3, Generalized mass T4).
+  - Split "generalized mass"/"modal mass" off Effective modal mass (different quantities) into Generalized mass; split "spectral acceleration" off Response spectrum (Sa is a value read off the spectrum). "damping coefficient" (c) previously scored as Damping T0 via core. Added aliases "dampening", "natural freq".
+- sta-textbook-problem: 0 cuts, 0 retiers, 6 added (Rope around a post / capstan T3, Slider-crank T3, Wheelbarrow T3, Four-bar linkage T4, Pliers / frames and machines T4, Brachistochrone T5). Belt friction and slider-crank are standard Hibbeler/Beer chapters that scored nothing.
+- sta-vibration-source: 1 cut, 0 retiers, 0 added.
+  - Cut Microtremors T5: ambient ground noise is measured (to find site periods), not something a structure is designed for.
+  - Added aliases "motors"/"rotating equipment" (Machinery), "chillers" (HVAC), "crowds"/"concert" (Crowd jumping).

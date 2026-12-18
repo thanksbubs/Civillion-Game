@@ -9491,6 +9491,5168 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tra-transit-mode",
+      "topic": "transportation",
+      "text": "Name a public transit mode or type of transit vehicle",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Bus",
+          "tier": 0,
+          "aliases": [
+            "city bus",
+            "buses",
+            "transit bus",
+            "local bus"
+          ]
+        },
+        {
+          "name": "Subway",
+          "tier": 0,
+          "aliases": [
+            "metro",
+            "underground",
+            "tube",
+            "heavy rail",
+            "rapid transit",
+            "metro rail",
+            "subway train",
+            "heavy rail transit"
+          ]
+        },
+        {
+          "name": "Light rail",
+          "tier": 0,
+          "aliases": [
+            "LRT",
+            "light rail transit",
+            "light rail train",
+            "LRV",
+            "light rail vehicle"
+          ]
+        },
+        {
+          "name": "Commuter rail",
+          "tier": 0,
+          "aliases": [
+            "regional rail",
+            "commuter train",
+            "suburban rail",
+            "commuter railroad",
+            "train",
+            "passenger train"
+          ]
+        },
+        {
+          "name": "Streetcar",
+          "tier": 1,
+          "aliases": [
+            "trolley",
+            "tram",
+            "trolley car",
+            "tramcar",
+            "modern streetcar"
+          ]
+        },
+        {
+          "name": "Bus rapid transit",
+          "tier": 1,
+          "aliases": [
+            "BRT"
+          ]
+        },
+        {
+          "name": "Ferry",
+          "tier": 1,
+          "aliases": [
+            "ferryboat",
+            "passenger ferry",
+            "car ferry"
+          ]
+        },
+        {
+          "name": "Monorail",
+          "tier": 1
+        },
+        {
+          "name": "Trolleybus",
+          "tier": 1,
+          "aliases": [
+            "trackless trolley",
+            "electric trolleybus"
+          ]
+        },
+        {
+          "name": "Cable car",
+          "tier": 2,
+          "aliases": [
+            "cable railway"
+          ],
+          "note": "San Francisco's cars grip a moving cable in a slot under the street."
+        },
+        {
+          "name": "Aerial tramway",
+          "tier": 2,
+          "aliases": [
+            "aerial tram",
+            "aerial cable car",
+            "sky tram"
+          ]
+        },
+        {
+          "name": "Gondola lift",
+          "tier": 2,
+          "aliases": [
+            "gondola",
+            "urban gondola",
+            "cable gondola",
+            "ropeway",
+            "aerial ropeway"
+          ]
+        },
+        {
+          "name": "Funicular",
+          "tier": 2,
+          "aliases": [
+            "incline",
+            "inclined plane",
+            "incline railway",
+            "inclined railway"
+          ],
+          "note": "Two counterbalanced cars on one cable; the NTD calls the mode \"inclined plane\"."
+        },
+        {
+          "name": "Paratransit",
+          "tier": 2,
+          "aliases": [
+            "dial-a-ride",
+            "demand response",
+            "ADA paratransit",
+            "demand-responsive transit"
+          ]
+        },
+        {
+          "name": "Vanpool",
+          "tier": 2,
+          "aliases": [
+            "vanpooling"
+          ]
+        },
+        {
+          "name": "Automated people mover",
+          "tier": 2,
+          "aliases": [
+            "APM",
+            "people mover",
+            "AGT",
+            "automated guideway transit",
+            "airport train"
+          ]
+        },
+        {
+          "name": "Express bus",
+          "tier": 2,
+          "aliases": [
+            "commuter bus",
+            "express buses"
+          ]
+        },
+        {
+          "name": "Microtransit",
+          "tier": 2,
+          "aliases": [
+            "on-demand transit",
+            "on demand microtransit"
+          ]
+        },
+        {
+          "name": "Water taxi",
+          "tier": 2,
+          "aliases": [
+            "water bus",
+            "vaporetto"
+          ]
+        },
+        {
+          "name": "Intercity bus",
+          "tier": 2,
+          "aliases": [
+            "coach",
+            "motorcoach",
+            "greyhound",
+            "coach bus"
+          ]
+        },
+        {
+          "name": "Intercity rail",
+          "tier": 2,
+          "aliases": [
+            "amtrak",
+            "intercity passenger rail",
+            "passenger rail",
+            "intercity train"
+          ]
+        },
+        {
+          "name": "High-speed rail",
+          "tier": 2,
+          "aliases": [
+            "HSR",
+            "bullet train",
+            "shinkansen",
+            "TGV",
+            "high speed train"
+          ]
+        },
+        {
+          "name": "Elevated railway",
+          "tier": 2,
+          "aliases": [
+            "el",
+            "elevated train",
+            "elevated rail",
+            "the L",
+            "elevated line"
+          ]
+        },
+        {
+          "name": "Articulated bus",
+          "tier": 2,
+          "aliases": [
+            "bendy bus",
+            "accordion bus",
+            "artic",
+            "articulated buses",
+            "bi-articulated bus"
+          ]
+        },
+        {
+          "name": "Shuttle bus",
+          "tier": 2,
+          "aliases": [
+            "shuttle",
+            "circulator",
+            "circulator bus",
+            "downtown circulator"
+          ]
+        },
+        {
+          "name": "Electric bus",
+          "tier": 2,
+          "aliases": [
+            "battery electric bus",
+            "BEB",
+            "e-bus",
+            "battery bus"
+          ]
+        },
+        {
+          "name": "Maglev",
+          "tier": 3,
+          "aliases": [
+            "magnetic levitation",
+            "maglev train"
+          ]
+        },
+        {
+          "name": "Double-decker bus",
+          "tier": 3,
+          "aliases": [
+            "double decker"
+          ]
+        },
+        {
+          "name": "Jitney",
+          "tier": 3,
+          "aliases": [
+            "dollar van"
+          ],
+          "note": "An NTD mode: privately run, fixed-route service in shared vans or cars."
+        },
+        {
+          "name": "Cutaway bus",
+          "tier": 3,
+          "aliases": [
+            "cutaway",
+            "minibus",
+            "body-on-chassis bus"
+          ]
+        },
+        {
+          "name": "PRT",
+          "tier": 3,
+          "aliases": [
+            "podcar",
+            "morgantown PRT"
+          ],
+          "note": "Personal rapid transit: the Morgantown PRT at West Virginia University has run since 1975."
+        },
+        {
+          "name": "Light metro",
+          "tier": 3,
+          "aliases": [
+            "medium-capacity rail",
+            "medium capacity system",
+            "mini-metro"
+          ]
+        },
+        {
+          "name": "Hybrid rail",
+          "tier": 4,
+          "aliases": [
+            "diesel light rail",
+            "regional light rail"
+          ],
+          "note": "NTD mode for lighter-weight regional rail, such as NJ Transit's River Line."
+        },
+        {
+          "name": "Diesel multiple unit",
+          "tier": 4,
+          "aliases": [
+            "DMU",
+            "DMUs"
+          ]
+        },
+        {
+          "name": "Electric multiple unit",
+          "tier": 4,
+          "aliases": [
+            "EMU",
+            "EMUs"
+          ]
+        },
+        {
+          "name": "Bilevel coach",
+          "tier": 4,
+          "aliases": [
+            "bilevel car",
+            "gallery car",
+            "double-decker train",
+            "bilevel"
+          ]
+        },
+        {
+          "name": "Hydrofoil",
+          "tier": 4,
+          "aliases": [
+            "hydrofoil ferry",
+            "jetfoil"
+          ]
+        },
+        {
+          "name": "Fuel cell bus",
+          "tier": 4,
+          "aliases": [
+            "hydrogen bus",
+            "hydrogen fuel cell bus"
+          ]
+        },
+        {
+          "name": "Autonomous shuttle",
+          "tier": 4,
+          "aliases": [
+            "driverless shuttle",
+            "AV shuttle",
+            "self-driving shuttle",
+            "automated shuttle"
+          ]
+        },
+        {
+          "name": "Commuter rail push-pull",
+          "tier": 4,
+          "aliases": [
+            "push-pull",
+            "push pull train",
+            "cab car"
+          ],
+          "note": "A locomotive at one end and a cab car at the other, so the train never turns."
+        },
+        {
+          "name": "Publico",
+          "tier": 5,
+          "note": "An NTD mode in Puerto Rico: privately owned vans on fixed routes."
+        },
+        {
+          "name": "Tram-train",
+          "tier": 5,
+          "aliases": [
+            "karlsruhe model"
+          ],
+          "note": "Streetcars that also run on mainline railways."
+        },
+        {
+          "name": "Guided bus",
+          "tier": 5,
+          "aliases": [
+            "guided busway",
+            "O-Bahn",
+            "kerb-guided bus"
+          ]
+        },
+        {
+          "name": "Interurban",
+          "tier": 5,
+          "aliases": [
+            "interurban railway",
+            "interurban streetcar"
+          ],
+          "note": "Electric railways between towns, mostly gone by the 1950s."
+        },
+        {
+          "name": "Horsecar",
+          "tier": 5,
+          "aliases": [
+            "horse-drawn streetcar",
+            "horse tram",
+            "horse-drawn tram"
+          ]
+        },
+        {
+          "name": "Omnibus",
+          "tier": 5,
+          "aliases": [
+            "horse-drawn omnibus",
+            "horse omnibus"
+          ]
+        },
+        {
+          "name": "Rubber-tired metro",
+          "tier": 5,
+          "aliases": [
+            "rubber-tyred metro",
+            "rubber tired subway"
+          ],
+          "note": "Paris and Montreal run metro cars on rubber tires."
+        }
+      ]
+    },
+    {
+      "id": "tra-warning-sign",
+      "topic": "transportation",
+      "text": "Name a warning sign you'd see on a US road",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Curve",
+          "tier": 0,
+          "aliases": [
+            "curve ahead",
+            "curve sign",
+            "sharp curve",
+            "curved road",
+            "curve warning"
+          ]
+        },
+        {
+          "name": "Deer crossing",
+          "tier": 0,
+          "aliases": [
+            "deer",
+            "deer xing",
+            "deer sign",
+            "deer crossing sign"
+          ]
+        },
+        {
+          "name": "Pedestrian crossing",
+          "tier": 0,
+          "aliases": [
+            "pedestrian crossing sign",
+            "ped crossing",
+            "pedestrian xing",
+            "pedestrians",
+            "crosswalk sign",
+            "ped xing"
+          ]
+        },
+        {
+          "name": "School crossing",
+          "tier": 0,
+          "aliases": [
+            "school zone sign",
+            "school sign",
+            "school xing",
+            "school zone",
+            "school crosswalk",
+            "school"
+          ],
+          "note": "The pentagon-shaped school signs live in their own MUTCD chapter but warn like W-series signs."
+        },
+        {
+          "name": "Stop ahead",
+          "tier": 1,
+          "aliases": [
+            "stop sign ahead",
+            "stop ahead sign"
+          ]
+        },
+        {
+          "name": "Merge",
+          "tier": 1,
+          "aliases": [
+            "merge sign",
+            "merging traffic",
+            "merge ahead"
+          ]
+        },
+        {
+          "name": "Slippery when wet",
+          "tier": 1,
+          "aliases": [
+            "slippery road",
+            "ice",
+            "icy road",
+            "slippery",
+            "slippery road ahead",
+            "slippery when wet sign"
+          ]
+        },
+        {
+          "name": "Railroad crossing ahead",
+          "tier": 1,
+          "aliases": [
+            "railroad crossing",
+            "RR crossing",
+            "railroad advance warning",
+            "train crossing",
+            "railroad crossing sign",
+            "rr xing"
+          ]
+        },
+        {
+          "name": "Road work ahead",
+          "tier": 1,
+          "aliases": [
+            "road construction",
+            "construction ahead",
+            "work zone ahead",
+            "road work",
+            "construction sign",
+            "construction",
+            "construction zone"
+          ]
+        },
+        {
+          "name": "Reverse curve",
+          "tier": 2,
+          "aliases": [
+            "S curve",
+            "reverse curve ahead"
+          ]
+        },
+        {
+          "name": "Winding road",
+          "tier": 2,
+          "aliases": [
+            "winding road ahead",
+            "curvy road",
+            "squiggly road",
+            "curvy road ahead"
+          ]
+        },
+        {
+          "name": "Turn",
+          "tier": 2,
+          "aliases": [
+            "sharp turn",
+            "turn ahead",
+            "sharp turn ahead",
+            "right turn",
+            "left turn"
+          ],
+          "note": "A Turn sign (W1-1) is for advisory speeds of 30 mph or less; a Curve sign for higher ones."
+        },
+        {
+          "name": "Signal ahead",
+          "tier": 2,
+          "aliases": [
+            "traffic light ahead",
+            "traffic signal ahead",
+            "signal ahead sign",
+            "stoplight ahead"
+          ]
+        },
+        {
+          "name": "Yield ahead",
+          "tier": 2,
+          "aliases": [
+            "yield sign ahead"
+          ]
+        },
+        {
+          "name": "Lane ends",
+          "tier": 2,
+          "aliases": [
+            "lane ends merge left",
+            "lane ends merge right",
+            "right lane ends",
+            "left lane ends",
+            "lane reduction",
+            "lane ending"
+          ]
+        },
+        {
+          "name": "Added lane",
+          "tier": 2,
+          "aliases": [
+            "added lane sign",
+            "lane added"
+          ]
+        },
+        {
+          "name": "Divided highway begins",
+          "tier": 2,
+          "aliases": [
+            "divided highway",
+            "divided road"
+          ]
+        },
+        {
+          "name": "Divided highway ends",
+          "tier": 2,
+          "aliases": [
+            "divided road ends"
+          ]
+        },
+        {
+          "name": "Two-way traffic",
+          "tier": 2,
+          "aliases": [
+            "two-way traffic ahead"
+          ]
+        },
+        {
+          "name": "Hill",
+          "tier": 2,
+          "aliases": [
+            "steep grade",
+            "downgrade",
+            "steep hill",
+            "grade",
+            "hill ahead",
+            "truck on hill",
+            "steep downgrade"
+          ]
+        },
+        {
+          "name": "Bump",
+          "tier": 2,
+          "aliases": [
+            "bump ahead"
+          ]
+        },
+        {
+          "name": "Dip",
+          "tier": 2,
+          "aliases": [
+            "dip ahead"
+          ]
+        },
+        {
+          "name": "Low clearance",
+          "tier": 2,
+          "aliases": [
+            "low bridge",
+            "overhead clearance",
+            "low overhead clearance"
+          ]
+        },
+        {
+          "name": "Narrow bridge",
+          "tier": 2,
+          "aliases": [
+            "narrow bridge ahead"
+          ]
+        },
+        {
+          "name": "One lane bridge",
+          "tier": 2
+        },
+        {
+          "name": "Road narrows",
+          "tier": 2,
+          "aliases": [
+            "narrow road",
+            "road narrows ahead",
+            "narrows"
+          ]
+        },
+        {
+          "name": "Cattle crossing",
+          "tier": 2,
+          "aliases": [
+            "cattle",
+            "cow crossing",
+            "livestock crossing",
+            "cows",
+            "open range"
+          ]
+        },
+        {
+          "name": "Bicycle crossing",
+          "tier": 2,
+          "aliases": [
+            "bike crossing",
+            "bicycle warning",
+            "bicycles",
+            "bike xing",
+            "bicycle sign",
+            "share the road"
+          ]
+        },
+        {
+          "name": "Playground",
+          "tier": 2,
+          "aliases": [
+            "playground ahead",
+            "playground sign"
+          ]
+        },
+        {
+          "name": "Children at play",
+          "tier": 2,
+          "aliases": [
+            "kids at play",
+            "watch children",
+            "slow children",
+            "kids",
+            "children"
+          ],
+          "note": "Not an MUTCD sign (FHWA discourages it), but you'll see it on plenty of local streets."
+        },
+        {
+          "name": "Dead end",
+          "tier": 2,
+          "aliases": [
+            "dead end sign",
+            "dead end road"
+          ]
+        },
+        {
+          "name": "No outlet",
+          "tier": 2,
+          "aliases": [
+            "no outlet sign"
+          ]
+        },
+        {
+          "name": "Roundabout ahead",
+          "tier": 2,
+          "aliases": [
+            "circular intersection",
+            "traffic circle ahead",
+            "roundabout",
+            "roundabout sign",
+            "traffic circle"
+          ]
+        },
+        {
+          "name": "T-intersection",
+          "tier": 2,
+          "aliases": [
+            "T intersection ahead",
+            "tee intersection"
+          ]
+        },
+        {
+          "name": "Crossroad",
+          "tier": 2,
+          "aliases": [
+            "intersection ahead",
+            "crossroad ahead",
+            "cross street ahead"
+          ]
+        },
+        {
+          "name": "Side road",
+          "tier": 2,
+          "aliases": [
+            "side road ahead",
+            "side road intersection"
+          ]
+        },
+        {
+          "name": "Truck crossing",
+          "tier": 2,
+          "aliases": [
+            "trucks entering",
+            "truck xing",
+            "truck entrance"
+          ]
+        },
+        {
+          "name": "Speed hump",
+          "tier": 2,
+          "aliases": [
+            "speed hump ahead",
+            "speed bump sign"
+          ]
+        },
+        {
+          "name": "Pavement ends",
+          "tier": 2,
+          "aliases": [
+            "pavement ends ahead",
+            "end pavement"
+          ]
+        },
+        {
+          "name": "Loose gravel",
+          "tier": 2,
+          "aliases": [
+            "gravel road",
+            "loose gravel ahead"
+          ]
+        },
+        {
+          "name": "Fallen rocks",
+          "tier": 2,
+          "aliases": [
+            "falling rocks",
+            "rock slide",
+            "rockfall",
+            "watch for falling rocks",
+            "rock slide area"
+          ]
+        },
+        {
+          "name": "Low shoulder",
+          "tier": 2,
+          "aliases": [
+            "low shoulder sign"
+          ]
+        },
+        {
+          "name": "Soft shoulder",
+          "tier": 2
+        },
+        {
+          "name": "Bridge ices before road",
+          "tier": 2,
+          "aliases": [
+            "ice on bridge",
+            "bridge may be icy",
+            "bridge freezes before road",
+            "bridge ices"
+          ]
+        },
+        {
+          "name": "Flagger ahead",
+          "tier": 2,
+          "aliases": [
+            "flagger",
+            "flagman ahead",
+            "flagger symbol",
+            "flagman"
+          ]
+        },
+        {
+          "name": "Detour ahead",
+          "tier": 2,
+          "aliases": [
+            "detour",
+            "detour sign"
+          ]
+        },
+        {
+          "name": "Road closed ahead",
+          "tier": 2,
+          "aliases": [
+            "road closed ahead sign"
+          ]
+        },
+        {
+          "name": "Lane closed ahead",
+          "tier": 2,
+          "aliases": [
+            "right lane closed ahead",
+            "left lane closed ahead",
+            "lane closed",
+            "right lane closed",
+            "left lane closed"
+          ]
+        },
+        {
+          "name": "Chevron alignment",
+          "tier": 2,
+          "aliases": [
+            "chevron",
+            "chevron sign",
+            "chevron alignment sign"
+          ]
+        },
+        {
+          "name": "Large arrow",
+          "tier": 2,
+          "aliases": [
+            "arrow sign",
+            "one direction large arrow",
+            "big arrow",
+            "large arrow sign"
+          ]
+        },
+        {
+          "name": "Advisory speed plaque",
+          "tier": 2,
+          "aliases": [
+            "advisory speed",
+            "recommended speed",
+            "suggested speed",
+            "advisory speed sign",
+            "yellow speed sign"
+          ]
+        },
+        {
+          "name": "Workers",
+          "tier": 3,
+          "aliases": [
+            "workers ahead",
+            "men working",
+            "men at work",
+            "workers sign"
+          ]
+        },
+        {
+          "name": "One lane road ahead",
+          "tier": 3,
+          "aliases": [
+            "one lane road",
+            "one lane ahead"
+          ]
+        },
+        {
+          "name": "Be prepared to stop",
+          "tier": 3,
+          "aliases": [
+            "prepare to stop",
+            "be prepared to stop sign"
+          ]
+        },
+        {
+          "name": "Reduced speed ahead",
+          "tier": 3,
+          "aliases": [
+            "speed zone ahead",
+            "reduced speed zone ahead",
+            "lower speed ahead"
+          ]
+        },
+        {
+          "name": "Hairpin curve",
+          "tier": 3,
+          "aliases": [
+            "hairpin",
+            "hairpin turn"
+          ]
+        },
+        {
+          "name": "Truck rollover",
+          "tier": 3,
+          "aliases": [
+            "truck tipping",
+            "rollover warning",
+            "truck tipping sign",
+            "truck rollover warning"
+          ]
+        },
+        {
+          "name": "Runaway truck ramp",
+          "tier": 3,
+          "aliases": [
+            "truck escape ramp",
+            "runaway truck ramp ahead",
+            "escape ramp"
+          ]
+        },
+        {
+          "name": "Hill blocks view",
+          "tier": 3,
+          "aliases": [
+            "hill blocks view sign"
+          ]
+        },
+        {
+          "name": "No passing zone",
+          "tier": 3,
+          "aliases": [
+            "no passing zone pennant",
+            "pennant",
+            "no passing pennant"
+          ],
+          "note": "The only pennant-shaped sign; it goes on the left side of the road."
+        },
+        {
+          "name": "Rough road",
+          "tier": 3,
+          "aliases": [
+            "rough road ahead"
+          ]
+        },
+        {
+          "name": "Uneven lanes",
+          "tier": 3,
+          "aliases": [
+            "uneven pavement",
+            "lanes uneven"
+          ]
+        },
+        {
+          "name": "Shoulder drop-off",
+          "tier": 3,
+          "aliases": [
+            "drop off"
+          ]
+        },
+        {
+          "name": "Road may flood",
+          "tier": 3,
+          "aliases": [
+            "flood area",
+            "water over road",
+            "road floods",
+            "flooded road",
+            "may flood",
+            "flooding",
+            "high water",
+            "flood"
+          ]
+        },
+        {
+          "name": "Trail crossing",
+          "tier": 3,
+          "aliases": [
+            "trail xing",
+            "trail crossing sign"
+          ]
+        },
+        {
+          "name": "Emergency vehicles",
+          "tier": 3,
+          "aliases": [
+            "fire station",
+            "emergency vehicle crossing",
+            "ambulance",
+            "fire truck entering",
+            "fire trucks",
+            "fire station ahead"
+          ]
+        },
+        {
+          "name": "Farm vehicles",
+          "tier": 3,
+          "aliases": [
+            "tractor",
+            "farm machinery",
+            "farm equipment",
+            "farm vehicle crossing",
+            "farm equipment crossing"
+          ]
+        },
+        {
+          "name": "Horse-drawn vehicles",
+          "tier": 3,
+          "aliases": [
+            "horse and buggy",
+            "buggy",
+            "amish buggy",
+            "horse and buggy crossing"
+          ]
+        },
+        {
+          "name": "Equestrian crossing",
+          "tier": 3,
+          "aliases": [
+            "horse crossing",
+            "horses",
+            "horseback riders",
+            "horse riders"
+          ]
+        },
+        {
+          "name": "Moose crossing",
+          "tier": 3,
+          "aliases": [
+            "moose"
+          ]
+        },
+        {
+          "name": "Speed feedback sign",
+          "tier": 3,
+          "aliases": [
+            "your speed sign",
+            "radar speed sign",
+            "driver feedback sign",
+            "your speed"
+          ]
+        },
+        {
+          "name": "Drawbridge ahead",
+          "tier": 3,
+          "aliases": [
+            "drawbridge"
+          ]
+        },
+        {
+          "name": "Golf cart crossing",
+          "tier": 4,
+          "aliases": [
+            "golf carts"
+          ]
+        },
+        {
+          "name": "Snowmobile crossing",
+          "tier": 4,
+          "aliases": [
+            "snowmobiles"
+          ]
+        },
+        {
+          "name": "Elk crossing",
+          "tier": 4,
+          "aliases": [
+            "elk"
+          ]
+        },
+        {
+          "name": "Bear crossing",
+          "tier": 4,
+          "aliases": [
+            "bears"
+          ]
+        },
+        {
+          "name": "Grooved pavement",
+          "tier": 4,
+          "aliases": [
+            "grooved pavement sign"
+          ]
+        },
+        {
+          "name": "Metal bridge deck",
+          "tier": 4,
+          "aliases": [
+            "steel deck",
+            "steel bridge deck",
+            "metal deck",
+            "grated bridge deck"
+          ]
+        },
+        {
+          "name": "Gusty winds area",
+          "tier": 4,
+          "aliases": [
+            "high winds",
+            "gusty winds",
+            "crosswind",
+            "high wind area",
+            "wind"
+          ]
+        },
+        {
+          "name": "Fog area",
+          "tier": 4,
+          "aliases": [
+            "fog",
+            "fog ahead",
+            "dense fog area"
+          ]
+        },
+        {
+          "name": "Freeway ends",
+          "tier": 4,
+          "aliases": [
+            "expressway ends",
+            "freeway ends ahead",
+            "end freeway"
+          ]
+        },
+        {
+          "name": "Cross traffic does not stop",
+          "tier": 4,
+          "aliases": [
+            "cross traffic does not stop plaque",
+            "oncoming traffic does not stop",
+            "traffic from left does not stop"
+          ]
+        },
+        {
+          "name": "Shoulder work",
+          "tier": 4,
+          "aliases": [
+            "shoulder work ahead",
+            "shoulder closed"
+          ]
+        },
+        {
+          "name": "Survey crew",
+          "tier": 4,
+          "aliases": [
+            "survey crew ahead",
+            "surveyors ahead",
+            "survey party"
+          ],
+          "note": "W21-6: yes, surveyors get their own sign."
+        },
+        {
+          "name": "Utility work ahead",
+          "tier": 4,
+          "aliases": [
+            "utility work",
+            "utility crew ahead"
+          ]
+        },
+        {
+          "name": "Lanes merge",
+          "tier": 4,
+          "aliases": [
+            "lanes merge ahead",
+            "both lanes merge"
+          ]
+        },
+        {
+          "name": "Zipper merge",
+          "tier": 4,
+          "aliases": [
+            "use both lanes",
+            "merge here take turns",
+            "use both lanes to merge point"
+          ],
+          "note": "Some states post zipper merge signs at lane drops in work zones."
+        },
+        {
+          "name": "Low ground clearance crossing",
+          "tier": 5,
+          "aliases": [
+            "low ground clearance",
+            "hump crossing",
+            "humped crossing",
+            "low ground clearance railroad crossing"
+          ],
+          "note": "Warns that a long, low trailer can hang up on a humped railroad crossing."
+        },
+        {
+          "name": "Depth gauge",
+          "tier": 5,
+          "aliases": [
+            "flood gauge",
+            "water depth gauge"
+          ],
+          "note": "A flood depth marker on a post, shown with the Road May Flood sign."
+        },
+        {
+          "name": "No center line",
+          "tier": 5,
+          "aliases": [
+            "no center stripe"
+          ]
+        },
+        {
+          "name": "Ramp meter ahead",
+          "tier": 5,
+          "aliases": [
+            "ramp metered when flashing",
+            "ramp meter"
+          ]
+        },
+        {
+          "name": "No traffic signs",
+          "tier": 5,
+          "aliases": [
+            "no traffic signs sign"
+          ],
+          "note": "W18-1: warns that a low-volume road has no signs at all."
+        },
+        {
+          "name": "Fresh oil",
+          "tier": 5,
+          "aliases": [
+            "fresh oil ahead",
+            "fresh tar",
+            "wet tar"
+          ]
+        },
+        {
+          "name": "Skewed crossing",
+          "tier": 5,
+          "aliases": [
+            "skewed railroad crossing",
+            "skewed crossing ahead"
+          ]
+        },
+        {
+          "name": "Double arrow",
+          "tier": 5,
+          "aliases": [
+            "two-direction arrow",
+            "double arrow sign",
+            "two way arrow"
+          ],
+          "note": "W12-1: an obstruction in the road that traffic may pass on either side."
+        },
+        {
+          "name": "School bus stop ahead",
+          "tier": 4,
+          "aliases": [
+            "school bus stop",
+            "school bus ahead"
+          ],
+          "note": "S3-1, part of the MUTCD's school signs chapter."
+        },
+        {
+          "name": "Truck speed zone ahead",
+          "tier": 5,
+          "aliases": [
+            "truck speed zone"
+          ]
+        },
+        {
+          "name": "Road machinery ahead",
+          "tier": 5,
+          "aliases": [
+            "road machinery",
+            "heavy equipment ahead"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-regulatory-sign",
+      "topic": "transportation",
+      "text": "Name a regulatory sign you'd see on a US road",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Stop sign",
+          "tier": 0,
+          "aliases": [
+            "stop"
+          ]
+        },
+        {
+          "name": "Yield sign",
+          "tier": 0,
+          "aliases": [
+            "yield"
+          ]
+        },
+        {
+          "name": "Speed limit sign",
+          "tier": 0,
+          "aliases": [
+            "speed limit",
+            "max speed",
+            "maximum speed"
+          ]
+        },
+        {
+          "name": "Do not enter",
+          "tier": 1,
+          "aliases": [
+            "do not enter sign",
+            "dont enter",
+            "DNE"
+          ]
+        },
+        {
+          "name": "One way",
+          "tier": 1,
+          "aliases": [
+            "one-way sign",
+            "one way street"
+          ]
+        },
+        {
+          "name": "No parking",
+          "tier": 1,
+          "aliases": [
+            "no parking sign",
+            "no parking any time"
+          ]
+        },
+        {
+          "name": "Wrong way",
+          "tier": 1,
+          "aliases": [
+            "wrong way sign"
+          ]
+        },
+        {
+          "name": "No U-turn",
+          "tier": 1,
+          "aliases": [
+            "no u turn sign"
+          ]
+        },
+        {
+          "name": "No left turn",
+          "tier": 2,
+          "aliases": [
+            "no left",
+            "no left turn sign"
+          ]
+        },
+        {
+          "name": "No right turn",
+          "tier": 2,
+          "aliases": [
+            "no right",
+            "no right turn sign"
+          ]
+        },
+        {
+          "name": "No turns",
+          "tier": 2,
+          "aliases": [
+            "no turns sign"
+          ]
+        },
+        {
+          "name": "No turn on red",
+          "tier": 2,
+          "aliases": [
+            "NTOR",
+            "no right on red",
+            "no right turn on red",
+            "no turn on red sign"
+          ]
+        },
+        {
+          "name": "Left turn yield on green",
+          "tier": 2,
+          "aliases": [
+            "left turn yield on green ball",
+            "yield on green",
+            "left turn yield"
+          ]
+        },
+        {
+          "name": "Keep right",
+          "tier": 2,
+          "aliases": [
+            "keep right of median",
+            "stay right",
+            "keep right sign"
+          ]
+        },
+        {
+          "name": "Keep left",
+          "tier": 2,
+          "aliases": [
+            "keep left sign"
+          ]
+        },
+        {
+          "name": "Do not pass",
+          "tier": 2,
+          "aliases": [
+            "no passing",
+            "do not pass sign",
+            "no passing zone sign"
+          ]
+        },
+        {
+          "name": "Pass with care",
+          "tier": 2,
+          "aliases": [
+            "pass with care sign"
+          ]
+        },
+        {
+          "name": "Slower traffic keep right",
+          "tier": 2,
+          "aliases": [
+            "slower traffic keep right sign",
+            "slow traffic keep right"
+          ]
+        },
+        {
+          "name": "Keep right except to pass",
+          "tier": 2,
+          "aliases": [
+            "left lane for passing only",
+            "left lane passing only",
+            "passing lane only"
+          ]
+        },
+        {
+          "name": "Right lane must turn right",
+          "tier": 2,
+          "aliases": [
+            "must turn right",
+            "right lane must turn"
+          ]
+        },
+        {
+          "name": "Left lane must turn left",
+          "tier": 2,
+          "aliases": [
+            "must turn left"
+          ]
+        },
+        {
+          "name": "Turn only",
+          "tier": 2,
+          "aliases": [
+            "left turn only",
+            "right turn only",
+            "only",
+            "turn only lane",
+            "lane use sign"
+          ]
+        },
+        {
+          "name": "Two-way left turn only",
+          "tier": 2,
+          "aliases": [
+            "center turn lane",
+            "TWLTL",
+            "two way left turn",
+            "center lane left turn only"
+          ]
+        },
+        {
+          "name": "No trucks",
+          "tier": 2,
+          "aliases": [
+            "trucks prohibited",
+            "no trucks sign",
+            "no thru trucks"
+          ]
+        },
+        {
+          "name": "Weight limit",
+          "tier": 2,
+          "aliases": [
+            "load limit",
+            "gross weight limit",
+            "bridge weight limit",
+            "weight limit sign",
+            "posted load limit"
+          ]
+        },
+        {
+          "name": "Road closed",
+          "tier": 2,
+          "aliases": [
+            "street closed",
+            "road closed sign",
+            "road closed to traffic"
+          ]
+        },
+        {
+          "name": "Accessible parking",
+          "tier": 2,
+          "aliases": [
+            "reserved parking",
+            "handicapped parking",
+            "handicap parking",
+            "wheelchair parking",
+            "disabled parking",
+            "ADA parking",
+            "handicapped sign"
+          ]
+        },
+        {
+          "name": "All-way plaque",
+          "tier": 2,
+          "aliases": [
+            "all way",
+            "all way stop",
+            "4-way stop",
+            "four way stop",
+            "4 way",
+            "3 way stop"
+          ]
+        },
+        {
+          "name": "Road closed to thru traffic",
+          "tier": 3,
+          "aliases": [
+            "local traffic only",
+            "road closed local traffic only",
+            "no thru traffic",
+            "no through traffic"
+          ]
+        },
+        {
+          "name": "Bridge out",
+          "tier": 3,
+          "aliases": [
+            "bridge closed"
+          ]
+        },
+        {
+          "name": "No pedestrian crossing",
+          "tier": 3,
+          "aliases": [
+            "no ped crossing"
+          ]
+        },
+        {
+          "name": "No pedestrians",
+          "tier": 3,
+          "aliases": [
+            "pedestrians prohibited"
+          ]
+        },
+        {
+          "name": "No bicycles",
+          "tier": 3,
+          "aliases": [
+            "bicycles prohibited",
+            "no bikes"
+          ]
+        },
+        {
+          "name": "Bike lane",
+          "tier": 3,
+          "aliases": [
+            "bike lane sign",
+            "bicycle lane"
+          ]
+        },
+        {
+          "name": "Bicycles may use full lane",
+          "tier": 3,
+          "aliases": [
+            "bikes may use full lane",
+            "BMUFL",
+            "bicycles may use full lane sign"
+          ]
+        },
+        {
+          "name": "No standing",
+          "tier": 3,
+          "aliases": [
+            "no standing any time"
+          ]
+        },
+        {
+          "name": "No stopping",
+          "tier": 3,
+          "aliases": [
+            "no stopping any time"
+          ]
+        },
+        {
+          "name": "Tow-away zone",
+          "tier": 3,
+          "aliases": [
+            "tow zone",
+            "tow-away"
+          ]
+        },
+        {
+          "name": "Loading zone",
+          "tier": 3,
+          "aliases": [
+            "no parking loading zone",
+            "loading only"
+          ]
+        },
+        {
+          "name": "Stop here on red",
+          "tier": 3,
+          "aliases": [
+            "stop here on red sign"
+          ]
+        },
+        {
+          "name": "Do not block intersection",
+          "tier": 3,
+          "aliases": [
+            "don't block the box",
+            "do not block the box",
+            "don't block intersection",
+            "do not block"
+          ]
+        },
+        {
+          "name": "Yield to pedestrians",
+          "tier": 3,
+          "aliases": [
+            "state law yield to pedestrians",
+            "in-street pedestrian crossing sign",
+            "yield here to pedestrians",
+            "stop here for pedestrians",
+            "yield to peds",
+            "pedestrian crossing",
+            "in-street pedestrian sign"
+          ],
+          "note": "R1-5 and R1-6: the in-street sign often sits on the lane line at a crosswalk."
+        },
+        {
+          "name": "Push button for walk",
+          "tier": 3,
+          "aliases": [
+            "push button to cross",
+            "push button for walk signal",
+            "push button for green",
+            "push to cross"
+          ]
+        },
+        {
+          "name": "Truck route",
+          "tier": 3,
+          "aliases": [
+            "truck route sign"
+          ]
+        },
+        {
+          "name": "Railroad crossbuck",
+          "tier": 3,
+          "aliases": [
+            "crossbuck",
+            "railroad crossing sign",
+            "rr crossbuck"
+          ],
+          "note": "The crossbuck (R15-1) is a yield sign for the tracks."
+        },
+        {
+          "name": "Photo enforced",
+          "tier": 3,
+          "aliases": [
+            "traffic laws photo enforced",
+            "red light camera",
+            "photo enforcement",
+            "camera enforced"
+          ]
+        },
+        {
+          "name": "Fines double",
+          "tier": 3,
+          "aliases": [
+            "fines doubled",
+            "fines higher",
+            "double fines",
+            "fines double in work zones"
+          ]
+        },
+        {
+          "name": "Trucks use right lane",
+          "tier": 3,
+          "aliases": [
+            "trucks use right lane sign"
+          ]
+        },
+        {
+          "name": "HOV lane",
+          "tier": 3,
+          "aliases": [
+            "HOV",
+            "HOV 2+ only",
+            "carpool lane",
+            "diamond lane",
+            "HOV only",
+            "high occupancy vehicle lane"
+          ]
+        },
+        {
+          "name": "Bus lane",
+          "tier": 3,
+          "aliases": [
+            "buses only",
+            "bus only lane",
+            "bus only"
+          ]
+        },
+        {
+          "name": "School speed limit",
+          "tier": 3,
+          "aliases": [
+            "school zone speed limit",
+            "speed limit when flashing",
+            "school speed limit sign"
+          ],
+          "note": "S5-1: a regulatory speed limit that applies when children are present or the beacons flash."
+        },
+        {
+          "name": "Sidewalk closed",
+          "tier": 3,
+          "aliases": [
+            "sidewalk closed use other side"
+          ]
+        },
+        {
+          "name": "Parking time limit",
+          "tier": 3,
+          "aliases": [
+            "2 hour parking",
+            "one hour parking",
+            "two hour parking",
+            "time limit parking",
+            "timed parking"
+          ]
+        },
+        {
+          "name": "Van accessible",
+          "tier": 4,
+          "aliases": [
+            "van accessible plaque",
+            "van accessible parking"
+          ]
+        },
+        {
+          "name": "Snow emergency route",
+          "tier": 4,
+          "aliases": [
+            "snow route",
+            "emergency snow route"
+          ]
+        },
+        {
+          "name": "Turning vehicles yield to pedestrians",
+          "tier": 4,
+          "aliases": [
+            "turning traffic yield to pedestrians",
+            "turning vehicles yield to peds"
+          ]
+        },
+        {
+          "name": "Cross only at crosswalks",
+          "tier": 4,
+          "aliases": [
+            "use crosswalk",
+            "cross at crosswalk"
+          ]
+        },
+        {
+          "name": "No hitchhiking",
+          "tier": 4,
+          "aliases": [
+            "hitchhiking prohibited"
+          ]
+        },
+        {
+          "name": "Hazardous material route",
+          "tier": 4,
+          "aliases": [
+            "hazmat route",
+            "HM route",
+            "hazardous cargo route"
+          ]
+        },
+        {
+          "name": "Hazardous materials prohibited",
+          "tier": 4,
+          "aliases": [
+            "no hazardous materials",
+            "no hazmat",
+            "hazmat prohibited"
+          ]
+        },
+        {
+          "name": "Do not stop on tracks",
+          "tier": 4,
+          "aliases": [
+            "do not stop on tracks sign"
+          ]
+        },
+        {
+          "name": "Lights on when using wipers",
+          "tier": 4,
+          "aliases": [
+            "wipers on lights on",
+            "headlights on with wipers",
+            "wipers on headlights on"
+          ]
+        },
+        {
+          "name": "Move over",
+          "tier": 4,
+          "aliases": [
+            "move over law",
+            "move over or slow down",
+            "move over sign"
+          ]
+        },
+        {
+          "name": "Minimum speed limit",
+          "tier": 4,
+          "aliases": [
+            "minimum speed",
+            "min speed"
+          ]
+        },
+        {
+          "name": "Night speed limit",
+          "tier": 4,
+          "aliases": [
+            "night speed"
+          ]
+        },
+        {
+          "name": "Truck speed limit",
+          "tier": 4
+        },
+        {
+          "name": "Stay in lane",
+          "tier": 4,
+          "aliases": [
+            "stay in lane sign"
+          ]
+        },
+        {
+          "name": "Do not drive on shoulder",
+          "tier": 4,
+          "aliases": [
+            "no driving on shoulder"
+          ]
+        },
+        {
+          "name": "No hand-held device use",
+          "tier": 4,
+          "aliases": [
+            "hands free",
+            "hands-free only",
+            "no texting",
+            "no handheld devices",
+            "no cell use",
+            "no texting while driving"
+          ]
+        },
+        {
+          "name": "Electronic toll only",
+          "tier": 4,
+          "aliases": [
+            "E-ZPass only",
+            "toll pass only",
+            "ETC only",
+            "transponder only",
+            "pass only"
+          ]
+        },
+        {
+          "name": "No motor vehicles",
+          "tier": 4,
+          "aliases": [
+            "no motorized vehicles"
+          ]
+        },
+        {
+          "name": "No commercial vehicles",
+          "tier": 4,
+          "aliases": [
+            "commercial vehicles prohibited"
+          ]
+        },
+        {
+          "name": "One vehicle per green",
+          "tier": 4,
+          "aliases": [
+            "one car per green",
+            "1 car per green",
+            "1 vehicle per green",
+            "one car per green each lane"
+          ],
+          "note": "Posted at ramp meters."
+        },
+        {
+          "name": "EV charging only",
+          "tier": 4,
+          "aliases": [
+            "electric vehicle parking only",
+            "EV parking",
+            "electric vehicle charging only",
+            "EV only"
+          ]
+        },
+        {
+          "name": "Weigh station",
+          "tier": 4,
+          "aliases": [
+            "trucks must enter weigh station",
+            "all trucks must enter weigh station",
+            "weigh station sign"
+          ]
+        },
+        {
+          "name": "Yield to bikes",
+          "tier": 4,
+          "aliases": [
+            "right turn lane yield to bikes",
+            "begin right turn lane",
+            "turning vehicles yield to bikes"
+          ]
+        },
+        {
+          "name": "Do not pass on shoulder",
+          "tier": 5,
+          "aliases": [
+            "no passing on shoulder"
+          ]
+        },
+        {
+          "name": "Slow vehicles must use turnout",
+          "tier": 5,
+          "aliases": [
+            "slower vehicles use turnouts",
+            "turnout"
+          ],
+          "note": "R4-12 to R4-14: on two-lane mountain roads, slow traffic with a line behind must pull over."
+        },
+        {
+          "name": "Runaway vehicles only",
+          "tier": 5,
+          "aliases": [
+            "runaway vehicles only sign"
+          ]
+        },
+        {
+          "name": "Emergency stopping only",
+          "tier": 5,
+          "aliases": [
+            "emergency stopping only sign",
+            "emergency parking only"
+          ]
+        },
+        {
+          "name": "Keep off median",
+          "tier": 5,
+          "aliases": [
+            "keep off median sign"
+          ]
+        },
+        {
+          "name": "No skaters",
+          "tier": 5,
+          "aliases": [
+            "no skating",
+            "no skateboarding",
+            "no rollerblading"
+          ]
+        },
+        {
+          "name": "No all-terrain vehicles",
+          "tier": 5,
+          "aliases": [
+            "no ATVs"
+          ]
+        },
+        {
+          "name": "No snowmobiles",
+          "tier": 5,
+          "aliases": [
+            "snowmobiles prohibited"
+          ]
+        },
+        {
+          "name": "Back-in parking only",
+          "tier": 5,
+          "aliases": [
+            "back in parking",
+            "back-in angle parking only"
+          ]
+        },
+        {
+          "name": "Divided highway crossing",
+          "tier": 5,
+          "aliases": [
+            "divided highway crossing sign"
+          ],
+          "note": "R6-3: a crossroad meets a divided highway, so drivers cross in two stages."
+        },
+        {
+          "name": "Yield on flashing yellow arrow",
+          "tier": 5,
+          "aliases": [
+            "flashing yellow arrow sign",
+            "left turn yield on flashing yellow",
+            "yield on flashing yellow"
+          ]
+        },
+        {
+          "name": "Bicycle passing clearance",
+          "tier": 4,
+          "aliases": [
+            "3 feet to pass",
+            "three feet to pass",
+            "3 foot passing",
+            "3 ft passing",
+            "bike passing clearance",
+            "give 3 feet"
+          ],
+          "note": "MUTCD R4-19."
+        }
+      ]
+    },
+    {
+      "id": "tra-pavement-marking",
+      "topic": "transportation",
+      "text": "Name a pavement marking",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Double yellow line",
+          "tier": 0,
+          "aliases": [
+            "double yellow",
+            "double yellow center line",
+            "double solid yellow",
+            "two yellow lines"
+          ]
+        },
+        {
+          "name": "Crosswalk",
+          "tier": 0,
+          "aliases": [
+            "crosswalk markings",
+            "crosswalk lines",
+            "marked crosswalk"
+          ]
+        },
+        {
+          "name": "Stop line",
+          "tier": 0,
+          "aliases": [
+            "stop bar",
+            "limit line"
+          ]
+        },
+        {
+          "name": "Center line",
+          "tier": 1,
+          "aliases": [
+            "yellow center line",
+            "yellow line",
+            "center stripe"
+          ]
+        },
+        {
+          "name": "Edge line",
+          "tier": 1,
+          "aliases": [
+            "white edge line",
+            "fog line",
+            "edge stripe"
+          ]
+        },
+        {
+          "name": "Lane line",
+          "tier": 1,
+          "aliases": [
+            "broken white line",
+            "dashed white line",
+            "skip line",
+            "dashed line",
+            "broken line",
+            "white dashed line",
+            "lane divider"
+          ]
+        },
+        {
+          "name": "Turn arrow",
+          "tier": 1,
+          "aliases": [
+            "arrows",
+            "left turn arrow",
+            "right turn arrow",
+            "lane-use arrow",
+            "pavement arrow",
+            "straight arrow",
+            "through arrow"
+          ]
+        },
+        {
+          "name": "Solid white line",
+          "tier": 2,
+          "aliases": [
+            "solid white lane line",
+            "solid white",
+            "white line"
+          ]
+        },
+        {
+          "name": "No-passing zone line",
+          "tier": 2,
+          "aliases": [
+            "solid yellow line",
+            "no passing line",
+            "barrier line",
+            "no passing zone marking",
+            "solid yellow"
+          ]
+        },
+        {
+          "name": "Passing zone line",
+          "tier": 2,
+          "aliases": [
+            "broken yellow line",
+            "dashed yellow line",
+            "broken yellow"
+          ]
+        },
+        {
+          "name": "Two-way left-turn lane markings",
+          "tier": 2,
+          "aliases": [
+            "TWLTL markings",
+            "center turn lane markings",
+            "two way left turn lane",
+            "TWLTL",
+            "center turn lane"
+          ]
+        },
+        {
+          "name": "Parking stall lines",
+          "tier": 2,
+          "aliases": [
+            "parking lines",
+            "stall lines",
+            "parking space markings",
+            "parking stripes",
+            "stall striping"
+          ]
+        },
+        {
+          "name": "Shared lane marking",
+          "tier": 2,
+          "aliases": [
+            "sharrow",
+            "sharrow marking"
+          ]
+        },
+        {
+          "name": "Bicycle lane symbol",
+          "tier": 2,
+          "aliases": [
+            "bike symbol",
+            "bicycle symbol",
+            "bike lane marking",
+            "bike lane symbol",
+            "bicycle lane marking",
+            "bike lane",
+            "bicycle lane"
+          ]
+        },
+        {
+          "name": "Yield line",
+          "tier": 2,
+          "aliases": [
+            "shark teeth",
+            "yield triangles",
+            "yield markings"
+          ]
+        },
+        {
+          "name": "Word marking",
+          "tier": 2,
+          "aliases": [
+            "ONLY",
+            "SCHOOL",
+            "words",
+            "STOP AHEAD",
+            "painted words",
+            "legend"
+          ]
+        },
+        {
+          "name": "Railroad crossing marking",
+          "tier": 2,
+          "aliases": [
+            "RXR",
+            "RR xing marking",
+            "railroad crossing pavement marking",
+            "RR marking",
+            "railroad crossing symbol"
+          ]
+        },
+        {
+          "name": "Gore marking",
+          "tier": 2,
+          "aliases": [
+            "chevron markings",
+            "gore chevrons",
+            "gore area",
+            "gore",
+            "chevrons"
+          ]
+        },
+        {
+          "name": "Crosshatch marking",
+          "tier": 2,
+          "aliases": [
+            "crosshatching",
+            "hatching",
+            "diagonal markings",
+            "neutral area markings",
+            "cross hatch",
+            "hatched area",
+            "striped median"
+          ]
+        },
+        {
+          "name": "Dotted line",
+          "tier": 2,
+          "aliases": [
+            "dotted extension line",
+            "line extension",
+            "dotted line extension"
+          ]
+        },
+        {
+          "name": "Curb marking",
+          "tier": 2,
+          "aliases": [
+            "painted curb",
+            "yellow curb",
+            "red curb",
+            "curb paint",
+            "blue curb",
+            "white curb"
+          ]
+        },
+        {
+          "name": "Raised pavement marker",
+          "tier": 2,
+          "aliases": [
+            "RPM",
+            "Botts' dots",
+            "reflectors",
+            "cat's eyes",
+            "raised reflectors",
+            "road reflectors",
+            "pavement markers"
+          ],
+          "note": "Botts' dots are the non-reflective ceramic kind, named for Caltrans engineer Elbert Botts."
+        },
+        {
+          "name": "Ladder crosswalk",
+          "tier": 2,
+          "aliases": [
+            "continental crosswalk",
+            "high-visibility crosswalk",
+            "piano keys",
+            "zebra crosswalk",
+            "zebra crossing",
+            "bar pairs crosswalk"
+          ]
+        },
+        {
+          "name": "Transverse crosswalk lines",
+          "tier": 3,
+          "aliases": [
+            "standard crosswalk",
+            "parallel line crosswalk",
+            "two-line crosswalk"
+          ],
+          "note": "The basic crosswalk: two solid white lines 6 in. or wider."
+        },
+        {
+          "name": "Speed hump marking",
+          "tier": 3,
+          "aliases": [
+            "speed bump markings",
+            "speed hump chevrons"
+          ]
+        },
+        {
+          "name": "Accessibility symbol",
+          "tier": 3,
+          "aliases": [
+            "handicapped symbol",
+            "ISA",
+            "wheelchair symbol",
+            "international symbol of accessibility",
+            "handicap symbol"
+          ]
+        },
+        {
+          "name": "HOV diamond",
+          "tier": 3,
+          "aliases": [
+            "diamond symbol",
+            "preferential lane marking",
+            "diamond marking",
+            "diamonds"
+          ]
+        },
+        {
+          "name": "Red bus lane",
+          "tier": 3,
+          "aliases": [
+            "bus lane marking",
+            "bus only",
+            "red paint",
+            "bus lane",
+            "red transit lane"
+          ]
+        },
+        {
+          "name": "Green bike lane",
+          "tier": 3,
+          "aliases": [
+            "green paint",
+            "green bike lane marking",
+            "green lane",
+            "green pavement"
+          ]
+        },
+        {
+          "name": "Bike box",
+          "tier": 3,
+          "aliases": [
+            "bicycle box",
+            "advanced stop box"
+          ]
+        },
+        {
+          "name": "Lane drop marking",
+          "tier": 3,
+          "aliases": [
+            "lane drop line",
+            "exit only line",
+            "wide dotted line"
+          ]
+        },
+        {
+          "name": "Channelizing line",
+          "tier": 3,
+          "aliases": [
+            "wide solid white line",
+            "wide white line"
+          ]
+        },
+        {
+          "name": "Optional lane arrow",
+          "tier": 3,
+          "aliases": [
+            "combined arrow",
+            "shared lane arrow",
+            "through and right arrow",
+            "through and left arrow"
+          ]
+        },
+        {
+          "name": "Fire lane marking",
+          "tier": 3,
+          "aliases": [
+            "fire lane",
+            "fire lane stripes"
+          ]
+        },
+        {
+          "name": "Bus stop marking",
+          "tier": 3,
+          "aliases": [
+            "bus stop box",
+            "bus stop",
+            "bus zone marking"
+          ]
+        },
+        {
+          "name": "Two-stage turn box",
+          "tier": 4,
+          "aliases": [
+            "two-stage bicycle turn box",
+            "bike turn box",
+            "two stage turn queue box",
+            "turn queue box"
+          ]
+        },
+        {
+          "name": "Speed limit marking",
+          "tier": 4,
+          "aliases": [
+            "speed legend",
+            "painted speed limit",
+            "speed limit legend",
+            "speed limit on pavement"
+          ]
+        },
+        {
+          "name": "Route shield marking",
+          "tier": 4,
+          "aliases": [
+            "painted route shield",
+            "route shield",
+            "interstate shield marking"
+          ]
+        },
+        {
+          "name": "Optical speed bars",
+          "tier": 4,
+          "aliases": [
+            "transverse bars",
+            "peripheral transverse bars",
+            "converging chevrons",
+            "dragon's teeth"
+          ],
+          "note": "Bars spaced closer and closer to make drivers feel they are speeding up."
+        },
+        {
+          "name": "Rumble strip marking",
+          "tier": 3,
+          "aliases": [
+            "rumble strips",
+            "rumble stripe",
+            "transverse rumble strips",
+            "audible pavement marking"
+          ],
+          "note": "The MUTCD treats longitudinal and transverse rumble strips as a class of marking."
+        },
+        {
+          "name": "Thermoplastic",
+          "tier": 3,
+          "aliases": [
+            "thermo",
+            "thermoplastic markings",
+            "thermoplastic striping",
+            "hot tape"
+          ]
+        },
+        {
+          "name": "Traffic paint",
+          "tier": 3,
+          "aliases": [
+            "paint",
+            "waterborne paint",
+            "painted markings",
+            "latex traffic paint",
+            "paint stripe"
+          ]
+        },
+        {
+          "name": "Epoxy marking",
+          "tier": 4,
+          "aliases": [
+            "epoxy",
+            "epoxy paint",
+            "epoxy striping"
+          ]
+        },
+        {
+          "name": "Preformed tape",
+          "tier": 4,
+          "aliases": [
+            "marking tape",
+            "pavement tape",
+            "preformed marking tape",
+            "inlaid tape",
+            "temporary tape"
+          ]
+        },
+        {
+          "name": "Methyl methacrylate",
+          "tier": 5,
+          "aliases": [
+            "MMA",
+            "MMA marking",
+            "methacrylate"
+          ],
+          "note": "A two-part cold plastic, often used for green bike lanes and red bus lanes."
+        },
+        {
+          "name": "Glass beads",
+          "tier": 5,
+          "aliases": [
+            "retroreflective beads",
+            "reflective beads",
+            "beads"
+          ],
+          "note": "Dropped onto wet paint so the line shines back in headlights."
+        },
+        {
+          "name": "Wrong-way arrow",
+          "tier": 4
+        },
+        {
+          "name": "Lane reduction arrow",
+          "tier": 4,
+          "aliases": [
+            "merge arrow",
+            "curved arrow"
+          ]
+        },
+        {
+          "name": "Buffer area marking",
+          "tier": 4,
+          "aliases": [
+            "buffer",
+            "buffer markings",
+            "buffered lane",
+            "buffer space"
+          ]
+        },
+        {
+          "name": "Do not block marking",
+          "tier": 4,
+          "aliases": [
+            "keep clear",
+            "keep clear marking",
+            "box junction",
+            "do not block the box marking",
+            "don't block the box"
+          ]
+        },
+        {
+          "name": "Yield ahead triangle",
+          "tier": 4,
+          "aliases": [
+            "yield ahead marking",
+            "yield ahead symbol"
+          ],
+          "note": "MUTCD symbol marking: an elongated triangle ahead of a yield line."
+        },
+        {
+          "name": "Edge line extension",
+          "tier": 4,
+          "aliases": [
+            "dotted edge line",
+            "dotted edge line extension"
+          ]
+        },
+        {
+          "name": "Dynamic envelope marking",
+          "tier": 5,
+          "aliases": [
+            "dynamic envelope",
+            "light rail dynamic envelope",
+            "trackway clearance marking"
+          ],
+          "note": "Marks the swept path of a light rail car on shared streets."
+        },
+        {
+          "name": "Contrast marking",
+          "tier": 5,
+          "aliases": [
+            "black contrast",
+            "shadow line",
+            "contrast striping",
+            "black border"
+          ],
+          "note": "Black borders that make white lines readable on new concrete."
+        },
+        {
+          "name": "Advance stop line",
+          "tier": 5,
+          "aliases": [
+            "advance stop bar",
+            "staggered stop line",
+            "staggered stop bars"
+          ]
+        },
+        {
+          "name": "Elongated letters",
+          "tier": 5,
+          "aliases": [
+            "elongated legend",
+            "stretched letters"
+          ],
+          "note": "Word markings are drawn about 2.5 times taller than wide so they read right at speed."
+        }
+      ]
+    },
+    {
+      "id": "tra-bike-ped-facility",
+      "topic": "transportation",
+      "text": "Name a bicycle or pedestrian facility or treatment",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Sidewalk",
+          "tier": 0,
+          "aliases": [
+            "footpath",
+            "pavement",
+            "walkway"
+          ]
+        },
+        {
+          "name": "Bike lane",
+          "tier": 0,
+          "aliases": [
+            "bicycle lane",
+            "painted bike lane",
+            "conventional bike lane"
+          ]
+        },
+        {
+          "name": "Crosswalk",
+          "tier": 0,
+          "aliases": [
+            "marked crosswalk",
+            "pedestrian crossing"
+          ]
+        },
+        {
+          "name": "Protected bike lane",
+          "tier": 1,
+          "aliases": [
+            "cycle track",
+            "separated bike lane",
+            "parking-protected bike lane",
+            "PBL",
+            "protected bikeway",
+            "separated bikeway"
+          ]
+        },
+        {
+          "name": "Shared-use path",
+          "tier": 1,
+          "aliases": [
+            "multi-use path",
+            "multi-use trail",
+            "MUP",
+            "bike path",
+            "trail",
+            "bike trail",
+            "greenway",
+            "bikeway"
+          ]
+        },
+        {
+          "name": "Pedestrian bridge",
+          "tier": 1,
+          "aliases": [
+            "footbridge",
+            "pedestrian overpass",
+            "ped bridge",
+            "skywalk",
+            "pedestrian overcrossing",
+            "bike bridge"
+          ]
+        },
+        {
+          "name": "Curb ramp",
+          "tier": 1,
+          "aliases": [
+            "ADA ramp",
+            "wheelchair ramp",
+            "curb cut",
+            "ramp"
+          ]
+        },
+        {
+          "name": "Bike rack",
+          "tier": 1,
+          "aliases": [
+            "bicycle parking",
+            "bike parking",
+            "bicycle rack",
+            "u-rack",
+            "inverted u rack"
+          ]
+        },
+        {
+          "name": "Buffered bike lane",
+          "tier": 2,
+          "aliases": [
+            "buffered lane",
+            "buffered bicycle lane"
+          ]
+        },
+        {
+          "name": "Shared lane marking",
+          "tier": 2,
+          "aliases": [
+            "sharrow"
+          ]
+        },
+        {
+          "name": "Bicycle boulevard",
+          "tier": 2,
+          "aliases": [
+            "bike boulevard",
+            "neighborhood greenway",
+            "neighborhood bikeway",
+            "bike blvd"
+          ]
+        },
+        {
+          "name": "Pedestrian refuge island",
+          "tier": 2,
+          "aliases": [
+            "refuge island",
+            "median refuge",
+            "ped island",
+            "pedestrian island",
+            "median island",
+            "refuge"
+          ]
+        },
+        {
+          "name": "Curb extension",
+          "tier": 2,
+          "aliases": [
+            "bulb-out",
+            "neckdown",
+            "curb bulb"
+          ]
+        },
+        {
+          "name": "Raised crosswalk",
+          "tier": 2,
+          "aliases": [
+            "raised crossing",
+            "speed table crosswalk"
+          ]
+        },
+        {
+          "name": "Rectangular rapid flashing beacon",
+          "tier": 2,
+          "aliases": [
+            "RRFB",
+            "rapid flashing beacon",
+            "flashing beacon"
+          ]
+        },
+        {
+          "name": "Pedestrian hybrid beacon",
+          "tier": 2,
+          "aliases": [
+            "HAWK",
+            "PHB",
+            "HAWK signal",
+            "hawk beacon"
+          ]
+        },
+        {
+          "name": "Leading pedestrian interval",
+          "tier": 2,
+          "aliases": [
+            "LPI"
+          ]
+        },
+        {
+          "name": "Bike box",
+          "tier": 2,
+          "aliases": [
+            "bicycle box",
+            "advanced stop box"
+          ]
+        },
+        {
+          "name": "Pedestrian scramble",
+          "tier": 2,
+          "aliases": [
+            "barnes dance",
+            "all-way walk",
+            "exclusive pedestrian phase",
+            "scramble crossing",
+            "scramble",
+            "diagonal crossing"
+          ]
+        },
+        {
+          "name": "Accessible pedestrian signal",
+          "tier": 2,
+          "aliases": [
+            "APS",
+            "audible pedestrian signal",
+            "audible signal",
+            "talking signal"
+          ]
+        },
+        {
+          "name": "Detectable warning surface",
+          "tier": 2,
+          "aliases": [
+            "truncated domes",
+            "tactile paving",
+            "detectable warnings",
+            "tactile warning strip",
+            "bumpy pad"
+          ]
+        },
+        {
+          "name": "Bike share station",
+          "tier": 2,
+          "aliases": [
+            "bikeshare",
+            "bike share dock",
+            "docking station",
+            "citi bike",
+            "divvy"
+          ]
+        },
+        {
+          "name": "Rail trail",
+          "tier": 2
+        },
+        {
+          "name": "Pedestrian underpass",
+          "tier": 2,
+          "aliases": [
+            "ped tunnel",
+            "pedestrian tunnel",
+            "underpass",
+            "bike tunnel"
+          ]
+        },
+        {
+          "name": "Paved shoulder",
+          "tier": 2,
+          "aliases": [
+            "bikeable shoulder",
+            "wide shoulder",
+            "shoulder"
+          ]
+        },
+        {
+          "name": "Pedestrian mall",
+          "tier": 2,
+          "aliases": [
+            "pedestrian zone",
+            "car-free street",
+            "pedestrian only street",
+            "walking street"
+          ]
+        },
+        {
+          "name": "Woonerf",
+          "tier": 2,
+          "aliases": [
+            "shared street",
+            "living street",
+            "home zone"
+          ]
+        },
+        {
+          "name": "Countdown pedestrian signal",
+          "tier": 2,
+          "aliases": [
+            "countdown timer",
+            "ped countdown",
+            "pedestrian countdown",
+            "countdown signal",
+            "pedestrian signal",
+            "walk signal",
+            "ped signal"
+          ]
+        },
+        {
+          "name": "Pedestrian push button",
+          "tier": 2,
+          "aliases": [
+            "push button",
+            "beg button",
+            "ped button",
+            "walk button"
+          ]
+        },
+        {
+          "name": "Mid-block crossing",
+          "tier": 2,
+          "aliases": [
+            "midblock crosswalk"
+          ]
+        },
+        {
+          "name": "Green bike lane",
+          "tier": 2,
+          "aliases": [
+            "green paint",
+            "green lane",
+            "colored bike lane"
+          ]
+        },
+        {
+          "name": "Two-stage turn queue box",
+          "tier": 3,
+          "aliases": [
+            "two-stage turn box",
+            "copenhagen left",
+            "bike turn box",
+            "two stage left turn box"
+          ]
+        },
+        {
+          "name": "Contraflow bike lane",
+          "tier": 3,
+          "aliases": [
+            "contraflow lane",
+            "counterflow bike lane"
+          ]
+        },
+        {
+          "name": "Bicycle signal",
+          "tier": 3,
+          "aliases": [
+            "bike signal",
+            "bicycle signal head",
+            "bike traffic signal"
+          ]
+        },
+        {
+          "name": "Advisory bike lane",
+          "tier": 3,
+          "aliases": [
+            "dashed bike lane",
+            "edge lane road",
+            "advisory shoulder",
+            "dashed bicycle lane"
+          ],
+          "note": "Dashed lanes on a narrow two-way street with one shared center travel lane."
+        },
+        {
+          "name": "Sidepath",
+          "tier": 3
+        },
+        {
+          "name": "Two-way cycle track",
+          "tier": 3,
+          "aliases": [
+            "bidirectional cycle track",
+            "two-way bike lane",
+            "bidirectional bike lane"
+          ]
+        },
+        {
+          "name": "Bicycle detection",
+          "tier": 3,
+          "aliases": [
+            "bike detection",
+            "bicycle detector",
+            "bike loop",
+            "bike detector",
+            "bicycle loop detector"
+          ]
+        },
+        {
+          "name": "Protected intersection",
+          "tier": 3,
+          "aliases": [
+            "dutch intersection",
+            "dutch-style intersection",
+            "corner refuge island"
+          ]
+        },
+        {
+          "name": "Raised intersection",
+          "tier": 3,
+          "aliases": [
+            "raised junction",
+            "intersection table"
+          ]
+        },
+        {
+          "name": "Planting strip",
+          "tier": 3,
+          "aliases": [
+            "buffer strip",
+            "tree lawn",
+            "parkway",
+            "verge",
+            "landscape strip",
+            "furniture zone",
+            "tree belt",
+            "park strip"
+          ]
+        },
+        {
+          "name": "High-visibility crosswalk",
+          "tier": 3,
+          "aliases": [
+            "continental crosswalk",
+            "ladder crosswalk",
+            "zebra crosswalk",
+            "piano keys",
+            "zebra crossing"
+          ]
+        },
+        {
+          "name": "Bike repair station",
+          "tier": 4,
+          "aliases": [
+            "fix-it station",
+            "bike fix it station",
+            "repair stand",
+            "bike tool station"
+          ]
+        },
+        {
+          "name": "Bike locker",
+          "tier": 4,
+          "aliases": [
+            "bicycle locker"
+          ]
+        },
+        {
+          "name": "Bike corral",
+          "tier": 4,
+          "aliases": [
+            "on-street bike parking",
+            "bicycle corral"
+          ]
+        },
+        {
+          "name": "Mixing zone",
+          "tier": 4,
+          "aliases": [
+            "turn mixing zone",
+            "merge zone"
+          ]
+        },
+        {
+          "name": "Floating bus stop",
+          "tier": 4,
+          "aliases": [
+            "bus island",
+            "bus boarding island",
+            "floating bus island",
+            "island bus stop"
+          ]
+        },
+        {
+          "name": "Lighting",
+          "tier": 2,
+          "aliases": [
+            "street lighting",
+            "crosswalk lighting",
+            "streetlights",
+            "lights"
+          ]
+        },
+        {
+          "name": "Crossing guard",
+          "tier": 3,
+          "aliases": [
+            "school crossing guard",
+            "adult crossing guard"
+          ]
+        },
+        {
+          "name": "Road diet",
+          "tier": 3,
+          "aliases": [
+            "lane reduction",
+            "rechannelization",
+            "four-to-three conversion"
+          ],
+          "note": "An FHWA Proven Safety Countermeasure that often adds bike lanes and refuge space."
+        },
+        {
+          "name": "Stairway",
+          "tier": 3,
+          "aliases": [
+            "stairs",
+            "staircase",
+            "steps",
+            "pedestrian stairs",
+            "outdoor stairs"
+          ]
+        },
+        {
+          "name": "Bench",
+          "tier": 4,
+          "aliases": [
+            "seating",
+            "street furniture"
+          ]
+        },
+        {
+          "name": "Parklet",
+          "tier": 4
+        },
+        {
+          "name": "Boardwalk",
+          "tier": 4
+        },
+        {
+          "name": "Pedestrian-scale lighting",
+          "tier": 4,
+          "aliases": [
+            "pedestrian lighting",
+            "ped lighting"
+          ]
+        },
+        {
+          "name": "Accessible route",
+          "tier": 4,
+          "aliases": [
+            "ADA route",
+            "accessible pedestrian route",
+            "pedestrian access route",
+            "PAR"
+          ]
+        },
+        {
+          "name": "Daylighting",
+          "tier": 4,
+          "aliases": [
+            "daylighted intersection",
+            "daylighting intersections"
+          ]
+        },
+        {
+          "name": "Pedestrian plaza",
+          "tier": 4,
+          "aliases": [
+            "plaza",
+            "street plaza"
+          ]
+        },
+        {
+          "name": "Slow street",
+          "tier": 4,
+          "aliases": [
+            "open streets",
+            "healthy streets",
+            "neighborhood slow street"
+          ]
+        },
+        {
+          "name": "Hardened centerline",
+          "tier": 4,
+          "aliases": [
+            "center line hardening",
+            "left turn calming"
+          ]
+        },
+        {
+          "name": "Bike lane buffer posts",
+          "tier": 4,
+          "aliases": [
+            "flexible delineator posts",
+            "flex posts",
+            "delineators",
+            "bollards",
+            "vertical delineators"
+          ]
+        },
+        {
+          "name": "Leading bicycle interval",
+          "tier": 4,
+          "aliases": [
+            "LBI"
+          ]
+        },
+        {
+          "name": "Bicycle lift",
+          "tier": 5,
+          "aliases": [
+            "bike lift",
+            "trampe",
+            "cyclocable"
+          ],
+          "note": "Trondheim, Norway's Trampe pushes riders up a steep hill on a rail."
+        },
+        {
+          "name": "Bike runnel",
+          "tier": 5,
+          "aliases": [
+            "runnel",
+            "bicycle runnel",
+            "wheel channel",
+            "bike gutter",
+            "wheeling ramp"
+          ],
+          "note": "A narrow channel beside a stairway so riders can roll a bike up or down."
+        },
+        {
+          "name": "Ciclovía",
+          "tier": 5,
+          "aliases": [
+            "open streets event",
+            "car-free day"
+          ]
+        },
+        {
+          "name": "Cycle superhighway",
+          "tier": 5,
+          "aliases": [
+            "bike highway",
+            "bicycle superhighway",
+            "bike superhighway",
+            "bicycle highway",
+            "cycle highway"
+          ]
+        },
+        {
+          "name": "Bike station",
+          "tier": 5,
+          "aliases": [
+            "bicycle station",
+            "bike hub",
+            "mobility hub",
+            "bike center"
+          ]
+        },
+        {
+          "name": "Traffic calming",
+          "tier": 3,
+          "aliases": [
+            "speed hump",
+            "speed bump",
+            "speed table",
+            "chicane",
+            "traffic calming measures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-parking-term",
+      "topic": "transportation",
+      "text": "Name a type of parking facility or layout, or a parking study term",
+      "difficulty": "fe",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Parking garage",
+          "tier": 0,
+          "aliases": [
+            "parking structure",
+            "parkade",
+            "parking deck",
+            "multi-story car park",
+            "garage",
+            "parking ramp",
+            "multistory parking",
+            "car park"
+          ]
+        },
+        {
+          "name": "Parking lot",
+          "tier": 0,
+          "aliases": [
+            "surface lot",
+            "surface parking",
+            "surface parking lot",
+            "lot"
+          ]
+        },
+        {
+          "name": "Parallel parking",
+          "tier": 0,
+          "aliases": [
+            "parallel",
+            "parallel parking spaces"
+          ]
+        },
+        {
+          "name": "Angle parking",
+          "tier": 1,
+          "aliases": [
+            "angled parking",
+            "diagonal parking",
+            "45-degree parking",
+            "60-degree parking",
+            "angle",
+            "diagonal"
+          ]
+        },
+        {
+          "name": "Perpendicular parking",
+          "tier": 1,
+          "aliases": [
+            "90-degree parking",
+            "head-in parking",
+            "right angle parking",
+            "perpendicular"
+          ]
+        },
+        {
+          "name": "Parking meter",
+          "tier": 1,
+          "aliases": [
+            "meter",
+            "single-space meter"
+          ]
+        },
+        {
+          "name": "Accessible parking space",
+          "tier": 1,
+          "aliases": [
+            "ADA parking",
+            "handicap parking",
+            "accessible stall",
+            "disabled parking",
+            "handicapped parking",
+            "accessible parking",
+            "ADA stall",
+            "ADA space"
+          ]
+        },
+        {
+          "name": "On-street parking",
+          "tier": 1,
+          "aliases": [
+            "curbside parking",
+            "street parking",
+            "curb parking"
+          ]
+        },
+        {
+          "name": "Off-street parking",
+          "tier": 2
+        },
+        {
+          "name": "Parking stall",
+          "tier": 2,
+          "aliases": [
+            "parking space",
+            "stall",
+            "parking spot",
+            "spaces",
+            "parking bay",
+            "bay"
+          ]
+        },
+        {
+          "name": "Drive aisle",
+          "tier": 2,
+          "aliases": [
+            "aisle",
+            "parking aisle",
+            "aisle width"
+          ]
+        },
+        {
+          "name": "Park-and-ride",
+          "tier": 2,
+          "aliases": [
+            "park and ride lot",
+            "P+R",
+            "park n ride",
+            "P&R"
+          ]
+        },
+        {
+          "name": "Valet parking",
+          "tier": 2,
+          "aliases": [
+            "valet"
+          ]
+        },
+        {
+          "name": "Parking turnover",
+          "tier": 2,
+          "aliases": [
+            "turnover rate",
+            "turnover"
+          ]
+        },
+        {
+          "name": "Parking occupancy",
+          "tier": 2,
+          "aliases": [
+            "occupancy rate",
+            "utilization",
+            "occupancy",
+            "percent occupancy",
+            "parking utilization"
+          ]
+        },
+        {
+          "name": "Parking accumulation",
+          "tier": 2,
+          "aliases": [
+            "accumulation",
+            "vehicle accumulation"
+          ]
+        },
+        {
+          "name": "Parking duration",
+          "tier": 2,
+          "aliases": [
+            "average duration",
+            "duration",
+            "length of stay",
+            "dwell time",
+            "average parking duration"
+          ]
+        },
+        {
+          "name": "Parking demand",
+          "tier": 2,
+          "aliases": [
+            "demand",
+            "peak parking demand",
+            "parking generation"
+          ]
+        },
+        {
+          "name": "Parking supply",
+          "tier": 2,
+          "aliases": [
+            "supply",
+            "number of spaces",
+            "space inventory"
+          ]
+        },
+        {
+          "name": "Parking inventory",
+          "tier": 2,
+          "aliases": [
+            "inventory",
+            "parking space inventory"
+          ]
+        },
+        {
+          "name": "Parking minimum",
+          "tier": 2,
+          "aliases": [
+            "parking requirements",
+            "minimum parking requirement",
+            "minimum parking",
+            "required parking"
+          ]
+        },
+        {
+          "name": "Underground parking",
+          "tier": 2,
+          "aliases": [
+            "underground garage",
+            "below-grade parking",
+            "subterranean parking",
+            "underground parking garage",
+            "basement parking"
+          ]
+        },
+        {
+          "name": "Pay station",
+          "tier": 2,
+          "aliases": [
+            "pay and display",
+            "pay-by-plate",
+            "multi-space meter",
+            "kiosk",
+            "pay-by-space",
+            "parking kiosk",
+            "pay machine"
+          ]
+        },
+        {
+          "name": "Parking fee",
+          "tier": 2,
+          "aliases": [
+            "parking rate",
+            "hourly rate",
+            "parking charge",
+            "parking price",
+            "parking pricing"
+          ]
+        },
+        {
+          "name": "Stall striping",
+          "tier": 3,
+          "aliases": [
+            "stripes",
+            "striping",
+            "parking lines",
+            "parking stripes",
+            "stall lines",
+            "line striping"
+          ]
+        },
+        {
+          "name": "Bicycle parking",
+          "tier": 3,
+          "aliases": [
+            "bike parking",
+            "bike racks",
+            "bicycle racks"
+          ]
+        },
+        {
+          "name": "Carpool parking",
+          "tier": 4,
+          "aliases": [
+            "carpool spaces",
+            "preferential parking",
+            "carpool",
+            "vanpool parking"
+          ]
+        },
+        {
+          "name": "Parking maximum",
+          "tier": 3,
+          "aliases": [
+            "maximum parking",
+            "parking cap"
+          ]
+        },
+        {
+          "name": "Shared parking",
+          "tier": 3,
+          "aliases": [
+            "shared use parking",
+            "shared parking analysis"
+          ]
+        },
+        {
+          "name": "Mobile payment",
+          "tier": 3,
+          "aliases": [
+            "pay by phone",
+            "parking app",
+            "app payment",
+            "mobile parking payment"
+          ]
+        },
+        {
+          "name": "Time-limited parking",
+          "tier": 3,
+          "aliases": [
+            "two-hour parking",
+            "time limit",
+            "2 hour parking",
+            "timed parking",
+            "time restriction"
+          ]
+        },
+        {
+          "name": "Loading zone",
+          "tier": 3,
+          "aliases": [
+            "commercial loading zone",
+            "loading dock",
+            "passenger loading zone"
+          ]
+        },
+        {
+          "name": "Van-accessible space",
+          "tier": 3,
+          "aliases": [
+            "van accessible",
+            "van-accessible stall",
+            "van accessible parking",
+            "access aisle"
+          ]
+        },
+        {
+          "name": "EV charging space",
+          "tier": 3,
+          "aliases": [
+            "EV charging",
+            "EV parking",
+            "charging station",
+            "electric vehicle charging",
+            "electric vehicle parking",
+            "EV stall",
+            "EV charger"
+          ]
+        },
+        {
+          "name": "Kiss-and-ride",
+          "tier": 3,
+          "aliases": [
+            "drop-off area",
+            "pickup drop-off zone",
+            "drop off zone",
+            "passenger drop-off"
+          ]
+        },
+        {
+          "name": "Back-in angle parking",
+          "tier": 3,
+          "aliases": [
+            "reverse angle parking",
+            "back-in parking"
+          ]
+        },
+        {
+          "name": "Wheel stop",
+          "tier": 3,
+          "aliases": [
+            "parking block",
+            "curb stop",
+            "parking bumper",
+            "car stop",
+            "wheel stopper"
+          ]
+        },
+        {
+          "name": "Compact car space",
+          "tier": 3,
+          "aliases": [
+            "compact stall",
+            "compact parking",
+            "compact spaces",
+            "compact"
+          ]
+        },
+        {
+          "name": "Residential permit parking",
+          "tier": 3,
+          "aliases": [
+            "permit parking",
+            "RPP",
+            "resident permit parking",
+            "residential parking permit",
+            "permit"
+          ]
+        },
+        {
+          "name": "Parking study",
+          "tier": 3,
+          "aliases": [
+            "parking survey",
+            "parking count"
+          ]
+        },
+        {
+          "name": "Parking space-hours",
+          "tier": 3,
+          "aliases": [
+            "space-hours",
+            "vehicle-hours parked",
+            "parking load",
+            "veh-hr"
+          ],
+          "note": "Parking load: the area under the accumulation curve, in vehicle-hours."
+        },
+        {
+          "name": "Parking structure ramp",
+          "tier": 3,
+          "aliases": [
+            "ramp",
+            "helix",
+            "helical ramp",
+            "express ramp",
+            "speed ramp",
+            "parking helix"
+          ]
+        },
+        {
+          "name": "Parking index",
+          "tier": 3,
+          "aliases": [
+            "occupancy index",
+            "parking load index"
+          ],
+          "note": "Accumulation divided by the number of legal spaces, times 100."
+        },
+        {
+          "name": "Automated parking garage",
+          "tier": 4,
+          "aliases": [
+            "robotic parking",
+            "automated parking system",
+            "mechanical parking",
+            "car stacker",
+            "parking lift",
+            "robotic garage",
+            "stacker",
+            "APS"
+          ]
+        },
+        {
+          "name": "Podium parking",
+          "tier": 4,
+          "aliases": [
+            "podium",
+            "podium garage",
+            "parking podium"
+          ]
+        },
+        {
+          "name": "Sloped-floor garage",
+          "tier": 4,
+          "aliases": [
+            "sloping floor",
+            "continuous ramp",
+            "sloped floor",
+            "parking on ramps",
+            "continuous sloped floor"
+          ]
+        },
+        {
+          "name": "Split-level garage",
+          "tier": 4,
+          "aliases": [
+            "split level",
+            "half-level",
+            "split-level parking",
+            "staggered floor"
+          ]
+        },
+        {
+          "name": "Parking module",
+          "tier": 4,
+          "aliases": [
+            "module",
+            "module width",
+            "bay width",
+            "parking module width"
+          ],
+          "note": "Curb-to-curb width of one aisle plus the stalls on each side."
+        },
+        {
+          "name": "Parking efficiency",
+          "tier": 4,
+          "aliases": [
+            "square feet per space",
+            "sf per stall",
+            "sq ft per space",
+            "efficiency",
+            "gross area per space"
+          ]
+        },
+        {
+          "name": "Parking guidance system",
+          "tier": 4,
+          "aliases": [
+            "space count sign",
+            "available spaces sign",
+            "parking guidance",
+            "space availability sign",
+            "parking guidance and information"
+          ]
+        },
+        {
+          "name": "Effective supply",
+          "tier": 4,
+          "aliases": [
+            "effective parking supply",
+            "practical capacity",
+            "85 percent occupancy",
+            "effective capacity"
+          ],
+          "note": "Planners treat a lot as full around 85 to 95 percent occupancy, since drivers must search for the last spaces."
+        },
+        {
+          "name": "Performance pricing",
+          "tier": 4,
+          "aliases": [
+            "demand-based pricing",
+            "dynamic parking pricing",
+            "SFpark",
+            "dynamic pricing",
+            "demand responsive pricing"
+          ]
+        },
+        {
+          "name": "Tandem parking",
+          "tier": 4,
+          "aliases": [
+            "tandem stalls",
+            "tandem spaces",
+            "stacked parking",
+            "tandem"
+          ]
+        },
+        {
+          "name": "Cruising for parking",
+          "tier": 4,
+          "aliases": [
+            "cruising",
+            "searching for parking",
+            "parking search traffic",
+            "circling for parking"
+          ]
+        },
+        {
+          "name": "Curb management",
+          "tier": 4,
+          "aliases": [
+            "curb space management",
+            "curbside management",
+            "flex zone",
+            "flexible curb"
+          ]
+        },
+        {
+          "name": "Barrier gate",
+          "tier": 4,
+          "aliases": [
+            "gate arm",
+            "parking gate",
+            "parking arm",
+            "gate"
+          ]
+        },
+        {
+          "name": "Fee-in-lieu",
+          "tier": 5,
+          "aliases": [
+            "in-lieu fee",
+            "payment in lieu of parking"
+          ],
+          "note": "Developers pay into a public parking fund instead of building required spaces."
+        },
+        {
+          "name": "Unbundled parking",
+          "tier": 5,
+          "aliases": [
+            "unbundling",
+            "unbundled"
+          ],
+          "note": "Parking rented or sold separately from the apartment or office space."
+        },
+        {
+          "name": "Parking cash-out",
+          "tier": 5,
+          "aliases": [
+            "cash-out"
+          ],
+          "note": "Employers offer cash to employees who give up a free parking space."
+        },
+        {
+          "name": "Parking benefit district",
+          "tier": 5,
+          "aliases": [
+            "PBD"
+          ],
+          "note": "Meter revenue is spent on the same blocks that generate it."
+        },
+        {
+          "name": "Wrapped parking",
+          "tier": 5,
+          "aliases": [
+            "liner building",
+            "wrapped garage",
+            "lined parking",
+            "liner units"
+          ],
+          "note": "A garage hidden behind a thin skin of apartments or shops."
+        },
+        {
+          "name": "Long-span garage",
+          "tier": 5,
+          "aliases": [
+            "clear span",
+            "long span",
+            "clear-span parking structure"
+          ],
+          "note": "Precast double-tees span the full module, so there are no columns between stalls."
+        },
+        {
+          "name": "Parking ratio",
+          "tier": 3,
+          "aliases": [
+            "spaces per 1000 square feet",
+            "spaces per 1000 sf",
+            "stalls per 1000 sf",
+            "spaces per unit",
+            "parking requirement ratio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-its-device-application",
+      "topic": "transportation",
+      "text": "Name an intelligent transportation system (ITS) device or application",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Ramp meter",
+          "tier": 0,
+          "aliases": [
+            "ramp metering",
+            "ramp signal",
+            "metering"
+          ]
+        },
+        {
+          "name": "Dynamic message sign",
+          "tier": 0,
+          "aliases": [
+            "DMS",
+            "variable message sign",
+            "VMS",
+            "changeable message sign",
+            "CMS",
+            "electronic sign",
+            "message board",
+            "portable message sign",
+            "PCMS",
+            "electronic message sign",
+            "overhead message sign"
+          ]
+        },
+        {
+          "name": "Traffic camera",
+          "tier": 0,
+          "aliases": [
+            "CCTV",
+            "CCTV camera",
+            "closed-circuit television"
+          ]
+        },
+        {
+          "name": "Electronic toll collection",
+          "tier": 1,
+          "aliases": [
+            "ETC",
+            "E-ZPass",
+            "toll transponder",
+            "transponder",
+            "toll tag",
+            "SunPass",
+            "FasTrak",
+            "electronic tolling",
+            "toll pass",
+            "I-PASS"
+          ]
+        },
+        {
+          "name": "Adaptive signal control",
+          "tier": 1,
+          "aliases": [
+            "adaptive traffic signal",
+            "ASCT",
+            "adaptive signals",
+            "adaptive signal control technology",
+            "adaptive traffic control",
+            "SCOOT",
+            "SCATS"
+          ]
+        },
+        {
+          "name": "Red light camera",
+          "tier": 1,
+          "aliases": [
+            "red light enforcement"
+          ]
+        },
+        {
+          "name": "Traffic management center",
+          "tier": 1,
+          "aliases": [
+            "TMC",
+            "traffic operations center",
+            "TOC",
+            "transportation management center",
+            "traffic control center"
+          ]
+        },
+        {
+          "name": "Connected vehicles",
+          "tier": 1,
+          "aliases": [
+            "CV",
+            "V2X",
+            "vehicle-to-everything",
+            "connected vehicle technology"
+          ]
+        },
+        {
+          "name": "Speed camera",
+          "tier": 2,
+          "aliases": [
+            "automated speed enforcement",
+            "ASE",
+            "photo radar",
+            "speed enforcement camera"
+          ]
+        },
+        {
+          "name": "Loop detector",
+          "tier": 2,
+          "aliases": [
+            "inductive loop",
+            "inductive loop detector",
+            "loops",
+            "induction loop"
+          ]
+        },
+        {
+          "name": "Video detection",
+          "tier": 2,
+          "aliases": [
+            "video detection camera",
+            "VIVDS",
+            "video image detection",
+            "video detector",
+            "camera detection"
+          ]
+        },
+        {
+          "name": "Radar detector",
+          "tier": 2,
+          "aliases": [
+            "radar",
+            "microwave detector",
+            "radar vehicle detection",
+            "radar detection",
+            "microwave radar",
+            "radar sensor"
+          ]
+        },
+        {
+          "name": "511",
+          "tier": 2,
+          "aliases": [
+            "511 traveler information",
+            "511 system",
+            "511 hotline"
+          ]
+        },
+        {
+          "name": "Highway advisory radio",
+          "tier": 2,
+          "aliases": [
+            "HAR",
+            "traffic radio"
+          ]
+        },
+        {
+          "name": "Transit signal priority",
+          "tier": 2,
+          "aliases": [
+            "TSP",
+            "bus signal priority",
+            "signal priority",
+            "bus priority"
+          ]
+        },
+        {
+          "name": "Emergency vehicle preemption",
+          "tier": 2,
+          "aliases": [
+            "signal preemption",
+            "EVP",
+            "opticom",
+            "preemption",
+            "emergency preemption",
+            "fire preemption"
+          ]
+        },
+        {
+          "name": "Automatic vehicle location",
+          "tier": 2,
+          "aliases": [
+            "AVL",
+            "GPS",
+            "GPS tracking",
+            "bus tracking",
+            "vehicle tracking"
+          ]
+        },
+        {
+          "name": "Real-time passenger information",
+          "tier": 2,
+          "aliases": [
+            "real-time arrival signs",
+            "next bus sign",
+            "RTPI",
+            "real-time transit information",
+            "real time arrival",
+            "next bus",
+            "real-time bus arrivals",
+            "countdown clock",
+            "transit app",
+            "bus tracker"
+          ]
+        },
+        {
+          "name": "Road weather information system",
+          "tier": 2,
+          "aliases": [
+            "RWIS",
+            "weather station",
+            "road weather station",
+            "ESS",
+            "environmental sensor station"
+          ]
+        },
+        {
+          "name": "Weigh-in-motion",
+          "tier": 2,
+          "aliases": [
+            "WIM"
+          ]
+        },
+        {
+          "name": "Automated license plate reader",
+          "tier": 2,
+          "aliases": [
+            "ALPR",
+            "LPR",
+            "license plate recognition",
+            "ANPR",
+            "plate reader",
+            "license plate reader"
+          ]
+        },
+        {
+          "name": "Open road tolling",
+          "tier": 2,
+          "aliases": [
+            "ORT",
+            "all-electronic tolling",
+            "AET",
+            "cashless tolling",
+            "toll by plate",
+            "gantry tolling"
+          ]
+        },
+        {
+          "name": "Express lanes",
+          "tier": 2,
+          "aliases": [
+            "HOT lanes",
+            "managed lanes",
+            "high-occupancy toll lanes",
+            "high occupancy toll",
+            "express toll lanes"
+          ]
+        },
+        {
+          "name": "Congestion pricing",
+          "tier": 2,
+          "aliases": [
+            "road pricing",
+            "cordon pricing",
+            "congestion charge",
+            "value pricing",
+            "cordon charge"
+          ]
+        },
+        {
+          "name": "Route guidance",
+          "tier": 2,
+          "aliases": [
+            "in-vehicle navigation",
+            "gps navigation",
+            "navigation app",
+            "google maps",
+            "waze",
+            "navigation system",
+            "sat nav",
+            "navigation"
+          ]
+        },
+        {
+          "name": "Lidar sensor",
+          "tier": 4,
+          "aliases": [
+            "lidar",
+            "lidar detection",
+            "lidar detector"
+          ]
+        },
+        {
+          "name": "Traveler information system",
+          "tier": 2,
+          "aliases": [
+            "traveler information",
+            "ATIS",
+            "advanced traveler information system",
+            "travel time sign",
+            "travel times"
+          ]
+        },
+        {
+          "name": "Smart card fare payment",
+          "tier": 2,
+          "aliases": [
+            "smart card",
+            "contactless fare payment",
+            "tap card",
+            "electronic fare payment",
+            "fare card",
+            "contactless payment",
+            "tap to pay"
+          ]
+        },
+        {
+          "name": "Variable speed limit",
+          "tier": 3,
+          "aliases": [
+            "VSL",
+            "variable speed limit sign"
+          ]
+        },
+        {
+          "name": "Queue warning",
+          "tier": 3,
+          "aliases": [
+            "queue warning system",
+            "queue detection",
+            "queue warning sign",
+            "end of queue warning"
+          ]
+        },
+        {
+          "name": "Lane control signals",
+          "tier": 3,
+          "aliases": [
+            "lane use control signals",
+            "dynamic lane control",
+            "LUCS",
+            "x and arrow signals",
+            "lane use signals",
+            "dynamic lane assignment"
+          ]
+        },
+        {
+          "name": "Hard shoulder running",
+          "tier": 3,
+          "aliases": [
+            "part-time shoulder use",
+            "dynamic shoulder lanes",
+            "shoulder running",
+            "bus on shoulder",
+            "flex lanes"
+          ]
+        },
+        {
+          "name": "Traffic incident management",
+          "tier": 3,
+          "aliases": [
+            "incident management",
+            "TIM",
+            "freeway service patrol",
+            "safety service patrol",
+            "courtesy patrol",
+            "incident response"
+          ]
+        },
+        {
+          "name": "Bluetooth readers",
+          "tier": 3,
+          "aliases": [
+            "bluetooth travel time",
+            "bluetooth detection",
+            "wi-fi readers",
+            "bluetooth sensors",
+            "bluetooth re-identification"
+          ]
+        },
+        {
+          "name": "Probe data",
+          "tier": 3,
+          "aliases": [
+            "probe vehicle data",
+            "floating car data",
+            "INRIX",
+            "crowdsourced data",
+            "HERE data",
+            "waze data",
+            "probe vehicle"
+          ]
+        },
+        {
+          "name": "Vehicle-to-vehicle",
+          "tier": 3,
+          "aliases": [
+            "V2V"
+          ]
+        },
+        {
+          "name": "Vehicle-to-infrastructure",
+          "tier": 3,
+          "aliases": [
+            "V2I",
+            "roadside unit",
+            "RSU"
+          ]
+        },
+        {
+          "name": "Wrong-way driver detection",
+          "tier": 3,
+          "aliases": [
+            "wrong-way detection",
+            "wrong way warning",
+            "wrong-way driving detection"
+          ]
+        },
+        {
+          "name": "Active traffic management",
+          "tier": 3,
+          "aliases": [
+            "ATM",
+            "active traffic and demand management",
+            "ATDM"
+          ]
+        },
+        {
+          "name": "Advanced traffic management system",
+          "tier": 3,
+          "aliases": [
+            "ATMS software",
+            "traffic management software",
+            "central system"
+          ]
+        },
+        {
+          "name": "Automated vehicles",
+          "tier": 3,
+          "aliases": [
+            "autonomous vehicles",
+            "self-driving cars",
+            "AV",
+            "driverless cars",
+            "self-driving",
+            "automated driving"
+          ]
+        },
+        {
+          "name": "Automatic passenger counter",
+          "tier": 3,
+          "aliases": [
+            "APC",
+            "passenger counters",
+            "automatic passenger counting"
+          ]
+        },
+        {
+          "name": "Pedestrian detection",
+          "tier": 3,
+          "aliases": [
+            "automatic pedestrian detection",
+            "passive pedestrian detection",
+            "ped detection"
+          ]
+        },
+        {
+          "name": "DSRC",
+          "tier": 4,
+          "aliases": [
+            "dedicated short-range communications",
+            "5.9 GHz"
+          ]
+        },
+        {
+          "name": "C-V2X",
+          "tier": 4,
+          "aliases": [
+            "cellular V2X",
+            "cellular vehicle-to-everything"
+          ]
+        },
+        {
+          "name": "Signal phase and timing",
+          "tier": 4,
+          "aliases": [
+            "SPaT",
+            "spat message"
+          ]
+        },
+        {
+          "name": "Curve speed warning",
+          "tier": 4,
+          "aliases": [
+            "curve warning system",
+            "dynamic curve warning",
+            "CSW"
+          ]
+        },
+        {
+          "name": "Over-height vehicle detection",
+          "tier": 4,
+          "aliases": [
+            "overheight detection",
+            "overheight vehicle warning",
+            "height detection"
+          ]
+        },
+        {
+          "name": "Animal detection system",
+          "tier": 4,
+          "aliases": [
+            "wildlife detection",
+            "large animal detection",
+            "deer detection",
+            "animal crossing detection"
+          ]
+        },
+        {
+          "name": "Fiber optic network",
+          "tier": 4,
+          "aliases": [
+            "fiber",
+            "fiber optic",
+            "fiber optic cable",
+            "communications network",
+            "fiber backbone"
+          ]
+        },
+        {
+          "name": "Automated traffic signal performance measures",
+          "tier": 4,
+          "aliases": [
+            "ATSPM",
+            "signal performance measures",
+            "automated signal performance measures"
+          ]
+        },
+        {
+          "name": "Integrated corridor management",
+          "tier": 4,
+          "aliases": [
+            "ICM"
+          ]
+        },
+        {
+          "name": "Commercial vehicle electronic screening",
+          "tier": 4,
+          "aliases": [
+            "CVO",
+            "PrePass",
+            "electronic screening",
+            "weigh station bypass",
+            "commercial vehicle operations",
+            "drivewyze"
+          ]
+        },
+        {
+          "name": "Cooperative adaptive cruise control",
+          "tier": 4,
+          "aliases": [
+            "CACC",
+            "platooning",
+            "truck platooning",
+            "cooperative ACC"
+          ]
+        },
+        {
+          "name": "Smart work zone",
+          "tier": 4,
+          "aliases": [
+            "work zone ITS",
+            "intelligent work zone",
+            "dynamic work zone"
+          ]
+        },
+        {
+          "name": "ITS architecture",
+          "tier": 4,
+          "aliases": [
+            "ARC-IT",
+            "national ITS architecture",
+            "regional ITS architecture"
+          ]
+        },
+        {
+          "name": "Advanced transportation controller",
+          "tier": 4,
+          "aliases": [
+            "ATC",
+            "2070 controller",
+            "signal controller",
+            "NEMA controller",
+            "traffic signal controller",
+            "controller cabinet"
+          ]
+        },
+        {
+          "name": "Parking guidance system",
+          "tier": 4,
+          "aliases": [
+            "parking guidance",
+            "available spaces sign",
+            "space count sign",
+            "smart parking"
+          ]
+        },
+        {
+          "name": "Mobile data terminal",
+          "tier": 4,
+          "aliases": [
+            "MDT",
+            "MDTs"
+          ]
+        },
+        {
+          "name": "Freeway management system",
+          "tier": 4,
+          "aliases": [
+            "FMS",
+            "freeway management"
+          ]
+        },
+        {
+          "name": "NTCIP",
+          "tier": 5,
+          "aliases": [
+            "national transportation communications for ITS protocol"
+          ],
+          "note": "The standards family that lets signs, controllers and detectors from different vendors talk to central systems."
+        },
+        {
+          "name": "Basic safety message",
+          "tier": 5,
+          "aliases": [
+            "BSM"
+          ]
+        },
+        {
+          "name": "MAP message",
+          "tier": 5,
+          "aliases": [
+            "intersection geometry message",
+            "SAE J2735 MAP"
+          ]
+        },
+        {
+          "name": "Mobility as a service",
+          "tier": 5,
+          "aliases": [
+            "MaaS"
+          ]
+        },
+        {
+          "name": "Dynamic junction control",
+          "tier": 5,
+          "aliases": [
+            "junction control",
+            "dynamic merge control",
+            "dynamic ramp control"
+          ]
+        },
+        {
+          "name": "Highway-rail intersection ITS",
+          "tier": 5,
+          "aliases": [
+            "HRI",
+            "advance warning of trains",
+            "train arrival warning",
+            "blocked crossing detection"
+          ]
+        },
+        {
+          "name": "Electronic logging device",
+          "tier": 5,
+          "aliases": [
+            "ELD",
+            "e-log",
+            "electronic log"
+          ]
+        },
+        {
+          "name": "Lane departure warning",
+          "tier": 5,
+          "aliases": [
+            "LDW",
+            "lane keeping assist",
+            "lane departure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-roadside-safety-hardware",
+      "topic": "transportation",
+      "text": "Name a roadside barrier, crash cushion or other roadside safety hardware",
+      "difficulty": "practitioner",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-19",
+      "answers": [
+        {
+          "name": "Guardrail",
+          "tier": 0,
+          "aliases": [
+            "guide rail",
+            "crash barrier",
+            "barrier rail"
+          ]
+        },
+        {
+          "name": "Jersey barrier",
+          "tier": 0,
+          "aliases": [
+            "jersey wall",
+            "jersey",
+            "concrete barrier",
+            "new jersey barrier",
+            "new jersey shape",
+            "concrete median barrier"
+          ]
+        },
+        {
+          "name": "Cable barrier",
+          "tier": 1,
+          "aliases": [
+            "cable median barrier",
+            "high-tension cable barrier",
+            "cable guardrail",
+            "wire rope barrier",
+            "cable rail",
+            "high tension cable",
+            "cable barrier system"
+          ]
+        },
+        {
+          "name": "Crash cushion",
+          "tier": 1,
+          "aliases": [
+            "impact attenuator",
+            "attenuator",
+            "crash attenuator"
+          ]
+        },
+        {
+          "name": "Sand barrels",
+          "tier": 1,
+          "aliases": [
+            "fitch barrels",
+            "sand-filled barrels",
+            "sand-filled plastic barrels",
+            "inertial barrier",
+            "barrels",
+            "fitch barrier",
+            "inertial crash cushion"
+          ],
+          "note": "Inertial cushions: the car shoves sand mass out of the way; John Fitch invented them."
+        },
+        {
+          "name": "Guardrail end terminal",
+          "tier": 1,
+          "aliases": [
+            "end terminal",
+            "terminal",
+            "extruded terminal",
+            "energy-absorbing terminal",
+            "guardrail end",
+            "guardrail terminal",
+            "end treatment"
+          ]
+        },
+        {
+          "name": "Median barrier",
+          "tier": 1,
+          "aliases": [
+            "median divider",
+            "median wall"
+          ]
+        },
+        {
+          "name": "W-beam guardrail",
+          "tier": 2,
+          "aliases": [
+            "W-beam",
+            "w-beam rail",
+            "two-beam guardrail"
+          ]
+        },
+        {
+          "name": "Thrie-beam guardrail",
+          "tier": 2,
+          "aliases": [
+            "thrie beam",
+            "three beam"
+          ]
+        },
+        {
+          "name": "Box beam guardrail",
+          "tier": 2,
+          "aliases": [
+            "box beam",
+            "box beam barrier"
+          ]
+        },
+        {
+          "name": "F-shape barrier",
+          "tier": 2,
+          "aliases": [
+            "F-shape",
+            "F-shape concrete barrier"
+          ]
+        },
+        {
+          "name": "Single-slope barrier",
+          "tier": 2,
+          "aliases": [
+            "single slope",
+            "constant slope barrier",
+            "texas constant slope",
+            "single slope concrete barrier"
+          ]
+        },
+        {
+          "name": "Bridge rail",
+          "tier": 2,
+          "aliases": [
+            "bridge railing",
+            "bridge parapet",
+            "parapet",
+            "bridge barrier"
+          ]
+        },
+        {
+          "name": "Breakaway sign support",
+          "tier": 2,
+          "aliases": [
+            "breakaway post",
+            "breakaway sign post",
+            "slip base",
+            "breakaway support"
+          ],
+          "note": "Slip bases let a sign post shear off and fly over a car instead of stopping it."
+        },
+        {
+          "name": "Truck-mounted attenuator",
+          "tier": 2,
+          "aliases": [
+            "TMA",
+            "crash truck",
+            "shadow vehicle",
+            "attenuator truck",
+            "impact truck"
+          ]
+        },
+        {
+          "name": "Water-filled barrier",
+          "tier": 2,
+          "aliases": [
+            "water barrier",
+            "plastic water-filled barrier",
+            "plastic barrier",
+            "water filled barricade"
+          ]
+        },
+        {
+          "name": "Temporary concrete barrier",
+          "tier": 2,
+          "aliases": [
+            "K-rail",
+            "portable concrete barrier",
+            "temporary barrier",
+            "PCB",
+            "work zone barrier",
+            "type K barrier",
+            "temporary barrier rail"
+          ]
+        },
+        {
+          "name": "Movable barrier",
+          "tier": 2,
+          "aliases": [
+            "zipper barrier",
+            "road zipper",
+            "barrier transfer machine",
+            "quickchange moveable barrier",
+            "moveable barrier",
+            "zipper truck"
+          ],
+          "note": "A barrier transfer machine shifts the concrete wall a lane over for rush hour."
+        },
+        {
+          "name": "Arrester bed",
+          "tier": 2,
+          "aliases": [
+            "runaway truck ramp",
+            "truck escape ramp",
+            "arrestor bed",
+            "gravel arrester bed",
+            "escape ramp",
+            "arrester ramp"
+          ]
+        },
+        {
+          "name": "Breakaway luminaire support",
+          "tier": 2,
+          "aliases": [
+            "breakaway light pole",
+            "frangible base",
+            "breakaway base",
+            "transformer base",
+            "breakaway pole",
+            "breakaway light post"
+          ]
+        },
+        {
+          "name": "Guardrail post",
+          "tier": 3,
+          "aliases": [
+            "steel post",
+            "wood post",
+            "posts",
+            "line post",
+            "W6x9 post"
+          ]
+        },
+        {
+          "name": "Blockout",
+          "tier": 3,
+          "aliases": [
+            "guardrail blockout",
+            "offset block",
+            "spacer block"
+          ],
+          "note": "Holds the rail off the post so wheels don't snag the post."
+        },
+        {
+          "name": "Guardrail transition",
+          "tier": 3,
+          "aliases": [
+            "approach transition",
+            "transition section",
+            "thrie-beam transition",
+            "bridge rail transition",
+            "transition"
+          ]
+        },
+        {
+          "name": "Turned-down terminal",
+          "tier": 3,
+          "aliases": [
+            "turndown end",
+            "turned down end",
+            "ramped end"
+          ],
+          "note": "Now discouraged: the sloped end can launch vehicles."
+        },
+        {
+          "name": "Buried-in-backslope terminal",
+          "tier": 3,
+          "aliases": [
+            "buried end",
+            "backslope terminal",
+            "buried in backslope",
+            "anchored in backslope"
+          ]
+        },
+        {
+          "name": "Midwest Guardrail System",
+          "tier": 3,
+          "aliases": [
+            "MGS",
+            "31-inch guardrail",
+            "midwest guardrail"
+          ],
+          "note": "31 in. tall with splices between posts; developed at Nebraska's Midwest Roadside Safety Facility."
+        },
+        {
+          "name": "Glare screen",
+          "tier": 3,
+          "aliases": [
+            "anti-glare screen",
+            "headlight glare screen",
+            "glare shield"
+          ]
+        },
+        {
+          "name": "Trailer-mounted attenuator",
+          "tier": 3,
+          "aliases": [
+            "trailer attenuator",
+            "trailer TMA"
+          ]
+        },
+        {
+          "name": "Safety shape barrier",
+          "tier": 3,
+          "aliases": [
+            "safety shape",
+            "concrete safety shape"
+          ]
+        },
+        {
+          "name": "Bullnose barrier",
+          "tier": 3,
+          "aliases": [
+            "bullnose",
+            "bullnose attenuator"
+          ],
+          "note": "Guardrail wrapped around a median hazard like a bridge pier, nose toward traffic."
+        },
+        {
+          "name": "Steel-backed timber guardrail",
+          "tier": 3,
+          "aliases": [
+            "timber guardrail",
+            "wood guardrail",
+            "steel backed timber rail",
+            "timber rail",
+            "rustic guardrail"
+          ]
+        },
+        {
+          "name": "Vertical wall barrier",
+          "tier": 3,
+          "aliases": [
+            "vertical concrete barrier",
+            "vertical wall",
+            "vertical parapet"
+          ]
+        },
+        {
+          "name": "ET-Plus",
+          "tier": 4,
+          "aliases": [
+            "ET-2000",
+            "ET-Plus terminal"
+          ],
+          "note": "Trinity's extruding W-beam terminal; FHWA had it crash-retested in 2014–15 after field-performance concerns."
+        },
+        {
+          "name": "QuadGuard",
+          "tier": 4,
+          "aliases": [
+            "quadguard crash cushion"
+          ]
+        },
+        {
+          "name": "Weak-post guardrail",
+          "tier": 4,
+          "aliases": [
+            "G2",
+            "weak post W-beam"
+          ]
+        },
+        {
+          "name": "Strong-post guardrail",
+          "tier": 4,
+          "aliases": [
+            "G4(1S)",
+            "G4(2W)",
+            "strong post W-beam"
+          ]
+        },
+        {
+          "name": "Weathering steel guardrail",
+          "tier": 4,
+          "aliases": [
+            "cor-ten guardrail",
+            "rusty guardrail",
+            "weathering steel rail",
+            "self-weathering guardrail"
+          ]
+        },
+        {
+          "name": "Stone masonry guardwall",
+          "tier": 4,
+          "aliases": [
+            "stone guardwall",
+            "masonry barrier",
+            "stone barrier",
+            "masonry guardwall",
+            "rock wall barrier"
+          ]
+        },
+        {
+          "name": "Rub rail",
+          "tier": 4,
+          "note": "A channel under the rail that keeps wheels from snagging the posts."
+        },
+        {
+          "name": "Guardrail anchor",
+          "tier": 4,
+          "aliases": [
+            "cable anchor",
+            "anchor assembly",
+            "end anchor",
+            "foundation tube"
+          ]
+        },
+        {
+          "name": "Breakaway cable terminal",
+          "tier": 5,
+          "aliases": [
+            "BCT"
+          ],
+          "note": "An early guardrail end: a parabolic flare anchored by a cable through breakaway wood posts."
+        },
+        {
+          "name": "Low-maintenance crash cushion",
+          "tier": 4,
+          "aliases": [
+            "reusable crash cushion",
+            "self-restoring crash cushion",
+            "low maintenance attenuator"
+          ]
+        },
+        {
+          "name": "Sequential kinking terminal",
+          "tier": 5,
+          "aliases": [
+            "SKT",
+            "sequentially kinking terminal"
+          ]
+        },
+        {
+          "name": "Flared energy-absorbing terminal",
+          "tier": 5,
+          "aliases": [
+            "FLEAT"
+          ]
+        },
+        {
+          "name": "Slotted rail terminal",
+          "tier": 5,
+          "aliases": [
+            "SRT"
+          ]
+        },
+        {
+          "name": "BEST terminal",
+          "tier": 5,
+          "aliases": [
+            "BEST",
+            "beam eating steel terminal"
+          ]
+        },
+        {
+          "name": "TRACC",
+          "tier": 5,
+          "aliases": [
+            "trinity attenuating crash cushion",
+            "TRACC crash cushion"
+          ]
+        },
+        {
+          "name": "REACT 350",
+          "tier": 5,
+          "aliases": [
+            "REACT",
+            "REACT 350 crash cushion"
+          ]
+        },
+        {
+          "name": "CAT terminal",
+          "tier": 5,
+          "aliases": [
+            "CAT",
+            "crash cushion attenuating terminal",
+            "CAT-350"
+          ]
+        },
+        {
+          "name": "Low-tension cable barrier",
+          "tier": 5,
+          "aliases": [
+            "low tension cable",
+            "three-strand cable",
+            "low-tension cable guardrail"
+          ]
+        },
+        {
+          "name": "Modified eccentric loader terminal",
+          "tier": 5,
+          "aliases": [
+            "MELT",
+            "eccentric loader terminal",
+            "ELT"
+          ]
+        },
+        {
+          "name": "Delineator posts",
+          "tier": 3,
+          "aliases": [
+            "delineators",
+            "flexible delineators",
+            "reflector posts"
+          ]
+        }
+      ]
     }
   ]
 }

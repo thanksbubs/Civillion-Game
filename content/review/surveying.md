@@ -87,3 +87,11 @@ Reviewed 15 added answers, 71 added aliases and 26 retiers (Point cloud and Grou
 - Kept "TIN" on sur-photogrammetry, reversing the December cut: a TIN is a standard lidar/photogrammetric surface model, a peer of DEM, DSM, DTM, Mesh and Breaklines already on the prompt.
 - Kept "Boundary line agreement", reversing the December cut: a written, recorded boundary line agreement is a different instrument from the parol (oral) agreement doctrine in "Parol agreement".
 - Checked and kept: Measured dimension (its "record vs measured" aliases stay; without them "record and measured" partially matched Record of survey), Aliquot part, Estoppel, Erosion, Abstract of title, Preliminary and Building survey, Gerardus Mercator (surveyed Lorraine in 1564), Double parallel distance, Cross section, the other added aliases (ALTA/ACSM, Disto, IFS, C factor, lat/dep, WGS 84 as geographic CRS, Hotine, code phase, carsonite, cast iron box, mound and pits, 2009 Manual), and the 26 retiers (forced by the tier-0/1 caps; none moved down). Spot-checked with content:try.
+
+## New prompts review (2026-12-18)
+- sur-famous-line: 0 cuts / 0 retiers / 0 added. Spot-checked the PLSS meridians, Adams-Onís 42nd parallel, Michigan baseline (8 Mile), Geographer's Line, Ellicott's line and the Ohio River low-water mark. All OK. Four Corners is a point, not a line, but it is kept as a famous boundary feature.
+- sur-topo-feature: 0 cuts / 0 retiers / 2 added. Added Guardrail (T3; "guardrail" used to be an alias on Handrail, which mixed up highway guardrail and handrails) and Boulder (T4; rock outcrop, ledge).
+- sur-gis-term: 0 cuts / 1 retier / 2 added. LiDAR point cloud moved T4 to T3 (common in GIS work now). Added UTM (T2) and State plane (T2), which scored nothing before.
+- sur-plat-map-element: 0 cuts / 0 retiers / 0 added. Alias: angles (Bearings and distances).
+- sur-software-data-format: 0 cuts / 0 retiers / 4 added. Added Excel (T2), RW5 (T4, Carlson raw file), JobXML/JXL (T4, Trimble) and FBK (T5, Carlson field book). Aliases: txt, text file (CSV point file).
+- sur-hydrographic: 0 cuts / 0 retiers / 0 added. Aliases: depth, water depth, depths (Soundings).

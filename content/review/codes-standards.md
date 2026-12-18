@@ -61,3 +61,23 @@ Skeptical-PE review of the 30 answers and 118 aliases added in the obvious-answe
 - **RULING (kept)** `cod-asce7-snow-term` / "Importance factor (Is)" at T2: the claim is correct. ASCE 7-22 dropped Is from Chapter 7 because the ground snow loads are now risk-targeted and mapped separately for each risk category (STRUCTURE magazine, "Snow and Rain Loads in ASCE 7-22"; Tekla ASCE 7-22 update notes). Is still appears in ASCE 7-16 and earlier (pf = 0.7 Ce Ct Is pg), so it is a valid ASCE 7 term. T2 is fair.
 
 Checked and kept: the new building codes and standards (State DOT standard specifications, FBC, CBC/Title 24, UBC (ICBO, replaced by the IBC in 2000), PCI MNL-120, SJI 100, ANSI/SDI SD, UFC, AWWA C900, NFPA 5000, AISI S240, ASHRAE 62.1); the new organizations (FM Global, NIBS, NEMA; ASSE→ASSP rename 2017); the new agencies (USGS with Bulletin 17C, NPS, USFS; SCS→NRCS 1994; BOR, FWS, NAVFAC); Empirical design (AASHTO LRFD 9.7.2 decks; older TMS 402 Appendix A); self-straining T aliases (creep, shrinkage, differential settlement match the ASCE 7 definition); the OSHA aliases checked against 1926.1053 (3 ft extension, 1:4 angle ≈ 75°, competent-person inspection, rated capacity/maximum intended load), 1926.502 (5,000 lb, 1,800 lb, 200 lb, 150 lb), 1926.755/760/754 (4 anchor rods, 15 ft, 2 stories/30 ft, shear connectors) and 1926.701–702 (post-tensioning, bulk storage silos); the ASTM grade aliases (A572 Gr 65, A615 Gr 75/80, A307 A/B, F1554 36/55/105, A709 HPS 70W, A193 B7); the new ASTM C numbers (C1567, C1556, C171, C1077, C939, C1585, C151, all titled as noted); the AASHTO load symbols; and ASCE 10/19/24/43/59 subjects. Spot-checked "AASHTO", "welding code", "bridge welding code", "standard specification", "SJI standard specification" and "title 24" with content:try; each scores the answer you'd expect.
+
+## New prompts review (2026-12-18)
+Reviewer: skeptical-PE pass on content/drafts/codes-standards.json. astm.org and iccsafe.org were not reachable; numbers and titles were checked from reviewer knowledge, and appendix lettering was checked against secondary sources (a 2025 state edition listing). Lettering differs between editions, so letter aliases were removed.
+- cod-ada-accessibility-term: 0 cuts / 0 retiers / 0 added. Dimensions checked against the 2010 ADA Standards (1:12, 1:48, 1:20, 30 in rise, 34–38 in handrails, 33–36 in grab bars, 16–18/17–19 in WC, 98 in van, 60 in sign, 5 s closer, 40 in mirror, 17 in urinal, 1/2 in openings): all OK.
+- cod-ibc-chapter-topic: 2 cuts / 0 retiers / 0 added.
+  - Cut "Supplementary Accessibility Requirements" (old App. E) and "Administrative Provisions" (old App. K): could not confirm either is still an appendix in the current edition (secondary listings show E "Reserved" and a different K).
+  - Removed every "Appendix X" letter alias: the lettering changed in 2024 (O, P, Q added; E and K changed), so the letters are not reliable. The appendix topic names that are still current are kept.
+  - Kept the chapter titles 1–35 (stable since 2015; Ch 34 note says it is now reserved). "Fire Protection Systems" note: titled "Fire Protection and Life Safety Systems" since 2021 (that title is an alias). Added the alias "flood" (it was VAGUE between the flood and tsunami entries).
+- cod-astm-soil-rock-test: 0 cuts / 0 retiers / 4 added.
+  - Added D422 (T3, withdrawn 2016) and D2922 (T4, withdrawn), because players still type them; also D2434 constant head (T3) and D2419 sand equivalent (T4).
+  - Added bare-number aliases for the T0–T1 standards ("698", "1557", …). D4943 note updated: the wax method was the earlier edition.
+- cod-aci-document-not-318: 0 cuts / 2 retiers / 0 added.
+  - ACI 211 T1→T0 (mix design is what students know first).
+  - ACI 117 T0→T1.
+  - Alias "TMS 402" added on ACI 530.
+  - Alias "anchors" added on 355.2 (it was partial-matching 355.4 at T5).
+- cod-non-us-code-standard: 1 cut / 0 retiers / 1 added.
+  - Cut CIRIA: a research body that publishes guidance, not a code, standard or standards body.
+  - Added Standards New Zealand (T3, "NZS").
+  - Alias "model code" added on the fib Model Code (it was VAGUE).

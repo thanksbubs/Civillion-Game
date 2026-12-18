@@ -65,3 +65,25 @@ Reviewed 466 added answers and 135 added aliases: 8 answers cut, 1 folded into a
 ## Obvious-answer pass review (2026-12-18)
 - flu-pipe-network-methods, "Hydraulic network model": cut alias "water model". It is too vague to name a pipe-network model.
 - Checked and kept: Hydraulic network model [T2] is a legitimate tool for this prompt, and "hydraulic model" is what practitioners say. Siphon spillway [T3] fits the flow-control-structure prompt. Bare "siphon" → Siphon spillway is right because an inverted siphon is not a true siphon, and "inverted siphon" still scores its own answer. All other added aliases (pressure units, gauges, pump terms, culvert barrels, flow phenomena) checked as correct. All 13 upward retiers were forced by the tier caps (T0 ≤ 4, T1 ≤ 5) and kept.
+
+## New prompts review (2026-12-18)
+Skeptical-PE pass on content/drafts/fluids-hydraulics.json. Every answer, tier and note read; 10-30 inputs run per prompt through `content:try`. Final `content:drafts check --topic fluids-hydraulics`: 0 errors, 0 warnings, no SWEEP hits.
+
+- flu-valve-types: 0 cuts, 0 retiers, 3 added: Throttle valve [T3], Motorized valve [T3] (MOV, actuated valve) and Heart valve [T4] (aortic, mitral and so on: a literal valve type). An alias "stop valve" on Isolation valve was tried and then dropped, because it made the bare word "stop" score (SWEEP). Known leak: "gas valve" fuzzes to Gate valve [T0]. That is a matcher limit, and the cost is low.
+- flu-fluids: 0 cuts, 0 retiers, 2 added: Sweat [T3] and Plasma [T4] (ionized gas, treated as a fluid in MHD). Aliases "groundwater" and "fresh water" added on Water. "glass" and "ice" correctly score nothing.
+- flu-hydrostatics-buoyancy: 0 cuts, 3 retiers, 3 added.
+  - Retier KB, KG and Reserve buoyancy T3→T4: these are naval-architecture terms that are obscure for civil engineers. Before this, T4 held only 3 answers.
+  - Added Barometer [T3], Piezometer [T3] and Vacuum pressure [T3].
+  - Aliases: "float"/"floating" on Floating body ("floating" was vague); "eureka" on Archimedes' principle; "hydrostatic head" on Pressure head.
+- flu-pump-station-parts: 0 cuts, 0 retiers, 4 added.
+  - Pump [T0]: "pump" was vague, yet the pumps are the main part of a pump station.
+  - Also added Elbow [T2], Gasket/O-ring [T3] and Transfer switch/ATS [T3].
+  - Aliases: "pressure tank" on Surge tank (before this it fuzzed to Pressure gauge); "electrical panel" on Control panel.
+- flu-named-flow-effects: 0 cuts, 0 retiers, 1 added (Torricelli's law [T2], efflux flow V = √(2gh)). Reynolds number, Doppler, Pascal, Froude, Manning and Chezy correctly score nothing. Known leak: "navier stokes" partial-matches Stokes flow [T2].
+- flu-coastal-engineering: 0 cuts, 0 retiers, 9 added.
+  - High tide [T2] and Low tide [T2].
+  - Tidal current [T3]: before this, "tidal current" partial-matched Tsunami through "tidal wave".
+  - Coastal flooding [T3]: before this, it partial-matched Flood tide.
+  - Wave amplitude [T2]: before this, "amplitude" went to Airy wave theory.
+  - Also added Accretion [T2], Wave crest [T2], Wave trough [T2], Undertow [T3] and Salt marsh [T3].
+  - Alias "levee" added on Sea dike.

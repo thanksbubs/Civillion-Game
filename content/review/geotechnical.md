@@ -69,3 +69,21 @@ Reviewed 284 added answers and 249 added aliases: 1 answer cut, 1 folded into an
 - geo-slope-stability, "Pore pressure ratio": cut aliases "pore water pressure" and "pore pressure". ru is a ratio (u/γh), not pore pressure itself. Added a new answer, "Pore water pressure" [T2] (alias "pore pressure"), because it is a valid slope-stability term in its own right.
 - geo-ground-improvement, "Dynamic compaction": cut alias "deep compaction". It is a family that includes vibro compaction, so it does not name DDC. (The input still partial-matches Dynamic compaction at T1 through the alias "deep dynamic compaction". Tier impact is small.)
 - Checked and kept: all other added aliases. USCS group names on single symbols match D2487 exactly (CL lean clay, CH fat clay, ML silt, MH elastic silt, SW/SP/GW/GP, SM/SC/GM/GC, CL-ML silty clay, Pt peat/highly organic soil). OL and OH are left without names because "organic clay/silt" applies to both. Also kept: new answers Optimum moisture content [T3, with Maximum dry unit weight], Unit weight [T2, index property], Oedometer test [T2], Toe circle [T3], Base circle [T4, "midpoint circle" correct per Das], Slope circle [T4] and Seismic waves [T2], and all 7 upward retiers, which were forced by the tier-1 cap of 5. The "steel pile"→H-pile, "roller"→smooth drum, "tamper"→hand tamper, "concrete retaining wall"→cantilever and "pipe lining"→CIPP generics map to the most common member, and the tier is no higher than the alternatives.
+
+## New prompts review (2026-12-18)
+Skeptical-PE pass on content/drafts/geotechnical.json. Every answer, tier and note read; 10-30 typical, misspelled and wrong inputs run per prompt through `content:try`. Final `content:drafts check --topic geotechnical`: 0 errors, 0 warnings, no SWEEP hits.
+
+- geo-soil-types: 3 cuts, 1 retier, 1 added (plus aliases).
+  - Cut "Cobbles" and "Boulders": these are particle-size classes outside the soil fraction (ASTM D2487 classifies only material under 3 in.), so they are not types of soil.
+  - Cut "Fragipan": a pedological horizon, not a type of soil.
+  - Retier "Gravel" T1→T0: it comes right after clay, sand and silt in a typical answer.
+  - Added "Volcanic ash soil" [T3] and moved the alias "volcanic ash soil" off Andisol, so "volcanic ash" no longer earns a T5 USDA-order deep cut.
+  - Aliases: "glacial drift"/"drift" on Glacial till. Removed "boulder clay" from Glacial till so that "boulders" no longer partial-matches till.
+- geo-minerals: 0 cuts, 0 retiers, 1 added (Albite [T4], the sodium plagioclase end-member). Alias "calcium carbonate" added on Calcite. Wrong inputs checked: limestone, granite, basalt, marble, quartzite, obsidian, bauxite and bentonite (rocks or mineraloids) all score nothing.
+- geo-pile-shaft-terms: 0 cuts, 0 retiers, 9 added.
+  - "Driven pile" [T0]: before this, "driven pile" partial-matched Vibratory hammer.
+  - Also added: Sheet pile [T2], Pile settlement [T2], Factor of safety [T2], Resistance factor [T3], Displacement pile [T3], Pile driving log [T3], Non-displacement pile [T4], t-z curves [T4].
+  - Aliases: "steel pile" on H-pile; "pile capacity"/"bearing capacity" on Ultimate capacity; "drilled pile"/"drilled caisson" on Drilled shaft.
+- geo-instrumentation: 0 cuts, 0 retiers, 1 added (Flow meter [T4], for seepage and relief-well flow). Aliases: "seismometer" on Seismograph; "SAA" on In-place inclinometer.
+- geo-famous-ground-failures: 0 cuts, 0 retiers, 2 added: Shenzhen (Guangming) landslide, 2015 [T4], and Point Fermin / Sunken City, 1929 [T5]. All 81 dates, death tolls and mechanisms were checked; none needed a change. Wrong inputs (Tacoma Narrows, Hyatt Regency, Big Dig, Johnstown) score nothing.
+- geo-boring-log-items: 0 cuts, 0 retiers, 1 added (Shear strength [T3]: Su from pocket penetrometer or Torvane). Alias "rock core" added on Core run. "density", "sample" and "core" stay vague on purpose because each is ambiguous.

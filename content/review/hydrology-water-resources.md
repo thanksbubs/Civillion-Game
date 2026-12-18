@@ -70,3 +70,25 @@ Reviewed 636 added answers and 122 added aliases: 41 answers cut, 0 retiered, 0 
 - hyd-flood-frequency-floodplain, "100-year flood": cut alias "100-year storm". A 100-year rainfall does not generally produce the 100-year flood, and treating the two as the same is a classic error. (The input still partial-matches 100-year flood at T0 through "100-year", so there is no point inflation.)
 - Ruling on verb-form aliases in hyd-water-cycle-processes (evaporate, condense, percolate, infiltrate, transpire, sublimate, raining, snowing, and others): kept. They name the same process, and the matcher does not stem verbs.
 - Checked and kept: Surface water storage [T2]. "Collection" is the textbook name for the water-cycle stage, and storage is a USGS water-cycle component. HydroCAD [T3] is runoff-hydrograph software on the same footing as HEC-HMS and SWMM. All other added aliases (flood return periods, FIRM, gauges, pond components, sediment terms, software versions) checked as correct. All 5 upward retiers were forced by the tier-1 cap and kept.
+
+## New prompts review (2026-12-18)
+Skeptical-PE pass on content/drafts/hydrology-water-resources.json. Every answer, tier and note read; 10-35 inputs run per prompt through `content:try`. Final `content:drafts check --topic hydrology-water-resources`: 0 errors, 0 warnings, no SWEEP hits.
+
+- hyd-water-bodies-river-features: 0 cuts, 0 retiers, 8 added.
+  - Riverbank [T2] and Riverbed [T2]: before this, both fuzzed to Meander through "river bend".
+  - Also added Ditch [T2], Puddle [T3], Swale [T3], Floodway [T3], Oasis [T4] and Rivulet [T4].
+- hyd-famous-floods: 0 cuts, 0 retiers, 11 added; hurricane names restyled.
+  - Added hurricanes: Rita, Ike, Irma, Maria, Matthew and Dorian [T4]; Betsy, Hazel and Fran [T5].
+  - Also added Tropical Storm Imelda [T4] and the Chicago flood of 1992 [T4].
+  - Every "Hurricane X" answer now carries its year in the name, for example "Hurricane Ida (2021)". Before this, the long shared "hurricane" prefix let other storms fuzz onto listed ones: Rita→Ida, Wilma→Ida, Dorian→Ian, Hazel→Harvey, Milton→Mitch, Maria→Katrina. With digits in the name, a typed "hurricane X" now reaches only X through partial matching, and an unlisted storm scores nothing. Cost: a typo in the storm's name after "hurricane" ("hurricane harvy") no longer scores; the bare name ("Harvey") still does.
+  - All dates, death tolls and outcomes in the notes were checked; none needed a change. Camille's note was added (1969).
+- hyd-water-well-types-parts: 0 cuts, 0 retiers, 4 added.
+  - Pump [T0]: "pump" was vague. The alias "well pump" moved here from Submersible pump.
+  - Also added Pressure switch [T3], Foot valve [T3] and Packer [T3]. "packer" had gone to K-packer [T5].
+- hyd-storm-drain-terms: 0 cuts, 0 retiers, 4 added: French drain [T2], Drainage area [T2], PVC pipe [T3] and Peak flow [T3]. Aliases: "bioswale" on Swale; "outlet" on Outfall.
+- hyd-precipitation-storm-types: 5 cuts, 0 retiers, 2 added.
+  - Cut "Dew", "Frost" and "Rime": these are deposits that form on surfaces. They do not fall, so they are not precipitation (NWS/AMS definition). Fog drip, as occult precipitation, is kept.
+  - Cut "Cold front" and "Warm front": these are air-mass boundaries, not storms or precipitation. Both are kept as aliases on Frontal precipitation.
+  - Added Winter storm [T2] and Cloudburst/downpour [T3].
+  - Aliases: "snowflakes" on Snow; "lightning storm" on Thunderstorm; "gale" on Windstorm.
+- hyd-levee-parts-failures: 0 cuts, 0 retiers, 1 added (Filter/chimney drain [T3]). Aliases: "rotational failure" on Slope failure; "wave action" on Erosion.

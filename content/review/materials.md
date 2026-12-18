@@ -76,3 +76,13 @@ Skeptical-PE review of the 11 answers and 75 aliases added in the obvious-answer
 - `mat-asphalt-mix-volumetrics` / "Mix bulk specific gravity": cut alias "specific gravity"; six answers are specific gravities (Gmb, Gmm, Gse, Gsb, Gsa, Gb), so the bare term should not pick Gmb.
 
 Checked and kept: Blended cement (ASTM C595 Types IL, IS, IP, IT), Maturity method (ASTM C1074), Eutectic (4.3% C, ledeburite; also stops "eutectic" from fuzzing into Eutectoid), Hardening, Preheating and PWHT (welding thermal treatments alongside HAZ), waterborne and oil-borne preservative classes (AWPA), Polished and Pumped concrete, celite as the Törnebohm name of the ferrite phase, and all other new aliases; spot-checked with content:try.
+
+## New prompts review (2026-12-18)
+Skeptical-PE review of the 7 draft prompts in `content/drafts/materials.json`; spot-checked 10-50 typical, misspelled and wrong inputs per prompt with content:try.
+- `mat-construction-metal-alloy`: 0 cuts / 0 retiers / 0 added; aliases "rebar", "reinforcing steel" on Steel.
+- `mat-construction-polymer`: 0 cuts / 0 retiers / 0 added; "Polymeric MDI" note softened from "binds most OSB" (OSB uses pMDI and PF resins) to "a common binder for OSB". Known leniency: bare "glass" partial-matches Fiberglass through "glass fiber reinforced polymer"; kept that alias so the full name scores.
+- `mat-composite-fiber-matrix`: 0 cuts / 0 retiers / 1 added (Bamboo T3, a natural fiber composite).
+- `mat-recycled-byproduct`: 0 cuts / 0 retiers / 0 added; aliases "paper", "recycled paper" on Cellulose insulation.
+- `mat-testing-lab-equipment`: 0 cuts / 0 retiers / 8 added (Tape measure T2 for slump, Stopwatch T3, Graduated cylinder T3, Hot plate T3 per C566, Wheelbarrow T3 per C172, Sand cone T3, Beaker T4, Flow cone T4 per C939); alias "forney" on Compression testing machine.
+- `mat-glass-glazing-type`: 0 cuts / 0 retiers / 1 added (Single glazing T2); alias "opaque glass" on Spandrel glass.
+- `mat-building-material-physical-property`: 0 cuts / 0 retiers / 0 added. Checked: vapor retarder classes (I ≤0.1, II ≤1.0, III ≤10 perm), 1.5 in./hr nominal char rate (NDS), E648 critical radiant flux. Bare "density" left unscored (not a thermal/moisture/fire/acoustic property as such).

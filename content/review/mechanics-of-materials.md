@@ -73,3 +73,18 @@ Skeptical-PE review of the obvious-answer pass (13 answers and 78 aliases added,
 - Ruling, mom-mechanical-test-material: ultrasonic testing, dye penetrant and magnetic particle stay out. They are NDT flaw inspection, not tests of a mechanical property. Rebound hammer stays: ASTM C805 rebound number is a surface-hardness measurement, the same family as Leeb rebound hardness [T5].
 
 Checked and kept: Gage pressure, Absolute pressure, Combined stress, Rotation angle, Sagging / Hogging moment, Inflection point, Lateral-torsional buckling, Fracture toughness criterion, Bridge pier, Moment frame column, Curved beam; the remaining added aliases; and the 10 retiers up (needed to hold the T0/T1 caps).
+
+## New prompts review (2026-12-18)
+Skeptical-PE review of the 6 draft prompts in content/drafts/mechanics-of-materials.json. Every prompt run through `content:try` with typical, misspelled and wrong inputs; redundant aliases removed.
+
+- mom-ductile-material: 0 cuts, 0 retiers, 3 added (Hadfield steel, Zirconium, Vanadium, all T5, so T5 has 5).
+  - Prompt reworded to "Name a ductile material: one that yields and stretches a lot before it breaks". The old wording invited "rubber", which stretches but does not yield (it is not ductile) and correctly does not score.
+  - Alias cut: "carbon steel" on Structural steel. It made "high carbon steel" (low ductility) score T0 via partial match.
+- mom-torsion-object: 0 cuts, 0 retiers, 3 added (Traffic signal mast arm pole, Twist-beam axle, Channel loaded off shear center, all T5, so T5 has 5).
+  - Alias cuts: "socket extension" on Wrench (duplicated the Tool extension bar answer); "bowden shaft" on Flexible shaft (a Bowden cable is push-pull, not rotary). Renamed "Pipe wrench pipe" → "Pipe under a pipe wrench". Added alias "steering wheel".
+- mom-formula: 0 cuts, 0 retiers, 4 added (Factor of safety T2, First moment of area T3, Centroid formula T3, Tresca criterion T3).
+  - "first moment of area" previously scored as Moment-area theorems (wrong). Fixed alias "ε = ln(1+ε)" on True strain (circular) → "εT = ln(1+ε)". Added "E = stress/strain" to Hooke's law.
+  - Equation aliases checked against 37 wrong equations (Mc/J, Tc/I, wL²/10, pr/4t, PL³/24EI, wL⁴/384EI without the 5, bh³/6, πd⁴/64, 32T/πd³, 3EI/L², E=mc², …): none score. Known matcher leaks, not fixable in content: "PL/EI" fuzzes to PL/AE (1 letter), "16M/πd³" fuzzes to 16T/πd³, "Mc/A" partially matches the combined-stress alias, "E/2(1-v)" partially matches G = E/2(1+ν).
+- mom-failure-mode: 0 cuts, 1 retier, 0 added. Crack propagation T3 → T2: it owns the plain "cracking", a common answer. Added aliases "rupture", "tensile failure", "tear-out", "web buckling", "erosion" (Wear; it used to reach Cavitation erosion T4), "deformation".
+- mom-brittle-material: 0 cuts, 0 retiers, 2 added (Adobe T3, Stucco T3). Added aliases "styrofoam"/"EPS foam" (Polystyrene), "cement" (Cement paste), "clay pot" (Ceramic).
+- mom-reduce-deflection: 0 cuts, 0 retiers, 0 added. Alias cut: "cantilever overhang" on Add an overhang, because a bare "cantilever" (which raises deflection) scored T4. Added aliases "shoring", "steel beam", "thicker beam", "more depth".

@@ -97,3 +97,17 @@ Skeptical-PE review of the obvious-answer pass (4 answers and 30 aliases added, 
 - mth-mathematician-method-name, "Hooke" [T2]: cut. Hooke was a natural philosopher, physicist and architect (https://en.wikipedia.org/wiki/Robert_Hooke); a Gresham chair in geometry does not make Hooke's law a mathematician's theorem.
 
 Checked and kept: Reject H0; the remaining added aliases (including "slope" on Derivative, "exponential series" on Maclaurin series, "angle"/"phase" on Argument); and the 56 retiers up, all needed to hold the T1 cap.
+
+## New prompts review (2026-12-18)
+Skeptical-PE review of the 6 draft prompts in content/drafts/math-statistics.json. Every prompt run through `content:try` with typical, misspelled and wrong inputs; redundant aliases removed. NCEES calculator notes checked against ncees.org/exams/calculator (fx-115/fx-991, HP 33s/35s, TI-30X/TI-36X).
+
+- mth-chart-graph-plot: 0 cuts, 0 retiers, 4 added (Probability density plot / bell curve T2, Regression plot / line of best fit T2, Flow net T3, Specific energy diagram T4).
+- mth-function-curve: 0 cuts, 0 retiers, 4 added (Trigonometric function T2, Cube root function T2, Parametric curve T3, Polar curve T3; "polar" had been reaching Rose curve T5). Alias cut: "elliptic curve" on Ellipse (an elliptic curve is a cubic, not an ellipse). Fixed the Absolute value note, which had been mangled to "x".
+- mth-constant-named-number: 6 cuts, 4 retiers, 1 added (Natural log of 10 T3). Tiers were 3/3/4/5/12/16, now 3/3/5/7/9/11.
+  - Cut Shannon number: a chess estimate, not pure math. Cut Supergolden ratio, Glaisher-Kinkelin constant, Twin prime constant, Gauss's constant, Lemniscate constant: correct but so obscure they only thickened an overloaded T5 (Gauss's and the lemniscate constant are nearly the same thing).
+  - Natural log of 2 T3 → T2 (0.693 is the half-life and doubling-time number). Golden ratio conjugate T4 → T3 and Cube root of 2 T4 → T3 (follow directly from well-known numbers). Skewes' number T4 → T5.
+  - Alias cut: "log 2" on Natural log of 2 (log 2 usually means log10 2 = 0.301).
+- mth-calculator-software: 0 cuts, 0 retiers, 3 added (Scientific calculator T0, Java T4, HP Prime T4). Added aliases "excell", "texas instruments", "hp calculator", "graphing calculator" (it used to reach Desmos), "casio calculator".
+- mth-paradox-bias: 0 cuts, 0 retiers, 6 added (Groupthink T3, Recency bias T3, Halo effect T4, Goodhart's law T4, Streetlight effect T5, McNamara fallacy T5). Alias cut: "planning" on Planning fallacy (a bare word, not a fallacy). Added "causation" to Correlation vs causation (it used to reach Reverse causation T3).
+- mth-excel-function: 0 cuts, 0 retiers, 8 added (AND T3, LOOKUP T3, ISNUMBER, ISBLANK, IFNA, MAXIFS, MINIFS, SUBTOTAL T4). "AND" scored nothing before. Added "standard deviation" to STDEV. DATEDIF note fixed: Microsoft does document it; it is just hidden from the function list.
+  - Overlap with eco-excel-financial-function (17 shared finance functions) checked: under 50%. Kept, because NPV/IRR/PMT at T2 and SYD/VDB/EFFECT at T5 suit "engineers use" (FE economics), where the finance prompt puts them lower. The 8 new non-finance answers lower the shared share.

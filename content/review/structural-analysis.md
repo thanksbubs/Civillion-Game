@@ -79,3 +79,12 @@ Skeptical-PE review of the 2 answers, 48 aliases and 3 retiers added in the obvi
 - Ruling, `ana-person-method`: Young (and Poisson) stay out. The prompt asks for a method, theorem or diagram; Young's modulus and Poisson's ratio are material constants. Hooke stays (T1) because Hooke's law is a named law applied directly in every linear elastic analysis, on a par with Saint-Venant's and Hamilton's principles already on the list.
 
 Checked and kept: Roof truss and Bridge truss (classification by use, like Through/Deck/Common truss); retiers Roller support, Units check and Symmetry check 1 → 2 (needed for the 5-answer tier-1 cap; the remaining tier-1 answers are at least as obvious); all other new aliases (K, L/r, out-of-plumbness, hinge, collapse, slip, soil, material, robust, truck/lane loading, fixed/hinged joints, rigid links, nonsingular); spot-checked with content:try.
+
+## New prompts review (2026-12-18)
+Skeptical-PE review of the 6 draft prompts in `content/drafts/structural-analysis.json`; spot-checked 13-55 inputs per prompt with content:try.
+- `ana-structural-distress-sign`: 1 cut / 1 retier / 3 added. Text reworded to "Name a sign of distress you might find in an existing structure" (creaking and bouncy floors are not visible). Cut "Hinge cracks" (ambiguous term). Retier Wood decay T4→T3 ("rot" is a common first answer for wood). Added Scaling T3, Peeling paint T3, Honeycombing T4 (placement defect, but logged in condition surveys).
+- `ana-cantilever-real-world`: 0 cuts / 2 retiers / 0 added. Cantilever umbrella and Cantilever gate T4→T3, because bare "umbrella" and "gate" reach them via core match; both readings are defensible (a patio umbrella pole and a swing gate are cantilevers), notes updated, alias "swing gate" added. Bare "stairs" → Floating stairs (T3) kept: it cannot be blocked without losing "cantilever stairs", and spine-wall and wall-cantilevered stairs are common.
+- `ana-kind-of-moment`: 0 / 0 / 0; aliases "elastic moment" on Yield moment, "moment capacity"/"moment strength" on Nominal moment. Checked Mo = qu l2 ln²/8, M2,min = Pu(0.6 + 0.03h), Mpr with 1.25fy / Cpr Ry.
+- `ana-vibration-source-control`: 0 / 0 / 1 added (Elevators T4); alias "dampening" on Supplemental damping.
+- `ana-structural-software`: 0 / 0 / 0.
+- `ana-analysis-result`: 0 / 0 / 1 added (Curvature T3); aliases "eigenvectors" (Mode shapes), "tension"/"compression" (Axial force), "factor of safety" (Demand-capacity ratio).
