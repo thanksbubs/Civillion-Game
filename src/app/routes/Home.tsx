@@ -136,7 +136,7 @@ export function Home() {
           </li>
         </ul>
         <p className="home-foot">
-          {PROMPT_INDEX.length} prompts across {available.length} topics · <Link to="/how-to-play">How to play</Link>
+          {PROMPT_INDEX.filter((p) => !p.retiredOn).length} prompts across {available.length} topics · <Link to="/how-to-play">How to play</Link>
         </p>
       </div>
     </div>
