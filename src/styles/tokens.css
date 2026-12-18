@@ -120,6 +120,8 @@
   --dur-none: 0.001ms; /* reduced motion */
   --dur-build: 1.1s; /* floors rising after an answer */
   --dur-blink: 1.6s; /* obstruction lights */
+  --dur-sway: 4.2s; /* crane hook on its cable */
+  --dur-swing: 2.6s; /* the hook settling after a trolley run */
   --dur-flap: 0.45s; /* bird wingbeat */
   --dur-wheel: 14s; /* birds wheeling past */
   --dur-flicker: 9s; /* skyline windows */
@@ -211,6 +213,9 @@
   --datum: #8fa2b6;
   --datum-text: #d6dee6;
   --datum-halo: rgba(15, 30, 54, 0.7);
+  --sun: transparent; /* first light only */
+  --sun-glow: transparent;
+  --morning: none; /* first-light extras (low birds) */
 
   color-scheme: dark;
 }
@@ -250,7 +255,7 @@
   --lit: #a9c9df;
   --concrete: #d9d4cb;
   --ground: #7d766a;
-  --skyline-lit: transparent;
+  --skyline-lit: #f4f9fd; /* sun glinting off windows */
   --star: transparent;
   --sky-glow: transparent;
   --cloud: #ffffff;
@@ -260,6 +265,9 @@
   --datum: #5b6875;
   --datum-text: #2b3846;
   --datum-halo: rgba(251, 243, 233, 0.75);
+  --sun: #fff6df;
+  --sun-glow: rgba(255, 226, 168, 0.45);
+  --morning: inline;
 
   color-scheme: light;
 }

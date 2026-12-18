@@ -5,7 +5,6 @@ import { topicInfo } from "../../engine/topics.ts";
 import { Pips } from "../components/Pips.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { TierBadge } from "../components/TierBadge.tsx";
-import { useTween } from "../hooks/useTween.ts";
 import { Scene, useSceneLayout, useSize, type SceneMode } from "../components/Scene.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
@@ -206,7 +205,15 @@ export function RoundScreen({
           </h1>
           {outcome && t != null && tierInfo ? (
             <>
-              <CountUp className="board-pts" to={tierInfo.points} prefix="+" />
+              {/* counts in the same floor-by-floor steps as the height */}
+              <div className="board-pts">
+                +
+                {fmtInt(
+                  layout.rising
+                    ? Math.max(0, Math.min(tierInfo.points, Math.round((layout.shownFt - towerFt) / 4) + tierInfo.points))
+                    : tierInfo.points,
+                )}
+              </div>
               <TierBadge tier={t} showPoints={false} />
               <p className="board-ans" data-testid="reveal-answer">
                 <strong>{outcome.name}</strong>
@@ -256,23 +263,14 @@ export function RoundScreen({
               {fmtInt(layout.shownFt)}
               <small>ft</small>
             </span>
-            <span className="hud-pts">{fmtInt(r.points)} pts</span>
+            <span className="hud-pts">
+              {fmtInt(layout.rising ? Math.min(r.points, Math.round(layout.shownFt / 4)) : r.points)} pts
+            </span>
           </div>
         </div>
         <Pips results={r.outcomes.map((o) => (o ? o.tier : undefined))} current={r.idx} total={total} />
       </div>
       {panel}
-    </div>
-  );
-}
-
-/** A number that counts up from zero when it appears (instant under reduced motion). */
-function CountUp({ to, prefix = "", className }: { to: number; prefix?: string; className?: string }) {
-  const v = useTween(to, 400, 0);
-  return (
-    <div className={className}>
-      {prefix}
-      {fmtInt(Math.round(v))}
     </div>
   );
 }

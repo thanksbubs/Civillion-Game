@@ -16,6 +16,8 @@ import { useTween } from "../hooks/useTween.ts";
 export const FLOOR_FT = 13;
 const LABEL_GAP = 18;
 const LABEL_GAP_NARROW = 34;
+/** Towers this tall get setbacks. */
+export const SETBACK_FT = 1500;
 
 export type SceneMode = "answer" | "build" | "done";
 
@@ -126,6 +128,8 @@ const Backdrop = memo(function Backdrop({
   dusk: number;
 }) {
   const r = rng(narrow ? 11 : 5);
+  const sunX = w * (narrow ? 0.84 : 0.94);
+  const sunY = groundY * (narrow ? 0.3 : 0.16);
   const stars = [];
   for (let i = 0; i < Math.round(w / 9); i++)
     stars.push(
@@ -229,9 +233,29 @@ const Backdrop = memo(function Backdrop({
       <rect className="dusk" width={w} height={groundY} fill="var(--sky-top)" style={{ opacity: f1(dusk * 0.4) }} />
       {stars}
       <ellipse cx={w * 0.18} cy={groundY} rx={w * 0.7} ry={groundY * 0.18} fill="var(--sky-glow)" opacity="0.22" />
+      {/* first light: a low sun with a slow glow (transparent at dusk); on wide screens it sits
+          past the right edge of the centred panels, high enough to clear them */}
+      <g className="sun">
+        <circle cx={f1(sunX)} cy={f1(sunY)} r={narrow ? 34 : 48} fill="var(--sun-glow)" />
+        <circle cx={f1(sunX)} cy={f1(sunY)} r={narrow ? 15 : 20} fill="var(--sun)" />
+      </g>
       {clouds}
       <g className="city">{blocks}</g>
       <g className="flickers">{flickers}</g>
+      {/* first light: a flock low over the city at any height (hidden at dusk) */}
+      <g className="birds birds-low" fill="none" stroke="var(--bird)" strokeWidth="1.2" strokeLinecap="round">
+        {Array.from({ length: 4 }, (_, i) => {
+          const bx = w * (narrow ? 0.68 : 0.86) + i * 13 + r() * 14;
+          const yy = groundY * 0.62 + r() * 18;
+          const sz = 2.6 + r() * 1.6;
+          return (
+            <path
+              key={i}
+              d={`M${f1(bx - sz)} ${f1(yy - sz * 0.6)} Q${f1(bx - sz * 0.4)} ${f1(yy - sz * 0.9)} ${f1(bx)} ${f1(yy)} Q${f1(bx + sz * 0.4)} ${f1(yy - sz * 0.9)} ${f1(bx + sz)} ${f1(yy - sz * 0.6)}`}
+            />
+          );
+        })}
+      </g>
     </g>
   );
 });
@@ -270,6 +294,9 @@ export function Scene({
 }) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
   const { w, h, groundY, ppf, towerCx, bw, shownFt, targetFt, topY, topInset, narrow, rising } = layout;
+  // Each new height remounts the hook so its settling swing plays out in full after the trolley stops.
+  const [swing, setSwing] = useState({ ft: targetFt, n: rising ? 1 : 0 });
+  if (swing.ft !== targetFt) setSwing({ ft: targetFt, n: swing.n + 1 });
   // On phones the reveal board covers the top of the scene while building: no labels under it.
   const labelTop = narrow && mode === "build" ? topInset + 200 : topInset + 8;
   const ft = targetFt;
@@ -294,7 +321,8 @@ export function Scene({
   const top = topY;
   const x0 = towerCx - bw / 2;
   const floorPx = FLOOR_FT * ppf;
-  const fstep = floorPx < 3 ? Math.ceil(3 / floorPx) : 1;
+  // On very tall towers group floors so each curtain-wall row stays a readable 5 px.
+  const fstep = floorPx < 5 ? Math.ceil(5 / floorPx) : 1;
   const rowPx = floorPx * fstep;
   // On Results the crane stays until the tower tops out, then the spire goes on.
   const building = mode !== "done" || rising;
@@ -302,17 +330,34 @@ export function Scene({
   const frameH = building ? Math.min(bh * 0.2, floorPx * frameFloors) : 0;
   const podH = Math.min(bh, Math.max(floorPx * 3, 18));
   const wallTop = top + frameH;
-  const wallH = Math.max(0, groundY - podH - wallTop);
   const bayW = bw / BAYS;
   const labelX = x0 - 14;
   const ghostH = Math.max(0, (targetFt - shownFt) * ppf);
+  // Supertall towers step in as they rise (setbacks), like real ones: full width to 55 %, then 6 bays, then 4.
+  const tiers: { y0: number; y1: number; bays: number }[] = [];
+  const steps: [number, number][] =
+    shownFt >= SETBACK_FT
+      ? [
+          [0, 8],
+          [0.55, 6],
+          [0.8, 4],
+        ]
+      : [[0, 8]];
+  steps.forEach(([from, bays], i) => {
+    const y0 = i === 0 ? groundY - podH : groundY - from * bh;
+    const y1 = i === steps.length - 1 ? wallTop : groundY - steps[i + 1]![0] * bh;
+    if (y0 > y1) tiers.push({ y0, y1, bays });
+  });
+  const topBays = tiers[tiers.length - 1]?.bays ?? BAYS;
+  const bwT = topBays * bayW;
+  const xT = towerCx - bwT / 2;
 
   // Crane (climbs with the building).
   let crane = null;
+  const mastH = Math.max(46, Math.min(90, h * 0.09));
+  const jt = top - mastH;
   if (building) {
-    const mx = x0 + bw * 0.38;
-    const mastH = Math.max(46, Math.min(90, h * 0.09));
-    const jt = top - mastH;
+    const mx = xT + bwT * 0.38;
     // The jib swings toward the open side: away from a panel beside the tower (Results on wide screens).
     const flip = towerCx < w * 0.45;
     const jib = Math.min(flip ? mx - 12 : w - mx - 12, bw * (flip ? 1.1 : 1.9));
@@ -326,29 +371,37 @@ export function Scene({
     const trolleyStyle = { "--trolley": `${Math.round(jib * 0.5)}px` } as CSSProperties;
     const hookY = jt + Math.min(mastH * 0.9, 70);
     crane = (
-      <g className="crane" transform={flip ? `translate(${2 * mx} 0) scale(-1 1)` : undefined}>
+      <g className={rising ? "crane crane-slew" : "crane"} transform={flip ? `translate(${2 * mx} 0) scale(-1 1)` : undefined}>
         <g stroke="var(--crane)" fill="none" strokeWidth="1.6">
           <line x1={mx - 4} y1={top} x2={mx - 4} y2={jt} />
           <line x1={mx + 4} y1={top} x2={mx + 4} y2={jt} />
           <path d={zz} strokeWidth="1" />
-          <line x1={mx - cj} y1={jt} x2={mx + jib} y2={jt} strokeWidth="2.2" />
-          <line x1={mx - cj} y1={jt + 6} x2={mx + jib} y2={jt + 6} strokeWidth="1.2" />
-          <path d={lat} strokeWidth="0.8" />
-          <path d={`M${mx} ${jt - 18} L${mx + jib * 0.55} ${jt} M${mx} ${jt - 18} L${mx - cj} ${jt}`} strokeWidth="1" />
-          <line x1={mx} y1={jt} x2={mx} y2={jt - 18} strokeWidth="2" />
         </g>
-        <rect x={mx - cj} y={jt + 2} width={cj * 0.35} height="10" fill="var(--steel)" />
-        <rect x={mx - 10} y={jt + 6} width="10" height="8" fill="var(--crane)" />
-        <g className={rising ? "trolley trolley-run" : "trolley"} style={trolleyStyle}>
-          <rect x={tx - 4} y={jt + 5} width="8" height="4" fill="var(--steel)" />
-          <line x1={tx} y1={jt + 9} x2={tx} y2={hookY} stroke="var(--steel)" strokeWidth="0.8" />
-          <path
-            d={`M${tx - 16} ${hookY} h32 M${tx - 16} ${hookY + 5} h32 M${tx} ${hookY} v5`}
-            stroke="var(--steel)"
-            strokeWidth="1.6"
-          />
+        {/* the jib slews (turns toward you and back) while floors rise; the hook hangs from the trolley
+            and swings like a pendulum, settling after each run */}
+        <g className="jib" style={{ transformOrigin: `${f1(mx)}px ${f1(jt)}px` }}>
+          <g stroke="var(--crane)" fill="none" strokeWidth="1.6">
+            <line x1={mx - cj} y1={jt} x2={mx + jib} y2={jt} strokeWidth="2.2" />
+            <line x1={mx - cj} y1={jt + 6} x2={mx + jib} y2={jt + 6} strokeWidth="1.2" />
+            <path d={lat} strokeWidth="0.8" />
+            <path d={`M${mx} ${jt - 18} L${mx + jib * 0.55} ${jt} M${mx} ${jt - 18} L${mx - cj} ${jt}`} strokeWidth="1" />
+            <line x1={mx} y1={jt} x2={mx} y2={jt - 18} strokeWidth="2" />
+          </g>
+          <rect x={mx - cj} y={jt + 2} width={cj * 0.35} height="10" fill="var(--steel)" />
+          <rect x={mx - 10} y={jt + 6} width="10" height="8" fill="var(--crane)" />
+          <g className={rising ? "trolley trolley-run" : "trolley"} style={trolleyStyle}>
+            <rect x={tx - 4} y={jt + 5} width="8" height="4" fill="var(--steel)" />
+            <g key={swing.n} className={swing.n ? "hook hook-swing" : "hook"} style={{ transformOrigin: `${f1(tx)}px ${f1(jt + 9)}px` }}>
+              <line x1={tx} y1={jt + 9} x2={tx} y2={hookY} stroke="var(--steel)" strokeWidth="0.8" />
+              <path
+                d={`M${tx - 16} ${hookY} h32 M${tx - 16} ${hookY + 5} h32 M${tx} ${hookY} v5`}
+                stroke="var(--steel)"
+                strokeWidth="1.6"
+              />
+            </g>
+          </g>
+          <circle className="beacon" cx={mx + jib} cy={jt} r="2.6" fill="var(--obstruction)" />
         </g>
-        <circle className="beacon" cx={mx + jib} cy={jt} r="2.6" fill="var(--obstruction)" />
         <circle className="beacon beacon-2" cx={mx} cy={jt - 18} r="2.6" fill="var(--obstruction)" />
       </g>
     );
@@ -423,31 +476,34 @@ export function Scene({
         {/* landmark datum lines */}
         <g className="datums">
           {datums &&
-            labels.map(({ m, y }) => {
-              const isNext = m === next;
-              const done = m.ft <= shownFt;
-              return (
-                <g key={m.name} className={isNext ? "datum datum-next" : done ? "datum datum-done" : "datum"}>
-                  <line x1="0" x2={w} y1={y} y2={y} strokeDasharray={isNext ? "6 4" : "2 4"} />
-                  {narrow ? (
-                    <text x={labelX} y={y - 5} textAnchor="end">
-                      <tspan>
+            labels
+              // no label where the crane's jib and counter-jib run (they would cross the text)
+              .filter(({ y }) => !building || y < jt - 22 || y > jt + 30)
+              .map(({ m, y }) => {
+                const isNext = m === next;
+                const done = m.ft <= shownFt;
+                return (
+                  <g key={m.name} className={isNext ? "datum datum-next" : done ? "datum datum-done" : "datum"}>
+                    <line x1="0" x2={w} y1={y} y2={y} strokeDasharray={isNext ? "6 4" : "2 4"} />
+                    {narrow ? (
+                      <text x={labelX} y={y - 5} textAnchor="end">
+                        <tspan>
+                          {done ? "✓ " : ""}
+                          {m.short}
+                        </tspan>
+                        <tspan x={labelX} dy="17" className="datum-ft">
+                          {fmtInt(m.ft)} ft
+                        </tspan>
+                      </text>
+                    ) : (
+                      <text x={labelX} y={y - 5} textAnchor="end">
                         {done ? "✓ " : ""}
-                        {m.short}
-                      </tspan>
-                      <tspan x={labelX} dy="17" className="datum-ft">
-                        {fmtInt(m.ft)} ft
-                      </tspan>
-                    </text>
-                  ) : (
-                    <text x={labelX} y={y - 5} textAnchor="end">
-                      {done ? "✓ " : ""}
-                      {m.name} · {fmtInt(m.ft)} ft
-                    </text>
-                  )}
-                </g>
-              );
-            })}
+                        {m.name} · {fmtInt(m.ft)} ft
+                      </text>
+                    )}
+                  </g>
+                );
+              })}
         </g>
 
         {birds}
@@ -455,30 +511,65 @@ export function Scene({
         {/* the tower */}
         {bh > 0 && (
           <g className="tower-body">
-            <rect x={x0} y={wallTop} width={bw} height={wallH} fill={`url(#wall${uid})`} />
-            <rect x={x0} y={wallTop} width={bw} height={wallH} fill="none" stroke="var(--steel)" strokeWidth="2" />
+            {tiers.map((t, i) => {
+              const tw = t.bays * bayW;
+              const tx = towerCx - tw / 2;
+              return (
+                <g key={i}>
+                  <rect x={tx} y={t.y1} width={tw} height={t.y0 - t.y1} fill={`url(#wall${uid})`} />
+                  <rect
+                    x={tx}
+                    y={t.y1}
+                    width={tw}
+                    height={t.y0 - t.y1}
+                    fill="none"
+                    stroke="var(--steel)"
+                    strokeWidth="2"
+                  />
+                  {/* the setback: a mechanical floor and a ledge */}
+                  {i > 0 && (
+                    <rect
+                      x={tx - bayW}
+                      y={t.y0 - 3}
+                      width={tw + 2 * bayW}
+                      height="6"
+                      fill="var(--concrete)"
+                      stroke="var(--steel)"
+                      strokeWidth="1.2"
+                    />
+                  )}
+                </g>
+              );
+            })}
             {frameH > 6 && (
               <g stroke="var(--steel)">
-                {Array.from({ length: BAYS / 2 + 1 }, (_, i) => (
-                  <line key={i} x1={x0 + i * 2 * bayW} x2={x0 + i * 2 * bayW} y1={top} y2={wallTop} strokeWidth="2.4" />
+                {Array.from({ length: topBays / 2 + 1 }, (_, i) => (
+                  <line key={i} x1={xT + i * 2 * bayW} x2={xT + i * 2 * bayW} y1={top} y2={wallTop} strokeWidth="2.4" />
                 ))}
                 {Array.from({ length: frameFloors + 1 }, (_, k) => {
                   const yy = top + (frameH * k) / frameFloors;
-                  return <line key={k} x1={x0} x2={x0 + bw} y1={yy} y2={yy} strokeWidth={k === frameFloors ? 3 : 2} />;
+                  return <line key={k} x1={xT} x2={xT + bwT} y1={yy} y2={yy} strokeWidth={k === frameFloors ? 3 : 2} />;
                 })}
                 <path
-                  d={`M${x0 + 2 * bayW} ${top} L${x0 + 4 * bayW} ${top + frameH / frameFloors} M${x0 + 4 * bayW} ${top} L${x0 + 2 * bayW} ${top + frameH / frameFloors}`}
+                  d={`M${xT + 2 * bayW} ${top} L${xT + 4 * bayW} ${top + frameH / frameFloors} M${xT + 4 * bayW} ${top} L${xT + 2 * bayW} ${top + frameH / frameFloors}`}
                   strokeWidth="1.2"
                 />
-                <rect x={x0 + bayW * 6} y={top - 3} width={bayW * 1.6} height="3" fill="var(--crane)" stroke="none" />
+                <rect
+                  x={xT + bwT - bayW * 2}
+                  y={top - 3}
+                  width={bayW * 1.6}
+                  height="3"
+                  fill="var(--crane)"
+                  stroke="none"
+                />
               </g>
             )}
             {!building && bh > 6 && (
               <g className="topping">
                 <rect
-                  x={x0 + bw * 0.18}
+                  x={xT + bwT * 0.18}
                   y={top - 10}
-                  width={bw * 0.64}
+                  width={bwT * 0.64}
                   height="10"
                   fill="var(--concrete)"
                   stroke="var(--steel)"
@@ -525,13 +616,13 @@ export function Scene({
           <rect
             key={Math.round(shownFt / FLOOR_FT)}
             className="floor-new"
-            x={x0}
+            x={xT}
             y={top}
-            width={bw}
+            width={bwT}
             height={Math.max(2, Math.min(floorPx, bh))}
           />
         )}
-        {ghostH > 1 && <rect className="ghost" x={x0} y={top - ghostH} width={bw} height={ghostH} />}
+        {ghostH > 1 && <rect className="ghost" x={xT} y={top - ghostH} width={bwT} height={ghostH} />}
         {crane}
 
         {/* ground and the site hoarding */}

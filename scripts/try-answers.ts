@@ -9,6 +9,7 @@
 import { readFileSync } from "node:fs";
 import { compilePrompt, match } from "../src/engine/match.ts";
 import { TIERS } from "../src/engine/scoring.ts";
+import { readDrafts } from "./drafts.ts";
 import { loadPrompts } from "./lib/content.ts";
 
 const args = process.argv.slice(2);
@@ -27,7 +28,7 @@ if (!id) {
   console.error('usage: npm run content:try -- <prompt-id> "input" … [--file inputs.txt] [--misses]');
   process.exit(2);
 }
-const p = loadPrompts().find((x) => x.id === id);
+const p = [...loadPrompts(), ...readDrafts().flatMap((d) => d.prompts)].find((x) => x.id === id);
 if (!p) {
   console.error(`no prompt with id ${id}`);
   process.exit(2);

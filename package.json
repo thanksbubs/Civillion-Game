@@ -29,6 +29,7 @@
     "content:try": "tsx scripts/try-answers.ts",
     "content:diff": "tsx scripts/content-diff.ts",
     "content:recall": "tsx scripts/recall-check.ts",
+    "content:drafts": "tsx scripts/drafts.ts",
     "stack": "npm run content:build && tsx scripts/local-stack/stack.ts",
     "test:stack": "npm run content:build && vitest run -c vitest.stack.config.ts",
     "functions:deploy": "npm run content:build && npx --yes supabase functions deploy daily judge account --use-api --no-verify-jwt",

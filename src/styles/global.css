@@ -1292,6 +1292,21 @@ main.main-play {
 .scene .trolley-run {
   animation: trolley var(--dur-build) var(--ease-build);
 }
+.scene .jib,
+.scene .hook {
+  transform-box: view-box;
+}
+.scene .crane-slew .jib {
+  animation: slew var(--dur-build) var(--ease-build);
+}
+.scene .hook {
+  animation: sway var(--dur-sway) ease-in-out infinite;
+}
+.scene .hook-swing {
+  animation:
+    swing var(--dur-swing) var(--ease-ui),
+    sway var(--dur-sway) ease-in-out var(--dur-swing) infinite;
+}
 .scene .beacon {
   animation: blink var(--dur-blink) var(--ease-step) infinite;
 }
@@ -1328,6 +1343,14 @@ main.main-play {
   --wheel-x: var(--s8);
   animation: wheel var(--dur-wheel) ease-in-out infinite alternate;
 }
+.scene .birds-low {
+  display: var(--morning);
+}
+.scene .sun circle:first-child {
+  animation: sun-glow var(--dur-drift) ease-in-out infinite alternate;
+  transform-box: fill-box;
+  transform-origin: center;
+}
 .scene-narrow .birds {
   --wheel-x: calc(-1 * var(--s6));
 }
@@ -1351,6 +1374,34 @@ main.main-play {
   }
   to {
     opacity: 0;
+  }
+}
+@keyframes slew {
+  50% {
+    scale: 0.84 1;
+  }
+}
+@keyframes sway {
+  25% {
+    rotate: 1.2deg;
+  }
+  75% {
+    rotate: -1.2deg;
+  }
+}
+/* the trolley pulls away, the load lags, then settles */
+@keyframes swing {
+  20% {
+    rotate: 5deg;
+  }
+  42% {
+    rotate: -6deg;
+  }
+  62% {
+    rotate: 3deg;
+  }
+  80% {
+    rotate: -1.4deg;
   }
 }
 @keyframes trolley {
@@ -1405,6 +1456,12 @@ main.main-play {
 @keyframes flap {
   to {
     scale: 1 0.35;
+  }
+}
+@keyframes sun-glow {
+  to {
+    scale: 1.25;
+    opacity: 0.6;
   }
 }
 :root[data-motion="reduce"] .scene * {
