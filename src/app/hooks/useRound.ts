@@ -3,6 +3,8 @@ import { PROMPTS_PER_ROUND, SECONDS_PER_PROMPT, pointsFor } from "../../engine/s
 import type { Tier } from "../../engine/types.ts";
 import type { GuessResult, RevealPrompt, RoundBackend, RoundPrompt } from "../lib/round.ts";
 import { playTier, playTimeUp, playWrong } from "../lib/sound.ts";
+import { revealMs } from "../lib/buildTiming.ts";
+import { useReducedMotion } from "./useMotion.ts";
 
 export interface Outcome {
   typed: string | null;
@@ -26,12 +28,12 @@ const MESSAGES: Record<Feedback["kind"], string> = {
   empty: "Type an answer first.",
   error: "Couldn't check that answer. Try again.",
 };
-export const REVEAL_MS = 1800;
 
 export function useRound(
   load: () => Promise<RoundBackend>,
   onFinish: (outcomes: Outcome[], prompts: RoundPrompt[], reveal: RevealPrompt[], backend: RoundBackend) => void,
 ) {
+  const reduced = useReducedMotion();
   const [status, setStatus] = useState<RoundStatus>("loading");
   const [error, setError] = useState<string>("");
   const [prompts, setPrompts] = useState<RoundPrompt[]>([]);
@@ -142,9 +144,10 @@ export function useRound(
       });
       setStatus("revealing");
       st.current.status = "revealing";
-      advanceTimer.current = setTimeout(next, REVEAL_MS);
+      // A rarer answer builds longer; the reveal stays up until its floors have landed.
+      advanceTimer.current = setTimeout(next, revealMs(o.tier, reduced));
     },
-    [next],
+    [next, reduced],
   );
 
   // Time running out
@@ -202,5 +205,19 @@ export function useRound(
   }, [settle]);
 
   const points = outcomes.reduce((n, o) => n + pointsFor(o?.tier ?? null), 0);
-  return { status, error, prompts, idx, deadline, outcomes, feedback, busy, points, submit, skip, next, total: prompts.length || PROMPTS_PER_ROUND };
+  return {
+    status,
+    error,
+    prompts,
+    idx,
+    deadline,
+    outcomes,
+    feedback,
+    busy,
+    points,
+    submit,
+    skip,
+    next,
+    total: prompts.length || PROMPTS_PER_ROUND,
+  };
 }

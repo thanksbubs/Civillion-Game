@@ -7,6 +7,7 @@ import { Timer } from "../components/Timer.tsx";
 import { TierBadge } from "../components/TierBadge.tsx";
 import { FLOOR_FT, Scene, useSceneLayout, useSize, type SceneMode } from "../components/Scene.tsx";
 import { playBuild, playMilestone } from "../lib/sound.ts";
+import { buildMs, floorsFor } from "../lib/buildTiming.ts";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
 import { MILESTONES } from "../lib/content.ts";
@@ -85,7 +86,9 @@ export function RoundScreen({
   const hudSize = useSize(hud);
   const towerFt = feetFor(r.points);
   const phase: SceneMode = r.status === "revealing" ? "build" : "answer";
-  const layout = useSceneLayout(size, towerFt, MILESTONES, phase, hudSize.h + 24);
+  const shownTier = r.status === "revealing" ? (outcome?.tier ?? null) : null;
+  const ms = buildMs(floorsFor(shownTier));
+  const layout = useSceneLayout(size, towerFt, MILESTONES, phase, hudSize.h + 24, 0.5, false, ms);
 
   useEffect(() => {
     if (r.status === "playing") input.current?.focus();
@@ -101,8 +104,8 @@ export function RoundScreen({
     const tier = r.outcomes[revealed]?.tier;
     if (tier == null) return;
     const gained = feetFor(pointsFor(tier));
-    playBuild(gained / FLOOR_FT);
-    if (MILESTONES.some((m) => m.ft > towerFt - gained && m.ft <= towerFt)) playMilestone();
+    playBuild(gained / FLOOR_FT, ms);
+    if (MILESTONES.some((m) => m.ft > towerFt - gained && m.ft <= towerFt)) playMilestone(ms / 1000);
     // only when a prompt is revealed
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [revealed]);
@@ -224,7 +227,10 @@ export function RoundScreen({
                 +
                 {fmtInt(
                   layout.rising
-                    ? Math.max(0, Math.min(tierInfo.points, Math.round((layout.shownFt - towerFt) / 4) + tierInfo.points))
+                    ? Math.max(
+                        0,
+                        Math.min(tierInfo.points, Math.round((layout.shownFt - towerFt) / 4) + tierInfo.points),
+                      )
                     : tierInfo.points,
                 )}
               </div>
@@ -263,7 +269,13 @@ export function RoundScreen({
       data-status={r.status}
       style={stageStyle}
     >
-      <Scene layout={layout} milestones={MILESTONES} mode={phase} dusk={total > 1 ? r.idx / (total - 1) : 0} />
+      <Scene
+        layout={layout}
+        milestones={MILESTONES}
+        mode={phase}
+        dusk={total > 1 ? r.idx / (total - 1) : 0}
+        celebrate={shownTier}
+      />
       <div className="hud" ref={hud}>
         <div className="hud-row">
           <div className="hud-where">

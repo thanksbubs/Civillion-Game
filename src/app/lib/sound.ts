@@ -72,14 +72,23 @@ export function playLoseLife() {
   tone(311, 0.14, 0.15, "square", 0.05);
   tone(247, 0.28, 0.35, "square", 0.05);
 }
-/** Floors going up: a few soft steel clanks spread over the rise (more for a bigger answer). */
-export function playBuild(floors: number) {
-  const n = Math.max(1, Math.min(6, Math.round(floors / 2)));
+/**
+ * Floors going up over `ms`: a steel clank as each few floors land (more for a bigger answer), a bolt-gun rattle
+ * now and then, and a low thud as the last floor sets down.
+ */
+export function playBuild(floors: number, ms = 1100) {
+  const n = Math.max(2, Math.min(10, Math.round(floors / 2.5)));
+  const span = (ms / 1000) * 0.9;
   for (let i = 0; i < n; i++) {
-    const at = 0.25 + (i * 0.8) / n;
+    // the same in-out pace as the floors (a cosine ease): close together mid-rise, spread at the ends
+    const u = (i + 0.5) / n;
+    const at = 0.1 + (span * Math.acos(1 - 2 * u)) / Math.PI;
     noise(at, 0.07, 0.07, 2200 + (i % 2) * 500, 9);
     tone(170 + (i % 3) * 18, at, 0.09, "triangle", 0.035);
+    if (i % 3 === 1) for (let k = 0; k < 4; k++) noise(at + 0.08 + k * 0.035, 0.025, 0.035, 3400, 4);
   }
+  tone(92, 0.1 + span, 0.28, "sine", 0.08);
+  noise(0.1 + span, 0.12, 0.05, 500, 2);
 }
 /** The tower passes a landmark: a clear two-note chime once it has risen. */
 export function playMilestone(at = 1) {

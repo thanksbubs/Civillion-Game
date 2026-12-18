@@ -1415,6 +1415,92 @@ main.main-play {
 .scene .dusk {
   transition: opacity var(--dur-4) var(--ease-ui);
 }
+.scene .sparks circle {
+  animation: spark var(--dur-spark) ease-out infinite;
+}
+.scene .tower-sway {
+  transform-box: view-box;
+  animation: settle var(--dur-settle) var(--ease-ui);
+}
+.scene .light-sweep {
+  animation: sweep var(--dur-sweep) var(--ease-build) both;
+}
+.scene .burst circle {
+  animation: burst var(--dur-burst) var(--ease-ui) both;
+}
+.scene .flag {
+  transform-box: view-box;
+  animation: flag-up var(--dur-4) var(--ease-pop) both;
+}
+.scene .flag-cloth {
+  transform-box: fill-box;
+  transform-origin: 0 50%;
+  animation: flap var(--dur-flag) ease-in-out infinite alternate;
+}
+/* a spark leaves the weld, falls away and dies */
+@keyframes spark {
+  0% {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1.4;
+  }
+  100% {
+    opacity: 0;
+    translate: var(--sx) var(--sy);
+    scale: 0.3;
+  }
+}
+/* a damped sway: the frame takes the new load, rocks a little and comes to rest */
+@keyframes settle {
+  14% {
+    rotate: var(--sway);
+  }
+  34% {
+    rotate: calc(-0.7 * var(--sway));
+  }
+  54% {
+    rotate: calc(0.4 * var(--sway));
+  }
+  74% {
+    rotate: calc(-0.15 * var(--sway));
+  }
+}
+@keyframes sweep {
+  from {
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    translate: 0 var(--sweep);
+  }
+}
+@keyframes burst {
+  from {
+    opacity: 1;
+    translate: 0 0;
+    scale: 0.4;
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    translate: var(--bx) calc(var(--by) + var(--s5));
+    scale: 1;
+  }
+}
+@keyframes flag-up {
+  from {
+    opacity: 0;
+    translate: 0 var(--s4);
+  }
+}
 @keyframes floor-lights {
   from {
     opacity: 0.95;
@@ -1514,14 +1600,14 @@ main.main-play {
 :root[data-motion="reduce"] .scene * {
   animation: none !important;
 }
-:root[data-motion="reduce"] .scene .floor-new {
+:root[data-motion="reduce"] .scene :is(.floor-new, .sparks, .light-sweep, .burst) {
   display: none;
 }
 @media (prefers-reduced-motion: reduce) {
   :root:not([data-motion="full"]) .scene * {
     animation: none !important;
   }
-  :root:not([data-motion="full"]) .scene .floor-new {
+  :root:not([data-motion="full"]) .scene :is(.floor-new, .sparks, .light-sweep, .burst) {
     display: none;
   }
 }
