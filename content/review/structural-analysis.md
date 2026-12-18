@@ -72,3 +72,10 @@ Verified:
 - `ana-plastic-analysis` / "Limit analysis": cut alias "limit state analysis"; limit states design is a different concept.
 
 Checked from knowledge and kept: AISC 360 Chapter C (DAM) and Appendix 7 (ELM); 0.8 stiffness reduction and τb; ASCE 7 Tables 12.3-1/12.3-2 and 12.12-1, 12.8.7, horizontal irregularity Type 5 (nonparallel systems), DE = 2/3 MCER; dates and places of Sampoong, Rana Plaza, Skyline Plaza, L'Ambiance Plaza, Hotel New World.
+
+## Obvious-answer pass review (2026-12-18)
+Skeptical-PE review of the 2 answers, 48 aliases and 3 retiers added in the obvious-answer pass.
+- `ana-indeterminate-cause` / "Construction sequence": alias "construction loads" kept after a trial cut. The prompt excludes applied loads, but without the alias the input partial-matches Temperature change [T0] ("construction" fuzzes into "thermal contraction", "loads" into "thermal loading"), which is worse. Owner follow-up: matcher fuzzy collision construction ↔ contraction.
+- Ruling, `ana-person-method`: Young (and Poisson) stay out. The prompt asks for a method, theorem or diagram; Young's modulus and Poisson's ratio are material constants. Hooke stays (T1) because Hooke's law is a named law applied directly in every linear elastic analysis, on a par with Saint-Venant's and Hamilton's principles already on the list.
+
+Checked and kept: Roof truss and Bridge truss (classification by use, like Through/Deck/Common truss); retiers Roller support, Units check and Symmetry check 1 → 2 (needed for the 5-answer tier-1 cap; the remaining tier-1 answers are at least as obvious); all other new aliases (K, L/r, out-of-plumbness, hinge, collapse, slip, soil, material, robust, truck/lane loading, fixed/hinged joints, rigid links, nonsingular); spot-checked with content:try.

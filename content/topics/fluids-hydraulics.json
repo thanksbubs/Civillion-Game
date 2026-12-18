@@ -359,7 +359,11 @@
           "aliases": [
             "pounds per square inch",
             "lb/in2",
-            "pounds/square inch"
+            "pounds/square inch",
+            "pounds per sq inch",
+            "lbs per square inch",
+            "lb per square inch",
+            "lbs/in2"
           ]
         },
         {
@@ -398,14 +402,17 @@
           "tier": 2,
           "aliases": [
             "mmHg",
-            "millimetres of mercury"
+            "millimetres of mercury",
+            "mm of mercury"
           ]
         },
         {
           "name": "Inches of mercury",
           "tier": 2,
           "aliases": [
-            "inHg"
+            "inHg",
+            "inches hg",
+            "in of mercury"
           ]
         },
         {
@@ -434,7 +441,10 @@
             "ft of water",
             "ft H2O",
             "feet of head",
-            "feet of water column"
+            "feet of water column",
+            "ft of head",
+            "ft of water column",
+            "ft wc"
           ]
         },
         {
@@ -444,7 +454,9 @@
             "m H2O",
             "meters of head",
             "metres of water",
-            "m of water"
+            "m of water",
+            "m of head",
+            "meters of water column"
           ]
         },
         {
@@ -453,7 +465,8 @@
           "aliases": [
             "inH2O",
             "inches water column",
-            "in. w.c."
+            "in. w.c.",
+            "in of water"
           ],
           "note": "Common for low pressures in HVAC ducts and gas lines."
         },
@@ -475,7 +488,8 @@
           "name": "psia",
           "tier": 3,
           "aliases": [
-            "pounds per square inch absolute"
+            "pounds per square inch absolute",
+            "psi absolute"
           ],
           "note": "Absolute pressure in psi."
         },
@@ -484,7 +498,9 @@
           "tier": 3,
           "aliases": [
             "pounds per square inch gauge",
-            "pounds per square inch gage"
+            "pounds per square inch gage",
+            "psi gauge",
+            "psi gage"
           ],
           "note": "Gage pressure in psi."
         },
@@ -651,14 +667,17 @@
             "open manometer",
             "open-ended manometer",
             "mercury manometer",
-            "water manometer"
+            "water manometer",
+            "manometer"
           ]
         },
         {
           "name": "Piezometer",
           "tier": 0,
           "aliases": [
-            "piezometer tube"
+            "piezometer tube",
+            "standpipe",
+            "open standpipe"
           ]
         },
         {
@@ -674,7 +693,11 @@
             "Bourdon pressure gauge",
             "pressure gauge",
             "pressure gage",
-            "dial pressure gauge"
+            "dial pressure gauge",
+            "gauge",
+            "gage",
+            "dial gauge",
+            "analog pressure gauge"
           ]
         },
         {
@@ -696,7 +719,12 @@
         },
         {
           "name": "Differential manometer",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "differential pressure gauge",
+            "differential gauge",
+            "dp gauge"
+          ]
         },
         {
           "name": "Inclined manometer",
@@ -712,7 +740,11 @@
           "tier": 2,
           "aliases": [
             "transducer",
-            "pressure sensor"
+            "pressure sensor",
+            "pressure transmitter",
+            "digital pressure gauge",
+            "electronic pressure gauge",
+            "digital gauge"
           ]
         },
         {
@@ -741,7 +773,8 @@
           "name": "Aneroid barometer",
           "tier": 3,
           "aliases": [
-            "aneroid"
+            "aneroid",
+            "aneroid gauge"
           ]
         },
         {
@@ -998,7 +1031,10 @@
             "polyethylene",
             "PE",
             "corrugated plastic",
-            "corrugated HDPE"
+            "corrugated HDPE",
+            "poly",
+            "poly pipe",
+            "polyethylene pipe"
           ]
         },
         {
@@ -1150,7 +1186,9 @@
             "fiberglass reinforced plastic",
             "fibreglass",
             "GRE",
-            "glass reinforced epoxy"
+            "glass reinforced epoxy",
+            "glass reinforced plastic",
+            "fiberglass pipe"
           ]
         },
         {
@@ -1789,7 +1827,9 @@
           "name": "Saint-Venant",
           "tier": 5,
           "aliases": [
-            "Barre de Saint-Venant"
+            "Barre de Saint-Venant",
+            "St Venant",
+            "de Saint-Venant"
           ],
           "note": "Saint-Venant equations for unsteady open-channel flow."
         },
@@ -2333,7 +2373,8 @@
           "tier": 5,
           "aliases": [
             "Thoma cavitation number",
-            "Thoma sigma"
+            "Thoma sigma",
+            "thoma"
           ],
           "note": "Cavitation parameter for hydraulic turbines and pumps."
         },
@@ -2555,7 +2596,9 @@
             "transit-time flowmeter",
             "Doppler flowmeter",
             "clamp-on meter",
-            "clamp-on ultrasonic"
+            "clamp-on ultrasonic",
+            "doppler",
+            "doppler meter"
           ]
         },
         {
@@ -2641,7 +2684,9 @@
           "name": "Acoustic Doppler current profiler",
           "tier": 4,
           "aliases": [
-            "ADCP"
+            "ADCP",
+            "acoustic doppler",
+            "acoustic doppler profiler"
           ],
           "note": "Standard tool for river discharge measurements."
         },
@@ -2776,7 +2821,10 @@
           "tier": 5,
           "aliases": [
             "tracer dilution",
-            "salt dilution"
+            "salt dilution",
+            "dye tracer",
+            "tracer",
+            "dye tracing"
           ],
           "note": "Discharge from how much an injected tracer is diluted."
         },
@@ -2818,7 +2866,9 @@
           "aliases": [
             "barometric pressure",
             "sea level pressure",
-            "air pressure"
+            "air pressure",
+            "atm pressure",
+            "atmospheric"
           ]
         },
         {
@@ -2831,7 +2881,11 @@
         },
         {
           "name": "Absolute pressure",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "abs pressure",
+            "absolute"
+          ]
         },
         {
           "name": "Hydrostatic pressure",
@@ -2860,7 +2914,11 @@
           "tier": 2,
           "aliases": [
             "potential head",
-            "z"
+            "z",
+            "elevation",
+            "datum head",
+            "position head",
+            "elevation head z"
           ]
         },
         {
@@ -2869,7 +2927,10 @@
         },
         {
           "name": "Dynamic pressure",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "velocity pressure"
+          ]
         },
         {
           "name": "Vacuum pressure",
@@ -4197,7 +4258,9 @@
           "aliases": [
             "gradual expansion",
             "conical diffuser",
-            "increaser"
+            "increaser",
+            "expander",
+            "pipe expander"
           ]
         },
         {
@@ -4406,7 +4469,9 @@
             "Manning roughness coefficient",
             "Manning's roughness",
             "n value",
-            "n"
+            "n",
+            "Manning's equation",
+            "Manning formula"
           ]
         },
         {
@@ -4420,7 +4485,7 @@
         },
         {
           "name": "Average velocity",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "velocity",
             "mean velocity",
@@ -4468,11 +4533,11 @@
         },
         {
           "name": "Uniform flow",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Subcritical flow",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "subcritical",
             "tranquil flow"
@@ -4480,7 +4545,7 @@
         },
         {
           "name": "Supercritical flow",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "supercritical",
             "rapid flow",
@@ -4489,11 +4554,11 @@
         },
         {
           "name": "Critical flow",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Flow area",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "area",
             "cross-sectional area",
@@ -4503,14 +4568,14 @@
         },
         {
           "name": "Trapezoidal channel",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "trapezoidal section"
           ]
         },
         {
           "name": "Rectangular channel",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "rectangular section"
           ]
@@ -5155,7 +5220,10 @@
           "aliases": [
             "Hazen-Williams",
             "C factor",
-            "Hazen-Williams C"
+            "Hazen-Williams C",
+            "C value",
+            "Hazen-Williams C factor",
+            "C coefficient"
           ]
         },
         {
@@ -5187,7 +5255,7 @@
         },
         {
           "name": "Continuity equation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "conservation of mass",
             "continuity"
@@ -5195,7 +5263,7 @@
         },
         {
           "name": "Minor loss coefficients",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "minor losses",
             "K values",
@@ -5590,6 +5658,16 @@
           "aliases": [
             "Serghides"
           ]
+        },
+        {
+          "name": "Hydraulic network model",
+          "tier": 2,
+          "aliases": [
+            "hydraulic model",
+            "hydraulic modeling",
+            "network model",
+            "water distribution model"
+          ]
         }
       ]
     },
@@ -5631,7 +5709,11 @@
             "capacity",
             "discharge",
             "Q",
-            "pump capacity"
+            "pump capacity",
+            "flow",
+            "gpm",
+            "gallons per minute",
+            "flow capacity"
           ]
         },
         {
@@ -5656,7 +5738,9 @@
           "name": "Pump efficiency",
           "tier": 1,
           "aliases": [
-            "efficiency"
+            "efficiency",
+            "efficiency curve",
+            "pump efficiency curve"
           ]
         },
         {
@@ -5690,7 +5774,9 @@
             "BHP",
             "shaft power",
             "brake power",
-            "horsepower"
+            "horsepower",
+            "brake hp",
+            "shaft horsepower"
           ]
         },
         {
@@ -5720,14 +5806,17 @@
           "name": "Pumps in series",
           "tier": 2,
           "aliases": [
-            "series pumps"
+            "series pumps",
+            "series",
+            "series operation"
           ]
         },
         {
           "name": "Pumps in parallel",
           "tier": 2,
           "aliases": [
-            "parallel pumps"
+            "parallel pumps",
+            "parallel operation"
           ]
         },
         {
@@ -5760,7 +5849,9 @@
           "tier": 2,
           "aliases": [
             "motor size",
-            "motor power"
+            "motor power",
+            "motor hp",
+            "motor rating"
           ]
         },
         {
@@ -5795,7 +5886,9 @@
             "hydraulic horsepower",
             "WHP",
             "water power",
-            "hydraulic power"
+            "hydraulic power",
+            "water hp",
+            "hydraulic hp"
           ]
         },
         {
@@ -6152,7 +6245,9 @@
           "tier": 2,
           "aliases": [
             "full-width weir",
-            "weir without end contractions"
+            "weir without end contractions",
+            "suppressed rectangular weir",
+            "suppressed"
           ]
         },
         {
@@ -6809,6 +6904,14 @@
         {
           "name": "Bendway weir",
           "tier": 5
+        },
+        {
+          "name": "Siphon spillway",
+          "tier": 3,
+          "aliases": [
+            "siphon",
+            "siphon outlet"
+          ]
         }
       ]
     },
@@ -6874,7 +6977,7 @@
         },
         {
           "name": "Reinforced concrete pipe",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "RCP"
           ]
@@ -7247,7 +7350,11 @@
           "tier": 4,
           "aliases": [
             "multi-barrel",
-            "multiple-barrel culvert"
+            "multiple-barrel culvert",
+            "twin culverts",
+            "twin barrel",
+            "double barrel",
+            "twin box culvert"
           ]
         },
         {
@@ -7447,7 +7554,8 @@
           "name": "Pitcher pump",
           "tier": 2,
           "aliases": [
-            "manual pitcher pump"
+            "manual pitcher pump",
+            "manual pump"
           ]
         },
         {
@@ -7470,7 +7578,9 @@
           "tier": 3,
           "aliases": [
             "Archimedes screw",
-            "Archimedean screw"
+            "Archimedean screw",
+            "screw",
+            "screw lift pump"
           ],
           "note": "Lifts wastewater or stormwater at low head."
         },
@@ -7488,7 +7598,9 @@
           "aliases": [
             "deep well turbine pump",
             "line shaft turbine",
-            "lineshaft pump"
+            "lineshaft pump",
+            "turbine pump",
+            "VTP"
           ],
           "note": "Multistage pump in a column, used in wells and intakes."
         },
@@ -7593,7 +7705,10 @@
           "tier": 3,
           "aliases": [
             "solids handling pump",
-            "non-clog"
+            "non-clog",
+            "sewage pump",
+            "wastewater pump",
+            "solids handling"
           ]
         },
         {
@@ -7857,12 +7972,13 @@
           "tier": 1,
           "aliases": [
             "abrasion",
-            "pipe wear"
+            "pipe wear",
+            "eroding"
           ]
         },
         {
           "name": "Clogging",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "blockage",
             "plugging",
@@ -7881,18 +7997,20 @@
             "pressure drop",
             "friction loss",
             "friction",
-            "energy loss"
+            "energy loss",
+            "pressure loss"
           ]
         },
         {
           "name": "Flooding",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Flow separation",
           "tier": 2,
           "aliases": [
-            "separation"
+            "separation",
+            "boundary layer separation"
           ]
         },
         {
@@ -7922,12 +8040,20 @@
           "tier": 2,
           "aliases": [
             "silting",
-            "sediment deposition"
+            "sediment deposition",
+            "siltation",
+            "silt buildup",
+            "sediment buildup"
           ]
         },
         {
           "name": "Corrosion",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "rust",
+            "rusting",
+            "pipe corrosion"
+          ]
         },
         {
           "name": "FOG buildup",
@@ -8023,7 +8149,10 @@
           "tier": 3,
           "aliases": [
             "pipe burst",
-            "water main break"
+            "water main break",
+            "broken pipe",
+            "pipe break",
+            "broken main"
           ]
         },
         {
@@ -8129,7 +8258,9 @@
           "name": "Eddies",
           "tier": 3,
           "aliases": [
-            "eddy currents"
+            "eddy currents",
+            "vortices",
+            "vortex"
           ]
         },
         {

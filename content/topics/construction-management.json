@@ -15,7 +15,12 @@
           "name": "Design-bid-build",
           "tier": 0,
           "aliases": [
-            "DBB"
+            "DBB",
+            "traditional delivery",
+            "traditional method",
+            "design bid build contract",
+            "general contracting",
+            "general contractor method"
           ]
         },
         {
@@ -90,7 +95,9 @@
           "name": "Unit price contract",
           "tier": 2,
           "aliases": [
-            "unit price"
+            "unit price",
+            "unit rate",
+            "unit rate contract"
           ]
         },
         {
@@ -451,6 +458,14 @@
           "aliases": [
             "master builder approach"
           ]
+        },
+        {
+          "name": "Single prime",
+          "tier": 3,
+          "aliases": [
+            "single prime contract",
+            "single-prime contracting"
+          ]
         }
       ]
     },
@@ -678,7 +693,11 @@
           "tier": 3,
           "aliases": [
             "owner-contractor agreement",
-            "form of agreement"
+            "form of agreement",
+            "signed contract",
+            "contract signing",
+            "contract execution",
+            "executed contract"
           ]
         },
         {
@@ -937,6 +956,23 @@
             "EBD"
           ],
           "note": "The low bidder's estimate backup, sealed and held for use if a dispute arises."
+        },
+        {
+          "name": "Quantity takeoff",
+          "tier": 2,
+          "aliases": [
+            "takeoff",
+            "QTO",
+            "quantity survey"
+          ]
+        },
+        {
+          "name": "Sealed bid",
+          "tier": 2,
+          "aliases": [
+            "bid submission",
+            "bid submittal"
+          ]
         }
       ]
     },
@@ -1018,7 +1054,7 @@
         },
         {
           "name": "Overhead and profit",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "OH&P",
             "O&P"
@@ -1482,21 +1518,21 @@
         },
         {
           "name": "Forward pass",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "forward"
           ]
         },
         {
           "name": "Backward pass",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "backward"
           ]
         },
         {
           "name": "Duration",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "activity duration",
             "project duration"
@@ -1504,14 +1540,14 @@
         },
         {
           "name": "Activity",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "task"
           ]
         },
         {
           "name": "Network diagram",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "network",
             "logic network",
@@ -1521,7 +1557,7 @@
         },
         {
           "name": "Relationship",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "dependency",
             "logic tie",
@@ -1878,7 +1914,10 @@
             "3-week lookahead",
             "two-week lookahead",
             "2-week lookahead",
-            "six-week lookahead"
+            "six-week lookahead",
+            "3 week schedule",
+            "three week schedule",
+            "short-term schedule"
           ]
         },
         {
@@ -2247,7 +2286,9 @@
           "name": "Cost performance index",
           "tier": 1,
           "aliases": [
-            "CPI"
+            "CPI",
+            "EV/AC",
+            "CPI = EV/AC"
           ],
           "note": "EV / AC; below 1.0 means over budget."
         },
@@ -2255,7 +2296,9 @@
           "name": "Schedule performance index",
           "tier": 1,
           "aliases": [
-            "SPI"
+            "SPI",
+            "EV/PV",
+            "SPI = EV/PV"
           ],
           "note": "EV / PV; below 1.0 means behind schedule."
         },
@@ -2325,7 +2368,9 @@
           "tier": 2,
           "aliases": [
             "EVMS",
-            "earned value management"
+            "earned value management",
+            "earned value analysis",
+            "EVA"
           ]
         },
         {
@@ -2644,7 +2689,7 @@
         },
         {
           "name": "Contract time",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "contract duration",
             "time for completion"
@@ -2652,7 +2697,7 @@
         },
         {
           "name": "Contract sum",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "contract price",
             "contract amount"
@@ -2660,7 +2705,7 @@
         },
         {
           "name": "Time extension",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "extension of time",
             "EOT"
@@ -2668,7 +2713,7 @@
         },
         {
           "name": "Insurance requirements",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "insurance",
             "insurance clause"
@@ -2676,7 +2721,7 @@
         },
         {
           "name": "Dispute resolution clause",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "dispute resolution",
             "disputes clause",
@@ -2685,7 +2730,7 @@
         },
         {
           "name": "Arbitration clause",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "arbitration",
             "binding arbitration"
@@ -3178,6 +3223,31 @@
           "aliases": [
             "owner's right to carry out work"
           ]
+        },
+        {
+          "name": "Governing law",
+          "tier": 3,
+          "aliases": [
+            "choice of law",
+            "governing law clause",
+            "choice-of-law clause"
+          ]
+        },
+        {
+          "name": "Severability",
+          "tier": 4,
+          "aliases": [
+            "severability clause"
+          ]
+        },
+        {
+          "name": "Entire agreement",
+          "tier": 4,
+          "aliases": [
+            "integration clause",
+            "merger clause",
+            "entire agreement clause"
+          ]
         }
       ]
     },
@@ -3329,7 +3399,8 @@
           "name": "Subcontractor default insurance",
           "tier": 3,
           "aliases": [
-            "SDI"
+            "SDI",
+            "Subguard"
           ],
           "note": "GC-bought alternative to bonding subs; covers the cost of a sub's default."
         },
@@ -3578,7 +3649,7 @@
         },
         {
           "name": "Contract documents",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "contract",
             "contract docs"
@@ -3586,7 +3657,7 @@
         },
         {
           "name": "Contract drawings",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "drawings",
             "plans",
@@ -3596,7 +3667,7 @@
         },
         {
           "name": "Specifications",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "specs",
             "project manual"
@@ -3610,7 +3681,9 @@
             "payment application",
             "application for payment",
             "progress payment request",
-            "AIA G702"
+            "AIA G702",
+            "invoice",
+            "progress billing"
           ]
         },
         {
@@ -3680,7 +3753,8 @@
           "name": "O&M manuals",
           "tier": 2,
           "aliases": [
-            "operation and maintenance manuals"
+            "operation and maintenance manuals",
+            "O&M"
           ]
         },
         {
@@ -4107,6 +4181,29 @@
             "AIA G706",
             "affidavit of payment"
           ]
+        },
+        {
+          "name": "Notice to proceed",
+          "tier": 2,
+          "aliases": [
+            "NTP"
+          ]
+        },
+        {
+          "name": "Purchase order",
+          "tier": 3,
+          "aliases": [
+            "PO",
+            "material purchase order"
+          ]
+        },
+        {
+          "name": "Subcontract agreement",
+          "tier": 3,
+          "aliases": [
+            "subcontract",
+            "subcontractor agreement"
+          ]
         }
       ]
     },
@@ -4177,7 +4274,7 @@
         },
         {
           "name": "Earthwork volume",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "earthwork quantity"
           ]
@@ -4188,7 +4285,7 @@
         },
         {
           "name": "Cubic yard",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "CY",
             "yardage",
@@ -4603,7 +4700,7 @@
         },
         {
           "name": "Hourly cost",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "cost per hour",
             "hourly rate",
@@ -4612,7 +4709,7 @@
         },
         {
           "name": "Unit cost",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "cost per cubic yard",
             "cost per unit",
@@ -4652,7 +4749,8 @@
             "50-minute hour",
             "operating efficiency",
             "job efficiency factor",
-            "efficiency"
+            "efficiency",
+            "50 min hour"
           ]
         },
         {
@@ -5105,7 +5203,8 @@
             "screw jacks",
             "post shores",
             "jack shores",
-            "temporary shoring"
+            "temporary shoring",
+            "temporary supports"
           ]
         },
         {
@@ -5137,7 +5236,7 @@
         },
         {
           "name": "Job trailer",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "site trailer",
             "construction trailer",
@@ -5148,11 +5247,11 @@
         },
         {
           "name": "Tower crane",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Barricades",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "traffic barricades"
           ]
@@ -5168,17 +5267,23 @@
             "MOT",
             "work zone",
             "traffic cones",
-            "cones"
+            "cones",
+            "temporary signs",
+            "temporary signage",
+            "construction signs",
+            "work zone signs"
           ]
         },
         {
           "name": "Guardrail system",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "guardrail",
             "temporary guardrail",
             "toe board",
-            "perimeter cable"
+            "perimeter cable",
+            "safety rails",
+            "safety railing"
           ]
         },
         {
@@ -5406,7 +5511,10 @@
           "tier": 3,
           "aliases": [
             "sidewalk bridge",
-            "covered walkway"
+            "covered walkway",
+            "pedestrian walkway",
+            "temporary walkway",
+            "pedestrian protection"
           ]
         },
         {
@@ -5682,6 +5790,25 @@
             "shoofly track"
           ],
           "note": "A temporary detour track or road around a work zone."
+        },
+        {
+          "name": "Temporary handrail",
+          "tier": 2,
+          "aliases": [
+            "handrail",
+            "stair rail",
+            "temporary stair rail",
+            "temp handrail"
+          ]
+        },
+        {
+          "name": "Temporary drainage",
+          "tier": 3,
+          "aliases": [
+            "temporary ditch",
+            "temporary culvert",
+            "temporary storm drainage"
+          ]
         }
       ]
     },
@@ -6419,7 +6546,10 @@
           "tier": 4,
           "aliases": [
             "zero energy certification",
-            "zero energy"
+            "zero energy",
+            "net zero energy",
+            "net zero energy certification",
+            "net zero energy building certification"
           ]
         },
         {
@@ -6647,7 +6777,11 @@
         },
         {
           "name": "Architect",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "AOR",
+            "architect of record"
+          ]
         },
         {
           "name": "Subcontractor",
@@ -6659,14 +6793,14 @@
         },
         {
           "name": "Engineer",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "consulting engineer"
           ]
         },
         {
           "name": "Laborer",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "labourer",
             "construction worker",
@@ -6675,7 +6809,7 @@
         },
         {
           "name": "Engineer of record",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "EOR",
             "design engineer"
@@ -6699,12 +6833,15 @@
           "name": "Construction manager",
           "tier": 1,
           "aliases": [
-            "CM"
+            "CM",
+            "CM at risk",
+            "CMAR",
+            "construction manager at risk"
           ]
         },
         {
           "name": "Structural engineer",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "SE",
             "structural engineer of record"
@@ -6712,14 +6849,14 @@
         },
         {
           "name": "Civil engineer",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "civil engineer of record"
           ]
         },
         {
           "name": "Design professional",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "designer",
             "design team",
@@ -6730,7 +6867,7 @@
         },
         {
           "name": "Craft worker",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "craftsman",
             "tradesman",
@@ -6742,23 +6879,23 @@
         },
         {
           "name": "Carpenter",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Electrician",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Plumber",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Ironworker",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Equipment operator",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "operator",
             "operating engineer",
@@ -7113,7 +7250,8 @@
           "name": "Insurance broker",
           "tier": 3,
           "aliases": [
-            "broker"
+            "broker",
+            "insurance agent"
           ]
         },
         {
@@ -7272,6 +7410,68 @@
             "IDM"
           ],
           "note": "AIA A201 role that rules on claims before mediation."
+        },
+        {
+          "name": "Specialty contractor",
+          "tier": 2,
+          "aliases": [
+            "mechanical contractor",
+            "electrical contractor",
+            "HVAC contractor",
+            "plumbing contractor",
+            "MEP contractor",
+            "specialty trade contractor"
+          ]
+        },
+        {
+          "name": "Mason",
+          "tier": 2,
+          "aliases": [
+            "bricklayer",
+            "brick mason",
+            "block mason"
+          ]
+        },
+        {
+          "name": "Welder",
+          "tier": 2,
+          "aliases": [
+            "certified welder"
+          ]
+        },
+        {
+          "name": "Concrete finisher",
+          "tier": 2,
+          "aliases": [
+            "cement mason",
+            "finisher",
+            "concrete worker"
+          ]
+        },
+        {
+          "name": "Painter",
+          "tier": 2
+        },
+        {
+          "name": "Roofer",
+          "tier": 2
+        },
+        {
+          "name": "Drywall installer",
+          "tier": 2,
+          "aliases": [
+            "drywaller",
+            "drywall hanger",
+            "drywall finisher",
+            "taper"
+          ]
+        },
+        {
+          "name": "Framer",
+          "tier": 2,
+          "aliases": [
+            "framing carpenter"
+          ]
         }
       ]
     },
@@ -7346,7 +7546,8 @@
           "aliases": [
             "SY",
             "sq yd",
-            "yd2"
+            "yd2",
+            "sq yds"
           ]
         },
         {
@@ -7683,7 +7884,8 @@
             "suing",
             "trial",
             "jury trial",
-            "bench trial"
+            "bench trial",
+            "litigate"
           ]
         },
         {
@@ -8292,7 +8494,7 @@
         },
         {
           "name": "Flow",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "continuous flow",
             "work flow"
@@ -8300,14 +8502,14 @@
         },
         {
           "name": "Value",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "customer value"
           ]
         },
         {
           "name": "Value-added work",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "value added",
             "VA",
@@ -8471,7 +8673,9 @@
           "name": "Constraint log",
           "tier": 3,
           "aliases": [
-            "constraint analysis"
+            "constraint analysis",
+            "constraints",
+            "constraint removal"
           ]
         },
         {
@@ -9394,6 +9598,17 @@
           "tier": 5,
           "aliases": [
             "Autodesk Assemble"
+          ]
+        },
+        {
+          "name": "Quantity takeoff",
+          "tier": 2,
+          "aliases": [
+            "QTO",
+            "takeoff",
+            "BIM takeoff",
+            "model takeoff",
+            "quantity extraction"
           ]
         }
       ]

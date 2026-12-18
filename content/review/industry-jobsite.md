@@ -134,3 +134,15 @@ Verified:
 
 ### Answer-gap pass: owner follow-ups
 - job-jobsite-hazard, "Slips and trips": added aliases "uneven ground" and "uneven surfaces" (the review moved them off Poor housekeeping).
+
+## Obvious-answer pass review (2026-12-18)
+
+Skeptical-superintendent review of the 101 answers, 153 aliases and 30 retiers added in the obvious-answer pass.
+
+- **ALIAS CUT** `job-demolition-method-equipment` / "Wrecking ball": removed "headache ball". A headache ball is the crane's overhaul ball, and it is listed as that under `job-crane-part-safety-device`; it is not a wrecking ball.
+- **ALIAS FIX** `job-ppe-jobsite-safety-measure` / "Self-retracting lifeline": removed "lifeline". A plain lifeline is a vertical (rope-grab) or horizontal lifeline, not an SRL. Without the alias, "lifeline" fuzzed to "Ring buoy", so I **added "Vertical lifeline" [T4]** with aliases "lifeline", "rope grab", "rope grab lifeline". Horizontal lifeline (T5) is unchanged.
+- **RENAME** `job-hand-power-tool` / "Auto level" → "Builder's level". A dumpy level is not automatic. The display name now covers every alias (auto level, automatic level, dumpy level).
+
+Retiers: all 30 (0→1 or 1→2) were needed to bring each prompt within the tier caps (≤4 at T0, ≤5 at T1). Every move is up one tier among answers that are equally common, so I kept all of them. The doubtful ones were Dump truck 0→1 (still T1) and Gloves 0→1 (Hard hat, vest, boots and glasses stay at T0).
+
+Checked and kept: OSHA excavation aliases (Type A 1.5 tsf, 3/4:1, and 1/2:1 for short-term ≤12 ft per Appendix B; egress at 4 ft; vibration disqualifies Type A; stop logs in 1926.651(f); vehicular traffic in 1926.651(d)); ANSI A14 ladder duty ratings (IAA 375, IA 300, I 250, II 225, III 200 lb; content:try confirms Type 1/1A/1AA/2/3 map correctly); crane aliases (RCL, ATB, Hiab, A-frame gantry); rigging (boomer, padeye/lug, clove hitch); slang (helicopter = power trowel, Visqueen, widowmaker, 100 mph tape); IFC hot-work operational permit; Washington HPA; fasteners (Lenton, GRK, rivnut, gang-nail truss plates); and the logistics, staking and permit aliases.

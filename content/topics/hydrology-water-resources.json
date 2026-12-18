@@ -15,7 +15,9 @@
           "name": "Evaporation",
           "tier": 0,
           "aliases": [
-            "vaporization"
+            "vaporization",
+            "evaporate",
+            "evaporating"
           ]
         },
         {
@@ -28,7 +30,12 @@
             "snow",
             "hail",
             "sleet",
-            "drizzle"
+            "drizzle",
+            "precip",
+            "precipitate",
+            "precipitating",
+            "raining",
+            "snowing"
           ]
         },
         {
@@ -37,37 +44,52 @@
           "aliases": [
             "cloud formation",
             "dew",
-            "dewfall"
+            "dewfall",
+            "condense",
+            "condensing"
           ]
         },
         {
           "name": "Infiltration",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "infiltrate",
+            "infiltrating"
+          ]
         },
         {
           "name": "Runoff",
           "tier": 1,
           "aliases": [
             "surface runoff",
-            "overland flow"
+            "overland flow",
+            "stormwater runoff"
           ]
         },
         {
           "name": "Transpiration",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "transpire",
+            "transpiring",
+            "plant transpiration"
+          ]
         },
         {
           "name": "Evapotranspiration",
           "tier": 2,
           "aliases": [
-            "ET"
+            "ET",
+            "evapotranspire"
           ]
         },
         {
           "name": "Percolation",
           "tier": 2,
           "aliases": [
-            "deep percolation"
+            "deep percolation",
+            "percolate",
+            "percolating"
           ]
         },
         {
@@ -75,12 +97,17 @@
           "tier": 2,
           "aliases": [
             "subsurface flow",
-            "groundwater movement"
+            "groundwater movement",
+            "groundwater"
           ]
         },
         {
           "name": "Sublimation",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "sublimate",
+            "sublimating"
+          ]
         },
         {
           "name": "Interception",
@@ -97,7 +124,9 @@
             "ice melt",
             "glacial melt",
             "glacier melt",
-            "melt"
+            "melt",
+            "melting snow",
+            "snow melting"
           ]
         },
         {
@@ -270,6 +299,17 @@
           "name": "Virga",
           "tier": 5,
           "note": "Precipitation that evaporates before reaching the ground."
+        },
+        {
+          "name": "Surface water storage",
+          "tier": 2,
+          "aliases": [
+            "collection",
+            "storage",
+            "water storage",
+            "surface storage",
+            "ocean storage"
+          ]
         }
       ]
     },
@@ -1089,7 +1129,10 @@
           "tier": 1,
           "aliases": [
             "bioretention cell",
-            "bioretention area"
+            "bioretention area",
+            "biofiltration",
+            "biofilter",
+            "bioretention basin"
           ]
         },
         {
@@ -1134,7 +1177,10 @@
           "tier": 2,
           "aliases": [
             "tree box",
-            "tree filter"
+            "tree filter",
+            "tree trench",
+            "stormwater tree trench",
+            "tree pit"
           ]
         },
         {
@@ -1719,7 +1765,8 @@
           "name": "Waters of the United States",
           "tier": 3,
           "aliases": [
-            "WOTUS"
+            "WOTUS",
+            "waters of the us"
           ]
         },
         {
@@ -1971,7 +2018,12 @@
           "aliases": [
             "arithmetic average",
             "arithmetic mean",
-            "station average"
+            "station average",
+            "simple average",
+            "average of gauges",
+            "gauge average",
+            "station mean",
+            "arithmetic average method"
           ]
         },
         {
@@ -1998,7 +2050,10 @@
           "aliases": [
             "8-inch rain gauge",
             "nonrecording gauge",
-            "NWS standard gauge"
+            "NWS standard gauge",
+            "standard gauge",
+            "standard gage",
+            "8 inch gauge"
           ]
         },
         {
@@ -2215,7 +2270,8 @@
           "tier": 5,
           "aliases": [
             "DAD analysis",
-            "DAD curves"
+            "DAD curves",
+            "depth area duration"
           ],
           "note": "Maximum average depth over areas and durations for a storm."
         },
@@ -2302,7 +2358,8 @@
           "name": "Time of concentration",
           "tier": 1,
           "aliases": [
-            "Tc"
+            "Tc",
+            "time of conc"
           ]
         },
         {
@@ -2438,7 +2495,11 @@
           "aliases": [
             "main channel slope",
             "10-85 slope",
-            "S1085"
+            "S1085",
+            "stream slope",
+            "river slope",
+            "channel gradient",
+            "stream gradient"
           ],
           "note": "Often computed between 10% and 85% of the channel length."
         },
@@ -2477,7 +2538,12 @@
           "tier": 3,
           "aliases": [
             "annual precipitation",
-            "MAP"
+            "MAP",
+            "rainfall",
+            "annual rainfall",
+            "mean annual rainfall",
+            "average annual precipitation",
+            "precipitation"
           ]
         },
         {
@@ -2599,7 +2665,10 @@
             "surface storage",
             "lakes and wetlands",
             "percent lakes",
-            "percent wetlands"
+            "percent wetlands",
+            "lakes",
+            "wetlands",
+            "ponds and lakes"
           ]
         },
         {
@@ -2703,7 +2772,8 @@
           "aliases": [
             "rational formula",
             "Q = CiA",
-            "rational"
+            "rational",
+            "CiA"
           ]
         },
         {
@@ -2769,7 +2839,8 @@
           "name": "HEC-HMS",
           "tier": 2,
           "aliases": [
-            "HMS"
+            "HMS",
+            "HECHMS"
           ]
         },
         {
@@ -2781,7 +2852,9 @@
             "Bulletin 17B",
             "Log-Pearson Type III",
             "LP3",
-            "Gumbel method"
+            "Gumbel method",
+            "log pearson type 3",
+            "LPIII"
           ]
         },
         {
@@ -2874,7 +2947,13 @@
           "aliases": [
             "gauged data",
             "stream gauging",
-            "gage records"
+            "gage records",
+            "stream gage",
+            "stream gauge",
+            "gage data",
+            "gauge data",
+            "streamflow records",
+            "stream gage data"
           ]
         },
         {
@@ -3035,6 +3114,10 @@
             "GIUH",
             "geomorphologic instantaneous unit hydrograph"
           ]
+        },
+        {
+          "name": "HydroCAD",
+          "tier": 3
         }
       ]
     },
@@ -3075,7 +3158,9 @@
             "falling limb",
             "recession curve",
             "recession",
-            "depletion curve"
+            "depletion curve",
+            "baseflow recession",
+            "recession segment"
           ]
         },
         {
@@ -3134,7 +3219,10 @@
           "aliases": [
             "effective rainfall",
             "rainfall excess",
-            "excess precipitation"
+            "excess precipitation",
+            "effective precipitation",
+            "excess rain",
+            "rainfall excess hyetograph"
           ]
         },
         {
@@ -3212,7 +3300,11 @@
         },
         {
           "name": "Design hydrograph",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "design storm hydrograph",
+            "design flood hydrograph"
+          ]
         },
         {
           "name": "Triangular unit hydrograph",
@@ -3475,14 +3567,26 @@
           "aliases": [
             "curve number",
             "CN",
-            "NRCS curve number"
+            "NRCS curve number",
+            "SCS",
+            "SCS method",
+            "NRCS",
+            "NRCS method",
+            "SCS curve number method",
+            "curve number method",
+            "SCS-CN"
           ]
         },
         {
           "name": "Double-ring infiltrometer",
           "tier": 1,
           "aliases": [
-            "double ring"
+            "double ring",
+            "infiltrometer",
+            "double ring infiltrometer test",
+            "infiltration test",
+            "field infiltration test",
+            "ring infiltrometer"
           ]
         },
         {
@@ -3952,7 +4056,10 @@
             "satellite ET",
             "SSEBop",
             "ALEXI",
-            "OpenET"
+            "OpenET",
+            "remote sensing",
+            "satellite",
+            "satellite imagery"
           ],
           "note": "Satellite energy-balance mapping of ET."
         },
@@ -4129,7 +4236,9 @@
           "name": "Return period",
           "tier": 0,
           "aliases": [
-            "recurrence interval"
+            "recurrence interval",
+            "return interval",
+            "return frequency"
           ]
         },
         {
@@ -4138,7 +4247,9 @@
           "aliases": [
             "base flood",
             "1% annual chance flood",
-            "hundred-year flood"
+            "hundred-year flood",
+            "100-yr",
+            "100 yr flood"
           ]
         },
         {
@@ -4176,15 +4287,17 @@
         },
         {
           "name": "10-year flood",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "10% annual chance flood",
-            "10-year"
+            "10-year",
+            "10 yr",
+            "10-yr flood"
           ]
         },
         {
           "name": "Levee",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "dike"
           ]
@@ -4194,14 +4307,20 @@
           "tier": 2,
           "aliases": [
             "flood insurance rate map",
-            "flood map"
+            "flood map",
+            "FEMA map",
+            "FEMA flood map",
+            "flood insurance map",
+            "FIRM panel"
           ]
         },
         {
           "name": "500-year flood",
           "tier": 2,
           "aliases": [
-            "0.2% annual chance flood"
+            "0.2% annual chance flood",
+            "500 yr",
+            "500-yr flood"
           ]
         },
         {
@@ -4279,21 +4398,27 @@
           "name": "2-year flood",
           "tier": 2,
           "aliases": [
-            "2-year"
+            "2-year",
+            "2 yr",
+            "2-yr flood"
           ]
         },
         {
           "name": "25-year flood",
           "tier": 2,
           "aliases": [
-            "25-year"
+            "25-year",
+            "25 yr",
+            "25-yr flood"
           ]
         },
         {
           "name": "50-year flood",
           "tier": 2,
           "aliases": [
-            "50-year"
+            "50-year",
+            "50 yr",
+            "50-yr flood"
           ]
         },
         {
@@ -4845,7 +4970,7 @@
         },
         {
           "name": "Hydraulic head",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "head",
             "total head",
@@ -4854,7 +4979,7 @@
         },
         {
           "name": "Water table",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "phreatic surface"
           ]
@@ -5395,7 +5520,9 @@
             "conservation storage",
             "useful storage",
             "live storage",
-            "conservation pool"
+            "conservation pool",
+            "active pool",
+            "active capacity"
           ]
         },
         {
@@ -5499,7 +5626,9 @@
           "tier": 2,
           "aliases": [
             "streamflow routing",
-            "river routing"
+            "river routing",
+            "stream routing",
+            "stream channel routing"
           ]
         },
         {
@@ -5540,7 +5669,9 @@
           "tier": 3,
           "aliases": [
             "safe yield",
-            "dependable yield"
+            "dependable yield",
+            "yield",
+            "reservoir yield"
           ]
         },
         {
@@ -5633,7 +5764,10 @@
           "tier": 3,
           "aliases": [
             "MWS",
-            "maximum pool"
+            "maximum pool",
+            "max pool",
+            "max water surface",
+            "maximum water surface elevation"
           ]
         },
         {
@@ -6423,7 +6557,10 @@
           "name": "Orifice",
           "tier": 1,
           "aliases": [
-            "low-flow orifice"
+            "low-flow orifice",
+            "water quality orifice",
+            "orifice plate",
+            "WQ orifice"
           ]
         },
         {
@@ -6472,7 +6609,10 @@
           "aliases": [
             "barrel",
             "outlet pipe",
-            "principal spillway pipe"
+            "principal spillway pipe",
+            "outflow pipe",
+            "outlet culvert",
+            "discharge pipe"
           ]
         },
         {
@@ -6520,7 +6660,11 @@
         },
         {
           "name": "Outfall",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "outfall structure",
+            "outfall pipe"
+          ]
         },
         {
           "name": "Anti-seep collar",
@@ -6550,7 +6694,9 @@
           "tier": 3,
           "note": "Flat bench above the waterline for safety and maintenance.",
           "aliases": [
-            "maintenance bench"
+            "maintenance bench",
+            "safety shelf",
+            "safety ledge"
           ]
         },
         {
@@ -6602,7 +6748,9 @@
           "tier": 3,
           "aliases": [
             "WQv",
-            "water quality pool"
+            "water quality pool",
+            "WQ volume",
+            "water quality storage"
           ]
         },
         {
@@ -7378,12 +7526,15 @@
           "name": "Suspended load",
           "tier": 0,
           "aliases": [
-            "suspended sediment"
+            "suspended sediment",
+            "suspension",
+            "suspended sediment load",
+            "suspended"
           ]
         },
         {
           "name": "Wash load",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Saltation",
@@ -7412,7 +7563,10 @@
           "name": "Deposition",
           "tier": 1,
           "aliases": [
-            "sediment deposition"
+            "sediment deposition",
+            "sedimentation",
+            "settling out",
+            "sediment settling"
           ]
         },
         {
@@ -7434,7 +7588,12 @@
         },
         {
           "name": "Aggradation",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "aggrading",
+            "bed aggradation",
+            "channel aggradation"
+          ]
         },
         {
           "name": "Degradation",
@@ -7443,7 +7602,10 @@
             "bed degradation",
             "channel incision",
             "incision",
-            "long-term degradation"
+            "long-term degradation",
+            "degrading",
+            "channel degradation",
+            "degradation scour"
           ]
         },
         {
@@ -7523,7 +7685,9 @@
           "name": "Bed shear stress",
           "tier": 2,
           "aliases": [
-            "boundary shear stress"
+            "boundary shear stress",
+            "shear stress",
+            "bottom shear stress"
           ]
         },
         {
@@ -7593,7 +7757,12 @@
         },
         {
           "name": "Total load",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "sediment load",
+            "total sediment load",
+            "total sediment discharge"
+          ]
         },
         {
           "name": "Contraction scour",
@@ -7606,7 +7775,9 @@
           "aliases": [
             "Universal Soil Loss Equation",
             "RUSLE",
-            "Revised Universal Soil Loss Equation"
+            "Revised Universal Soil Loss Equation",
+            "RUSLE2",
+            "soil loss equation"
           ],
           "note": "A = R K LS C P, for sheet and rill erosion."
         },
@@ -8451,14 +8622,17 @@
           "name": "HEC-RAS",
           "tier": 0,
           "aliases": [
-            "RAS"
+            "RAS",
+            "HECRAS",
+            "HEC RAS 2D"
           ]
         },
         {
           "name": "HEC-HMS",
           "tier": 0,
           "aliases": [
-            "HMS"
+            "HMS",
+            "HECHMS"
           ]
         },
         {
@@ -8472,7 +8646,11 @@
         },
         {
           "name": "EPANET",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "EPANET2",
+            "EPANET 2.2"
+          ]
         },
         {
           "name": "TR-55",
@@ -8565,7 +8743,8 @@
           "name": "ICPR",
           "tier": 3,
           "aliases": [
-            "Interconnected Channel and Pond Routing"
+            "Interconnected Channel and Pond Routing",
+            "ICPR4"
           ]
         },
         {

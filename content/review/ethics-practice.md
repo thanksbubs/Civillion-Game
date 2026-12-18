@@ -101,3 +101,15 @@ Reviewed 305 added answers and 155 aliases added to existing answers (plus the a
 ### Answer-gap pass: owner follow-ups
 - eth-license-credential: split "OSHA 10" off OSHA 30 card into its own answer **OSHA 10 card** [T1]; they are different Outreach cards (10-hour entry level, 30-hour supervisory).
 - eth-ethical-issue: added alias "financial interest" to Conflict of interest, since the cut "Undisclosed financial interest" left that input scoring nothing.
+
+## Obvious-answer pass review (2026-12-18)
+Reviewed the obvious-answer pass (10 answers and 53 aliases added, 2 answers moved up a tier): 0 answers cut, 0 retiered, 2 aliases moved.
+
+- `eth-nspe-code-duty` / "Truthful public statements": moved aliases "integrity" and "honesty and integrity" to "Conduct yourself honorably". Canon 3 is specifically about objective, truthful public statements. Integrity is the subject of Canon 6 (conduct honorably, responsibly, ethically, lawfully) and of Professional Obligation III.1 ("honesty and integrity"), so pointing it at the public-statements rule misattributes the duty. "honesty" stays where it was.
+- Ruling on the generous aliases:
+  - "LEED" → LEED AP: kept. On a credentials prompt "LEED" means the accreditation, and it scores the most common one (LEED Green Associate, at tier 3, still needs its own name).
+  - "OSHA" → OSHA 10 card: kept. It lands on the lower-tier card, so it never earns more than the 10-hour answer. OSHA 30 and HAZWOPER keep their own keys.
+  - "safety" → Endangering public safety, and "competence" → Working outside competence: kept. On "a type of ethical issue engineers face" each word names that issue directly.
+  - "course"/"class" → College course: kept. It is the most generic course answer and sits at tier 1, the same as Online course, so it inflates nothing.
+  - "integrity": moved, as above.
+- Checked and kept: "PS"/"PSM" (Ohio P.S.; Florida's Professional Surveyor and Mapper), "ACI Grade 1", the NICET levels, Favoritism, Insider information, Cheating, State government, Court-annexed arbitration, Online dispute resolution, Ombudsman, Contracting officer's final decision (a Contract Disputes Act step), Practicing without a license, Design report, the NSPE II.2.b seal wording, the comity forms, "termination" on Termination for cause, "nonobvious", the case-study short names, "checking"/"checks", and the indemnification aliases on Mutual indemnification (a firm does get indemnity from clients). The two tier moves (License renewal, Fee proposal 1 → 2) are fine. Seal, comity, CE/PDH, responsible charge, board and PE remain at tiers 0–1.

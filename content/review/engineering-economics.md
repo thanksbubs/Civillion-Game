@@ -67,3 +67,10 @@ Reviewed 446 added answers and 170 aliases added to existing answers (plus the a
 - `eco-replacement-analysis` / "Keep-or-replace decision": cut alias "retain". Bare word too vague to award the answer.
 - `eco-replacement-analysis` / "Keep-or-replace decision": cut alias "replace". Bare word too vague to award the answer.
 - `eco-financial-statement-term` / "Extraordinary items": note set to "Eliminated from US GAAP by FASB ASU 2015-01; still seen in older statements." Concept removed from US GAAP in 2015; note added so it is not read as current.
+
+## Obvious-answer pass review (2026-12-18)
+Reviewed the obvious-answer pass (21 aliases added, 29 answers moved up a tier): 0 answers cut, 0 retiered, 2 aliases cut.
+
+- `eco-cost-estimating-term` / "RSMeans": cut alias "means". The matcher stems it to "mean", so a stray statistics word scored RSMeans at tier 2. "Means data", "RS Means data" and "Means cost data" stay.
+- `eco-infrastructure-financing-source` / "Developer contributions": cut alias "developer fees". In common use (California's school "developer fees", for example) these are statutory impact fees, which have their own answer ("Impact fees"), so the alias pointed to the wrong answer.
+- Checked and kept: "energy", "single sum", "principal and interest"/"P&I", "minimum acceptable rate of return" (used alongside "attractive"), "simple", "RS Means data", "Means cost data", bond "interest" (a bond's interest is its coupon payment), "munis", "profit" (net profit, since Gross profit has its own key), "income tax"/"taxes", and the value index forms. All 29 tier moves are fine. Principal, interest, mortgage and interest rate (tier 0), plus lender, borrower, down payment, amortization and APR (tier 1), still cover what nearly everyone says for loans. The other prompts' tier 0–1 sets are unchanged.

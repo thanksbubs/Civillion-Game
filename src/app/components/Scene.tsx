@@ -114,7 +114,7 @@ function rng(seed: number) {
 const f1 = (n: number) => Math.round(n * 10) / 10;
 
 /** Background city, stars and clouds. Depends only on the size, so it is drawn once per resize. */
-const Backdrop = memo(function Backdrop({
+export const Backdrop = memo(function Backdrop({
   w,
   groundY,
   uid,

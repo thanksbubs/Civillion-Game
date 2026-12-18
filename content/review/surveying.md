@@ -75,3 +75,15 @@ Reviewed 506 added answers and 239 added aliases: 41 answers cut (4 of them fold
 
 ### Answer-gap pass: owner follow-ups
 - sur-errors, "Human error": alias "personalerror" corrected to "personal error" (missing space).
+
+## Obvious-answer pass review (2026-12-18)
+
+Reviewed 15 added answers, 71 added aliases and 26 retiers (Point cloud and Ground control point 0 → 1, the rest 1 → 2). 3 answers cut, 0 retiers, 2 alias cuts.
+
+- sur-datums, "Geoid" and "Ellipsoid": cut. Ruling: the prompt asks for a datum. A geoid model (GEOID18) and a reference ellipsoid (GRS 80) are reference surfaces that datums are built on or used with, not datums; a PLS would mark them wrong. NAPGD2022 and NAD 83 already cover the datums themselves.
+- sur-photogrammetry, "Photogrammetric contours" (aliases "contours", "contour lines"): cut again. The December answer-gap review cut "Contours" here as a generic topographic product; it belongs on sur-topo-contours, which has it.
+- sur-datums, "IGS08" alias "IGS": cut. IGS is the International GNSS Service (an organization), not a frame; "IGS frame", "IGS14", "IGS20" stay.
+- sur-staking, "Swing ties" alias "ties": cut. A generic word should not earn a tier-5 answer; "reference ties" stays.
+- Kept "TIN" on sur-photogrammetry, reversing the December cut: a TIN is a standard lidar/photogrammetric surface model, a peer of DEM, DSM, DTM, Mesh and Breaklines already on the prompt.
+- Kept "Boundary line agreement", reversing the December cut: a written, recorded boundary line agreement is a different instrument from the parol (oral) agreement doctrine in "Parol agreement".
+- Checked and kept: Measured dimension (its "record vs measured" aliases stay; without them "record and measured" partially matched Record of survey), Aliquot part, Estoppel, Erosion, Abstract of title, Preliminary and Building survey, Gerardus Mercator (surveyed Lorraine in 1564), Double parallel distance, Cross section, the other added aliases (ALTA/ACSM, Disto, IFS, C factor, lat/dep, WGS 84 as geographic CRS, Hotine, code phase, carsonite, cast iron box, mound and pits, 2009 Manual), and the 26 retiers (forced by the tier-0/1 caps; none moved down). Spot-checked with content:try.

@@ -62,3 +62,12 @@ Checked from knowledge and kept: AISC 360 J4.1, ACI 0.80/0.85 Po, r = 0.30h, εt
 
 ### Answer-gap pass: owner follow-ups
 - des-term-aci-beam-flexure: moved "As" to Area of tension steel. The old alias "A's" on Compression steel normalizes to "as", so typing As (the commonest ACI symbol) scored Compression steel [T4]. Compression steel keeps "As prime".
+
+## Obvious-answer pass review (2026-12-18)
+Skeptical-PE review of the 4 answers, 45 aliases and 15 retiers added in the obvious-answer pass.
+- `des-term-aci-beam-flexure` / "Design moment strength": cut alias "design moment"; in practice "design moment" usually means the demand Mu, so it would score the wrong answer.
+- `des-type-bridge` / "Culvert": note reworded to the NBIS definition (more than 20 ft of opening measured along the roadway centerline).
+- Ruling, Culvert (T3) kept: NBIS (23 CFR 650) inventories culverts over 20 ft as bridges and the NBI coding guide lists Culvert as a main-span structure type; inspectors call them bridge-class culverts.
+- Ruling, ACI flexure: fy at T2 with f'c at T1 is fine. The tier-1 cap forced one out, and f'c is the term the stress block is built on and the one more often typed; no swap.
+
+Checked and kept: Concrete bridge and Steel bridge (by material, matching Timber bridge at T2), Slip-critical bolt (RCSC joint type; T2 above Pretensioned bolt at T3 since it is better known), all 15 retiers (each moves an answer out of an over-cap tier 0 or tier 1 and the remaining low-tier answers are the more common ones), and the other new aliases (shear wall on SPSW, since the prompt already says steel and "steel shear wall" core-matches it anyway; WUF, PT, MRF, WWM, 2x4 family, ladder/Dur-O-Wal, net section, critical section at d); spot-checked with content:try.

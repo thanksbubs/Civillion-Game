@@ -400,7 +400,8 @@
             "utility cost",
             "utilities",
             "fuel",
-            "fuel cost"
+            "fuel cost",
+            "energy"
           ]
         },
         {
@@ -783,7 +784,7 @@
         },
         {
           "name": "Operating cost",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "operating expense",
             "opex",
@@ -792,7 +793,7 @@
         },
         {
           "name": "Total cost",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "First cost",
@@ -1069,7 +1070,8 @@
             "P/F",
             "F/P",
             "(P/F, i, n)",
-            "(F/P, i, n)"
+            "(F/P, i, n)",
+            "single sum"
           ]
         },
         {
@@ -1311,14 +1313,14 @@
         },
         {
           "name": "Lender",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "creditor"
           ]
         },
         {
           "name": "Borrower",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "debtor"
           ]
@@ -1345,7 +1347,7 @@
         },
         {
           "name": "Loan term",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "length of loan",
             "term"
@@ -1353,47 +1355,50 @@
         },
         {
           "name": "Monthly payment",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "payment",
-            "loan payment"
+            "loan payment",
+            "principal and interest",
+            "P&I",
+            "P&I payment"
           ]
         },
         {
           "name": "Simple interest",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Compound interest",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "compounding"
           ]
         },
         {
           "name": "30-year mortgage",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "30 year fixed"
           ]
         },
         {
           "name": "15-year mortgage",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "15 year fixed"
           ]
         },
         {
           "name": "Auto loan",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "car loan"
           ]
         },
         {
           "name": "Debt",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "indebtedness"
           ]
@@ -2001,7 +2006,7 @@
         },
         {
           "name": "A/F",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "(A/F, i, n)",
             "sinking fund factor",
@@ -2322,7 +2327,7 @@
         },
         {
           "name": "Depreciation expense",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "depreciation deduction",
             "annual depreciation",
@@ -2331,7 +2336,7 @@
         },
         {
           "name": "Accelerated depreciation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "accelerated"
           ]
@@ -2649,7 +2654,8 @@
           "name": "MARR",
           "tier": 0,
           "aliases": [
-            "minimum attractive rate of return"
+            "minimum attractive rate of return",
+            "minimum acceptable rate of return"
           ]
         },
         {
@@ -2690,7 +2696,8 @@
           "name": "Simple interest",
           "tier": 1,
           "aliases": [
-            "simple interest rate"
+            "simple interest rate",
+            "simple"
           ]
         },
         {
@@ -3862,7 +3869,7 @@
         },
         {
           "name": "Net present value",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "NPV",
             "net present worth"
@@ -3870,7 +3877,7 @@
         },
         {
           "name": "Initial cost",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "first cost",
             "capital cost",
@@ -4774,7 +4781,7 @@
         },
         {
           "name": "Markup",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "OH&P",
             "overhead and profit"
@@ -4782,7 +4789,7 @@
         },
         {
           "name": "Quantity takeoff",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "takeoff",
             "QTO"
@@ -4790,7 +4797,7 @@
         },
         {
           "name": "Order-of-magnitude estimate",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "ROM",
             "rough order of magnitude",
@@ -4892,7 +4899,9 @@
           "name": "RSMeans",
           "tier": 2,
           "aliases": [
-            "Means data"
+            "Means data",
+            "RS Means data",
+            "Means cost data"
           ]
         },
         {
@@ -5276,7 +5285,7 @@
         },
         {
           "name": "First cost",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "initial cost",
             "purchase price",
@@ -5373,7 +5382,8 @@
           "tier": 2,
           "aliases": [
             "interest rate",
-            "minimum attractive rate of return"
+            "minimum attractive rate of return",
+            "minimum acceptable rate of return"
           ]
         },
         {
@@ -5607,7 +5617,8 @@
           "tier": 1,
           "aliases": [
             "coupon payment",
-            "bond interest"
+            "bond interest",
+            "interest"
           ]
         },
         {
@@ -5615,7 +5626,8 @@
           "tier": 1,
           "aliases": [
             "muni",
-            "muni bond"
+            "muni bond",
+            "munis"
           ]
         },
         {
@@ -5627,7 +5639,7 @@
         },
         {
           "name": "Bondholder",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "investor"
           ]
@@ -6122,14 +6134,14 @@
         },
         {
           "name": "Property taxes",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "ad valorem tax"
           ]
         },
         {
           "name": "State funds",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "state funding",
             "state budget"
@@ -6137,7 +6149,7 @@
         },
         {
           "name": "Local funds",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "local funding",
             "local match",
@@ -6147,7 +6159,7 @@
         },
         {
           "name": "Debt financing",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "debt",
             "borrowing"
@@ -6698,7 +6710,7 @@
         },
         {
           "name": "Net income",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "net profit",
             "net earnings"
@@ -7174,7 +7186,8 @@
           "aliases": [
             "net profit",
             "bottom line",
-            "earnings"
+            "earnings",
+            "profit"
           ]
         },
         {
@@ -7197,7 +7210,7 @@
         },
         {
           "name": "Depreciation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "depreciation expense"
           ]
@@ -7347,7 +7360,10 @@
           "name": "Income tax expense",
           "tier": 3,
           "aliases": [
-            "tax expense"
+            "tax expense",
+            "income tax",
+            "taxes",
+            "provision for income taxes"
           ]
         },
         {
@@ -7693,7 +7709,7 @@
         },
         {
           "name": "VE study",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "VE workshop",
             "value engineering study",
@@ -7847,7 +7863,10 @@
           "tier": 3,
           "aliases": [
             "value equals function over cost",
-            "V = F/C"
+            "V = F/C",
+            "value = function/cost",
+            "function/cost",
+            "value equals function divided by cost"
           ],
           "note": "Value = function (or worth) divided by cost."
         },

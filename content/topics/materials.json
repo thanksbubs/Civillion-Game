@@ -378,6 +378,15 @@
             "CarbonCure"
           ],
           "note": "CO2 injected into fresh concrete during mixing mineralizes as calcium carbonate."
+        },
+        {
+          "name": "Entrained air",
+          "tier": 2,
+          "aliases": [
+            "air",
+            "air voids"
+          ],
+          "note": "Entrained air is a designed part of the mix volume, typically 4 to 8% in air-entrained concrete."
         }
       ]
     },
@@ -518,7 +527,10 @@
           "tier": 2,
           "aliases": [
             "normalweight",
-            "NWC"
+            "NWC",
+            "normal concrete",
+            "regular concrete",
+            "conventional concrete"
           ],
           "note": "Ordinary-density concrete, about 145-150 pcf; the default in ACI 318."
         },
@@ -853,6 +865,23 @@
             "centrifugal concrete"
           ],
           "note": "Spun in a rotating mold; poles, piles and pipe."
+        },
+        {
+          "name": "Polished concrete",
+          "tier": 3,
+          "aliases": [
+            "ground and polished concrete",
+            "polished concrete floor"
+          ]
+        },
+        {
+          "name": "Pumped concrete",
+          "tier": 3,
+          "aliases": [
+            "pump mix",
+            "pumpable concrete",
+            "pump concrete"
+          ]
         }
       ]
     },
@@ -875,7 +904,11 @@
             "water-cementitious ratio",
             "w/cm",
             "Abrams law",
-            "water content"
+            "water content",
+            "too much water",
+            "amount of water",
+            "excess water",
+            "water"
           ]
         },
         {
@@ -894,7 +927,8 @@
             "concrete age",
             "curing time",
             "days of curing",
-            "cure time"
+            "cure time",
+            "time"
           ]
         },
         {
@@ -912,7 +946,8 @@
           "tier": 1,
           "aliases": [
             "amount of cement",
-            "cement factor"
+            "cement factor",
+            "cement"
           ]
         },
         {
@@ -956,7 +991,9 @@
           "tier": 2,
           "aliases": [
             "aggregate quality",
-            "aggregate type"
+            "aggregate type",
+            "aggregate",
+            "aggregate properties"
           ]
         },
         {
@@ -967,7 +1004,8 @@
             "fly ash",
             "slag",
             "silica fume",
-            "pozzolans"
+            "pozzolans",
+            "SCMs"
           ]
         },
         {
@@ -994,7 +1032,8 @@
           "tier": 3,
           "aliases": [
             "void content",
-            "capillary porosity"
+            "capillary porosity",
+            "voids"
           ]
         },
         {
@@ -1231,7 +1270,8 @@
             "Type 1",
             "ordinary portland cement",
             "OPC",
-            "general purpose cement"
+            "general purpose cement",
+            "portland cement"
           ]
         },
         {
@@ -1503,6 +1543,16 @@
             "rapid setting cement"
           ],
           "note": "Fast-setting hydraulic cements for repairs (ASTM C1600)."
+        },
+        {
+          "name": "Blended cement",
+          "tier": 2,
+          "aliases": [
+            "blended hydraulic cement",
+            "ASTM C595",
+            "C595"
+          ],
+          "note": "ASTM C595 blended hydraulic cements: Types IL, IS, IP and IT"
         }
       ]
     },
@@ -1534,7 +1584,8 @@
             "f'c",
             "ASTM C39",
             "cube test",
-            "cube strength"
+            "cube strength",
+            "strength"
           ]
         },
         {
@@ -1580,7 +1631,9 @@
             "beam test",
             "third-point loading",
             "MOR",
-            "beam break"
+            "beam break",
+            "flexure test",
+            "flexural test"
           ]
         },
         {
@@ -1909,6 +1962,16 @@
             "sieve segregation"
           ],
           "note": "Mass of SCC mortar that passes through a sieve; a segregation index."
+        },
+        {
+          "name": "Maturity method",
+          "tier": 3,
+          "aliases": [
+            "maturity",
+            "maturity meter",
+            "ASTM C1074"
+          ],
+          "note": "Estimates in-place strength from temperature history (ASTM C1074)"
         }
       ]
     },
@@ -1943,7 +2006,10 @@
           "aliases": [
             "corrosion",
             "rust",
-            "reinforcement corrosion"
+            "reinforcement corrosion",
+            "corroding rebar",
+            "corroded rebar",
+            "rusting rebar"
           ]
         },
         {
@@ -1981,7 +2047,8 @@
           "tier": 2,
           "aliases": [
             "thermal stress",
-            "temperature change"
+            "temperature change",
+            "temperature"
           ]
         },
         {
@@ -2004,7 +2071,9 @@
             "chloride attack",
             "chloride ingress",
             "salt",
-            "salt damage"
+            "salt damage",
+            "chloride induced corrosion",
+            "chloride contamination"
           ]
         },
         {
@@ -2368,7 +2437,8 @@
             "C4AF",
             "ferrite",
             "aluminoferrite",
-            "brownmillerite"
+            "brownmillerite",
+            "celite"
           ]
         },
         {
@@ -2642,7 +2712,10 @@
           "aliases": [
             "max aggregate size",
             "MSA",
-            "maximum size"
+            "maximum size",
+            "size",
+            "aggregate size",
+            "particle size"
           ]
         },
         {
@@ -2683,7 +2756,9 @@
           "aliases": [
             "shape",
             "angularity",
-            "roundness"
+            "roundness",
+            "angular",
+            "rounded"
           ]
         },
         {
@@ -2708,7 +2783,8 @@
           "tier": 2,
           "aliases": [
             "sodium sulfate soundness",
-            "magnesium sulfate soundness"
+            "magnesium sulfate soundness",
+            "durability"
           ]
         },
         {
@@ -3000,7 +3076,9 @@
           "name": "Austenite",
           "tier": 1,
           "aliases": [
-            "gamma iron"
+            "gamma iron",
+            "austenitizing",
+            "austenitize"
           ]
         },
         {
@@ -3399,6 +3477,38 @@
             "delta iron"
           ],
           "note": "High-temperature ferrite; matters in stainless welds."
+        },
+        {
+          "name": "Hardening",
+          "tier": 2,
+          "aliases": [
+            "through hardening",
+            "quench hardening"
+          ]
+        },
+        {
+          "name": "Preheating",
+          "tier": 3,
+          "aliases": [
+            "preheat",
+            "weld preheat"
+          ]
+        },
+        {
+          "name": "Postweld heat treatment",
+          "tier": 3,
+          "aliases": [
+            "PWHT"
+          ]
+        },
+        {
+          "name": "Eutectic",
+          "tier": 3,
+          "aliases": [
+            "eutectic point",
+            "eutectic reaction"
+          ],
+          "note": "4.3% C on the iron-carbon diagram (ledeburite), distinct from the 0.76% C eutectoid"
         }
       ]
     },
@@ -3430,7 +3540,8 @@
           "name": "Chromium",
           "tier": 1,
           "aliases": [
-            "Cr"
+            "Cr",
+            "chrome"
           ]
         },
         {
@@ -3652,7 +3763,10 @@
           "aliases": [
             "hot-dip galvanizing",
             "galvanized",
-            "zinc coating"
+            "zinc coating",
+            "sacrificial coating",
+            "zinc",
+            "hot dip galvanized"
           ]
         },
         {
@@ -3661,7 +3775,8 @@
           "aliases": [
             "painting",
             "coating",
-            "protective coating"
+            "protective coating",
+            "primer"
           ]
         },
         {
@@ -3676,7 +3791,10 @@
           "name": "Uniform corrosion",
           "tier": 1,
           "aliases": [
-            "general corrosion"
+            "general corrosion",
+            "rust",
+            "rusting",
+            "general rusting"
           ]
         },
         {
@@ -3730,7 +3848,9 @@
             "green rebar",
             "fusion-bonded epoxy",
             "FBE",
-            "fusion bonded epoxy coating"
+            "fusion bonded epoxy coating",
+            "epoxy",
+            "epoxy coated"
           ]
         },
         {
@@ -4030,7 +4150,8 @@
           "name": "Density",
           "tier": 0,
           "aliases": [
-            "unit weight"
+            "unit weight",
+            "weight"
           ]
         },
         {
@@ -4056,7 +4177,8 @@
           "tier": 1,
           "aliases": [
             "shrinkage and swelling",
-            "dimensional change"
+            "dimensional change",
+            "dimensional stability"
           ]
         },
         {
@@ -4065,7 +4187,8 @@
           "aliases": [
             "MOR",
             "bending strength",
-            "flexural strength"
+            "flexural strength",
+            "bending"
           ]
         },
         {
@@ -4098,7 +4221,8 @@
           "tier": 2,
           "aliases": [
             "shear strength parallel to grain",
-            "horizontal shear"
+            "horizontal shear",
+            "shear strength"
           ]
         },
         {
@@ -4132,7 +4256,9 @@
           "aliases": [
             "anisotropic",
             "orthotropic",
-            "orthotropy"
+            "orthotropy",
+            "grain direction",
+            "grain orientation"
           ]
         },
         {
@@ -4689,14 +4815,16 @@
           "tier": 1,
           "aliases": [
             "checking",
-            "surface check"
+            "surface check",
+            "crack"
           ]
         },
         {
           "name": "Bow",
           "tier": 1,
           "aliases": [
-            "bowing"
+            "bowing",
+            "bowed"
           ]
         },
         {
@@ -4746,7 +4874,9 @@
             "rot",
             "fungal decay",
             "dry rot",
-            "wet rot"
+            "wet rot",
+            "fungus",
+            "fungi"
           ]
         },
         {
@@ -4757,7 +4887,10 @@
             "wormholes",
             "insect holes",
             "borer holes",
-            "grub holes"
+            "grub holes",
+            "bug holes",
+            "bug damage",
+            "termites"
           ]
         },
         {
@@ -5092,7 +5225,10 @@
           "tier": 3,
           "aliases": [
             "thermally modified wood",
-            "thermowood"
+            "thermowood",
+            "heat treatment",
+            "heat treated",
+            "heat treated wood"
           ],
           "note": "High-temperature treatment that cuts moisture uptake and improves decay resistance."
         },
@@ -5264,6 +5400,23 @@
             "tributyltin oxide"
           ],
           "note": "Former light organic solvent preservative."
+        },
+        {
+          "name": "Waterborne preservative",
+          "tier": 3,
+          "aliases": [
+            "water borne",
+            "water-based preservative"
+          ]
+        },
+        {
+          "name": "Oil-borne preservative",
+          "tier": 3,
+          "aliases": [
+            "oil borne",
+            "oil-type preservative",
+            "oil-based preservative"
+          ]
         }
       ]
     },
@@ -5282,7 +5435,8 @@
           "tier": 0,
           "aliases": [
             "pouring",
-            "pour"
+            "pour",
+            "placement"
           ]
         },
         {
@@ -5366,7 +5520,9 @@
             "fogging",
             "misting",
             "sprinkling",
-            "water curing"
+            "water curing",
+            "fog spray",
+            "fog misting"
           ]
         },
         {
@@ -5400,7 +5556,8 @@
             "joint cutting",
             "grooving",
             "early entry saw",
-            "Soff-Cut"
+            "Soff-Cut",
+            "sawcut"
           ]
         },
         {
@@ -5716,7 +5873,8 @@
             "RC cutback",
             "RC-70",
             "RC-250",
-            "RC"
+            "RC",
+            "rapid cure"
           ]
         },
         {
@@ -5728,7 +5886,8 @@
             "MC-30",
             "MC-70",
             "MC-250",
-            "MC"
+            "MC",
+            "medium cure"
           ]
         },
         {
@@ -5738,7 +5897,8 @@
             "slow curing",
             "SC cutback",
             "road oil",
-            "SC"
+            "SC",
+            "slow cure"
           ]
         },
         {
@@ -6002,7 +6162,9 @@
             "Marshall test",
             "Marshall stability",
             "Marshall",
-            "Marshall flow"
+            "Marshall flow",
+            "flow",
+            "stability"
           ]
         },
         {
@@ -6438,7 +6600,8 @@
             "Va",
             "VTM",
             "voids in total mix",
-            "percent air voids"
+            "percent air voids",
+            "voids"
           ]
         },
         {
@@ -6453,7 +6616,9 @@
           "tier": 0,
           "aliases": [
             "VFA",
-            "voids filled with binder"
+            "voids filled with binder",
+            "VFB",
+            "voids filled with bitumen"
           ]
         },
         {
@@ -6509,7 +6674,8 @@
           "aliases": [
             "Gmb",
             "bulk specific gravity of the mix",
-            "bulk specific gravity"
+            "bulk specific gravity",
+            "density"
           ]
         },
         {
@@ -6577,7 +6743,8 @@
           "name": "Marshall flow",
           "tier": 2,
           "aliases": [
-            "flow value"
+            "flow value",
+            "flow"
           ]
         },
         {

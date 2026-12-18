@@ -60,7 +60,10 @@
             "aggregate base course",
             "ABC",
             "graded aggregate base",
-            "GAB"
+            "GAB",
+            "crushed rock base",
+            "rock base",
+            "road base"
           ]
         },
         {
@@ -554,7 +557,10 @@
             "striping",
             "lane lines",
             "transverse markings",
-            "longitudinal markings"
+            "longitudinal markings",
+            "markings",
+            "paint lines",
+            "road paint"
           ]
         },
         {
@@ -651,7 +657,10 @@
           "aliases": [
             "crossing gate",
             "gate arm",
-            "grade crossing gate"
+            "grade crossing gate",
+            "gates",
+            "railroad gates",
+            "railroad crossing arm"
           ]
         },
         {
@@ -1104,6 +1113,14 @@
             "gore area markings"
           ],
           "note": "Chevron or diagonal markings in the gore of a ramp split."
+        },
+        {
+          "name": "Channelizing device",
+          "tier": 2,
+          "aliases": [
+            "channelizer",
+            "channelization devices"
+          ]
         }
       ]
     },
@@ -1127,7 +1144,7 @@
         },
         {
           "name": "Freeway",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "motorway",
             "controlled-access highway",
@@ -1476,7 +1493,11 @@
         },
         {
           "name": "Speed hump",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "road hump",
+            "humps"
+          ]
         },
         {
           "name": "Neighborhood traffic circle",
@@ -1507,7 +1528,7 @@
         },
         {
           "name": "Curb extension",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "bulb-out",
             "bump-out",
@@ -1785,7 +1806,8 @@
             "signal control",
             "signalized",
             "signal",
-            "traffic light"
+            "traffic light",
+            "stoplight"
           ]
         },
         {
@@ -2036,7 +2058,10 @@
           "aliases": [
             "flashing red beacon",
             "overhead flashing beacon",
-            "four-way flashing red"
+            "four-way flashing red",
+            "flashing yellow beacon",
+            "flashing red",
+            "flashing beacon"
           ],
           "note": "Flashing beacon over the intersection, red for stop control."
         },
@@ -2073,6 +2098,15 @@
             "signal-controlled roundabout"
           ],
           "note": "Signals at the entries of a large roundabout; common in the UK."
+        },
+        {
+          "name": "Unsignalized intersection",
+          "tier": 1,
+          "aliases": [
+            "unsignalized",
+            "stop-controlled intersection",
+            "stop controlled"
+          ]
         }
       ]
     },
@@ -2129,7 +2163,7 @@
         },
         {
           "name": "Spacing",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "space headway"
           ]
@@ -2155,7 +2189,10 @@
           "name": "Free-flow speed",
           "tier": 1,
           "aliases": [
-            "FFS"
+            "FFS",
+            "vf",
+            "uf",
+            "free flow"
           ]
         },
         {
@@ -2167,16 +2204,19 @@
         },
         {
           "name": "Hourly volume",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "vehicles per hour",
             "vph",
-            "veh/h"
+            "veh/h",
+            "vplph",
+            "vphpl",
+            "veh/h/ln"
           ]
         },
         {
           "name": "Traffic count",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "counts",
             "vehicle count"
@@ -2186,7 +2226,10 @@
           "name": "ADT",
           "tier": 2,
           "aliases": [
-            "average daily traffic"
+            "average daily traffic",
+            "vpd",
+            "veh/day",
+            "vehicles per day"
           ]
         },
         {
@@ -2549,7 +2592,10 @@
         },
         {
           "name": "Capacity",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "base capacity"
+          ]
         },
         {
           "name": "Free-flow speed",
@@ -2572,16 +2618,22 @@
             "saturation flow",
             "base saturation flow rate",
             "1900 pc/h/ln",
-            "s0"
+            "s0",
+            "pcphgpl"
           ]
         },
         {
           "name": "Flow rate",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "pc/h/ln",
             "pc/h",
-            "15-minute flow rate"
+            "15-minute flow rate",
+            "pcphpl",
+            "passenger cars per hour per lane",
+            "flow",
+            "pcph",
+            "pc/hr"
           ]
         },
         {
@@ -2955,7 +3007,9 @@
           "name": "Back of queue",
           "tier": 4,
           "aliases": [
-            "queue length"
+            "queue length",
+            "queue",
+            "queuing"
           ]
         },
         {
@@ -3240,7 +3294,9 @@
           "aliases": [
             "actuated",
             "fully actuated",
-            "semi-actuated"
+            "semi-actuated",
+            "actuation",
+            "vehicle actuated"
           ]
         },
         {
@@ -3417,7 +3473,11 @@
             "vehicle extension",
             "gap time",
             "unit extension",
-            "green extension"
+            "green extension",
+            "gap",
+            "max gap",
+            "maximum gap",
+            "allowable gap"
           ],
           "note": "Green added per detector actuation."
         },
@@ -3435,7 +3495,8 @@
           "tier": 3,
           "aliases": [
             "railroad preemption",
-            "emergency vehicle preemption"
+            "emergency vehicle preemption",
+            "preempt"
           ],
           "note": "Overrides normal operation for trains or emergency vehicles."
         },
@@ -3701,7 +3762,7 @@
         },
         {
           "name": "Tangent grade",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "grade",
             "g1",
@@ -3720,7 +3781,7 @@
         },
         {
           "name": "Simple curve",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "circular curve",
             "simple circular curve",
@@ -3750,7 +3811,8 @@
             "intersection angle",
             "central angle",
             "delta",
-            "I"
+            "I",
+            "deflection"
           ]
         },
         {
@@ -4841,6 +4903,14 @@
         {
           "name": "Sulfate attack",
           "tier": 5
+        },
+        {
+          "name": "Cracking",
+          "tier": 0,
+          "aliases": [
+            "cracks",
+            "pavement cracking"
+          ]
         }
       ]
     },
@@ -4900,7 +4970,7 @@
         },
         {
           "name": "Design life",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "design period",
             "analysis period",
@@ -4929,7 +4999,7 @@
         },
         {
           "name": "Subgrade strength",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "subgrade support",
             "subgrade"
@@ -4974,7 +5044,8 @@
             "m3",
             "drainage factor",
             "m",
-            "mi"
+            "mi",
+            "Cd"
           ]
         },
         {
@@ -5050,7 +5121,8 @@
             "AADTT",
             "percent trucks",
             "truck volume",
-            "ADTT"
+            "ADTT",
+            "trucks"
           ]
         },
         {
@@ -5924,11 +5996,19 @@
       "answers": [
         {
           "name": "Trip generation",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "trip gen",
+            "generation"
+          ]
         },
         {
           "name": "Trip distribution",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "distribution",
+            "trip dist"
+          ]
         },
         {
           "name": "Mode choice",
@@ -5946,7 +6026,9 @@
           "aliases": [
             "traffic assignment",
             "route assignment",
-            "route choice"
+            "route choice",
+            "assignment",
+            "network assignment"
           ]
         },
         {
@@ -5982,7 +6064,9 @@
           "tier": 2,
           "aliases": [
             "O-D matrix",
-            "trip table"
+            "trip table",
+            "OD table",
+            "origin destination table"
           ]
         },
         {
@@ -6054,7 +6138,9 @@
           "aliases": [
             "Wardrop's first principle",
             "Wardrop equilibrium",
-            "UE"
+            "UE",
+            "equilibrium assignment",
+            "user equilibrium assignment"
           ]
         },
         {
@@ -6429,6 +6515,13 @@
           "aliases": [
             "probit"
           ]
+        },
+        {
+          "name": "Desire lines",
+          "tier": 3,
+          "aliases": [
+            "desire line diagram"
+          ]
         }
       ]
     },
@@ -6734,7 +6827,10 @@
           "tier": 0,
           "aliases": [
             "fatality",
-            "fatal"
+            "fatal",
+            "deaths",
+            "traffic deaths",
+            "traffic fatalities"
           ]
         },
         {
@@ -6743,7 +6839,9 @@
           "aliases": [
             "T-bone",
             "broadside",
-            "right-angle crash"
+            "right-angle crash",
+            "angle",
+            "angle collision"
           ]
         },
         {
@@ -6755,7 +6853,7 @@
         },
         {
           "name": "Run-off-road crash",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "ROR",
             "run off road",
@@ -6773,7 +6871,7 @@
         },
         {
           "name": "Serious injury crash",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "serious injury",
             "suspected serious injury"
@@ -6788,14 +6886,14 @@
         },
         {
           "name": "Crash severity",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "severity"
           ]
         },
         {
           "name": "Crash frequency",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "number of crashes",
             "crash count"
@@ -6803,14 +6901,14 @@
         },
         {
           "name": "Crash type",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "collision type"
           ]
         },
         {
           "name": "Pedestrian crash",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "pedestrian collision",
             "ped crash"
@@ -6818,7 +6916,7 @@
         },
         {
           "name": "Left-turn crash",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "left turn collision"
           ]
@@ -6833,7 +6931,7 @@
         },
         {
           "name": "Rumble strips",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "centerline rumble strips",
             "shoulder rumble strips"
@@ -6841,15 +6939,18 @@
         },
         {
           "name": "Distracted driving",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "distraction",
-            "distracted driver"
+            "distracted driver",
+            "texting",
+            "texting while driving",
+            "cell phone use"
           ]
         },
         {
           "name": "Impaired driving",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "DUI",
             "drunk driving",
@@ -6859,7 +6960,7 @@
         },
         {
           "name": "Speeding",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "excessive speed",
             "speed-related crash"
@@ -6867,7 +6968,7 @@
         },
         {
           "name": "Seat belts",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "seat belt use",
             "occupant protection"
@@ -7364,6 +7465,16 @@
             "PSI"
           ],
           "note": "Expected minus predicted crashes; a screening measure."
+        },
+        {
+          "name": "Exposure",
+          "tier": 3,
+          "aliases": [
+            "crash exposure",
+            "exposure measure",
+            "VMT",
+            "vehicle miles traveled"
+          ]
         }
       ]
     },
@@ -7797,7 +7908,8 @@
           "name": "Yield line",
           "tier": 0,
           "aliases": [
-            "entry yield line"
+            "entry yield line",
+            "yield"
           ]
         },
         {
@@ -7888,7 +8000,9 @@
           "tier": 2,
           "aliases": [
             "bypass lane",
-            "right-turn bypass"
+            "right-turn bypass",
+            "right turn slip lane",
+            "slip lane"
           ]
         },
         {
@@ -8231,6 +8345,13 @@
         {
           "name": "Geometric delay",
           "tier": 5
+        },
+        {
+          "name": "Approach width",
+          "tier": 4,
+          "aliases": [
+            "approach half-width"
+          ]
         }
       ]
     },
@@ -8876,6 +8997,46 @@
           "aliases": [
             "lighting vault"
           ]
+        },
+        {
+          "name": "Air traffic control tower",
+          "tier": 1,
+          "aliases": [
+            "ATCT",
+            "control tower",
+            "air traffic control",
+            "tower",
+            "ATC tower"
+          ]
+        },
+        {
+          "name": "Aircraft parking position",
+          "tier": 2,
+          "aliases": [
+            "gate",
+            "aircraft gate",
+            "gate position",
+            "aircraft stand",
+            "parking stand",
+            "stand"
+          ]
+        },
+        {
+          "name": "Hangar",
+          "tier": 2,
+          "aliases": [
+            "aircraft hangar"
+          ]
+        },
+        {
+          "name": "ARFF station",
+          "tier": 3,
+          "aliases": [
+            "ARFF",
+            "aircraft rescue and firefighting",
+            "airport fire station",
+            "fire station"
+          ]
         }
       ]
     },
@@ -8929,7 +9090,11 @@
         },
         {
           "name": "Tie plate",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "plates",
+            "baseplate"
+          ]
         },
         {
           "name": "Switch",
@@ -9008,7 +9173,13 @@
           "aliases": [
             "gauge",
             "gage",
-            "standard gauge"
+            "standard gauge",
+            "4 ft 8.5 in",
+            "4 ft 8 1/2 in",
+            "56.5 in",
+            "1435 mm",
+            "4'8.5\"",
+            "56.5 inches"
           ]
         },
         {
@@ -9280,6 +9451,44 @@
             "USP"
           ],
           "note": "Pad on the underside of a concrete tie."
+        },
+        {
+          "name": "Rail fastening system",
+          "tier": 2,
+          "aliases": [
+            "fastening system",
+            "fastening",
+            "rail fasteners",
+            "fasteners",
+            "track fasteners"
+          ]
+        },
+        {
+          "name": "Track drainage",
+          "tier": 3,
+          "aliases": [
+            "drainage",
+            "ditches",
+            "track ditch",
+            "drainage ditch",
+            "subdrain"
+          ]
+        },
+        {
+          "name": "Geotextile",
+          "tier": 4,
+          "aliases": [
+            "geotextile fabric",
+            "filter fabric"
+          ]
+        },
+        {
+          "name": "Rail weld",
+          "tier": 3,
+          "aliases": [
+            "welds",
+            "field weld"
+          ]
         }
       ]
     }

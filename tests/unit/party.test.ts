@@ -39,6 +39,16 @@ describe("Hard Hat Party reducer", () => {
     expect(s.turnPlayerId).toBe("p2");
     expect(s.turnEndsAt).toBe(T0 + 26_000);
   });
+  it("builds each player's tower from their answers' points, clamped, and resets on rematch", () => {
+    let s = threePlayers();
+    expect(s.players.map((p) => p.points)).toEqual([0, 0, 0]);
+    s = partyReducer(s, { type: "answer", playerId: "host", answerIdx: 0, now: T0 + 1000, points: 60 });
+    s = partyReducer(s, { type: "answer", playerId: "p2", answerIdx: 1, now: T0 + 2000, points: 9999 });
+    s = partyReducer(s, { type: "answer", playerId: "p3", answerIdx: 2, now: T0 + 3000 });
+    expect(s.players.map((p) => p.points)).toEqual([60, 100, 0]);
+    const again = partyReducer({ ...s, phase: "gameOver" }, { type: "rematch", now: T0 + 99_000, promptId: "p-9" });
+    expect(again.players.map((p) => p.points)).toEqual([0, 0, 0]);
+  });
   it("doesn't count duplicates of answers already given", () => {
     let s = threePlayers();
     s = partyReducer(s, { type: "answer", playerId: "host", answerIdx: 4, now: T0 + 1000 });

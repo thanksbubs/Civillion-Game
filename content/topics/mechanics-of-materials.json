@@ -13,7 +13,13 @@
       "answers": [
         {
           "name": "Stress",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "normal stress",
+            "tensile stress",
+            "compressive stress",
+            "axial stress"
+          ]
         },
         {
           "name": "Pressure",
@@ -32,7 +38,8 @@
           "aliases": [
             "Young's modulus",
             "E",
-            "elastic modulus"
+            "elastic modulus",
+            "modulus"
           ]
         },
         {
@@ -98,7 +105,8 @@
           "name": "Atmospheric pressure",
           "tier": 2,
           "aliases": [
-            "barometric pressure"
+            "barometric pressure",
+            "air pressure"
           ]
         },
         {
@@ -136,11 +144,29 @@
           ]
         },
         {
+          "name": "Gage pressure",
+          "tier": 2,
+          "aliases": [
+            "gauge pressure",
+            "psig"
+          ]
+        },
+        {
+          "name": "Absolute pressure",
+          "tier": 2,
+          "aliases": [
+            "psia"
+          ]
+        },
+        {
           "name": "Bearing pressure",
           "tier": 3,
           "aliases": [
             "bearing capacity",
-            "allowable bearing pressure"
+            "allowable bearing pressure",
+            "soil pressure",
+            "soil bearing pressure",
+            "contact pressure"
           ]
         },
         {
@@ -194,7 +220,12 @@
         },
         {
           "name": "Lateral earth pressure",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "earth pressure",
+            "active earth pressure",
+            "passive earth pressure"
+          ]
         },
         {
           "name": "Tire pressure",
@@ -379,7 +410,9 @@
             "Young's modulus",
             "elastic modulus",
             "E",
-            "stiffness"
+            "stiffness",
+            "modulus",
+            "elastic stiffness"
           ]
         },
         {
@@ -396,19 +429,24 @@
             "percent elongation",
             "elongation",
             "reduction of area",
-            "reduction in area"
+            "reduction in area",
+            "ductile"
           ]
         },
         {
           "name": "Toughness",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "tough"
+          ]
         },
         {
           "name": "Hardness",
           "tier": 1,
           "aliases": [
             "Brinell hardness",
-            "Rockwell hardness"
+            "Rockwell hardness",
+            "hard"
           ]
         },
         {
@@ -765,7 +803,8 @@
           "tier": 2,
           "aliases": [
             "equivalent stress",
-            "von Mises"
+            "von Mises",
+            "VM"
           ]
         },
         {
@@ -792,7 +831,8 @@
           "aliases": [
             "Hertzian stress",
             "Hertz stress",
-            "Hertz contact stress"
+            "Hertz contact stress",
+            "contact stress"
           ]
         },
         {
@@ -820,6 +860,10 @@
             "ultimate strength",
             "ultimate tensile stress"
           ]
+        },
+        {
+          "name": "Combined stress",
+          "tier": 2
         },
         {
           "name": "Membrane stress",
@@ -1045,7 +1089,10 @@
           "tier": 0,
           "aliases": [
             "flexure",
-            "flexural loading"
+            "flexural loading",
+            "moment",
+            "bending moment",
+            "bending load"
           ]
         },
         {
@@ -1053,7 +1100,10 @@
           "tier": 0,
           "aliases": [
             "twisting",
-            "torque"
+            "torque",
+            "torsional load",
+            "torsional loading",
+            "twisting moment"
           ]
         },
         {
@@ -1073,14 +1123,14 @@
         },
         {
           "name": "Combined loading",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "combined loads"
           ]
         },
         {
           "name": "Eccentric loading",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "eccentric load",
             "eccentric axial load"
@@ -1088,7 +1138,7 @@
         },
         {
           "name": "Cyclic loading",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "repeated loading",
             "fatigue loading"
@@ -1096,7 +1146,7 @@
         },
         {
           "name": "Impact loading",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "impact",
             "shock loading",
@@ -1106,7 +1156,7 @@
         },
         {
           "name": "Gravity load",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "gravity loading"
           ]
@@ -1396,7 +1446,8 @@
             "tensile test",
             "tensile testing",
             "pull test",
-            "ASTM E8"
+            "ASTM E8",
+            "tension"
           ]
         },
         {
@@ -1406,7 +1457,8 @@
             "compressive test",
             "concrete cylinder test",
             "cylinder break",
-            "cylinder test"
+            "cylinder test",
+            "compression"
           ]
         },
         {
@@ -1424,7 +1476,10 @@
         },
         {
           "name": "Impact test",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "impact"
+          ]
         },
         {
           "name": "Bend test",
@@ -1772,7 +1827,11 @@
           "tier": 1,
           "aliases": [
             "Coulomb-Mohr",
-            "Mohr's theory"
+            "Mohr's theory",
+            "Coulomb",
+            "Mohr",
+            "brittle Coulomb-Mohr",
+            "Mohr-Coulomb criterion"
           ]
         },
         {
@@ -1782,7 +1841,10 @@
             "Saint-Venant",
             "St. Venant",
             "maximum principal strain",
-            "max normal strain"
+            "max normal strain",
+            "maximum strain",
+            "max strain",
+            "maximum strain theory"
           ],
           "note": "Saint-Venant's criterion: yield when the largest principal strain hits its uniaxial value."
         },
@@ -1861,6 +1923,19 @@
         {
           "name": "Tsai-Hill",
           "tier": 3
+        },
+        {
+          "name": "Fracture toughness criterion",
+          "tier": 3,
+          "aliases": [
+            "fracture toughness",
+            "K = KIC",
+            "KIC",
+            "stress intensity criterion",
+            "LEFM",
+            "linear elastic fracture mechanics"
+          ],
+          "note": "Fracture when the stress intensity factor K reaches the fracture toughness KIC."
         },
         {
           "name": "Hill's criterion",
@@ -1987,7 +2062,10 @@
         },
         {
           "name": "Mohr's circle",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "Mohr"
+          ]
         },
         {
           "name": "Maximum in-plane shear stress",
@@ -2001,7 +2079,7 @@
         },
         {
           "name": "Normal stress",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "sigma x",
             "sigma y"
@@ -2055,7 +2133,10 @@
           "tier": 2,
           "aliases": [
             "center of Mohr's circle",
-            "sigma avg"
+            "sigma avg",
+            "center",
+            "center of the circle",
+            "centre of Mohr's circle"
           ]
         },
         {
@@ -2091,6 +2172,17 @@
           "aliases": [
             "max shear strain",
             "maximum in-plane shear strain"
+          ]
+        },
+        {
+          "name": "Rotation angle",
+          "tier": 2,
+          "aliases": [
+            "theta",
+            "angle theta",
+            "angle of rotation",
+            "transformation angle",
+            "rotation"
           ]
         },
         {
@@ -2191,7 +2283,8 @@
           "tier": 4,
           "aliases": [
             "origin of planes",
-            "pole of Mohr's circle"
+            "pole of Mohr's circle",
+            "pole"
           ],
           "note": "A point on Mohr's circle from which lines give stress-plane directions directly."
         },
@@ -2329,7 +2422,10 @@
             "Young's modulus",
             "elastic modulus",
             "material stiffness",
-            "stiffness"
+            "stiffness",
+            "material",
+            "material type",
+            "material properties"
           ]
         },
         {
@@ -2640,6 +2736,16 @@
           ]
         },
         {
+          "name": "Deflection",
+          "tier": 0,
+          "aliases": [
+            "beam deflection",
+            "max deflection",
+            "maximum deflection",
+            "delta"
+          ]
+        },
+        {
           "name": "Section modulus",
           "tier": 1,
           "aliases": [
@@ -2667,7 +2773,7 @@
         },
         {
           "name": "Centroid",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "centroidal axis"
           ],
@@ -2675,7 +2781,7 @@
         },
         {
           "name": "Shear force",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "shear",
             "V",
@@ -2684,14 +2790,14 @@
         },
         {
           "name": "Cantilever beam",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "cantilever"
           ]
         },
         {
           "name": "Simply supported beam",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "simply supported",
             "simple beam"
@@ -2812,6 +2918,33 @@
           ]
         },
         {
+          "name": "Sagging moment",
+          "tier": 2,
+          "aliases": [
+            "sagging",
+            "positive moment",
+            "positive bending moment"
+          ]
+        },
+        {
+          "name": "Hogging moment",
+          "tier": 2,
+          "aliases": [
+            "hogging",
+            "negative moment",
+            "negative bending moment"
+          ]
+        },
+        {
+          "name": "Inflection point",
+          "tier": 2,
+          "aliases": [
+            "contraflexure",
+            "point of contraflexure",
+            "point of inflection"
+          ]
+        },
+        {
           "name": "Unsymmetric bending",
           "tier": 3,
           "aliases": [
@@ -2839,8 +2972,7 @@
           "tier": 3,
           "aliases": [
             "deflected shape",
-            "deflection curve",
-            "deflection"
+            "deflection curve"
           ]
         },
         {
@@ -2904,6 +3036,13 @@
           "tier": 3,
           "aliases": [
             "conjugate beam"
+          ]
+        },
+        {
+          "name": "Lateral-torsional buckling",
+          "tier": 3,
+          "aliases": [
+            "LTB"
           ]
         },
         {
@@ -3045,7 +3184,8 @@
           "aliases": [
             "VQ/It",
             "shear stress formula",
-            "τ = VQ/It"
+            "τ = VQ/It",
+            "VQ over It"
           ]
         },
         {
@@ -3077,7 +3217,10 @@
           "tier": 1,
           "aliases": [
             "transverse shear stress",
-            "vertical shear"
+            "vertical shear",
+            "shear stress",
+            "beam shear stress",
+            "tau"
           ]
         },
         {
@@ -3369,7 +3512,9 @@
           "tier": 0,
           "aliases": [
             "gamma",
-            "torsional strain"
+            "torsional strain",
+            "engineering shear strain",
+            "shear"
           ]
         },
         {
@@ -3377,7 +3522,8 @@
           "tier": 0,
           "aliases": [
             "αΔT",
-            "temperature strain"
+            "temperature strain",
+            "thermal"
           ]
         },
         {
@@ -3389,7 +3535,8 @@
             "delta L over L",
             "change in length over length",
             "Cauchy strain",
-            "percent strain"
+            "percent strain",
+            "engineering"
           ]
         },
         {
@@ -3399,7 +3546,8 @@
             "logarithmic strain",
             "natural strain",
             "Hencky strain",
-            "log strain"
+            "log strain",
+            "true"
           ],
           "note": "ln(L/L0); adds up correctly over large deformations."
         },
@@ -3407,7 +3555,9 @@
           "name": "Lateral strain",
           "tier": 1,
           "aliases": [
-            "transverse strain"
+            "transverse strain",
+            "Poisson effect",
+            "Poisson strain"
           ]
         },
         {
@@ -3695,7 +3845,10 @@
           "name": "Shear stress",
           "tier": 1,
           "aliases": [
-            "tau"
+            "tau",
+            "torsional shear stress",
+            "max shear stress",
+            "maximum shear stress"
           ]
         },
         {
@@ -3976,7 +4129,11 @@
           "aliases": [
             "linear elastic region",
             "elastic range",
-            "linear region"
+            "linear region",
+            "Hooke's law",
+            "linear elastic",
+            "Hookean region",
+            "elastic"
           ]
         },
         {
@@ -3988,7 +4145,9 @@
             "breaking point",
             "failure point",
             "rupture point",
-            "failure"
+            "failure",
+            "break",
+            "breaking"
           ]
         },
         {
@@ -4276,7 +4435,11 @@
             "Young's modulus",
             "Young",
             "E",
-            "elastic modulus"
+            "elastic modulus",
+            "stiffness",
+            "Ec",
+            "Es",
+            "modulus"
           ]
         },
         {
@@ -4540,7 +4703,10 @@
           "tier": 1,
           "aliases": [
             "thickness",
-            "t"
+            "t",
+            "pipe schedule",
+            "schedule",
+            "wall"
           ]
         },
         {
@@ -4688,7 +4854,10 @@
           "name": "MAWP",
           "tier": 3,
           "aliases": [
-            "maximum allowable working pressure"
+            "maximum allowable working pressure",
+            "working pressure",
+            "max working pressure",
+            "pressure rating"
           ]
         },
         {
@@ -4831,7 +5000,8 @@
           "name": "Hole",
           "tier": 0,
           "aliases": [
-            "circular hole"
+            "circular hole",
+            "hole in a plate"
           ]
         },
         {
@@ -5585,7 +5755,8 @@
           "name": "LVDT",
           "tier": 2,
           "aliases": [
-            "linear variable differential transformer"
+            "linear variable differential transformer",
+            "LVDTs"
           ]
         },
         {
@@ -6291,6 +6462,23 @@
           ]
         },
         {
+          "name": "Bridge pier",
+          "tier": 2,
+          "aliases": [
+            "pier",
+            "bridge column",
+            "pier column"
+          ]
+        },
+        {
+          "name": "Moment frame column",
+          "tier": 2,
+          "aliases": [
+            "frame column",
+            "column in a moment frame"
+          ]
+        },
+        {
           "name": "Curved bridge girder",
           "tier": 3,
           "aliases": [
@@ -6375,6 +6563,14 @@
             "roof purlin"
           ],
           "note": "On a sloped roof it bends about both axes, and Z and C purlins also twist."
+        },
+        {
+          "name": "Curved beam",
+          "tier": 3,
+          "aliases": [
+            "curved bar",
+            "curved member"
+          ]
         },
         {
           "name": "Rigid frame knee",

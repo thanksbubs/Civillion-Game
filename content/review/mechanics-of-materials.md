@@ -60,3 +60,16 @@ Reviewed 97 added answers and 121 added aliases on existing answers (plus the al
 
 ### Answer-gap pass: owner follow-ups
 - mom-type-loading-member: added **Dead load** [T1] (alias "permanent load") beside Live load [T1], and moved the alias "dead load" off Self-weight [T3]. Dead load is one of the first things anyone says; it was scoring as a tier 3 via Self-weight.
+
+## Obvious-answer pass review (2026-12-18)
+Skeptical-PE review of the obvious-answer pass (13 answers and 78 aliases added, 10 answers moved up a tier). 1 answer cut, 1 answer added, 6 aliases cut, 1 alias moved.
+
+- mom-process-residual-stress, "Hot-dip galvanizing" [T3]: cut. Galvanizing is known for relieving fabrication residual stresses (hence distortion) and for transient thermal stress during dipping; "leaves residual stress" is doubtful.
+- mom-mechanical-property-material, "Ultimate tensile strength": cut alias "strength". With it, "bond strength" and "tear strength" scored as UTS [T0] by partial match. Bare "strength" is now vague.
+- mom-yield-failure-criterion-material, "Fracture toughness criterion": cut alias "fracture mechanics". That is a field (also J-integral, CTOD criteria), not one criterion; "LEFM" and "K = KIC" stay.
+- mom-way-measure-strain-stress, "Ultrasonic stress measurement": cut aliases "UT" and "ultrasonic testing". Conventional UT is flaw detection; acoustoelastic stress measurement is a different technique. (The pre-existing "ultrasonic method" alias still lets a bare "ultrasonic" reach it.)
+- mom-member-sees-combined-loading, "Moment frame column": cut alias "building column". Most building columns are gravity columns designed mainly for axial load; the input now lands on the existing "column" alias of Eccentrically loaded column [T0].
+- mom-term-beam-bending-theory: moved alias "deflection" off Elastic curve [T3] and added **Deflection** [T0] (aliases "beam deflection", "max deflection", "maximum deflection", "delta"). Deflection is one of the first beam-bending terms anyone says; it was scoring 60 points. "deflection curve" and "deflected shape" stay on Elastic curve.
+- Ruling, mom-mechanical-test-material: ultrasonic testing, dye penetrant and magnetic particle stay out. They are NDT flaw inspection, not tests of a mechanical property. Rebound hammer stays: ASTM C805 rebound number is a surface-hardness measurement, the same family as Leeb rebound hardness [T5].
+
+Checked and kept: Gage pressure, Absolute pressure, Combined stress, Rotation angle, Sagging / Hogging moment, Inflection point, Lateral-torsional buckling, Fracture toughness criterion, Bridge pier, Moment frame column, Curved beam; the remaining added aliases; and the 10 retiers up (needed to hold the T0/T1 caps).

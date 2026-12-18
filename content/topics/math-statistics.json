@@ -19,7 +19,8 @@
             "arithmetic mean",
             "mu",
             "x-bar",
-            "sample mean"
+            "sample mean",
+            "avg"
           ]
         },
         {
@@ -44,7 +45,9 @@
             "std dev",
             "stdev",
             "sigma",
-            "sample standard deviation"
+            "sample standard deviation",
+            "std",
+            "standard dev"
           ]
         },
         {
@@ -105,7 +108,8 @@
           "aliases": [
             "CV",
             "relative standard deviation",
-            "RSD"
+            "RSD",
+            "COV"
           ]
         },
         {
@@ -213,7 +217,10 @@
         },
         {
           "name": "Five-number summary",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "5 number summary"
+          ]
         },
         {
           "name": "Decile",
@@ -265,10 +272,7 @@
         },
         {
           "name": "Covariance",
-          "tier": 4,
-          "aliases": [
-            "cov"
-          ]
+          "tier": 4
         },
         {
           "name": "Semi-interquartile range",
@@ -333,7 +337,9 @@
           "name": "Derivative",
           "tier": 0,
           "aliases": [
-            "differentiation"
+            "differentiation",
+            "slope",
+            "instantaneous slope"
           ]
         },
         {
@@ -385,7 +391,7 @@
         },
         {
           "name": "Antiderivative",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "indefinite integral",
             "antidifferentiation"
@@ -393,7 +399,7 @@
         },
         {
           "name": "Definite integral",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "definite integration",
             "area under the curve"
@@ -401,7 +407,7 @@
         },
         {
           "name": "Continuity",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "continuous",
             "continuous function"
@@ -409,28 +415,28 @@
         },
         {
           "name": "Rate of change",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "instantaneous rate of change"
           ]
         },
         {
           "name": "Tangent line",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "slope of tangent line"
           ]
         },
         {
           "name": "Constant of integration",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "+C"
           ]
         },
         {
           "name": "Taylor series",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Taylor expansion",
             "Taylor polynomial"
@@ -812,7 +818,7 @@
         },
         {
           "name": "Cosecant",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "csc",
             "cosec"
@@ -820,18 +826,21 @@
         },
         {
           "name": "Cotangent",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "cot"
           ]
         },
         {
           "name": "SOH CAH TOA",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "sin cos tan"
+          ]
         },
         {
           "name": "Inverse trig functions",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "inverse trig",
             "inverse trigonometric functions"
@@ -877,7 +886,9 @@
           "aliases": [
             "arctan",
             "inverse tangent",
-            "atan"
+            "atan",
+            "tan inverse",
+            "inverse tan"
           ]
         },
         {
@@ -1126,7 +1137,7 @@
         },
         {
           "name": "Pyramid",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "square pyramid",
             "rectangular pyramid"
@@ -1134,7 +1145,7 @@
         },
         {
           "name": "Prism",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "right prism"
           ],
@@ -1455,7 +1466,7 @@
         },
         {
           "name": "Factorial",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Addition rule",
@@ -1772,7 +1783,8 @@
           "name": "Exponential distribution",
           "tier": 1,
           "aliases": [
-            "exponential"
+            "exponential",
+            "exp"
           ]
         },
         {
@@ -2443,7 +2455,7 @@
         },
         {
           "name": "Linear regression",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "regression",
             "simple linear regression"
@@ -2471,7 +2483,7 @@
         },
         {
           "name": "Independent variable",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "predictor",
             "explanatory variable",
@@ -2481,7 +2493,7 @@
         },
         {
           "name": "Dependent variable",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "response variable",
             "response",
@@ -2802,7 +2814,9 @@
           "name": "Confidence interval",
           "tier": 0,
           "aliases": [
-            "CI"
+            "CI",
+            "95% confidence interval",
+            "95% CI"
           ]
         },
         {
@@ -2845,9 +2859,10 @@
         },
         {
           "name": "Confidence level",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
-            "level of confidence"
+            "level of confidence",
+            "95% confidence level"
           ]
         },
         {
@@ -2860,28 +2875,28 @@
         },
         {
           "name": "Population",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "population parameter"
           ]
         },
         {
           "name": "Sample",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "sample statistic"
           ]
         },
         {
           "name": "Sample size",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "n"
           ]
         },
         {
           "name": "Sample mean",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "mean",
             "x-bar"
@@ -2889,7 +2904,7 @@
         },
         {
           "name": "Standard deviation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "sample standard deviation",
             "sigma"
@@ -2897,7 +2912,7 @@
         },
         {
           "name": "Normal distribution",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "standard normal",
             "z distribution"
@@ -2905,12 +2920,12 @@
         },
         {
           "name": "t-distribution",
-          "tier": 1,
+          "tier": 2,
           "aliases": []
         },
         {
           "name": "Sample variance",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "variance",
             "s squared"
@@ -3005,6 +3020,15 @@
           "aliases": [
             "chi square",
             "chi-squared distribution"
+          ]
+        },
+        {
+          "name": "Reject H0",
+          "tier": 2,
+          "aliases": [
+            "reject the null",
+            "reject the null hypothesis",
+            "rejecting the null"
           ]
         },
         {
@@ -3175,7 +3199,7 @@
         },
         {
           "name": "Linear differential equation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "linear ODE",
             "linear"
@@ -3198,7 +3222,7 @@
         },
         {
           "name": "Boundary value problem",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "BVP",
             "boundary conditions"
@@ -3206,7 +3230,7 @@
         },
         {
           "name": "Integrating factor",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "First-order ODE",
@@ -3224,7 +3248,7 @@
         },
         {
           "name": "Nonlinear differential equation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "nonlinear",
             "nonlinear ODE"
@@ -3232,7 +3256,7 @@
         },
         {
           "name": "Exponential growth and decay",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "exponential growth",
             "exponential decay"
@@ -4044,7 +4068,8 @@
           "tier": 0,
           "aliases": [
             "scalar product",
-            "inner product"
+            "inner product",
+            "dot"
           ]
         },
         {
@@ -4087,12 +4112,13 @@
           "name": "Unit vector",
           "tier": 1,
           "aliases": [
-            "normalization"
+            "normalization",
+            "unit"
           ]
         },
         {
           "name": "Laplacian",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "del squared"
           ]
@@ -4108,7 +4134,7 @@
         },
         {
           "name": "Scalar multiplication",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "scaling a vector"
           ]
@@ -4139,7 +4165,10 @@
         },
         {
           "name": "Green's theorem",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "Green"
+          ]
         },
         {
           "name": "Line integral",
@@ -4424,7 +4453,8 @@
           "name": "Fourier transform",
           "tier": 1,
           "aliases": [
-            "FT"
+            "FT",
+            "Fourier transformation"
           ]
         },
         {
@@ -4432,7 +4462,8 @@
           "tier": 1,
           "aliases": [
             "Maclaurin",
-            "McLaurin series"
+            "McLaurin series",
+            "exponential series"
           ]
         },
         {
@@ -4446,7 +4477,8 @@
           "name": "Power series",
           "tier": 1,
           "aliases": [
-            "power series expansion"
+            "power series expansion",
+            "power"
           ]
         },
         {
@@ -4759,7 +4791,8 @@
           "aliases": [
             "Gauss quadrature",
             "Gauss-Legendre quadrature",
-            "Gauss-Legendre"
+            "Gauss-Legendre",
+            "Gauss"
           ]
         },
         {
@@ -5036,14 +5069,16 @@
           "name": "Real part",
           "tier": 0,
           "aliases": [
-            "Re"
+            "Re",
+            "real"
           ]
         },
         {
           "name": "Imaginary part",
           "tier": 0,
           "aliases": [
-            "Im"
+            "Im",
+            "imaginary"
           ]
         },
         {
@@ -5058,7 +5093,8 @@
           "tier": 1,
           "aliases": [
             "magnitude",
-            "absolute value"
+            "absolute value",
+            "mag"
           ]
         },
         {
@@ -5066,7 +5102,9 @@
           "tier": 1,
           "aliases": [
             "arg",
-            "phase angle"
+            "phase angle",
+            "angle",
+            "phase"
           ]
         },
         {
@@ -5089,15 +5127,17 @@
         },
         {
           "name": "Complex plane",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Argand diagram",
-            "Argand plane"
+            "Argand plane",
+            "real axis",
+            "imaginary axis"
           ]
         },
         {
           "name": "Complex addition",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "addition",
             "adding complex numbers"
@@ -5105,7 +5145,7 @@
         },
         {
           "name": "Complex multiplication",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "multiplication",
             "multiplying complex numbers"
@@ -5113,7 +5153,11 @@
         },
         {
           "name": "Euler's formula",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "e^(i theta)",
+            "e^ix"
+          ]
         },
         {
           "name": "Exponential form",
@@ -5356,7 +5400,7 @@
         },
         {
           "name": "Design of experiments",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "DOE",
             "experimental design"
@@ -5364,14 +5408,14 @@
         },
         {
           "name": "Treatment",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "treatment group"
           ]
         },
         {
           "name": "Factor",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "independent variable",
             "input variable"
@@ -5379,7 +5423,7 @@
         },
         {
           "name": "Response variable",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "dependent variable",
             "response",
@@ -5388,7 +5432,7 @@
         },
         {
           "name": "Population",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "target population"
           ]
@@ -5398,7 +5442,9 @@
           "tier": 2,
           "aliases": [
             "randomisation",
-            "random assignment"
+            "random assignment",
+            "randomized",
+            "randomize"
           ]
         },
         {
@@ -5803,14 +5849,14 @@
         },
         {
           "name": "Goal Seek",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Excel Goal Seek"
           ]
         },
         {
           "name": "Graphical method",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "plotting",
             "graphing"
@@ -6132,7 +6178,7 @@
         },
         {
           "name": "Return period",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "recurrence interval"
           ]
@@ -6154,7 +6200,7 @@
         },
         {
           "name": "Monte Carlo simulation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Monte Carlo"
           ]
@@ -6177,7 +6223,7 @@
         },
         {
           "name": "Resistance",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "capacity",
             "R"
@@ -6185,7 +6231,7 @@
         },
         {
           "name": "Load effect",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "demand",
             "load",
@@ -6194,14 +6240,14 @@
         },
         {
           "name": "Risk",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "probability times consequence"
           ]
         },
         {
           "name": "Mean value",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "mean",
             "expected value"
@@ -6209,7 +6255,7 @@
         },
         {
           "name": "Standard deviation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "sigma"
           ]
@@ -6579,7 +6625,7 @@
         },
         {
           "name": "Pareto chart",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Pareto"
           ]
@@ -6590,7 +6636,7 @@
         },
         {
           "name": "Fishbone diagram",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Ishikawa diagram",
             "cause and effect diagram",
@@ -6613,14 +6659,14 @@
         },
         {
           "name": "Quality assurance",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "QA"
           ]
         },
         {
           "name": "Defect",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "nonconformity"
           ]
@@ -6994,14 +7040,14 @@
         },
         {
           "name": "Simpson",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Thomas Simpson"
           ]
         },
         {
           "name": "Leibniz",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Gottfried Leibniz",
             "Leibnitz"
@@ -7024,7 +7070,7 @@
         },
         {
           "name": "Archimedes",
-          "tier": 1,
+          "tier": 2,
           "aliases": []
         },
         {

@@ -86,3 +86,14 @@ Reviewed 252 added answers and 61 added aliases on existing answers (plus the al
 - mth-reliability-term, "ASD": note rewritten. "The method LRFD replaced" is wrong for buildings, where AISC 360 still permits ASD alongside LRFD.
 
 Kept after checking: Weibull ("Swedish engineer, materials scientist, and applied mathematician": https://en.wikipedia.org/wiki/Waloddi_Weibull), Neumann boundary condition named after Carl Neumann (https://en.wikipedia.org/wiki/Neumann_boundary_condition), Navier ("French civil engineer ... and a physicist": https://en.wikipedia.org/wiki/Claude-Louis_Navier), Airy's 1862 stress-function method (https://en.wikipedia.org/wiki/George_Biddell_Airy), Castigliano ("Italian mathematician and physicist": https://en.wikipedia.org/wiki/Carlo_Alberto_Castigliano).
+
+## Obvious-answer pass review (2026-12-18)
+Skeptical-PE review of the obvious-answer pass (4 answers and 30 aliases added, 56 answers moved up a tier). 3 answers cut, 1 alias cut, 1 alias moved, 2 aliases added.
+
+- mth-descriptive-statistic: moved alias "COV" from Covariance [T4] to Coefficient of variation [T2]. Engineers (ACI, AASHTO, reliability) use COV for coefficient of variation; it matches mth-reliability-term, where COV is already on Coefficient of variation. "covariance" still scores Covariance.
+- mth-trig-function-identity, "Unit circle" [T2]: cut. It is a way to define the functions, not a trig function, identity or law.
+- mth-inference-term, "Confidence level": cut alias "95% confidence". With it, "95% confidence interval" scored as Confidence level [T2] instead of Confidence interval [T0]. Added "95% confidence interval" and "95% CI" to Confidence interval so those inputs land there. "95% confidence level" stays on Confidence level.
+- mth-mathematician-method-name, "Mohr" [T2]: cut. The prompt asks for a mathematician; Otto Mohr was a civil engineer (https://en.wikipedia.org/wiki/Christian_Otto_Mohr). Unlike Navier, Castigliano and Maxwell, kept earlier because sources call them mathematicians or physicists, nothing calls him a mathematician.
+- mth-mathematician-method-name, "Hooke" [T2]: cut. Hooke was a natural philosopher, physicist and architect (https://en.wikipedia.org/wiki/Robert_Hooke); a Gresham chair in geometry does not make Hooke's law a mathematician's theorem.
+
+Checked and kept: Reject H0; the remaining added aliases (including "slope" on Derivative, "exponential series" on Maclaurin series, "angle"/"phase" on Argument); and the 56 retiers up, all needed to hold the T1 cap.

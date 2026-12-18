@@ -39,7 +39,9 @@
             "built-in support",
             "clamped support",
             "fixed base",
-            "encastre"
+            "encastre",
+            "rigid support",
+            "fixed connection"
           ]
         },
         {
@@ -62,7 +64,8 @@
             "smooth contact",
             "smooth wall",
             "smooth floor",
-            "smooth plane"
+            "smooth plane",
+            "smooth"
           ]
         },
         {
@@ -117,7 +120,9 @@
           "aliases": [
             "smooth collar",
             "sliding collar",
-            "collar"
+            "collar",
+            "slider",
+            "slider support"
           ]
         },
         {
@@ -351,7 +356,8 @@
           "tier": 0,
           "aliases": [
             "normal",
-            "N"
+            "N",
+            "normal reaction"
           ]
         },
         {
@@ -365,7 +371,7 @@
         },
         {
           "name": "Applied force",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "applied load",
             "external force",
@@ -397,7 +403,9 @@
             "couple",
             "couple moment",
             "concentrated moment",
-            "applied couple"
+            "applied couple",
+            "moment",
+            "applied couple moment"
           ]
         },
         {
@@ -1390,14 +1398,17 @@
             "rotational motion",
             "rotation about a fixed axis",
             "fixed-axis rotation",
-            "angular motion"
+            "angular motion",
+            "rigid body rotation"
           ]
         },
         {
           "name": "Translation",
           "tier": 1,
           "aliases": [
-            "translational motion"
+            "translational motion",
+            "sliding",
+            "sliding motion"
           ]
         },
         {
@@ -1885,7 +1896,10 @@
             "I",
             "MOI",
             "Ix",
-            "Iy"
+            "Iy",
+            "Ixx",
+            "Iyy",
+            "second moment"
           ]
         },
         {
@@ -2008,6 +2022,15 @@
           "aliases": [
             "mass moment"
           ]
+        },
+        {
+          "name": "Neutral axis",
+          "tier": 2,
+          "aliases": [
+            "NA",
+            "elastic neutral axis"
+          ],
+          "note": "In elastic bending it passes through the section's centroid."
         },
         {
           "name": "Principal axes",
@@ -2177,7 +2200,8 @@
           "tier": 0,
           "aliases": [
             "sections method",
-            "Ritter method"
+            "Ritter method",
+            "sections"
           ]
         },
         {
@@ -2504,7 +2528,8 @@
             "resolution",
             "resolving forces",
             "resolution of forces",
-            "x and y components"
+            "x and y components",
+            "resolving"
           ]
         },
         {
@@ -2519,7 +2544,8 @@
           "name": "Dot product",
           "tier": 0,
           "aliases": [
-            "scalar product"
+            "scalar product",
+            "dot"
           ]
         },
         {
@@ -2790,7 +2816,9 @@
             "first law",
             "law of inertia",
             "Newton's 1st law",
-            "1st law"
+            "1st law",
+            "Newton's laws",
+            "Newton's laws of motion"
           ]
         },
         {
@@ -2896,6 +2924,30 @@
           "tier": 2,
           "aliases": [
             "parallel axis"
+          ]
+        },
+        {
+          "name": "Law of sines",
+          "tier": 2,
+          "aliases": [
+            "sine law",
+            "sine rule"
+          ]
+        },
+        {
+          "name": "Law of cosines",
+          "tier": 2,
+          "aliases": [
+            "cosine law",
+            "cosine rule"
+          ]
+        },
+        {
+          "name": "Pythagorean theorem",
+          "tier": 2,
+          "aliases": [
+            "Pythagoras",
+            "Pythagorean"
           ]
         },
         {
@@ -3041,7 +3093,8 @@
           "aliases": [
             "static",
             "coefficient of static friction",
-            "μs"
+            "μs",
+            "coefficient of static"
           ]
         },
         {
@@ -3365,7 +3418,10 @@
             "jump",
             "sudden jump",
             "vertical jump",
-            "step change"
+            "step change",
+            "jump in shear at point load",
+            "jump at point load",
+            "step"
           ]
         },
         {
@@ -3456,7 +3512,9 @@
           "tier": 2,
           "aliases": [
             "moment jump",
-            "concentrated moment"
+            "concentrated moment",
+            "jump in moment at couple",
+            "jump at couple"
           ]
         },
         {
@@ -3480,7 +3538,10 @@
           "tier": 2,
           "aliases": [
             "zero moment at supports",
-            "zero moment at a roller"
+            "zero moment at a roller",
+            "zero moment",
+            "zero moment at free end",
+            "zero moment at ends"
           ]
         },
         {
@@ -3709,7 +3770,8 @@
             "rpm",
             "rad/s",
             "rotational speed",
-            "revolutions per minute"
+            "revolutions per minute",
+            "angular speed"
           ]
         },
         {
@@ -3721,7 +3783,7 @@
         },
         {
           "name": "Acceleration due to gravity",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "gravity",
             "g",
@@ -3741,7 +3803,7 @@
         },
         {
           "name": "Kinematic equations",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "SUVAT",
             "constant acceleration equations",
@@ -4033,7 +4095,9 @@
           "aliases": [
             "F = ma",
             "second law",
-            "sum of forces equals ma"
+            "sum of forces equals ma",
+            "Newton's 2nd law",
+            "2nd law"
           ]
         },
         {
@@ -4051,7 +4115,8 @@
           "tier": 0,
           "aliases": [
             "impulse-momentum",
-            "principle of impulse and momentum"
+            "principle of impulse and momentum",
+            "momentum method"
           ]
         },
         {
@@ -4059,7 +4124,8 @@
           "tier": 1,
           "aliases": [
             "energy conservation",
-            "conservation of mechanical energy"
+            "conservation of mechanical energy",
+            "energy method"
           ]
         },
         {
@@ -4340,7 +4406,8 @@
           "aliases": [
             "elastic impact",
             "perfectly elastic collision",
-            "perfectly elastic impact"
+            "perfectly elastic impact",
+            "elastic"
           ]
         },
         {
@@ -4379,7 +4446,8 @@
           "aliases": [
             "perfectly inelastic collision",
             "plastic impact",
-            "perfectly inelastic"
+            "perfectly inelastic",
+            "plastic"
           ]
         },
         {
@@ -4537,6 +4605,17 @@
           "note": "Internal forces only, so total momentum is conserved while kinetic energy rises."
         },
         {
+          "name": "Impact factor",
+          "tier": 3,
+          "aliases": [
+            "dynamic load factor",
+            "dynamic amplification factor",
+            "DLF",
+            "dynamic magnification factor"
+          ],
+          "note": "Ratio of dynamic to static response; 2 for a suddenly applied load."
+        },
+        {
           "name": "Steady fluid stream",
           "tier": 4,
           "aliases": [
@@ -4620,7 +4699,8 @@
           "aliases": [
             "seismograph",
             "vibration monitor",
-            "blast monitor"
+            "blast monitor",
+            "seismic sensor"
           ]
         },
         {
@@ -4720,7 +4800,8 @@
           "tier": 2,
           "aliases": [
             "vibration analyzer",
-            "vibration monitor meter"
+            "vibration monitor meter",
+            "vibration sensor"
           ]
         },
         {
@@ -5040,11 +5121,25 @@
         },
         {
           "name": "Weather",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "weather conditions",
             "lightning",
             "storms"
+          ]
+        },
+        {
+          "name": "Overturning",
+          "tier": 1,
+          "aliases": [
+            "tipping",
+            "tip over",
+            "tipping over",
+            "overturning moment",
+            "load moment",
+            "crane stability",
+            "stability",
+            "overturning stability"
           ]
         },
         {
@@ -5081,7 +5176,9 @@
             "bearing capacity",
             "soil bearing",
             "soil conditions",
-            "ground stability"
+            "ground stability",
+            "soil",
+            "ground"
           ]
         },
         {
@@ -5374,7 +5471,10 @@
           "aliases": [
             "tandem lift",
             "multi-crane lift",
-            "load sharing"
+            "load sharing",
+            "two crane lift",
+            "dual crane lift",
+            "dual lift"
           ]
         }
       ]
@@ -5838,7 +5938,8 @@
             "scissor lift",
             "scissor jack",
             "lazy tongs",
-            "scissor linkage"
+            "scissor linkage",
+            "car jack"
           ]
         },
         {
@@ -5954,6 +6055,23 @@
             "locomotive side rods",
             "steam locomotive",
             "side rods"
+          ]
+        },
+        {
+          "name": "Door closer",
+          "tier": 3,
+          "aliases": [
+            "door closer arm",
+            "door closer linkage"
+          ]
+        },
+        {
+          "name": "Garage door mechanism",
+          "tier": 3,
+          "aliases": [
+            "garage door",
+            "overhead door",
+            "garage door track"
           ]
         },
         {
@@ -6119,7 +6237,7 @@
         },
         {
           "name": "Tilt-up panel",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "tilt-up wall"
           ]
@@ -6149,7 +6267,8 @@
             "refrigerator",
             "fridge",
             "file cabinet",
-            "cabinet"
+            "cabinet",
+            "box"
           ],
           "note": "The classic tip-or-slip problem."
         },
@@ -6206,7 +6325,9 @@
           "tier": 2,
           "aliases": [
             "concrete barrier",
-            "temporary barrier"
+            "temporary barrier",
+            "precast barrier",
+            "precast concrete barrier"
           ]
         },
         {
@@ -6402,6 +6523,10 @@
             "bookcase",
             "furniture tip-over"
           ]
+        },
+        {
+          "name": "Shear wall",
+          "tier": 2
         },
         {
           "name": "Vending machine",

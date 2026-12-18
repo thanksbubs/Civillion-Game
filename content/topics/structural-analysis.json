@@ -487,6 +487,20 @@
             "hammer beam"
           ],
           "note": "Medieval timber roof truss with short cantilevered beams, as in Westminster Hall."
+        },
+        {
+          "name": "Roof truss",
+          "tier": 2,
+          "aliases": [
+            "wood roof truss"
+          ]
+        },
+        {
+          "name": "Bridge truss",
+          "tier": 2,
+          "aliases": [
+            "truss bridge"
+          ]
         }
       ]
     },
@@ -523,7 +537,8 @@
           "name": "Cable",
           "tier": 1,
           "aliases": [
-            "suspension cable"
+            "suspension cable",
+            "cable structure"
           ]
         },
         {
@@ -582,7 +597,9 @@
           "tier": 2,
           "aliases": [
             "suspension bridge",
-            "suspended structure"
+            "suspended structure",
+            "suspension",
+            "suspension system"
           ]
         },
         {
@@ -870,7 +887,8 @@
           "aliases": [
             "stiffness method",
             "matrix stiffness method",
-            "displacement method"
+            "displacement method",
+            "stiffness"
           ]
         },
         {
@@ -1161,7 +1179,9 @@
           "aliases": [
             "Cremona diagram",
             "Maxwell-Cremona diagram",
-            "force polygon"
+            "force polygon",
+            "graphical method",
+            "graphical analysis"
           ],
           "note": "Finding member forces by drawing force polygons to scale."
         },
@@ -1269,14 +1289,20 @@
         },
         {
           "name": "Stable",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "geometrically stable",
+            "statically stable"
+          ]
         },
         {
           "name": "Degree of indeterminacy",
           "tier": 1,
           "aliases": [
             "degree of static indeterminacy",
-            "static indeterminacy"
+            "static indeterminacy",
+            "degree of redundancy",
+            "number of redundants"
           ]
         },
         {
@@ -1526,7 +1552,8 @@
           "name": "Slab",
           "tier": 0,
           "aliases": [
-            "floor slab"
+            "floor slab",
+            "floor"
           ]
         },
         {
@@ -1924,7 +1951,8 @@
             "member stiffness",
             "4EI/L",
             "absolute stiffness",
-            "stiffness"
+            "stiffness",
+            "far end fixed"
           ]
         },
         {
@@ -2271,7 +2299,8 @@
           "tier": 3,
           "aliases": [
             "principle of minimum complementary energy",
-            "complementary energy"
+            "complementary energy",
+            "complementary strain energy"
           ]
         },
         {
@@ -2515,7 +2544,10 @@
           "tier": 3,
           "aliases": [
             "HS20 truck",
-            "HS20"
+            "HS20",
+            "truck load",
+            "truck loading",
+            "design truck load"
           ],
           "note": "8, 32 and 32 kip axles with a variable 14 to 30 ft rear spacing."
         },
@@ -2531,7 +2563,8 @@
           "name": "Design lane load",
           "tier": 3,
           "aliases": [
-            "0.64 klf"
+            "0.64 klf",
+            "lane loading"
           ],
           "note": "0.64 kip per foot of lane, uniformly distributed."
         },
@@ -2678,7 +2711,8 @@
             "thermal loading",
             "thermal",
             "thermal contraction",
-            "thermal stress"
+            "thermal stress",
+            "temp change"
           ]
         },
         {
@@ -2690,7 +2724,8 @@
             "foundation settlement",
             "foundation movement",
             "support movement",
-            "consolidation"
+            "consolidation",
+            "support displacement"
           ]
         },
         {
@@ -2712,7 +2747,9 @@
             "misfit",
             "member too long",
             "member too short",
-            "misalignment"
+            "misalignment",
+            "fit up error",
+            "fabrication tolerance"
           ]
         },
         {
@@ -2749,7 +2786,9 @@
           "tier": 2,
           "aliases": [
             "erection sequence",
-            "staged construction"
+            "staged construction",
+            "construction loads",
+            "construction staging"
           ],
           "note": "The structure's system changes while load is applied."
         },
@@ -2936,7 +2975,8 @@
             "floor diaphragm",
             "floor slab",
             "slab",
-            "concrete slab"
+            "concrete slab",
+            "floor deck"
           ]
         },
         {
@@ -2985,7 +3025,8 @@
           "aliases": [
             "drag strut",
             "drag member",
-            "collector beam"
+            "collector beam",
+            "drag"
           ],
           "note": "Drags diaphragm shear into the vertical elements."
         },
@@ -3046,7 +3087,8 @@
           "tier": 2,
           "aliases": [
             "metal roof deck",
-            "roof decking"
+            "roof decking",
+            "roof"
           ]
         },
         {
@@ -4020,7 +4062,9 @@
           "tier": 3,
           "aliases": [
             "singular",
-            "non-invertible"
+            "non-invertible",
+            "nonsingular",
+            "non-singular matrix"
           ],
           "note": "A singular stiffness matrix usually means an unstable model."
         },
@@ -4358,14 +4402,19 @@
           "aliases": [
             "pin-connected joints",
             "frictionless pins",
-            "frictionless joints"
+            "frictionless joints",
+            "hinged joints",
+            "pinned connections",
+            "hinged connections"
           ]
         },
         {
           "name": "Rigid joints",
           "tier": 1,
           "aliases": [
-            "rigid connections"
+            "rigid connections",
+            "fixed joints",
+            "fixed connections"
           ]
         },
         {
@@ -4385,7 +4434,7 @@
         },
         {
           "name": "Roller support",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "roller"
           ],
@@ -4448,7 +4497,8 @@
           "name": "Fixed base",
           "tier": 2,
           "aliases": [
-            "fixed support"
+            "fixed support",
+            "fixed end"
           ]
         },
         {
@@ -4615,7 +4665,8 @@
           "tier": 4,
           "aliases": [
             "rigid end zones",
-            "rigid offsets"
+            "rigid offsets",
+            "rigid links"
           ],
           "note": "Treating part of each member inside the joint as rigid."
         },
@@ -4784,7 +4835,8 @@
           "aliases": [
             "KL",
             "effective length factor",
-            "K factor"
+            "K factor",
+            "K"
           ]
         },
         {
@@ -4792,7 +4844,8 @@
           "tier": 2,
           "aliases": [
             "KL/r",
-            "slenderness"
+            "slenderness",
+            "L/r"
           ]
         },
         {
@@ -4825,7 +4878,10 @@
           "aliases": [
             "imperfection",
             "out-of-straightness",
-            "initial crookedness"
+            "initial crookedness",
+            "out of plumb",
+            "out-of-plumbness",
+            "initial out-of-plumbness"
           ]
         },
         {
@@ -5782,14 +5838,18 @@
       "answers": [
         {
           "name": "Plastic hinge",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "hinge"
+          ]
         },
         {
           "name": "Collapse mechanism",
           "tier": 0,
           "aliases": [
             "mechanism",
-            "failure mechanism"
+            "failure mechanism",
+            "collapse"
           ]
         },
         {
@@ -6144,7 +6204,9 @@
           "aliases": [
             "statics check",
             "sum of reactions",
-            "reactions equal loads"
+            "reactions equal loads",
+            "statics",
+            "sum of forces"
           ]
         },
         {
@@ -6165,7 +6227,7 @@
         },
         {
           "name": "Units check",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "units"
           ]
@@ -6189,7 +6251,7 @@
         },
         {
           "name": "Symmetry check",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "symmetry"
           ]
@@ -7154,7 +7216,8 @@
           "tier": 0,
           "aliases": [
             "nonlinear material",
-            "material nonlinear"
+            "material nonlinear",
+            "material"
           ]
         },
         {
@@ -7234,7 +7297,8 @@
           "tier": 2,
           "aliases": [
             "p-y curves",
-            "soil nonlinearity"
+            "soil nonlinearity",
+            "soil"
           ],
           "note": "Nonlinear p-y, t-z and q-z springs for piles and foundations."
         },
@@ -7286,7 +7350,8 @@
           "name": "Connection slip",
           "tier": 3,
           "aliases": [
-            "bolt slip"
+            "bolt slip",
+            "slip"
           ]
         },
         {
@@ -7600,7 +7665,8 @@
           "tier": 2,
           "aliases": [
             "structural robustness",
-            "collapse resistance"
+            "collapse resistance",
+            "robust"
           ]
         },
         {

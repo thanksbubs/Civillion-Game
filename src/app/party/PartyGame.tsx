@@ -5,9 +5,11 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { leftovers, match, type CompiledAnswer, type CompiledPrompt } from "../../engine/match.ts";
 import { alivePlayers, isAlive, playerById, saidSet, type PartyPlayer, type PartyState } from "../../engine/party.ts";
+import { pointsFor } from "../../engine/scoring.ts";
 import { topicInfo } from "../../engine/topics.ts";
 import type { Prompt } from "../../engine/types.ts";
 import { Icon } from "../components/Icon.tsx";
+import { PartySkyline } from "../components/PartySkyline.tsx";
 import { TierBadge } from "../components/TierBadge.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { useNow } from "../hooks/useNow.ts";
@@ -221,7 +223,7 @@ function Turn({
     if (!cp || !text.trim()) return;
     const r = match(cp, text, saidSet(s));
     if (r.kind === "match") {
-      ctrl.answer(r.answer.i);
+      ctrl.answer(r.answer.i, pointsFor(r.answer.tier));
       return;
     }
     if (r.kind === "empty") return;
@@ -450,6 +452,20 @@ export function PartyGame({ ctrl, code, onLeave }: { ctrl: PartyController; code
         <p className="card small" role="status">
           This game started before you arrived, so you’re watching.
         </p>
+      )}
+      {s.phase !== "lobby" && (
+        <PartySkyline
+          dusk={Math.min(1, s.promptNo / 8)}
+          players={s.players
+            .filter((p) => !p.left)
+            .map((p) => ({
+              id: p.id,
+              name: p.name,
+              points: p.points ?? 0,
+              out: !isAlive(p),
+              turn: s.phase === "turn" && s.turnPlayerId === p.id,
+            }))}
+        />
       )}
       {s.phase === "lobby" && <Lobby ctrl={ctrl} s={s} code={code} onLeave={onLeave} />}
       {s.phase === "turn" && <Turn ctrl={ctrl} s={s} cp={cp} prompt={prompt} />}

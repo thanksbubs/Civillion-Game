@@ -2229,6 +2229,43 @@ label > .input {
 .measure {
   max-width: 68ch;
 }
+/* Hard Hat Party's stage: one tower per player */
+.party-skyline {
+  position: relative;
+  isolation: isolate;
+  height: clamp(8rem, 26vh, 15rem);
+  border-radius: var(--r3);
+  overflow: hidden;
+  background: var(--bg);
+  border: var(--bw-1) solid var(--rule);
+}
+.party-skyline .scene {
+  position: absolute;
+  inset: 0;
+}
+.party-haze {
+  fill: var(--bg);
+  opacity: 0.45;
+}
+.ptower-name {
+  font-family: var(--font-text);
+  font-size: var(--fs-1);
+  font-weight: 700;
+  fill: var(--datum-text);
+  paint-order: stroke;
+  stroke: var(--datum-halo);
+  stroke-width: var(--bw-3);
+  stroke-linejoin: round;
+}
+.ptower-turn .ptower-name {
+  fill: var(--accent-text);
+}
+.ptower-out {
+  opacity: 0.45;
+}
+.ptower-out .ptower-name {
+  text-decoration: line-through;
+}
 .party-setup h1 {
   margin: 0;
 }

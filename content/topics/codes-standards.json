@@ -47,7 +47,9 @@
           "tier": 1,
           "aliases": [
             "AASHTO LRFD Bridge Design Specifications",
-            "LRFD bridge specs"
+            "LRFD bridge specs",
+            "AASHTO",
+            "AASHTO bridge code"
           ]
         },
         {
@@ -110,7 +112,10 @@
           "tier": 2,
           "aliases": [
             "Structural Welding Code - Steel",
-            "D1.1"
+            "D1.1",
+            "AWS",
+            "AWS code",
+            "welding code"
           ]
         },
         {
@@ -215,7 +220,8 @@
           "tier": 3,
           "aliases": [
             "North American cold-formed steel specification",
-            "AISI specification"
+            "AISI specification",
+            "AISI"
           ],
           "note": "North American Specification for cold-formed steel structural members."
         },
@@ -253,6 +259,36 @@
             "NFPA 70"
           ],
           "note": "NFPA 70, the electrical code."
+        },
+        {
+          "name": "State DOT standard specifications",
+          "tier": 3,
+          "aliases": [
+            "DOT specs",
+            "DOT standard specifications",
+            "state DOT specs",
+            "standard specifications",
+            "TxDOT spec",
+            "Caltrans standard specifications"
+          ],
+          "note": "Each state DOT's Standard Specifications for Road and Bridge Construction."
+        },
+        {
+          "name": "Florida Building Code",
+          "tier": 3,
+          "aliases": [
+            "FBC"
+          ],
+          "note": "State code based on the IBC, with high-velocity hurricane zone provisions."
+        },
+        {
+          "name": "California Building Code",
+          "tier": 3,
+          "aliases": [
+            "CBC",
+            "Title 24"
+          ],
+          "note": "Title 24 Part 2: the IBC with California amendments."
         },
         {
           "name": "AWS D1.4",
@@ -414,6 +450,60 @@
           "note": "Great Lakes-Upper Mississippi River Board design standards for water and wastewater works."
         },
         {
+          "name": "Uniform Building Code",
+          "tier": 4,
+          "aliases": [
+            "UBC"
+          ],
+          "note": "ICBO's model code in the western US until the IBC replaced it (2000); still met in older buildings."
+        },
+        {
+          "name": "PCI Design Handbook",
+          "tier": 4,
+          "aliases": [
+            "PCI handbook",
+            "MNL-120"
+          ],
+          "note": "Precast/Prestressed Concrete Institute design handbook."
+        },
+        {
+          "name": "SJI 100",
+          "tier": 4,
+          "aliases": [
+            "SJI specification",
+            "SJI",
+            "Steel Joist Institute specification"
+          ],
+          "note": "SJI standard specification for K, LH and DLH joists and joist girders."
+        },
+        {
+          "name": "ANSI/SDI SD",
+          "tier": 4,
+          "aliases": [
+            "SDI",
+            "SDI standard",
+            "Standard for Steel Deck"
+          ],
+          "note": "Steel Deck Institute's standard for steel deck."
+        },
+        {
+          "name": "Unified Facilities Criteria",
+          "tier": 4,
+          "aliases": [
+            "UFC"
+          ],
+          "note": "DoD design criteria for military facilities."
+        },
+        {
+          "name": "AWWA C900",
+          "tier": 4,
+          "aliases": [
+            "C900",
+            "PVC pressure pipe standard"
+          ],
+          "note": "AWWA standard for PVC pressure pipe."
+        },
+        {
           "name": "ACI 349",
           "tier": 5,
           "aliases": [
@@ -488,6 +578,27 @@
             "property maintenance code"
           ],
           "note": "ICC code for maintaining existing buildings and premises."
+        },
+        {
+          "name": "NFPA 5000",
+          "tier": 5,
+          "aliases": [
+            "Building Construction and Safety Code"
+          ]
+        },
+        {
+          "name": "AISI S240",
+          "tier": 5,
+          "aliases": [
+            "cold-formed steel framing standard"
+          ]
+        },
+        {
+          "name": "ASHRAE 62.1",
+          "tier": 5,
+          "aliases": [
+            "ventilation standard"
+          ]
         }
       ]
     },
@@ -794,11 +905,22 @@
           "note": "Publishes the Aluminum Design Manual and its Specification for Aluminum Structures."
         },
         {
+          "name": "FM Global",
+          "tier": 4,
+          "aliases": [
+            "FM Approvals",
+            "Factory Mutual"
+          ],
+          "note": "Writes FM Approval standards and property loss prevention data sheets."
+        },
+        {
           "name": "ASSP",
           "tier": 5,
           "aliases": [
             "American Society of Safety Professionals",
-            "ANSI/ASSP"
+            "ANSI/ASSP",
+            "ASSE",
+            "American Society of Safety Engineers"
           ],
           "note": "Secretariat for the ANSI/ASSP A10 construction safety standards."
         },
@@ -851,6 +973,21 @@
             "Single Ply Roofing Industry"
           ],
           "note": "ANSI/SPRI roof edge and wind standards like ES-1, referenced by the IBC."
+        },
+        {
+          "name": "NIBS",
+          "tier": 5,
+          "aliases": [
+            "National Institute of Building Sciences"
+          ],
+          "note": "Home of the BSSC; publishes the National BIM Standard-US."
+        },
+        {
+          "name": "NEMA",
+          "tier": 5,
+          "aliases": [
+            "National Electrical Manufacturers Association"
+          ]
         }
       ]
     },
@@ -932,7 +1069,9 @@
           "tier": 2,
           "aliases": [
             "ELF",
-            "equivalent lateral force"
+            "equivalent lateral force",
+            "equivalent static",
+            "equivalent static method"
           ]
         },
         {
@@ -1093,6 +1232,15 @@
           "note": "Progressive collapse design that bridges over a removed column (UFC 4-023-03, ASCE 76)."
         },
         {
+          "name": "Empirical design",
+          "tier": 4,
+          "aliases": [
+            "empirical method",
+            "empirical deck design"
+          ],
+          "note": "AASHTO's empirical bridge-deck design; older TMS 402 empirical masonry design."
+        },
+        {
           "name": "Unified design provisions",
           "tier": 5,
           "aliases": [
@@ -1246,7 +1394,11 @@
             "temperature load",
             "thermal load",
             "temperature",
-            "thermal"
+            "thermal",
+            "creep",
+            "shrinkage",
+            "settlement",
+            "differential settlement"
           ],
           "note": "Forces from temperature change, shrinkage, creep or settlement."
         },
@@ -1415,7 +1567,8 @@
           "tier": 2,
           "aliases": [
             "USBR",
-            "Reclamation"
+            "Reclamation",
+            "BOR"
           ]
         },
         {
@@ -1424,6 +1577,15 @@
           "aliases": [
             "DOL"
           ]
+        },
+        {
+          "name": "USGS",
+          "tier": 2,
+          "aliases": [
+            "US Geological Survey",
+            "Geological Survey"
+          ],
+          "note": "Publishes Bulletin 17C flood-frequency guidelines and the seismic hazard models behind ASCE 7 maps."
         },
         {
           "name": "MSHA",
@@ -1470,7 +1632,8 @@
           "tier": 3,
           "aliases": [
             "USFWS",
-            "Fish and Wildlife Service"
+            "Fish and Wildlife Service",
+            "FWS"
           ],
           "note": "Endangered Species Act consultation on projects."
         },
@@ -1478,7 +1641,8 @@
           "name": "Department of Defense",
           "tier": 3,
           "aliases": [
-            "DoD"
+            "DoD",
+            "NAVFAC"
           ],
           "note": "Unified Facilities Criteria for military construction."
         },
@@ -1530,7 +1694,11 @@
           "tier": 4,
           "aliases": [
             "USDA NRCS",
-            "NRCS"
+            "NRCS",
+            "USDA",
+            "Department of Agriculture",
+            "SCS",
+            "Soil Conservation Service"
           ],
           "note": "Conservation practice standards for small dams, ponds and terraces."
         },
@@ -1582,6 +1750,23 @@
             "NGS"
           ],
           "note": "Defines the national datums (NAD 83, NAVD 88) and geodetic survey standards."
+        },
+        {
+          "name": "National Park Service",
+          "tier": 4,
+          "aliases": [
+            "NPS"
+          ],
+          "note": "Issues the Secretary of the Interior's Standards for historic rehabilitation."
+        },
+        {
+          "name": "US Forest Service",
+          "tier": 4,
+          "aliases": [
+            "USFS",
+            "Forest Service"
+          ],
+          "note": "Sets road and bridge standards on National Forest land."
         },
         {
           "name": "GSA",
@@ -1671,7 +1856,8 @@
             "Subpart X",
             "ladders",
             "stairways",
-            "X"
+            "X",
+            "stairs"
           ]
         },
         {
@@ -1679,7 +1865,8 @@
           "tier": 2,
           "aliases": [
             "Subpart R",
-            "R"
+            "R",
+            "steel"
           ]
         },
         {
@@ -1705,7 +1892,8 @@
           "tier": 2,
           "aliases": [
             "Subpart T",
-            "T"
+            "T",
+            "demo"
           ]
         },
         {
@@ -1714,7 +1902,8 @@
           "aliases": [
             "Subpart F",
             "fire protection",
-            "F"
+            "F",
+            "fire"
           ]
         },
         {
@@ -1754,7 +1943,8 @@
             "hazardous substances",
             "Z",
             "silica",
-            "asbestos"
+            "asbestos",
+            "toxic"
           ],
           "note": "Includes the construction rules for silica, asbestos and other listed substances."
         },
@@ -1923,7 +2113,8 @@
             "impalement protection",
             "protruding rebar",
             "capping rebar",
-            "rebar guarding"
+            "rebar guarding",
+            "protruding reinforcing steel"
           ]
         },
         {
@@ -1978,7 +2169,9 @@
           "aliases": [
             "post-tensioning",
             "behind the jack",
-            "post-tensioning barriers"
+            "post-tensioning barriers",
+            "PT",
+            "PT tendons"
           ]
         },
         {
@@ -1999,7 +2192,8 @@
           "aliases": [
             "stripping forms",
             "form removal",
-            "cylinder tests before stripping"
+            "cylinder tests before stripping",
+            "concrete strength before stripping"
           ]
         },
         {
@@ -2078,7 +2272,8 @@
           "name": "Bulk cement storage",
           "tier": 3,
           "aliases": [
-            "cement silo"
+            "cement silo",
+            "silos"
           ],
           "note": "No entry until the ejection system is shut down, locked out and tagged."
         },
@@ -2301,7 +2496,8 @@
           "aliases": [
             "Chapter 18",
             "seismic design",
-            "earthquake"
+            "earthquake",
+            "seismic provisions"
           ]
         },
         {
@@ -2309,7 +2505,8 @@
           "tier": 2,
           "aliases": [
             "Chapter 21",
-            "phi factors"
+            "phi factors",
+            "phi"
           ]
         },
         {
@@ -2338,7 +2535,8 @@
           "aliases": [
             "Chapter 17",
             "anchors",
-            "anchorage to concrete"
+            "anchorage to concrete",
+            "post-installed anchors"
           ]
         },
         {
@@ -2413,7 +2611,8 @@
           "aliases": [
             "Chapter 19",
             "exposure categories",
-            "concrete design and durability"
+            "concrete design and durability",
+            "exposure classes"
           ],
           "note": "Concrete properties, exposure categories and durability limits."
         },
@@ -2548,7 +2747,9 @@
             "three feet above landing",
             "3 feet",
             "three foot extension",
-            "3 foot extension"
+            "3 foot extension",
+            "36 inches above landing",
+            "36 inches above"
           ]
         },
         {
@@ -2558,7 +2759,10 @@
             "4 to 1",
             "one-quarter working length",
             "four to one",
-            "4:1 ratio"
+            "4:1 ratio",
+            "1 to 4",
+            "75 degrees",
+            "75 degree angle"
           ]
         },
         {
@@ -2581,7 +2785,8 @@
           "name": "Competent person inspection",
           "tier": 1,
           "aliases": [
-            "ladder inspection"
+            "ladder inspection",
+            "inspect ladders"
           ]
         },
         {
@@ -2680,7 +2885,8 @@
             "defective ladders",
             "do not use tag",
             "tag out defective ladders",
-            "withdraw from service"
+            "withdraw from service",
+            "red tag"
           ],
           "note": "Defective ladders are marked or tagged \"Do Not Use\" and taken out of service."
         },
@@ -2690,9 +2896,22 @@
           "aliases": [
             "level surface",
             "level ground",
-            "stable surface"
+            "stable surface",
+            "level footing"
           ],
           "note": "Use ladders only on stable, level surfaces unless secured."
+        },
+        {
+          "name": "Do not exceed rated capacity",
+          "tier": 2,
+          "aliases": [
+            "load capacity",
+            "duty rating",
+            "rated capacity",
+            "maximum intended load",
+            "don't overload ladder"
+          ],
+          "note": "Never load a ladder beyond its maximum intended load or the maker's rated capacity."
         },
         {
           "name": "200-pound handrail force",
@@ -2790,7 +3009,9 @@
           "tier": 3,
           "aliases": [
             "slippery surfaces",
-            "ladder feet"
+            "ladder feet",
+            "skid-resistant feet",
+            "non-slip feet"
           ],
           "note": "On slippery surfaces, ladders are secured or have slip-resistant feet."
         },
@@ -2875,7 +3096,9 @@
           "aliases": [
             "doorways",
             "passageways",
-            "barricade the ladder"
+            "barricade the ladder",
+            "secure the ladder",
+            "tie off the ladder"
           ],
           "note": "Ladders in passageways, doorways or driveways are secured or barricaded."
         },
@@ -2991,7 +3214,8 @@
             "6 feet",
             "six feet",
             "6 foot rule",
-            "six foot rule"
+            "six foot rule",
+            "6ft"
           ]
         },
         {
@@ -3057,7 +3281,9 @@
           "tier": 2,
           "aliases": [
             "SRL",
-            "yo-yo"
+            "yo-yo",
+            "retractable",
+            "retractable lifeline"
           ]
         },
         {
@@ -3113,7 +3339,8 @@
           "tier": 3,
           "aliases": [
             "200 pounds",
-            "200 lb"
+            "200 lb",
+            "200 lbs"
           ],
           "note": "Top rail must take 200 lb outward or downward."
         },
@@ -3122,7 +3349,8 @@
           "tier": 3,
           "aliases": [
             "5000 pounds",
-            "5000 lb anchorage"
+            "5000 lb anchorage",
+            "5000 lbs"
           ],
           "note": "Fall arrest anchorages must hold 5,000 lb per worker, or be designed by a qualified person."
         },
@@ -3200,7 +3428,8 @@
           "tier": 4,
           "aliases": [
             "1800 pounds",
-            "1800 lb"
+            "1800 lb",
+            "1800 lbs"
           ],
           "note": "Max arresting force on a worker in a body harness."
         },
@@ -3322,7 +3551,8 @@
           "tier": 4,
           "aliases": [
             "150 pounds",
-            "150 lb"
+            "150 lb",
+            "150 lbs"
           ],
           "note": "Midrails and screens withstand 150 lb outward or downward."
         },
@@ -3408,7 +3638,8 @@
           "name": "15-foot fall protection",
           "tier": 2,
           "aliases": [
-            "15 feet"
+            "15 feet",
+            "15 ft"
           ]
         },
         {
@@ -3416,7 +3647,8 @@
           "tier": 2,
           "aliases": [
             "30 feet",
-            "two stories"
+            "two stories",
+            "2 stories"
           ]
         },
         {
@@ -3425,7 +3657,10 @@
           "aliases": [
             "4 anchor rods",
             "minimum four anchor bolts",
-            "column anchorage"
+            "column anchorage",
+            "4 anchor bolts",
+            "four anchor bolts",
+            "anchor bolts"
           ]
         },
         {
@@ -3436,7 +3671,8 @@
           "name": "Shear connectors",
           "tier": 2,
           "aliases": [
-            "shear studs"
+            "shear studs",
+            "studs"
           ]
         },
         {
@@ -3524,7 +3760,9 @@
           "tier": 3,
           "aliases": [
             "SER",
-            "project structural engineer of record"
+            "project structural engineer of record",
+            "EOR",
+            "engineer of record"
           ],
           "note": "Must approve any repair or field modification of anchor rods."
         },
@@ -3683,7 +3921,8 @@
           "aliases": [
             "plumbing up",
             "plumb up",
-            "plumbing-up guys"
+            "plumbing-up guys",
+            "guying"
           ],
           "note": "Installed as erection proceeds when a competent person deems it necessary."
         },
@@ -3803,21 +4042,24 @@
           "name": "Exposure B",
           "tier": 2,
           "aliases": [
-            "urban and suburban"
+            "urban and suburban",
+            "exp B"
           ]
         },
         {
           "name": "Exposure C",
           "tier": 2,
           "aliases": [
-            "open terrain"
+            "open terrain",
+            "exp C"
           ]
         },
         {
           "name": "Exposure D",
           "tier": 2,
           "aliases": [
-            "flat unobstructed"
+            "flat unobstructed",
+            "exp D"
           ]
         },
         {
@@ -4318,6 +4560,14 @@
           ]
         },
         {
+          "name": "Importance factor (Is)",
+          "tier": 2,
+          "aliases": [
+            "Is"
+          ],
+          "note": "ASCE 7-16 and earlier; ASCE 7-22 folds risk into risk-targeted ground snow loads."
+        },
+        {
           "name": "Upwind fetch",
           "tier": 3,
           "aliases": [
@@ -4365,7 +4615,8 @@
           "tier": 3,
           "aliases": [
             "roof projection drift",
-            "RTU drift"
+            "RTU drift",
+            "RTU"
           ],
           "note": "Drifts around projections like mechanical units."
         },
@@ -4585,7 +4836,10 @@
             "Chapter H",
             "combined forces",
             "beam-columns",
-            "torsion"
+            "torsion",
+            "interaction",
+            "interaction equations",
+            "combined loading"
           ]
         },
         {
@@ -4620,7 +4874,8 @@
             "Chapter L",
             "design for serviceability",
             "deflection",
-            "vibration"
+            "vibration",
+            "drift"
           ]
         },
         {
@@ -4632,7 +4887,8 @@
             "width-to-thickness ratios",
             "section classification",
             "design basis",
-            "LRFD and ASD"
+            "LRFD and ASD",
+            "slender elements"
           ],
           "note": "Loads, LRFD vs. ASD, member classification and other basic requirements."
         },
@@ -4661,7 +4917,9 @@
           "aliases": [
             "Chapter N",
             "QC and QA",
-            "QA/QC"
+            "QA/QC",
+            "QA",
+            "QC"
           ],
           "note": "Inspection roles and tasks for fabricators, erectors and inspectors."
         },
@@ -4856,7 +5114,8 @@
           "name": "Elevation certificate",
           "tier": 2,
           "aliases": [
-            "EC"
+            "EC",
+            "elevation cert"
           ]
         },
         {
@@ -5203,14 +5462,16 @@
           "tier": 0,
           "aliases": [
             "LL reduction",
-            "reduced live load"
+            "reduced live load",
+            "LLR"
           ]
         },
         {
           "name": "Tributary area",
           "tier": 0,
           "aliases": [
-            "AT"
+            "AT",
+            "trib area"
           ]
         },
         {
@@ -5403,7 +5664,8 @@
           "aliases": [
             "storage",
             "light storage",
-            "heavy storage"
+            "heavy storage",
+            "warehouse"
           ],
           "note": "125 psf light and 250 psf heavy storage warehouses."
         },
@@ -5543,7 +5805,8 @@
           "tier": 0,
           "aliases": [
             "A992",
-            "A-992"
+            "A-992",
+            "A992 Grade 50"
           ],
           "note": "The standard steel for W shapes, Fy = 50 ksi."
         },
@@ -5562,7 +5825,9 @@
           "aliases": [
             "A572",
             "A572 Grade 50",
-            "A572 Gr 50"
+            "A572 Gr 50",
+            "A572 Grade 65",
+            "A572 Gr 65"
           ],
           "note": "High-strength low-alloy columbium-vanadium steel, often Grade 50."
         },
@@ -5573,7 +5838,10 @@
             "A615",
             "A-615",
             "A615 Grade 60",
-            "A615 Gr 60"
+            "A615 Gr 60",
+            "A615 Grade 75",
+            "A615 Gr 75",
+            "A615 Grade 80"
           ],
           "note": "Carbon-steel deformed rebar, the most common rebar spec."
         },
@@ -5628,7 +5896,9 @@
           "name": "ASTM A307",
           "tier": 2,
           "aliases": [
-            "A307"
+            "A307",
+            "A307 Grade A",
+            "A307 Grade B"
           ],
           "note": "Low-carbon steel bolts, Grade A common bolts."
         },
@@ -5644,7 +5914,13 @@
           "name": "ASTM F1554",
           "tier": 2,
           "aliases": [
-            "F1554"
+            "F1554",
+            "F1554 Grade 36",
+            "F1554 Gr 36",
+            "F1554 Grade 55",
+            "F1554 Gr 55",
+            "F1554 Grade 105",
+            "F1554 Gr 105"
           ],
           "note": "Anchor rods in Grades 36, 55 and 105."
         },
@@ -5652,7 +5928,8 @@
           "name": "ASTM A588",
           "tier": 3,
           "aliases": [
-            "A588"
+            "A588",
+            "weathering steel"
           ],
           "note": "Weathering steel shapes and plate."
         },
@@ -5660,7 +5937,10 @@
           "name": "ASTM A709",
           "tier": 3,
           "aliases": [
-            "A709"
+            "A709",
+            "A709 HPS 70W",
+            "A709 50W",
+            "HPS 70W"
           ],
           "note": "Structural steel for bridges."
         },
@@ -5873,6 +6153,16 @@
           "note": "Structural steel with low yield-to-tensile ratio for building framing."
         },
         {
+          "name": "ASTM A193",
+          "tier": 4,
+          "aliases": [
+            "A193",
+            "A193 B7",
+            "B7"
+          ],
+          "note": "Alloy-steel bolting (Grade B7 studs and rods)."
+        },
+        {
           "name": "ASTM A996",
           "tier": 5,
           "aliases": [
@@ -5975,6 +6265,14 @@
             "A1011"
           ],
           "note": "Hot-rolled sheet and strip, used for cold-formed structural members."
+        },
+        {
+          "name": "ASTM A1008",
+          "tier": 5,
+          "aliases": [
+            "A1008"
+          ],
+          "note": "Cold-rolled sheet steel (steel deck)."
         }
       ]
     },
@@ -5992,7 +6290,8 @@
           "name": "ASTM C39",
           "tier": 0,
           "aliases": [
-            "C39"
+            "C39",
+            "C39/C39M"
           ],
           "note": "Compressive strength of cylindrical concrete specimens."
         },
@@ -6000,7 +6299,9 @@
           "name": "ASTM C143",
           "tier": 0,
           "aliases": [
-            "C143"
+            "C143",
+            "C143/C143M",
+            "C143M"
           ],
           "note": "Slump of hydraulic-cement concrete."
         },
@@ -6008,7 +6309,8 @@
           "name": "ASTM C31",
           "tier": 1,
           "aliases": [
-            "C31"
+            "C31",
+            "C31/C31M"
           ],
           "note": "Making and curing test specimens in the field."
         },
@@ -6024,7 +6326,8 @@
           "name": "ASTM C33",
           "tier": 1,
           "aliases": [
-            "C33"
+            "C33",
+            "C33/C33M"
           ],
           "note": "Concrete aggregates specification."
         },
@@ -6032,7 +6335,8 @@
           "name": "ASTM C231",
           "tier": 2,
           "aliases": [
-            "C231"
+            "C231",
+            "C231/C231M"
           ],
           "note": "Air content by the pressure method."
         },
@@ -6080,7 +6384,8 @@
           "name": "ASTM C94",
           "tier": 2,
           "aliases": [
-            "C94"
+            "C94",
+            "C94/C94M"
           ],
           "note": "Ready-mixed concrete specification."
         },
@@ -6413,6 +6718,14 @@
           "note": "Blaine fineness of cement."
         },
         {
+          "name": "ASTM C1567",
+          "tier": 4,
+          "aliases": [
+            "C1567"
+          ],
+          "note": "Accelerated mortar-bar test (ASR) for cementitious material and aggregate combinations."
+        },
+        {
           "name": "ASTM C1293",
           "tier": 5,
           "aliases": [
@@ -6523,6 +6836,54 @@
             "C470"
           ],
           "note": "Molds for concrete test cylinders."
+        },
+        {
+          "name": "ASTM C1556",
+          "tier": 5,
+          "aliases": [
+            "C1556"
+          ],
+          "note": "Apparent chloride diffusion coefficient by bulk diffusion."
+        },
+        {
+          "name": "ASTM C171",
+          "tier": 5,
+          "aliases": [
+            "C171"
+          ],
+          "note": "Sheet materials for curing concrete."
+        },
+        {
+          "name": "ASTM C1077",
+          "tier": 5,
+          "aliases": [
+            "C1077"
+          ],
+          "note": "Agencies testing concrete and aggregates."
+        },
+        {
+          "name": "ASTM C939",
+          "tier": 5,
+          "aliases": [
+            "C939"
+          ],
+          "note": "Flow of grout (flow cone)."
+        },
+        {
+          "name": "ASTM C1585",
+          "tier": 5,
+          "aliases": [
+            "C1585"
+          ],
+          "note": "Rate of water absorption of concrete."
+        },
+        {
+          "name": "ASTM C151",
+          "tier": 5,
+          "aliases": [
+            "C151"
+          ],
+          "note": "Autoclave expansion of hydraulic cement."
         }
       ]
     },
@@ -6579,7 +6940,9 @@
           "tier": 1,
           "aliases": [
             "IM",
-            "impact"
+            "impact",
+            "33 percent",
+            "impact factor"
           ]
         },
         {
@@ -6617,7 +6980,9 @@
           "name": "Wind on structure",
           "tier": 2,
           "aliases": [
-            "WS"
+            "WS",
+            "wind",
+            "wind load"
           ]
         },
         {
@@ -6724,7 +7089,8 @@
           "name": "Temperature gradient",
           "tier": 3,
           "aliases": [
-            "TG"
+            "TG",
+            "thermal gradient"
           ],
           "note": "Nonuniform temperature through the superstructure depth."
         },
@@ -6740,7 +7106,8 @@
           "name": "Vehicular collision force",
           "tier": 3,
           "aliases": [
-            "CT"
+            "CT",
+            "vehicle collision"
           ],
           "note": "Truck impact on piers and abutments."
         },
@@ -6749,7 +7116,8 @@
           "tier": 3,
           "aliases": [
             "CV",
-            "ship impact"
+            "ship impact",
+            "ship collision"
           ],
           "note": "Ship or barge impact on piers."
         },
@@ -6859,7 +7227,9 @@
           "tier": 2,
           "aliases": [
             "flood resistant design and construction",
-            "24"
+            "24",
+            "flood",
+            "flood design"
           ]
         },
         {
@@ -6892,7 +7262,9 @@
           "name": "ASCE 59",
           "tier": 3,
           "aliases": [
-            "blast protection of buildings"
+            "blast protection of buildings",
+            "blast",
+            "blast design"
           ],
           "note": "Blast Protection of Buildings."
         },
@@ -6932,7 +7304,8 @@
           "name": "ASCE 10",
           "tier": 3,
           "aliases": [
-            "latticed steel transmission structures"
+            "latticed steel transmission structures",
+            "transmission towers"
           ],
           "note": "Design of Latticed Steel Transmission Structures."
         },
@@ -7031,7 +7404,8 @@
           "tier": 4,
           "aliases": [
             "seismic design of nuclear facilities",
-            "ASCE/SEI 43"
+            "ASCE/SEI 43",
+            "nuclear"
           ],
           "note": "Seismic design criteria for structures, systems and components in nuclear facilities."
         },
@@ -7049,7 +7423,8 @@
           "tier": 4,
           "aliases": [
             "steel cables for buildings",
-            "ASCE/SEI 19"
+            "ASCE/SEI 19",
+            "cables"
           ],
           "note": "Structural Applications of Steel Cables for Buildings."
         },

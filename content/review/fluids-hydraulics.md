@@ -61,3 +61,7 @@ Reviewed 466 added answers and 135 added aliases: 8 answers cut, 1 folded into a
 - flu-dimensionless-numbers, "Aspect ratio": cut. A generic geometric ratio, too loose to count as a dimensionless number of fluid mechanics.
 - flu-hydraulic-structures, "Diversion tunnel": cut alias "tunnel". A bare "tunnel" is not a flow-control structure.
 - flu-pumps-turbines, "Radial flow pump": removed as a separate answer; "radial flow pump" and "radial pump" are now aliases of the existing "Centrifugal pump". A radial-flow pump is a centrifugal pump.
+
+## Obvious-answer pass review (2026-12-18)
+- flu-pipe-network-methods, "Hydraulic network model": cut alias "water model". It is too vague to name a pipe-network model.
+- Checked and kept: Hydraulic network model [T2] is a legitimate tool for this prompt, and "hydraulic model" is what practitioners say. Siphon spillway [T3] fits the flow-control-structure prompt. Bare "siphon" → Siphon spillway is right because an inverted siphon is not a true siphon, and "inverted siphon" still scores its own answer. All other added aliases (pressure units, gauges, pump terms, culvert barrels, flow phenomena) checked as correct. All 13 upward retiers were forced by the tier caps (T0 ≤ 4, T1 ≤ 5) and kept.

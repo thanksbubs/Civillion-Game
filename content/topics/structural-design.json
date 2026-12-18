@@ -72,7 +72,7 @@
         },
         {
           "name": "Movable bridge",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "moveable bridge",
             "moving bridge"
@@ -473,6 +473,30 @@
             "rainbow arch"
           ],
           "note": "Concrete through arch patented by James Marsh."
+        },
+        {
+          "name": "Culvert",
+          "tier": 3,
+          "aliases": [
+            "box culvert",
+            "bridge-class culvert"
+          ],
+          "note": "The NBIS inventories a culvert with more than 20 ft of opening along the roadway centerline as a bridge."
+        },
+        {
+          "name": "Concrete bridge",
+          "tier": 2,
+          "aliases": [
+            "reinforced concrete bridge",
+            "RC bridge"
+          ]
+        },
+        {
+          "name": "Steel bridge",
+          "tier": 2,
+          "aliases": [
+            "steel girder bridge"
+          ]
         }
       ]
     },
@@ -527,7 +551,7 @@
         },
         {
           "name": "HSS",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "hollow structural section",
             "tube steel",
@@ -928,7 +952,10 @@
         },
         {
           "name": "Strut",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "compression member"
+          ]
         },
         {
           "name": "Tie rod",
@@ -1265,7 +1292,7 @@
         },
         {
           "name": "Sheathing",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "plywood sheathing",
             "OSB sheathing",
@@ -1281,7 +1308,7 @@
         },
         {
           "name": "Post",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "column",
             "corner post",
@@ -1301,7 +1328,7 @@
         },
         {
           "name": "Nails",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "framing nails",
             "16d nail",
@@ -2072,7 +2099,8 @@
             "moment-resisting connection",
             "fixed connection",
             "fixed",
-            "FR"
+            "FR",
+            "moment"
           ]
         },
         {
@@ -2082,7 +2110,8 @@
             "simple shear connection",
             "simple connection",
             "pinned connection",
-            "pinned"
+            "pinned",
+            "shear"
           ]
         },
         {
@@ -2099,7 +2128,8 @@
           "aliases": [
             "single plate connection",
             "fin plate",
-            "single plate"
+            "single plate",
+            "shear plate"
           ]
         },
         {
@@ -2351,7 +2381,9 @@
           "tier": 4,
           "aliases": [
             "WUF-W",
-            "welded unreinforced flange-welded web"
+            "welded unreinforced flange-welded web",
+            "WUF",
+            "welded unreinforced flange"
           ],
           "note": "Prequalified seismic moment connection with welded flanges and welded web."
         },
@@ -2925,7 +2957,8 @@
           "name": "Post-tensioned slab",
           "tier": 2,
           "aliases": [
-            "PT slab"
+            "PT slab",
+            "PT"
           ]
         },
         {
@@ -3160,7 +3193,9 @@
           "name": "Excessive deflection",
           "tier": 1,
           "aliases": [
-            "deflection"
+            "deflection",
+            "too much deflection",
+            "large deflection"
           ]
         },
         {
@@ -3498,7 +3533,7 @@
         },
         {
           "name": "Stress block depth",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "a",
             "depth of stress block"
@@ -3518,7 +3553,7 @@
         },
         {
           "name": "Steel yield strength",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "fy",
             "yield strength",
@@ -3539,7 +3574,7 @@
         },
         {
           "name": "Design moment strength",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "phi Mn",
             "design strength"
@@ -3548,7 +3583,7 @@
         },
         {
           "name": "Beam width",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "b",
             "width"
@@ -3950,7 +3985,11 @@
         },
         {
           "name": "Short column",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "short",
+            "stocky column"
+          ]
         },
         {
           "name": "Rectangular column",
@@ -3963,7 +4002,7 @@
         },
         {
           "name": "Circular column",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "round column",
             "circular"
@@ -3972,7 +4011,7 @@
         },
         {
           "name": "Combined axial load and bending",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "axial load and moment",
             "combined loading",
@@ -4383,7 +4422,10 @@
           "aliases": [
             "net section rupture",
             "tensile rupture",
-            "fracture"
+            "fracture",
+            "net area",
+            "effective net area",
+            "net section"
           ]
         },
         {
@@ -4397,7 +4439,9 @@
           "name": "Bolt shear",
           "tier": 2,
           "aliases": [
-            "shear rupture of bolts"
+            "shear rupture of bolts",
+            "bolt failure",
+            "bolt shear failure"
           ]
         },
         {
@@ -4627,7 +4671,8 @@
           "tier": 0,
           "aliases": [
             "strand",
-            "seven-wire strand"
+            "seven-wire strand",
+            "7 wire strand"
           ]
         },
         {
@@ -4802,7 +4847,8 @@
           "tier": 3,
           "aliases": [
             "steel relaxation",
-            "strand relaxation"
+            "strand relaxation",
+            "relaxation loss"
           ],
           "note": "Stress loss in strand held at constant length."
         },
@@ -5160,7 +5206,9 @@
           "aliases": [
             "Vc",
             "2 sqrt f'c bw d",
-            "2 lambda sqrt f'c bw d"
+            "2 lambda sqrt f'c bw d",
+            "concrete shear capacity",
+            "concrete contribution"
           ]
         },
         {
@@ -5220,7 +5268,8 @@
           "name": "Lightweight factor",
           "tier": 2,
           "aliases": [
-            "lambda"
+            "lambda",
+            "lambda factor"
           ]
         },
         {
@@ -5245,7 +5294,11 @@
           "name": "Critical section at d",
           "tier": 2,
           "aliases": [
-            "critical section"
+            "critical section",
+            "critical section d from support",
+            "d from face of support",
+            "critical section at d from support",
+            "d from support"
           ]
         },
         {
@@ -5504,7 +5557,8 @@
             "WWR",
             "WWF",
             "wire mesh",
-            "mesh"
+            "mesh",
+            "WWM"
           ]
         },
         {
@@ -5915,7 +5969,8 @@
           "aliases": [
             "moment-resisting frame",
             "rigid frame",
-            "portal frame"
+            "portal frame",
+            "MRF"
           ]
         },
         {
@@ -5932,7 +5987,8 @@
             "V-bracing",
             "K-bracing",
             "single diagonal bracing",
-            "concentric bracing"
+            "concentric bracing",
+            "cross bracing"
           ]
         },
         {
@@ -5957,7 +6013,9 @@
           "tier": 2,
           "aliases": [
             "SPSW",
-            "special plate shear wall"
+            "special plate shear wall",
+            "shear wall",
+            "steel shear wall"
           ]
         },
         {
@@ -6234,7 +6292,8 @@
           "name": "Snug-tight",
           "tier": 2,
           "aliases": [
-            "spud wrench"
+            "spud wrench",
+            "snug tightened"
           ]
         },
         {
@@ -6537,6 +6596,17 @@
             "rotational capacity"
           ],
           "note": "Lot test for galvanized high-strength bolts."
+        },
+        {
+          "name": "Slip-critical bolt",
+          "tier": 2,
+          "aliases": [
+            "slip critical",
+            "slip-critical joint",
+            "slip critical connection",
+            "SC bolt"
+          ],
+          "note": "RCSC joint types: snug-tightened, pretensioned, slip-critical"
         }
       ]
     },
@@ -6578,7 +6648,8 @@
           "name": "Size factor",
           "tier": 1,
           "aliases": [
-            "CF"
+            "CF",
+            "size"
           ]
         },
         {
@@ -6627,7 +6698,8 @@
           "name": "Volume factor",
           "tier": 2,
           "aliases": [
-            "CV"
+            "CV",
+            "volume"
           ]
         },
         {
@@ -6845,7 +6917,13 @@
           "name": "Dimension lumber",
           "tier": 2,
           "aliases": [
-            "dimensional lumber"
+            "dimensional lumber",
+            "2x4",
+            "2x6",
+            "2x8",
+            "2x10",
+            "2x12",
+            "2 by 4"
           ]
         },
         {
@@ -7158,14 +7236,14 @@
         },
         {
           "name": "Type M mortar",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "type M"
           ]
         },
         {
           "name": "Reinforced masonry",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "reinforced"
           ],
@@ -7194,16 +7272,17 @@
         },
         {
           "name": "Mortar joint",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "3/8 in. joint",
-            "3/8 inch joint"
+            "3/8 inch joint",
+            "joint"
           ],
           "note": "Standard joint is 3/8 in."
         },
         {
           "name": "Shear wall",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "masonry shear wall"
           ],
@@ -7223,7 +7302,11 @@
           "aliases": [
             "ladder wire",
             "truss wire",
-            "ladder reinforcement"
+            "ladder reinforcement",
+            "ladder",
+            "ladur",
+            "dur-o-wal",
+            "bed joint reinforcement"
           ]
         },
         {

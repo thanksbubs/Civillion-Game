@@ -42,7 +42,7 @@ export interface PromptSource {
 
 export type Intent =
   | { type: "hello"; name: string }
-  | { type: "answer"; answerIdx: number }
+  | { type: "answer"; answerIdx: number; points?: number }
   | { type: "skip" }
   | { type: "leave" };
 
@@ -194,11 +194,12 @@ export class PartyController {
   setSettings(settings: Partial<PartySettings>): void {
     if (this.isHost) this.apply({ type: "settings", settings });
   }
-  answer(answerIdx: number): void {
+  /** A matched answer; `points` is its tier's score and builds the player's tower. */
+  answer(answerIdx: number, points = 0): void {
     const id = this.actingId;
     if (!id) return;
-    if (this.isHost) this.hostAnswer(id, answerIdx);
-    else this.intent({ type: "answer", answerIdx });
+    if (this.isHost) this.hostAnswer(id, answerIdx, points);
+    else this.intent({ type: "answer", answerIdx, points });
   }
   /** Interstitial Skip: the host (or the single device) advances; anyone else votes "ready". */
   skip(): void {
@@ -278,13 +279,13 @@ export class PartyController {
 
   // ---------- host side ----------
 
-  private hostAnswer(playerId: string, answerIdx: number) {
+  private hostAnswer(playerId: string, answerIdx: number, points = 0) {
     const s = this.state;
     if (!s || s.phase !== "turn") return;
     const t = this.now();
     const grace = this.mode === "online" ? ANSWER_GRACE_MS : 0;
     if (t > s.turnEndsAt + grace) return;
-    this.apply({ type: "answer", playerId, answerIdx, now: Math.min(t, s.turnEndsAt) });
+    this.apply({ type: "answer", playerId, answerIdx, now: Math.min(t, s.turnEndsAt), points });
   }
 
   private hostSkip(playerId: string, force: boolean) {
@@ -304,7 +305,7 @@ export class PartyController {
         this.broadcast(); // the newcomer needs the state even if they could not join
         return;
       case "answer":
-        return this.hostAnswer(from, intent.answerIdx);
+        return this.hostAnswer(from, intent.answerIdx, typeof intent.points === "number" ? intent.points : 0);
       case "skip":
         return this.hostSkip(from, false);
       case "leave":

@@ -65,3 +65,14 @@ Kept after checking: "Bailey bridge" (portable prefabricated truss bridge, Briti
 ### Answer-gap pass: owner follow-ups
 - sta-force-load-draw-free-body: added **Centripetal force** [T1] with a note that it is the net inward force (kinetic diagram), not an extra force. Without it, "centripetal force" fuzzed to Centrifugal force [T5], giving the top tier to a common slip.
 - sta-check-overturning-sliding: Bookshelf T4 → T2 and Vending machine T4 → T3, so they sit nearer the new Crate/refrigerator answer [T1]; furniture tip-over is a familiar check, not a deep cut.
+
+## Obvious-answer pass review (2026-12-18)
+Skeptical-PE review of the obvious-answer pass (9 answers and 53 aliases added, 5 answers moved up a tier). 0 answers cut, 0 retiered, 7 aliases cut.
+
+- sta-feature-rule-shear-moment-diagrams, "Jump in shear": cut aliases "point load" and "concentrated load". A load is the cause, not a feature or rule of the diagram. ("jump at point load" stays, so a bare "point load" still reaches this T0 answer through a partial match.)
+- sta-feature-rule-shear-moment-diagrams, "Jump in moment": cut aliases "couple" and "applied moment" for the same reason.
+- sta-kinetics-principle-method, "Work-energy principle": cut alias "kinetic energy". It is a quantity, not a principle or method.
+- sta-kinetics-principle-method, "Conservation of energy": cut alias "potential energy". It is a quantity, not a principle or method.
+- sta-kinetics-principle-method, "Conservation of angular momentum": cut alias "angular momentum". It is a quantity; "conservation of angular momentum" and "angular impulse and momentum" remain.
+
+Checked and kept: the new answers Neutral axis, Law of sines / Law of cosines / Pythagorean theorem (law prompt), Impact factor (ratio of dynamic to static response is the mechanics-of-materials sense, n = 2 for a suddenly applied load is right), Overturning (crane), Door closer, Garage door mechanism, Shear wall; the remaining added aliases; and the 5 retiers up (Applied force, Acceleration due to gravity, Kinematic equations, Weather, Tilt-up panel), all needed to hold the T0/T1 caps.

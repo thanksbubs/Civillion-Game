@@ -115,7 +115,9 @@
           "tier": 2,
           "aliases": [
             "survey controller",
-            "field controller"
+            "field controller",
+            "tablet",
+            "field tablet"
           ]
         },
         {
@@ -562,7 +564,10 @@
             "ALTA/NSPS survey",
             "ALTA/NSPS land title survey",
             "ALTA",
-            "land title survey"
+            "land title survey",
+            "ALTA/ACSM",
+            "ALTA/ACSM survey",
+            "ALTA/ACSM land title survey"
           ]
         },
         {
@@ -649,7 +654,9 @@
           "name": "Engineering survey",
           "tier": 2,
           "aliases": [
-            "engineering surveying"
+            "engineering surveying",
+            "design survey",
+            "engineering design survey"
           ]
         },
         {
@@ -891,6 +898,23 @@
             "riparian survey"
           ],
           "note": "Locates a boundary along a river, lake or tidal water."
+        },
+        {
+          "name": "Preliminary survey",
+          "tier": 3,
+          "aliases": [
+            "preliminary engineering survey",
+            "prelim survey"
+          ]
+        },
+        {
+          "name": "Building survey",
+          "tier": 4,
+          "aliases": [
+            "floor plan survey",
+            "measured building survey",
+            "building measurement survey"
+          ]
         }
       ]
     },
@@ -917,7 +941,8 @@
           "name": "Meter",
           "tier": 0,
           "aliases": [
-            "metre"
+            "metre",
+            "m"
           ]
         },
         {
@@ -1255,7 +1280,10 @@
           "aliases": [
             "rangefinder",
             "laser distance meter",
-            "laser"
+            "laser",
+            "disto",
+            "Leica Disto",
+            "handheld laser"
           ]
         },
         {
@@ -1866,6 +1894,13 @@
         {
           "name": "Nain Singh",
           "tier": 5
+        },
+        {
+          "name": "Gerardus Mercator",
+          "tier": 3,
+          "aliases": [
+            "Mercator"
+          ]
         }
       ]
     },
@@ -1951,7 +1986,10 @@
           "tier": 2,
           "aliases": [
             "IS",
-            "side shot"
+            "side shot",
+            "IFS",
+            "intermediate foresight",
+            "intermediate sight reading"
           ]
         },
         {
@@ -2083,7 +2121,9 @@
           "tier": 3,
           "aliases": [
             "collimation",
-            "line of sight error"
+            "line of sight error",
+            "C factor",
+            "collimation factor"
           ],
           "note": "Line of sight not truly horizontal when the bubble is centered."
         },
@@ -2384,7 +2424,8 @@
           "name": "Azimuth",
           "tier": 0,
           "aliases": [
-            "Az"
+            "Az",
+            "clockwise from north"
           ]
         },
         {
@@ -2677,13 +2718,17 @@
           "note": "North-south component of a traverse leg: length times cos(bearing).",
           "aliases": [
             "lat and dep",
-            "latitudes and departures"
+            "latitudes and departures",
+            "lat"
           ]
         },
         {
           "name": "Departure",
           "tier": 0,
-          "note": "East-west component of a traverse leg: length times sin(bearing)."
+          "note": "East-west component of a traverse leg: length times sin(bearing).",
+          "aliases": [
+            "dep"
+          ]
         },
         {
           "name": "Error of closure",
@@ -2731,7 +2776,7 @@
         },
         {
           "name": "Bearing computation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "bearing",
             "bearings and azimuths"
@@ -2739,14 +2784,14 @@
         },
         {
           "name": "Azimuth computation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "azimuth"
           ]
         },
         {
           "name": "Horizontal distance",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "HD",
             "distances"
@@ -3068,6 +3113,14 @@
           "name": "Condition equations",
           "tier": 5,
           "note": "Least squares form using geometric conditions, e.g., angle sums."
+        },
+        {
+          "name": "Double parallel distance",
+          "tier": 4,
+          "aliases": [
+            "DPD",
+            "DPD method"
+          ]
         }
       ]
     },
@@ -3220,7 +3273,10 @@
             "DTM comparison",
             "DTM",
             "DEM",
-            "DTM volume"
+            "DTM volume",
+            "digital terrain model",
+            "digital elevation model",
+            "DTM method"
           ],
           "note": "Volume between existing and design surfaces."
         },
@@ -3344,7 +3400,8 @@
           "aliases": [
             "NAD 1983",
             "North American Datum of 1983",
-            "NAD"
+            "NAD",
+            "North American Datum"
           ],
           "note": "Current US horizontal datum."
         },
@@ -3617,7 +3674,8 @@
           "aliases": [
             "IGb08",
             "IGS14",
-            "IGS20"
+            "IGS20",
+            "IGS frame"
           ]
         },
         {
@@ -3727,7 +3785,12 @@
             "geodetic coordinates",
             "ellipsoidal coordinates",
             "geographic coordinate system",
-            "GCS"
+            "GCS",
+            "GPS coordinates",
+            "lat/lon",
+            "lat lon",
+            "WGS 84 geographic",
+            "WGS 84"
           ]
         },
         {
@@ -3773,7 +3836,8 @@
           "tier": 2,
           "aliases": [
             "Hotine oblique Mercator",
-            "HOM"
+            "HOM",
+            "Hotine"
           ],
           "note": "Used for the Alaska panhandle State Plane zone."
         },
@@ -4083,7 +4147,9 @@
           "aliases": [
             "rod out of plumb",
             "tilted rod",
-            "leaning rod"
+            "leaning rod",
+            "rod tilt",
+            "rod plumbing"
           ]
         },
         {
@@ -4092,7 +4158,10 @@
           "aliases": [
             "setup error",
             "optical plummet error",
-            "tribrach out of adjustment"
+            "tribrach out of adjustment",
+            "plumbing error",
+            "plumbing",
+            "instrument not over point"
           ]
         },
         {
@@ -4507,7 +4576,7 @@
         },
         {
           "name": "Map symbols",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "symbol",
             "topographic symbols"
@@ -4886,6 +4955,14 @@
           "aliases": [
             "collar"
           ]
+        },
+        {
+          "name": "Cross section",
+          "tier": 3,
+          "aliases": [
+            "cross-section view",
+            "topographic cross section"
+          ]
         }
       ]
     },
@@ -4930,7 +5007,8 @@
           "tier": 1,
           "aliases": [
             "base receiver",
-            "reference station"
+            "reference station",
+            "base"
           ]
         },
         {
@@ -4942,7 +5020,7 @@
         },
         {
           "name": "BeiDou",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "BDS",
             "Compass",
@@ -5125,7 +5203,10 @@
           "name": "Pseudorange",
           "tier": 3,
           "aliases": [
-            "code range"
+            "code range",
+            "code phase",
+            "code-phase positioning",
+            "code measurement"
           ],
           "note": "Range from code timing, including clock error."
         },
@@ -5918,7 +5999,12 @@
         {
           "name": "Compass box",
           "tier": 4,
-          "note": "Magnetic compass mounted on a transit."
+          "note": "Magnetic compass mounted on a transit.",
+          "aliases": [
+            "magnetic compass",
+            "trough compass",
+            "compass needle"
+          ]
         },
         {
           "name": "Target tracking system",
@@ -6130,7 +6216,8 @@
             "640 acres",
             "one square mile",
             "square mile",
-            "section of land"
+            "section of land",
+            "1 square mile"
           ]
         },
         {
@@ -6505,7 +6592,10 @@
           "tier": 4,
           "aliases": [
             "BLM Manual",
-            "1973 Manual"
+            "1973 Manual",
+            "2009 Manual",
+            "2009 Manual of Surveying Instructions",
+            "the Manual"
           ],
           "note": "The BLM's rulebook for PLSS surveys."
         },
@@ -6664,7 +6754,9 @@
           "tier": 1,
           "aliases": [
             "plat map",
-            "subdivision plat"
+            "subdivision plat",
+            "recorded plat",
+            "record plat"
           ]
         },
         {
@@ -6684,7 +6776,7 @@
         },
         {
           "name": "Boundary survey",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "property survey",
             "lot survey"
@@ -6692,7 +6784,7 @@
         },
         {
           "name": "Property corner",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "corner",
             "lot corner",
@@ -6701,7 +6793,7 @@
         },
         {
           "name": "Iron pin",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "pin",
             "property pin",
@@ -6716,15 +6808,15 @@
         },
         {
           "name": "Bearing",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Lot",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Parcel",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "tract",
             "land parcel"
@@ -6732,7 +6824,7 @@
         },
         {
           "name": "Utility easement",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "PUE",
             "public utility easement"
@@ -7396,6 +7488,55 @@
           "aliases": [
             "bona fide purchaser"
           ]
+        },
+        {
+          "name": "Boundary line agreement",
+          "tier": 3,
+          "aliases": [
+            "boundary agreement",
+            "lot line agreement"
+          ]
+        },
+        {
+          "name": "Aliquot part",
+          "tier": 3,
+          "aliases": [
+            "aliquot",
+            "aliquot description"
+          ]
+        },
+        {
+          "name": "Estoppel",
+          "tier": 4,
+          "aliases": [
+            "boundary by estoppel"
+          ]
+        },
+        {
+          "name": "Erosion",
+          "tier": 3,
+          "aliases": [
+            "gradual erosion"
+          ]
+        },
+        {
+          "name": "Abstract of title",
+          "tier": 4,
+          "aliases": [
+            "abstract",
+            "title abstract"
+          ]
+        },
+        {
+          "name": "Measured dimension",
+          "tier": 3,
+          "aliases": [
+            "measured",
+            "measured distance",
+            "measured bearing",
+            "record vs measured",
+            "record and measured"
+          ]
         }
       ]
     },
@@ -7456,10 +7597,12 @@
         },
         {
           "name": "Centerline stake",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "centerline",
-            "CL stake"
+            "CL stake",
+            "CL",
+            "C/L"
           ]
         },
         {
@@ -7469,26 +7612,31 @@
             "station",
             "chainage",
             "full station",
-            "plus"
+            "plus",
+            "sta"
           ]
         },
         {
           "name": "Grade",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "design grade"
           ]
         },
         {
           "name": "Elevation",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
-            "design elevation"
+            "design elevation",
+            "FFE",
+            "finished floor elevation",
+            "finished floor",
+            "finish floor"
           ]
         },
         {
           "name": "Project benchmark",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "benchmark",
             "temporary benchmark",
@@ -7498,7 +7646,7 @@
         },
         {
           "name": "Survey stake",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "stake",
             "wood stake",
@@ -8094,7 +8242,10 @@
         {
           "name": "Swing ties",
           "tier": 5,
-          "note": "Distances from several reference points to reset a point."
+          "note": "Distances from several reference points to reset a point.",
+          "aliases": [
+            "reference ties"
+          ]
         }
       ]
     },
@@ -8115,19 +8266,22 @@
             "orthoimage",
             "orthomosaic",
             "orthophotograph",
-            "ortho"
+            "ortho",
+            "mosaic",
+            "image mosaic"
           ]
         },
         {
           "name": "Point cloud",
-          "tier": 0
+          "tier": 1
         },
         {
           "name": "Ground control point",
-          "tier": 0,
+          "tier": 1,
           "aliases": [
             "GCP",
-            "ground control"
+            "ground control",
+            "GCPs"
           ]
         },
         {
@@ -8170,14 +8324,14 @@
         },
         {
           "name": "Sidelap",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "side overlap"
           ]
         },
         {
           "name": "Stereo pair",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "stereo model"
           ]
@@ -8194,7 +8348,7 @@
         },
         {
           "name": "DEM",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "digital elevation model"
           ]
@@ -8209,14 +8363,14 @@
         },
         {
           "name": "Spatial resolution",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "resolution"
           ]
         },
         {
           "name": "Pixel",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "pixel size"
           ]
@@ -8455,7 +8609,9 @@
           "tier": 3,
           "aliases": [
             "inertial measurement unit",
-            "INS"
+            "INS",
+            "GNSS/IMU",
+            "GPS/IMU"
           ],
           "note": "Measures sensor orientation during flight."
         },
@@ -8924,6 +9080,13 @@
           "aliases": [
             "floating dot"
           ]
+        },
+        {
+          "name": "TIN",
+          "tier": 3,
+          "aliases": [
+            "triangulated irregular network"
+          ]
         }
       ]
     },
@@ -9003,7 +9166,7 @@
         },
         {
           "name": "Hub and tack",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "hub",
             "tack"
@@ -9011,7 +9174,7 @@
         },
         {
           "name": "Wooden stake",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "stake",
             "survey stake"
@@ -9068,7 +9231,10 @@
           "tier": 2,
           "aliases": [
             "witness marker",
-            "fiberglass witness post"
+            "fiberglass witness post",
+            "carsonite",
+            "carsonite post",
+            "fiberglass post"
           ]
         },
         {
@@ -9120,7 +9286,9 @@
             "monument box",
             "monument case",
             "range box",
-            "monument cover"
+            "monument cover",
+            "cast iron monument box",
+            "cast iron box"
           ],
           "note": "Access box over a monument in pavement."
         },
@@ -9302,7 +9470,10 @@
             "pits and mound",
             "mound of earth",
             "cairn",
-            "rock pile"
+            "rock pile",
+            "pits",
+            "mound and pits",
+            "mound"
           ],
           "note": "Historic PLSS corner marker where no stone or tree was handy."
         },

@@ -67,3 +67,12 @@ Verified:
 - `mat-asphalt-test` / "Solubility test": note no longer says it is in "PG specs" (it is not in the AASHTO M 320 table; many agencies add it); now "percent soluble in trichloroethylene".
 
 Checked from knowledge and kept: ASTM C618/C989/C1240, C805, C597, C138, C642, C1152/C1218, C469, C1609, C117, C1328, C1600, E84; AASHTO T 336, M 332, T 166, T 283, T 331; ACI 223 and 303; temper embrittlement range about 375–575 °C.
+
+## Obvious-answer pass review (2026-12-18)
+Skeptical-PE review of the 11 answers and 75 aliases added in the obvious-answer pass (no retiers in this topic).
+- `mat-concrete-mix-ingredient` / "Pigment": cut alias "dye"; integral color is pigment (mostly iron oxides), dyes are topical surface treatments, not mix ingredients.
+- `mat-concrete-mix-ingredient` / "Entrained air": cut alias "entrapped air" (accidental voids, not an ingredient anyone adds); note reworded to entrained air only. (The input still fuzzes to Entrained air via matcher typo tolerance; acceptable.)
+- `mat-engineered-wood-product` / "Structural composite lumber": cut alias "engineered lumber"; it restates the prompt and is used loosely for all EWP (I-joists, glulam), so it should not earn T3.
+- `mat-asphalt-mix-volumetrics` / "Mix bulk specific gravity": cut alias "specific gravity"; six answers are specific gravities (Gmb, Gmm, Gse, Gsb, Gsa, Gb), so the bare term should not pick Gmb.
+
+Checked and kept: Blended cement (ASTM C595 Types IL, IS, IP, IT), Maturity method (ASTM C1074), Eutectic (4.3% C, ledeburite; also stops "eutectic" from fuzzing into Eutectoid), Hardening, Preheating and PWHT (welding thermal treatments alongside HAZ), waterborne and oil-borne preservative classes (AWPA), Polished and Pumped concrete, celite as the Törnebohm name of the ferrite phase, and all other new aliases; spot-checked with content:try.

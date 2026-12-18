@@ -19,7 +19,9 @@
             "isolated footing",
             "pad footing",
             "column footing",
-            "shallow foundation"
+            "shallow foundation",
+            "footer",
+            "spread footer"
           ]
         },
         {
@@ -27,7 +29,8 @@
           "tier": 0,
           "aliases": [
             "piles",
-            "deep foundation"
+            "deep foundation",
+            "driven pile"
           ]
         },
         {
@@ -48,7 +51,9 @@
           "aliases": [
             "mat",
             "raft",
-            "raft foundation"
+            "raft foundation",
+            "mat slab",
+            "raft slab"
           ]
         },
         {
@@ -116,7 +121,8 @@
           "tier": 2,
           "aliases": [
             "steel H-pile",
-            "HP pile"
+            "HP pile",
+            "steel pile"
           ]
         },
         {
@@ -460,7 +466,11 @@
             "L wall",
             "inverted T wall",
             "reinforced concrete wall",
-            "RC retaining wall"
+            "RC retaining wall",
+            "cast in place wall",
+            "cast-in-place concrete wall",
+            "cast in place retaining wall",
+            "concrete retaining wall"
           ]
         },
         {
@@ -475,7 +485,9 @@
           "tier": 1,
           "aliases": [
             "sheet piles",
-            "sheet piling"
+            "sheet piling",
+            "sheeting",
+            "steel sheeting"
           ]
         },
         {
@@ -484,7 +496,11 @@
           "aliases": [
             "mechanically stabilized earth",
             "MSE",
-            "reinforced earth"
+            "reinforced earth",
+            "reinforced soil wall",
+            "geogrid wall",
+            "geogrid reinforced wall",
+            "MSE retaining wall"
           ]
         },
         {
@@ -626,7 +642,9 @@
             "rakers",
             "raker bracing",
             "raker shoring",
-            "struts and wales"
+            "struts and wales",
+            "braced cut",
+            "braced wall"
           ],
           "note": "Walls supported by struts and wales across the excavation."
         },
@@ -842,7 +860,9 @@
           "aliases": [
             "gamma d",
             "dry density",
-            "rho d"
+            "rho d",
+            "gamma dry",
+            "dry weight density"
           ]
         },
         {
@@ -863,7 +883,10 @@
             "moist density",
             "wet unit weight",
             "wet density",
-            "bulk density"
+            "bulk density",
+            "unit weight",
+            "density",
+            "total density"
           ]
         },
         {
@@ -880,7 +903,10 @@
           "aliases": [
             "submerged unit weight",
             "effective unit weight",
-            "gamma prime"
+            "gamma prime",
+            "submerged density",
+            "buoyant density",
+            "effective density"
           ]
         },
         {
@@ -1028,7 +1054,10 @@
           "tier": 4,
           "aliases": [
             "maximum dry density",
-            "gamma d max"
+            "gamma d max",
+            "max dry density",
+            "max dry unit weight",
+            "MDD"
           ],
           "note": "Peak of the Proctor compaction curve."
         },
@@ -1074,6 +1103,15 @@
           "aliases": [
             "Mw"
           ]
+        },
+        {
+          "name": "Optimum moisture content",
+          "tier": 3,
+          "aliases": [
+            "OMC",
+            "optimum water content",
+            "optimum moisture"
+          ]
         }
       ]
     },
@@ -1096,7 +1134,8 @@
             "smooth drum",
             "steel drum roller",
             "steamroller",
-            "drum roller"
+            "drum roller",
+            "roller"
           ]
         },
         {
@@ -1171,7 +1210,9 @@
           "name": "Hand tamper",
           "tier": 2,
           "aliases": [
-            "hand tamp"
+            "hand tamp",
+            "tamper",
+            "tamp"
           ]
         },
         {
@@ -1194,7 +1235,8 @@
           "name": "Trench roller",
           "tier": 3,
           "aliases": [
-            "walk-behind roller"
+            "walk-behind roller",
+            "trench compactor"
           ],
           "note": "Narrow remote-controlled or walk-behind padfoot roller for trenches."
         },
@@ -1388,7 +1430,7 @@
         },
         {
           "name": "Marble",
-          "tier": 1
+          "tier": 2
         },
         {
           "name": "Shale",
@@ -1821,7 +1863,10 @@
           "aliases": [
             "oedometer test",
             "oedometer",
-            "one-dimensional consolidation test"
+            "one-dimensional consolidation test",
+            "consol",
+            "consol test",
+            "consolidometer test"
           ]
         },
         {
@@ -2016,7 +2061,10 @@
             "P200 wash",
             "fines content",
             "fines content test",
-            "percent fines"
+            "percent fines",
+            "percent passing 200",
+            "percent passing No. 200",
+            "P200"
           ],
           "note": "Amount of material finer than the No. 200 sieve by washing (ASTM D1140)."
         },
@@ -2351,7 +2399,10 @@
           "tier": 1,
           "aliases": [
             "test trench",
-            "pit"
+            "pit",
+            "trenching",
+            "exploratory trench",
+            "backhoe pit"
           ]
         },
         {
@@ -2559,7 +2610,10 @@
           "tier": 3,
           "aliases": [
             "DCP",
-            "DCP test"
+            "DCP test",
+            "dynamic cone",
+            "dynamic cone penetration test",
+            "dynamic cone penetrometer test"
           ],
           "note": "Hand-driven cone; blows per depth correlate to strength."
         },
@@ -3012,62 +3066,98 @@
         {
           "name": "CL",
           "tier": 0,
-          "note": "Lean clay."
+          "note": "Lean clay.",
+          "aliases": [
+            "lean clay"
+          ]
         },
         {
           "name": "SP",
           "tier": 0,
-          "note": "Poorly graded sand."
+          "note": "Poorly graded sand.",
+          "aliases": [
+            "poorly graded sand"
+          ]
         },
         {
           "name": "SW",
           "tier": 1,
-          "note": "Well-graded sand."
+          "note": "Well-graded sand.",
+          "aliases": [
+            "well graded sand"
+          ]
         },
         {
           "name": "CH",
           "tier": 1,
-          "note": "Fat clay."
+          "note": "Fat clay.",
+          "aliases": [
+            "fat clay"
+          ]
         },
         {
           "name": "ML",
           "tier": 1,
-          "note": "Silt."
+          "note": "Silt.",
+          "aliases": [
+            "silt"
+          ]
         },
         {
           "name": "GW",
           "tier": 2,
-          "note": "Well-graded gravel."
+          "note": "Well-graded gravel.",
+          "aliases": [
+            "well graded gravel"
+          ]
         },
         {
           "name": "GP",
           "tier": 2,
-          "note": "Poorly graded gravel."
+          "note": "Poorly graded gravel.",
+          "aliases": [
+            "poorly graded gravel"
+          ]
         },
         {
           "name": "SM",
           "tier": 2,
-          "note": "Silty sand."
+          "note": "Silty sand.",
+          "aliases": [
+            "silty sand"
+          ]
         },
         {
           "name": "SC",
           "tier": 2,
-          "note": "Clayey sand."
+          "note": "Clayey sand.",
+          "aliases": [
+            "clayey sand"
+          ]
         },
         {
           "name": "MH",
           "tier": 2,
-          "note": "Elastic silt."
+          "note": "Elastic silt.",
+          "aliases": [
+            "elastic silt"
+          ]
         },
         {
           "name": "GM",
           "tier": 3,
-          "note": "Silty gravel."
+          "note": "Silty gravel.",
+          "aliases": [
+            "silty gravel"
+          ]
         },
         {
           "name": "GC",
           "tier": 3,
-          "note": "Clayey gravel."
+          "note": "Clayey gravel.",
+          "aliases": [
+            "clayey gravel"
+          ]
         },
         {
           "name": "OL",
@@ -3083,64 +3173,99 @@
           "name": "Pt",
           "tier": 3,
           "aliases": [
-            "peat"
+            "peat",
+            "highly organic soil",
+            "highly organic"
           ],
           "note": "Highly organic soil (peat)."
         },
         {
           "name": "CL-ML",
           "tier": 3,
-          "note": "Silty clay: plots in the hatched zone of the plasticity chart."
+          "note": "Silty clay: plots in the hatched zone of the plasticity chart.",
+          "aliases": [
+            "silty clay"
+          ]
         },
         {
           "name": "SW-SM",
           "tier": 4,
-          "note": "Well-graded sand with silt (5 to 12% fines)."
+          "note": "Well-graded sand with silt (5 to 12% fines).",
+          "aliases": [
+            "well graded sand with silt"
+          ]
         },
         {
           "name": "SP-SM",
           "tier": 4,
-          "note": "Poorly graded sand with silt (5 to 12% fines)."
+          "note": "Poorly graded sand with silt (5 to 12% fines).",
+          "aliases": [
+            "poorly graded sand with silt"
+          ]
         },
         {
           "name": "GW-GM",
           "tier": 4,
-          "note": "Well-graded gravel with silt."
+          "note": "Well-graded gravel with silt.",
+          "aliases": [
+            "well graded gravel with silt"
+          ]
         },
         {
           "name": "GP-GM",
           "tier": 4,
-          "note": "Poorly graded gravel with silt."
+          "note": "Poorly graded gravel with silt.",
+          "aliases": [
+            "poorly graded gravel with silt"
+          ]
         },
         {
           "name": "SC-SM",
           "tier": 4,
-          "note": "Silty, clayey sand: fines plot as CL-ML."
+          "note": "Silty, clayey sand: fines plot as CL-ML.",
+          "aliases": [
+            "silty clayey sand"
+          ]
         },
         {
           "name": "SW-SC",
           "tier": 5,
-          "note": "Well-graded sand with clay."
+          "note": "Well-graded sand with clay.",
+          "aliases": [
+            "well graded sand with clay"
+          ]
         },
         {
           "name": "SP-SC",
           "tier": 5,
-          "note": "Poorly graded sand with clay."
+          "note": "Poorly graded sand with clay.",
+          "aliases": [
+            "poorly graded sand with clay"
+          ]
         },
         {
           "name": "GW-GC",
           "tier": 5,
-          "note": "Well-graded gravel with clay."
+          "note": "Well-graded gravel with clay.",
+          "aliases": [
+            "well graded gravel with clay"
+          ]
         },
         {
           "name": "GP-GC",
           "tier": 5,
-          "note": "Poorly graded gravel with clay."
+          "note": "Poorly graded gravel with clay.",
+          "aliases": [
+            "poorly graded gravel with clay"
+          ]
         },
         {
           "name": "GC-GM",
           "tier": 5,
-          "note": "Silty, clayey gravel: fines plot as CL-ML."
+          "note": "Silty, clayey gravel: fines plot as CL-ML.",
+          "aliases": [
+            "silty clayey gravel"
+          ]
         }
       ]
     },
@@ -3198,7 +3323,12 @@
           "aliases": [
             "gradation",
             "particle size distribution",
-            "GSD"
+            "GSD",
+            "particle size",
+            "grain size",
+            "sieve analysis",
+            "gradation curve",
+            "grain size curve"
           ]
         },
         {
@@ -3284,7 +3414,9 @@
           "tier": 2,
           "aliases": [
             "Gs",
-            "specific gravity of solids"
+            "specific gravity of solids",
+            "spec gravity",
+            "specific gravity of soil"
           ]
         },
         {
@@ -3499,6 +3631,17 @@
           "aliases": [
             "Trask sorting coefficient"
           ]
+        },
+        {
+          "name": "Unit weight",
+          "tier": 2,
+          "aliases": [
+            "dry unit weight",
+            "dry density",
+            "in situ density",
+            "bulk density",
+            "total unit weight"
+          ]
         }
       ]
     },
@@ -3580,7 +3723,9 @@
             "swell index",
             "swelling index",
             "Cr",
-            "Cs"
+            "Cs",
+            "rebound index",
+            "unloading index"
           ]
         },
         {
@@ -3613,7 +3758,10 @@
           "tier": 2,
           "aliases": [
             "secondary consolidation",
-            "creep"
+            "creep",
+            "creep settlement",
+            "secondary settlement",
+            "secondary consolidation settlement"
           ]
         },
         {
@@ -3846,11 +3994,12 @@
         },
         {
           "name": "Terzaghi consolidation theory",
-          "tier": 4,
+          "tier": 2,
           "aliases": [
             "Terzaghi consolidation",
             "Terzaghi's consolidation equation",
-            "one-dimensional consolidation theory"
+            "one-dimensional consolidation theory",
+            "Terzaghi"
           ],
           "note": "One-dimensional consolidation theory: first published in 1923, popularized in Erdbaumechanik (1925)."
         },
@@ -3938,6 +4087,18 @@
             "LIR"
           ],
           "note": "Ratio of each oedometer load step to the previous load, usually 1."
+        },
+        {
+          "name": "Oedometer test",
+          "tier": 2,
+          "aliases": [
+            "oedometer",
+            "consolidation test",
+            "consol test",
+            "consol",
+            "one-dimensional consolidation test",
+            "1D consolidation test"
+          ]
         }
       ]
     },
@@ -4691,7 +4852,7 @@
         },
         {
           "name": "Taylor's stability chart",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "Taylor chart",
             "stability number",
@@ -4760,7 +4921,10 @@
             "plane failure",
             "translational slide",
             "planar slip surface",
-            "translational failure"
+            "translational failure",
+            "planar slide",
+            "plane slide",
+            "translational slip"
           ]
         },
         {
@@ -4833,6 +4997,13 @@
           "tier": 2
         },
         {
+          "name": "Pore water pressure",
+          "tier": 2,
+          "aliases": [
+            "pore pressure"
+          ]
+        },
+        {
           "name": "Friction circle method",
           "tier": 3,
           "aliases": [
@@ -4846,7 +5017,10 @@
           "aliases": [
             "sliding block method",
             "two-wedge method",
-            "block analysis"
+            "block analysis",
+            "wedge failure",
+            "block failure",
+            "wedge analysis"
           ],
           "note": "Planar sliding blocks; good for weak layers."
         },
@@ -4963,7 +5137,9 @@
         {
           "name": "Mudflow",
           "tier": 3,
-          "aliases": []
+          "aliases": [
+            "mudslide"
+          ]
         },
         {
           "name": "Debris flow",
@@ -5160,6 +5336,30 @@
           "aliases": [
             "UTEXAS4"
           ]
+        },
+        {
+          "name": "Toe circle",
+          "tier": 3,
+          "aliases": [
+            "toe failure",
+            "toe circle failure"
+          ]
+        },
+        {
+          "name": "Base circle",
+          "tier": 4,
+          "aliases": [
+            "base failure",
+            "midpoint circle",
+            "base circle failure"
+          ]
+        },
+        {
+          "name": "Slope circle",
+          "tier": 4,
+          "aliases": [
+            "slope circle failure"
+          ]
         }
       ]
     },
@@ -5221,7 +5421,7 @@
         },
         {
           "name": "Normal stress",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "effective normal stress",
             "sigma n"
@@ -5620,7 +5820,9 @@
           "aliases": [
             "filter fabric",
             "geofabric",
-            "fabric"
+            "fabric",
+            "filter cloth",
+            "geotextile fabric"
           ]
         },
         {
@@ -5745,7 +5947,9 @@
             "ECB",
             "straw blanket",
             "excelsior blanket",
-            "erosion blanket"
+            "erosion blanket",
+            "erosion control mat",
+            "erosion mat"
           ],
           "note": "Temporary degradable blanket for slope erosion control."
         },
@@ -5939,7 +6143,10 @@
             "expansive clay",
             "swelling clay",
             "shrink-swell",
-            "swelling soil"
+            "swelling soil",
+            "heaving clay",
+            "heaving soil",
+            "clay swelling"
           ]
         },
         {
@@ -5952,7 +6159,10 @@
             "bad compaction",
             "improper compaction",
             "undocumented fill",
-            "uncontrolled fill"
+            "uncontrolled fill",
+            "bad fill",
+            "poor fill",
+            "unsuitable fill"
           ]
         },
         {
@@ -5960,7 +6170,10 @@
           "tier": 1,
           "aliases": [
             "frost action",
-            "frost"
+            "frost",
+            "freeze thaw",
+            "freeze-thaw cycles",
+            "freezing"
           ]
         },
         {
@@ -5968,7 +6181,10 @@
           "tier": 1,
           "aliases": [
             "washout",
-            "scour"
+            "scour",
+            "erosion under footing",
+            "undermining",
+            "undermined footing"
           ]
         },
         {
@@ -6008,7 +6224,10 @@
           "tier": 2,
           "aliases": [
             "excessive load",
-            "overload"
+            "overload",
+            "excess load",
+            "excessive loading",
+            "added load"
           ]
         },
         {
@@ -6017,7 +6236,11 @@
           "aliases": [
             "organic decay",
             "organic soil",
-            "peat"
+            "peat",
+            "organic material",
+            "organic matter",
+            "organics",
+            "buried organics"
           ]
         },
         {
@@ -6049,7 +6272,11 @@
             "leaking water line",
             "pipe leak",
             "water leak",
-            "broken pipe"
+            "broken pipe",
+            "water main break",
+            "main break",
+            "sewer leak",
+            "leaking sewer"
           ]
         },
         {
@@ -6099,7 +6326,9 @@
             "soil shrinkage",
             "desiccation",
             "drying",
-            "soil drying"
+            "soil drying",
+            "clay shrinkage",
+            "shrinkage"
           ],
           "note": "Drying shrinks clay and drops foundations."
         },
@@ -6669,7 +6898,8 @@
           "aliases": [
             "deep dynamic compaction",
             "heavy tamping",
-            "DDC"
+            "DDC",
+            "dynamic tamping"
           ]
         },
         {
@@ -6711,7 +6941,8 @@
             "prefabricated vertical drains",
             "PVDs",
             "vertical drains",
-            "band drains"
+            "band drains",
+            "PVD"
           ]
         },
         {
@@ -6788,7 +7019,9 @@
           "tier": 2,
           "aliases": [
             "chemical treatment",
-            "chemical stabilisation"
+            "chemical stabilisation",
+            "soil stabilization",
+            "soil stabilisation"
           ]
         },
         {
@@ -7133,7 +7366,8 @@
             "bore and jack",
             "HAB",
             "horizontal auger boring",
-            "horizontal boring"
+            "horizontal boring",
+            "auger bore"
           ]
         },
         {
@@ -7162,7 +7396,11 @@
           "name": "Cured-in-place pipe",
           "tier": 2,
           "aliases": [
-            "CIPP"
+            "CIPP",
+            "pipe lining",
+            "relining",
+            "pipe relining",
+            "cured in place lining"
           ]
         },
         {
@@ -7454,7 +7692,10 @@
           "name": "Liquefaction",
           "tier": 0,
           "aliases": [
-            "soil liquefaction"
+            "soil liquefaction",
+            "liquefy",
+            "liquefied soil",
+            "liquefaction hazard"
           ]
         },
         {
@@ -7462,7 +7703,8 @@
           "tier": 0,
           "aliases": [
             "shaking",
-            "strong ground motion"
+            "strong ground motion",
+            "ground motion"
           ]
         },
         {
@@ -7481,7 +7723,7 @@
         },
         {
           "name": "Sand boils",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "sand blows",
             "sand volcano"
@@ -7496,7 +7738,7 @@
         },
         {
           "name": "Site amplification",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "amplification",
             "soil amplification"
@@ -7507,7 +7749,9 @@
           "tier": 1,
           "aliases": [
             "Mw",
-            "magnitude"
+            "magnitude",
+            "magnitude scale",
+            "earthquake magnitude"
           ]
         },
         {
@@ -7528,7 +7772,7 @@
         },
         {
           "name": "P wave",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "primary wave",
             "compression wave"
@@ -7536,7 +7780,7 @@
         },
         {
           "name": "S wave",
-          "tier": 1,
+          "tier": 2,
           "aliases": [
             "shear wave",
             "secondary wave"
@@ -7557,7 +7801,9 @@
           "tier": 2,
           "aliases": [
             "seismic site class",
-            "NEHRP site class"
+            "NEHRP site class",
+            "site classification",
+            "soil site class"
           ]
         },
         {
@@ -7681,7 +7927,11 @@
         },
         {
           "name": "Active fault",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "fault",
+            "faulting"
+          ]
         },
         {
           "name": "Ground failure",
@@ -8100,6 +8350,13 @@
           "tier": 5,
           "aliases": [
             "fling"
+          ]
+        },
+        {
+          "name": "Seismic waves",
+          "tier": 2,
+          "aliases": [
+            "earthquake waves"
           ]
         }
       ]

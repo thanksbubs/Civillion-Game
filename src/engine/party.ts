@@ -19,6 +19,8 @@ export interface PartyPlayer {
   name: string;
   lives: number;
   left?: boolean;
+  /** Points from this game's answers: each player's tower on the party stage (1 pt = 4 ft). */
+  points?: number;
 }
 
 export type PartyPhase = "lobby" | "turn" | "lostLife" | "gameOver";
@@ -48,7 +50,7 @@ export type PartyAction =
   | { type: "leave"; id: string; now: number; nextPromptId?: string }
   | { type: "settings"; settings: Partial<PartySettings> }
   | { type: "start"; now: number; promptId: string }
-  | { type: "answer"; playerId: string; answerIdx: number; now: number }
+  | { type: "answer"; playerId: string; answerIdx: number; now: number; points?: number }
   | { type: "timeout"; now: number }
   | { type: "skip"; playerId: string; now: number; nextPromptId: string; force?: boolean }
   | { type: "interstitialEnd"; now: number; nextPromptId: string }
@@ -163,15 +165,20 @@ export function partyReducer(s: PartyState, a: PartyAction): PartyState {
     }
     case "start": {
       if (s.phase !== "lobby" || s.players.length < 2) return s;
-      return newPrompt(bump(s, { usedPrompts: [], promptNo: 0 }), a.promptId, a.now, s.players[0]!.id);
+      const players = s.players.map((p) => ({ ...p, points: 0 }));
+      return newPrompt(bump(s, { players, usedPrompts: [], promptNo: 0 }), a.promptId, a.now, s.players[0]!.id);
     }
     case "answer": {
       if (s.phase !== "turn" || s.turnPlayerId !== a.playerId) return s;
       if (a.now > s.turnEndsAt) return s;
       if (s.said.some((x) => x.answerIdx === a.answerIdx)) return s; // duplicates don't count
       const said = [...s.said, { playerId: a.playerId, answerIdx: a.answerIdx }];
+      // a tier's points (10–100), from the answering player's matcher; clamped so a bad client can't run away
+      const pts = Math.max(0, Math.min(100, Math.round(a.points ?? 0)));
+      const players = s.players.map((p) => (p.id === a.playerId ? { ...p, points: (p.points ?? 0) + pts } : p));
       return bump(s, {
         said,
+        players,
         turnPlayerId: nextAlive(s, a.playerId),
         turnEndsAt: a.now + s.settings.turnSeconds * 1000,
       });
@@ -207,7 +214,7 @@ export function partyReducer(s: PartyState, a: PartyAction): PartyState {
     }
     case "rematch": {
       if (s.phase !== "gameOver") return s;
-      const players = s.players.filter((p) => !p.left).map((p) => ({ ...p, lives: s.settings.lives }));
+      const players = s.players.filter((p) => !p.left).map((p) => ({ ...p, lives: s.settings.lives, points: 0 }));
       if (players.length < 2) return s;
       return newPrompt(
         bump(s, { players, usedPrompts: [], promptNo: 0, winnerId: null, lastLoserId: null }),

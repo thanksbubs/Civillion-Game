@@ -83,3 +83,14 @@ Reviewed 395 added answers and 213 added aliases: 8 answers cut, 1 renamed, 0 re
 - tra-roundabout-feature, "Design speed" alias "speed": cut. Bare "speed" is a vague guess.
 - tra-railroad-track-component, "Elastic fastener" alias "fastener": cut. Spikes and direct-fixation fasteners are fasteners too.
 - Verified: "Michigan urban diamond" is in FHWA's Alternative Intersections/Interchanges report (FHWA-HRT-09-060) as an interchange form evolved from the median U-turn.
+
+## Obvious-answer pass review (2026-12-18)
+
+Reviewed 15 added answers, 76 added aliases and 22 retiers (Freeway 0 → 1, the rest 1 → 2). 1 answer cut, 0 retiers, 5 alias changes.
+
+- tra-sight-distance-geometric-design, "Line of sight" (alias "sight line"): cut. It is not a sight distance type or a geometric design control; the design quantity is already "Horizontal sightline offset".
+- tra-pavement-type-layer, "Base course" aliases "aggregate", "crushed rock": cut. They are materials, used in subbase and gravel surfacing too, not a layer; "aggregate base", "crushed rock base", "rock base", "road base" stay.
+- tra-road-functional-class, "Urban street" alias "street": cut. Bare "street" names no class (local, residential, city street…); it is now vague.
+- tra-intersection-type-control, "Intersection control beacon" alias "flashing yellow": cut. Bare "flashing yellow" more often means the flashing yellow arrow left-turn display. (It still reaches the beacon by partial match on "flashing yellow beacon"; acceptable in this prompt.)
+- tra-hcm-concept, alias "pcphgpl" moved from "Flow rate" to "Saturation flow rate". pc/h/g/ln (per hour of green per lane) is the unit of saturation flow, not of flow rate.
+- Checked and kept: all other added answers and aliases (Channelizing device per MUTCD Part 6, Unsignalized intersection, Cracking at tier 0, airside ATCT/gate/hangar/ARFF, track fastening system, drainage, geotextile, rail weld, gauge 4 ft 8.5 in = 56.5 in = 1435 mm, Cd as the AASHTO 93 rigid drainage coefficient, passage time "max gap", Exposure/VMT, approach half-width, desire lines, crash-term aliases), and the 22 retiers (all forced by the tier-0/1 caps; none moved down). Spot-checked with content:try.

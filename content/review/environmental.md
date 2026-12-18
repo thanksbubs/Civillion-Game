@@ -72,3 +72,19 @@ Reviewed 349 added answers and 195 added aliases: 8 answers cut (2 of them folde
 - env-bod-do-sag-term, "Dilution water blank" alias "seed blank": cut. In Standard Methods 5210 B the seed control and the dilution water blank are separate checks.
 - env-membrane-process-term, "Feed pressure" aliases "feed", "feed water": cut. Feed water is not feed pressure, and bare "feed" is too vague.
 - env-membrane-process-term, "Pressurized membrane" aliases "pressure-driven", "pressure-driven membrane": cut. "Pressure-driven" classifies MF/UF/NF/RO by driving force. That is a different idea from the pressurized (vessel) configuration this answer means.
+
+## Obvious-answer pass review (2026-12-18)
+
+Reviewed 18 added answers, 100 added aliases and 5 retiers (all 1 → 2). 0 answers cut, 0 retiers, 12 alias changes (5 added to fix the open questions, 7 cut).
+
+- env-treatment-chemical, bare "coagulant" scored Polymer (partial on its alias "coagulant aid"). "Coagulant" names a class (alum, ferric, PACl, polymers), not one chemical. Added aliases "aluminum coagulant" (Alum) and "ferric coagulant" (Ferric chloride), in line with the existing "aluminum salts"/"iron salts", so bare "coagulant" is now vague. "coagulant aid" stays on Polymer.
+- env-remediation-technology, bare "ex situ" scored Bioremediation (via "ex situ bioremediation"). Ex situ is a category, not a technology. Kept "ex situ bioremediation" (removing it made that valid input miss) and added "ex situ thermal desorption" (Thermal desorption) and "ex situ soil washing" (Soil washing), both ex situ in the EPA FRTR matrix, so bare "ex situ" is now vague.
+- env-pathogen-indicator, bare "bacteria" scored Total coliforms (via "coliform bacteria"). Added "fecal coliform bacteria" to Fecal coliforms, so bare "bacteria" now touches three answers and is vague.
+- env-remediation-technology, "In situ thermal treatment" alias "ISTH": cut. Not a standard acronym (ISTT, ISTR, ISTD are).
+- env-wastewater-treatment-process, "Trickling filter" alias "biofilter": cut. In US practice a biofilter is usually an odor-control unit or a biological aerated filter, not a trickling filter. "biological filter" (UK name) and "biotower" stay.
+- env-wastewater-treatment-process, "Tertiary filtration" alias "filters": cut. It made bare "filter" (otherwise vague across five filter answers) score a tier-3 answer.
+- env-activated-sludge-parameter, "Maximum specific growth rate" alias "specific growth rate": cut. The specific growth rate (mu) is not its maximum (mu max).
+- env-environmental-law-regulation, "Section 404 permit" alias "individual permit": cut. NPDES and Title V also issue individual permits.
+- env-environmental-law-regulation, "Title V permit" alias "air permit": cut. PSD/NSR construction permits and state minor-source permits are air permits too. (Bare "air permit" still reaches Title V by partial match on "air operating permit"; accepted as the most common meaning.)
+- env-water-chemistry-hardness, "mg/L as CaCO3" alias "ppm": cut. ppm is a concentration unit, not the "as CaCO3" convention; "ppm as CaCO3" stays.
+- Checked and kept: all other added answers and aliases (water main pipe materials, corp stop, sed/MF/UF/screens/KMnO4 pre-oxidation, T&O control, arsenic and nitrate removal, conventional treatment, the new water quality parameters, relief sewer, drop structure, secondary treatment, nutrient-removal and membrane aliases, aldehydes as ozonation DBPs, NPDES "402", Section 401 "401", RCRA Subtitles C/D, NWP/Corps permit, BOD k-terms, dilution water, softening aliases, landfill gas collection), and the 5 retiers (Smoke, Soda ash, Hard water, Compaction, Reuse; tier-1 caps forced them). Spot-checked with content:try.
