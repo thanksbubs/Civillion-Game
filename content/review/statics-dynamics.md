@@ -92,3 +92,16 @@ Skeptical-PE review of the 6 draft prompts in content/drafts/statics-dynamics.js
 - sta-vibration-source: 1 cut, 0 retiers, 0 added.
   - Cut Microtremors T5: ambient ground noise is measured (to find site periods), not something a structure is designed for.
   - Added aliases "motors"/"rotating equipment" (Machinery), "chillers" (HVAC), "crowds"/"concert" (Crowd jumping).
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE review of the 4 round-2 draft prompts in content/drafts/statics-dynamics.json. Each run through `content:try` with typical, misspelled and wrong inputs. No answers cut, no retiers; 15 answers added.
+
+- sta-swings-like-pendulum: 0 cuts, 0 retiers, 2 added (Hanging basket T3, Brachiating gibbon T5). Added aliases "kid on a swing", "swinging kid" (Playground swing) and "arm swing", "swinging arms" (Walking leg). "child on a swing" was tried as an alias but made a lone "child" score in the sweep, so it stays out.
+- sta-spins-or-rotates: 0 cuts, 0 retiers, 6 added (Whirlpool T3, Spinning ball T3, Pelton wheel T4, Tippe top T5, Rattleback T5, Slewing ring T5). T5 had only 4. "vortex" and "curveball" were missing.
+- sta-vector-quantity: 0 cuts, 0 retiers, 2 added (Magnetic force T3, Electric dipole moment T5).
+  - Alias cut: "momenta" on Momentum. It let "moment of inertia" (not a vector) score Momentum T0 by fuzzy match.
+  - With that alias gone, "moment of inertia" then scored "Moment" T1, as a name plus an extra word. Renamed Moment → "Moment of a force" (aliases "bending moment", "moment vector", "force moment", "moment about a point") and dropped the one-word form. "moment of inertia", "polar moment of inertia" and "mass moment of inertia" now score nothing. Trade-off: a bare "moment" is now vague (it touches Moment of a force, Couple, Angular momentum and Magnetic moment), so the player is asked to be specific. Added alias "accel".
+- sta-store-mechanical-energy: 0 cuts, 0 retiers, 3 added (Wind-up radio T4, Gyrobus T5, GravityLight T5). T5 had only 3.
+  - Alias cut: "KERS" on Flywheel. Most F1 KERS units stored energy electrically in batteries or supercapacitors, not in a flywheel.
+  - Added aliases "counterweight", "elevator counterweight", "bascule counterweight" and "gravitational potential energy" to Raised weight. A bare "counterweight" used to land on Trebuchet counterweight. "battery", "capacitor" and "heat" correctly score nothing.
+- Owner, at merge: restored "moment" as an alias of Moment of a force on sta-vector-quantity. Moment is a vector and the answer most players type; "moment of inertia" scoring it is the lesser error.

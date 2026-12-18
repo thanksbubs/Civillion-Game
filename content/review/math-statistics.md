@@ -111,3 +111,16 @@ Skeptical-PE review of the 6 draft prompts in content/drafts/math-statistics.jso
 - mth-paradox-bias: 0 cuts, 0 retiers, 6 added (Groupthink T3, Recency bias T3, Halo effect T4, Goodhart's law T4, Streetlight effect T5, McNamara fallacy T5). Alias cut: "planning" on Planning fallacy (a bare word, not a fallacy). Added "causation" to Correlation vs causation (it used to reach Reverse causation T3).
 - mth-excel-function: 0 cuts, 0 retiers, 8 added (AND T3, LOOKUP T3, ISNUMBER, ISBLANK, IFNA, MAXIFS, MINIFS, SUBTOTAL T4). "AND" scored nothing before. Added "standard deviation" to STDEV. DATEDIF note fixed: Microsoft does document it; it is just hidden from the function list.
   - Overlap with eco-excel-financial-function (17 shared finance functions) checked: under 50%. Kept, because NPV/IRR/PMT at T2 and SYD/VDB/EFFECT at T5 suit "engineers use" (FE economics), where the finance prompt puts them lower. The 8 new non-finance answers lower the shared share.
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE review of the 4 round-2 draft prompts in content/drafts/math-statistics.json. Each run through `content:try` with typical, misspelled and wrong inputs. No answers cut, no retiers; 9 answers added; 1 difficulty relabel.
+
+- mth-unit-prefix: 0 cuts, 0 retiers, 0 added. Checked the 2022 SI prefixes (ronna, quetta, ronto, quecto). IEC binary prefixes stop at yobi; "robi" and "quebi" are only proposals and stay out. "kilobyte" and "myria" correctly score nothing.
+- mth-math-symbol-notation: 0 cuts, 0 retiers, 5 added (Imaginary unit T3, Function notation T3, Ratio colon T3, Norm T4, Modulo T4).
+  - Added aliases: "cube root", "nth root" (Square root); "slash", "solidus", "forward slash" (Fraction bar); "squared", "cubed" (Exponent); "derivative", "derivative notation", "d/dx" (Leibniz notation). A bare "derivative" had scored Partial derivative.
+- mth-greek-letter-in-equations: 0 cuts, 0 retiers, 0 added. The 21 answers are every Greek letter except iota, omicron and upsilon, none of which has a standard role in engineering equations. Kept at 21, which is above the 15 minimum.
+- mth-famous-problem-puzzle: 0 cuts, 0 retiers, 4 added (Halting problem T3, Hamiltonian path problem T4, Monkey and the coconuts T5, Archimedes' cattle problem T5).
+  - Difficulty practitioner → intro. Famous puzzles are general knowledge (Monty Hall, Fermat, Königsberg), not professional practice. `fe` stays [] because none of these topics is in the FE spec.
+  - Aliases cut on Fermat's Last Theorem: "fermat" and "fermat's theorem". They let "Fermat's little theorem", which is not an answer here, score FLT by partial match. Added "FLT" and "fermat's last". A bare "fermat" or "fermat's theorem" still reaches FLT by partial match (the lower tier beats Problem of points), and "fermat('s) little theorem" now scores nothing.
+  - Alias cut: "piano movers problem" on Moving sofa problem. The piano mover's problem is a different motion-planning problem.
+  - Added aliases "missionaries and cannibals" and "jealous husbands" to River crossing puzzle.

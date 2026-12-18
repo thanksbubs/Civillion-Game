@@ -88,3 +88,10 @@ Skeptical-PE review of the 6 draft prompts in `content/drafts/structural-analysi
 - `ana-vibration-source-control`: 0 / 0 / 1 added (Elevators T4); alias "dampening" on Supplemental damping.
 - `ana-structural-software`: 0 / 0 / 0.
 - `ana-analysis-result`: 0 / 0 / 1 added (Curvature T3); aliases "eigenvectors" (Mode shapes), "tension"/"compression" (Axial force), "factor of safety" (Demand-capacity ratio).
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE review of the 4 round-2 draft prompts in `content/drafts/structural-analysis.json`; 13-19 typical and wrong inputs per prompt spot-checked with content:try.
+- `ana-works-in-tension`: 0 cuts / 0 retiers / 0 added. Cut aliases: "archery bow", "bow" on Bowstring (the bow itself is in bending); "kite" on Kite string (the kite's spars are not in tension); "bicycle wheel", "bike wheel" on Bicycle spokes and "bicycle wheel roof" on Tension ring (the rim of a wheel is in compression; it is on the compression prompt); "elevator" on Elevator cable (the car is not a tension member; "elevator" still partial-matches the cable, acceptable).
+- `ana-works-in-compression`: 1 cut / 0 retiers / 0 added. Cut "Prestressed girder": a girder works in flexure; precompression is a design trick, not "works mainly in compression". Kept "chair"/"stool" aliases on Table leg (they partial-match through "chair leg" anyway, and the sweep needs them as aliases).
+- `ana-reduce-building-sway`: 0 cuts / 0 retiers / 1 added (Increase lateral stiffness T2: "stiffness", "make it stiffer" scored nothing). Dropped redundant alias "fuses".
+- `ana-modeling-mistake`: 0 cuts / 0 retiers / 0 added. Dropped redundant aliases "wrong load", "typos", "bugs". Checked the DAM note (0.8 on EI and EA, tau-b on EI; AISC 360 C2.3).
