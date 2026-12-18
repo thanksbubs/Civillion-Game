@@ -14,6 +14,7 @@ import {
   keyInfo,
   osa,
   promptCoreWords,
+  root,
   singleWordOk,
   tolerance,
 } from "./normalize.ts";
@@ -22,7 +23,13 @@ export interface Key {
   k: string;
   sig: string;
   kind: "full" | "core";
+  /** The key built from word roots (welded → weld), for matching word endings. */
+  r: string;
+  /** Number of words in the key. */
+  n: number;
 }
+
+const rootKey = (toks: readonly string[]) => toks.map(root).join("");
 
 export interface CompiledAnswer {
   /** Index in the authored answers array (stable id within a prompt). */
@@ -58,18 +65,28 @@ export function coreKeyOk(toks: readonly string[]): boolean {
 
 export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): CompiledPrompt {
   const coreWords = promptCoreWords(p.text);
-  type Draft = { a: CompiledAnswer; full: Map<string, string>; core: Map<string, string> };
+  type Draft = {
+    a: CompiledAnswer;
+    full: Map<string, string>;
+    core: Map<string, string>;
+    roots: Map<string, [string, number]>;
+  };
   const drafts: Draft[] = p.answers.map((ans, i) => {
     const names = [ans.name, ...(ans.aliases ?? [])];
     const full = new Map<string, string>();
     const core = new Map<string, string>();
+    const roots = new Map<string, [string, number]>();
     const toks: string[][] = [];
     const seen = new Set<string>();
     for (const n of names) {
       const ki = keyInfo(n, coreWords);
       if (!ki.full) continue;
       full.set(ki.full, ki.sig);
-      if (ki.core && coreKeyOk(ki.coreTokens)) core.set(ki.core, ki.sig);
+      roots.set(ki.full, [rootKey(ki.tokens), ki.tokens.length]);
+      if (ki.core && coreKeyOk(ki.coreTokens)) {
+        core.set(ki.core, ki.sig);
+        roots.set(ki.core, [rootKey(ki.coreTokens), ki.coreTokens.length]);
+      }
       const w = ki.coreTokens.length ? ki.coreTokens : ki.tokens;
       const sig = w.join(" ");
       if (!seen.has(sig)) {
@@ -79,7 +96,7 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
     }
     const a: CompiledAnswer = { i, name: ans.name, tier: ans.tier, keys: [], toks };
     if (ans.note) a.note = ans.note;
-    return { a, full, core };
+    return { a, full, core, roots };
   });
 
   // A core key is only kept if exactly one answer produces it and no answer has it as a full key.
@@ -90,9 +107,11 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
     for (const k of d.core.keys()) coreOwners.set(k, (coreOwners.get(k) ?? 0) + 1);
   }
   for (const d of drafts) {
-    for (const [k, sig] of d.full) d.a.keys.push({ k, sig, kind: "full" });
+    for (const [k, sig] of d.full)
+      d.a.keys.push({ k, sig, kind: "full", r: d.roots.get(k)![0], n: d.roots.get(k)![1] });
     for (const [k, sig] of d.core)
-      if (!fullOwners.has(k) && coreOwners.get(k) === 1 && !d.full.has(k)) d.a.keys.push({ k, sig, kind: "core" });
+      if (!fullOwners.has(k) && coreOwners.get(k) === 1 && !d.full.has(k))
+        d.a.keys.push({ k, sig, kind: "core", r: d.roots.get(k)![0], n: d.roots.get(k)![1] });
   }
   return { id: p.id, text: p.text, answers: drafts.map((d) => d.a), coreWords };
 }
@@ -106,9 +125,13 @@ const better = (a: CompiledAnswer, b: CompiledAnswer | null) =>
  * different digits, roman numerals or slashes. Deliberately stricter than whole-key fuzzy matching: single
  * words are where common English collides with jargon ("game"/"gate", "case"/"cast").
  */
-export function wordEq(x: string, y: string): boolean {
+export function wordEq(x: string, y: string, roots = true): boolean {
   if (x === y) return true;
   if (x === SLASH || y === SLASH || isRoman(x) || isRoman(y)) return false;
+  if (roots) {
+    const rx = root(x);
+    if (rx.length >= 4 && rx === root(y)) return true;
+  }
   if (x.replace(/\D/g, "") !== y.replace(/\D/g, "")) return false;
   if (x.length >= 5 && y.startsWith(x) && x.length / y.length >= 0.75) return true;
   const n = Math.min(x.length, y.length);
@@ -125,11 +148,11 @@ const hasDigit = (w: string): boolean => /\d/.test(w);
  * Typed words that are part of the name ("venturi" → "Venturi flume") score used/len; a full name buried in
  * extra typed words ("parshall flume device") scores 0.25 + 0.5 × name/typed.
  */
-export function partialScore(iw: readonly string[], aw: readonly string[]): number {
+export function partialScore(iw: readonly string[], aw: readonly string[], roots = true): number {
   let used = new Set<number>();
   let ok = true;
   for (const x of iw) {
-    const j = aw.findIndex((y, k) => !used.has(k) && wordEq(x, y));
+    const j = aw.findIndex((y, k) => !used.has(k) && wordEq(x, y, roots));
     if (j < 0) {
       ok = false;
       break;
@@ -140,7 +163,7 @@ export function partialScore(iw: readonly string[], aw: readonly string[]): numb
   used = new Set<number>();
   ok = true;
   for (const y of aw) {
-    const j = iw.findIndex((x, k) => !used.has(k) && wordEq(x, y));
+    const j = iw.findIndex((x, k) => !used.has(k) && wordEq(x, y, roots));
     if (j < 0) {
       ok = false;
       break;
@@ -190,6 +213,22 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
   // Only category words ("buckling" for "Name a buckling limit state", "test", "method"): too vague.
   if (!ki.coreTokens.length) return { kind: "vague" };
 
+  // 2a. The same words with different endings ("pipe burst" → Pipe bursting, "tipped" → Tipping).
+  if (!loneBanned) {
+    const rs = [rootKey(ki.tokens), rootKey(ki.coreTokens)].filter((r) => r.length >= 3);
+    let best: CompiledAnswer | null = null;
+    for (const a of cp.answers) {
+      if (loneVague && a.tier > VAGUE_MAX_TIER) continue;
+      for (const key of a.keys) {
+        // A single typed word only reaches a one-word name or alias ("tipped" → Tipping, not "light" → the core
+        // word of "Temporary lighting").
+        if (lone !== null && (key.n !== 1 || key.kind !== "full")) continue;
+        if (key.sig === ki.sig && rs.includes(key.r) && better(a, best)) best = a;
+      }
+    }
+    if (best) return finish(best, "fuzzy", used);
+  }
+
   // 2. Typos in a whole key. Same digits / roman numerals / slashes required; first letter must match.
   if (!loneBanned) {
     let best: CompiledAnswer | null = null;
@@ -227,7 +266,7 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
   const iNum = iw.filter(hasDigit);
   let touched = 0; // answers containing the lone typed word at all, even below the partial threshold
   for (const a of cp.answers) {
-    if (lone !== null && a.toks.some((aw) => aw.some((y) => wordEq(lone, y)))) touched++;
+    if (lone !== null && a.toks.some((aw) => aw.some((y) => wordEq(lone, y, false)))) touched++;
     // Numbers must agree across the answer's name and aliases: "ACI 302" is not part of "ACI 318" (alias "ACI"),
     // though "ACI 318-19" is.
     if (iNum.length) {
@@ -235,7 +274,8 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
       if (aNum.length && !iNum.some((x) => aNum.includes(x))) continue;
     }
     let sc = 0;
-    for (const aw of a.toks) sc = Math.max(sc, partialScore(iw, aw));
+    // Word endings only count when several words are typed: a lone "place" is not "Hot weather placing".
+    for (const aw of a.toks) sc = Math.max(sc, partialScore(iw, aw, lone === null));
     if (sc <= 0) continue;
     related = true;
     // A lone word only partially matches if it is distinctive: 5+ letters, not vague or banned.

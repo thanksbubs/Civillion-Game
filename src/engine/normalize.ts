@@ -659,6 +659,25 @@ export function tokens(input: unknown): string[] {
   return (kept.length ? kept : raw).map(stem);
 }
 
+/**
+ * Word root for matching word endings: welded / welding / weld → "weld", tipped / tipping → "tip",
+ * graded / grading / grade → "grad". Only -ing and -ed (and a final e) are stripped; -ion/-ive are not
+ * ("position" is not "positive"). Short or digit words are returned unchanged.
+ */
+export function root(w: string): string {
+  if (w.length < 4 || /\d/.test(w)) return w;
+  let b = w;
+  if (b.length >= 6 && b.endsWith("ing")) b = b.slice(0, -3);
+  else if (b.length >= 5 && b.endsWith("ed")) b = b.slice(0, -2);
+  let undoubled = false;
+  if (b !== w && /([b-df-hj-np-tv-z])\1$/.test(b) && !/(?:ss|ll|ff|zz)$/.test(b)) {
+    b = b.slice(0, -1);
+    undoubled = true;
+  }
+  if (b.length >= 5 && b.endsWith("e")) b = b.slice(0, -1);
+  return b.length >= 4 || (undoubled && b.length === 3) ? b : w;
+}
+
 /** Digits, roman numerals, single-letter designators and slashes, in order. Fuzzy matching requires equal signatures. */
 export function signature(toks: readonly string[]): string {
   const out: string[] = [];

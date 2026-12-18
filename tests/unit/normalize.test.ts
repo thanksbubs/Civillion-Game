@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { keyInfo, osa, promptCoreWords, signature, stem, tokens, tolerance } from "../../src/engine/normalize.ts";
+import { keyInfo, osa, promptCoreWords, root, signature, stem, tokens, tolerance } from "../../src/engine/normalize.ts";
 
 describe("tokens", () => {
   it("lowercases, strips accents and punctuation, drops stopwords", () => {
@@ -67,6 +67,13 @@ describe("keys and signatures", () => {
     expect(tokens("Class A fire")).toEqual(["class", "a", "fire"]);
     expect(tokens("a type of soil")).toEqual(["type", "soil"]);
     expect(tokens("A")).toEqual(["a"]);
+  });
+  it("finds word roots for -ing and -ed only", () => {
+    expect([root("welded"), root("welding"), root("weld")]).toEqual(["weld", "weld", "weld"]);
+    expect([root("tipped"), root("tipping")]).toEqual(["tip", "tip"]);
+    expect([root("graded"), root("grading"), root("grade")]).toEqual(["grad", "grad", "grad"]);
+    expect(root("spring")).toBe("spring");
+    expect(root("position")).not.toBe(root("positive"));
   });
   it("keeps the letter A beside a slash, so interest-factor notation stays distinct", () => {
     expect(tokens("P/A")).toEqual(["p", "sl", "a"]);

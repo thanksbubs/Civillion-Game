@@ -163,6 +163,24 @@ describe("digits, roman numerals, letters and slashes never fuzz", () => {
     expect(name(match(trench, "type e soil"))).toBe("none");
     expect(name(match(trench, "type"))).toBe("vague");
   });
+  it("word endings don't matter (welded / welding / weld), but a lone word only reaches a one-word answer", () => {
+    const p = mk("Name a process or failure in steel or concrete", [
+      "Necking;Welding|welded joint",
+      "Pipe bursting;Tipping",
+      "Map cracking;Yielding",
+      "Hot weather placing;Shrinkage",
+      "Galvanizing;Grading",
+      "Positive moment;Position",
+    ]);
+    expect(name(match(p, "necked"))).toBe("Necking");
+    expect(name(match(p, "tipped"))).toBe("Tipping");
+    expect(name(match(p, "weld"))).toBe("Welding");
+    expect(name(match(p, "pipe burst"))).toBe("Pipe bursting");
+    expect(name(match(p, "map cracked"))).toBe("Map cracking");
+    expect(name(match(p, "graded"))).toBe("Grading");
+    expect(name(match(p, "place"))).toBe("none");
+    expect(name(match(p, "positive"))).not.toBe("Position");
+  });
   it("a partial match never crosses a different number", () => {
     const codes = mk("Name a US building code or design standard", [
       "ACI 318|ACI;AISC 360|AISC",

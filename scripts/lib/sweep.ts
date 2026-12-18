@@ -1,7 +1,7 @@
 /** Common-word sweep: generic inputs that must (almost) never earn points. */
 import type { Prompt } from "../../src/engine/types.ts";
 import { compilePrompt, match } from "../../src/engine/match.ts";
-import { keyInfo } from "../../src/engine/normalize.ts";
+import { keyInfo, root } from "../../src/engine/normalize.ts";
 
 export const COMMON_WORDS = [
   // everyday English
@@ -258,7 +258,11 @@ export function runSweep(prompts: readonly Prompt[], words: readonly string[] = 
       if (r.kind !== "match") continue;
       const src = p.answers[r.answer.i]!;
       const wk = keyInfo(word).full;
-      const exactName = [src.name, ...(src.aliases ?? [])].some((f) => keyInfo(f).full === wk);
+      // The word is the answer's name or alias, or the same one word with another ending ("yield" → Yielding).
+      const exactName = [src.name, ...(src.aliases ?? [])].some((f) => {
+        const k = keyInfo(f);
+        return k.full === wk || (k.tokens.length === 1 && root(k.tokens[0]!) === root(wk));
+      });
       hits.push({
         word,
         promptId: p.id,
