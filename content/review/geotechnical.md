@@ -87,3 +87,19 @@ Skeptical-PE pass on content/drafts/geotechnical.json. Every answer, tier and no
 - geo-instrumentation: 0 cuts, 0 retiers, 1 added (Flow meter [T4], for seepage and relief-well flow). Aliases: "seismometer" on Seismograph; "SAA" on In-place inclinometer.
 - geo-famous-ground-failures: 0 cuts, 0 retiers, 2 added: Shenzhen (Guangming) landslide, 2015 [T4], and Point Fermin / Sunken City, 1929 [T5]. All 81 dates, death tolls and mechanisms were checked; none needed a change. Wrong inputs (Tacoma Narrows, Hyatt Regency, Big Dig, Johnstown) score nothing.
 - geo-boring-log-items: 0 cuts, 0 retiers, 1 added (Shear strength [T3]: Su from pocket penetrometer or Torvane). Alias "rock core" added on Core run. "density", "sample" and "core" stay vague on purpose because each is ambiguous.
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE pass on the 4 round-2 prompts in content/drafts/geotechnical.json. Every answer, tier and note read; 6-45 typical, misspelled and wrong inputs per prompt run through `content:try`. Final `content:drafts check --topic geotechnical`: 0 errors, 0 warnings, no SWEEP hits.
+
+- geo-excavation-surprises: 0 cuts, 0 retiers, 0 added. Cut alias "nested boulders" on Glacial erratic (not standard wording).
+- geo-built-underground: 0 cuts, 0 retiers, 5 added.
+  - Added Underground power line [T2] and Underground utilities [T2]: "power lines" scored nothing and "utilities" partial-matched Vault.
+  - Added Subsurface drain [T3] (French drain, drain tile, underdrain), Underground detention [T3] ("detention vault" was matching bank/utility Vault) and Dry well [T4] ("dry well" was matching Water well).
+  - Aliases: "underground railway" on Subway (it was matching Tunnel); "hobbit house" on Earth-sheltered house.
+- geo-pioneers: 6 cuts, 0 retiers, 2 added.
+  - Cut textbook authors Das, Holtz, Coduto, Bowles, Craig and Kovacs: writing a widely used textbook does not make someone a pioneer, and no soil mechanics method or chart carries their names. Peck, Sowers, Mitchell, Lambe, Whitman and Taylor stay: they are pioneers or have named methods regardless of their books.
+  - Added Hough [T5] (Hough method for settlement of footings on sand) and Goodman [T5] (rock mechanics, Goodman joint element).
+- geo-report-contents: 0 cuts, 0 retiers, 3 added, 1 renamed.
+  - Added SPT N-values [T2] (SPT, blow counts scored nothing), Shear strength parameters [T2] ("friction angle" was matching Coefficient of friction; cohesion scored nothing) and Permeability [T4] (hydraulic conductivity, for dewatering and infiltration).
+  - Renamed "Seismic refraction" to "Geophysical survey" (its aliases already covered GPR and geophysics generally); "seismic refraction" kept as an alias.
+  - Cut aliases "rock core recovery" and "rock mass classification" on Rock quality designation: core recovery and RMR/Q are different measures from RQD.

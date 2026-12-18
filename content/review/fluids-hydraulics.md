@@ -87,3 +87,18 @@ Skeptical-PE pass on content/drafts/fluids-hydraulics.json. Every answer, tier a
   - Wave amplitude [T2]: before this, "amplitude" went to Airy wave theory.
   - Also added Accretion [T2], Wave crest [T2], Wave trough [T2], Undertow [T3] and Salt marsh [T3].
   - Alias "levee" added on Sea dike.
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE pass on the 4 round-2 prompts in content/drafts/fluids-hydraulics.json. Every answer, tier and note read; 30-45 typical, misspelled and wrong inputs per prompt run through `content:try`. Final `content:drafts check --topic fluids-hydraulics`: 0 errors, 0 warnings, no SWEEP hits.
+
+- flu-flow-volume-units: 4 cuts, 0 retiers, 6 added.
+  - Cut Cup, Teaspoon and Tablespoon: kitchen measures, off-discipline for a water-volume prompt. (Quart, pint and fluid ounce stay as standard US customary liquid units.)
+  - Cut Sydharb: a jokey regional unit whose quoted size varies by source; not something a PE would recognise as a unit. Olympic swimming pool stays (widely used informal volume in water reporting).
+  - Added Gallons per second [T3], Liters per day [T3], Kiloliter [T3], Million cubic meters [T3] (MCM, standard for reservoir storage outside the US), Cubic feet per day [T4], Hectare-meter [T5].
+  - Known matcher limitation: "feet per second" (a velocity) partial-matches Cubic feet per second. Not fixable in content without matcher changes; left as is.
+- flu-uses-a-pump: 1 cut, 0 retiers, 7 added.
+  - Cut Mosquito: insect mouthpart muscles are not a pump in any engineering sense; off-discipline.
+  - Added Water tower [T2], Heat pump [T2] ("heat pump" was fuzzy-matching Artificial heart), Refrigeration system [T3] (compressor pumps refrigerant), Hydraulic jack [T3] (was matching Hydraulic excavator), Pond [T3], Breast pump [T3], Insulin pump [T4].
+  - Aliases: "sewer", "sewage", "force main" on Lift station ("sewer" was matching Grinder pump station at T4); "radiator" on Car engine.
+- flu-pipe-joints: 0 cuts, 0 retiers, 0 added. Aliases: "rubber boot" on Flexible coupling, "hose clamp" on Hose barb, "pipe dope"/"thread sealant" on Threaded joint.
+- flu-pump-problems: 0 cuts, 0 retiers, 1 added (Poor maintenance [T2]). Aliases: "seal", "leak", "leaking pump" on Seal failure (were vague); "noise"/"noisy" on Vibration; "too small"/"pump too small"/"pump too big" on Wrong pump size; "high head" on Higher system head.

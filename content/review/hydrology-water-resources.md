@@ -92,3 +92,17 @@ Skeptical-PE pass on content/drafts/hydrology-water-resources.json. Every answer
   - Added Winter storm [T2] and Cloudburst/downpour [T3].
   - Aliases: "snowflakes" on Snow; "lightning storm" on Thunderstorm; "gale" on Windstorm.
 - hyd-levee-parts-failures: 0 cuts, 0 retiers, 1 added (Filter/chimney drain [T3]). Aliases: "rotational failure" on Slope failure; "wave action" on Erosion.
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE pass on the 4 round-2 prompts in content/drafts/hydrology-water-resources.json. Every answer, tier and note read; 35-40 typical, misspelled and wrong inputs per prompt run through `content:try`. Final `content:drafts check --topic hydrology-water-resources`: 0 errors, 0 warnings, no SWEEP hits.
+
+- hyd-flood-causes-besides-rain: 0 cuts, 0 retiers, 0 added. Aliases: "glacier melt", "glacial melt", "meltwater", "spring runoff", "freshet" on Snowmelt; "tides" on High tide; "plumbing leak", "plumbing failure", "leaking pipe" on Water main break. "Climate change" deliberately not added (an indirect driver, covered through sea level rise).
+- hyd-dam-purposes: 2 cuts, 0 retiers, 0 added.
+  - Cut Mosquito control: salt-marsh mosquito impoundments are low perimeter dikes around marsh, not dams or reservoirs.
+  - Cut Cranberry bog: flooding bogs for harvest and frost protection is an agricultural water use already covered by Irrigation; too marginal as a separate dam purpose.
+  - Aliases: "fish" on Fish and wildlife (it was fuzzy-matching Recreation via "fishing"); "tourism" on Recreation; "flood" on Flood control (was vague).
+- hyd-runoff-increasers: 1 cut, 0 retiers, 0 added, 1 renamed.
+  - Cut Concrete frost: a forestry subtype of frozen soil, already covered by Frozen ground [T1]; too obscure to stand alone.
+  - Kept Fragipan [T5]: a dense restrictive subsoil layer that perches water and limits infiltration (NRCS assigns such soils to wetter hydrologic soil groups). Added a note saying so.
+  - Renamed "Caliche" to "Hardpan" (aliases caliche, duripan, claypan, restrictive layer): claypan is not caliche, and hardpan is the general term.
+- hyd-design-data-sources: 0 cuts, 0 retiers, 0 added. Verified that the National Water Prediction Service (water.noaa.gov) replaced AHPS on March 27, 2024 (NWS: https://www.weather.gov/news/241101-national-water-prediction ; Drought.gov NWPS page). Added a note: "Replaced AHPS (water.weather.gov) at water.noaa.gov in March 2024." HEC-RAS and HEC-HMS intentionally do not score: they are models, not design-data sources.
