@@ -270,6 +270,8 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
   const hits: { a: CompiledAnswer; sc: number }[] = [];
   let related = false;
   const iNum = iw.filter(hasDigit);
+  const coreLone = lone === null && iw.length === 1 ? iw[0]! : null;
+  const coreLoneOk = coreLone === null || (coreLone.length >= 5 && singleWordOk(coreLone));
   let touched = 0; // answers containing the lone typed word at all, even below the partial threshold
   for (const a of cp.answers) {
     if (lone !== null && [...a.toks, ...a.ftoks].some((aw) => aw.some((y) => wordEq(lone, y, false)))) touched++;
@@ -281,7 +283,9 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
     }
     let sc = 0;
     // Word endings only count when several words are typed: a lone "place" is not "Hot weather placing".
-    for (const aw of a.toks) sc = Math.max(sc, partialScore(iw, aw, lone === null));
+    // Typed words that come down to one after the prompt's own words go ("stop sign" → "stop") meet the
+    // lone-word rules too, so "stop sign" is not part of "Stop ahead".
+    if (coreLoneOk) for (const aw of a.toks) sc = Math.max(sc, partialScore(iw, aw, lone === null));
     for (const aw of a.ftoks) sc = Math.max(sc, partialScore(ki.tokens, aw, lone === null));
     if (sc <= 0) continue;
     related = true;

@@ -251,6 +251,15 @@ describe("a vague core word is not a partial-match handle", () => {
   });
 });
 
+describe("one word left after the prompt's words meets the lone-word rules", () => {
+  it("'stop sign' is not part of 'Stop ahead' on a warning-sign prompt", () => {
+    const signs = mk("Name a warning sign", ["Stop ahead", "Yield ahead", "Deer crossing", "Curve", "Merge"]);
+    expect(name(match(signs, "stop sign"))).not.toBe("Stop ahead");
+    expect(name(match(signs, "stop ahead sign"))).toBe("Stop ahead");
+    expect(name(match(signs, "deer crossing sign"))).toBe("Deer crossing");
+  });
+});
+
 describe("vague single words never award obscure answers", () => {
   it("stiffness does not award Stiffness matrix", () => {
     expect(name(match(structural, "stiffness"))).not.toBe("Stiffness matrix");
