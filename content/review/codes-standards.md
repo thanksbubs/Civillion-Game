@@ -81,3 +81,23 @@ Reviewer: skeptical-PE pass on content/drafts/codes-standards.json. astm.org and
   - Cut CIRIA: a research body that publishes guidance, not a code, standard or standards body.
   - Added Standards New Zealand (T3, "NZS").
   - Alias "model code" added on the fib Model Code (it was VAGUE).
+
+## New prompts review, round 2 (2026-12-18)
+- cod-fire-life-safety-feature: 1 cut / 0 retiers / 5 added.
+  - Cut Clean agent suppression (T5): the IBC/IFC regulate it where installed as an alternative system but do not require it.
+  - Added Means of egress (T1; "exit", "exits", "fire exit", "emergency exit", "egress", "exit door"), the most obvious miss (all were VAGUE or NONE).
+  - Added Fire hose cabinet (T3), Ramp (T3, egress/accessible ramp), Heat detector (T4), Smoke and heat vents (T4, IBC 910).
+  - Aliases: "stairwell"/"exit stairs" on Exit stair enclosure ("stairwell" was partial-matching Stair pressurization at T4); "fire truck access" on Fire lane; "compartmentation" on Fire barrier.
+  - Kept Fire escape (T2): older codes (NYC tenement laws) did require them; the note says so.
+  - Known: bare "occupancy" partial-matches Occupant load sign (T3) through its "occupancy sign" aliases; left as is.
+- cod-code-spec-wording: 0 cuts / 0 retiers / 5 added.
+  - Added Typical (T2, "TYP"), Not in contract (T3, "NIC"), By others (T3), Scope (T3), Definitions (T3).
+  - Aliases "except" on Exception, "QA/QC" on Quality control.
+- cod-design-code-limit: 0 cuts / 0 retiers / 3 added.
+  - Added Minimum live load (T2, ASCE 7 tabulated minimums), Seismic system height limit (T4, ASCE 7 Table 12.2-1 hn limits; "height limit"), Presumptive bearing capacity (T4, IBC Table 1806.2; "allowable bearing pressure").
+  - Aliases: "shrinkage and temp", "S&T steel", "temp steel"; "L/20", "L/16", "h/20" on minimum thickness; "hook" (was VAGUE); "fy"; "torsion limit".
+  - ACI/AISC notes rechecked (0.004 strain, 1–8 %, 4/3/6 bars, 6 in. footing, 8√f'c, 100 psi, 80 ksi, stud spacing 6d / 8t / 36 in., 50b bracing, skin steel h > 36 in.).
+- cod-ibc-occupancy-group: 0 cuts / 0 retiers / 0 added.
+  - Group definitions checked against the 2021 IBC Ch. 3 structure (A-1..A-5, B, E, F-1/F-2, H-1..H-5, I-1..I-4, M, R-1..R-4, S-1/S-2, U). The ICC site was not reachable from this session; the E/I-4 day-care split (more than five children older than 2½ = E; 2½ or younger, or adults = I-4) was confirmed from adopted-code text found by search (2021 Seattle Building Code 305.2, state amendments of 308.5).
+  - Kept "day care" on I-4: 308.5 is titled "Institutional Group I-4, day care facilities". Note reworded to state the E split.
+  - Aliases added on Business (304.1 list): "college", "university", "bank", "clinic"/"outpatient clinic", "laboratory"; "gym" on A-3; "I" on Institutional. Business note added.

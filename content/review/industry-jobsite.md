@@ -174,3 +174,16 @@ Reviewer: skeptical-PE/superintendent pass on content/drafts/industry-jobsite.js
   - Added Unsafe conditions (T2; "safety violation").
   - Alias "permit" (was VAGUE) added on Permit problem; "materials" added on Material delay.
 - job-construction-milestone-ceremony: 0 / 0 / 0. G704 (AIA Certificate of Substantial Completion) checked. Tiers are fine.
+
+## New prompts review, round 2 (2026-12-18)
+- job-delivered-to-site: 0 cuts / 0 retiers / 1 added. Added Topsoil (T3). Aliases "redimix" on Concrete; "timber", "2x4" on Lumber.
+- job-jobsite-sound: 0 cuts / 0 retiers / 1 added.
+  - Added Crane (T2; "crane" was VAGUE).
+  - Alias "trucks" on Diesel engines (was VAGUE). Removed alias "blast siren" on Blasting warning signal: bare "sirens" (emergency vehicles) was scoring T4.
+- job-concrete-pour-gone-wrong: 0 cuts / 0 retiers / 5 added.
+  - Added Low strength (T2; "low breaks", "failed breaks"), Crazing, Dusting, Scaling (T4, finishing and curing defects), Curling (T5; "curling" was fuzzy-matching Poor curing).
+  - Aliases "didn't set", "never set" on Admixture problem.
+  - Correctly not scoring: spalling, popouts, efflorescence, ASR, corrosion (long-term, not the pour).
+- job-fools-errand-item: 0 cuts / 0 retiers / 0 added.
+  - Removed alias "spirit level bubbles": "spirit level" (a real tool) was matching. "bubble level" still fuzzy-matches Bubbles for the level; left, since that is the prank a player means.
+  - Golden rivet (shipyard), chem light batteries and box of grid squares (Army) are well-known folklore pranks; kept at T4/T5.

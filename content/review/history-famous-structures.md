@@ -132,3 +132,24 @@ Reviewer: skeptical-PE/superintendent pass on content/drafts/history-famous-stru
   - Hanging Gardens left out: no archaeology confirms they existed.
 - his-worlds-fair-structure: 0 / 0 / 0. Facts checked. Statue of Liberty and Gateway Arch correctly do not score.
 - his-planned-city: 0 / 0 / 1. Added NEOM / The Line (T3).
+
+## New prompts review, round 2 (2026-12-18)
+- his-new-york-city-landmark: 0 cuts / 0 retiers / 14 added.
+  - Bare "stadium" was partial-matching Yankee Stadium (T2). Fixed by adding Arthur Ashe Stadium (T4) and Louis Armstrong Stadium (T5); "stadium" now touches 3 answers and is VAGUE.
+  - Added common misses: American Museum of Natural History (T2), Wall Street (T2), Coney Island (T2), Broadway (T2), Museum of Modern Art (T3, "MoMA"), Charging Bull (T3), Staten Island Ferry (T3), Trump Tower (T3), Bronx Zoo (T3), JFK Airport (T3), Apollo Theater (T4), TWA Flight Center (T5).
+  - Aliases: "Times Sq"; "UN"; "Met Life"/"MetLife" on MetLife Building ("met life" was partial-matching the Met Museum). "MetLife Stadium" (New Jersey) correctly scores nothing.
+- his-structure-nickname: 0 cuts / 1 retier / 4 added.
+  - Water Cube T1→T2 to keep T1 at 5.
+  - Added The Shard (T1; "shard of glass" became its name), The Big Ditch (T3, Panama Canal), Clinton's Ditch (T4, Erie Canal), The Durian (T4, Esplanade, Singapore).
+- his-roman-structure: 0 cuts / 0 retiers / 9 added.
+  - "parthenon" still fuzzy-matches Pantheon (T0) after the matcher change: 2 edits on a 9-letter key with the same first two letters is within tolerance. Content cannot block it; needs a matcher-side fix (e.g. a confusable-pairs list).
+  - Added types players type: Dome (T2), City wall (T2), Stadium (T3; bare "stadium" was partial-matching Stadium of Domitian at T5), Dam (T3), Tunnel (T3), Canal (T4), Granary (T4, horreum), Watermill (T4); and Proserpina Dam (T5).
+  - Considered and left out: Pyramid of Cestius (valid, but bare "pyramid" would have scored T5 for players thinking of Egypt).
+  - Correctly not scoring: Great Wall, Acropolis, Arc de Triomphe, Hagia Sophia.
+- his-named-after-person: 1 cut / 0 retiers / 4 added.
+  - Cut Bonneville Dam: Wikipedia says it is named after an adjacent railway station (which was named for Capt. Benjamin Bonneville, who never came near the site). Second-hand naming, not a dam named after a person.
+  - Kept Rip Van Winkle Bridge (T4): named for a fictional person; a fun edge case and the note says so.
+  - Removed alias "Barry Bridge" on Commodore Barry Bridge: "bay bridge" was fuzzy-matching it. "barry bridge" still scores by partial.
+  - Aliases: "Roosevelt Bridge"/"Teddy Roosevelt Bridge" on Theodore Roosevelt Bridge (was core-matching Roosevelt Dam); "Queensboro Bridge"/"59th Street Bridge" on the Ed Koch bridge (was VAGUE; same treatment as Triborough and Tappan Zee); "Cooper River Bridge" on Ravenel.
+  - Added Gordie Howe International Bridge (T2), John James Audubon Bridge (T4), John F. Kennedy Memorial Bridge (T4, Louisville), Prince Edward Viaduct (T5).
+  - Checked namesakes for Harvard Bridge (John Harvard), Coen Tunnel (J. P. Coen), Washburn Tunnel (Harry L. Washburn).
