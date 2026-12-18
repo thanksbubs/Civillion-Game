@@ -139,7 +139,7 @@ export function Stats() {
               ))}
           </ul>
           <button
-            className="btn btn-ghost btn-sm"
+            className="btn btn-ghost btn-sm btn-flush"
             onClick={() => {
               const msg = hasStoredSession()
                 ? "Erase your stats on this device and the copy saved to your account? Leaderboard results stay. This can't be undone."

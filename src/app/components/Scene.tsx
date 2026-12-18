@@ -90,7 +90,8 @@ export function useSceneLayout(
   // whole floors at a time while rising
   const shownFt = rising ? Math.floor(tweenFt / FLOOR_FT) * FLOOR_FT : ft;
   const ppf = usable / Math.max(1, view);
-  const bw = Math.round(Math.min(Math.max(w * 0.24, 84), 168));
+  // short scenes (page banners) keep the tower slender rather than a wide low block
+  const bw = Math.round(Math.min(Math.max(w * 0.24, 84), 168, Math.max(40, usable * 0.5)));
   return {
     w,
     h,

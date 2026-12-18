@@ -283,6 +283,10 @@ main {
 .btn-ghost:hover {
   color: var(--ink);
 }
+/* a ghost button on its own line lines its text up with the column, not its padding */
+.btn-flush {
+  margin-inline-start: calc(-1 * (var(--s3) + var(--bw-2)));
+}
 .btn:disabled,
 .btn[aria-disabled="true"] {
   background: var(--surface-2);

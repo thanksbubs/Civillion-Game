@@ -49,7 +49,7 @@ function ReviewPrompt({ n, item }: { n: number; item: ReviewItem }) {
         </div>
         <button
           type="button"
-          className="btn btn-ghost"
+          className="btn btn-ghost btn-flush"
           aria-expanded={open}
           aria-controls={id}
           onClick={() => setOpen(!open)}
