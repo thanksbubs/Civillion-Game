@@ -19,6 +19,12 @@ describe("static app shell", () => {
       expect(html).toContain(s);
     }
   });
+  it("paints the play stage on the same routes App treats as play", () => {
+    const app = readFileSync(new URL("../../src/app/App.tsx", import.meta.url), "utf8");
+    const re = (src: string, pre: string) => src.match(new RegExp(pre + "(/\\^.*?\\$/)"))?.[1];
+    expect(re(html, "if \\(")).toBeTruthy();
+    expect(re(html, "if \\(")).toBe(re(app, "const playing = "));
+  });
   it("sets the theme from the persisted settings key", () => {
     expect(html).toContain('localStorage.getItem("civillion:settings")');
   });

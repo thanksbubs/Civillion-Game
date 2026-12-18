@@ -89,7 +89,17 @@ function Layout() {
         </div>
       </header>
       <main id="main" tabIndex={-1} className={playing ? "main-play" : fullBleed ? "main-bleed" : "wrap"}>
-        <Suspense fallback={<p className="route-loading" role="status" aria-live="polite" />}>
+        <Suspense
+          fallback={
+            playing ? (
+              <div className="boot-stage boot-stage-on" aria-hidden="true">
+                <div className="boot-scene" />
+              </div>
+            ) : (
+              <p className="route-loading" role="status" aria-live="polite" />
+            )
+          }
+        >
           <Outlet />
         </Suspense>
       </main>

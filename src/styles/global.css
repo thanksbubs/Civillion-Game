@@ -1231,6 +1231,40 @@ main:focus {
 main.main-play {
   padding: 0;
 }
+/* The play stage before the app has loaded (index.html, then the route's loading fallback): the dimmed
+   dusk city and ground the real stage draws, so the first paint is already the stage. */
+.boot-stage {
+  display: none;
+}
+.boot-stage-on {
+  display: block;
+  height: calc(100dvh - var(--header-h));
+  min-height: var(--stage-min);
+  background: var(--bg);
+}
+.boot-scene {
+  height: 100%;
+  opacity: 0.4;
+  background:
+    linear-gradient(to top, var(--ground-line) var(--bw-2), transparent 0) center bottom var(--s8) / 100% var(--bw-2) no-repeat,
+    linear-gradient(var(--ground), var(--ground)) center bottom / 100% var(--s8) no-repeat,
+    var(--boot-city) center bottom var(--s8) / auto 42% repeat-x,
+    linear-gradient(var(--sky-top), var(--sky-mid) 62%, var(--sky-bottom));
+}
+@media (max-width: 37.49em) {
+  .boot-scene {
+    background-position:
+      center bottom calc(var(--s7) - var(--s1)),
+      center bottom,
+      center bottom calc(var(--s7) - var(--s1)),
+      0 0;
+    background-size:
+      100% var(--bw-2),
+      100% calc(var(--s7) - var(--s1)),
+      auto 36%,
+      auto;
+  }
+}
 .stage {
   --vvh: 100dvh;
   position: relative;

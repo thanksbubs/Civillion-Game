@@ -31,7 +31,14 @@
             </a>
           </div>
         </header>
-        <main class="wrap"><p class="route-loading"></p><noscript><p>Civillion needs JavaScript turned on to play.</p></noscript></main>
+        <main class="wrap"><div class="boot-stage" aria-hidden="true"><div class="boot-scene"></div></div><script>
+            // Play routes paint the stage at once (same test as `playing` in App.tsx).
+            if (/^\/(daily|practice|fe)$/.test(location.pathname)) {
+              var m = document.currentScript.parentNode;
+              m.className = "main-play";
+              m.firstElementChild.className = "boot-stage boot-stage-on";
+            }
+          </script><p class="route-loading"></p><noscript><p>Civillion needs JavaScript turned on to play.</p></noscript></main>
       </div>
     </div>
     <script type="module" src="/src/main.tsx"></script>
