@@ -81,3 +81,9 @@ Reviewed the obvious-answer pass (21 aliases added, 29 answers moved up a tier):
 - eco-job-offer-item: 0 / 0 / 2. Added Annual raise (2; "raise", "merit increase", "COLA") and Dependent care assistance (5, "childcare"); aliases "car", "truck" on Company vehicle.
 - eco-economic-indicator: 0 / 0 / 1. Added Infrastructure spending (3). ("government spending" lands on Construction spending by partial, acceptable.)
 - eco-excel-financial-function: 0 / 0 / 1. All 55 names verified as real Excel financial functions; added STOCKHISTORY (5, listed in Excel's Financial category in Microsoft 365). Aliases "internal rate of return" (IRR), "number of periods" (NPER), "modified internal rate of return" (MIRR). VLOOKUP / SUM correctly do not score.
+
+## New prompts review, round 2 (2026-12-18)
+- eco-famous-economist: 1 cut / 0 retiers / 0 added. Cut Jerome Powell (Fed chair, a lawyer by training, not an economist). Aliases "Fish" on J.C.L. Fish, "Wellington" on Arthur M. Wellington. Verified Fish's Engineering Economics: First Principles, 1st ed. McGraw-Hill 1915 (2nd ed. 1923); Grant 1930, Wellington 1877, Dupuit 1844 checked.
+- eco-city-bond-project: 0 cuts / 0 retiers / 0 added.
+- eco-depreciable-asset: 0 cuts / 0 retiers / 0 added. MACRS notes verified (land improvements 15-yr, solar energy property 5-yr, residential rental 27.5-yr). Software note reworded: off-the-shelf software not expensed outright is amortized straight-line over 36 months (IRC 167(f)). Confirmed land, inventory, patents, goodwill do not score.
+- eco-firm-overhead-expense: 0 cuts / 0 retiers / 0 added. Fixed capitalization of "Holiday party".

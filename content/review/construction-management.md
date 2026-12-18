@@ -118,3 +118,9 @@ Reviewed the obvious-answer pass (20 answers and 51 aliases added, 39 answers mo
 - cm-meeting-type: 0 / 0 / 2. Added Pre-task planning (3, PTP) and Risk workshop (4).
 - cm-construction-software: 0 cuts / 1 retier / 3 added. Retier Bluebeam Revu 1→0 (as common a first answer as Procore or P6). Added Google Sheets (3), Trimble Accubid (4), CoConstruct (4, merged into Buildertrend 2021). AutoCAD / Revit / Civil 3D still correctly do not score (design tools).
 - cm-construction-company: REMOVED from drafts. 56% answer overlap with job-engineering-construction-firm (another reviewer's draft, which stays); it never shipped, so removal is safe. A list of company names also ages fast (mergers, renames) and is hard to keep accurate.
+
+## New prompts review, round 2 (2026-12-18)
+- cm-punch-list-item: 0 cuts / 0 retiers / 0 added. Aliases: "scuffs", "scuff marks" on Paint touch-up; "door handle", "missing door handle" on Missing hardware.
+- cm-house-building-step: 0 cuts / 0 retiers / 1 added. Added Hiring a builder (t2; "hire a builder", "get bids", "general contractor" scored nothing).
+- cm-pre-pour-check: 0 cuts / 0 retiers / 0 added. Alias "inspection" on Pre-pour inspection (bare word was vague). Verified the hold-time note: ASTM C94 requires discharge within 1-1/2 h of introducing mixing water (purchaser may waive).
+- cm-bridge-construction-method: 0 cuts / 2 retiers / 1 added. Incremental launching t0 -> t1 (not a first-thought answer for most players; "cantilever", "crane", "precast", "cast in place" are). Float-in t1 -> t2 (keeps tier 1 at 5; niche method). Added Field splicing (t3; "bolting", "welding" are typical inputs). Aliases "formwork", "forms" on Cast-in-place on falsework (were landing on Arch centering via partial). Verified the kite note: Homan Walsh's kite carried the first line across the Niagara gorge in Jan 1848 for Ellet's suspension bridge, which opened in 1848.
