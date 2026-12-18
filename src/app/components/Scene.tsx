@@ -306,7 +306,9 @@ export function Scene({
   const passed = milestonePassed(milestones, ft);
 
   const labels = useMemo(() => {
-    const pri = (m: Milestone) => (m === next ? -2 : m === passed ? -1 : Math.abs(m.ft - ft));
+    // Results names the landmark just passed ("Taller than the CN Tower"), so there it outranks the next one.
+    const [first, second] = mode === "done" ? [passed, next] : [next, passed];
+    const pri = (m: Milestone) => (m === first ? -2 : m === second ? -1 : Math.abs(m.ft - ft));
     const kept: { m: Milestone; y: number }[] = [];
     for (const m of [...milestones].sort((a, b) => pri(a) - pri(b))) {
       const y = groundY - m.ft * ppf;
@@ -315,7 +317,7 @@ export function Scene({
       kept.push({ m, y });
     }
     return kept;
-  }, [milestones, next, passed, ft, groundY, ppf, labelTop, narrow]);
+  }, [milestones, next, passed, ft, groundY, ppf, labelTop, narrow, mode]);
 
   if (w < 10 || h < 10) return <div className={`scene ${className ?? ""}`} />;
 
