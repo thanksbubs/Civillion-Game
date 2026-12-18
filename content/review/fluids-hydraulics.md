@@ -127,3 +127,35 @@ Drafts:
 - flu-things-that-float: kept, reworded to "Name something that floats in water, natural or engineered" so buoyancy answers from engineering (HDPE pipe, float-in caissons, floating bridges, concrete canoe, EPS) are invited; it tests density/buoyancy, an FE fluids topic. Cut "soap"/"bar of soap" on Ivory soap (most soap sinks).
 - flu-hydraulic-machines: kept. Cut "car" on Car brakes (too generic), "pile hammer" on Hydraulic hammer (collides with Pile driver; many pile hammers are diesel or air), "floodgate" on Gate hoist (the gate, not the hoist).
 - flu-lab-experiments: kept, no changes.
+
+## Review: round 4 prompts (2026-12-18)
+Skeptical-PE pass on the 6 round-4 draft prompts in content/drafts/fluids-hydraulics.json. Checks after edits: `content:drafts check --topic fluids-hydraulics` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 1 reworded; 9 answers cut; 15 aliases cut; 2 retiers.
+
+Standard numbers (drafter wrote them from memory): confirmed on en.wikipedia.org and kept: AWWA C151 (Ductile iron pipe article), ASTM C76 and ASTM D3034 (Pipe (fluid conveyance) article lists C76 concrete pipe and D3033/3034 PVC pipe), NFPA 13 (Fire sprinkler system, NFPA articles), NFPA 14 (Standpipe article), NFPA 20 and NFPA 25 (Fire pump article), NFPA 291 and its AA/A/B/C hydrant colour classes (Fire hydrant article), NFPA 24 (the Fire hydrant article cites the NFPA 24 committee report on hydrant colour). AWWA C900 was already checked in the codes-standards review. AWWA C200, C303, C906 and IFC Appendix B could not be confirmed from an allowed source (awwa.org, nfpa.org, iccsafe.org are not reachable here; Wikipedia does not mention them) and were cut per the content rule; they are believed correct (C200 steel water pipe, C303 bar-wrapped steel-cylinder concrete pressure pipe, C906 PE pressure pipe, IFC Appendix B fire-flow requirements) and can be re-added once checked against the publisher.
+
+- flu-pipe-break-causes: kept, reworded "a water pipe" → "a water or sewer pipe" (Hydrogen sulfide/crown corrosion and much of the root-intrusion answer are sewer causes; every answer fits the new text).
+  - Cut alias "hot soil" on Corrosive soil (slang, not standard).
+  - Cut aliases "dielectric corrosion" (not a term; dielectric fittings prevent galvanic corrosion) and "electrolysis" (historically meant stray-current corrosion, which is its own answer) on Galvanic corrosion.
+- flu-kitchen-fluid-effects: kept.
+  - Cut alias "air lock" on Glugging (an airlock is a different blockage).
+  - Cut alias "Worthington jet" on Splash crown (the rebound jet is a different feature from the crown).
+  - Cut alias "mixing" on Diffusion (generic; stirring is advection).
+- flu-pipe-order-specs: kept.
+  - Cut AWWA C200, AWWA C303, AWWA C906 (unconfirmed standard numbers, see above).
+  - Cut Price (a buyer asks for a price, doesn't specify it).
+  - Cut aliases "spec" and "specification" on Governing standard (echo the prompt's "specify").
+  - Retier Cell classification T4→T5 (keeps T5 non-empty after the AWWA cuts; PE4710 / cell class is a true deep cut).
+- flu-hydropower-parts: kept.
+  - Cut Tailwater (a water level, not a part of the plant).
+  - Cut alias "pipe" on Penstock (generic).
+  - Cut aliases "pump" (generic) and "motor-generator" (the generator side, a different part) on Pump-turbine.
+  - Cut alias "saddle supports" on Penstock anchor block (saddles are different supports).
+- flu-fire-flow-terms: kept.
+  - Cut IFC Appendix B (unconfirmed, see above).
+  - Retier Gate valve T3→T2 (the everyday main and hydrant valve).
+- flu-water-forces-on-structures: kept.
+  - Cut Vessel impact, Berthing load and Mooring load (forces from vessels, not from the water).
+  - Cut aliases "friction" and "fluid friction" on Bed shear stress (generic).
+  - Cut alias "lateral pressure" on Hydrostatic pressure (also earth pressure).

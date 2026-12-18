@@ -46,7 +46,11 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
   const result = validateFiles(files);
   const mine = result.issues.filter(
-    (i) => [...draftIds].some((id) => i.where === id || i.msg.includes(id)) || i.where.includes("drafts"),
+    (i) =>
+      [...draftIds].some((id) => i.where === id || i.msg.includes(id)) ||
+      i.where.includes("drafts") ||
+      // A schema error is filed under the topic file's name and drops the whole file; never hide it.
+      drafts.some((d) => i.where.endsWith(`${d.topic}.json`)),
   );
   const tomorrow = dateKey(Date.now() + 864e5);
   const late: string[] = [];
@@ -63,7 +67,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   for (const i of mine) console.log(`${i.level === "error" ? "ERROR" : "warn "}  ${i.where}: ${i.msg}`);
   for (const l of late) console.log(`ERROR  ${l}`);
   for (const h of flagged) console.log(`SWEEP  ${h.word} → ${h.answer} [T${h.tier}] via ${h.via} (${h.promptId})`);
-  const errors = mine.filter((i) => i.level === "error").length + late.length + flagged.length;
+  const unloaded = draftIds.size - draftPrompts.length;
+  if (unloaded) console.log(`ERROR  ${unloaded} draft prompt(s) failed to load (schema errors above)`);
+  const errors = mine.filter((i) => i.level === "error").length + late.length + flagged.length + (unloaded ? 1 : 0);
   console.log(`\n${draftPrompts.length} draft prompts, ${draftPrompts.reduce((n, p) => n + p.answers.length, 0)} answers — ${errors} errors`);
   if (errors) process.exit(1);
 

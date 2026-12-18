@@ -181,3 +181,44 @@ his-over-budget-behind-schedule (kept, 45 answers): cost/date notes checked (Big
 - Aliases cut: "high-speed rail" on California HSR (generic; HS2 is also on the list); "Snowy Hydro" on Snowy 2.0 (the company and the original 1949–74 scheme).
 
 - **OWNER FIX** `his-chicago-landmark` / "Guaranteed Rate Field" renamed to "Rate Field" (its name since 2024, per its Wikipedia infobox); the old name stays an alias.
+
+## Review: round 4 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 1 (`his-china-structure`). Answers cut 3, answers added 2 (one split out of an alias, one missing record holder), aliases cut 13, retiers 5, notes fixed 7. Dates, locations and records checked on en.wikipedia.org. Overlap: `his-1800s-project` shares many answers with `his-asce-landmark` (26 of 68) and `his-iron-steel-landmark` (21), but asking by era is a different question, like the existing 1930s and 2000-or-later prompts, so it stays. The others share few answers with the live bank.
+
+### his-famous-lighthouse (kept, 56 answers)
+- Retier "Statue of Liberty" 0→2: a real lighthouse from 1886 to 1902, but a trick answer, not what most people say first.
+- Retier "Minot's Ledge Lighthouse" 1→3 and "Tower of Hercules" 1→3: well known to lighthouse fans, not to most engineers.
+- Retier "Peggy's Point Lighthouse" 1→2.
+- Note fix "Cape Henry Lighthouse": Wikipedia says "first federal construction project under the Constitution". The note now says that, not "first funded by the new federal government".
+
+### his-paris-landmark (kept, 68 answers)
+- Cut "Palace of Fontainebleau": about 55 km from Paris, too far to count as "in or around Paris" (Versailles, Vincennes, Saint-Denis, CDG and Marly stay).
+- Alias cuts: "Opera House" on Palais Garnier (generic; Opéra Bastille is also an opera house); "Place Vendome" on Vendôme Column and "Place de la Bastille" on July Column (the square, not the column); "Paris meridian" on Paris Observatory (a line, not the building).
+- "Luxembourg Gardens" / "Jardin du Luxembourg" moved off Luxembourg Palace into its own tier-3 answer, because a garden is a different thing from the palace (Tuileries Garden is already its own answer).
+
+### his-san-francisco-bay-landmark (kept, 66 answers)
+- Alias cuts: "Transit Center" on Salesforce Transit Center and "living roof" on California Academy of Sciences (too generic).
+- Note fix "Carquinez Bridge": the claim that it was the "first major US suspension bridge in about 30 years" could not be confirmed. The note now just says the 2003 span is named for ironworker Al Zampa.
+- Every location is in the Bay Area (Hetch Hetchy Aqueduct counts because it delivers water to the Bay; Tom Lantos Tunnels are on the San Mateo coast).
+
+### his-1800s-project (kept, 68 answers)
+- Checked every completion date against 1800–1899.
+- Cut "Haussmann's renovation of Paris": Wikipedia says the work went on until 1927, so it was not completed in the 1800s.
+- Alias cut "the Tube" on Metropolitan Railway: "the Tube" means the deep-level lines (first opened 1890), not the 1863 cut-and-cover railway.
+
+### his-china-structure (kept, reworded, 73 answers)
+- Reword: "…in China, including Hong Kong" → "…in China, including Hong Kong and Macau", because Macau Tower and the HZMB are on the list.
+- Alias cuts: "Giant Buddha" on Leshan (generic; Tian Tan and other giant Buddhas exist); "Tiananmen Gate" on Tiananmen Square (the gate, not the square; "Tiananmen" stays); "glass bridge" on Zhangjiajie (generic; China has many glass bridges).
+- Note fix "Beipanjiang Bridge Duge": world's highest bridge "from 2016 until 2025".
+- Note fix "Huajiang Grand Canyon Bridge": opened September 2025, about 625 m above the river. Added the alias "Huajiang Canyon Bridge" (Wikipedia's current title).
+
+### his-wheel-coaster (kept, 59 answers)
+- Cut "Big Shot": a drop-tower ride, neither a roller coaster nor a wheel.
+- Added "Falcons Flight" at tier 3 (Six Flags Qiddiya, opened 31 Dec 2025: the tallest, fastest and longest coaster per Wikipedia).
+- Note fix "Formula Rossa": no longer the fastest coaster. Now "fastest from 2010 until Falcons Flight opened in 2025".
+- Note fix "Steel Dragon 2000": no longer the longest coaster. Now "longest from 2000 until Falcons Flight opened in 2025".
+- Note fix "Kingda Ka": "world's tallest coaster from 2005 until it closed in 2024" (it closed Nov 2024).
+- "Ain Dubai" note kept: it reopened 26 Dec 2024 and is still the largest observation wheel.
+- Alias cuts: "Ferris Wheel" on Original Ferris Wheel (the generic word for every observation wheel; a bare "ferris wheel" still reaches the namesake by partial match, which is acceptable); "4th-dimension coaster" on Eejanaika (a ride type, not this ride).
+- Retier "High Roller" 0→1.

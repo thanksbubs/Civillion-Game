@@ -130,3 +130,16 @@ Drafts (content/drafts/transportation.json):
 - tra-along-interstate, "Wildlife crossing" alias "deer crossing sign": cut (a sign, not the crossing structure).
 - Sweep allow-list: "young|tra-crash-cause" was stale; replaced by explicit alias "young" on Inexperienced drivers.
 - Spot-checked: Enhanced reference location sign (MUTCD 2D.55), capacity drop, edge drop-off, inadequate superelevation, bobtail, autocycle, pilot car. OK.
+
+## Review: round 4 prompts (2026-12-18)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 2 answers cut, 0 retiers, 4 aliases cut.
+
+- tra-airport-landside-terminal, "Federal Inspection Services area": cut. A duplicate of Customs, which already carries "federal inspection services" and "fis"; moved "fis area" and "fis facility" onto Customs.
+- tra-lane-type, "Pocket lane": cut. A storage lane / storage bay is a turn lane (Turn lane already has "turn bay", "turn pocket"); not a separate type.
+- tra-lane-type, "Open road tolling lane" alias "express toll lane": cut (that is an express/managed lane, already its own answer).
+- tra-grade-crossing-feature, "Flashing lights" alias "signal": cut (vague; could mean a pre-signal or queue cutter signal).
+- tra-transit-operations-term, "Spread time" alias "split shift": cut (a split shift is a kind of run, not spread time). "Linked trips" alias "trip chaining": cut (a travel-behaviour concept, not a linked trip).
+- Verified (flagged as written from memory): MUTCD Part 8 covers railroad and light rail transit grade crossings; W10-1 is the round yellow grade-crossing advance warning sign; EXEMPT (R15-3P / W10-1aP), LOOK (R15-8) and the blue Emergency Notification Sign (ENS) are Part 8 signs; STOP or YIELD with a crossbuck at passive crossings is allowed. Kept. "Unit terminal" is a real terminal concept (several separate, nearly independent terminals, e.g. DFW, Toronto Pearson; Wikipedia "Airport terminal", citing Britannica); kept at T5 alongside linear, pier, satellite and transporter (mobile lounge) concepts.
+- tra-road-closure-reason, tra-highway-drainage-feature: no changes.
+- Spot check: renamed "Detention pond" to "Detention or retention pond" in tra-highway-drainage-feature, since its "retention pond" alias names a different kind of pond that is also a valid answer.

@@ -102,3 +102,29 @@ Prompts reviewed: 4 new drafts (all 4 cut) plus added answers/aliases on 20 exis
 - `eco-replacement-analysis` / "Keep-or-replace decision": cut aliases "keep" and "replace" (re-added after the earlier review cut them). Bare words too vague to award the answer.
 - `eco-infrastructure-financing-source` / "Community Development Block Grant": cut aliases "HUD" and "HUD grants". HUD runs many grant programs; the agency is not the CDBG.
 - Checked and kept: Cash cost / Book cost (Newnan's cash vs book cost; sweep-allow entries "book|" and "cash|eco-cost-concept" are live and justified); SPPW/SPCA/USPW/USCR/USCA/USSF factor names; Discount rate; Price index; CVP analysis; LCCA; Repeatability assumption; book-to-bill, utilization and overhead rates; Working capital; Function analysis phase; Newnan, Blank, Tarquin, DeGarmo, von Neumann; Solar projects.
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded/narrowed: 2 (one renamed). Answers cut: 47 (42 from narrowing the two reworded prompts). Answers added: 6. Aliases cut: 5. Retiers: 13.
+
+- Draft `eco-cost-overrun-cause` narrowed and renamed `eco-bid-over-estimate-reason`, with new text "Name a reason bids on a public works job come in over the engineer's estimate". As drafted ("final cost ends up higher than the engineer's estimate") it mixed estimate error with construction-phase overruns, and those overlapped heavily with live `cm-delay-cause`. The bid-versus-estimate angle is a distinct, everyday public-works question.
+  - Cut 28 construction-phase or off-angle answers: Scope creep, Change orders, Delays, Unforeseen site conditions, Design errors, Weather, Inadequate contingency (bid comparisons usually use an estimate without contingency), Regulatory changes, Utility conflicts, Claims, Rework, Low productivity, Poor project management, Permit delays, Contaminated soil, Interest rates, Right-of-way costs (not in bids), Slow owner decisions, Environmental mitigation, Community opposition, Political interference, Pandemic, Accidents, Contractor default, Funding gaps, Theft, Black swan event, Gold plating (the estimate prices the same design).
+  - Renamed "Acceleration" to "Tight schedule", retier 3→2. Renamed "Early-stage estimate" to "Outdated estimate", retier 3→2 (the engineer's estimate at bid time is never a Class 5 estimate; a stale one is the real issue).
+  - Retiers: Bad estimate 1→0 and Market conditions 2→0 (the first things anyone says here); Few bidders, Quantity takeoff errors, Higher labor rates and Incomplete design 2→1; Exchange rates 5→4.
+  - Added: Onerous contract terms (3), Work hour restrictions (3), Small quantities (3), Remote location (3), Bid rigging (4; collusion is a documented cause in DOJ highway bid-rigging cases).
+  - Aliases: cut "material costs" from Inflation (too broad); cut "unbudgeted scope" from Scope gaps; added "items missing from the estimate" and "missed items". Notes added on Incomplete design, Poor site investigation and Prevailing wage requirements.
+- `eco-transport-benefit` narrowed to benefits only: "Name a benefit a benefit-cost study might credit to a new highway, bridge or transit line". The cost side and the valuation parameters repeated live `eco-benefit-cost-public` (initial cost, agency/user costs, VOT, VSL, induced demand, disbenefits, residual value).
+  - Cut 14: Construction cost, Right-of-way cost, Work zone delays, User costs, Agency costs, Value of time, Operating costs, Rehabilitation costs, Disbenefits, Habitat loss, Value of a statistical life, Social cost of carbon, Induced demand, KABCO crash costs. These are costs, valuation parameters, or a demand effect, not benefits.
+  - Renamed to benefit form: Maintenance costs → Maintenance cost savings, Noise → Noise reduction, Detour costs → Shorter detours, Pavement damage costs → Reduced pavement damage, Transit crowding → Crowding relief (aliases rewritten to match).
+  - Retiers: Congestion relief 1→0; Economic development 2→1.
+  - Notes: Economic development and Increased property values now say USDOT BCA guidance mostly treats them as transfers or double counts. Residual value is credited as a benefit or a cost offset. Option value is explained, and its alias "existence value" is cut (a different non-use value).
+  - Added: Lower car ownership costs (4).
+- `eco-owner-soft-cost` / "Road user costs": cut. The note itself said it isn't paid by the owner.
+- `eco-owner-soft-cost` / "Escalation": cut. Escalation raises the contract price itself; it is a budget allowance, not a separate cost besides the contract.
+- `eco-owner-soft-cost` / "Utility owner reimbursement": cut alias "force account". A bare force account is the agency doing work with its own forces, which is a different thing.
+- `eco-building-cost-driver` / "Building type": cut alias "use". Too vague a word to score.
+- `eco-building-cost-driver` / "Crane and hoisting": retier 5→3. Not a deep cut.
+- `eco-building-cost-driver` / "Owner-controlled specs": renamed "Proprietary specifications", retier 5→4.
+- `eco-cost-saving-idea` / "Life-cycle cost analysis": cut. LCCA often raises first cost to lower total cost, so it doesn't cut construction cost.
+- `eco-cost-saving-idea` / "Mass timber": cut. Whether it is cheaper than steel or concrete is disputed; its claimed savings are mostly schedule.
+- `eco-cost-saving-idea` / "Phased construction": cut. Phasing spreads funding over time but usually raises total construction cost.
+- Checked and kept: `eco-economy-study-decision` (all answers are real economy-study decisions); Percent for art (~1%); FF&E, OCIP, bond issuance costs; Wall-to-floor ratio and net-to-gross notes; Design-build delivery and Performance-based seismic design as cost-saving ideas.

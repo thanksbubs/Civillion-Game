@@ -13086,6 +13086,2226 @@
           "note": "The Cooper's Hill race in England chases a rolling cheese downhill."
         }
       ]
+    },
+    {
+      "id": "sta-fbd-statics-mistake",
+      "topic": "statics-dynamics",
+      "text": "Name a common mistake when drawing a free-body diagram or writing the equilibrium equations",
+      "difficulty": "fe",
+      "fe": [
+        "statics"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Forgetting the weight",
+          "tier": 0,
+          "aliases": [
+            "forgot the weight",
+            "forgetting self-weight",
+            "forgot self weight",
+            "missing weight",
+            "left out the weight",
+            "ignoring weight",
+            "forgetting gravity",
+            "forgot gravity"
+          ]
+        },
+        {
+          "name": "Sign error",
+          "tier": 0,
+          "aliases": [
+            "wrong sign",
+            "sign mistake",
+            "sign convention error",
+            "wrong sign convention",
+            "minus sign error",
+            "dropped a negative"
+          ]
+        },
+        {
+          "name": "Wrong moment arm",
+          "tier": 0,
+          "aliases": [
+            "wrong lever arm",
+            "wrong distance",
+            "wrong perpendicular distance",
+            "moment arm error",
+            "wrong moment arm distance"
+          ]
+        },
+        {
+          "name": "Missing a reaction",
+          "tier": 1,
+          "aliases": [
+            "forgot a reaction",
+            "missing reaction force",
+            "forgetting reactions",
+            "missing support reaction"
+          ]
+        },
+        {
+          "name": "Mixing up sine and cosine",
+          "tier": 1,
+          "aliases": [
+            "swapped sin and cos",
+            "sin and cos mixed up",
+            "sine cosine mix up",
+            "wrong trig function",
+            "sin instead of cos",
+            "cos instead of sin",
+            "mixing up sin and cos"
+          ]
+        },
+        {
+          "name": "Force in the wrong direction",
+          "tier": 1,
+          "aliases": [
+            "wrong force direction",
+            "arrow pointing the wrong way",
+            "wrong direction",
+            "force pointing wrong way"
+          ]
+        },
+        {
+          "name": "Showing internal forces",
+          "tier": 1,
+          "aliases": [
+            "internal forces on the fbd",
+            "including internal forces",
+            "drawing internal forces"
+          ]
+        },
+        {
+          "name": "Wrong angle",
+          "tier": 1,
+          "aliases": [
+            "using the wrong angle",
+            "angle from the wrong axis",
+            "wrong reference angle"
+          ]
+        },
+        {
+          "name": "Forgetting a force",
+          "tier": 1,
+          "aliases": [
+            "forgot a force",
+            "missing force",
+            "left out a force"
+          ]
+        },
+        {
+          "name": "Skipping the free-body diagram",
+          "tier": 1,
+          "aliases": [
+            "not drawing an fbd",
+            "no free body diagram",
+            "not drawing a free body diagram",
+            "skipping the fbd",
+            "no fbd"
+          ]
+        },
+        {
+          "name": "Forgetting friction",
+          "tier": 2,
+          "aliases": [
+            "ignoring friction",
+            "forgot friction",
+            "missing friction"
+          ]
+        },
+        {
+          "name": "Too many unknowns",
+          "tier": 3,
+          "aliases": [
+            "more unknowns than equations",
+            "too many unknowns for the equations"
+          ]
+        },
+        {
+          "name": "Inconsistent axes",
+          "tier": 3,
+          "aliases": [
+            "wrong coordinate system",
+            "inconsistent coordinate system",
+            "wrong axes",
+            "mixed axes"
+          ]
+        },
+        {
+          "name": "Friction in the wrong direction",
+          "tier": 2,
+          "aliases": [
+            "wrong friction direction",
+            "friction pointing the wrong way",
+            "friction backwards"
+          ]
+        },
+        {
+          "name": "Assuming maximum friction",
+          "tier": 2,
+          "aliases": [
+            "assuming friction is at its max",
+            "assuming F equals mu N",
+            "using mu N when not slipping",
+            "assuming impending motion",
+            "assuming max friction"
+          ],
+          "note": "Friction only equals μN at impending slip; otherwise it's whatever equilibrium needs."
+        },
+        {
+          "name": "Forgetting a couple moment",
+          "tier": 2,
+          "aliases": [
+            "missing couple",
+            "forgot the applied moment",
+            "ignoring the couple",
+            "missing moment",
+            "forgot the couple"
+          ]
+        },
+        {
+          "name": "Wrong reactions for the support",
+          "tier": 2,
+          "aliases": [
+            "wrong support reactions",
+            "giving a roller two reactions",
+            "giving a pin a moment",
+            "wrong support type",
+            "wrong reaction at a pin"
+          ]
+        },
+        {
+          "name": "Misplaced load resultant",
+          "tier": 2,
+          "aliases": [
+            "distributed load resultant in wrong place",
+            "resultant in the wrong place",
+            "triangular load at the middle",
+            "wrong resultant location",
+            "distributed load at midpoint",
+            "wrong centroid of load"
+          ],
+          "note": "A triangular load's resultant acts at one third of the base from the tall end."
+        },
+        {
+          "name": "Not isolating the body",
+          "tier": 2,
+          "aliases": [
+            "incomplete free body diagram",
+            "incomplete fbd",
+            "not cutting the body free",
+            "partial free body diagram",
+            "body not isolated"
+          ]
+        },
+        {
+          "name": "Ignoring Newton's third law",
+          "tier": 2,
+          "aliases": [
+            "equal and opposite pairs wrong",
+            "action reaction pairs wrong",
+            "forces not equal and opposite",
+            "not equal and opposite"
+          ]
+        },
+        {
+          "name": "Mixing up mass and weight",
+          "tier": 2,
+          "aliases": [
+            "mass instead of weight",
+            "using kg as a force",
+            "forgetting to multiply by g",
+            "slugs vs pounds",
+            "lbm vs lbf",
+            "mass vs weight"
+          ]
+        },
+        {
+          "name": "Missing a two-force member",
+          "tier": 3,
+          "aliases": [
+            "not using a two-force member",
+            "missed two force member",
+            "ignoring two-force members"
+          ]
+        },
+        {
+          "name": "Mixing up tension and compression",
+          "tier": 3,
+          "aliases": [
+            "tension vs compression mix up",
+            "wrong tension or compression",
+            "calling tension compression",
+            "tension and compression mixed up"
+          ]
+        },
+        {
+          "name": "Wrong force components",
+          "tier": 3,
+          "aliases": [
+            "resolving into wrong components",
+            "component error",
+            "wrong components",
+            "wrong x and y components"
+          ]
+        },
+        {
+          "name": "Double counting a force",
+          "tier": 3,
+          "aliases": [
+            "counting a force twice",
+            "double counting",
+            "force counted twice"
+          ]
+        },
+        {
+          "name": "Cable pushing",
+          "tier": 3,
+          "aliases": [
+            "cable in compression",
+            "letting a cable push",
+            "rope in compression",
+            "cable pushing on the body"
+          ],
+          "note": "A cable or rope can only pull."
+        },
+        {
+          "name": "Weight at the wrong point",
+          "tier": 3,
+          "aliases": [
+            "weight not at center of gravity",
+            "weight at wrong location",
+            "weight not at the centroid"
+          ]
+        },
+        {
+          "name": "Not checking tipping",
+          "tier": 3,
+          "aliases": [
+            "only checking sliding",
+            "forgetting to check tipping",
+            "ignoring tipping",
+            "tipping not checked"
+          ]
+        },
+        {
+          "name": "Wrong centroid location",
+          "tier": 3,
+          "aliases": [
+            "centroid error",
+            "wrong centroid",
+            "centroid in the wrong place"
+          ]
+        },
+        {
+          "name": "Frame treated as truss",
+          "tier": 4,
+          "aliases": [
+            "treating a frame as a truss",
+            "multi-force member as two-force",
+            "frame as a truss"
+          ]
+        },
+        {
+          "name": "Reversed cross product",
+          "tier": 4,
+          "aliases": [
+            "cross product in wrong order",
+            "F cross r",
+            "wrong cross product order",
+            "r x F backwards",
+            "cross product order"
+          ],
+          "note": "M = r × F; F × r flips the sign."
+        },
+        {
+          "name": "Missing pulley rope segment",
+          "tier": 4,
+          "aliases": [
+            "rope segment missed at pulley",
+            "forgot both rope segments",
+            "pulley tension counted once",
+            "missing rope tension",
+            "one rope segment at a pulley"
+          ]
+        },
+        {
+          "name": "Moment points on one line",
+          "tier": 5,
+          "aliases": [
+            "collinear moment points",
+            "three moment equations on a line",
+            "dependent equations",
+            "dependent equilibrium equations"
+          ],
+          "note": "Moment equations about three collinear points aren't independent."
+        },
+        {
+          "name": "Friction on a smooth surface",
+          "tier": 4,
+          "aliases": [
+            "adding friction to a smooth surface",
+            "friction on a frictionless surface"
+          ]
+        },
+        {
+          "name": "Missing a 3D moment component",
+          "tier": 5,
+          "aliases": [
+            "missing z component",
+            "treating a 3d problem as 2d",
+            "forgot a moment component"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-slow-or-stop-moving",
+      "topic": "statics-dynamics",
+      "text": "Name a way to slow down or stop a moving vehicle, train, plane or elevator",
+      "difficulty": "intro",
+      "fe": [
+        "dynamics"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Brakes",
+          "tier": 0,
+          "aliases": [
+            "braking",
+            "hit the brakes",
+            "friction brakes"
+          ]
+        },
+        {
+          "name": "Disc brakes",
+          "tier": 0,
+          "aliases": [
+            "disk brakes",
+            "rotors"
+          ]
+        },
+        {
+          "name": "Drum brakes",
+          "tier": 0
+        },
+        {
+          "name": "Parachute",
+          "tier": 0,
+          "aliases": [
+            "drag chute",
+            "drogue chute",
+            "drogue parachute"
+          ]
+        },
+        {
+          "name": "Engine braking",
+          "tier": 0,
+          "aliases": [
+            "downshifting",
+            "downshift",
+            "engine brake",
+            "gearing down"
+          ]
+        },
+        {
+          "name": "Air brakes",
+          "tier": 0
+        },
+        {
+          "name": "Air drag",
+          "tier": 1,
+          "aliases": [
+            "drag",
+            "aerodynamic drag",
+            "air resistance",
+            "wind resistance"
+          ]
+        },
+        {
+          "name": "Rolling resistance",
+          "tier": 2,
+          "aliases": [
+            "coasting",
+            "letting off the gas",
+            "letting off the throttle"
+          ]
+        },
+        {
+          "name": "Regenerative braking",
+          "tier": 1,
+          "aliases": [
+            "regen braking",
+            "regen",
+            "regenerative brakes"
+          ]
+        },
+        {
+          "name": "Runaway truck ramp",
+          "tier": 1,
+          "aliases": [
+            "runaway ramp",
+            "truck escape ramp",
+            "escape ramp",
+            "runaway truck lane",
+            "arrester bed",
+            "gravel arrester bed"
+          ]
+        },
+        {
+          "name": "Thrust reversers",
+          "tier": 1,
+          "aliases": [
+            "reverse thrust"
+          ]
+        },
+        {
+          "name": "Spoilers",
+          "tier": 1,
+          "aliases": [
+            "speed brakes",
+            "ground spoilers",
+            "airbrakes on a wing"
+          ]
+        },
+        {
+          "name": "Arresting cable",
+          "tier": 1,
+          "aliases": [
+            "arresting gear",
+            "tailhook",
+            "arresting wire",
+            "arrester wire"
+          ]
+        },
+        {
+          "name": "Parking brake",
+          "tier": 1,
+          "aliases": [
+            "emergency brake",
+            "e-brake",
+            "handbrake"
+          ]
+        },
+        {
+          "name": "Anti-lock brakes",
+          "tier": 1,
+          "aliases": [
+            "ABS",
+            "anti-lock braking system"
+          ]
+        },
+        {
+          "name": "Speed bump",
+          "tier": 1,
+          "aliases": [
+            "speed hump"
+          ]
+        },
+        {
+          "name": "Elevator safeties",
+          "tier": 1,
+          "aliases": [
+            "elevator safety brake",
+            "safety gear",
+            "safeties",
+            "car safeties",
+            "overspeed governor",
+            "governor"
+          ],
+          "note": "The overspeed governor trips wedge-type safeties that grip the guide rails."
+        },
+        {
+          "name": "Elevator buffer",
+          "tier": 1,
+          "aliases": [
+            "pit buffer",
+            "spring buffer",
+            "oil buffer"
+          ]
+        },
+        {
+          "name": "Buffer stop",
+          "tier": 2,
+          "aliases": [
+            "bumper post",
+            "bumping post",
+            "end stop",
+            "railroad bumper",
+            "track bumper"
+          ]
+        },
+        {
+          "name": "EMAS",
+          "tier": 2,
+          "aliases": [
+            "engineered materials arresting system"
+          ]
+        },
+        {
+          "name": "Eddy current brakes",
+          "tier": 2,
+          "aliases": [
+            "magnetic brakes"
+          ],
+          "note": "Common on roller coasters and drop towers."
+        },
+        {
+          "name": "Dynamic braking",
+          "tier": 2,
+          "aliases": [
+            "rheostatic braking",
+            "dynamic brake",
+            "locomotive dynamic brake"
+          ]
+        },
+        {
+          "name": "Jake brake",
+          "tier": 2,
+          "aliases": [
+            "compression release brake",
+            "jacobs brake",
+            "compression brake",
+            "engine retarder"
+          ]
+        },
+        {
+          "name": "Crash cushion",
+          "tier": 2,
+          "aliases": [
+            "impact attenuator",
+            "sand barrels",
+            "sand barrel array",
+            "attenuator"
+          ]
+        },
+        {
+          "name": "Flaps",
+          "tier": 2,
+          "aliases": [
+            "wing flaps",
+            "landing flaps"
+          ]
+        },
+        {
+          "name": "Elevator machine brake",
+          "tier": 2,
+          "aliases": [
+            "machine brake",
+            "holding brake",
+            "elevator brake"
+          ]
+        },
+        {
+          "name": "Retarder",
+          "tier": 2,
+          "aliases": [
+            "hydraulic retarder",
+            "transmission retarder",
+            "driveline retarder"
+          ]
+        },
+        {
+          "name": "Exhaust brake",
+          "tier": 3
+        },
+        {
+          "name": "Band brake",
+          "tier": 3
+        },
+        {
+          "name": "Gravel trap",
+          "tier": 3,
+          "aliases": [
+            "gravel run-off",
+            "kitty litter"
+          ]
+        },
+        {
+          "name": "Spike strip",
+          "tier": 3,
+          "aliases": [
+            "stop sticks",
+            "tire spikes",
+            "tire deflation device"
+          ]
+        },
+        {
+          "name": "Positive train control",
+          "tier": 3,
+          "aliases": [
+            "PTC"
+          ]
+        },
+        {
+          "name": "Track brake",
+          "tier": 4,
+          "aliases": [
+            "magnetic track brake",
+            "rail brake"
+          ]
+        },
+        {
+          "name": "Rail car retarder",
+          "tier": 4,
+          "aliases": [
+            "car retarder",
+            "hump yard retarder",
+            "yard retarder"
+          ]
+        },
+        {
+          "name": "Automatic train stop",
+          "tier": 4,
+          "aliases": [
+            "ATS",
+            "trip stop",
+            "train stop",
+            "trip cock"
+          ]
+        },
+        {
+          "name": "Autobrake",
+          "tier": 4,
+          "aliases": [
+            "aircraft autobrake"
+          ]
+        },
+        {
+          "name": "Aircraft barricade",
+          "tier": 4,
+          "aliases": [
+            "barrier net",
+            "runway barrier",
+            "arresting barrier",
+            "emergency barricade"
+          ]
+        },
+        {
+          "name": "Reverse pitch propellers",
+          "tier": 4,
+          "aliases": [
+            "reverse pitch",
+            "propeller reverse",
+            "beta range",
+            "reversing propellers"
+          ]
+        },
+        {
+          "name": "Retrorockets",
+          "tier": 5,
+          "aliases": [
+            "retrofire"
+          ]
+        },
+        {
+          "name": "Aerobraking",
+          "tier": 5,
+          "aliases": [
+            "aerobrake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-part-designed-to-move",
+      "topic": "statics-dynamics",
+      "text": "Name a part of a building or bridge that's designed to move",
+      "difficulty": "intro",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Expansion joint",
+          "tier": 0,
+          "aliases": [
+            "movement joint",
+            "bridge expansion joint"
+          ]
+        },
+        {
+          "name": "Elevator",
+          "tier": 0,
+          "aliases": [
+            "lift",
+            "elevator car"
+          ]
+        },
+        {
+          "name": "Door",
+          "tier": 0
+        },
+        {
+          "name": "Escalator",
+          "tier": 0,
+          "aliases": [
+            "moving stairs"
+          ]
+        },
+        {
+          "name": "Window",
+          "tier": 0,
+          "aliases": [
+            "operable window",
+            "casement window"
+          ]
+        },
+        {
+          "name": "Bascule span",
+          "tier": 0,
+          "aliases": [
+            "drawbridge",
+            "bascule",
+            "bascule leaf",
+            "bascule bridge",
+            "drawbridge span"
+          ]
+        },
+        {
+          "name": "Swing span",
+          "tier": 1,
+          "aliases": [
+            "swing bridge",
+            "swing bridge span",
+            "swing span bridge"
+          ]
+        },
+        {
+          "name": "Vertical lift span",
+          "tier": 1,
+          "aliases": [
+            "lift bridge",
+            "lift span",
+            "vertical lift bridge"
+          ]
+        },
+        {
+          "name": "Bridge bearing",
+          "tier": 1,
+          "aliases": [
+            "bearing",
+            "expansion bearing",
+            "sliding bearing"
+          ]
+        },
+        {
+          "name": "Retractable roof",
+          "tier": 1,
+          "aliases": [
+            "retractable stadium roof",
+            "operable roof",
+            "sliding roof"
+          ]
+        },
+        {
+          "name": "Tuned mass damper",
+          "tier": 1,
+          "aliases": [
+            "TMD",
+            "mass damper",
+            "pendulum damper"
+          ]
+        },
+        {
+          "name": "Base isolator",
+          "tier": 1,
+          "aliases": [
+            "base isolation",
+            "isolators",
+            "seismic isolator",
+            "seismic isolation",
+            "isolation bearing"
+          ]
+        },
+        {
+          "name": "Garage door",
+          "tier": 1,
+          "aliases": [
+            "overhead door"
+          ]
+        },
+        {
+          "name": "Revolving door",
+          "tier": 1
+        },
+        {
+          "name": "Hinge",
+          "tier": 1,
+          "aliases": [
+            "door hinge"
+          ]
+        },
+        {
+          "name": "Elastomeric bearing",
+          "tier": 2,
+          "aliases": [
+            "neoprene pad",
+            "bearing pad",
+            "elastomeric pad",
+            "neoprene bearing",
+            "elastomeric bearing pad"
+          ]
+        },
+        {
+          "name": "Rocker bearing",
+          "tier": 2,
+          "aliases": [
+            "rocker"
+          ]
+        },
+        {
+          "name": "Seismic joint",
+          "tier": 2,
+          "aliases": [
+            "seismic gap",
+            "seismic separation",
+            "building separation joint"
+          ]
+        },
+        {
+          "name": "Finger joint",
+          "tier": 2,
+          "aliases": [
+            "finger plate joint",
+            "tooth joint",
+            "finger expansion joint"
+          ]
+        },
+        {
+          "name": "Viscous damper",
+          "tier": 2,
+          "aliases": [
+            "fluid viscous damper",
+            "damper"
+          ]
+        },
+        {
+          "name": "Louvers",
+          "tier": 2,
+          "aliases": [
+            "operable louvers",
+            "louvres"
+          ]
+        },
+        {
+          "name": "Moving walkway",
+          "tier": 2,
+          "aliases": [
+            "travelator",
+            "moving sidewalk",
+            "people mover"
+          ]
+        },
+        {
+          "name": "Roll-up door",
+          "tier": 2,
+          "aliases": [
+            "rolling shutter",
+            "rolling door",
+            "coiling door",
+            "overhead coiling door"
+          ]
+        },
+        {
+          "name": "Counterweight",
+          "tier": 2,
+          "aliases": [
+            "bascule counterweight",
+            "elevator counterweight"
+          ]
+        },
+        {
+          "name": "Roller bearing",
+          "tier": 2,
+          "aliases": [
+            "roller",
+            "expansion rollers"
+          ]
+        },
+        {
+          "name": "Control joint",
+          "tier": 2,
+          "aliases": [
+            "contraction joint",
+            "crack control joint"
+          ]
+        },
+        {
+          "name": "Blinds",
+          "tier": 2,
+          "aliases": [
+            "window blinds",
+            "shades",
+            "window shades",
+            "motorized shades"
+          ]
+        },
+        {
+          "name": "Operable partition",
+          "tier": 3,
+          "aliases": [
+            "operable wall",
+            "folding wall",
+            "movable wall",
+            "folding partition",
+            "accordion wall",
+            "partition"
+          ]
+        },
+        {
+          "name": "Dumbwaiter",
+          "tier": 3
+        },
+        {
+          "name": "Roof hatch",
+          "tier": 3,
+          "aliases": [
+            "hatch",
+            "smoke hatch",
+            "roof access hatch"
+          ]
+        },
+        {
+          "name": "Turnstile",
+          "tier": 3
+        },
+        {
+          "name": "Fire shutter",
+          "tier": 4,
+          "aliases": [
+            "fire curtain",
+            "smoke curtain",
+            "rolling fire door"
+          ]
+        },
+        {
+          "name": "Pot bearing",
+          "tier": 3
+        },
+        {
+          "name": "Slotted connection",
+          "tier": 3,
+          "aliases": [
+            "slotted holes",
+            "slip connection",
+            "slide connection"
+          ]
+        },
+        {
+          "name": "Deflection head",
+          "tier": 3,
+          "aliases": [
+            "deflection track",
+            "slip track",
+            "slotted track",
+            "head-of-wall joint"
+          ],
+          "note": "Lets a floor deflect without crushing the non-bearing wall under it."
+        },
+        {
+          "name": "Isolation joint",
+          "tier": 3
+        },
+        {
+          "name": "Dock leveler",
+          "tier": 3,
+          "aliases": [
+            "loading dock leveler"
+          ]
+        },
+        {
+          "name": "Building maintenance unit",
+          "tier": 3,
+          "aliases": [
+            "BMU",
+            "window washing gondola",
+            "gondola",
+            "window cleaning rig"
+          ]
+        },
+        {
+          "name": "Retractable seating",
+          "tier": 3,
+          "aliases": [
+            "retractable bleachers",
+            "telescopic seating",
+            "telescoping bleachers"
+          ]
+        },
+        {
+          "name": "Revolving restaurant",
+          "tier": 3,
+          "aliases": [
+            "rotating restaurant",
+            "rotating floor"
+          ]
+        },
+        {
+          "name": "Attic ladder",
+          "tier": 3,
+          "aliases": [
+            "pull-down ladder",
+            "pull down attic stairs",
+            "folding attic stairs"
+          ]
+        },
+        {
+          "name": "Platform lift",
+          "tier": 3,
+          "aliases": [
+            "wheelchair lift",
+            "vertical platform lift"
+          ]
+        },
+        {
+          "name": "Modular expansion joint",
+          "tier": 4,
+          "aliases": [
+            "modular joint",
+            "modular bridge expansion joint"
+          ]
+        },
+        {
+          "name": "Friction pendulum bearing",
+          "tier": 4,
+          "aliases": [
+            "friction pendulum",
+            "FPS bearing",
+            "sliding isolator",
+            "friction pendulum isolator"
+          ]
+        },
+        {
+          "name": "Lead rubber bearing",
+          "tier": 4,
+          "aliases": [
+            "LRB",
+            "lead rubber isolator"
+          ]
+        },
+        {
+          "name": "Kinetic facade",
+          "tier": 4,
+          "aliases": [
+            "dynamic facade",
+            "adaptive facade",
+            "moving facade"
+          ]
+        },
+        {
+          "name": "Flood gate",
+          "tier": 4,
+          "aliases": [
+            "deployable flood barrier",
+            "flood barrier"
+          ]
+        },
+        {
+          "name": "Shock transmission unit",
+          "tier": 5,
+          "aliases": [
+            "STU",
+            "lock-up device"
+          ],
+          "note": "Lets slow thermal movement through but locks up under sudden braking or seismic load."
+        },
+        {
+          "name": "Pin and hanger",
+          "tier": 5,
+          "aliases": [
+            "pin and hanger assembly",
+            "hanger link"
+          ],
+          "note": "The detail whose failure dropped the Mianus River Bridge span in 1983."
+        },
+        {
+          "name": "Rocking frame",
+          "tier": 5,
+          "aliases": [
+            "rocking wall",
+            "controlled rocking frame",
+            "self-centering frame"
+          ]
+        },
+        {
+          "name": "Tilt span",
+          "tier": 5,
+          "aliases": [
+            "tilt bridge",
+            "tilting bridge",
+            "gateshead millennium bridge"
+          ]
+        },
+        {
+          "name": "Retractable span",
+          "tier": 5,
+          "aliases": [
+            "thrust bridge",
+            "retractable bridge",
+            "retracting bridge"
+          ]
+        },
+        {
+          "name": "Folding bridge",
+          "tier": 5,
+          "aliases": [
+            "curling bridge",
+            "rolling bridge"
+          ]
+        },
+        {
+          "name": "Rolling lift bascule",
+          "tier": 5,
+          "aliases": [
+            "rolling lift bridge",
+            "scherzer rolling lift",
+            "rolling bascule"
+          ]
+        },
+        {
+          "name": "Submersible bridge",
+          "tier": 5,
+          "aliases": [
+            "submerging bridge",
+            "sinking bridge"
+          ]
+        },
+        {
+          "name": "Transporter bridge gondola",
+          "tier": 5,
+          "aliases": [
+            "transporter bridge",
+            "transporter gondola"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-drops-or-swings-weight",
+      "topic": "statics-dynamics",
+      "text": "Name a test or machine that drops or swings a heavy weight to do its job",
+      "difficulty": "practitioner",
+      "fe": [
+        "dynamics",
+        "geotechnical"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Pile driver",
+          "tier": 0,
+          "aliases": [
+            "drop hammer",
+            "pile hammer",
+            "pile driving hammer",
+            "pile driving"
+          ]
+        },
+        {
+          "name": "Wrecking ball",
+          "tier": 0,
+          "aliases": [
+            "demolition ball"
+          ]
+        },
+        {
+          "name": "Proctor test",
+          "tier": 0,
+          "aliases": [
+            "proctor",
+            "proctor hammer",
+            "standard proctor",
+            "modified proctor",
+            "proctor rammer",
+            "compaction test"
+          ]
+        },
+        {
+          "name": "Charpy test",
+          "tier": 0,
+          "aliases": [
+            "charpy",
+            "charpy impact test",
+            "charpy v-notch",
+            "CVN",
+            "charpy impact"
+          ]
+        },
+        {
+          "name": "SPT",
+          "tier": 1,
+          "aliases": [
+            "standard penetration test",
+            "spt hammer",
+            "split spoon",
+            "standard penetration"
+          ]
+        },
+        {
+          "name": "Izod test",
+          "tier": 1,
+          "aliases": [
+            "izod",
+            "izod impact test"
+          ]
+        },
+        {
+          "name": "Falling weight deflectometer",
+          "tier": 1,
+          "aliases": [
+            "FWD",
+            "deflectometer"
+          ]
+        },
+        {
+          "name": "Dynamic compaction",
+          "tier": 1,
+          "aliases": [
+            "heavy tamping",
+            "deep dynamic compaction",
+            "DDC",
+            "drop weight compaction"
+          ]
+        },
+        {
+          "name": "Dynamic cone penetrometer",
+          "tier": 1,
+          "aliases": [
+            "DCP",
+            "dynamic cone",
+            "dynamic cone penetration test"
+          ]
+        },
+        {
+          "name": "Post driver",
+          "tier": 1,
+          "aliases": [
+            "post pounder",
+            "fence post driver",
+            "t-post driver"
+          ]
+        },
+        {
+          "name": "Diesel hammer",
+          "tier": 2,
+          "aliases": [
+            "diesel pile hammer"
+          ]
+        },
+        {
+          "name": "Drop-weight test",
+          "tier": 2,
+          "aliases": [
+            "drop weight impact test",
+            "drop weight tear test",
+            "DWTT",
+            "pellini drop weight test"
+          ]
+        },
+        {
+          "name": "Marshall hammer",
+          "tier": 2,
+          "aliases": [
+            "marshall compaction hammer",
+            "marshall compactor",
+            "marshall test"
+          ]
+        },
+        {
+          "name": "Light weight deflectometer",
+          "tier": 2,
+          "aliases": [
+            "LWD",
+            "portable FWD",
+            "light falling weight deflectometer"
+          ]
+        },
+        {
+          "name": "Clegg hammer",
+          "tier": 2,
+          "aliases": [
+            "clegg impact tester",
+            "clegg impact soil tester"
+          ]
+        },
+        {
+          "name": "LA abrasion test",
+          "tier": 2,
+          "aliases": [
+            "los angeles abrasion",
+            "LA abrasion",
+            "LA machine",
+            "los angeles abrasion test"
+          ],
+          "note": "Steel spheres ride up a shelf in the drum and drop on the aggregate each turn."
+        },
+        {
+          "name": "Trebuchet",
+          "tier": 2,
+          "aliases": [
+            "counterweight trebuchet"
+          ]
+        },
+        {
+          "name": "Falling dart impact test",
+          "tier": 3,
+          "aliases": [
+            "gardner impact test",
+            "dart impact test",
+            "falling dart test",
+            "dart drop test"
+          ]
+        },
+        {
+          "name": "Pendulum skid tester",
+          "tier": 3,
+          "aliases": [
+            "british pendulum",
+            "british pendulum tester",
+            "pendulum friction tester",
+            "skid resistance tester"
+          ]
+        },
+        {
+          "name": "Hydraulic impact hammer",
+          "tier": 3,
+          "aliases": [
+            "hydraulic drop hammer",
+            "hydraulic pile hammer"
+          ]
+        },
+        {
+          "name": "Drop forge",
+          "tier": 3,
+          "aliases": [
+            "forging hammer",
+            "drop hammer forging",
+            "power hammer"
+          ]
+        },
+        {
+          "name": "Ballistic pendulum",
+          "tier": 3
+        },
+        {
+          "name": "Dynamic load test",
+          "tier": 3,
+          "aliases": [
+            "pile dynamic load test",
+            "high strain dynamic test",
+            "PDA test",
+            "high-strain dynamic testing"
+          ]
+        },
+        {
+          "name": "Guillotine",
+          "tier": 4
+        },
+        {
+          "name": "Rapid impact compaction",
+          "tier": 4,
+          "aliases": [
+            "RIC"
+          ]
+        },
+        {
+          "name": "Pendulum impact test for glazing",
+          "tier": 4,
+          "aliases": [
+            "shot bag impact test",
+            "impactor bag test",
+            "bag impact test",
+            "glazing impact test"
+          ]
+        },
+        {
+          "name": "Repeated drop-weight impact test",
+          "tier": 5,
+          "aliases": [
+            "ACI 544 impact test",
+            "fiber concrete drop weight test"
+          ],
+          "note": "ACI 544.2R test for fiber-reinforced concrete toughness."
+        },
+        {
+          "name": "Free-fall penetrometer",
+          "tier": 5,
+          "aliases": [
+            "free-fall cone"
+          ]
+        },
+        {
+          "name": "Becker penetration test",
+          "tier": 5,
+          "aliases": [
+            "becker hammer",
+            "becker hammer drill",
+            "BPT"
+          ]
+        },
+        {
+          "name": "Heavy weight deflectometer",
+          "tier": 5,
+          "aliases": [
+            "HWD"
+          ]
+        },
+        {
+          "name": "Dynamic replacement",
+          "tier": 5,
+          "aliases": [
+            "dynamic replacement columns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-banks-to-take-a-curve",
+      "topic": "statics-dynamics",
+      "text": "Name something that banks, leans or tilts to take a curve",
+      "difficulty": "intro",
+      "fe": [
+        "dynamics",
+        "transportation"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Motorcycle",
+          "tier": 0,
+          "aliases": [
+            "motorbike",
+            "motorcyclist"
+          ]
+        },
+        {
+          "name": "Bicycle",
+          "tier": 0,
+          "aliases": [
+            "bike",
+            "cyclist",
+            "bicyclist"
+          ]
+        },
+        {
+          "name": "Race track",
+          "tier": 0,
+          "aliases": [
+            "nascar track",
+            "oval track",
+            "banked oval",
+            "speedway",
+            "banked race track"
+          ]
+        },
+        {
+          "name": "Highway curve",
+          "tier": 0,
+          "aliases": [
+            "superelevated curve",
+            "superelevation",
+            "banked road",
+            "banked curve",
+            "superelevated highway"
+          ]
+        },
+        {
+          "name": "Airplane",
+          "tier": 0,
+          "aliases": [
+            "plane",
+            "aircraft",
+            "jet",
+            "airliner"
+          ]
+        },
+        {
+          "name": "Roller coaster",
+          "tier": 1,
+          "aliases": [
+            "coaster"
+          ]
+        },
+        {
+          "name": "Velodrome",
+          "tier": 1,
+          "aliases": [
+            "cycling track",
+            "banked velodrome"
+          ]
+        },
+        {
+          "name": "Tilting train",
+          "tier": 1,
+          "aliases": [
+            "tilt train",
+            "acela",
+            "pendolino"
+          ]
+        },
+        {
+          "name": "Railroad curve",
+          "tier": 1,
+          "aliases": [
+            "superelevated track",
+            "track cant",
+            "cant",
+            "rail cant",
+            "cant elevation",
+            "railway curve",
+            "train track"
+          ]
+        },
+        {
+          "name": "Bobsled track",
+          "tier": 1,
+          "aliases": [
+            "bobsled",
+            "bobsleigh",
+            "bobsled run",
+            "bobsleigh track"
+          ]
+        },
+        {
+          "name": "Skier",
+          "tier": 1,
+          "aliases": [
+            "skiing",
+            "skis",
+            "skier carving"
+          ]
+        },
+        {
+          "name": "Snowboarder",
+          "tier": 1,
+          "aliases": [
+            "snowboard",
+            "snowboarding"
+          ]
+        },
+        {
+          "name": "Ice skater",
+          "tier": 1,
+          "aliases": [
+            "speed skater",
+            "speed skating",
+            "figure skater",
+            "skating",
+            "ice skating"
+          ]
+        },
+        {
+          "name": "Bird",
+          "tier": 1
+        },
+        {
+          "name": "Helicopter",
+          "tier": 1
+        },
+        {
+          "name": "Indoor running track",
+          "tier": 2,
+          "aliases": [
+            "banked indoor track",
+            "indoor track",
+            "banked running track"
+          ]
+        },
+        {
+          "name": "Luge track",
+          "tier": 2,
+          "aliases": [
+            "luge"
+          ]
+        },
+        {
+          "name": "Skateboarder",
+          "tier": 2,
+          "aliases": [
+            "skateboard",
+            "skateboarding"
+          ]
+        },
+        {
+          "name": "Surfer",
+          "tier": 2,
+          "aliases": [
+            "surfing",
+            "surfboard"
+          ]
+        },
+        {
+          "name": "Loop ramp",
+          "tier": 2,
+          "aliases": [
+            "cloverleaf loop",
+            "interchange ramp",
+            "highway ramp",
+            "freeway ramp",
+            "on-ramp"
+          ]
+        },
+        {
+          "name": "Indianapolis Motor Speedway",
+          "tier": 2,
+          "aliases": [
+            "indy",
+            "brickyard",
+            "indianapolis 500",
+            "indy 500 track",
+            "indianapolis"
+          ]
+        },
+        {
+          "name": "Glider",
+          "tier": 2,
+          "aliases": [
+            "sailplane"
+          ]
+        },
+        {
+          "name": "Runner",
+          "tier": 2,
+          "aliases": [
+            "sprinter"
+          ]
+        },
+        {
+          "name": "Speedboat",
+          "tier": 3,
+          "aliases": [
+            "motorboat",
+            "powerboat"
+          ]
+        },
+        {
+          "name": "Jet ski",
+          "tier": 3,
+          "aliases": [
+            "PWC",
+            "waverunner"
+          ]
+        },
+        {
+          "name": "Cheetah",
+          "tier": 4
+        },
+        {
+          "name": "Daytona International Speedway",
+          "tier": 3,
+          "aliases": [
+            "daytona",
+            "daytona speedway"
+          ],
+          "note": "About 31° banking in the turns."
+        },
+        {
+          "name": "Talladega Superspeedway",
+          "tier": 3,
+          "aliases": [
+            "talladega"
+          ],
+          "note": "About 33° banking in the turns."
+        },
+        {
+          "name": "Mountain bike berm",
+          "tier": 3,
+          "aliases": [
+            "berm",
+            "banked berm"
+          ]
+        },
+        {
+          "name": "Horse racing track",
+          "tier": 3,
+          "aliases": [
+            "horse track",
+            "racecourse"
+          ]
+        },
+        {
+          "name": "Drone",
+          "tier": 3,
+          "aliases": [
+            "quadcopter",
+            "UAV",
+            "quadcopter drone"
+          ]
+        },
+        {
+          "name": "Water slide",
+          "tier": 3,
+          "aliases": [
+            "bowl slide"
+          ]
+        },
+        {
+          "name": "Slot car track",
+          "tier": 3,
+          "aliases": [
+            "hot wheels track",
+            "toy car track",
+            "slot cars"
+          ]
+        },
+        {
+          "name": "Inline skater",
+          "tier": 3,
+          "aliases": [
+            "rollerblader",
+            "rollerblading",
+            "inline skating",
+            "roller skater"
+          ]
+        },
+        {
+          "name": "Water skier",
+          "tier": 3,
+          "aliases": [
+            "water skiing",
+            "wakeboarder"
+          ]
+        },
+        {
+          "name": "Maglev",
+          "tier": 4,
+          "aliases": [
+            "maglev train",
+            "shanghai maglev",
+            "transrapid"
+          ]
+        },
+        {
+          "name": "Wall of death",
+          "tier": 4,
+          "aliases": [
+            "motordrome",
+            "globe of death"
+          ]
+        },
+        {
+          "name": "Bristol Motor Speedway",
+          "tier": 4,
+          "aliases": [
+            "bristol"
+          ]
+        },
+        {
+          "name": "Unicycle",
+          "tier": 4,
+          "aliases": [
+            "unicyclist"
+          ]
+        },
+        {
+          "name": "Space shuttle",
+          "tier": 5,
+          "aliases": [
+            "shuttle reentry",
+            "shuttle orbiter"
+          ],
+          "note": "It flew banked S-turns on reentry to bleed off energy."
+        },
+        {
+          "name": "Leaning three-wheeler",
+          "tier": 5,
+          "aliases": [
+            "tilting three-wheeler",
+            "piaggio mp3",
+            "tilting trike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-friction-holds-grips",
+      "topic": "statics-dynamics",
+      "text": "Name something that relies on friction to hold, grip or stay put",
+      "difficulty": "fe",
+      "fe": [
+        "statics"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Tires",
+          "tier": 0,
+          "aliases": [
+            "tyres",
+            "car tires"
+          ]
+        },
+        {
+          "name": "Shoes",
+          "tier": 0,
+          "aliases": [
+            "boots",
+            "work boots",
+            "shoe soles",
+            "sneakers"
+          ]
+        },
+        {
+          "name": "Brakes",
+          "tier": 0,
+          "aliases": [
+            "brake pads"
+          ]
+        },
+        {
+          "name": "Nail",
+          "tier": 0
+        },
+        {
+          "name": "Clamp",
+          "tier": 0,
+          "aliases": [
+            "c-clamp"
+          ]
+        },
+        {
+          "name": "Knot",
+          "tier": 0
+        },
+        {
+          "name": "Belt drive",
+          "tier": 0,
+          "aliases": [
+            "belt",
+            "v-belt",
+            "fan belt",
+            "drive belt"
+          ]
+        },
+        {
+          "name": "Bolt",
+          "tier": 0,
+          "aliases": [
+            "bolted joint",
+            "tightened bolt"
+          ]
+        },
+        {
+          "name": "Screw",
+          "tier": 0,
+          "aliases": [
+            "wood screw"
+          ]
+        },
+        {
+          "name": "Gloves",
+          "tier": 1,
+          "aliases": [
+            "work gloves",
+            "grip gloves"
+          ]
+        },
+        {
+          "name": "Hands",
+          "tier": 2,
+          "aliases": [
+            "fingers",
+            "human hand"
+          ]
+        },
+        {
+          "name": "Drill chuck",
+          "tier": 2,
+          "aliases": [
+            "chuck",
+            "keyless chuck"
+          ]
+        },
+        {
+          "name": "Pipe wrench",
+          "tier": 2,
+          "aliases": [
+            "stillson wrench"
+          ]
+        },
+        {
+          "name": "Tongs",
+          "tier": 3
+        },
+        {
+          "name": "Vise",
+          "tier": 1,
+          "aliases": [
+            "vice"
+          ]
+        },
+        {
+          "name": "Ladder feet",
+          "tier": 1,
+          "aliases": [
+            "ladder",
+            "ladder shoes",
+            "rubber ladder feet",
+            "ladder against a wall"
+          ]
+        },
+        {
+          "name": "Door wedge",
+          "tier": 1,
+          "aliases": [
+            "doorstop",
+            "wedge"
+          ]
+        },
+        {
+          "name": "Slip-critical connection",
+          "tier": 1,
+          "aliases": [
+            "slip critical bolts",
+            "friction connection",
+            "friction-type joint",
+            "slip-critical joint",
+            "slip-critical bolted joint",
+            "slip critical"
+          ]
+        },
+        {
+          "name": "Friction pile",
+          "tier": 1,
+          "aliases": [
+            "skin friction",
+            "side friction pile",
+            "floating pile"
+          ]
+        },
+        {
+          "name": "Wedge anchor",
+          "tier": 1,
+          "aliases": [
+            "expansion anchor"
+          ]
+        },
+        {
+          "name": "Clutch",
+          "tier": 1
+        },
+        {
+          "name": "Wheel chock",
+          "tier": 1,
+          "aliases": [
+            "chocks"
+          ]
+        },
+        {
+          "name": "Pliers",
+          "tier": 1
+        },
+        {
+          "name": "Bollard",
+          "tier": 2,
+          "aliases": [
+            "capstan",
+            "mooring bollard",
+            "rope around a post",
+            "rope around a bollard"
+          ]
+        },
+        {
+          "name": "Load tie-downs",
+          "tier": 2,
+          "aliases": [
+            "ratchet strap",
+            "tie-down strap",
+            "cargo strap",
+            "tie downs"
+          ]
+        },
+        {
+          "name": "Train wheels",
+          "tier": 2,
+          "aliases": [
+            "locomotive wheels",
+            "rail adhesion",
+            "wheel-rail contact",
+            "locomotive traction"
+          ]
+        },
+        {
+          "name": "Gravity retaining wall",
+          "tier": 2,
+          "aliases": [
+            "retaining wall",
+            "retaining wall base",
+            "gravity wall"
+          ]
+        },
+        {
+          "name": "Gravity dam",
+          "tier": 2,
+          "aliases": [
+            "concrete gravity dam"
+          ]
+        },
+        {
+          "name": "Climbing shoes",
+          "tier": 2,
+          "aliases": [
+            "rock climbing shoes",
+            "climbing"
+          ]
+        },
+        {
+          "name": "Anti-slip mat",
+          "tier": 2,
+          "aliases": [
+            "rubber mat",
+            "non-slip mat",
+            "grip mat"
+          ]
+        },
+        {
+          "name": "Grip tape",
+          "tier": 2,
+          "aliases": [
+            "anti-slip tape"
+          ]
+        },
+        {
+          "name": "Clothespin",
+          "tier": 2,
+          "aliases": [
+            "clothes pin"
+          ]
+        },
+        {
+          "name": "Binder clip",
+          "tier": 2
+        },
+        {
+          "name": "Interference fit",
+          "tier": 3,
+          "aliases": [
+            "press fit",
+            "shrink fit",
+            "force fit"
+          ]
+        },
+        {
+          "name": "Screw jack",
+          "tier": 3,
+          "aliases": [
+            "jack screw",
+            "self-locking screw",
+            "scissor jack",
+            "car jack"
+          ],
+          "note": "A low lead angle makes the thread self-locking, so friction holds the load."
+        },
+        {
+          "name": "Lock nut",
+          "tier": 3,
+          "aliases": [
+            "nylock",
+            "nyloc",
+            "prevailing torque nut",
+            "jam nut"
+          ]
+        },
+        {
+          "name": "Hose clamp",
+          "tier": 3,
+          "aliases": [
+            "worm gear clamp"
+          ]
+        },
+        {
+          "name": "Belay device",
+          "tier": 3,
+          "aliases": [
+            "ATC",
+            "grigri",
+            "belay"
+          ]
+        },
+        {
+          "name": "Cleat",
+          "tier": 3,
+          "aliases": [
+            "cam cleat",
+            "boat cleat",
+            "rope cleat"
+          ]
+        },
+        {
+          "name": "Conveyor belt",
+          "tier": 3,
+          "aliases": [
+            "incline conveyor",
+            "inclined conveyor"
+          ]
+        },
+        {
+          "name": "Chinese finger trap",
+          "tier": 3,
+          "aliases": [
+            "finger trap"
+          ]
+        },
+        {
+          "name": "MSE strip reinforcement",
+          "tier": 3,
+          "aliases": [
+            "metallic strips",
+            "reinforcing strips",
+            "reinforced earth",
+            "soil reinforcing strips"
+          ],
+          "note": "Reinforced Earth walls hold their strips mainly by friction with the backfill."
+        },
+        {
+          "name": "Split set",
+          "tier": 4,
+          "aliases": [
+            "friction rock bolt",
+            "friction bolt",
+            "friction stabilizer",
+            "split set bolt"
+          ]
+        },
+        {
+          "name": "Collet",
+          "tier": 4,
+          "aliases": [
+            "collet chuck"
+          ]
+        },
+        {
+          "name": "Morse taper",
+          "tier": 4,
+          "aliases": [
+            "taper shank",
+            "morse taper shank"
+          ]
+        },
+        {
+          "name": "Post-tensioning wedges",
+          "tier": 4,
+          "aliases": [
+            "PT wedges",
+            "strand wedges",
+            "anchor wedges",
+            "wedge grips",
+            "strand chuck"
+          ]
+        },
+        {
+          "name": "Taper-Lock bushing",
+          "tier": 5,
+          "aliases": [
+            "taper bushing",
+            "taperlock"
+          ]
+        }
+      ]
     }
   ]
 }

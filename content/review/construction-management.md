@@ -136,3 +136,22 @@ Prompts reviewed: 4 new drafts (all kept) plus added answers/aliases on 25 exist
 - `cm-construction-acronym` (draft) / "EJ": retiered 5 → 4. Expansion joint callouts appear on most structural and paving sheets.
 - `cm-construction-acronym` (draft) / "OC": retiered 1 → 2. Common on drawings, but not among the first acronyms people say.
 - Checked and kept: lean eight wastes (DOWNTIME items) at tier 3; Swell factor; Mast climbing work platform; Civil drawings and Vicinity map; EarthCraft and IS Rating Scheme (both real programs); HCSS and Sage aliases (each lands on a valid product of that vendor); Asana/Trello/monday.com at tier 4; Togal.AI; punch-list and pre-pour aliases; all four drafts (building types, acronyms, PM duties, daily report entries).
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 5. Cut: 1. Reworded: 0. Answers cut: 1 (in kept prompts). Aliases cut: 5. Retiers: 2. Notes fixed: 2.
+
+- Draft `cm-change-order-reason` ("Name a reason a change order gets written on a construction project"): cut whole prompt. Its answers (differing site conditions, design errors, owner changes, weather, rock, utilities, groundwater, hazmat, archaeology, endangered species, pandemic, UXO, owner-furnished equipment, survey errors, suspension, regulatory changes) mostly repeat live `cm-delay-cause`, so a player would hit it as a repeat. Narrowing didn't help: any wording about why a change happens gives the same list.
+- `cm-submittal-item` / "Hot weather concreting plan": retier 5→4. It's no more obscure than the cold weather plan (4).
+- `cm-submittal-item` / "Deferred submittal": note rewritten to cite IBC 107.3.4.1. The registered design professional in responsible charge reviews deferred submittals before they go to the building official, which is what makes it fit the prompt.
+- `cm-closeout-item` / "11-month warranty walk": cut. It happens about 11 months after substantial completion, during the warranty period, not at closeout.
+- `cm-closeout-item` / "Notice of completion": cut alias "certificate of completion". That is a different document from the recorded notice of completion.
+- `cm-closeout-item` / "Release of claims": cut alias "release". Too vague, since retainage release and bond release are also answers.
+- `cm-closeout-item` / "Final job cost report": cut alias "cost to complete report". A cost-to-complete report is a forecast used during the job, not a closeout document.
+- `cm-closeout-item` / "Record BIM model": cut alias "digital twin". A digital twin is a live, data-connected model, not the record model.
+- `cm-closeout-item` / "Contractor's affidavit of payment": tried adding alias "affidavit of payment of debts and claims" but dropped it because it is over 6 words. The existing "affidavit of debts and claims" covers it.
+- `cm-closeout-item` / "Affidavit of release of liens": note now names the form (AIA G706A).
+- AIA closeout forms checked: G704 = Certificate of Substantial Completion, G706 = Contractor's Affidavit of Payment of Debts and Claims, G706A = Contractor's Affidavit of Release of Liens, G707 = Consent of Surety to Final Payment. All four are on the right answers.
+- `cm-make-ready-constraint` / "Long-lead items": retier 5→3. It is only a materials constraint, and live `cm-delay-cause` has it at tier 2.
+- `cm-make-ready-constraint` / "Funding": cut alias "payment". Payment is not a precondition for a crew to start a task.
+- Checked and kept: `cm-project-kpi` shares 11 earned value answers (SPI, CPI, CV, SV, EV, EAC, ETC, VAC, TCPI, critical ratio, percent complete) with live `cm-earned-value-term`. That is under the overlap limit, and the prompt is much broader (safety, quality, RFIs, cash), so it doesn't play as a repeat. Also kept the general conditions items that some estimators carry as markups instead (bonds, insurance, tower crane).
+- Tool note: `content:drafts check` does not report schema errors whose location is the topic file (for example a note over 160 characters). It just prints "0 draft prompts, 0 answers — 0 errors", so that output means the drafts failed to load, not that they passed.

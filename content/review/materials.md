@@ -110,3 +110,16 @@ Skeptical-PE review of the round-3 additions: 26 existing prompts with added ans
 - Draft `mat-insulation-type`: cut alias "PIR board" on Polyurethane foam board (PIR is polyisocyanurate, i.e. Polyiso).
 
 Checked and kept: Low-carbon, 3D-printed, hot/cold-weather (ACI 305/306), CO2-mineralized, self-sensing and HVFA concrete; Water-cement ratio on the concrete-test prompt (fresh-concrete water content by microwave, AASHTO T 318); Creep, Water infiltration, Tree roots, Structural cracking as deterioration causes; Hot rolling and Forging; Rust-preventive oil; wood Color (a listed physical property); Swirl finish; Cure and seal (ASTM C1315); Percent compaction (in-place density as % of Gmm); vacuum box, load test, drone, strain gauge and modal testing as NDT; Cold-formed steel; Geosynthetics, Rubber, Foam plastic, Resin; Nylon/natural fibers and MDF; Recycled carpet; Microwave oven (ASTM D4643) and Speedy moisture tester (ASTM D4944); Window film; Smoke toxicity; "flash point" on Ignition temperature (cf. ASTM D1929 flash-ignition temperature); the made-of-concrete, made-of-steel and material-enemy additions (Pantheon note correct: largest unreinforced concrete dome; Eiffel Tower puddled iron); Sump pump, Footing drain and Gutters (basement and envelope water control). Draft notes checked: Spruce Goose birch Duramold, eelgrass quilt insulation (Cabot's Quilt), Insulbrick. Known leniency kept: "styrofoam" on EPS (colloquial, though the Styrofoam brand is XPS).
+
+## Review: round 4 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 2. Aliases cut 8. Retiers 0.
+
+- `mat-delivery-rejection-reason`: cut Too many drum revolutions (ASTM C09 removed the 300-revolution limit from C94 in 2013; producers may still set their own threshold). The 90-minute discharge limit on Load too old is confirmed.
+- `mat-delivery-rejection-reason`: cut aliases "late", "late delivery", "arrived late" on Load too old (a late truck isn't necessarily an old load).
+- `mat-cylinder-break-low-reason`: cut Late placement (an old load without added water doesn't reliably break low; retempering is already covered by Too much water).
+- `mat-cylinder-break-low-reason`: cut alias "high slump" on Too much water (a superplasticized high-slump mix isn't a cause of low breaks); "unbonded caps" on Bad capping (a legitimate C1231 method, not a fault); "lime tank" on Dried out (the tank is the remedy, not the cause).
+- `mat-asphalt-additive`: cut alias "quicklime" on Hydrated lime (CaO is a different product).
+- `mat-hot-cold-weather-precaution`: cut alias "weather" on Check the forecast (the prompt's own word).
+
+Checked and kept: C39 loading-rate band, C31 level-surface rule, will-call and pump primer ordering, Sasobit/Evotherm/zeolite WMA, REOB/VTAE, Elvaloy RET, TLA, Gilsonite, vented heaters and gradual cooldown (ACI 306), liquid nitrogen cooling, SCM benefits (DEF mitigation, ITZ, brighter slag concrete).

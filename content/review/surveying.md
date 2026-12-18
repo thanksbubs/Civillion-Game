@@ -119,3 +119,15 @@ Drafts (content/drafts/surveying.json):
 - sur-reason-hire-surveyor, "Buying a house" alias "buying": cut (too generic). "Title insurance" alias "title search": cut (a title company's job, not a surveyor's). "Annexation" alias "rezoning": cut (a different action). "Solar farm layout" renamed "Solar or wind farm layout" so its "wind farm" alias fits.
 - Sweep allow-list: "mountain|sur-field-critter" was stale; replaced by explicit alias "mountain" on Mountain lion.
 - Spot-checked: FAA 1A accuracy certificate (airport obstruction survey), riparian accretion/avulsion, draw/spur/saddle (terrain features). OK.
+
+## Review: round 4 prompts (2026-12-18)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 1 answer cut, 1 retier, 5 aliases cut, 1 alias moved, 1 note fixed.
+
+- sur-instrument-setup, "Foresight": cut. A foresight is a measurement taken after the setup, not a setup step or check (Backsight stays: it orients the setup).
+- sur-instrument-setup, "Optical plummet" alias "plumb bob": moved to "Hook up the plumb bob" (a different centring tool). Retier Hook up the plumb bob T5 to T2: plumb bobs are still common on setups, so it is no deep cut. Note reworded (it said plumb bobs were only "the old way").
+- sur-instrument-setup, "Record in field book" alias "serial number": cut (not the same step).
+- sur-property-line-encroachment, "Bay window" alias "window": cut (too generic). "Dog kennel" alias "chicken coop": cut (a different structure).
+- sur-gnss-bad-position, "Satellite clock error" alias "receiver clock error": cut (a different error source; receiver clock bias is solved for in the position).
+- Checked and kept: Selective availability (off May 2000), GPS week rollover (1024-week counter), plate-motion epoch note, trunnion axis check, laser Class 3R note.
+- sur-monument-disturbance, sur-crew-hazard, sur-line-of-sight-obstruction: no changes.

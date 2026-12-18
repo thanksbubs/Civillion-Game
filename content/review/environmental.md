@@ -124,3 +124,19 @@ Drafts (content/drafts/environmental.json):
 - env-carbon-footprint-reduction, "Smart thermostat": aliases "thermostat", "lower the thermostat", "adjust thermostat" were a behaviour, not the device. Split into a new answer "Adjust the thermostat" (T1; thermostat, lower/turn down the thermostat, turn down the heat).
 - Sweep allow-list: "paper|env-pollution-source" and "public|env-carbon-footprint-reduction" were stale (drafts are not in the live sweep, so the sweep test failed). Replaced by explicit aliases "paper" (Paper mills) and "public" (Public transit), which give the same result.
 - Fit: env-carbon-footprint-reduction is lifestyle-heavy but on-topic for environmental engineering and carries engineering deep cuts (low-carbon concrete, mass timber, LDAR), so it is kept.
+
+## Review: round 4 prompts (2026-12-18)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 1 answer cut, 0 retiers, 5 aliases cut, 1 alias replaced, 2 notes fixed.
+
+- env-site-assessment-term, "Phase II ESA": cut. It is the prompt's own words ("phase 2" would score); its one distinct alias, subsurface investigation, is covered by Soil borings / Direct push.
+- env-site-assessment-term, "ASTM E1527" alias "astm standard": cut (too generic).
+- env-site-assessment-term, "Vapor encroachment screening" alias "vapor intrusion": cut. Vapor intrusion is the migration process; vapor encroachment screening (ASTM E2600) is the screen for it.
+- env-site-assessment-term, "User questionnaire" alias "user": cut (too generic). "user responsibilities" (E1527 Section 6) stays.
+- env-site-assessment-term, "Specialized knowledge" alias "actual knowledge": cut (a different term).
+- env-site-assessment-term, "ASTM E1903" note: fixed. E1903 has been a standard practice (not a guide) since 2011; current edition E1903-19.
+- env-hazardous-waste-term, "Bevill exclusion" note: fixed to list all its wastes (mining and mineral processing, fossil-fuel combustion, cement kiln dust), not just mining.
+- env-fish-kill-cause, "Rotenone" alias "antimycin": cut (a different piscicide).
+- env-boil-water-advisory-reason, "Open tank hatch" alias "tank vent screen" replaced by "missing vent screen" (the screen itself is not the cause).
+- Verified (flagged as written from memory): RCRA ignitability = liquid flash point < 60 °C (140 °F), 40 CFR 261.21; corrosivity = aqueous pH ≤ 2 or ≥ 12.5, 261.22 (both checked on Wikipedia, which cites the CFR). LQG 90-day / SQG 180-day accumulation limits (40 CFR 262.17 / 262.16) are correct. E1527-21 terms CREC, HREC, approximate minimum search distance (AMSD), the 180-day / one-year viability of a Phase I report, and User's Responsibilities (Section 6) are all E1527 terms; kept. D-code ranges (D001–D043), VSQG replacing CESQG and episodic generation (2016 Generator Improvements Rule), Subpart P pharmaceuticals, and the 2024 CERCLA designation of PFOA/PFOS checked and kept.
+- env-community-noise-source and env-septic-system-part: no changes.

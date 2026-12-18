@@ -116,3 +116,14 @@ Skeptical-PE review of the round-3 additions: 32 existing prompts with added ans
 - Draft `ana-model-input`: no "Young's modulus" alias needed ("young's modulus" already partial-matches Modulus of elasticity; an alias would make bare "young" a sweep hit that cannot be allow-listed until the draft merges). No `young|ana-model-input` entry was in content/sweep-allow.json.
 
 Checked and kept: Hyatt Regency walkway (note correct: the changed hanger-rod detail doubled the load on the fourth-floor box-beam connection), Whipple 1847, Galileo 1638, Prestress relaxation and Elastic shortening (change hyperstatic forces in restrained PT frames), Golden Gate Bridge, Kinetic energy and External work (on a par with Strain energy), seismology terms (magnitude, intensity, epicenter, hypocenter) on the seismic-term prompt, hsx as story height, the FEA, model-check and modeling-mistake additions. Draft arch types checked: strainer (scissor) arches at Wells, Marsh rainbow arch, network arch.
+
+## Review: round 4 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 0. Aliases cut 11. Answers renamed 1. Retiers 0.
+
+- `ana-output-unit`: cut alias "kip-ft/rad" on Kip-inch per radian, and "kip/in3", "kci" on pci (different units).
+- `ana-built-as-truss`: cut aliases "rafters" on Roof (rafters aren't a truss), "steel bridge" on Bridge (most steel bridges are girders), "sign" and "highway sign" on Overhead sign structure (too generic), "pipe rack" on Pipe rack bridge (most pipe racks are moment or braced frames).
+- `ana-diagram-plot`: cut aliases "load", "loading" on Load diagram (bare category words); "bow's notation" on Maxwell-Cremona diagram (a labelling scheme, not the diagram). Renamed Moment envelope to Moment or shear envelope so its "shear envelope" alias is a true match.
+- `ana-extra-deflection-cause`: note on Ignored long-term multiplier checked: ACI 318 λΔ = ξ/(1 + 50ρ′) is correct.
+
+Checked and kept: Hartford Civic Center space-frame collapse (1978), Kresge/TWA/Kingdome/Los Manantiales/Palazzetto/L'Oceanogràfic shells, ISS truss, Freyssinet/Mesnager concrete hinges, Gerber hinge, Williot diagram, tripartite plot, mechano-sorptive creep, tension stiffening.

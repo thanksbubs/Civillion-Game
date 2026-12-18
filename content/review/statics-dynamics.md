@@ -117,3 +117,15 @@ Prompts reviewed: 31 (4 new drafts, 27 existing prompts with added answers/alias
 - sta-vector-operation-trig-rule-geometric: aliases "slope" and "slope ratio" cut from Similar triangles (a slope is not the similar-triangles rule; bare word too generic). "rise over run" kept.
 - sta-friction-concept-problem: alias "box" cut from Pushing a crate (too generic a lone word).
 - Checked and kept: Crackle (fifth derivative of position, after snap), Stone (14 lb), m=2j-3 determinacy alias, Golden Gate stiffening truss, volt-ampere as apparent power, steelyard, shadoof, Falkirk Wheel, mass balance, locomotive wheel counterweights.
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6 (1 reworded). Cut: 0. Answers cut: 18. Retiers: 2. Aliases cut: 7.
+
+- sta-fbd-statics-mistake: reworded to "…drawing a free-body diagram or writing the equilibrium equations" so it stays a statics prompt and does not repeat the new mth-calculation-slip prompt.
+  - Cut Unit error, Calculator in radians, Arithmetic error, Rounding too early, Not checking the answer: general calculation slips, covered by mth-calculation-slip; not statics set-up mistakes.
+  - Alias cuts: "newton's third law" (Ignoring Newton's third law) and "two-force member" (Missing a two-force member): naming the concept is not naming a mistake.
+  - Wrong centroid location T4 → T3 (a routine error, not a deep cut); Friction on a smooth surface T5 → T4 (unusual phrasing, not a PE-level insight).
+- sta-drops-or-swings-weight: cut Pendulum clock, Metronome, Newton's cradle (light pendulums, not heavy weights doing work; also repeats sta-swings-like-pendulum); Sledgehammer, Hand tamper (hand tools, not a test or machine); Casagrande cup, Fall cone test, Ball drop test (light cup/cone/ball, not a heavy weight); Drop test (drops the item itself); Drop tower ride (drops riders, not a weight to do a job). Checked and kept: LA abrasion (charge drops each turn), ACI 544 repeated drop-weight test, Becker hammer, HWD, dynamic replacement.
+- sta-banks-to-take-a-curve: alias cuts "road", "highway", "curved road" (Highway curve: bare words, and not every road is banked); "boat" (Speedboat: displacement hulls heel outward); "pump track" (Mountain bike berm: a different thing). Checked banking notes: Daytona ~31°, Talladega ~33°, Shanghai maglev guideway banked.
+- sta-friction-holds-grips: cut Friction damper and Friction pendulum bearing (friction there dissipates energy while slipping; it does not hold); Violin bow (stick-slip excitation, not a grip). Overlap with sta-friction-concept-problem checked: a few shared items (belt, clutch, wedge, ladder), framing differs (objects vs concepts).
+- sta-slow-or-stop-moving, sta-part-designed-to-move: no changes. Checked Mianus River (1983) pin-and-hanger note, STU behaviour, Gateshead tilt span, Scherzer rolling lift.

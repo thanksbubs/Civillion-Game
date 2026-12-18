@@ -150,3 +150,17 @@ Fixes and additions:
 
 Checked and kept: the code values in des-number-by-heart (unit conversions; 57,000√4000 = 3605 ksi; 33wc^1.5√f'c; DF-L No. 2 E = 1,600,000 psi per the NDS Supplement; 60/29,000 = 0.00207; 0.80 Po for tied columns; L/480 per ACI Table 24.2.2; the 1-8 % column steel ratio; beam deflection and moment formulas, including wL^4/185EI for a propped cantilever); minimum beam depths L/16, L/18.5, L/21, L/8 (ACI Table 9.3.1.1); shear d/4 and 12 in. when Vs > 4√f'c bw d, 2√f'c, 8√f'c; column 0.80/0.85, φ 0.75 spiral, 4 and 6 minimum bars; SpeedCore as C-PSW/CF; KBB, SidePlate and ConXL (AISC 358 prequalified); TMS 402 formerly ACI 530/MSJC; ASTM C90, C270, C476, C62, C216; ASTM A449, A354 BD, A193 B7; metric classes 8.8 and 10.9; precut stud 92-5/8. The new abbreviations are standard; the full-word aliases on them follow the existing pattern on this prompt (e.g. "beam" on BM). WT (weight) kept, though on steel drawings WT more often means a structural tee.
 Unsure, kept: Natural bridge (T4; a landform, but it is on common "types of bridge" lists); Base isolation and Damped frame on the steel LFRS prompt (ASCE 7 treats these as seismic isolation and damping systems, not as the LFRS); A615/A706 aliases on Grade 60 (the specs, not the grade); Bone (T5) as a structural material.
+
+## Review: round 4 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 2. Aliases cut 4. Retiers 1. Notes fixed 4.
+
+- `des-serviceability-check`: cut Out-of-plumb and Floor flatness (construction tolerances, not serviceability checks in design).
+- `des-serviceability-check`: cut aliases "galloping" and "flutter" on Vortex shedding (aeroelastic instabilities, a strength/stability matter).
+- `des-serviceability-check`: retier Camber 1 → 2 (not a first answer for most players).
+- `des-serviceability-check`: note on Masonry support deflection now says L/600 only; the 0.3 in cap from older TMS 402 editions could not be confirmed for the current edition. Note on Bridge live-load deflection reworded (AASHTO LRFD optional L/800 vehicular, L/1000 with pedestrians; confirmed). Note on Mullion deflection now cites AAMA TIR-A11 L/175 for spans up to 13 ft 6 in (confirmed via California DSA IR 24-2).
+- `des-roof-item`: note on Rain-on-snow surcharge reworded: ASCE 7's 5 psf applies to wide low-slope roofs (slope < W/50) in light ground-snow areas (confirmed).
+- `des-floor-to-floor-item`: cut alias "floor" on Floor slab (the prompt's own word).
+- `des-structural-submittal`: cut alias "rotational capacity test" on Pre-installation verification (a different ASTM F3125 test).
+
+Checked and kept: ASCE 7 garage loads (40 psf, 3,000 lb wheel load), short-column effect, encapsulated PT, interstitial floors, AISC fabricator certification.

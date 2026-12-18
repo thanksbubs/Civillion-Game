@@ -121,3 +121,31 @@ Drafts:
 - geo-fill-materials: kept. Cut aliases "manufactured sand" and "mason sand" on Bedding sand (different products); cut "mine tailings" on Mine waste rock (tailings are fine processing residue, not waste rock).
 - geo-projects-needing-geotech: kept. Cut "floodwall" on Levee and "revetment" on Seawall (different structures).
 - geo-difficult-site-conditions: kept, no changes.
+
+## Review: round 4 prompts (2026-12-18)
+Skeptical-PE pass on the 6 round-4 draft prompts in content/drafts/geotechnical.json. Checks after edits: `content:drafts check --topic geotechnical` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 2 answers cut; 18 aliases cut; 2 retiers.
+
+- geo-drill-rig-equipment: kept.
+  - Cut alias "undisturbed sampler" on Shelby tube (piston, Pitcher and Denison samplers are undisturbed samplers too).
+  - Cut aliases "shear vane" and "hand vane" on Torvane (the field vane and handheld vanes are different instruments).
+  - Cut aliases "tremie pipe" and "grout tremie" on Bentonite grout pump (a tremie pipe is a separate piece of equipment).
+  - Cut alias "double tube sampler" on Denison sampler (Pitcher is double-tube too).
+  - Cut aliases "hammer energy measurement" and "energy calibration" on SPT Analyzer (activities, not equipment).
+  - Retier Rope T3→T2 (rope and cathead is everyday SPT gear).
+- geo-soil-description-words: kept. Overlaps geo-boring-log-items on many descriptor aliases but is under the 50% key-overlap limit and asks a different thing (the words, not the log fields).
+  - Cut alias "relict structure" on Saprolitic (a feature of saprolite, not a synonym).
+  - Cut alias "odor" on Organic odor (generic; petroleum odor is also an answer).
+- geo-software: kept. Every program checked as real and either current or well known: Rocscience (Slide2/3, RS2 ex-Phase2, RS3, RSPile, Settle3, RocData, RocPlane, Swedge, Dips, Unwedge, RocFall, RocTopple), GeoStudio (SLOPE/W, SEEP/W, SIGMA/W, QUAKE/W, TEMP/W, CTRAN/W, AIR/W), Bentley (PLAXIS, gINT, OpenGround ex-Keynetix, Leapfrog via Seequent), Ensoft (LPILE, GROUP, SHAFT, APILE, PYWALL), Itasca (FLAC, FLAC3D, UDEC, 3DEC), Pile Dynamics (GRLWEAP, CAPWAP), GeoLogismiki (CPeT-IT, CLiq), CivilTech (LiquefyPro, AllPile, Shoring Suite), ADAMA (MSEW, ReSSA), FHWA (DRIVEN, SNAP-2), Oasys (Frew, Pdisp), Geosolve WALLAP, Golder GoldNail, FB-MultiPier, STABL family, UTEXAS, Optum G2, OpenSees, ZSoil, Midas GTS NX, DeepEX, DEEPSOIL, SHAKE family, UniSettle, Abaqus, GEO5. No cuts.
+  - Cut alias "seep" on SEEP/W and "settle" on Settle3 (bare generic words).
+  - Cut aliases "wave equation" and "wave equation program" on GRLWEAP (a method; other wave-equation programs exist).
+- geo-slope-movement-signs: kept. Not a repeat: max overlap with any live prompt is 5 answers (ana-structural-distress-sign); geo-landslide-triggers and geo-slope-stability ask for causes and analysis terms, not field signs.
+  - Cut Rockfall (a rapid failure type, not a sign of slow movement; fresh debris at the toe is already an answer).
+  - Cut Rising piezometer levels (rising pore pressure is a precursor, not a sign that the slope is moving).
+  - Retier Jackstrawed trees T4→T5 (keeps T5 non-empty; a true deep-cut term).
+- geo-foundation-distress-signs: kept. No real overlap with geotechnical prompts (geo-settlement-causes asks for causes). It does share about 19 of 40 answers' keys with structural-analysis's ana-structural-distress-sign (sticking doors, sloping floors, stair-step cracks, drywall cracks, chimney separation ...), just under the 50% limit; the drafts check passes. Flagged to the maintainer, kept because the foundation-specific answers (bowing basement wall, horizontal wall crack, soil gap, pooling water, damp crawlspace, slab leak, sewer lateral) give it its own character.
+  - Cut alias "cracked brick veneer" on Cracked stucco (different cladding; brick cracks already score under Stair-step cracks).
+- geo-rock-mass-terms: kept.
+  - Cut aliases "block size" and "block volume" on Volumetric joint count (Vb is a separate parameter).
+  - Cut alias "residual friction angle of joints" on Basic friction angle (basic and residual friction angles differ).

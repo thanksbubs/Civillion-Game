@@ -16860,6 +16860,2370 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ana-output-unit",
+      "topic": "structural-analysis",
+      "text": "Name a unit you'd see in structural analysis input or output",
+      "difficulty": "intro",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Kip",
+          "tier": 0,
+          "aliases": [
+            "k",
+            "kilopound"
+          ]
+        },
+        {
+          "name": "Pound",
+          "tier": 0,
+          "aliases": [
+            "lb",
+            "lbs",
+            "lbf",
+            "pound force"
+          ]
+        },
+        {
+          "name": "Kip-foot",
+          "tier": 0,
+          "aliases": [
+            "kip-ft",
+            "k-ft",
+            "kip feet",
+            "foot-kips",
+            "ft-kips",
+            "ft-k"
+          ]
+        },
+        {
+          "name": "psi",
+          "tier": 0,
+          "aliases": [
+            "pounds per square inch",
+            "lb/in2",
+            "lb per square inch"
+          ]
+        },
+        {
+          "name": "ksi",
+          "tier": 0,
+          "aliases": [
+            "kips per square inch",
+            "k/in2"
+          ]
+        },
+        {
+          "name": "psf",
+          "tier": 0,
+          "aliases": [
+            "pounds per square foot",
+            "lb/ft2",
+            "lb/sf",
+            "pounds per sq ft"
+          ]
+        },
+        {
+          "name": "plf",
+          "tier": 1,
+          "aliases": [
+            "pounds per linear foot",
+            "lb/ft",
+            "pounds per foot",
+            "lbs per foot"
+          ]
+        },
+        {
+          "name": "klf",
+          "tier": 1,
+          "aliases": [
+            "kips per linear foot",
+            "kip/ft",
+            "k/ft",
+            "kips per foot"
+          ]
+        },
+        {
+          "name": "Newton",
+          "tier": 1,
+          "aliases": [
+            "n"
+          ]
+        },
+        {
+          "name": "Kilonewton",
+          "tier": 1,
+          "aliases": [
+            "kn"
+          ]
+        },
+        {
+          "name": "Kilonewton-meter",
+          "tier": 1,
+          "aliases": [
+            "kn-m"
+          ]
+        },
+        {
+          "name": "MPa",
+          "tier": 1,
+          "aliases": [
+            "megapascal",
+            "n/mm2",
+            "newtons per square millimeter"
+          ]
+        },
+        {
+          "name": "Inch",
+          "tier": 1,
+          "aliases": [
+            "in"
+          ]
+        },
+        {
+          "name": "Foot",
+          "tier": 1,
+          "aliases": [
+            "ft",
+            "feet"
+          ]
+        },
+        {
+          "name": "Millimeter",
+          "tier": 1,
+          "aliases": [
+            "mm",
+            "millimetre"
+          ]
+        },
+        {
+          "name": "Meter",
+          "tier": 1,
+          "aliases": [
+            "m",
+            "metre"
+          ]
+        },
+        {
+          "name": "Kip-inch",
+          "tier": 2,
+          "aliases": [
+            "kip-in",
+            "k-in",
+            "in-kips",
+            "inch-kips"
+          ]
+        },
+        {
+          "name": "Pound-foot",
+          "tier": 2,
+          "aliases": [
+            "lb-ft",
+            "ft-lb",
+            "foot-pounds",
+            "ft-lbs",
+            "pound-feet"
+          ]
+        },
+        {
+          "name": "Radian",
+          "tier": 2,
+          "aliases": [
+            "rad"
+          ]
+        },
+        {
+          "name": "Inches to the fourth",
+          "tier": 2,
+          "aliases": [
+            "in^4",
+            "inches^4",
+            "in to the fourth",
+            "inches to the 4th"
+          ]
+        },
+        {
+          "name": "ksf",
+          "tier": 2,
+          "aliases": [
+            "kips per square foot",
+            "k/ft2"
+          ]
+        },
+        {
+          "name": "pcf",
+          "tier": 2,
+          "aliases": [
+            "pounds per cubic foot",
+            "lb/ft3",
+            "lb per cubic foot"
+          ]
+        },
+        {
+          "name": "Hertz",
+          "tier": 2,
+          "aliases": [
+            "hz",
+            "cycles per second"
+          ]
+        },
+        {
+          "name": "Second",
+          "tier": 2,
+          "aliases": [
+            "sec",
+            "s"
+          ]
+        },
+        {
+          "name": "g",
+          "tier": 2,
+          "aliases": [
+            "gs",
+            "acceleration of gravity",
+            "percent g"
+          ]
+        },
+        {
+          "name": "Kips per inch",
+          "tier": 2,
+          "aliases": [
+            "kip/in",
+            "k/in"
+          ]
+        },
+        {
+          "name": "Ton",
+          "tier": 2,
+          "aliases": [
+            "short ton"
+          ]
+        },
+        {
+          "name": "mph",
+          "tier": 2,
+          "aliases": [
+            "miles per hour"
+          ]
+        },
+        {
+          "name": "kPa",
+          "tier": 3,
+          "aliases": [
+            "kilopascal",
+            "kn/m2",
+            "kilonewtons per square meter"
+          ]
+        },
+        {
+          "name": "kN/m",
+          "tier": 3,
+          "aliases": [
+            "kilonewtons per meter",
+            "kn per m",
+            "kn per meter"
+          ]
+        },
+        {
+          "name": "Inches cubed",
+          "tier": 3,
+          "aliases": [
+            "in^3",
+            "cubic inches",
+            "inches^3"
+          ]
+        },
+        {
+          "name": "Square inches",
+          "tier": 3,
+          "aliases": [
+            "in^2",
+            "sq in",
+            "inches squared"
+          ]
+        },
+        {
+          "name": "Degree",
+          "tier": 3,
+          "aliases": [
+            "deg"
+          ]
+        },
+        {
+          "name": "Degrees Fahrenheit",
+          "tier": 3,
+          "aliases": [
+            "fahrenheit",
+            "deg f",
+            "degrees f"
+          ]
+        },
+        {
+          "name": "Degrees Celsius",
+          "tier": 3,
+          "aliases": [
+            "celsius",
+            "deg c",
+            "degrees c",
+            "centigrade"
+          ]
+        },
+        {
+          "name": "Pascal",
+          "tier": 3,
+          "aliases": [
+            "pa"
+          ]
+        },
+        {
+          "name": "GPa",
+          "tier": 2,
+          "aliases": [
+            "gigapascal"
+          ]
+        },
+        {
+          "name": "Kilogram",
+          "tier": 3,
+          "aliases": [
+            "kg",
+            "kilos"
+          ]
+        },
+        {
+          "name": "mm⁴",
+          "tier": 3,
+          "aliases": [
+            "millimeters to the fourth"
+          ]
+        },
+        {
+          "name": "N·mm",
+          "tier": 3,
+          "aliases": [
+            "newton millimeter"
+          ]
+        },
+        {
+          "name": "Tonne",
+          "tier": 3,
+          "aliases": [
+            "metric ton"
+          ]
+        },
+        {
+          "name": "Kip-inch per radian",
+          "tier": 4,
+          "aliases": [
+            "kip-in/rad",
+            "kip in per rad",
+            "k-in/rad",
+            "rotational stiffness units"
+          ]
+        },
+        {
+          "name": "Microstrain",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Percent of critical damping",
+          "tier": 4,
+          "aliases": [
+            "percent damping",
+            "percent critical",
+            "damping percent"
+          ]
+        },
+        {
+          "name": "pci",
+          "tier": 4,
+          "aliases": [
+            "pounds per cubic inch",
+            "lb/in3"
+          ],
+          "note": "Modulus of subgrade reaction is often given in pci"
+        },
+        {
+          "name": "Radians per second",
+          "tier": 4,
+          "aliases": [
+            "rad/s",
+            "rad/sec",
+            "radians/second"
+          ]
+        },
+        {
+          "name": "ft/s²",
+          "tier": 4,
+          "aliases": [
+            "feet per second squared",
+            "ft/sec2",
+            "feet per second per second"
+          ]
+        },
+        {
+          "name": "Slug",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Kip-s²/in",
+          "tier": 5,
+          "aliases": [
+            "kip-sec2/in",
+            "kip s2 in",
+            "k-s2/in",
+            "kip-second squared per inch"
+          ],
+          "note": "The mass unit in a kip-inch model"
+        },
+        {
+          "name": "Kilogram-force",
+          "tier": 5,
+          "aliases": [
+            "kgf"
+          ]
+        },
+        {
+          "name": "Inches per second",
+          "tier": 5,
+          "aliases": [
+            "in/s",
+            "in/sec",
+            "ips"
+          ],
+          "note": "Vibration criteria are often given as velocities"
+        }
+      ]
+    },
+    {
+      "id": "ana-built-as-truss",
+      "topic": "structural-analysis",
+      "text": "Name something that's built as a truss or space frame",
+      "difficulty": "intro",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Roof",
+          "tier": 0,
+          "aliases": [
+            "roof truss",
+            "house roof"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "tier": 0,
+          "aliases": [
+            "truss bridge",
+            "railroad bridge",
+            "railway bridge"
+          ]
+        },
+        {
+          "name": "Eiffel Tower",
+          "tier": 0,
+          "aliases": [
+            "eiffel"
+          ]
+        },
+        {
+          "name": "Transmission tower",
+          "tier": 0,
+          "aliases": [
+            "power line tower",
+            "electrical tower",
+            "power tower",
+            "pylon",
+            "electricity pylon",
+            "high voltage tower",
+            "lattice tower",
+            "power pylon"
+          ]
+        },
+        {
+          "name": "Crane boom",
+          "tier": 1,
+          "aliases": [
+            "crane",
+            "tower crane",
+            "lattice boom",
+            "crane mast",
+            "jib",
+            "crane jib",
+            "boom"
+          ]
+        },
+        {
+          "name": "Radio tower",
+          "tier": 1,
+          "aliases": [
+            "radio mast",
+            "cell tower",
+            "antenna tower",
+            "communications tower",
+            "tv tower",
+            "broadcast tower",
+            "cell phone tower"
+          ]
+        },
+        {
+          "name": "Steel joist",
+          "tier": 1,
+          "aliases": [
+            "bar joist",
+            "joist",
+            "open web joist",
+            "open web steel joist",
+            "owsj"
+          ]
+        },
+        {
+          "name": "Stadium roof",
+          "tier": 1,
+          "aliases": [
+            "stadium",
+            "arena roof"
+          ]
+        },
+        {
+          "name": "Scaffolding",
+          "tier": 1,
+          "aliases": [
+            "scaffold"
+          ]
+        },
+        {
+          "name": "Floor truss",
+          "tier": 1,
+          "aliases": [
+            "open web wood truss"
+          ]
+        },
+        {
+          "name": "Stage truss",
+          "tier": 2,
+          "aliases": [
+            "lighting truss",
+            "concert truss",
+            "stage rigging",
+            "box truss",
+            "concert stage",
+            "stage lighting rig"
+          ]
+        },
+        {
+          "name": "Roller coaster",
+          "tier": 2,
+          "aliases": [
+            "coaster"
+          ]
+        },
+        {
+          "name": "Space frame roof",
+          "tier": 2,
+          "aliases": [
+            "space frame",
+            "space truss",
+            "airport roof",
+            "atrium roof",
+            "convention center roof",
+            "exhibition hall roof"
+          ]
+        },
+        {
+          "name": "Overhead sign structure",
+          "tier": 2,
+          "aliases": [
+            "overhead sign",
+            "sign bridge",
+            "sign truss",
+            "highway sign structure",
+            "sign structure",
+            "sign gantry"
+          ]
+        },
+        {
+          "name": "Offshore platform",
+          "tier": 2,
+          "aliases": [
+            "oil rig",
+            "oil platform",
+            "jacket",
+            "jacket platform",
+            "offshore jacket",
+            "offshore rig"
+          ]
+        },
+        {
+          "name": "Pedestrian bridge",
+          "tier": 2,
+          "aliases": [
+            "footbridge",
+            "prefab pedestrian bridge",
+            "ped bridge",
+            "walking bridge"
+          ]
+        },
+        {
+          "name": "Geodesic dome",
+          "tier": 2,
+          "aliases": [
+            "geodesic",
+            "spaceship earth",
+            "epcot ball",
+            "buckminster fuller dome",
+            "fuller dome"
+          ]
+        },
+        {
+          "name": "Sydney Harbour Bridge",
+          "tier": 3,
+          "aliases": [
+            "sydney harbor bridge",
+            "harbour bridge",
+            "coathanger"
+          ]
+        },
+        {
+          "name": "New River Gorge Bridge",
+          "tier": 3,
+          "aliases": [
+            "new river gorge"
+          ]
+        },
+        {
+          "name": "Forth Bridge",
+          "tier": 3,
+          "aliases": [
+            "firth of forth bridge",
+            "forth rail bridge"
+          ]
+        },
+        {
+          "name": "Tokyo Tower",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "International Space Station",
+          "tier": 3,
+          "aliases": [
+            "iss",
+            "space station"
+          ]
+        },
+        {
+          "name": "Ferris wheel",
+          "tier": 3,
+          "aliases": [
+            "big wheel",
+            "observation wheel"
+          ]
+        },
+        {
+          "name": "Oil derrick",
+          "tier": 3,
+          "aliases": [
+            "derrick",
+            "drilling derrick",
+            "drilling rig"
+          ]
+        },
+        {
+          "name": "Aircraft hangar",
+          "tier": 3,
+          "aliases": [
+            "hangar",
+            "airplane hangar",
+            "hangar roof"
+          ]
+        },
+        {
+          "name": "Rocket launch tower",
+          "tier": 3,
+          "aliases": [
+            "launch tower",
+            "launch umbilical tower",
+            "service structure",
+            "launch pad tower"
+          ]
+        },
+        {
+          "name": "Quebec Bridge",
+          "tier": 4,
+          "aliases": [
+            "pont de quebec"
+          ]
+        },
+        {
+          "name": "Outrigger truss",
+          "tier": 4,
+          "aliases": [
+            "belt truss",
+            "hat truss",
+            "outrigger"
+          ]
+        },
+        {
+          "name": "Transfer truss",
+          "tier": 4,
+          "aliases": []
+        },
+        {
+          "name": "Conveyor gallery",
+          "tier": 4,
+          "aliases": [
+            "conveyor bridge",
+            "conveyor truss"
+          ]
+        },
+        {
+          "name": "Pipe rack bridge",
+          "tier": 4,
+          "aliases": [
+            "pipe bridge",
+            "pipe truss"
+          ]
+        },
+        {
+          "name": "Biplane wing",
+          "tier": 4,
+          "aliases": [
+            "biplane",
+            "wright flyer"
+          ]
+        },
+        {
+          "name": "Eden Project",
+          "tier": 4,
+          "aliases": [
+            "eden project domes"
+          ]
+        },
+        {
+          "name": "Montreal Biosphere",
+          "tier": 4,
+          "aliases": [
+            "biosphere",
+            "expo 67 dome"
+          ]
+        },
+        {
+          "name": "Hartford Civic Center roof",
+          "tier": 4,
+          "aliases": [
+            "hartford civic center",
+            "hartford coliseum"
+          ],
+          "note": "Space frame roof that collapsed under snow in 1978"
+        },
+        {
+          "name": "Hell Gate Bridge",
+          "tier": 5,
+          "aliases": [
+            "hell gate"
+          ]
+        },
+        {
+          "name": "Javits Center",
+          "tier": 5,
+          "aliases": [
+            "jacob javits center",
+            "javits"
+          ]
+        },
+        {
+          "name": "Rigid airship",
+          "tier": 5,
+          "aliases": [
+            "zeppelin",
+            "airship",
+            "hindenburg"
+          ],
+          "note": "Rigid airships hung their skins on ring trusses and girders"
+        }
+      ]
+    },
+    {
+      "id": "ana-shell-plate-structure",
+      "topic": "structural-analysis",
+      "text": "Name a structure or object that behaves as a shell or plate",
+      "difficulty": "fe",
+      "fe": [
+        "structural",
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Dome",
+          "tier": 0,
+          "aliases": [
+            "concrete dome",
+            "dome roof"
+          ]
+        },
+        {
+          "name": "Eggshell",
+          "tier": 0,
+          "aliases": [
+            "egg"
+          ]
+        },
+        {
+          "name": "Floor slab",
+          "tier": 0,
+          "aliases": [
+            "slab",
+            "concrete slab",
+            "flat plate",
+            "flat slab",
+            "floor"
+          ]
+        },
+        {
+          "name": "Water tank",
+          "tier": 0,
+          "aliases": [
+            "tank",
+            "storage tank",
+            "steel tank",
+            "oil tank",
+            "water tower"
+          ]
+        },
+        {
+          "name": "Silo",
+          "tier": 1,
+          "aliases": [
+            "grain silo"
+          ]
+        },
+        {
+          "name": "Cooling tower",
+          "tier": 1,
+          "aliases": [
+            "hyperbolic cooling tower",
+            "natural draft cooling tower"
+          ]
+        },
+        {
+          "name": "Pressure vessel",
+          "tier": 1,
+          "aliases": [
+            "boiler",
+            "propane tank",
+            "gas cylinder",
+            "scuba tank",
+            "pressure tank",
+            "compressed gas tank"
+          ]
+        },
+        {
+          "name": "Airplane fuselage",
+          "tier": 1,
+          "aliases": [
+            "fuselage",
+            "aircraft fuselage",
+            "airplane",
+            "plane"
+          ]
+        },
+        {
+          "name": "Car body",
+          "tier": 1,
+          "aliases": [
+            "car body panel",
+            "car door",
+            "car hood",
+            "unibody",
+            "car",
+            "car panel"
+          ]
+        },
+        {
+          "name": "Ship hull",
+          "tier": 1,
+          "aliases": [
+            "hull",
+            "boat hull",
+            "boat",
+            "ship"
+          ]
+        },
+        {
+          "name": "Barrel vault",
+          "tier": 1,
+          "aliases": [
+            "vault",
+            "barrel roof",
+            "barrel vault roof",
+            "vaulted roof"
+          ]
+        },
+        {
+          "name": "Soda can",
+          "tier": 1,
+          "aliases": [
+            "can",
+            "aluminum can",
+            "beer can",
+            "pop can",
+            "tin can"
+          ]
+        },
+        {
+          "name": "Hyperbolic paraboloid roof",
+          "tier": 2,
+          "aliases": [
+            "hypar",
+            "hyperbolic paraboloid",
+            "saddle roof",
+            "pringle",
+            "hypar roof"
+          ]
+        },
+        {
+          "name": "Folded plate roof",
+          "tier": 2,
+          "aliases": [
+            "folded plate"
+          ]
+        },
+        {
+          "name": "Sydney Opera House",
+          "tier": 2,
+          "aliases": [
+            "opera house",
+            "sydney opera"
+          ]
+        },
+        {
+          "name": "Pantheon",
+          "tier": 2,
+          "aliases": [
+            "pantheon dome",
+            "roman pantheon"
+          ]
+        },
+        {
+          "name": "Bridge deck",
+          "tier": 2,
+          "aliases": [
+            "deck",
+            "deck slab",
+            "bridge slab"
+          ]
+        },
+        {
+          "name": "Pipe",
+          "tier": 2,
+          "aliases": [
+            "large pipe",
+            "penstock",
+            "pipeline"
+          ]
+        },
+        {
+          "name": "Shear wall",
+          "tier": 2,
+          "aliases": [
+            "concrete wall",
+            "wall"
+          ]
+        },
+        {
+          "name": "Hard hat",
+          "tier": 2,
+          "aliases": [
+            "helmet",
+            "bike helmet"
+          ]
+        },
+        {
+          "name": "Submarine hull",
+          "tier": 2,
+          "aliases": [
+            "submarine",
+            "pressure hull",
+            "sub"
+          ]
+        },
+        {
+          "name": "Igloo",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Tabletop",
+          "tier": 2,
+          "aliases": [
+            "table",
+            "table surface"
+          ]
+        },
+        {
+          "name": "Bowl",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Rocket body",
+          "tier": 3,
+          "aliases": [
+            "rocket",
+            "launch vehicle",
+            "rocket fuselage",
+            "rocket tank"
+          ]
+        },
+        {
+          "name": "Arch dam",
+          "tier": 3,
+          "aliases": [
+            "concrete arch dam",
+            "double curvature arch dam",
+            "thin arch dam"
+          ]
+        },
+        {
+          "name": "Tunnel lining",
+          "tier": 3,
+          "aliases": [
+            "tunnel",
+            "tunnel liner",
+            "segmental lining",
+            "tunnel segments"
+          ]
+        },
+        {
+          "name": "Wind turbine tower",
+          "tier": 3,
+          "aliases": [
+            "turbine tower",
+            "wind tower",
+            "monopile",
+            "wind turbine"
+          ]
+        },
+        {
+          "name": "Girder web",
+          "tier": 3,
+          "aliases": [
+            "web",
+            "beam web",
+            "web plate",
+            "plate girder web"
+          ]
+        },
+        {
+          "name": "Box girder",
+          "tier": 3,
+          "aliases": [
+            "steel box girder",
+            "concrete box girder"
+          ]
+        },
+        {
+          "name": "Corrugated metal deck",
+          "tier": 3,
+          "aliases": [
+            "corrugated metal",
+            "metal deck",
+            "steel deck",
+            "corrugated roofing",
+            "corrugated sheet",
+            "decking"
+          ]
+        },
+        {
+          "name": "Mat foundation",
+          "tier": 3,
+          "aliases": [
+            "mat",
+            "raft",
+            "raft foundation",
+            "mat footing"
+          ]
+        },
+        {
+          "name": "Florence Cathedral dome",
+          "tier": 3,
+          "aliases": [
+            "duomo",
+            "florence duomo",
+            "brunelleschi's dome",
+            "brunelleschi dome",
+            "il duomo"
+          ]
+        },
+        {
+          "name": "Hagia Sophia",
+          "tier": 3,
+          "aliases": [
+            "hagia sophia dome",
+            "aya sofya"
+          ]
+        },
+        {
+          "name": "Turtle shell",
+          "tier": 3,
+          "aliases": [
+            "tortoise shell",
+            "turtle",
+            "carapace"
+          ]
+        },
+        {
+          "name": "Orthotropic deck",
+          "tier": 4,
+          "aliases": [
+            "orthotropic",
+            "orthotropic steel deck",
+            "orthotropic plate"
+          ]
+        },
+        {
+          "name": "TWA Flight Center",
+          "tier": 4,
+          "aliases": [
+            "twa",
+            "twa terminal"
+          ]
+        },
+        {
+          "name": "Kresge Auditorium",
+          "tier": 4,
+          "aliases": [
+            "kresge"
+          ]
+        },
+        {
+          "name": "Kingdome",
+          "tier": 4,
+          "aliases": [
+            "seattle kingdome"
+          ]
+        },
+        {
+          "name": "Wind turbine blade",
+          "tier": 4,
+          "aliases": [
+            "turbine blade",
+            "blade"
+          ]
+        },
+        {
+          "name": "Aircraft wing skin",
+          "tier": 4,
+          "aliases": [
+            "wing skin",
+            "aircraft wing",
+            "airplane wing",
+            "wing"
+          ]
+        },
+        {
+          "name": "Hopper",
+          "tier": 4,
+          "aliases": [
+            "bin",
+            "hopper bottom"
+          ]
+        },
+        {
+          "name": "Los Manantiales",
+          "tier": 5,
+          "aliases": [
+            "manantiales",
+            "xochimilco restaurant"
+          ],
+          "note": "Félix Candela hypar shell restaurant, 1958"
+        },
+        {
+          "name": "Palazzetto dello Sport",
+          "tier": 5,
+          "aliases": [
+            "palazzetto"
+          ],
+          "note": "Nervi's ribbed thin-shell dome in Rome"
+        },
+        {
+          "name": "Gridshell",
+          "tier": 5,
+          "aliases": [
+            "mannheim multihalle"
+          ]
+        },
+        {
+          "name": "L'Oceanogràfic",
+          "tier": 5,
+          "aliases": [
+            "oceanografic",
+            "valencia oceanografic"
+          ],
+          "note": "Candela hypar shell in Valencia"
+        }
+      ]
+    },
+    {
+      "id": "ana-diagram-plot",
+      "topic": "structural-analysis",
+      "text": "Name a diagram or plot drawn in structural analysis",
+      "difficulty": "fe",
+      "fe": [
+        "structural",
+        "statics"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Free-body diagram",
+          "tier": 0,
+          "aliases": [
+            "fbd",
+            "free body",
+            "fbds"
+          ]
+        },
+        {
+          "name": "Shear diagram",
+          "tier": 0,
+          "aliases": [
+            "shear force diagram",
+            "sfd",
+            "v diagram",
+            "shear"
+          ]
+        },
+        {
+          "name": "Moment diagram",
+          "tier": 0,
+          "aliases": [
+            "bending moment diagram",
+            "bmd",
+            "m diagram",
+            "moment",
+            "bending moment"
+          ]
+        },
+        {
+          "name": "Deflected shape",
+          "tier": 1,
+          "aliases": [
+            "deflection diagram",
+            "deflected shape diagram",
+            "elastic curve",
+            "deflection curve",
+            "deflection",
+            "deformed shape"
+          ]
+        },
+        {
+          "name": "Load diagram",
+          "tier": 1,
+          "aliases": [
+            "loading diagram"
+          ]
+        },
+        {
+          "name": "Axial force diagram",
+          "tier": 1,
+          "aliases": [
+            "axial diagram",
+            "afd",
+            "normal force diagram",
+            "n diagram",
+            "axial force",
+            "axial"
+          ]
+        },
+        {
+          "name": "Influence line",
+          "tier": 1,
+          "aliases": [
+            "influence line diagram",
+            "ild"
+          ]
+        },
+        {
+          "name": "Mohr's circle",
+          "tier": 2,
+          "aliases": [
+            "mohr"
+          ]
+        },
+        {
+          "name": "M/EI diagram",
+          "tier": 2,
+          "aliases": [
+            "m/ei",
+            "curvature diagram",
+            "mei diagram",
+            "m over ei"
+          ]
+        },
+        {
+          "name": "Torque diagram",
+          "tier": 2,
+          "aliases": [
+            "torsion diagram",
+            "torsional moment diagram",
+            "t diagram",
+            "torque",
+            "torsion"
+          ]
+        },
+        {
+          "name": "Mode shape",
+          "tier": 2,
+          "aliases": [
+            "mode shape plot",
+            "modes"
+          ]
+        },
+        {
+          "name": "Response spectrum",
+          "tier": 2,
+          "aliases": [
+            "design response spectrum",
+            "spectrum",
+            "acceleration spectrum",
+            "design spectrum"
+          ]
+        },
+        {
+          "name": "Interaction diagram",
+          "tier": 2,
+          "aliases": [
+            "p-m diagram",
+            "p-m interaction diagram",
+            "interaction curve",
+            "p-m interaction"
+          ]
+        },
+        {
+          "name": "Stress contour plot",
+          "tier": 2,
+          "aliases": [
+            "contour plot",
+            "stress contours",
+            "contours",
+            "heat map"
+          ]
+        },
+        {
+          "name": "Stress-strain curve",
+          "tier": 2,
+          "aliases": [
+            "stress strain diagram",
+            "stress-strain"
+          ]
+        },
+        {
+          "name": "Moment or shear envelope",
+          "tier": 2,
+          "aliases": [
+            "shear envelope",
+            "force envelope",
+            "envelope"
+          ]
+        },
+        {
+          "name": "Load-deflection curve",
+          "tier": 2,
+          "aliases": [
+            "load displacement curve",
+            "force displacement curve",
+            "load-deflection",
+            "load deflection plot"
+          ]
+        },
+        {
+          "name": "Tributary area sketch",
+          "tier": 2,
+          "aliases": [
+            "tributary area",
+            "tributary area diagram"
+          ]
+        },
+        {
+          "name": "Load path diagram",
+          "tier": 2,
+          "aliases": [
+            "load path"
+          ]
+        },
+        {
+          "name": "Pushover curve",
+          "tier": 3,
+          "aliases": [
+            "capacity curve",
+            "pushover",
+            "base shear vs roof displacement"
+          ]
+        },
+        {
+          "name": "Force polygon",
+          "tier": 3,
+          "aliases": [
+            "force triangle",
+            "polygon of forces",
+            "vector diagram"
+          ]
+        },
+        {
+          "name": "Conjugate beam",
+          "tier": 3,
+          "aliases": [
+            "conjugate beam diagram"
+          ]
+        },
+        {
+          "name": "Hysteresis loop",
+          "tier": 3,
+          "aliases": [
+            "hysteresis",
+            "hysteretic curve",
+            "force-displacement loop"
+          ]
+        },
+        {
+          "name": "Drift profile",
+          "tier": 3,
+          "aliases": [
+            "story drift plot",
+            "drift plot",
+            "interstory drift diagram",
+            "drift diagram",
+            "drift"
+          ]
+        },
+        {
+          "name": "Story shear diagram",
+          "tier": 3,
+          "aliases": [
+            "story shear",
+            "story force diagram",
+            "story forces"
+          ]
+        },
+        {
+          "name": "Time history plot",
+          "tier": 3,
+          "aliases": [
+            "time history",
+            "acceleration time history",
+            "accelerogram",
+            "displacement history"
+          ]
+        },
+        {
+          "name": "Moment-curvature diagram",
+          "tier": 3,
+          "aliases": [
+            "moment curvature",
+            "m-phi",
+            "moment curvature curve"
+          ]
+        },
+        {
+          "name": "Strut-and-tie model",
+          "tier": 3,
+          "aliases": [
+            "strut and tie",
+            "stm"
+          ]
+        },
+        {
+          "name": "Strain diagram",
+          "tier": 3,
+          "aliases": [
+            "strain compatibility diagram",
+            "strain profile",
+            "strain distribution"
+          ]
+        },
+        {
+          "name": "Shear flow diagram",
+          "tier": 3,
+          "aliases": [
+            "shear flow"
+          ]
+        },
+        {
+          "name": "Slope diagram",
+          "tier": 3,
+          "aliases": [
+            "rotation diagram",
+            "slope"
+          ]
+        },
+        {
+          "name": "Funicular polygon",
+          "tier": 4,
+          "aliases": [
+            "funicular",
+            "string polygon",
+            "link polygon",
+            "funicular diagram"
+          ]
+        },
+        {
+          "name": "Thrust line",
+          "tier": 4,
+          "aliases": [
+            "line of thrust",
+            "pressure line",
+            "line of pressure"
+          ]
+        },
+        {
+          "name": "Maxwell-Cremona diagram",
+          "tier": 4,
+          "aliases": [
+            "cremona diagram",
+            "maxwell diagram",
+            "reciprocal diagram",
+            "cremona"
+          ]
+        },
+        {
+          "name": "Williot diagram",
+          "tier": 4,
+          "aliases": [
+            "williot",
+            "williot-mohr diagram",
+            "williot mohr"
+          ]
+        },
+        {
+          "name": "Yield line pattern",
+          "tier": 4,
+          "aliases": [
+            "yield lines",
+            "collapse mechanism",
+            "mechanism diagram"
+          ]
+        },
+        {
+          "name": "Stress trajectories",
+          "tier": 4,
+          "aliases": [
+            "principal stress trajectories",
+            "isostatics",
+            "principal stress lines"
+          ]
+        },
+        {
+          "name": "Fourier spectrum",
+          "tier": 4,
+          "aliases": [
+            "fft",
+            "fft plot",
+            "power spectrum",
+            "frequency spectrum",
+            "fourier amplitude spectrum"
+          ]
+        },
+        {
+          "name": "Tripartite plot",
+          "tier": 5,
+          "aliases": [
+            "tripartite",
+            "four-way log plot",
+            "dva spectrum",
+            "tripartite spectrum"
+          ],
+          "note": "Displacement, velocity and acceleration spectra on one log plot"
+        },
+        {
+          "name": "Frequency response function",
+          "tier": 5,
+          "aliases": [
+            "frf",
+            "bode plot",
+            "transfer function"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-support-real-detail",
+      "topic": "structural-analysis",
+      "text": "Name a real-world detail that acts like a pinned, roller or fixed support",
+      "difficulty": "practitioner",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Hinge",
+          "tier": 0,
+          "aliases": [
+            "door hinge"
+          ]
+        },
+        {
+          "name": "Rollers",
+          "tier": 0,
+          "aliases": [
+            "roller bearing",
+            "bridge rollers",
+            "steel rollers"
+          ]
+        },
+        {
+          "name": "Base plate",
+          "tier": 0,
+          "aliases": [
+            "column base plate",
+            "column base"
+          ]
+        },
+        {
+          "name": "Bridge bearing",
+          "tier": 0,
+          "aliases": [
+            "bearing"
+          ]
+        },
+        {
+          "name": "Welded connection",
+          "tier": 0,
+          "aliases": [
+            "weld",
+            "welded",
+            "welded joint",
+            "fully welded",
+            "welding"
+          ]
+        },
+        {
+          "name": "Pin connection",
+          "tier": 0,
+          "aliases": [
+            "pin",
+            "pinned connection",
+            "pin joint",
+            "pinned joint",
+            "clevis",
+            "clevis pin",
+            "pinned"
+          ]
+        },
+        {
+          "name": "Bolted connection",
+          "tier": 1,
+          "aliases": [
+            "bolts",
+            "bolted",
+            "bolted joint",
+            "simple connection"
+          ]
+        },
+        {
+          "name": "Spread footing",
+          "tier": 1,
+          "aliases": [
+            "footing",
+            "foundation"
+          ]
+        },
+        {
+          "name": "Shear tab",
+          "tier": 1,
+          "aliases": [
+            "single plate",
+            "single plate connection",
+            "fin plate",
+            "shear plate"
+          ]
+        },
+        {
+          "name": "Moment connection",
+          "tier": 1,
+          "aliases": [
+            "fixed connection",
+            "rigid connection",
+            "moment frame connection"
+          ]
+        },
+        {
+          "name": "Elastomeric bearing",
+          "tier": 1,
+          "aliases": [
+            "elastomeric pad",
+            "neoprene pad",
+            "neoprene bearing",
+            "bearing pad",
+            "rubber bearing",
+            "laminated bearing",
+            "rubber pad"
+          ]
+        },
+        {
+          "name": "Rocker bearing",
+          "tier": 1,
+          "aliases": [
+            "rocker"
+          ]
+        },
+        {
+          "name": "Expansion joint",
+          "tier": 1,
+          "aliases": []
+        },
+        {
+          "name": "Anchor bolts",
+          "tier": 1,
+          "aliases": [
+            "anchor rods"
+          ]
+        },
+        {
+          "name": "Slotted holes",
+          "tier": 2,
+          "aliases": [
+            "slot",
+            "slotted connection",
+            "long slotted holes"
+          ]
+        },
+        {
+          "name": "Pot bearing",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Sliding bearing",
+          "tier": 2,
+          "aliases": [
+            "ptfe bearing",
+            "teflon bearing",
+            "slide bearing",
+            "ptfe",
+            "teflon pad",
+            "sliding plate"
+          ]
+        },
+        {
+          "name": "Pin bearing",
+          "tier": 2,
+          "aliases": [
+            "pinned bearing"
+          ]
+        },
+        {
+          "name": "Clip angles",
+          "tier": 2,
+          "aliases": [
+            "double angle connection",
+            "double angles",
+            "web angles"
+          ]
+        },
+        {
+          "name": "End plate",
+          "tier": 2,
+          "aliases": [
+            "extended end plate",
+            "end plate connection"
+          ]
+        },
+        {
+          "name": "Gusset plate",
+          "tier": 2,
+          "aliases": [
+            "gusset"
+          ]
+        },
+        {
+          "name": "Joist hanger",
+          "tier": 2,
+          "aliases": [
+            "hangers",
+            "simpson hanger",
+            "beam hanger"
+          ]
+        },
+        {
+          "name": "Pile cap",
+          "tier": 2,
+          "aliases": [
+            "pile",
+            "pile group"
+          ]
+        },
+        {
+          "name": "Seated connection",
+          "tier": 3,
+          "aliases": [
+            "seat",
+            "seated beam",
+            "beam seat",
+            "seat angle",
+            "seated beam connection"
+          ]
+        },
+        {
+          "name": "Spherical bearing",
+          "tier": 3,
+          "aliases": [
+            "spherical"
+          ]
+        },
+        {
+          "name": "Pin and hanger",
+          "tier": 3,
+          "aliases": [
+            "pin and hanger assembly",
+            "pin and link"
+          ]
+        },
+        {
+          "name": "Integral abutment",
+          "tier": 3,
+          "aliases": [
+            "integral bridge"
+          ]
+        },
+        {
+          "name": "Mortise and tenon",
+          "tier": 3,
+          "aliases": [
+            "pegged joint",
+            "timber joint",
+            "mortise and tenon joint"
+          ]
+        },
+        {
+          "name": "Beam pocket",
+          "tier": 3,
+          "aliases": [
+            "pocket in wall",
+            "bearing on masonry"
+          ]
+        },
+        {
+          "name": "Ball and socket",
+          "tier": 3,
+          "aliases": [
+            "ball joint"
+          ]
+        },
+        {
+          "name": "Base isolator",
+          "tier": 3,
+          "aliases": [
+            "isolation bearing",
+            "lead rubber bearing",
+            "friction pendulum",
+            "base isolation",
+            "isolators"
+          ]
+        },
+        {
+          "name": "Arch hinge",
+          "tier": 3,
+          "aliases": [
+            "crown hinge",
+            "springing hinge",
+            "three hinged arch hinge"
+          ]
+        },
+        {
+          "name": "Shear key",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Embedded column base",
+          "tier": 3,
+          "aliases": [
+            "fixed base",
+            "embedded base",
+            "column embedded in footing",
+            "cast-in column",
+            "embedded column"
+          ]
+        },
+        {
+          "name": "Disc bearing",
+          "tier": 4,
+          "aliases": [
+            "disk bearing"
+          ]
+        },
+        {
+          "name": "Half joint",
+          "tier": 4,
+          "aliases": [
+            "dapped end",
+            "gerber hinge",
+            "dapped end beam",
+            "drop-in span hinge"
+          ]
+        },
+        {
+          "name": "Socket foundation",
+          "tier": 4,
+          "aliases": [
+            "pocket foundation",
+            "grouted socket",
+            "pocket footing",
+            "socket footing"
+          ]
+        },
+        {
+          "name": "Knife-edge support",
+          "tier": 4,
+          "aliases": [
+            "knife edge"
+          ]
+        },
+        {
+          "name": "Sole plate",
+          "tier": 4,
+          "aliases": [
+            "masonry plate"
+          ]
+        },
+        {
+          "name": "Concrete hinge",
+          "tier": 5,
+          "aliases": [
+            "freyssinet hinge",
+            "mesnager hinge",
+            "throat hinge"
+          ],
+          "note": "A necked-down concrete section that rotates but carries thrust"
+        }
+      ]
+    },
+    {
+      "id": "ana-extra-deflection-cause",
+      "topic": "structural-analysis",
+      "text": "Name a reason a beam or floor might deflect more than the calcs predicted",
+      "difficulty": "fe",
+      "fe": [
+        "structural",
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Overload",
+          "tier": 0,
+          "aliases": [
+            "overloading",
+            "more load",
+            "heavier load",
+            "extra load",
+            "too much load",
+            "overloaded",
+            "heavy load"
+          ]
+        },
+        {
+          "name": "Creep",
+          "tier": 0,
+          "aliases": [
+            "long-term creep",
+            "concrete creep",
+            "wood creep"
+          ]
+        },
+        {
+          "name": "Cracking",
+          "tier": 0,
+          "aliases": [
+            "cracked section",
+            "cracks",
+            "concrete cracking",
+            "cracked concrete",
+            "cracked"
+          ]
+        },
+        {
+          "name": "Shrinkage",
+          "tier": 1,
+          "aliases": [
+            "drying shrinkage",
+            "shrinkage warping",
+            "shrinkage curling"
+          ]
+        },
+        {
+          "name": "Undersized member",
+          "tier": 1,
+          "aliases": [
+            "undersized",
+            "undersized beam",
+            "smaller beam",
+            "wrong beam size",
+            "wrong size",
+            "too small",
+            "undersized joist"
+          ]
+        },
+        {
+          "name": "Support settlement",
+          "tier": 1,
+          "aliases": [
+            "settlement",
+            "foundation settlement",
+            "settling",
+            "differential settlement"
+          ]
+        },
+        {
+          "name": "Ponding",
+          "tier": 1,
+          "aliases": [
+            "water ponding",
+            "standing water",
+            "rain ponding"
+          ]
+        },
+        {
+          "name": "Shores removed early",
+          "tier": 1,
+          "aliases": [
+            "early stripping",
+            "early form removal",
+            "stripped too early",
+            "shoring removed early",
+            "early shore removal",
+            "no shoring",
+            "missing shoring",
+            "reshoring removed"
+          ]
+        },
+        {
+          "name": "Calculation mistake",
+          "tier": 1,
+          "aliases": [
+            "math error",
+            "wrong calc",
+            "design error",
+            "calc error",
+            "design mistake",
+            "bad calcs",
+            "wrong calculations"
+          ]
+        },
+        {
+          "name": "Rot or decay",
+          "tier": 1,
+          "aliases": [
+            "rot",
+            "decay",
+            "dry rot",
+            "termites",
+            "insects",
+            "fungus",
+            "rotten wood",
+            "wood rot"
+          ]
+        },
+        {
+          "name": "Lower modulus",
+          "tier": 2,
+          "aliases": [
+            "modulus",
+            "low modulus",
+            "lower e",
+            "lower elastic modulus",
+            "low e",
+            "wrong e",
+            "modulus of elasticity",
+            "wrong modulus",
+            "lower modulus of elasticity"
+          ]
+        },
+        {
+          "name": "Low concrete strength",
+          "tier": 2,
+          "aliases": [
+            "weak concrete",
+            "low strength",
+            "low fc",
+            "low strength concrete"
+          ]
+        },
+        {
+          "name": "Missing composite action",
+          "tier": 2,
+          "aliases": [
+            "no composite action",
+            "missing shear studs",
+            "missing studs",
+            "non composite",
+            "shear studs",
+            "composite action"
+          ]
+        },
+        {
+          "name": "Connection slip",
+          "tier": 2,
+          "aliases": [
+            "bolt slip",
+            "slip",
+            "joint slip",
+            "nail slip",
+            "fastener slip"
+          ]
+        },
+        {
+          "name": "Notched or cut member",
+          "tier": 2,
+          "aliases": [
+            "notch",
+            "notching",
+            "notched",
+            "holes",
+            "cut joist",
+            "drilled holes",
+            "cut",
+            "cut beam",
+            "notched joist"
+          ]
+        },
+        {
+          "name": "Shear deformation",
+          "tier": 2,
+          "aliases": [
+            "shear deflection"
+          ]
+        },
+        {
+          "name": "Connection flexibility",
+          "tier": 2,
+          "aliases": [
+            "support rotation",
+            "partial fixity",
+            "less fixity",
+            "flexible connections",
+            "semi-rigid connection",
+            "semi rigid",
+            "assumed fixed",
+            "bad connection",
+            "loose connection"
+          ]
+        },
+        {
+          "name": "Wet lumber",
+          "tier": 2,
+          "aliases": [
+            "moisture",
+            "green lumber",
+            "high moisture content",
+            "wet wood",
+            "moisture content"
+          ]
+        },
+        {
+          "name": "Rebar placed wrong",
+          "tier": 2,
+          "aliases": [
+            "rebar too low",
+            "low rebar",
+            "bars too low",
+            "top bars too low",
+            "wrong cover",
+            "stepped on rebar",
+            "rebar stepped on",
+            "misplaced rebar"
+          ]
+        },
+        {
+          "name": "Slab too thin",
+          "tier": 2,
+          "aliases": [
+            "thin slab",
+            "slab thickness",
+            "thinner slab",
+            "thin"
+          ]
+        },
+        {
+          "name": "Early loading",
+          "tier": 2,
+          "aliases": [
+            "loaded too early",
+            "early age loading",
+            "construction loads",
+            "construction loading",
+            "early age"
+          ]
+        },
+        {
+          "name": "Extra dead load",
+          "tier": 2,
+          "aliases": [
+            "heavier finishes",
+            "extra topping",
+            "superimposed dead load",
+            "added dead load",
+            "unaccounted load",
+            "partitions"
+          ]
+        },
+        {
+          "name": "Corrosion",
+          "tier": 2,
+          "aliases": [
+            "rust",
+            "section loss",
+            "corroded",
+            "rusted"
+          ]
+        },
+        {
+          "name": "Yielding",
+          "tier": 2,
+          "aliases": [
+            "yield",
+            "overstressed",
+            "plastic hinge",
+            "overstress"
+          ]
+        },
+        {
+          "name": "Thermal gradient",
+          "tier": 3,
+          "aliases": [
+            "thermal bowing",
+            "temperature",
+            "temperature gradient",
+            "temperature differential",
+            "thermal"
+          ]
+        },
+        {
+          "name": "Used gross moment of inertia",
+          "tier": 3,
+          "aliases": [
+            "gross moment of inertia",
+            "ig",
+            "gross i",
+            "used ig",
+            "ignored cracked section",
+            "effective moment of inertia",
+            "ie",
+            "icr",
+            "cracked moment of inertia"
+          ]
+        },
+        {
+          "name": "Prestress losses",
+          "tier": 3,
+          "aliases": [
+            "lost prestress",
+            "ps losses",
+            "loss of prestress",
+            "strand slip",
+            "tendon failure"
+          ]
+        },
+        {
+          "name": "Fire damage",
+          "tier": 3,
+          "aliases": [
+            "fire",
+            "heat damage",
+            "fire exposure"
+          ]
+        },
+        {
+          "name": "Camber not built",
+          "tier": 3,
+          "aliases": [
+            "missing camber",
+            "no camber",
+            "camber not installed",
+            "under-cambered",
+            "camber",
+            "not enough camber"
+          ]
+        },
+        {
+          "name": "Ignored long-term multiplier",
+          "tier": 4,
+          "aliases": [
+            "long-term multiplier",
+            "long term deflection multiplier",
+            "lambda delta",
+            "time-dependent factor",
+            "xi",
+            "long-term deflection"
+          ],
+          "note": "ACI's λΔ = ξ/(1 + 50ρ′)"
+        },
+        {
+          "name": "No compression steel",
+          "tier": 4,
+          "aliases": [
+            "missing compression steel",
+            "compression reinforcement",
+            "compression steel",
+            "no top steel"
+          ]
+        },
+        {
+          "name": "Missing bridging or blocking",
+          "tier": 4,
+          "aliases": [
+            "missing bridging",
+            "no blocking",
+            "bridging",
+            "blocking",
+            "missing blocking"
+          ]
+        },
+        {
+          "name": "Concrete ponding",
+          "tier": 4,
+          "aliases": [
+            "slab ponding",
+            "pour to elevation",
+            "overpour",
+            "extra concrete",
+            "pouring to flat"
+          ],
+          "note": "Pouring a deflecting steel floor to a flat elevation piles on extra concrete"
+        },
+        {
+          "name": "Loss of tension stiffening",
+          "tier": 5,
+          "aliases": [
+            "tension stiffening",
+            "tension stiffening loss"
+          ],
+          "note": "Repeated or sustained load lets concrete between cracks stop helping"
+        },
+        {
+          "name": "Mechano-sorptive creep",
+          "tier": 5,
+          "aliases": [
+            "mechano sorptive",
+            "moisture cycling creep"
+          ],
+          "note": "Wood creeps faster when its moisture content cycles"
+        }
+      ]
     }
   ]
 }

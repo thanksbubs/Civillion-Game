@@ -213,3 +213,34 @@ job-laborer-task (kept):
 job-stolen-from-site (kept):
 - Aliases cut (different things): "copper pipe"/"copper tubing" moved from Copper wire to Pipe; "backhoe" on Mini excavator -> added Backhoe as its own answer (T2); "aluminum gutters"/"aluminum scaffolding" on Aluminum siding; "inverters" on Solar panels; "trench plates"/"road plates" on Steel beams; "boom lift" on Scissor lift; "mulch" on Topsoil.
 - "Topsoil" renamed "Topsoil and gravel" so its gravel/stone aliases fit.
+
+## Note fix (2026-12-18)
+- "Drum revolutions" note: the 300-revolution limit was dropped from ASTM C94 in 2013 (NRMCA-sourced trade press); note now says older editions capped it and the 90-minute limit remains. Answer, tier and aliases unchanged.
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6 (kept 6, cut 0, reworded 0). Answers cut: 4. Retiers: 6. Renames: 1. Aliases cut: 17.
+
+job-crane-hand-signal (kept, 24 answers):
+- All answers are standard signals: OSHA 1926 Subpart CC Appendix A / ASME B30.5 (mobile, incl. dog everything, one-track/both-track travel, one-hand telescoping, trolley travel) and ASME B30.2 overhead-crane signals (bridge travel, magnet disconnected, multiple trolleys).
+- Alias cut: "dog off" on Dog everything (not the signal's name).
+
+job-equipment-walkaround-check (kept):
+- Cut "Oil sampling": S-O-S/fluid sampling is done at service intervals, not on a daily walkaround.
+
+job-crane-lift-plan-item (kept):
+- Aliases cut: "flagman" on Signalperson (a traffic flagger is a different role); "load", "weight" (Load weight), "capacity" (Crane capacity), "boom" (Boom length) as too generic among several weight/capacity/boom answers; "headache ball" on Hook block weight (the overhaul ball is a different item); "tilt-up" on Load rotation (a construction method, not load rotation).
+- FAA note checked: 14 CFR 77.9 notice above 200 ft AGL or near airports.
+
+job-inspected-gear (kept):
+- Cut "Excavation" (not gear; the competent-person trench inspection is covered elsewhere) and "Fall arrest blocks" (the same device as Self-retracting lifeline; "retractable block"/"fall arrest block" moved there as aliases).
+- Aliases cut as too generic: "equipment" (Heavy equipment), "tools" (Power tools), "lift" (Aerial lift).
+- Vehicles note checked against 1926.601(b)(14).
+
+job-knot-hitch (kept):
+- Cut "Bowline with a bight": not a distinct standard knot from Bowline on a bight (unconfirmable).
+- Aliases cut: "fisherman's knot" on Double fisherman's knot (the single fisherman's is a different knot); "scaffold knot" on Scaffold hitch (a scaffold knot is a noose, a different knot).
+- Retiers: Prusik knot T1 -> T2 and Double fisherman's knot T1 -> T2 (climbing knots, not what crews say first); Killick, Highwayman's, Carrick bend, Marlinespike hitch T2 -> T3 (sailing/deep knots for this audience).
+
+job-protect-finished-work (kept):
+- Renamed "Door skins" to "Door covers" ("door skin" is usually the door's face veneer); "door skins" kept as alias.
+- Aliases cut as too generic: "tape" (Painter's tape), "locks" (Gang box), "caution" (Caution tape), "paper" (Kraft paper).

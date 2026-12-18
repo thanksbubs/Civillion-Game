@@ -122,3 +122,21 @@ Prompts reviewed: 33 (4 new drafts, 29 existing prompts with added answers/alias
 - mom-something-affects-column-s-buckling: alias "damage" cut from Initial imperfections (too vague).
 - Kept mom-has-a-spring: everyday-object prompt, but springs and spring constants are core mechanics and it carries real engineering answers (spring hangers, isolators, relief valves, Belleville washers, draft gear, elevator buffers).
 - Checked and kept: Koror-Babeldaob creep sag and 1996 collapse, lead creep at room temperature, Apollo LM crushable honeycomb, EMAS, homologous temperature ~0.4 Tm, Jominy test, toe compensation, LA abrasion.
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Answers cut: 15. Answers added: 1 (split). Renamed: 1. Retiers: 1. Aliases cut: 14.
+
+- mom-preloaded-on-purpose:
+  - Railroad ties renamed Concrete railroad ties; aliases "railroad ties", "railway sleepers", "rail ties" cut (timber ties are not prestressed).
+  - Alias cuts: "safety glass" on Tempered glass (laminated safety glass is not prestressed); "gun barrel" on Autofrettaged cylinder (most barrels are not autofrettaged).
+  - Cut Tension ring: a roof tension ring is tensioned by the roof load, not preloaded on purpose (spoked-wheel rings aside).
+- mom-designed-to-give-way:
+  - Cut Pressure relief valve and Circuit breaker (they open/trip and reset; nothing breaks or yields); Tempered glass (designed to break safely, not to break); Sacrificial anode (corrodes, does not break or give way); Rocking footing (rocking is allowed movement, not giving way).
+  - Fusible link split: glass sprinkler bulbs are a different mechanism from solder links, so "sprinkler head"/"sprinkler bulb" moved to a new Sprinkler bulb T1; Fusible link keeps "fusible element", "fire damper link".
+  - Alias cut "link" on Link beam (too generic).
+  - Overlap with mom-absorbs-impact checked: ~10 shared items (crumple zone, helmet, breakaway post, BRB, structural fuse…), under 25%; this prompt's core (fuses, rupture discs, shear pins, control joints, tear tabs) is distinct. Kept.
+- mom-model-as-thin-wall-vessel: cut Hydraulic cylinder, CO2 cartridge, Accumulator, Steam drum (high-pressure, usually r/t below about 10, so thick-walled); Hot air balloon (open at the bottom, almost no pressure difference).
+- mom-fastener-loaded-in-shear: cut Wedge anchor (post-installed anchors are as often in tension; not "mainly shear"). Alias cut "weld" on Fillet weld (groove welds are not shear-governed).
+- mom-stiffness-governs-design: kept only items where deflection, drift or vibration usually governs. Cut Open web steel joist (strength governs at most spans; deflection only on long ones), Cantilevered canopy (wind/snow strength usually governs), Glass floor (glass breakage strength is usually the check). Alias cuts "floor", "floor beam" on Long-span floor (an ordinary floor is not usually serviceability-governed). Checked L/720 stone tile, L/600 veneer backup, L/360 plaster origin, wind-turbine 1P/3P notes.
+- mom-something-that-buckles: alias cuts "truss member", "truss" (Truss top chord: tension members don't buckle), "road" (Pavement blowup), "leg" (Table leg), "wall" (Slender wall): too generic. Toothpick T3 → T2 (as obvious as spaghetti). Overlap with ana-works-in-compression is ~25% (column, strut, top chord…), but this prompt also takes plates, webs, rails, pavement, shells and tanks under vacuum; existing buckling prompts list factors and concepts, not objects. Kept.
+- Spot check: renamed "Wine bottle" to "Champagne bottle" in mom-model-as-thin-wall-vessel; still wine is not under internal pressure.

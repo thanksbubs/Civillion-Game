@@ -131,3 +131,31 @@ cod-kind-of-local-code-ordinance (kept, 57 answers):
 cod-disaster-that-changed-code (kept, 54 answers): checked every note (NBIS after Silver Bridge, SAC/AISC 358 after Northridge, Florida milestone inspections after Surfside, NIST WTC IBC changes, Field Act, Alquist-Priolo, ACI 318 sustained-tension adhesive anchors after the Big Dig, OSHA 1926.705 after L'Ambiance, threshold inspection after Harbour Cay, etc.).
 - Aliases cut: "Field Act" on Long Beach earthquake (the law, not the disaster); "Great Fire" on Great Fire of London (also means Chicago 1871 and Baltimore 1904, both on the list).
 - Great Fire of London note reworded: the Rebuilding of London Act is cited as 1666/1667 depending on calendar; note now avoids the year and says what it required.
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6 (kept 6, cut 0, reworded 1). Answers cut: 9. Retiers: 1. Renames: 1. Aliases cut: 10.
+
+cod-nfpa-code-standard (kept, no changes):
+- Numbers and subjects checked against NFPA titles (24 private fire mains, 291 hydrant flow testing/marking, 241 construction/demolition, 502 road tunnels, 820 wastewater facilities, 5000 building code, 70E, 855 ESS, etc.). All correct as titled; tiers fine.
+
+cod-ibc-special-inspection-item (kept):
+- Checked against IBC Ch. 17 (1704.2.5 fabricated items; 1705.2 steel incl. deck, OWSJ, CFS trusses >= 60 ft; Table 1705.3 concrete items incl. formwork, curing, in-situ strength, tendon grouting, precast erection; 1705.4 masonry; 1705.5 wood/high-load diaphragms/long-span trusses/mass timber; 1705.6-1705.9 soils, driven, cast-in-place and helical piles; 1705.11-1705.13 wind and seismic incl. storage racks, isolation, designated seismic systems; 1705.14-1705.19 SFRM, intumescent, EIFS, firestop/joints, smoke control). "Steel frame joint details" kept: still required via AISC 360 Ch. N (member locations, bracing, stiffeners).
+- Renamed "Drilled shafts" to "Cast-in-place deep foundations" (the 1705.8 category): its auger-cast pile and CIDH aliases are not drilled shafts; "drilled shafts" kept as alias.
+- Aliases cut: "deep foundations" on Driven piles (equally the cast-in-place category); "anchors" on Post-installed anchors (Cast-in anchors is also an answer).
+
+cod-water-sewer-pipe-standard (kept):
+- Cut AWWA M11, M23, M41, M22, M55, M31, M32: AWWA M-series are manuals of practice, not standards, and the prompt asks for a standard.
+- Ten States Standards T0 -> T1: a design standard for whole water/wastewater works, not the first pipe/valve standard people name.
+- C905 kept at T4 with its note: confirmed C900-16 now covers 4 through 60 in. and C905 was withdrawn into it. Other AWWA C/D, ASTM and AASHTO M numbers checked against their titles; all correct.
+
+cod-aashto-test-method (kept):
+- All 73 T numbers checked against subjects; correct.
+- Aliases cut: "pressure meter" on T 152 (reads as the pressuremeter geotechnical test); "penetration test" on T 49 (equally the SPT, T 206).
+
+cod-code-adoption-enforcement-term (kept):
+- Cut "Errata" (code publishing, not adoption/enforcement/appeal) and "Board of rules and standards" (not a standard term; unconfirmable as a general name).
+- Aliases cut as too generic: "jurisdiction" (AHJ), "edition"/"new edition" (Code cycle), "comments" (Correction notice), "CC" (Certificate of completion); "valuation" on Permit fee (the basis of the fee, a different thing).
+
+cod-required-label-marking (kept, reworded):
+- Reworded to "Name a label, stamp or marking that a code or standard requires on a building, product or piece of equipment": the list already held markings on buildings (occupant load and live load signs, NFPA 704 diamond, fire barrier stencil) and on PPE/equipment (Z87, hard hat, ladder, cylinders), which "on a building product" excluded.
+- Spot check: cut "Steel frame joint details" from cod-ibc-special-inspection-item; current IBC Chapter 17 no longer lists it as its own item (it comes through AISC 360 Chapter N).

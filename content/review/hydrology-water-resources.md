@@ -147,3 +147,18 @@ Counts: 134 answers checked (71 rivers, 63 reservoirs); 0 cut; 1 retier; 4 notes
   - Three Gorges Reservoir: added note "Three Gorges Dam, Yangtze." (every other answer names its dam).
   - All 63 are dam-made reservoirs; none is a natural lake. Verified and kept: Kuybyshev (largest reservoir in Europe by area), Kielder (largest UK reservoir by capacity), Wachusett (completed 1905), Lake Volta (largest by area), Oroville (tallest US dam), Norris (TVA's first dam), Manicouagan (impact crater).
   - Kept "Roosevelt Lake" on Franklin D. Roosevelt Lake although Theodore Roosevelt Lake (Roosevelt Dam, Salt River) shares the name: both are dam-made, so the input is a correct answer either way.
+
+## Review: round 4 prompts (2026-12-18)
+Skeptical-PE pass on the 6 round-4 draft prompts in content/drafts/hydrology-water-resources.json. Checks after edits: `content:drafts check --topic hydrology-water-resources` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 0 answers cut; 1 answer added (split out of an alias); 10 aliases cut; 0 retiers.
+
+- hyd-water-supply-sources: kept. Cut alias "potable reuse" on Direct potable reuse (indirect potable reuse is also potable reuse).
+- hyd-water-shortage-causes: kept. Cut alias "minimum power pool" on Dead pool (minimum power pool sits above dead pool).
+- hyd-irrigation-terms: kept.
+  - Cut alias "surface irrigation" on Flood irrigation (surface irrigation is the family that also holds furrow, border and basin).
+  - Cut aliases "efficiency" (generic) and "irrigation efficiency" on Application efficiency; added Irrigation efficiency [T2] as its own answer (a different ratio, and a valid answer).
+  - Cut aliases "gross irrigation requirement" (net ÷ efficiency, a different quantity) and "crop water requirement" (that is crop ET) on Net irrigation requirement.
+- hyd-house-rainwater-features: kept. Cut alias "slope" on Grading (generic); cut "pervious concrete" on Permeable pavers (a different product).
+- hyd-dam-inspection-warning-signs: kept, no changes. Overlaps hyd-levee-parts-failures on about 16 of 51 answers (embankment failure signs), well under the limit.
+- hyd-streambank-stabilization: kept. Cut alias "seawall" on Bulkhead (a coastal structure). Overlaps hyd-erosion-sediment-control on about 18 of 57 answers, under the limit.

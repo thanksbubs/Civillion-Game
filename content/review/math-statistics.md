@@ -144,3 +144,15 @@ Prompts reviewed: 33 (4 new drafts, 29 existing prompts with added answers/alias
 - mth-excel-function: every added function confirmed to exist in Excel under that exact name (FIND … STDEVA, incl. 365-only VSTACK, HSTACK, TAKE, DROP, TEXTSPLIT, TEXTBEFORE, TEXTAFTER, CHOOSECOLS, TOCOL, TOROW, WRAPCOLS, EXPAND, RANDARRAY, SORTBY). Aliases "covar" and "covariance.p" cut from COVARIANCE.S: COVAR/COVARIANCE.P are the population covariance, a different function.
 - mth-reliability-term: note on "2% in 50 years" reworded; ASCE 7 MCE_R is now risk-targeted, so 2%/50 is called the classic MCE hazard level.
 - mth-famous-problem-puzzle: all 42 added puzzles/paradoxes confirmed real (incl. 196/Lychrel, Instant Insanity, Kirkman's schoolgirl, the 2023 einstein "hat" monotile).
+
+## Review: round 4 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Answers cut: 4. Retiers: 3. Aliases cut: 16.
+
+- mth-jobsite-geometry-trig: alias "leveling" cut from Trigonometric leveling (differential leveling uses no trig). Triangulation T3 → T2 (a common answer). Checked OSHA 4:1 ladder rule and 1.5:1 Type C slope.
+- mth-interpolate-table-chart: alias "z" cut from Z-table (single letter). Cut Ground snow load map: ground snow maps are zoned (and ASCE 7-22 uses the hazard tool), not contour maps you interpolate in; could not confirm. Kept Wind speed map (ASCE 7 permits linear interpolation between contours).
+- mth-calculation-slip:
+  - Cut Wrong formula (a conceptual error, not a math or calculator slip), Significant figures (false precision does not wreck a result), Ill-conditioning (a property of the problem, not a slip).
+  - Alias cuts, bare unit or topic words that name no slip: "units", "radians", "degrees", "percent", "celsius", "fahrenheit", "kips", "gallons", "cubic yards", "cubic feet", "memory", "natural log", "inverse", "decimal".
+  - Overlap with sta-fbd-statics-mistake resolved by narrowing that prompt (see statics-dynamics log).
+- mth-outlier-handling: Grubbs' test and Dixon's Q test T1 → T2 (named tests not in the FE handbook). Checked ASTM E178 title and C39/C670 acceptable range.
+- mth-found-by-calculus, mth-exponential-or-log: no changes. Checked capstan, Green-Ampt, Thiem, strand relaxation (log time), Duhamel notes.
