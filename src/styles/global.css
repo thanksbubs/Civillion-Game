@@ -1779,6 +1779,12 @@ main.main-bleed {
 .page-stage-scene .scene {
   opacity: 0.85;
 }
+/* on a phone the title and lede run most of the way across: keep the low flock off the text */
+@media (max-width: 37.49em) {
+  .page-stage-scene .birds-low {
+    display: none;
+  }
+}
 /* the city fades into the page, and stays quiet behind the title */
 .page-stage-scene::after {
   content: "";

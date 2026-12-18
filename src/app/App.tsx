@@ -55,7 +55,7 @@ function Layout() {
   }, []);
   const { pathname } = useLocation();
   const playing = /^\/(daily|practice|fe)$/.test(pathname);
-  const staged = ["/stats", "/settings", "/account", "/leaderboards"].includes(pathname);
+  const staged = ["/stats", "/settings", "/account", "/leaderboards", "/how-to-play"].includes(pathname);
   const fullBleed = playing || staged || pathname === "/" || pathname.startsWith("/results/");
   useEffect(() => {
     window.scrollTo(0, 0);
