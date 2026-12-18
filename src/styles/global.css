@@ -1091,11 +1091,13 @@ main:focus {
 .home-scene {
   position: absolute;
   inset: 0;
+  pointer-events: none;
 }
 .home-scene .scene {
   opacity: 0.55;
 }
 .home-daily {
+  position: relative;
   align-self: start;
   width: min(100% - 2 * var(--s4), 34rem);
   margin: var(--s5) auto 0;
