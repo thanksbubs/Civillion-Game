@@ -260,6 +260,14 @@ describe("one word left after the prompt's words meets the lone-word rules", () 
   });
 });
 
+describe("no typo tolerance in formulas", () => {
+  it("'PL/EI' is not 'PL/AE'", () => {
+    const f = mk("Name a formula from mechanics of materials", ["PL/AE", "Mc/I", "VQ/Ib", "Tc/J", "P/A"]);
+    expect(name(match(f, "PL/EI"))).not.toBe("PL/AE");
+    expect(name(match(f, "pl/ae"))).toBe("PL/AE");
+  });
+});
+
 describe("vague single words never award obscure answers", () => {
   it("stiffness does not award Stiffness matrix", () => {
     expect(name(match(structural, "stiffness"))).not.toBe("Stiffness matrix");

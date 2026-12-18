@@ -236,6 +236,7 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
   }
 
   // 2. Typos in a whole key. Same digits / roman numerals / slashes required; first letter must match.
+  const slashed = ki.tokens.includes(SLASH);
   if (!loneBanned) {
     let best: CompiledAnswer | null = null;
     let bd = 99;
@@ -244,6 +245,8 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
       for (const key of a.keys)
         for (const c of cands) {
           if (ki.sig !== key.sig) continue;
+          // No typos in formulas or ratios: one letter is a different quantity ("PL/EI" is not "PL/AE").
+          if (slashed) continue;
           const k = key.k;
           const n = Math.min(c.length, k.length);
           const t = loneVague ? Math.min(1, tolerance(n)) : tolerance(n);
