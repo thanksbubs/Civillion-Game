@@ -1833,6 +1833,52 @@ main.main-play {
     transform: translateY(var(--s3));
   }
 }
+/* the tier lands on the board like a stamp on a drawing, then its rank bars fill one by one */
+.board .tier {
+  animation: stamp var(--dur-3) var(--ease-pop) var(--dur-2) both;
+}
+.board .rank i.on {
+  transform-origin: 50% 100%;
+  animation: rank-fill var(--dur-2) var(--ease-ui) both;
+}
+.board .rank i:nth-child(1) {
+  animation-delay: calc(var(--dur-3) + 0 * var(--dur-1));
+}
+.board .rank i:nth-child(2) {
+  animation-delay: calc(var(--dur-3) + 1 * var(--dur-1));
+}
+.board .rank i:nth-child(3) {
+  animation-delay: calc(var(--dur-3) + 2 * var(--dur-1));
+}
+.board .rank i:nth-child(4) {
+  animation-delay: calc(var(--dur-3) + 3 * var(--dur-1));
+}
+.board .rank i:nth-child(5) {
+  animation-delay: calc(var(--dur-3) + 4 * var(--dur-1));
+}
+.board .rank i:nth-child(6) {
+  animation-delay: calc(var(--dur-3) + 5 * var(--dur-1));
+}
+.board-ans {
+  animation: box-in var(--dur-3) var(--ease-ui) var(--dur-2) both;
+}
+@keyframes stamp {
+  from {
+    opacity: 0;
+    scale: 1.7;
+    rotate: -6deg;
+  }
+  70% {
+    opacity: 1;
+    scale: 0.96;
+  }
+}
+@keyframes rank-fill {
+  from {
+    scale: 1 0.2;
+    opacity: 0.3;
+  }
+}
 @keyframes board-in {
   from {
     opacity: 0;
