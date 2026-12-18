@@ -20,7 +20,7 @@ It must be accurate enough that a PE trusts it, approachable enough that a sopho
 | Bundle-size budget (after build) | `npm run size` |
 | Design-token lint (part of `npm run lint`) | `npm run lint:css` |
 | Design screenshots → `screenshots/after/` (gitignored) | `npm run build && npm run shots` (`SHOTS_SET=name` for another folder) |
-| Self-contained demo build → `dist-demo/` | `npm run build:demo` (relative paths, `MemoryRouter`, no service worker, no backend) |
+| Self-contained demo build → `dist-demo/` and the single file `dist-demo/civillion.html` (opens from disk or as an artifact) | `npm run build:demo` (relative paths, `MemoryRouter`, no service worker, no backend; `scripts/inline-demo.ts` inlines script, styles, fonts and every topic) |
 | Everything CI runs | `npm run ci` |
 | Local backend (Postgres + PostgREST + Deno functions, port 54321) | `npm run stack` (needs `DENO_BIN`, `POSTGREST_BIN`, Postgres 16 binaries) |
 | Backend HTTP tests | `npm run test:stack` (same prerequisites; skipped if missing) |

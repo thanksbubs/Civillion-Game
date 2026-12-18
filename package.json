@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "npm run content:build && vite",
     "build": "npm run content:build && tsc --noEmit -p tsconfig.json && vite build",
-    "build:demo": "npm run content:build && VITE_DEMO=1 vite build",
+    "build:demo": "npm run content:build && VITE_DEMO=1 vite build && tsx scripts/inline-demo.ts",
     "size": "tsx scripts/size-budget.ts",
     "preview": "vite preview --port 4173 --strictPort",
     "typecheck": "tsc --noEmit -p tsconfig.json",

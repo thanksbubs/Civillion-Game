@@ -20,7 +20,9 @@ const topicCache = new Map<TopicId, Promise<TopicFile>>();
 export function loadTopic(topic: TopicId): Promise<TopicFile> {
   let p = topicCache.get(topic);
   if (!p) {
-    p = fetch(`${import.meta.env.BASE_URL}content/${topic}.json`).then((r) => {
+    // The single-file demo build carries every topic inline (see scripts/inline-demo.ts).
+    const inline = (globalThis as { __CIVILLION_CONTENT__?: Partial<Record<TopicId, TopicFile>> }).__CIVILLION_CONTENT__?.[topic];
+    p = inline ? Promise.resolve(inline) : fetch(`${import.meta.env.BASE_URL}content/${topic}.json`).then((r) => {
       if (!r.ok) throw new Error(`Couldn't load ${topic} (${r.status})`);
       return r.json() as Promise<TopicFile>;
     });

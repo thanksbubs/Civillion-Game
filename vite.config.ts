@@ -39,5 +39,11 @@ export default defineConfig({
       },
     }),
   ],
-  build: { target: "es2022", sourcemap: !demo, outDir: demo ? "dist-demo" : "dist" },
+  build: {
+    target: "es2022",
+    sourcemap: !demo,
+    outDir: demo ? "dist-demo" : "dist",
+    // The demo is inlined into one HTML file afterwards, so it must be one script.
+    rollupOptions: demo ? { output: { inlineDynamicImports: true } } : undefined,
+  },
 });
