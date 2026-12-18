@@ -111,3 +111,22 @@ Sign facts checked against the MUTCD sign tables on Wikipedia (the FHWA MUTCD si
 - tra-freight-mode-facility: 5 cuts / 0 retiers / 1 added. Cut TEU (a unit), Bill of lading (a document), Jones Act (a law), Oversize/overweight permit (a permit), and Freight forwarder (a broker, not a mode, vehicle or facility). Moved "well car" off Flatcar (a well car is a different car, with a depressed deck) and added Well car (T4).
 - tra-traffic-signal-hardware: 0 cuts / 2 retiers / 1 added. Checked: NEMA TS 2 is the NEMA traffic controller assembly standard (TS2 cabinets, BIUs; TS1 is the older one). The Type 170 controller and the Model 2070 are the Caltrans/NY-family controllers (332/336 cabinets; the 2070 is the Caltrans ATC-family successor of the 170). Retier: Model 2070 controller T5 to T4 (as common as the 170 today). Signal cable T4 to T3 (bare "wire" scores it via core). Cut the "incandescent lamp" alias from LED module (wrong) and added Incandescent lamp (T3). Aliases: red light on Signal head ("red light" had partial-matched Confirmation light at T5); radar sensor on Radar detector (a bare "sensor" is now vague instead of scoring Thermal camera at T4).
 - tra-work-zone-ttc-term: 0 cuts / 0 retiers / 1 added. Added Crash cushion (T3, MUTCD Part 6 device; impact attenuator, sand/Fitch barrels). Judged "warning sign" scoring Work zone warning sign as correct: in a TTC prompt the orange warning signs are the core device family (MUTCD Part 6 warning signs). Taper-length formula note checked (L = WS at 45 mph or more, WS²/60 below).
+
+## Review: round 3 additions (2026-12-18)
+
+Reviewed 4 new draft prompts (tra-vehicle-on-road, tra-congestion-cause, tra-crash-cause, tra-along-interstate; all kept) and the additions to 13 existing prompts (4 added answers, ~35 added aliases). 1 answer cut, 1 retier, 6 aliases cut, 2 answers fixed (1 renamed, 1 split out), 2 sweep allow-list entries resolved.
+
+Existing prompts (content/topics/transportation.json):
+- tra-road-functional-class, "Avenue": cut again. It is a street-name suffix, not a functional class or road type (same ruling as the earlier review). "Main street" is kept at T3 (a recognised context/design type for town centres).
+- tra-airport-airside, "Passenger boarding bridge": retier T3 to T2. Nearly everyone knows a jet bridge; it sits with Hangar and Aircraft parking position.
+- tra-traffic-control-device, "School zone sign" alias "school": kept. Without it, "school" still scores the sign by partial match and the sweep flags it; making it explicit is the honest form.
+- Checked and kept: tar (the common lay word for an asphalt road), soil/native soil (Subgrade), top coat, traffic lite, PCU/passenger car unit (the non-US name for the PCE), curb bulb, planters, speed survey, GPS data, jetway, busses, truck restriction, walking path, semis, flagperson.
+
+Drafts (content/drafts/transportation.json):
+- tra-vehicle-on-road, "Farm tractor" alias "combine": cut (a combine harvester is not a tractor). "Sports car" alias "race car": cut (race cars are not road vehicles). "Bucket truck" alias "boom truck": cut (a boom truck is a crane truck).
+- tra-vehicle-on-road, "School bus" alias "school": kept for the same sweep reason as above.
+- tra-along-interstate, "On-ramp" carried "off-ramp" and "exit ramp": renamed the answer "Ramp" so every alias means it.
+- tra-along-interstate, "HOV lane" aliases "express lanes", "HOT lane": cut; HOT and express lanes are priced managed lanes, not HOV. Added "Express lanes" (T3; HOT lane, managed lanes, toll lanes).
+- tra-along-interstate, "Wildlife crossing" alias "deer crossing sign": cut (a sign, not the crossing structure).
+- Sweep allow-list: "young|tra-crash-cause" was stale; replaced by explicit alias "young" on Inexperienced drivers.
+- Spot-checked: Enhanced reference location sign (MUTCD 2D.55), capacity drop, edge drop-off, inadequate superelevation, bobtail, autocycle, pilot car. OK.

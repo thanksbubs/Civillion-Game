@@ -103,3 +103,21 @@ Skeptical-PE pass on the 4 round-2 prompts in content/drafts/geotechnical.json. 
   - Added SPT N-values [T2] (SPT, blow counts scored nothing), Shear strength parameters [T2] ("friction angle" was matching Coefficient of friction; cohesion scored nothing) and Permeability [T4] (hydraulic conductivity, for dewatering and infiltration).
   - Renamed "Seismic refraction" to "Geophysical survey" (its aliases already covered GPR and geophysics generally); "seismic refraction" kept as an alias.
   - Cut aliases "rock core recovery" and "rock mass classification" on Rock quality designation: core recovery and RMR/Q are different measures from RQD.
+
+## Review: round 3 additions (2026-12-18)
+Skeptical-PE pass on the 4 round-3 draft prompts in content/drafts/geotechnical.json and on every answer and alias added to existing prompts in content/topics/geotechnical.json (`git diff`). Checks after edits: `content:drafts check --topic geotechnical` 0 errors, `content:validate` 0 errors, `content:sweep` 0 flagged, sweep test green.
+
+Counts: 4 draft prompts reviewed (4 kept, 0 cut); ~110 added answers/aliases on 24 existing prompts reviewed; 0 answers cut; 11 aliases cut; 0 retiers.
+
+Existing prompts (added content only):
+- geo-rock-types: cut alias "oolith" on Oolite (an oolith/ooid is the grain, not the rock).
+- geo-lateral-earth-pressure: cut alias "lateral earth pressure" on Lateral earth pressure coefficient (echoes the prompt; would score for typing the prompt back).
+- geo-slope-stability: cut alias "crown" on Crest of slope (the crown is landslide terminology for ground above the head scarp, not the slope crest).
+- geo-built-underground: cut alias "power plant" on Underground power station and "lab" on Underground laboratory (bare generic words; most power plants and labs are not underground).
+- Verified and kept: ASCE 7 Ss/S1, SDS/SD1 (= 2/3 SMS, SM1), Fa/Fv; Casagrande Q/R/S test names; USCS cobble 75-300 mm and boulder >300 mm limits; Bayou Corne (2012), Thredbo (1997), Xinmo (2017), Malin (2014); pioneer citations (Wellington ENR 1888, Reynolds dilatancy 1885, Smith 1960, Tokimatsu and Seed 1987, Olson and Stark, Bray and Sancio, Leps 1970, Lowe and Karafiath 1960).
+
+Drafts:
+- geo-landslide-triggers: kept. Cut alias "clay softening" on Clay swelling (different mechanism).
+- geo-fill-materials: kept. Cut aliases "manufactured sand" and "mason sand" on Bedding sand (different products); cut "mine tailings" on Mine waste rock (tailings are fine processing residue, not waste rock).
+- geo-projects-needing-geotech: kept. Cut "floodwall" on Levee and "revetment" on Seawall (different structures).
+- geo-difficult-site-conditions: kept, no changes.

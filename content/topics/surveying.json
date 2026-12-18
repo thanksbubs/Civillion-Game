@@ -67,7 +67,9 @@
           "aliases": [
             "reflector",
             "survey prism",
-            "360 prism"
+            "360 prism",
+            "prisim",
+            "prizm"
           ]
         },
         {
@@ -117,7 +119,9 @@
             "survey controller",
             "field controller",
             "tablet",
-            "field tablet"
+            "field tablet",
+            "laptop",
+            "field laptop"
           ]
         },
         {
@@ -507,6 +511,57 @@
         {
           "name": "Cross staff",
           "tier": 5
+        },
+        {
+          "name": "Hammer",
+          "tier": 2,
+          "aliases": [
+            "survey hammer",
+            "hand sledge",
+            "sledgehammer",
+            "sledge",
+            "mallet",
+            "framing hammer"
+          ]
+        },
+        {
+          "name": "Survey nails",
+          "tier": 2,
+          "aliases": [
+            "nails",
+            "PK nails",
+            "mag nails"
+          ]
+        },
+        {
+          "name": "Machete",
+          "tier": 2
+        },
+        {
+          "name": "Hatchet",
+          "tier": 3,
+          "aliases": [
+            "axe",
+            "ax"
+          ]
+        },
+        {
+          "name": "Brush axe",
+          "tier": 3,
+          "aliases": [
+            "bush axe",
+            "bush hook",
+            "brush hook"
+          ]
+        },
+        {
+          "name": "Two-way radio",
+          "tier": 2,
+          "aliases": [
+            "walkie talkie",
+            "walkie-talkies",
+            "handheld radio"
+          ]
         }
       ]
     },
@@ -547,7 +602,9 @@
             "construction staking",
             "stakeout survey",
             "layout",
-            "layout survey"
+            "layout survey",
+            "construction",
+            "construction layout survey"
           ]
         },
         {
@@ -1513,7 +1570,9 @@
           "name": "Benjamin Banneker",
           "tier": 2,
           "aliases": [
-            "Banneker"
+            "Banneker",
+            "Banaker",
+            "Benjamin Banaker"
           ],
           "note": "Free Black astronomer who helped survey the District of Columbia in 1791."
         },
@@ -9108,7 +9167,9 @@
             "rebar",
             "pin",
             "iron bar",
-            "steel pin"
+            "steel pin",
+            "rod",
+            "steel rod"
           ]
         },
         {
@@ -15272,8 +15333,7 @@
         },
         {
           "name": "Compound curve",
-          "tier": 4,
-          "aliases": []
+          "tier": 4
         },
         {
           "name": "Omitted measurement",
@@ -15680,6 +15740,1534 @@
             "Geographer of the US"
           ],
           "note": "Thomas Hutchins was named Geographer of the United States in 1781."
+        }
+      ]
+    },
+    {
+      "id": "sur-landform",
+      "topic": "surveying",
+      "text": "Name a landform a surveyor might map",
+      "difficulty": "intro",
+      "fe": [
+        "surveying"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Mountain",
+          "tier": 0,
+          "aliases": [
+            "mount",
+            "peak"
+          ]
+        },
+        {
+          "name": "Hill",
+          "tier": 0
+        },
+        {
+          "name": "Valley",
+          "tier": 0,
+          "aliases": [
+            "vale"
+          ]
+        },
+        {
+          "name": "Canyon",
+          "tier": 0
+        },
+        {
+          "name": "Plateau",
+          "tier": 1,
+          "aliases": [
+            "plateaus",
+            "tableland"
+          ]
+        },
+        {
+          "name": "Cliff",
+          "tier": 1,
+          "aliases": [
+            "cliff face"
+          ]
+        },
+        {
+          "name": "Ridge",
+          "tier": 1,
+          "aliases": [
+            "ridgeline"
+          ]
+        },
+        {
+          "name": "Plain",
+          "tier": 1,
+          "aliases": [
+            "flat land",
+            "prairie",
+            "coastal plain"
+          ]
+        },
+        {
+          "name": "Island",
+          "tier": 1,
+          "aliases": [
+            "isle"
+          ]
+        },
+        {
+          "name": "Beach",
+          "tier": 1,
+          "aliases": [
+            "shore"
+          ]
+        },
+        {
+          "name": "Volcano",
+          "tier": 1,
+          "aliases": [
+            "volcanoes"
+          ]
+        },
+        {
+          "name": "Mesa",
+          "tier": 1
+        },
+        {
+          "name": "Sand dune",
+          "tier": 1,
+          "aliases": [
+            "dune"
+          ]
+        },
+        {
+          "name": "Peninsula",
+          "tier": 1
+        },
+        {
+          "name": "Hillside",
+          "tier": 1,
+          "aliases": [
+            "slope",
+            "hill slope"
+          ]
+        },
+        {
+          "name": "Glacier",
+          "tier": 2
+        },
+        {
+          "name": "Coastline",
+          "tier": 1,
+          "aliases": [
+            "coast",
+            "shoreline"
+          ]
+        },
+        {
+          "name": "Butte",
+          "tier": 2
+        },
+        {
+          "name": "Delta",
+          "tier": 2,
+          "aliases": [
+            "river delta"
+          ]
+        },
+        {
+          "name": "Floodplain",
+          "tier": 2
+        },
+        {
+          "name": "Saddle",
+          "tier": 2,
+          "aliases": [
+            "col"
+          ]
+        },
+        {
+          "name": "Mountain pass",
+          "tier": 2,
+          "aliases": [
+            "pass",
+            "gap",
+            "notch"
+          ]
+        },
+        {
+          "name": "Gully",
+          "tier": 2,
+          "aliases": [
+            "gulley",
+            "gulch"
+          ]
+        },
+        {
+          "name": "Ravine",
+          "tier": 2
+        },
+        {
+          "name": "Gorge",
+          "tier": 2
+        },
+        {
+          "name": "Basin",
+          "tier": 2,
+          "aliases": [
+            "depression"
+          ]
+        },
+        {
+          "name": "Sinkhole",
+          "tier": 2,
+          "aliases": [
+            "sink"
+          ]
+        },
+        {
+          "name": "Knoll",
+          "tier": 2,
+          "aliases": [
+            "hillock",
+            "mound",
+            "knob"
+          ]
+        },
+        {
+          "name": "Summit",
+          "tier": 2,
+          "aliases": [
+            "hilltop",
+            "top of the hill",
+            "mountaintop"
+          ]
+        },
+        {
+          "name": "Bluff",
+          "tier": 2
+        },
+        {
+          "name": "Foothills",
+          "tier": 2
+        },
+        {
+          "name": "Mountain range",
+          "tier": 2,
+          "aliases": [
+            "range",
+            "mountain chain"
+          ]
+        },
+        {
+          "name": "Crater",
+          "tier": 2,
+          "aliases": [
+            "impact crater"
+          ]
+        },
+        {
+          "name": "Cave",
+          "tier": 2,
+          "aliases": [
+            "cavern"
+          ]
+        },
+        {
+          "name": "Desert",
+          "tier": 2
+        },
+        {
+          "name": "Escarpment",
+          "tier": 3,
+          "aliases": [
+            "scarp"
+          ]
+        },
+        {
+          "name": "Spur",
+          "tier": 3
+        },
+        {
+          "name": "Draw",
+          "tier": 3
+        },
+        {
+          "name": "Terrace",
+          "tier": 3,
+          "aliases": [
+            "river terrace",
+            "bench"
+          ]
+        },
+        {
+          "name": "Moraine",
+          "tier": 3,
+          "aliases": [
+            "terminal moraine",
+            "lateral moraine"
+          ]
+        },
+        {
+          "name": "Alluvial fan",
+          "tier": 3,
+          "aliases": [
+            "debris fan"
+          ]
+        },
+        {
+          "name": "Oxbow",
+          "tier": 3,
+          "aliases": [
+            "oxbow lake",
+            "oxbow bend"
+          ]
+        },
+        {
+          "name": "Meander",
+          "tier": 3,
+          "aliases": [
+            "river bend"
+          ]
+        },
+        {
+          "name": "Natural levee",
+          "tier": 3,
+          "aliases": [
+            "levee"
+          ]
+        },
+        {
+          "name": "Cape",
+          "tier": 3,
+          "aliases": [
+            "headland",
+            "promontory"
+          ]
+        },
+        {
+          "name": "Isthmus",
+          "tier": 3,
+          "aliases": [
+            "isthmuses"
+          ]
+        },
+        {
+          "name": "Archipelago",
+          "tier": 3,
+          "aliases": [
+            "island chain"
+          ]
+        },
+        {
+          "name": "Fjord",
+          "tier": 3,
+          "aliases": [
+            "fiord"
+          ]
+        },
+        {
+          "name": "Badlands",
+          "tier": 3
+        },
+        {
+          "name": "Arroyo",
+          "tier": 3,
+          "aliases": [
+            "wash",
+            "dry wash",
+            "wadi"
+          ]
+        },
+        {
+          "name": "Natural arch",
+          "tier": 3,
+          "aliases": [
+            "arch",
+            "sea arch"
+          ]
+        },
+        {
+          "name": "Barrier island",
+          "tier": 3
+        },
+        {
+          "name": "Karst",
+          "tier": 3,
+          "aliases": [
+            "karst topography"
+          ]
+        },
+        {
+          "name": "Continental divide",
+          "tier": 3,
+          "aliases": [
+            "divide",
+            "drainage divide"
+          ]
+        },
+        {
+          "name": "Caldera",
+          "tier": 3
+        },
+        {
+          "name": "Swale",
+          "tier": 3
+        },
+        {
+          "name": "Dome",
+          "tier": 4,
+          "aliases": [
+            "granite dome",
+            "exfoliation dome",
+            "structural dome"
+          ]
+        },
+        {
+          "name": "Drumlin",
+          "tier": 4
+        },
+        {
+          "name": "Esker",
+          "tier": 4
+        },
+        {
+          "name": "Cirque",
+          "tier": 4
+        },
+        {
+          "name": "Arete",
+          "tier": 4
+        },
+        {
+          "name": "Hogback",
+          "tier": 4
+        },
+        {
+          "name": "Atoll",
+          "tier": 4
+        },
+        {
+          "name": "Hoodoo",
+          "tier": 4
+        },
+        {
+          "name": "Spit",
+          "tier": 4,
+          "aliases": [
+            "sand spit"
+          ]
+        },
+        {
+          "name": "Talus slope",
+          "tier": 4,
+          "aliases": [
+            "talus",
+            "scree",
+            "scree slope"
+          ]
+        },
+        {
+          "name": "Kettle",
+          "tier": 4,
+          "aliases": [
+            "kettle hole",
+            "kettle lake"
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "tier": 4,
+          "aliases": [
+            "spire"
+          ]
+        },
+        {
+          "name": "Sea stack",
+          "tier": 4,
+          "aliases": [
+            "stack"
+          ]
+        },
+        {
+          "name": "Hollow",
+          "tier": 4,
+          "aliases": [
+            "holler"
+          ]
+        },
+        {
+          "name": "Kame",
+          "tier": 5
+        },
+        {
+          "name": "Cuesta",
+          "tier": 5
+        },
+        {
+          "name": "Inselberg",
+          "tier": 5,
+          "aliases": [
+            "monadnock"
+          ]
+        },
+        {
+          "name": "Tombolo",
+          "tier": 5
+        },
+        {
+          "name": "Pingo",
+          "tier": 5
+        },
+        {
+          "name": "Hummock",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "sur-field-critter",
+      "topic": "surveying",
+      "text": "Name an animal or plant a survey field crew might run into",
+      "difficulty": "intro",
+      "fe": [
+        "surveying"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Ticks",
+          "tier": 0,
+          "aliases": [
+            "deer tick"
+          ]
+        },
+        {
+          "name": "Snakes",
+          "tier": 0
+        },
+        {
+          "name": "Poison ivy",
+          "tier": 0
+        },
+        {
+          "name": "Dogs",
+          "tier": 0,
+          "aliases": [
+            "angry dog",
+            "loose dogs",
+            "guard dog"
+          ]
+        },
+        {
+          "name": "Mosquitoes",
+          "tier": 0,
+          "aliases": [
+            "mosquito",
+            "skeeters"
+          ]
+        },
+        {
+          "name": "Bees",
+          "tier": 0,
+          "aliases": [
+            "honeybees",
+            "bumblebees"
+          ]
+        },
+        {
+          "name": "Rattlesnake",
+          "tier": 1,
+          "aliases": [
+            "rattler",
+            "diamondback"
+          ]
+        },
+        {
+          "name": "Wasps",
+          "tier": 1
+        },
+        {
+          "name": "Hornets",
+          "tier": 1,
+          "aliases": [
+            "bald-faced hornet",
+            "hornet nest"
+          ]
+        },
+        {
+          "name": "Yellow jackets",
+          "tier": 1,
+          "aliases": [
+            "ground bees"
+          ]
+        },
+        {
+          "name": "Fire ants",
+          "tier": 1,
+          "aliases": [
+            "red ants",
+            "ants"
+          ]
+        },
+        {
+          "name": "Chiggers",
+          "tier": 1,
+          "aliases": [
+            "redbugs"
+          ]
+        },
+        {
+          "name": "Spiders",
+          "tier": 1
+        },
+        {
+          "name": "Poison oak",
+          "tier": 1
+        },
+        {
+          "name": "Poison sumac",
+          "tier": 1,
+          "aliases": [
+            "sumac"
+          ]
+        },
+        {
+          "name": "Copperhead",
+          "tier": 1
+        },
+        {
+          "name": "Cottonmouth",
+          "tier": 1,
+          "aliases": [
+            "water moccasin",
+            "moccasin"
+          ]
+        },
+        {
+          "name": "Bears",
+          "tier": 1,
+          "aliases": [
+            "black bear",
+            "grizzly bear",
+            "grizzly"
+          ]
+        },
+        {
+          "name": "Cows",
+          "tier": 1,
+          "aliases": [
+            "cattle"
+          ]
+        },
+        {
+          "name": "Alligators",
+          "tier": 1,
+          "aliases": [
+            "gator"
+          ]
+        },
+        {
+          "name": "Briars",
+          "tier": 1,
+          "aliases": [
+            "brambles",
+            "blackberry bushes",
+            "thorns",
+            "thorny bushes",
+            "greenbrier",
+            "raspberry bushes",
+            "thorn bushes"
+          ]
+        },
+        {
+          "name": "Deer",
+          "tier": 2
+        },
+        {
+          "name": "Bulls",
+          "tier": 2,
+          "aliases": [
+            "angry bull"
+          ]
+        },
+        {
+          "name": "Black widow",
+          "tier": 2,
+          "aliases": [
+            "black widow spider"
+          ]
+        },
+        {
+          "name": "Brown recluse",
+          "tier": 2,
+          "aliases": [
+            "brown recluse spider"
+          ]
+        },
+        {
+          "name": "Scorpions",
+          "tier": 2
+        },
+        {
+          "name": "Stinging nettle",
+          "tier": 2,
+          "aliases": [
+            "nettles"
+          ]
+        },
+        {
+          "name": "Cactus",
+          "tier": 2,
+          "aliases": [
+            "cacti",
+            "prickly pear",
+            "cholla"
+          ]
+        },
+        {
+          "name": "Wild hogs",
+          "tier": 2,
+          "aliases": [
+            "feral hogs",
+            "wild boar",
+            "feral pigs",
+            "hogs",
+            "wild pigs"
+          ]
+        },
+        {
+          "name": "Coyotes",
+          "tier": 2
+        },
+        {
+          "name": "Mountain lion",
+          "tier": 2,
+          "aliases": [
+            "cougar",
+            "puma",
+            "panther",
+            "mountain"
+          ]
+        },
+        {
+          "name": "Horse flies",
+          "tier": 2,
+          "aliases": [
+            "flies",
+            "biting flies"
+          ]
+        },
+        {
+          "name": "Deer flies",
+          "tier": 2
+        },
+        {
+          "name": "Raccoons",
+          "tier": 2,
+          "aliases": [
+            "rabid raccoon"
+          ]
+        },
+        {
+          "name": "Skunks",
+          "tier": 2
+        },
+        {
+          "name": "Geese",
+          "tier": 2,
+          "aliases": [
+            "goose",
+            "Canada geese"
+          ]
+        },
+        {
+          "name": "Moose",
+          "tier": 2
+        },
+        {
+          "name": "Horses",
+          "tier": 2
+        },
+        {
+          "name": "Birds",
+          "tier": 2,
+          "aliases": [
+            "nesting birds"
+          ]
+        },
+        {
+          "name": "Squirrels",
+          "tier": 3
+        },
+        {
+          "name": "Rabbits",
+          "tier": 3
+        },
+        {
+          "name": "Rodents",
+          "tier": 3,
+          "aliases": [
+            "rats",
+            "mice",
+            "mouse"
+          ]
+        },
+        {
+          "name": "Elk",
+          "tier": 3
+        },
+        {
+          "name": "Leeches",
+          "tier": 3
+        },
+        {
+          "name": "Coral snake",
+          "tier": 3
+        },
+        {
+          "name": "Javelina",
+          "tier": 3,
+          "aliases": [
+            "peccary"
+          ]
+        },
+        {
+          "name": "Wolves",
+          "tier": 3,
+          "aliases": [
+            "wolf"
+          ]
+        },
+        {
+          "name": "Porcupine",
+          "tier": 3
+        },
+        {
+          "name": "Bats",
+          "tier": 3
+        },
+        {
+          "name": "Kudzu",
+          "tier": 3
+        },
+        {
+          "name": "Burrs",
+          "tier": 3,
+          "aliases": [
+            "burs",
+            "sandburs",
+            "stickers",
+            "cockleburs",
+            "sandspurs",
+            "sticker burrs"
+          ]
+        },
+        {
+          "name": "Mesquite",
+          "tier": 3
+        },
+        {
+          "name": "Blackflies",
+          "tier": 3
+        },
+        {
+          "name": "No-see-ums",
+          "tier": 3,
+          "aliases": [
+            "sand flies",
+            "biting midges",
+            "noseeums",
+            "midges"
+          ]
+        },
+        {
+          "name": "Thistle",
+          "tier": 3
+        },
+        {
+          "name": "Bobcat",
+          "tier": 3
+        },
+        {
+          "name": "Beavers",
+          "tier": 3,
+          "aliases": [
+            "beaver dam"
+          ]
+        },
+        {
+          "name": "Africanized bees",
+          "tier": 3,
+          "aliases": [
+            "killer bees"
+          ]
+        },
+        {
+          "name": "Gnats",
+          "tier": 3
+        },
+        {
+          "name": "Gila monster",
+          "tier": 4
+        },
+        {
+          "name": "Multiflora rose",
+          "tier": 4
+        },
+        {
+          "name": "Devil's club",
+          "tier": 4
+        },
+        {
+          "name": "Giant hogweed",
+          "tier": 4,
+          "aliases": [
+            "hogweed"
+          ]
+        },
+        {
+          "name": "Wild parsnip",
+          "tier": 4
+        },
+        {
+          "name": "Poison hemlock",
+          "tier": 4,
+          "aliases": [
+            "hemlock"
+          ]
+        },
+        {
+          "name": "Sawgrass",
+          "tier": 4
+        },
+        {
+          "name": "Saw palmetto",
+          "tier": 4,
+          "aliases": [
+            "palmetto"
+          ]
+        },
+        {
+          "name": "Honey locust",
+          "tier": 4,
+          "aliases": [
+            "locust thorns",
+            "honey locust thorns"
+          ]
+        },
+        {
+          "name": "Snapping turtle",
+          "tier": 4
+        },
+        {
+          "name": "Groundhog holes",
+          "tier": 4,
+          "aliases": [
+            "groundhog",
+            "woodchuck",
+            "gopher holes",
+            "prairie dog holes",
+            "burrows"
+          ]
+        },
+        {
+          "name": "Armadillo",
+          "tier": 4
+        },
+        {
+          "name": "Tarantula",
+          "tier": 4
+        },
+        {
+          "name": "Lone star tick",
+          "tier": 4
+        },
+        {
+          "name": "Fleas",
+          "tier": 4
+        },
+        {
+          "name": "Catclaw",
+          "tier": 5,
+          "aliases": [
+            "catclaw acacia",
+            "wait-a-minute bush"
+          ]
+        },
+        {
+          "name": "Eagle nest",
+          "tier": 5,
+          "aliases": [
+            "bald eagle nest",
+            "bald eagle",
+            "eagle"
+          ]
+        },
+        {
+          "name": "Kissing bugs",
+          "tier": 5,
+          "aliases": [
+            "triatomine"
+          ]
+        },
+        {
+          "name": "Velvet ants",
+          "tier": 5,
+          "aliases": [
+            "cow killer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sur-reason-hire-surveyor",
+      "topic": "surveying",
+      "text": "Name a reason someone might hire a land surveyor",
+      "difficulty": "intro",
+      "fe": [
+        "surveying"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Buying a house",
+          "tier": 0,
+          "aliases": [
+            "buying a home",
+            "home purchase",
+            "real estate purchase",
+            "buying property",
+            "buying land",
+            "house closing",
+            "closing",
+            "purchasing property"
+          ]
+        },
+        {
+          "name": "Boundary dispute",
+          "tier": 0,
+          "aliases": [
+            "property line dispute",
+            "neighbor dispute",
+            "property dispute",
+            "dispute with neighbor",
+            "land dispute"
+          ]
+        },
+        {
+          "name": "Building a fence",
+          "tier": 0,
+          "aliases": [
+            "fence",
+            "fence line",
+            "installing a fence",
+            "fence installation",
+            "new fence",
+            "putting up a fence"
+          ]
+        },
+        {
+          "name": "Find property lines",
+          "tier": 0,
+          "aliases": [
+            "property lines",
+            "locate property line",
+            "boundary",
+            "find property corners",
+            "property corners",
+            "locate boundary",
+            "boundary location",
+            "where is my property line",
+            "property survey"
+          ]
+        },
+        {
+          "name": "Land development",
+          "tier": 1,
+          "aliases": [
+            "development",
+            "site development",
+            "developing land"
+          ]
+        },
+        {
+          "name": "Subdividing land",
+          "tier": 1,
+          "aliases": [
+            "subdivision",
+            "subdivide",
+            "lot split",
+            "split a lot",
+            "splitting property",
+            "land division",
+            "dividing land"
+          ]
+        },
+        {
+          "name": "Building a house",
+          "tier": 1,
+          "aliases": [
+            "new house",
+            "new home",
+            "building a home",
+            "house construction",
+            "new construction",
+            "build a house"
+          ]
+        },
+        {
+          "name": "Construction layout",
+          "tier": 1,
+          "aliases": [
+            "construction staking",
+            "staking",
+            "layout",
+            "stakeout",
+            "building layout"
+          ]
+        },
+        {
+          "name": "Mortgage requirement",
+          "tier": 1,
+          "aliases": [
+            "mortgage",
+            "lender requirement",
+            "bank requirement",
+            "refinance",
+            "refinancing",
+            "loan",
+            "mortgage survey"
+          ]
+        },
+        {
+          "name": "Title insurance",
+          "tier": 1,
+          "aliases": [
+            "title insurance requirement",
+            "title"
+          ]
+        },
+        {
+          "name": "Flood elevation certificate",
+          "tier": 1,
+          "aliases": [
+            "elevation certificate",
+            "flood zone",
+            "FEMA elevation certificate",
+            "flood insurance",
+            "flood zone determination",
+            "LOMA",
+            "letter of map amendment"
+          ]
+        },
+        {
+          "name": "Topographic survey",
+          "tier": 1,
+          "aliases": [
+            "topo",
+            "topo survey",
+            "site design",
+            "engineering design",
+            "grading plan",
+            "site plan",
+            "topography"
+          ]
+        },
+        {
+          "name": "Building permit",
+          "tier": 1,
+          "aliases": [
+            "permit",
+            "permit application",
+            "permitting"
+          ]
+        },
+        {
+          "name": "Easement",
+          "tier": 1,
+          "aliases": [
+            "easement location",
+            "utility easement",
+            "access easement"
+          ]
+        },
+        {
+          "name": "Encroachment",
+          "tier": 1,
+          "aliases": [
+            "neighbor's encroachment"
+          ]
+        },
+        {
+          "name": "Selling a house",
+          "tier": 1,
+          "aliases": [
+            "selling",
+            "sale",
+            "selling property",
+            "selling land",
+            "selling a home"
+          ]
+        },
+        {
+          "name": "Adding a pool",
+          "tier": 2,
+          "aliases": [
+            "pool",
+            "swimming pool",
+            "in-ground pool",
+            "new pool"
+          ]
+        },
+        {
+          "name": "Home addition",
+          "tier": 2,
+          "aliases": [
+            "addition",
+            "room addition",
+            "building an addition"
+          ]
+        },
+        {
+          "name": "Setback compliance",
+          "tier": 2,
+          "aliases": [
+            "setbacks",
+            "zoning setback",
+            "zoning compliance",
+            "zoning"
+          ]
+        },
+        {
+          "name": "ALTA survey",
+          "tier": 2,
+          "aliases": [
+            "ALTA",
+            "commercial purchase",
+            "commercial property",
+            "commercial real estate"
+          ]
+        },
+        {
+          "name": "Lot line adjustment",
+          "tier": 2,
+          "aliases": [
+            "boundary line adjustment",
+            "lot line change"
+          ]
+        },
+        {
+          "name": "Foundation survey",
+          "tier": 2,
+          "aliases": [
+            "foundation location",
+            "form survey",
+            "foundation certification",
+            "foundation"
+          ]
+        },
+        {
+          "name": "As-built survey",
+          "tier": 2,
+          "aliases": [
+            "as-builts",
+            "final survey"
+          ]
+        },
+        {
+          "name": "Legal description",
+          "tier": 2,
+          "aliases": [
+            "write legal description",
+            "new legal description",
+            "deed description",
+            "deed",
+            "metes and bounds description"
+          ]
+        },
+        {
+          "name": "Road design",
+          "tier": 2,
+          "aliases": [
+            "highway project",
+            "road project",
+            "route survey",
+            "road construction"
+          ]
+        },
+        {
+          "name": "Missing corner pins",
+          "tier": 2,
+          "aliases": [
+            "missing pins",
+            "lost corner",
+            "find iron pins",
+            "corner restoration",
+            "replace corner monuments",
+            "property pins",
+            "iron pins",
+            "corner pins"
+          ]
+        },
+        {
+          "name": "Determining acreage",
+          "tier": 2,
+          "aliases": [
+            "acreage",
+            "how many acres",
+            "land area",
+            "area calculation",
+            "acres"
+          ]
+        },
+        {
+          "name": "Driveway",
+          "tier": 2,
+          "aliases": [
+            "new driveway",
+            "driveway installation"
+          ]
+        },
+        {
+          "name": "Septic system",
+          "tier": 2,
+          "aliases": [
+            "septic",
+            "septic design",
+            "septic permit"
+          ]
+        },
+        {
+          "name": "Estate settlement",
+          "tier": 3,
+          "aliases": [
+            "inheritance",
+            "estate division",
+            "dividing an estate",
+            "heirs",
+            "estate"
+          ]
+        },
+        {
+          "name": "Adverse possession claim",
+          "tier": 3,
+          "aliases": [
+            "adverse possession",
+            "squatter"
+          ]
+        },
+        {
+          "name": "Quiet title action",
+          "tier": 3,
+          "aliases": [
+            "quiet title",
+            "quiet title lawsuit"
+          ]
+        },
+        {
+          "name": "Wetland delineation",
+          "tier": 3,
+          "aliases": [
+            "wetlands",
+            "wetland survey"
+          ]
+        },
+        {
+          "name": "Timber harvest",
+          "tier": 3,
+          "aliases": [
+            "logging",
+            "timber sale",
+            "cutting timber",
+            "timber"
+          ]
+        },
+        {
+          "name": "Stockpile volume",
+          "tier": 3,
+          "aliases": [
+            "stockpile",
+            "volume calculation",
+            "earthwork quantities",
+            "cut and fill quantities",
+            "volumes"
+          ]
+        },
+        {
+          "name": "Right-of-way acquisition",
+          "tier": 3,
+          "aliases": [
+            "right of way",
+            "ROW acquisition",
+            "eminent domain",
+            "condemnation"
+          ]
+        },
+        {
+          "name": "Utility mapping",
+          "tier": 3,
+          "aliases": [
+            "utilities",
+            "utility survey",
+            "utility locating",
+            "SUE",
+            "subsurface utility engineering"
+          ]
+        },
+        {
+          "name": "Deformation monitoring",
+          "tier": 3,
+          "aliases": [
+            "settlement monitoring",
+            "monitoring",
+            "structural monitoring",
+            "dam monitoring"
+          ]
+        },
+        {
+          "name": "Expert witness",
+          "tier": 3,
+          "aliases": [
+            "litigation",
+            "lawsuit",
+            "court case",
+            "court testimony"
+          ]
+        },
+        {
+          "name": "Shed placement",
+          "tier": 3,
+          "aliases": [
+            "shed",
+            "garage",
+            "barn",
+            "detached garage",
+            "outbuilding"
+          ]
+        },
+        {
+          "name": "Retaining wall",
+          "tier": 3
+        },
+        {
+          "name": "Tree on the property line",
+          "tier": 3,
+          "aliases": [
+            "cutting a tree",
+            "tree removal",
+            "boundary tree"
+          ]
+        },
+        {
+          "name": "Condominium plat",
+          "tier": 4,
+          "aliases": [
+            "condo",
+            "condo plat",
+            "condominium"
+          ]
+        },
+        {
+          "name": "Annexation",
+          "tier": 4,
+          "aliases": [
+            "annexation map"
+          ]
+        },
+        {
+          "name": "Well staking",
+          "tier": 4,
+          "aliases": [
+            "oil well staking",
+            "well location plat",
+            "well site survey",
+            "oil well",
+            "gas well"
+          ]
+        },
+        {
+          "name": "Solar or wind farm layout",
+          "tier": 4,
+          "aliases": [
+            "solar farm",
+            "solar project",
+            "wind farm"
+          ]
+        },
+        {
+          "name": "Pipeline route",
+          "tier": 4,
+          "aliases": [
+            "pipeline",
+            "pipeline survey"
+          ]
+        },
+        {
+          "name": "Dock or seawall",
+          "tier": 4,
+          "aliases": [
+            "dock",
+            "seawall",
+            "pier",
+            "bulkhead"
+          ]
+        },
+        {
+          "name": "Property tax dispute",
+          "tier": 4,
+          "aliases": [
+            "property tax",
+            "tax assessment",
+            "tax appeal",
+            "taxes"
+          ]
+        },
+        {
+          "name": "Laser scanning a building",
+          "tier": 4,
+          "aliases": [
+            "laser scanning",
+            "scan to BIM",
+            "building scan",
+            "existing conditions survey"
+          ]
+        },
+        {
+          "name": "Mineral rights",
+          "tier": 4,
+          "aliases": [
+            "mineral lease",
+            "oil and gas lease"
+          ]
+        },
+        {
+          "name": "Cemetery mapping",
+          "tier": 5,
+          "aliases": [
+            "cemetery",
+            "grave locations",
+            "cemetery plots"
+          ]
+        },
+        {
+          "name": "Airport obstruction survey",
+          "tier": 5,
+          "aliases": [
+            "FAA survey",
+            "obstruction survey",
+            "airport survey",
+            "FAA 1A certificate"
+          ]
+        },
+        {
+          "name": "Riparian boundary",
+          "tier": 5,
+          "aliases": [
+            "water boundary",
+            "accretion",
+            "avulsion",
+            "shoreline boundary"
+          ]
         }
       ]
     }

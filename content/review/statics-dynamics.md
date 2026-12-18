@@ -105,3 +105,15 @@ Skeptical-PE review of the 4 round-2 draft prompts in content/drafts/statics-dyn
   - Alias cut: "KERS" on Flywheel. Most F1 KERS units stored energy electrically in batteries or supercapacitors, not in a flywheel.
   - Added aliases "counterweight", "elevator counterweight", "bascule counterweight" and "gravitational potential energy" to Raised weight. A bare "counterweight" used to land on Trebuchet counterweight. "battery", "capacitor" and "heat" correctly score nothing.
 - Owner, at merge: restored "moment" as an alias of Moment of a force on sta-vector-quantity. Moment is a vector and the answer most players type; "moment of inertia" scoring it is the lesser error.
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 31 (4 new drafts, 27 existing prompts with added answers/aliases; 41 added answers, 36 alias additions). Prompts cut: 2 drafts. Answers cut: 1. Aliases cut: 5. Retiers: 0.
+
+- Draft cut: sta-vehicle-dynamics ("Name a vehicle whose motion you could analyze in dynamics"). Any vehicle qualifies, so it is a generic "name a vehicle" list; the dynamics angle is only in the wording.
+- Draft cut: sta-bounces ("Name something that bounces"). Mostly a list of sports balls; trivia without an engineering angle.
+- sta-uses-counterweight: cut Grandfather clock. Its weights drive the movement; they are not counterweights.
+- sta-type-support-connection-statics: alias "cantilever end" cut from Fixed support (the free tip is also a cantilever end).
+- sta-frame-machine-analyze-statics: alias "hedge trimmer" cut from Pruning shears (a powered tool, not the hand linkage).
+- sta-vector-operation-trig-rule-geometric: aliases "slope" and "slope ratio" cut from Similar triangles (a slope is not the similar-triangles rule; bare word too generic). "rise over run" kept.
+- sta-friction-concept-problem: alias "box" cut from Pushing a crate (too generic a lone word).
+- Checked and kept: Crackle (fifth derivative of position, after snap), Stone (14 lb), m=2j-3 determinacy alias, Golden Gate stiffening truss, volt-ampere as apparent power, steelyard, shadoof, Falkirk Wheel, mass balance, locomotive wheel counterweights.

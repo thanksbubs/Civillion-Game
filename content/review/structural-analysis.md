@@ -95,3 +95,24 @@ Skeptical-PE review of the 4 round-2 draft prompts in `content/drafts/structural
 - `ana-works-in-compression`: 1 cut / 0 retiers / 0 added. Cut "Prestressed girder": a girder works in flexure; precompression is a design trick, not "works mainly in compression". Kept "chair"/"stool" aliases on Table leg (they partial-match through "chair leg" anyway, and the sweep needs them as aliases).
 - `ana-reduce-building-sway`: 0 cuts / 0 retiers / 1 added (Increase lateral stiffness T2: "stiffness", "make it stiffer" scored nothing). Dropped redundant alias "fuses".
 - `ana-modeling-mistake`: 0 cuts / 0 retiers / 0 added. Dropped redundant aliases "wrong load", "typos", "bugs". Checked the DAM note (0.8 on EI and EA, tau-b on EI; AISC 360 C2.3).
+
+## Review: round 3 additions (2026-12-18)
+Skeptical-PE review of the round-3 additions: 32 existing prompts with added answers/aliases (182 answers, 251 aliases kept) and the 4 draft prompts in `content/drafts/structural-analysis.json`. Counts: 36 prompts reviewed, 19 answers cut, 1 retier, 1 answer added, 16 aliases cut, 1 draft note fixed. All 4 drafts kept.
+- `ana-structural-form`: cut Pyramid (a shape, not a load-carrying classification).
+- `ana-truss-type`: cut Tied arch truss (a tied arch is not a truss; arch trusses are already Bowstring and Burr arch). Box truss: cut aliases "triangular truss", "tri truss" (a different cross-section).
+- `ana-indeterminate-cause`: cut Camber (the stress-free fabricated shape; misfit is Fabrication error) and Residual stress (self-equilibrating in the section, present in determinate members too; not a redundancy effect).
+- `ana-person-method`: cut Young and Poisson again (earlier ruling: material constants, not methods, theorems or diagrams).
+- `ana-matrix-term`: cut alias "minor" on Cofactor (minor and cofactor differ by sign) and "orthonormal", "orthonormal basis" on Unit vector (not the same thing; Basis is its own answer).
+- `ana-fea-term`: cut alias "stress concentration" on Stress singularity (finite vs infinite stress); added Stress concentration T2 as its own answer (aliases stress raiser, hot spot).
+- `ana-nonlinearity-source`: cut Nonlinear damping (duplicates Nonlinear dampers) and Shrinkage (an imposed strain, handled linearly); cut alias "viscoelastic" on Nonlinear dampers (VE dampers are usually modeled as linear).
+- `ana-progressive-collapse` / Hat truss: cut alias "transfer truss" (a different element).
+- `ana-cantilever-real-world`: cut Dock (docks and piers sit on piles), Towel bar (supported at both ends), Coat rack (duplicates Coat hook; "coat hanger" is not a cantilever). Cut aliases "beam" on Cantilever beam (most beams are not cantilevers), "table" on Desk, and "flag" on Mast (it sent "flag" to Mast T3 instead of Flagpole T0).
+- `ana-vibration-source-control` / Inertia base: cut aliases "housekeeping pad", "concrete pad" (a housekeeping pad is not an isolated inertia base).
+- `ana-structural-software`: cut Civil 3D, SketchUp, Navisworks, Bluebeam (not structural analysis or design software) and GeoStudio, Slide2 (slope stability and seepage). Kept MicroStation (drafting, on a par with AutoCAD already on the list), PLAXIS and FLAC (used for soil-structure interaction), Inventor, CATIA, SolidWorks (built-in FEA).
+- `ana-works-in-tension`: cut alias "bow" on Bowstring again (the bow is in bending; earlier ruling) and "pulley" on Winch cable (the sheave is not the tension member; "pulley rope" stays).
+- `ana-reduce-building-sway`: cut Seismic joint (prevents pounding, does not reduce sway) and Ductile detailing (adds ductility, not stiffness or damping). Retier Add mass 2→3 with a note: it cuts wind-induced accelerations, but adds seismic force.
+- Draft `ana-failure-cause` / Aeroelastic flutter: cut alias "galloping" (a different aeroelastic instability).
+- Draft `ana-reanalysis-reason` / Building recertification: note fixed. Miami-Dade and Broward had 40-year recertification long before 2021; Florida made milestone inspections statewide after Champlain Towers South.
+- Draft `ana-model-input`: no "Young's modulus" alias needed ("young's modulus" already partial-matches Modulus of elasticity; an alias would make bare "young" a sweep hit that cannot be allow-listed until the draft merges). No `young|ana-model-input` entry was in content/sweep-allow.json.
+
+Checked and kept: Hyatt Regency walkway (note correct: the changed hanger-rod detail doubled the load on the fourth-floor box-beam connection), Whipple 1847, Galileo 1638, Prestress relaxation and Elastic shortening (change hyperstatic forces in restrained PT frames), Golden Gate Bridge, Kinetic energy and External work (on a par with Strain energy), seismology terms (magnitude, intensity, epicenter, hypocenter) on the seismic-term prompt, hsx as story height, the FEA, model-check and modeling-mistake additions. Draft arch types checked: strainer (scissor) arches at Wells, Marsh rainbow arch, network arch.

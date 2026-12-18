@@ -151,7 +151,8 @@
           "name": "Baseflow",
           "tier": 3,
           "aliases": [
-            "groundwater discharge"
+            "groundwater discharge",
+            "aquifer discharge"
           ]
         },
         {
@@ -309,6 +310,15 @@
             "water storage",
             "surface storage",
             "ocean storage"
+          ]
+        },
+        {
+          "name": "Soil moisture storage",
+          "tier": 3,
+          "aliases": [
+            "soil moisture",
+            "soil water storage",
+            "soil storage"
           ]
         }
       ]
@@ -673,7 +683,8 @@
           "name": "Subsurface dam",
           "tier": 5,
           "aliases": [
-            "groundwater dam"
+            "groundwater dam",
+            "underground dam"
           ],
           "note": "A cutoff wall below ground that holds back groundwater."
         },
@@ -727,6 +738,13 @@
         {
           "name": "Ice dam",
           "tier": 5
+        },
+        {
+          "name": "Concrete dam",
+          "tier": 1,
+          "aliases": [
+            "concrete"
+          ]
         }
       ]
     },
@@ -1057,6 +1075,20 @@
             "dual porosity",
             "double porosity"
           ]
+        },
+        {
+          "name": "Shallow aquifer",
+          "tier": 3,
+          "aliases": [
+            "near-surface aquifer"
+          ]
+        },
+        {
+          "name": "Deep aquifer",
+          "tier": 3,
+          "aliases": [
+            "deep confined aquifer"
+          ]
         }
       ]
     },
@@ -1180,7 +1212,9 @@
             "tree filter",
             "tree trench",
             "stormwater tree trench",
-            "tree pit"
+            "tree pit",
+            "Silva Cell",
+            "soil cell"
           ]
         },
         {
@@ -1370,7 +1404,8 @@
           "tier": 4,
           "aliases": [
             "media filter",
-            "cartridge media filter"
+            "cartridge media filter",
+            "StormFilter"
           ]
         },
         {
@@ -1529,6 +1564,39 @@
             "alum"
           ],
           "note": "Dosing storm sewers with alum to precipitate phosphorus."
+        },
+        {
+          "name": "Check dam",
+          "tier": 2,
+          "aliases": [
+            "rock check dam"
+          ]
+        },
+        {
+          "name": "Outlet protection",
+          "tier": 3,
+          "aliases": [
+            "riprap",
+            "riprap apron",
+            "outlet riprap"
+          ]
+        },
+        {
+          "name": "Sediment forebay",
+          "tier": 3,
+          "aliases": [
+            "forebay",
+            "pretreatment forebay"
+          ]
+        },
+        {
+          "name": "Manufactured treatment device",
+          "tier": 4,
+          "aliases": [
+            "MTD",
+            "proprietary device",
+            "proprietary BMP"
+          ]
         }
       ]
     },
@@ -1952,6 +2020,23 @@
         {
           "name": "Salvaged water",
           "tier": 5
+        },
+        {
+          "name": "Navigation servitude",
+          "tier": 5,
+          "aliases": [
+            "navigational servitude"
+          ],
+          "note": "Federal power over navigable waters that can override private rights without compensation."
+        },
+        {
+          "name": "Usufructuary right",
+          "tier": 5,
+          "aliases": [
+            "usufructuary",
+            "usufruct"
+          ],
+          "note": "A water right is a right to use water, not to own it."
         }
       ]
     },
@@ -2053,7 +2138,10 @@
             "NWS standard gauge",
             "standard gauge",
             "standard gage",
-            "8 inch gauge"
+            "8 inch gauge",
+            "measuring cylinder",
+            "graduated cylinder",
+            "measuring tube"
           ]
         },
         {
@@ -2199,7 +2287,9 @@
           "aliases": [
             "MPE",
             "radar-gauge merging",
-            "Stage IV"
+            "Stage IV",
+            "MRMS",
+            "Multi-Radar Multi-Sensor"
           ],
           "note": "Radar estimates bias-corrected with gauges."
         },
@@ -2271,7 +2361,8 @@
           "aliases": [
             "DAD analysis",
             "DAD curves",
-            "depth area duration"
+            "depth area duration",
+            "DAD"
           ],
           "note": "Maximum average depth over areas and durations for a storm."
         },
@@ -2312,6 +2403,30 @@
         {
           "name": "Present weather sensor",
           "tier": 5
+        },
+        {
+          "name": "Weather station",
+          "tier": 2,
+          "aliases": [
+            "met station",
+            "meteorological station",
+            "climate station"
+          ]
+        },
+        {
+          "name": "Hydrometeorological reports",
+          "tier": 4,
+          "aliases": [
+            "HMR",
+            "HMR 51",
+            "HMR 52"
+          ],
+          "note": "NWS reports used to estimate probable maximum precipitation."
+        },
+        {
+          "name": "Daymet",
+          "tier": 5,
+          "note": "Gridded daily weather dataset for North America."
         }
       ]
     },
@@ -2753,6 +2868,29 @@
             "BDF"
           ],
           "note": "USGS urban regression index of drainage development (0 to 12)."
+        },
+        {
+          "name": "Subbasins",
+          "tier": 3,
+          "aliases": [
+            "subwatershed",
+            "subcatchment"
+          ]
+        },
+        {
+          "name": "Hydrologic unit code",
+          "tier": 3,
+          "aliases": [
+            "HUC",
+            "HUC-12",
+            "HUC 8",
+            "hydrologic unit"
+          ]
+        },
+        {
+          "name": "Texture ratio",
+          "tier": 5,
+          "note": "Number of contour crenulations divided by basin perimeter."
         }
       ]
     },
@@ -2824,7 +2962,9 @@
           "aliases": [
             "regional regression equations",
             "regression equations",
-            "StreamStats"
+            "StreamStats",
+            "USGS",
+            "USGS method"
           ]
         },
         {
@@ -2854,7 +2994,9 @@
             "LP3",
             "Gumbel method",
             "log pearson type 3",
-            "LPIII"
+            "LPIII",
+            "statistical method",
+            "statistical analysis"
           ]
         },
         {
@@ -3112,12 +3254,80 @@
           "tier": 5,
           "aliases": [
             "GIUH",
-            "geomorphologic instantaneous unit hydrograph"
+            "geomorphologic instantaneous unit hydrograph",
+            "geomorphic",
+            "geomorphic unit hydrograph"
           ]
         },
         {
           "name": "HydroCAD",
           "tier": 3
+        },
+        {
+          "name": "Nash unit hydrograph",
+          "tier": 5,
+          "aliases": [
+            "Nash",
+            "Nash cascade",
+            "Nash model"
+          ]
+        },
+        {
+          "name": "Dickens formula",
+          "tier": 5,
+          "aliases": [
+            "Dickens"
+          ],
+          "note": "Empirical peak flood formula from India: Q = C A^(3/4)."
+        },
+        {
+          "name": "Ryves formula",
+          "tier": 5,
+          "aliases": [
+            "Ryves"
+          ],
+          "note": "Empirical peak flood formula from South India: Q = C A^(2/3)."
+        },
+        {
+          "name": "Inglis formula",
+          "tier": 5,
+          "aliases": [
+            "Inglis"
+          ],
+          "note": "Empirical peak flood formula for fan-shaped catchments."
+        },
+        {
+          "name": "Empirical formulas",
+          "tier": 3,
+          "aliases": [
+            "empirical equations",
+            "empirical method"
+          ]
+        },
+        {
+          "name": "PondPack",
+          "tier": 4,
+          "aliases": [
+            "Bentley PondPack"
+          ]
+        },
+        {
+          "name": "WMS",
+          "tier": 4,
+          "aliases": [
+            "Watershed Modeling System"
+          ]
+        },
+        {
+          "name": "GSSHA",
+          "tier": 5,
+          "aliases": [
+            "Gridded Surface Subsurface Hydrologic Analysis"
+          ]
+        },
+        {
+          "name": "MIKE SHE",
+          "tier": 5
         }
       ]
     },
@@ -3525,6 +3735,22 @@
           "aliases": [
             "Cp"
           ]
+        },
+        {
+          "name": "Gamma unit hydrograph",
+          "tier": 5,
+          "aliases": [
+            "gamma",
+            "gamma distribution unit hydrograph"
+          ]
+        },
+        {
+          "name": "Time invariance",
+          "tier": 4,
+          "aliases": [
+            "time-invariant",
+            "time invariance assumption"
+          ]
         }
       ]
     },
@@ -3602,7 +3828,8 @@
             "initial/constant",
             "initial and uniform loss",
             "uniform loss rate",
-            "constant loss"
+            "constant loss",
+            "ULR"
           ]
         },
         {
@@ -3687,7 +3914,8 @@
           "aliases": [
             "disc infiltrometer",
             "tension disc infiltrometer",
-            "mini disk infiltrometer"
+            "mini disk infiltrometer",
+            "minidisk"
           ]
         },
         {
@@ -3861,6 +4089,16 @@
         {
           "name": "Hood infiltrometer",
           "tier": 5
+        },
+        {
+          "name": "Evapotranspiration loss",
+          "tier": 4,
+          "aliases": [
+            "evapotranspiration",
+            "evaporation",
+            "ET loss",
+            "evaporation loss"
+          ]
         }
       ]
     },
@@ -3882,7 +4120,8 @@
             "pan evaporation",
             "Class A evaporation pan",
             "pan",
-            "US Weather Bureau pan"
+            "US Weather Bureau pan",
+            "evaporation tank"
           ]
         },
         {
@@ -3893,14 +4132,19 @@
             "FAO Penman-Monteith",
             "FAO-56",
             "ASCE standardized Penman-Monteith",
-            "ASCE standardized"
+            "ASCE standardized",
+            "reference ET",
+            "ETo",
+            "reference evapotranspiration"
           ]
         },
         {
           "name": "Penman equation",
           "tier": 1,
           "aliases": [
-            "Penman"
+            "Penman",
+            "combination method",
+            "combination equation"
           ]
         },
         {
@@ -4059,7 +4303,10 @@
             "OpenET",
             "remote sensing",
             "satellite",
-            "satellite imagery"
+            "satellite imagery",
+            "MODIS",
+            "MODIS ET",
+            "Landsat ET"
           ],
           "note": "Satellite energy-balance mapping of ET."
         },
@@ -4113,7 +4360,9 @@
           "tier": 5,
           "aliases": [
             "sap flow sensor",
-            "heat pulse"
+            "heat pulse",
+            "stem flow gauge",
+            "sap flow gauge"
           ],
           "note": "Measures transpiration in individual plants."
         },
@@ -4219,6 +4468,24 @@
         {
           "name": "AgriMet",
           "tier": 5
+        },
+        {
+          "name": "Porometer",
+          "tier": 5,
+          "aliases": [
+            "leaf porometer",
+            "stomatal conductance"
+          ],
+          "note": "Measures leaf stomatal conductance for transpiration."
+        },
+        {
+          "name": "Chamber method",
+          "tier": 5,
+          "aliases": [
+            "closed chamber",
+            "ET chamber",
+            "chamber"
+          ]
         }
       ]
     },
@@ -4249,7 +4516,10 @@
             "1% annual chance flood",
             "hundred-year flood",
             "100-yr",
-            "100 yr flood"
+            "100 yr flood",
+            "1 in 100",
+            "1-in-100 year flood",
+            "one hundred year flood"
           ]
         },
         {
@@ -4383,7 +4653,9 @@
           "name": "Flood frequency curve",
           "tier": 2,
           "aliases": [
-            "frequency curve"
+            "frequency curve",
+            "flood frequency analysis",
+            "FFA"
           ]
         },
         {
@@ -4837,7 +5109,10 @@
           "name": "No-rise certificate",
           "tier": 5,
           "aliases": [
-            "no rise certification"
+            "no rise certification",
+            "no rise",
+            "zero rise",
+            "no-rise analysis"
           ],
           "note": "Engineer's certification that floodway work causes no increase in BFE."
         },
@@ -4907,6 +5182,95 @@
         {
           "name": "Weibull distribution",
           "tier": 5
+        },
+        {
+          "name": "Zone V",
+          "tier": 4,
+          "aliases": [
+            "V zone"
+          ]
+        },
+        {
+          "name": "Coastal A Zone",
+          "tier": 5,
+          "aliases": [
+            "CAZ"
+          ],
+          "note": "Area landward of a V zone with 1.5 to 3 ft breaking waves."
+        },
+        {
+          "name": "LiMWA",
+          "tier": 5,
+          "aliases": [
+            "limit of moderate wave action"
+          ],
+          "note": "FEMA line marking the landward edge of the Coastal A Zone."
+        },
+        {
+          "name": "Substantial improvement",
+          "tier": 4,
+          "aliases": [
+            "50 percent rule"
+          ]
+        },
+        {
+          "name": "Substantial damage",
+          "tier": 4
+        },
+        {
+          "name": "Elevation certificate",
+          "tier": 3,
+          "aliases": [
+            "EC",
+            "FEMA elevation certificate"
+          ]
+        },
+        {
+          "name": "Community Rating System",
+          "tier": 4,
+          "aliases": [
+            "CRS"
+          ]
+        },
+        {
+          "name": "Design flood",
+          "tier": 2,
+          "aliases": [
+            "design flood event"
+          ]
+        },
+        {
+          "name": "Flood categories",
+          "tier": 4,
+          "aliases": [
+            "minor flood",
+            "moderate flood",
+            "major flood",
+            "minor flood stage",
+            "major flood stage",
+            "action stage"
+          ]
+        },
+        {
+          "name": "Flash flood",
+          "tier": 2,
+          "aliases": [
+            "flash flooding"
+          ]
+        },
+        {
+          "name": "Risk Rating 2.0",
+          "tier": 4,
+          "aliases": [
+            "Risk Rating 2"
+          ]
+        },
+        {
+          "name": "Flood zone",
+          "tier": 1,
+          "aliases": [
+            "FEMA flood zone"
+          ]
         }
       ]
     },
@@ -5175,7 +5539,8 @@
           "tier": 3,
           "aliases": [
             "type curve",
-            "Theis type curve"
+            "Theis type curve",
+            "match point"
           ]
         },
         {
@@ -5203,7 +5568,8 @@
           "tier": 3,
           "aliases": [
             "anisotropy ratio",
-            "Kx/Ky"
+            "Kx/Ky",
+            "Kh/Kv"
           ]
         },
         {
@@ -5458,6 +5824,13 @@
         {
           "name": "Upconing",
           "tier": 5
+        },
+        {
+          "name": "Well yield",
+          "tier": 2,
+          "aliases": [
+            "well capacity"
+          ]
         }
       ]
     },
@@ -5510,7 +5883,8 @@
           "aliases": [
             "flood storage",
             "flood pool",
-            "flood control pool"
+            "flood control pool",
+            "exclusive flood control"
           ]
         },
         {
@@ -5594,7 +5968,10 @@
             "elevation-storage curve",
             "area-capacity curve",
             "storage curve",
-            "elevation-area-capacity"
+            "elevation-area-capacity",
+            "elevation storage",
+            "storage-elevation curve",
+            "elevation-capacity curve"
           ]
         },
         {
@@ -5722,7 +6099,9 @@
           "aliases": [
             "K and X",
             "Muskingum K",
-            "Muskingum X"
+            "Muskingum X",
+            "K",
+            "X"
           ]
         },
         {
@@ -5958,6 +6337,67 @@
             "empirical area-reduction method"
           ],
           "note": "Borland and Miller method for distributing reservoir sediment."
+        },
+        {
+          "name": "Top of dam",
+          "tier": 2,
+          "aliases": [
+            "dam crest",
+            "crest of dam",
+            "top of dam elevation"
+          ]
+        },
+        {
+          "name": "Total storage",
+          "tier": 2,
+          "aliases": [
+            "total capacity",
+            "gross storage",
+            "total reservoir capacity"
+          ]
+        },
+        {
+          "name": "Probable maximum flood",
+          "tier": 3,
+          "aliases": [
+            "PMF"
+          ]
+        },
+        {
+          "name": "Courant number",
+          "tier": 4,
+          "aliases": [
+            "Courant",
+            "CFL",
+            "CFL condition"
+          ]
+        },
+        {
+          "name": "Runge-Kutta method",
+          "tier": 5,
+          "aliases": [
+            "Runge-Kutta",
+            "RK4"
+          ]
+        },
+        {
+          "name": "Carryover storage",
+          "tier": 4
+        },
+        {
+          "name": "Buffer zone",
+          "tier": 5,
+          "aliases": [
+            "buffer pool"
+          ],
+          "note": "Reservoir zone where releases are reduced to protect supply."
+        },
+        {
+          "name": "HEC-HMS",
+          "tier": 3,
+          "aliases": [
+            "HMS"
+          ]
         }
       ]
     },
@@ -6040,7 +6480,9 @@
           "name": "Stilling basin",
           "tier": 2,
           "aliases": [
-            "hydraulic jump basin"
+            "hydraulic jump basin",
+            "USBR basin",
+            "USBR stilling basin"
           ]
         },
         {
@@ -6131,7 +6573,8 @@
           "tier": 3,
           "aliases": [
             "low-level outlet",
-            "bottom outlet"
+            "bottom outlet",
+            "outlet structure"
           ]
         },
         {
@@ -6203,7 +6646,9 @@
           "tier": 3,
           "aliases": [
             "gate chamber",
-            "gate shaft"
+            "gate shaft",
+            "gate tower",
+            "valve house"
           ]
         },
         {
@@ -6512,6 +6957,43 @@
           "aliases": [
             "Creager"
           ]
+        },
+        {
+          "name": "Anti-seep collar",
+          "tier": 4,
+          "aliases": [
+            "seepage collar"
+          ]
+        },
+        {
+          "name": "Filter diaphragm",
+          "tier": 4,
+          "aliases": [
+            "filter collar"
+          ]
+        },
+        {
+          "name": "Spillway crest",
+          "tier": 2,
+          "aliases": [
+            "crest"
+          ]
+        },
+        {
+          "name": "Rock-cut spillway",
+          "tier": 4,
+          "aliases": [
+            "rock spillway",
+            "unlined rock spillway"
+          ]
+        },
+        {
+          "name": "Selective withdrawal",
+          "tier": 4,
+          "aliases": [
+            "multi-level intake",
+            "selective withdrawal structure"
+          ]
         }
       ]
     },
@@ -6531,7 +7013,8 @@
           "aliases": [
             "outlet control structure",
             "control structure",
-            "outlet"
+            "outlet",
+            "multi-stage outlet"
           ]
         },
         {
@@ -6640,7 +7123,9 @@
           "name": "Side slopes",
           "tier": 2,
           "aliases": [
-            "pond side slopes"
+            "pond side slopes",
+            "bank",
+            "pond bank"
           ]
         },
         {
@@ -6800,7 +7285,8 @@
           "aliases": [
             "wetland plants",
             "plantings",
-            "vegetation"
+            "vegetation",
+            "landscaping"
           ]
         },
         {
@@ -6816,7 +7302,8 @@
           "aliases": [
             "crest",
             "top of embankment",
-            "top of berm"
+            "top of berm",
+            "top of bank"
           ]
         },
         {
@@ -6824,7 +7311,8 @@
           "tier": 4,
           "aliases": [
             "drain valve",
-            "drawdown valve"
+            "drawdown valve",
+            "drawdown device"
           ],
           "note": "Lets the permanent pool be drained for maintenance."
         },
@@ -7000,6 +7488,14 @@
           "aliases": [
             "sediment depth marker"
           ]
+        },
+        {
+          "name": "Channel protection volume",
+          "tier": 4,
+          "aliases": [
+            "CPv",
+            "channel protection storage"
+          ]
         }
       ]
     },
@@ -7156,7 +7652,8 @@
             "swale",
             "grass channel",
             "temporary swale",
-            "vegetated swale"
+            "vegetated swale",
+            "grassed waterway"
           ]
         },
         {
@@ -7194,7 +7691,8 @@
           "tier": 3,
           "aliases": [
             "sediment bag",
-            "filter bag"
+            "filter bag",
+            "Dirtbag"
           ]
         },
         {
@@ -7211,7 +7709,8 @@
           "tier": 3,
           "aliases": [
             "PAM",
-            "flocculant"
+            "flocculant",
+            "polymer"
           ],
           "note": "Flocculant applied to soil or water to settle fine particles."
         },
@@ -7289,7 +7788,8 @@
           "name": "Lined channel",
           "tier": 3,
           "aliases": [
-            "lined ditch"
+            "lined ditch",
+            "channel lining"
           ]
         },
         {
@@ -7345,7 +7845,9 @@
           "name": "Dust control",
           "tier": 4,
           "aliases": [
-            "dust suppression"
+            "dust suppression",
+            "water truck",
+            "watering"
           ]
         },
         {
@@ -7505,6 +8007,29 @@
           "aliases": [
             "fascines"
           ]
+        },
+        {
+          "name": "SWPPP",
+          "tier": 2,
+          "aliases": [
+            "stormwater pollution prevention plan"
+          ]
+        },
+        {
+          "name": "Compost filter berm",
+          "tier": 4,
+          "aliases": [
+            "compost berm",
+            "filter berm"
+          ]
+        },
+        {
+          "name": "Temporary stream crossing",
+          "tier": 3,
+          "aliases": [
+            "stream crossing",
+            "temporary crossing"
+          ]
         }
       ]
     },
@@ -7658,7 +8183,9 @@
           "aliases": [
             "D50",
             "median grain size",
-            "particle size"
+            "particle size",
+            "D84",
+            "median diameter"
           ]
         },
         {
@@ -7876,7 +8403,8 @@
           "name": "Trap efficiency",
           "tier": 3,
           "aliases": [
-            "Brune curve"
+            "Brune curve",
+            "Churchill curve"
           ]
         },
         {
@@ -7979,7 +8507,8 @@
           "aliases": [
             "Lane's relationship",
             "Lane's principle",
-            "Lane diagram"
+            "Lane diagram",
+            "Lane"
           ],
           "note": "Sediment load × size balances water discharge × slope."
         },
@@ -8193,6 +8722,32 @@
           "aliases": [
             "Water Erosion Prediction Project"
           ]
+        },
+        {
+          "name": "Channel bars",
+          "tier": 3,
+          "aliases": [
+            "bars",
+            "gravel bars",
+            "alternate bars",
+            "mid-channel bar"
+          ]
+        },
+        {
+          "name": "Sediment porosity",
+          "tier": 4,
+          "aliases": [
+            "porosity",
+            "bed porosity"
+          ]
+        },
+        {
+          "name": "Clear-water scour",
+          "tier": 3
+        },
+        {
+          "name": "Live-bed scour",
+          "tier": 3
         }
       ]
     },
@@ -8504,7 +9059,8 @@
           "name": "Consecutive dry days",
           "tier": 4,
           "aliases": [
-            "CDD"
+            "CDD",
+            "dry spell"
           ]
         },
         {
@@ -8605,6 +9161,16 @@
         {
           "name": "Invisible drought",
           "tier": 5
+        },
+        {
+          "name": "Contingent drought",
+          "tier": 5,
+          "note": "Thornthwaite's class for irregular, unpredictable rainfall shortfalls."
+        },
+        {
+          "name": "Green drought",
+          "tier": 5,
+          "note": "Landscape looks green but rain is too light to recharge soil or reservoirs."
         }
       ]
     },
@@ -9229,6 +9795,39 @@
         {
           "name": "HYDRAIN",
           "tier": 5
+        },
+        {
+          "name": "Civil 3D",
+          "tier": 3,
+          "aliases": [
+            "AutoCAD Civil 3D",
+            "Autodesk Civil 3D"
+          ]
+        },
+        {
+          "name": "iRIC",
+          "tier": 5
+        },
+        {
+          "name": "WSPRO",
+          "tier": 5,
+          "aliases": [
+            "WSPRO model"
+          ],
+          "note": "FHWA water surface profile program for bridge waterways."
+        },
+        {
+          "name": "WSP2",
+          "tier": 5,
+          "note": "NRCS water surface profile program."
+        },
+        {
+          "name": "TauDEM",
+          "tier": 5
+        },
+        {
+          "name": "RiverFlow2D",
+          "tier": 5
         }
       ]
     },
@@ -9368,11 +9967,19 @@
         },
         {
           "name": "Tributary",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "fork",
+            "branch"
+          ]
         },
         {
           "name": "Headwaters",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "source",
+            "river source"
+          ]
         },
         {
           "name": "River mouth",
@@ -9414,7 +10021,11 @@
         },
         {
           "name": "Sandbar",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "bar",
+            "gravel bar"
+          ]
         },
         {
           "name": "Stormwater pond",
@@ -9437,7 +10048,8 @@
           "tier": 2,
           "aliases": [
             "streambed",
-            "channel bed"
+            "channel bed",
+            "bed"
           ]
         },
         {
@@ -10001,7 +10613,9 @@
           "aliases": [
             "Watersnoodramp",
             "1953 North Sea flood",
-            "1953 flood"
+            "1953 flood",
+            "Zeeland",
+            "Zeeland flood"
           ],
           "note": "Killed over 1,800 in the Netherlands and led to the Delta Works."
         },
@@ -10208,7 +10822,9 @@
             "Derna",
             "Derna flood",
             "2023 Libya floods",
-            "Storm Daniel"
+            "Storm Daniel",
+            "Libya dam collapse",
+            "Libya floods"
           ],
           "note": "Libya, 2023: Storm Daniel failed two dams above the city."
         },
@@ -10578,6 +11194,90 @@
             "Fran"
           ],
           "note": "1996: surge and inland river flooding in North Carolina."
+        },
+        {
+          "name": "Indian Ocean tsunami (2004)",
+          "tier": 3,
+          "aliases": [
+            "2004 tsunami",
+            "Boxing Day tsunami",
+            "Indian Ocean tsunami"
+          ]
+        },
+        {
+          "name": "Tohoku tsunami (2011)",
+          "tier": 3,
+          "aliases": [
+            "Tohoku tsunami",
+            "2011 Japan tsunami",
+            "Tohoku",
+            "Japan tsunami"
+          ]
+        },
+        {
+          "name": "Missouri River flood of 2011",
+          "tier": 4,
+          "aliases": [
+            "2011 Missouri River flood",
+            "Missouri River flood"
+          ]
+        },
+        {
+          "name": "St. Patrick's Day flood (1936)",
+          "tier": 4,
+          "aliases": [
+            "St. Patrick's Day flood",
+            "1936 flood",
+            "Pittsburgh flood of 1936"
+          ]
+        },
+        {
+          "name": "Kerala floods of 2018",
+          "tier": 4,
+          "aliases": [
+            "Kerala floods"
+          ]
+        },
+        {
+          "name": "Mumbai floods of 2005",
+          "tier": 4,
+          "aliases": [
+            "Mumbai floods"
+          ]
+        },
+        {
+          "name": "Henan floods of 2021",
+          "tier": 4,
+          "aliases": [
+            "Henan floods",
+            "Zhengzhou floods",
+            "Zhengzhou"
+          ]
+        },
+        {
+          "name": "Edenville Dam failure",
+          "tier": 4,
+          "aliases": [
+            "Edenville",
+            "Sanford Dam",
+            "Michigan dam failures"
+          ]
+        },
+        {
+          "name": "Laurel Run Dam failure",
+          "tier": 5,
+          "aliases": [
+            "Laurel Run"
+          ]
+        },
+        {
+          "name": "Yangtze River floods",
+          "tier": 4,
+          "aliases": [
+            "Yangtze flood",
+            "1998 Yangtze flood",
+            "1954 Yangtze flood"
+          ]
         }
       ]
     },
@@ -10675,7 +11375,9 @@
           "name": "Injection well",
           "tier": 2,
           "aliases": [
-            "disposal well"
+            "disposal well",
+            "Class V well",
+            "Class V"
           ]
         },
         {
@@ -10903,7 +11605,9 @@
             "well curb",
             "well wall",
             "brick lining",
-            "stone lining"
+            "stone lining",
+            "liner",
+            "well liner"
           ]
         },
         {
@@ -10936,7 +11640,9 @@
           "tier": 3,
           "aliases": [
             "open borehole",
-            "open-hole completion"
+            "open-hole completion",
+            "uncased",
+            "uncased hole"
           ]
         },
         {
@@ -11152,6 +11858,50 @@
             "screen packer"
           ],
           "note": "Seal between a telescoped screen and the casing above it."
+        },
+        {
+          "name": "Test well",
+          "tier": 2,
+          "aliases": [
+            "exploratory well",
+            "test hole"
+          ]
+        },
+        {
+          "name": "Infiltration gallery",
+          "tier": 4
+        },
+        {
+          "name": "Well pad",
+          "tier": 3,
+          "aliases": [
+            "concrete pad",
+            "apron",
+            "surface pad"
+          ]
+        },
+        {
+          "name": "End cap",
+          "tier": 4,
+          "aliases": [
+            "bottom plug",
+            "bottom cap"
+          ]
+        },
+        {
+          "name": "Pump control box",
+          "tier": 4,
+          "aliases": [
+            "control box"
+          ]
+        },
+        {
+          "name": "Geothermal well",
+          "tier": 3,
+          "aliases": [
+            "ground source heat pump well",
+            "geothermal borehole"
+          ]
         }
       ]
     },
@@ -11193,7 +11943,8 @@
           "tier": 1,
           "aliases": [
             "maintenance hole",
-            "access hole"
+            "access hole",
+            "lid"
           ]
         },
         {
@@ -11217,7 +11968,9 @@
           "tier": 1,
           "aliases": [
             "outlet",
-            "outlet pipe"
+            "outlet pipe",
+            "daylight",
+            "daylighted outlet"
           ]
         },
         {
@@ -11464,7 +12217,8 @@
           "tier": 2,
           "aliases": [
             "tide gate",
-            "backwater valve"
+            "backwater valve",
+            "check valve"
           ]
         },
         {
@@ -11561,7 +12315,8 @@
           "name": "Pipe slope",
           "tier": 3,
           "aliases": [
-            "invert slope"
+            "invert slope",
+            "slope"
           ]
         },
         {
@@ -11658,7 +12413,8 @@
             "manhole loss",
             "bend loss",
             "structure loss",
-            "access hole loss"
+            "access hole loss",
+            "minor losses"
           ]
         },
         {
@@ -11855,6 +12611,88 @@
             "bench"
           ],
           "note": "Shaped floor of a manhole that guides flow and cuts junction losses."
+        },
+        {
+          "name": "Partial flow",
+          "tier": 3,
+          "aliases": [
+            "partly full flow",
+            "partially full"
+          ]
+        },
+        {
+          "name": "Inlet time",
+          "tier": 3,
+          "aliases": [
+            "time of entry",
+            "inlet time of concentration"
+          ]
+        },
+        {
+          "name": "Travel time",
+          "tier": 3,
+          "aliases": [
+            "pipe travel time",
+            "flow time"
+          ]
+        },
+        {
+          "name": "Maximum velocity",
+          "tier": 3,
+          "aliases": [
+            "max velocity",
+            "maximum allowable velocity"
+          ]
+        },
+        {
+          "name": "Underground detention",
+          "tier": 3,
+          "aliases": [
+            "detention vault",
+            "underground storage"
+          ]
+        },
+        {
+          "name": "Freeboard",
+          "tier": 3,
+          "aliases": [
+            "HGL freeboard"
+          ]
+        },
+        {
+          "name": "NPDES permit",
+          "tier": 3,
+          "aliases": [
+            "NPDES"
+          ]
+        },
+        {
+          "name": "First flush",
+          "tier": 3
+        },
+        {
+          "name": "Pop-up emitter",
+          "tier": 4,
+          "aliases": [
+            "bubbler",
+            "pop-up drain"
+          ]
+        },
+        {
+          "name": "Splash block",
+          "tier": 4,
+          "aliases": [
+            "splash pad"
+          ]
+        },
+        {
+          "name": "Scupper",
+          "tier": 3,
+          "aliases": [
+            "scupper drain",
+            "bridge deck drain",
+            "deck drain"
+          ]
         }
       ]
     },
@@ -12009,7 +12847,9 @@
             "cold front",
             "warm front",
             "cold-front storm",
-            "warm-front rain"
+            "warm-front rain",
+            "stationary front",
+            "occluded front"
           ]
         },
         {
@@ -12316,6 +13156,40 @@
             "echo training"
           ],
           "note": "Storms passing repeatedly over one spot: a classic flash flood setup."
+        },
+        {
+          "name": "Probable maximum storm",
+          "tier": 4,
+          "aliases": [
+            "PMP",
+            "probable maximum precipitation",
+            "PMS"
+          ]
+        },
+        {
+          "name": "Chicago design storm",
+          "tier": 4,
+          "aliases": [
+            "Chicago storm",
+            "Keifer and Chu"
+          ]
+        },
+        {
+          "name": "Huff distribution",
+          "tier": 4,
+          "aliases": [
+            "Huff",
+            "Huff curves"
+          ]
+        },
+        {
+          "name": "Alternating block storm",
+          "tier": 4,
+          "aliases": [
+            "alternating block",
+            "balanced storm",
+            "balanced design storm"
+          ]
         }
       ]
     },
@@ -12362,7 +13236,10 @@
           "tier": 1,
           "aliases": [
             "through-seepage",
-            "seepage through levee"
+            "seepage through levee",
+            "seep",
+            "wet spot",
+            "saturation"
           ]
         },
         {
@@ -12543,12 +13420,18 @@
           "aliases": [
             "gate closure",
             "stoplog closure",
-            "floodgate"
+            "floodgate",
+            "gate",
+            "closure gate",
+            "railroad closure"
           ]
         },
         {
           "name": "Stoplogs",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "stop log structure"
+          ]
         },
         {
           "name": "Sandbags",
@@ -12595,7 +13478,8 @@
             "pipe crossing",
             "culvert through levee",
             "utility crossing",
-            "penetration"
+            "penetration",
+            "conduit"
           ]
         },
         {
@@ -12612,7 +13496,8 @@
           "aliases": [
             "crown road",
             "levee road",
-            "maintenance road"
+            "maintenance road",
+            "access road"
           ]
         },
         {
@@ -12665,7 +13550,8 @@
           "aliases": [
             "foundation instability",
             "bearing failure",
-            "sliding"
+            "sliding",
+            "undermining"
           ]
         },
         {
@@ -12732,7 +13618,8 @@
         },
         {
           "name": "Inspection trench",
-          "tier": 4
+          "tier": 4,
+          "aliases": []
         },
         {
           "name": "Levee transition",
@@ -12809,6 +13696,33 @@
             "hydrofracture"
           ],
           "note": "Water pressure splitting a low-stress zone in the embankment."
+        },
+        {
+          "name": "Blowout",
+          "tier": 4,
+          "aliases": [
+            "uplift blowout",
+            "blanket blowout"
+          ]
+        },
+        {
+          "name": "Sinkhole",
+          "tier": 4
+        },
+        {
+          "name": "Encroachment",
+          "tier": 4
+        },
+        {
+          "name": "Ring levee",
+          "tier": 4,
+          "aliases": [
+            "ring dike"
+          ]
+        },
+        {
+          "name": "Setback levee",
+          "tier": 4
         }
       ]
     },
@@ -12935,7 +13849,8 @@
             "burst water main",
             "plumbing leak",
             "plumbing failure",
-            "leaking pipe"
+            "leaking pipe",
+            "broken hydrant"
           ]
         },
         {
@@ -13054,7 +13969,9 @@
             "groundwater flooding",
             "high water table",
             "high groundwater",
-            "rising water table"
+            "rising water table",
+            "artesian flow",
+            "artesian pressure"
           ]
         },
         {
@@ -13210,7 +14127,9 @@
           "aliases": [
             "pump failure",
             "drainage pump failure",
-            "failed pumps"
+            "failed pumps",
+            "power outage",
+            "power failure"
           ]
         },
         {
@@ -13321,6 +14240,24 @@
             "tidal backflow",
             "outfall submerged by tide",
             "tide-blocked outfall"
+          ]
+        },
+        {
+          "name": "Tank failure",
+          "tier": 4,
+          "aliases": [
+            "storage tank failure",
+            "water tower collapse",
+            "molasses tank",
+            "tank rupture"
+          ]
+        },
+        {
+          "name": "Wave overtopping",
+          "tier": 3,
+          "aliases": [
+            "waves",
+            "wave runup"
           ]
         }
       ]
@@ -13437,7 +14374,8 @@
             "habitat",
             "fish habitat",
             "wildlife",
-            "fish"
+            "fish",
+            "environmental flows"
           ]
         },
         {
@@ -13549,7 +14487,10 @@
             "flow augmentation",
             "streamflow augmentation",
             "water quality releases",
-            "minimum flow releases"
+            "minimum flow releases",
+            "flow regulation",
+            "regulate flow",
+            "streamflow regulation"
           ]
         },
         {
@@ -13648,7 +14589,8 @@
             "log transport",
             "splash dam",
             "logging",
-            "log floating"
+            "log floating",
+            "log pond"
           ]
         },
         {
@@ -13714,7 +14656,8 @@
           "tier": 5,
           "aliases": [
             "ice pond",
-            "ice harvest"
+            "ice harvest",
+            "ice"
           ],
           "note": "Ice ponds supplied ice before refrigeration."
         },
@@ -13726,6 +14669,15 @@
             "monitor water"
           ],
           "note": "Gold Rush era dams fed water cannons."
+        },
+        {
+          "name": "Construction access",
+          "tier": 3,
+          "aliases": [
+            "cofferdam",
+            "construction dewatering",
+            "unwatering"
+          ]
         }
       ]
     },
@@ -13826,7 +14778,8 @@
           "aliases": [
             "frozen soil",
             "frost",
-            "frozen"
+            "frozen",
+            "permafrost"
           ]
         },
         {
@@ -13879,7 +14832,8 @@
             "intense rain",
             "heavy rain",
             "more intense rain",
-            "cloudburst"
+            "cloudburst",
+            "intense rainfall"
           ]
         },
         {
@@ -13946,7 +14900,8 @@
             "storm drains",
             "curb and gutter",
             "piped drainage",
-            "gutters"
+            "gutters",
+            "pipes"
           ],
           "note": "Shorter time of concentration raises the peak."
         },
@@ -14135,6 +15090,41 @@
             "lodgement till",
             "dense till"
           ]
+        },
+        {
+          "name": "Shorter time of concentration",
+          "tier": 2,
+          "aliases": [
+            "shorter tc",
+            "decreased time of concentration",
+            "reduced tc",
+            "faster travel time"
+          ]
+        },
+        {
+          "name": "Higher curve number",
+          "tier": 3,
+          "aliases": [
+            "higher CN",
+            "higher runoff coefficient",
+            "higher C"
+          ]
+        },
+        {
+          "name": "Smooth surfaces",
+          "tier": 3,
+          "aliases": [
+            "lower Manning's n",
+            "smoother surfaces"
+          ]
+        },
+        {
+          "name": "Solar panels",
+          "tier": 4,
+          "aliases": [
+            "solar farm",
+            "solar arrays"
+          ]
         }
       ]
     },
@@ -14157,7 +15147,8 @@
             "precipitation frequency data server",
             "NOAA 14",
             "NOAA rainfall data",
-            "HDSC"
+            "HDSC",
+            "NOAA"
           ]
         },
         {
@@ -14172,7 +15163,8 @@
             "NWIS",
             "National Water Information System",
             "Water Data for the Nation",
-            "USGS WaterData"
+            "USGS WaterData",
+            "USGS"
           ]
         },
         {
@@ -14184,7 +15176,8 @@
             "flood insurance rate map",
             "flood map",
             "FEMA Flood Map Service Center",
-            "MSC"
+            "MSC",
+            "FEMA"
           ]
         },
         {
@@ -14196,7 +15189,8 @@
             "soil survey",
             "county soil survey",
             "soils map",
-            "NRCS soils"
+            "NRCS soils",
+            "NRCS"
           ]
         },
         {
@@ -14364,7 +15358,12 @@
             "stormwater design manual",
             "county stormwater manual",
             "city drainage criteria manual",
-            "drainage criteria manual"
+            "drainage criteria manual",
+            "UDFCD",
+            "MHFD",
+            "criteria manual",
+            "hydrology manual",
+            "county hydrology manual"
           ]
         },
         {
@@ -14542,7 +15541,8 @@
           "name": "USGS EarthExplorer",
           "tier": 3,
           "aliases": [
-            "EarthExplorer"
+            "EarthExplorer",
+            "Landsat"
           ]
         },
         {
@@ -14705,7 +15705,1487 @@
             "HEC-17",
             "HEC-14",
             "Evaluating Scour at Bridges",
-            "Highways in the River Environment"
+            "Highways in the River Environment",
+            "FHWA"
+          ]
+        },
+        {
+          "name": "HYDRO-35",
+          "tier": 5,
+          "aliases": [
+            "NWS HYDRO-35"
+          ],
+          "note": "1977 NWS short-duration rainfall frequencies for the eastern US."
+        },
+        {
+          "name": "PeakFQ",
+          "tier": 4
+        },
+        {
+          "name": "ASOS",
+          "tier": 4,
+          "aliases": [
+            "Automated Surface Observing System"
+          ]
+        },
+        {
+          "name": "VDatum",
+          "tier": 4
+        },
+        {
+          "name": "NOAA Sea Level Rise Viewer",
+          "tier": 4,
+          "aliases": [
+            "sea level rise viewer",
+            "SLR viewer"
+          ]
+        },
+        {
+          "name": "First Street Flood Factor",
+          "tier": 5,
+          "aliases": [
+            "First Street",
+            "Flood Factor"
+          ]
+        },
+        {
+          "name": "Base Level Engineering",
+          "tier": 4,
+          "aliases": [
+            "BLE",
+            "FEMA BLE"
+          ]
+        },
+        {
+          "name": "HURDAT2",
+          "tier": 5,
+          "aliases": [
+            "HURDAT"
+          ],
+          "note": "NOAA Atlantic hurricane best-track database."
+        }
+      ]
+    },
+    {
+      "id": "hyd-engineered-rivers",
+      "topic": "hydrology-water-resources",
+      "text": "Name a river that engineers have dammed, leveed or diverted",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Mississippi River",
+          "tier": 0,
+          "aliases": [
+            "Mississippi",
+            "Miss River",
+            "Mighty Mississippi",
+            "Mississipi"
+          ]
+        },
+        {
+          "name": "Nile",
+          "tier": 0,
+          "aliases": [
+            "Nile River",
+            "River Nile"
+          ],
+          "note": "Aswan High Dam (1970)."
+        },
+        {
+          "name": "Colorado River",
+          "tier": 0,
+          "aliases": [
+            "Colorado"
+          ],
+          "note": "Hoover and Glen Canyon dams."
+        },
+        {
+          "name": "Missouri River",
+          "tier": 1,
+          "aliases": [
+            "Missouri",
+            "Big Muddy"
+          ]
+        },
+        {
+          "name": "Ohio River",
+          "tier": 1,
+          "aliases": [
+            "Ohio"
+          ]
+        },
+        {
+          "name": "Hudson River",
+          "tier": 1,
+          "aliases": [
+            "Hudson"
+          ]
+        },
+        {
+          "name": "Thames",
+          "tier": 1,
+          "aliases": [
+            "River Thames",
+            "Thames River"
+          ]
+        },
+        {
+          "name": "Rio Grande",
+          "tier": 1,
+          "aliases": [
+            "Rio Bravo"
+          ]
+        },
+        {
+          "name": "Columbia River",
+          "tier": 1,
+          "aliases": [
+            "Columbia"
+          ],
+          "note": "Grand Coulee and Bonneville dams."
+        },
+        {
+          "name": "Yangtze",
+          "tier": 1,
+          "aliases": [
+            "Yangtze River",
+            "Chang Jiang",
+            "Yangzi"
+          ],
+          "note": "Three Gorges Dam."
+        },
+        {
+          "name": "Danube",
+          "tier": 1,
+          "aliases": [
+            "Danube River",
+            "Donau"
+          ]
+        },
+        {
+          "name": "Seine",
+          "tier": 1,
+          "aliases": [
+            "Seine River"
+          ]
+        },
+        {
+          "name": "Rhine",
+          "tier": 2,
+          "aliases": [
+            "Rhine River",
+            "Rhein"
+          ],
+          "note": "Canalized for navigation, Iffezheim and other barrages."
+        },
+        {
+          "name": "Ganges",
+          "tier": 2,
+          "aliases": [
+            "Ganga",
+            "Ganges River"
+          ]
+        },
+        {
+          "name": "Tennessee River",
+          "tier": 2,
+          "aliases": [
+            "Tennessee"
+          ]
+        },
+        {
+          "name": "Potomac",
+          "tier": 2,
+          "aliases": [
+            "Potomac River"
+          ]
+        },
+        {
+          "name": "Delaware River",
+          "tier": 2,
+          "aliases": [
+            "Delaware"
+          ],
+          "note": "Main stem is undammed, but the D&R Canal and NYC reservoirs divert its water."
+        },
+        {
+          "name": "Snake River",
+          "tier": 2,
+          "aliases": [
+            "Snake"
+          ]
+        },
+        {
+          "name": "Sacramento River",
+          "tier": 2,
+          "aliases": [
+            "Sacramento"
+          ]
+        },
+        {
+          "name": "Arkansas River",
+          "tier": 2,
+          "aliases": [
+            "Arkansas"
+          ]
+        },
+        {
+          "name": "Mekong",
+          "tier": 2,
+          "aliases": [
+            "Mekong River"
+          ]
+        },
+        {
+          "name": "Yellow River",
+          "tier": 2,
+          "aliases": [
+            "Huang He",
+            "Hwang Ho"
+          ]
+        },
+        {
+          "name": "Volga",
+          "tier": 2,
+          "aliases": [
+            "Volga River"
+          ]
+        },
+        {
+          "name": "Tigris",
+          "tier": 2,
+          "aliases": [
+            "Tigris River"
+          ]
+        },
+        {
+          "name": "Euphrates",
+          "tier": 2,
+          "aliases": [
+            "Euphrates River"
+          ]
+        },
+        {
+          "name": "Jordan River",
+          "tier": 2,
+          "aliases": [
+            "Jordan"
+          ]
+        },
+        {
+          "name": "Congo River",
+          "tier": 2,
+          "aliases": [
+            "Congo",
+            "Zaire River"
+          ],
+          "note": "The Inga dams divert part of its flow at Inga Falls."
+        },
+        {
+          "name": "St. Lawrence River",
+          "tier": 2,
+          "aliases": [
+            "St. Lawrence",
+            "Saint Lawrence"
+          ]
+        },
+        {
+          "name": "Chicago River",
+          "tier": 2,
+          "aliases": [
+            "Chicago"
+          ],
+          "note": "Its flow was reversed in 1900 to send sewage away from Lake Michigan."
+        },
+        {
+          "name": "Susquehanna",
+          "tier": 2,
+          "aliases": [
+            "Susquehanna River"
+          ]
+        },
+        {
+          "name": "Los Angeles River",
+          "tier": 2,
+          "aliases": [
+            "LA River"
+          ]
+        },
+        {
+          "name": "Indus",
+          "tier": 2,
+          "aliases": [
+            "Indus River"
+          ]
+        },
+        {
+          "name": "Tiber",
+          "tier": 2,
+          "aliases": [
+            "Tiber River"
+          ]
+        },
+        {
+          "name": "Niger",
+          "tier": 3,
+          "aliases": [
+            "Niger River"
+          ]
+        },
+        {
+          "name": "Zambezi",
+          "tier": 3,
+          "aliases": [
+            "Zambezi River",
+            "Zambesi"
+          ]
+        },
+        {
+          "name": "Brahmaputra",
+          "tier": 3,
+          "aliases": [
+            "Brahmaputra River"
+          ]
+        },
+        {
+          "name": "Yukon River",
+          "tier": 3,
+          "aliases": [
+            "Yukon"
+          ],
+          "note": "Whitehorse Rapids Dam forms Schwatka Lake at Whitehorse."
+        },
+        {
+          "name": "Connecticut River",
+          "tier": 3,
+          "aliases": [
+            "Connecticut"
+          ]
+        },
+        {
+          "name": "Platte River",
+          "tier": 3,
+          "aliases": [
+            "Platte"
+          ],
+          "note": "Heavily diverted for irrigation and power."
+        },
+        {
+          "name": "Brazos River",
+          "tier": 3,
+          "aliases": [
+            "Brazos"
+          ]
+        },
+        {
+          "name": "Savannah River",
+          "tier": 3,
+          "aliases": [
+            "Savannah"
+          ]
+        },
+        {
+          "name": "Charles River",
+          "tier": 3,
+          "aliases": [
+            "Charles"
+          ]
+        },
+        {
+          "name": "Allegheny River",
+          "tier": 3,
+          "aliases": [
+            "Allegheny"
+          ]
+        },
+        {
+          "name": "Monongahela River",
+          "tier": 3,
+          "aliases": [
+            "Monongahela",
+            "Mon River"
+          ]
+        },
+        {
+          "name": "Illinois River",
+          "tier": 3,
+          "aliases": [
+            "Illinois"
+          ]
+        },
+        {
+          "name": "Willamette River",
+          "tier": 3,
+          "aliases": [
+            "Willamette"
+          ]
+        },
+        {
+          "name": "Cuyahoga River",
+          "tier": 3,
+          "aliases": [
+            "Cuyahoga"
+          ],
+          "note": "Dredged ship channel in Cleveland and the Gorge Dam at Cuyahoga Falls; its 1969 fire helped spur the Clean Water Act."
+        },
+        {
+          "name": "Chattahoochee",
+          "tier": 3,
+          "aliases": [
+            "Chattahoochee River"
+          ]
+        },
+        {
+          "name": "San Joaquin River",
+          "tier": 3,
+          "aliases": [
+            "San Joaquin"
+          ]
+        },
+        {
+          "name": "Atchafalaya",
+          "tier": 3,
+          "aliases": [
+            "Atchafalaya River"
+          ],
+          "note": "The Old River Control Structure keeps the Mississippi from switching into it."
+        },
+        {
+          "name": "Parana",
+          "tier": 3,
+          "aliases": [
+            "Parana River"
+          ],
+          "note": "Itaipu Dam."
+        },
+        {
+          "name": "Murray River",
+          "tier": 3,
+          "aliases": [
+            "Murray"
+          ]
+        },
+        {
+          "name": "Loire",
+          "tier": 3,
+          "aliases": [
+            "Loire River"
+          ]
+        },
+        {
+          "name": "Elbe",
+          "tier": 3,
+          "aliases": [
+            "Elbe River"
+          ]
+        },
+        {
+          "name": "Po",
+          "tier": 3,
+          "aliases": [
+            "Po River"
+          ]
+        },
+        {
+          "name": "Rhone",
+          "tier": 3,
+          "aliases": [
+            "Rhone River"
+          ]
+        },
+        {
+          "name": "Ob",
+          "tier": 4,
+          "aliases": [
+            "Ob River"
+          ]
+        },
+        {
+          "name": "Yenisei",
+          "tier": 4,
+          "aliases": [
+            "Yenisei River"
+          ]
+        },
+        {
+          "name": "Klamath River",
+          "tier": 4,
+          "aliases": [
+            "Klamath"
+          ],
+          "note": "Site of the largest dam removal project in US history (2023–2024)."
+        },
+        {
+          "name": "Elwha River",
+          "tier": 4,
+          "aliases": [
+            "Elwha"
+          ],
+          "note": "Two dams removed 2011–2014; a landmark river restoration."
+        },
+        {
+          "name": "Kissimmee River",
+          "tier": 4,
+          "aliases": [
+            "Kissimmee"
+          ],
+          "note": "Channelized into canal C-38 in the 1960s, now being restored."
+        },
+        {
+          "name": "Gila River",
+          "tier": 4,
+          "aliases": [
+            "Gila"
+          ]
+        },
+        {
+          "name": "Merrimack River",
+          "tier": 4,
+          "aliases": [
+            "Merrimack"
+          ]
+        },
+        {
+          "name": "Darling River",
+          "tier": 4,
+          "aliases": [
+            "Darling"
+          ],
+          "note": "Menindee Lakes weirs store its floods."
+        },
+        {
+          "name": "Red River",
+          "tier": 3,
+          "aliases": [
+            "Red River of the North"
+          ],
+          "note": "Winnipeg's Red River Floodway diverts the Red River of the North; Denison Dam (Lake Texoma) dams the southern Red River."
+        },
+        {
+          "name": "James River",
+          "tier": 3,
+          "aliases": [
+            "James"
+          ]
+        },
+        {
+          "name": "Feather River",
+          "tier": 4,
+          "aliases": [
+            "Feather"
+          ],
+          "note": "Oroville Dam."
+        },
+        {
+          "name": "Salt River",
+          "tier": 4,
+          "aliases": [
+            "Salt"
+          ],
+          "note": "Roosevelt Dam, an early Reclamation project."
+        },
+        {
+          "name": "Owens River",
+          "tier": 4,
+          "aliases": [
+            "Owens"
+          ],
+          "note": "Diverted into the Los Angeles Aqueduct (1913)."
+        },
+        {
+          "name": "Chagres River",
+          "tier": 5,
+          "aliases": [
+            "Chagres"
+          ],
+          "note": "Gatun Dam turned it into Gatun Lake for the Panama Canal."
+        },
+        {
+          "name": "Truckee River",
+          "tier": 5,
+          "aliases": [
+            "Truckee"
+          ],
+          "note": "Derby Dam diverts it for the Newlands Project, one of Reclamation's first."
+        }
+      ]
+    },
+    {
+      "id": "hyd-famous-reservoirs",
+      "topic": "hydrology-water-resources",
+      "text": "Name a reservoir or a lake created by a dam",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Lake Mead",
+          "tier": 0,
+          "aliases": [
+            "Mead"
+          ],
+          "note": "Hoover Dam, Colorado River."
+        },
+        {
+          "name": "Lake Powell",
+          "tier": 0,
+          "aliases": [
+            "Powell"
+          ],
+          "note": "Glen Canyon Dam, Colorado River."
+        },
+        {
+          "name": "Lake Lanier",
+          "tier": 1,
+          "aliases": [
+            "Lanier",
+            "Lake Sidney Lanier"
+          ],
+          "note": "Buford Dam, Chattahoochee River."
+        },
+        {
+          "name": "Shasta Lake",
+          "tier": 1,
+          "aliases": [
+            "Lake Shasta",
+            "Shasta"
+          ],
+          "note": "Shasta Dam, Sacramento River."
+        },
+        {
+          "name": "Three Gorges Reservoir",
+          "tier": 1,
+          "aliases": [
+            "Three Gorges"
+          ],
+          "note": "Three Gorges Dam, Yangtze."
+        },
+        {
+          "name": "Lake Nasser",
+          "tier": 1,
+          "aliases": [
+            "Nasser"
+          ],
+          "note": "Aswan High Dam, Nile."
+        },
+        {
+          "name": "Lake of the Ozarks",
+          "tier": 1,
+          "aliases": [
+            "Ozarks"
+          ],
+          "note": "Bagnell Dam, Osage River."
+        },
+        {
+          "name": "Lake Oroville",
+          "tier": 1,
+          "aliases": [
+            "Oroville"
+          ],
+          "note": "Oroville Dam, tallest dam in the US; 2017 spillway crisis."
+        },
+        {
+          "name": "Lake Travis",
+          "tier": 1,
+          "aliases": [
+            "Travis"
+          ],
+          "note": "Mansfield Dam, Colorado River of Texas."
+        },
+        {
+          "name": "Lake Havasu",
+          "tier": 1,
+          "aliases": [
+            "Havasu"
+          ],
+          "note": "Parker Dam, Colorado River."
+        },
+        {
+          "name": "Hetch Hetchy Reservoir",
+          "tier": 2,
+          "aliases": [
+            "Hetch Hetchy"
+          ],
+          "note": "O'Shaughnessy Dam; San Francisco's water supply."
+        },
+        {
+          "name": "Lake Texoma",
+          "tier": 2,
+          "aliases": [
+            "Texoma"
+          ],
+          "note": "Denison Dam, Red River."
+        },
+        {
+          "name": "Lake Cumberland",
+          "tier": 2,
+          "aliases": [
+            "Cumberland"
+          ],
+          "note": "Wolf Creek Dam, Cumberland River."
+        },
+        {
+          "name": "Kentucky Lake",
+          "tier": 2,
+          "aliases": [],
+          "note": "TVA Kentucky Dam, Tennessee River."
+        },
+        {
+          "name": "Franklin D. Roosevelt Lake",
+          "tier": 2,
+          "aliases": [
+            "Lake Roosevelt",
+            "FDR Lake",
+            "Roosevelt Lake"
+          ],
+          "note": "Grand Coulee Dam, Columbia River."
+        },
+        {
+          "name": "Lake Sakakawea",
+          "tier": 2,
+          "aliases": [
+            "Sakakawea"
+          ],
+          "note": "Garrison Dam, Missouri River."
+        },
+        {
+          "name": "Lake Oahe",
+          "tier": 2,
+          "aliases": [
+            "Oahe"
+          ],
+          "note": "Oahe Dam, Missouri River."
+        },
+        {
+          "name": "Fort Peck Lake",
+          "tier": 2,
+          "aliases": [
+            "Fort Peck Reservoir",
+            "Fort Peck"
+          ],
+          "note": "Fort Peck Dam, Missouri River."
+        },
+        {
+          "name": "Folsom Lake",
+          "tier": 2,
+          "aliases": [
+            "Folsom"
+          ],
+          "note": "Folsom Dam, American River."
+        },
+        {
+          "name": "Lake Mohave",
+          "tier": 2,
+          "aliases": [
+            "Mohave"
+          ],
+          "note": "Davis Dam, Colorado River."
+        },
+        {
+          "name": "Lake Kariba",
+          "tier": 2,
+          "aliases": [
+            "Kariba"
+          ],
+          "note": "Kariba Dam, Zambezi; largest artificial reservoir by volume."
+        },
+        {
+          "name": "Lake Volta",
+          "tier": 2,
+          "aliases": [
+            "Volta"
+          ],
+          "note": "Akosombo Dam, Ghana; largest reservoir by surface area."
+        },
+        {
+          "name": "Quabbin Reservoir",
+          "tier": 2,
+          "aliases": [
+            "Quabbin"
+          ],
+          "note": "Winsor Dam; Boston's water supply."
+        },
+        {
+          "name": "Gatun Lake",
+          "tier": 3,
+          "aliases": [
+            "Gatun"
+          ],
+          "note": "Gatun Dam; carries ships across the Panama Canal."
+        },
+        {
+          "name": "Ashokan Reservoir",
+          "tier": 3,
+          "aliases": [
+            "Ashokan"
+          ],
+          "note": "Part of New York City's Catskill supply."
+        },
+        {
+          "name": "Elephant Butte Reservoir",
+          "tier": 3,
+          "aliases": [
+            "Elephant Butte"
+          ],
+          "note": "Elephant Butte Dam, Rio Grande."
+        },
+        {
+          "name": "Flaming Gorge Reservoir",
+          "tier": 3,
+          "aliases": [
+            "Flaming Gorge"
+          ],
+          "note": "Flaming Gorge Dam, Green River."
+        },
+        {
+          "name": "Lake Berryessa",
+          "tier": 3,
+          "aliases": [
+            "Berryessa"
+          ],
+          "note": "Monticello Dam; known for its morning glory 'glory hole' spillway."
+        },
+        {
+          "name": "Lake Norman",
+          "tier": 3,
+          "aliases": [
+            "Norman"
+          ],
+          "note": "Cowans Ford Dam, Catawba River."
+        },
+        {
+          "name": "Table Rock Lake",
+          "tier": 3,
+          "aliases": [
+            "Table Rock"
+          ],
+          "note": "Table Rock Dam, White River."
+        },
+        {
+          "name": "Bull Shoals Lake",
+          "tier": 3,
+          "aliases": [
+            "Bull Shoals"
+          ],
+          "note": "Bull Shoals Dam, White River."
+        },
+        {
+          "name": "Lake Hartwell",
+          "tier": 3,
+          "aliases": [
+            "Hartwell"
+          ],
+          "note": "Hartwell Dam, Savannah River."
+        },
+        {
+          "name": "Norris Lake",
+          "tier": 3,
+          "aliases": [
+            "Norris Reservoir",
+            "Norris"
+          ],
+          "note": "Norris Dam, TVA's first dam."
+        },
+        {
+          "name": "Lake Guntersville",
+          "tier": 3,
+          "aliases": [
+            "Guntersville"
+          ],
+          "note": "TVA Guntersville Dam, Tennessee River."
+        },
+        {
+          "name": "Amistad Reservoir",
+          "tier": 3,
+          "aliases": [
+            "Lake Amistad",
+            "Amistad"
+          ],
+          "note": "Amistad Dam, Rio Grande."
+        },
+        {
+          "name": "San Luis Reservoir",
+          "tier": 3,
+          "aliases": [
+            "San Luis"
+          ],
+          "note": "Off-stream storage for the California Aqueduct and Central Valley Project."
+        },
+        {
+          "name": "Lake McConaughy",
+          "tier": 3,
+          "aliases": [
+            "McConaughy",
+            "Big Mac"
+          ],
+          "note": "Kingsley Dam, North Platte River."
+        },
+        {
+          "name": "Lake Isabella",
+          "tier": 3,
+          "aliases": [
+            "Isabella"
+          ],
+          "note": "Isabella Dam, Kern River."
+        },
+        {
+          "name": "Lake Koocanusa",
+          "tier": 3,
+          "aliases": [
+            "Koocanusa"
+          ],
+          "note": "Libby Dam, Kootenai River."
+        },
+        {
+          "name": "Lake Allatoona",
+          "tier": 3,
+          "aliases": [
+            "Allatoona"
+          ],
+          "note": "Allatoona Dam, Etowah River."
+        },
+        {
+          "name": "Lake Meredith",
+          "tier": 4,
+          "aliases": [
+            "Meredith"
+          ],
+          "note": "Sanford Dam, Canadian River."
+        },
+        {
+          "name": "Falcon Lake",
+          "tier": 4,
+          "aliases": [
+            "Falcon International Reservoir",
+            "Falcon Reservoir"
+          ],
+          "note": "Falcon Dam, Rio Grande."
+        },
+        {
+          "name": "Dworshak Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Dworshak"
+          ],
+          "note": "Dworshak Dam, North Fork Clearwater River."
+        },
+        {
+          "name": "New Melones Lake",
+          "tier": 4,
+          "aliases": [
+            "New Melones"
+          ],
+          "note": "New Melones Dam, Stanislaus River."
+        },
+        {
+          "name": "Lake Murray",
+          "tier": 4,
+          "aliases": [],
+          "note": "Saluda Dam, South Carolina."
+        },
+        {
+          "name": "Kensico Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Kensico"
+          ],
+          "note": "New York City's Catskill and Delaware water flows through it."
+        },
+        {
+          "name": "New Croton Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Croton Reservoir",
+            "Croton"
+          ],
+          "note": "New Croton Dam, New York City supply."
+        },
+        {
+          "name": "Wachusett Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Wachusett"
+          ],
+          "note": "Boston's supply; Wachusett Dam (1905)."
+        },
+        {
+          "name": "Itaipu Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Itaipu"
+          ],
+          "note": "Itaipu Dam, Parana River."
+        },
+        {
+          "name": "Rybinsk Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Rybinsk"
+          ],
+          "note": "Volga River."
+        },
+        {
+          "name": "Kuybyshev Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Kuybyshev",
+            "Kuibyshev"
+          ],
+          "note": "Volga River; largest reservoir in Europe by area."
+        },
+        {
+          "name": "Guri Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Lake Guri",
+            "Guri"
+          ],
+          "note": "Guri Dam, Caroni River, Venezuela."
+        },
+        {
+          "name": "Tarbela Reservoir",
+          "tier": 4,
+          "aliases": [
+            "Tarbela"
+          ],
+          "note": "Tarbela Dam, Indus River."
+        },
+        {
+          "name": "Kielder Water",
+          "tier": 4,
+          "aliases": [
+            "Kielder"
+          ],
+          "note": "Largest reservoir in the UK by capacity."
+        },
+        {
+          "name": "Bratsk Reservoir",
+          "tier": 5,
+          "aliases": [
+            "Bratsk"
+          ],
+          "note": "Bratsk Dam, Angara River."
+        },
+        {
+          "name": "Lake Kainji",
+          "tier": 5,
+          "aliases": [
+            "Kainji"
+          ],
+          "note": "Kainji Dam, Niger River."
+        },
+        {
+          "name": "Smallwood Reservoir",
+          "tier": 5,
+          "aliases": [
+            "Smallwood"
+          ],
+          "note": "Feeds the Churchill Falls power plant, Labrador."
+        },
+        {
+          "name": "Robert-Bourassa Reservoir",
+          "tier": 5,
+          "aliases": [
+            "Robert Bourassa"
+          ],
+          "note": "James Bay hydro project, Quebec."
+        },
+        {
+          "name": "Manicouagan Reservoir",
+          "tier": 5,
+          "aliases": [
+            "Lake Manicouagan",
+            "Manicouagan"
+          ],
+          "note": "Ring-shaped: Daniel-Johnson Dam flooded an ancient impact crater."
+        },
+        {
+          "name": "Lake Argyle",
+          "tier": 5,
+          "aliases": [
+            "Argyle"
+          ],
+          "note": "Ord River Dam, Western Australia."
+        },
+        {
+          "name": "Lake Burragorang",
+          "tier": 5,
+          "aliases": [
+            "Burragorang"
+          ],
+          "note": "Warragamba Dam; Sydney's main supply."
+        },
+        {
+          "name": "Lake Vyrnwy",
+          "tier": 5,
+          "aliases": [
+            "Vyrnwy"
+          ],
+          "note": "Built in the 1880s to supply Liverpool."
+        },
+        {
+          "name": "Crystal Springs Reservoir",
+          "tier": 5,
+          "aliases": [
+            "Crystal Springs"
+          ],
+          "note": "San Francisco supply, on the San Andreas Fault."
+        }
+      ]
+    },
+    {
+      "id": "hyd-weather-instruments",
+      "topic": "hydrology-water-resources",
+      "text": "Name an instrument used at a weather station",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Rain gauge",
+          "tier": 0,
+          "aliases": [
+            "rain gage",
+            "precipitation gauge"
+          ]
+        },
+        {
+          "name": "Thermometer",
+          "tier": 0,
+          "aliases": [
+            "temperature sensor"
+          ]
+        },
+        {
+          "name": "Barometer",
+          "tier": 0,
+          "aliases": [
+            "pressure sensor"
+          ]
+        },
+        {
+          "name": "Anemometer",
+          "tier": 0,
+          "aliases": [
+            "cup anemometer",
+            "wind speed sensor",
+            "wind gauge"
+          ]
+        },
+        {
+          "name": "Wind vane",
+          "tier": 1,
+          "aliases": [
+            "weather vane",
+            "wind direction indicator"
+          ]
+        },
+        {
+          "name": "Hygrometer",
+          "tier": 1,
+          "aliases": [
+            "humidity sensor",
+            "humidity gauge",
+            "RH sensor"
+          ]
+        },
+        {
+          "name": "Weather balloon",
+          "tier": 1
+        },
+        {
+          "name": "Weather radar",
+          "tier": 1,
+          "aliases": [
+            "Doppler radar",
+            "NEXRAD",
+            "radar"
+          ]
+        },
+        {
+          "name": "Weather satellite",
+          "tier": 1,
+          "aliases": [
+            "satellite",
+            "GOES"
+          ]
+        },
+        {
+          "name": "Windsock",
+          "tier": 1
+        },
+        {
+          "name": "Sling psychrometer",
+          "tier": 2,
+          "aliases": [
+            "psychrometer",
+            "wet bulb thermometer",
+            "wet and dry bulb"
+          ]
+        },
+        {
+          "name": "Radiosonde",
+          "tier": 2,
+          "aliases": [
+            "rawinsonde",
+            "sonde"
+          ]
+        },
+        {
+          "name": "Evaporation pan",
+          "tier": 2,
+          "aliases": [
+            "Class A pan",
+            "pan evaporimeter",
+            "evaporation pan gauge"
+          ]
+        },
+        {
+          "name": "Tipping bucket rain gauge",
+          "tier": 2,
+          "aliases": [
+            "tipping bucket"
+          ]
+        },
+        {
+          "name": "Aneroid barometer",
+          "tier": 2,
+          "aliases": [
+            "aneroid"
+          ]
+        },
+        {
+          "name": "Max-min thermometer",
+          "tier": 2,
+          "aliases": [
+            "maximum minimum thermometer",
+            "Six's thermometer",
+            "high-low thermometer"
+          ]
+        },
+        {
+          "name": "Stevenson screen",
+          "tier": 3,
+          "aliases": [
+            "instrument shelter",
+            "radiation shield",
+            "Cotton Region Shelter",
+            "weather shelter"
+          ]
+        },
+        {
+          "name": "Pyranometer",
+          "tier": 3,
+          "aliases": [
+            "solar radiation sensor",
+            "solarimeter"
+          ]
+        },
+        {
+          "name": "Ceilometer",
+          "tier": 3,
+          "aliases": [
+            "cloud height indicator",
+            "cloud base sensor"
+          ]
+        },
+        {
+          "name": "Snow stake",
+          "tier": 3,
+          "aliases": [
+            "snow depth stake"
+          ]
+        },
+        {
+          "name": "Snow pillow",
+          "tier": 3
+        },
+        {
+          "name": "Lightning detector",
+          "tier": 3,
+          "aliases": [
+            "lightning sensor"
+          ]
+        },
+        {
+          "name": "Data logger",
+          "tier": 3
+        },
+        {
+          "name": "Weighing rain gauge",
+          "tier": 3,
+          "aliases": [
+            "weighing gauge",
+            "weighing precipitation gauge"
+          ]
+        },
+        {
+          "name": "Barograph",
+          "tier": 3,
+          "aliases": [
+            "recording barometer"
+          ]
+        },
+        {
+          "name": "Mercury barometer",
+          "tier": 3,
+          "aliases": [
+            "Torricelli barometer"
+          ]
+        },
+        {
+          "name": "Soil moisture sensor",
+          "tier": 3,
+          "aliases": [
+            "soil moisture probe",
+            "TDR probe"
+          ]
+        },
+        {
+          "name": "ASOS",
+          "tier": 3,
+          "aliases": [
+            "Automated Surface Observing System"
+          ]
+        },
+        {
+          "name": "Sonic anemometer",
+          "tier": 4,
+          "aliases": [
+            "ultrasonic anemometer",
+            "ultrasonic wind sensor"
+          ]
+        },
+        {
+          "name": "Snow depth sensor",
+          "tier": 4,
+          "aliases": [
+            "ultrasonic snow depth sensor",
+            "snow depth gauge"
+          ]
+        },
+        {
+          "name": "Visibility sensor",
+          "tier": 4,
+          "aliases": [
+            "transmissometer",
+            "forward scatter sensor"
+          ]
+        },
+        {
+          "name": "Disdrometer",
+          "tier": 4,
+          "aliases": [
+            "drop size sensor"
+          ]
+        },
+        {
+          "name": "Net radiometer",
+          "tier": 4,
+          "aliases": [
+            "radiometer"
+          ]
+        },
+        {
+          "name": "Soil thermometer",
+          "tier": 4,
+          "aliases": [
+            "soil temperature probe"
+          ]
+        },
+        {
+          "name": "Leaf wetness sensor",
+          "tier": 4,
+          "aliases": [
+            "leaf wetness"
+          ]
+        },
+        {
+          "name": "Thermograph",
+          "tier": 4,
+          "aliases": [
+            "recording thermometer"
+          ]
+        },
+        {
+          "name": "Optical rain gauge",
+          "tier": 4,
+          "aliases": [
+            "optical precipitation sensor"
+          ]
+        },
+        {
+          "name": "UV sensor",
+          "tier": 4,
+          "aliases": [
+            "UV index meter",
+            "ultraviolet sensor"
+          ]
+        },
+        {
+          "name": "Sunshine recorder",
+          "tier": 4,
+          "aliases": [
+            "Campbell-Stokes recorder",
+            "Campbell-Stokes",
+            "sunshine duration sensor"
+          ]
+        },
+        {
+          "name": "Pyrheliometer",
+          "tier": 5,
+          "aliases": [
+            "direct beam radiometer"
+          ]
+        },
+        {
+          "name": "Wind profiler",
+          "tier": 5,
+          "aliases": [
+            "radar wind profiler",
+            "sodar"
+          ]
+        },
+        {
+          "name": "Present weather sensor",
+          "tier": 5,
+          "aliases": [
+            "precipitation identifier"
+          ]
+        },
+        {
+          "name": "Hail pad",
+          "tier": 5
+        },
+        {
+          "name": "Freezing rain sensor",
+          "tier": 5,
+          "aliases": [
+            "ice accretion sensor",
+            "icing sensor"
+          ]
+        },
+        {
+          "name": "Hygrothermograph",
+          "tier": 5,
+          "aliases": [
+            "thermohygrograph"
+          ]
+        },
+        {
+          "name": "Atmometer",
+          "tier": 5,
+          "aliases": [
+            "Bellani plate",
+            "Piche evaporimeter"
           ]
         }
       ]

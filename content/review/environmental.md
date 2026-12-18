@@ -102,3 +102,25 @@ Reviewed 18 added answers, 100 added aliases and 5 retiers (all 1 → 2). 0 answ
 - env-greenhouse-gas-climate-term: 0 cuts / 0 retiers / 1 added. Added Carbon monoxide (T4, indirect greenhouse gas per IPCC/EPA inventory). Before this, "carbon monoxide" fuzzed to Carbon dioxide at T0. Known leniency: a bare "nitrogen" scores Nitrogen trifluoride (T4) via partial; no clean content fix.
 - env-reactor-kinetics-term: 0 cuts / 0 retiers / 2 added. The prompt already counts trickling filters, RBCs and digesters as reactor types, so added Activated sludge reactor (T2, aliases: activated sludge, aeration tank/basin, oxidation ditch) and Lagoon (T3, stabilization/oxidation pond). Alias: chemostat on CMFR.
 - env-concentration-loading-unit: 5 cuts / 0 retiers / 5 added. Reworded the prompt to "…concentration, flow, loading or water quality" so NTU, color, odor, conductivity and pH units fit. Cut dBA (sound level, not concentration/flow/loading), mrem/yr (dose), Microns (length), Acre-feet (volume, not flow), mg-min/L CT (concentration x time, a disinfection dose). Renamed Becquerel to Bq/L (activity concentration). Added m3/d (T2; "m3/d" had partial-matched kg/m3·d at T4), gpm/ft2 (T2, filter loading rate), L/min (T3), lb/ft2/day (T4, clarifier solids loading), m3/m2·d (T4, SI overflow rate). Aliases: lbs per day, pounds/day on lb/day; cfm, cubic feet per minute on scfm. Tiers checked: kg/m3·d and lb BOD/1000 ft3/day stay T4 (volumetric organic loading in SI and US units; designers know them, students and most generalists don't, and they are hard to type in 25 s).
+
+## Review: round 3 additions (2026-12-18)
+
+Reviewed 4 new draft prompts (env-pollution-source, env-recyclable-material, env-water-conservation, env-carbon-footprint-reduction; all kept) and the additions to 14 existing prompts (11 added answers, ~45 added aliases). 1 answer cut, 0 retiers, 18 aliases cut, 1 answer split out, 2 sweep allow-list entries replaced by explicit aliases.
+
+Existing prompts (content/topics/environmental.json):
+- env-air-pollution-control, "Tall stack": cut. Stack height is dispersion, not control; CAA section 123 bars crediting stack height above GEP as an emission limitation. A PE would mark it wrong.
+- env-drinking-water-treatment-process, "Clearwell storage" alias "contact time": cut. Contact time (CT) is a disinfection parameter, not the clearwell.
+- env-dont-flush-down-drain, "Household hazardous waste" aliases "Drano", "drain cleaner": cut. Drain cleaner is made to be poured down a drain. "bleach" and "cleaning products" stay (on EPA HHW lists).
+- env-environmental-disaster, "Amazon deforestation" alias "Amazon rainforest": cut. A place, not a disaster.
+- env-sampling-lab-method, "Kemmerer bottle" aliases "water sampler", "water sampling bottle": cut. Generic; the Van Dorn sampler on the same prompt is also a water sampling bottle.
+- env-greenhouse-gas-climate-term, "Glacier retreat" aliases "Arctic sea ice loss", "sea ice loss": cut. Sea ice is frozen seawater, not glacial ice. "polar ice caps" and "ice caps" stay.
+- env-greenhouse-gas-climate-term, "Greenhouse gas emissions" aliases "greenhouse gas", "greenhouse gases", "GHG", "GHGs": cut. They repeat the prompt's own category ("Name a greenhouse gas") and would score a non-answer. "emissions", "carbon emissions", "GHG emissions", "CO2 emissions" stay.
+- Checked and kept: Looped main, Rechlorination station, Pathogens, Vehicle exhaust (EPA treats vehicle and diesel exhaust as air pollutants), Biological pollutants (EPA indoor-air category), Ozone hole, Acid rain, Amazon deforestation, Renewable energy, and the other added aliases (water line, tower, pressure regulator, oxygen, water hardness, salt, sulfur, parasites, clay, ocean plastic, fuel, dams, energy storage, climate change).
+
+Drafts (content/drafts/environmental.json):
+- env-pollution-source, "Leaking underground storage tanks" alias "tanks": cut (too generic).
+- env-pollution-source, "Agricultural burning" aliases "prescribed burns", "controlled burns": cut. Prescribed burns are forest and range management, not agriculture.
+- env-water-conservation, "Shower instead of bath" alias "bath": cut. "bath" alone names the opposite of the answer.
+- env-carbon-footprint-reduction, "Smart thermostat": aliases "thermostat", "lower the thermostat", "adjust thermostat" were a behaviour, not the device. Split into a new answer "Adjust the thermostat" (T1; thermostat, lower/turn down the thermostat, turn down the heat).
+- Sweep allow-list: "paper|env-pollution-source" and "public|env-carbon-footprint-reduction" were stale (drafts are not in the live sweep, so the sweep test failed). Replaced by explicit aliases "paper" (Paper mills) and "public" (Public transit), which give the same result.
+- Fit: env-carbon-footprint-reduction is lifestyle-heavy but on-topic for environmental engineering and carries engineering deep cuts (low-carbon concrete, mass timber, LDAR), so it is kept.

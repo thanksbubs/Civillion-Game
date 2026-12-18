@@ -369,6 +369,27 @@
           "name": "Turgor pressure",
           "tier": 5,
           "note": "Water pressure inside plant cells."
+        },
+        {
+          "name": "Area load",
+          "tier": 3,
+          "aliases": [
+            "live load",
+            "snow load",
+            "floor load",
+            "load per area",
+            "surface load",
+            "uniform area load"
+          ],
+          "note": "A load per unit area such as 50 psf is a pressure."
+        },
+        {
+          "name": "Vickers hardness",
+          "tier": 4,
+          "aliases": [
+            "indentation hardness"
+          ],
+          "note": "HV is force over indent area, so it can be stated in MPa."
         }
       ]
     },
@@ -530,7 +551,8 @@
             "Charpy energy",
             "impact energy",
             "impact strength",
-            "CVN toughness"
+            "CVN toughness",
+            "impact resistance"
           ]
         },
         {
@@ -811,7 +833,8 @@
           "name": "Allowable stress",
           "tier": 2,
           "aliases": [
-            "working stress"
+            "working stress",
+            "design stress"
           ]
         },
         {
@@ -850,7 +873,9 @@
           "name": "Yield stress",
           "tier": 2,
           "aliases": [
-            "yield strength"
+            "yield strength",
+            "proof stress",
+            "0.2% proof stress"
           ]
         },
         {
@@ -1073,7 +1098,9 @@
           "tier": 0,
           "aliases": [
             "tensile load",
-            "axial tension"
+            "axial tension",
+            "stretching",
+            "pulling"
           ]
         },
         {
@@ -1081,7 +1108,9 @@
           "tier": 0,
           "aliases": [
             "compressive load",
-            "axial compression"
+            "axial compression",
+            "squeezing",
+            "pushing"
           ]
         },
         {
@@ -1199,7 +1228,8 @@
           "tier": 2,
           "aliases": [
             "temperature change",
-            "thermal"
+            "thermal",
+            "temperature"
           ]
         },
         {
@@ -1425,6 +1455,46 @@
           "name": "Proportional loading",
           "tier": 5,
           "note": "All loads rise together in fixed ratios; plasticity theory often assumes it."
+        },
+        {
+          "name": "Ice load",
+          "tier": 3,
+          "aliases": [
+            "icing",
+            "ice accretion"
+          ]
+        },
+        {
+          "name": "Rain load",
+          "tier": 3,
+          "aliases": [
+            "ponding load"
+          ]
+        },
+        {
+          "name": "Wave load",
+          "tier": 3,
+          "aliases": [
+            "wave loading",
+            "wave force"
+          ]
+        },
+        {
+          "name": "Hydrostatic load",
+          "tier": 3,
+          "aliases": [
+            "fluid pressure",
+            "water pressure"
+          ]
+        },
+        {
+          "name": "Earth pressure",
+          "tier": 3,
+          "aliases": [
+            "soil load",
+            "soil pressure",
+            "lateral earth pressure"
+          ]
         }
       ]
     },
@@ -1458,7 +1528,9 @@
             "concrete cylinder test",
             "cylinder break",
             "cylinder test",
-            "compression"
+            "compression",
+            "cube test",
+            "cube crushing test"
           ]
         },
         {
@@ -1489,7 +1561,8 @@
             "flexure test",
             "flexural test",
             "modulus of rupture test",
-            "MOR test"
+            "MOR test",
+            "beam test"
           ]
         },
         {
@@ -1503,7 +1576,9 @@
           "name": "Brinell hardness test",
           "tier": 2,
           "aliases": [
-            "Brinell"
+            "Brinell",
+            "ball indentation",
+            "ball indentation test"
           ]
         },
         {
@@ -1769,6 +1844,53 @@
             "Iosipescu",
             "V-notched beam shear"
           ]
+        },
+        {
+          "name": "Hydrostatic test",
+          "tier": 3,
+          "aliases": [
+            "hydrotest",
+            "pressure test",
+            "hydrostatic pressure test"
+          ]
+        },
+        {
+          "name": "Burst test",
+          "tier": 4,
+          "aliases": [
+            "burst pressure test"
+          ]
+        },
+        {
+          "name": "Jominy end-quench test",
+          "tier": 4,
+          "aliases": [
+            "jominy",
+            "end quench test",
+            "hardenability test",
+            "jominy test"
+          ],
+          "note": "Measures how deep a steel hardens by quenching one end of a bar."
+        },
+        {
+          "name": "Wear test",
+          "tier": 3,
+          "aliases": [
+            "abrasion test",
+            "pin on disk",
+            "pin-on-disc test",
+            "taber abrasion test"
+          ]
+        },
+        {
+          "name": "Los Angeles abrasion test",
+          "tier": 3,
+          "aliases": [
+            "la abrasion",
+            "la abrasion test",
+            "los angeles abrasion"
+          ],
+          "note": "Tumbles aggregate with steel balls to measure toughness and abrasion loss."
         }
       ]
     },
@@ -1933,7 +2055,10 @@
             "KIC",
             "stress intensity criterion",
             "LEFM",
-            "linear elastic fracture mechanics"
+            "linear elastic fracture mechanics",
+            "k1c",
+            "j integral",
+            "j-integral criterion"
           ],
           "note": "Fracture when the stress intensity factor K reaches the fracture toughness KIC."
         },
@@ -2136,7 +2261,8 @@
             "sigma avg",
             "center",
             "center of the circle",
-            "centre of Mohr's circle"
+            "centre of Mohr's circle",
+            "average stress"
           ]
         },
         {
@@ -2507,7 +2633,8 @@
             "initial crookedness",
             "out-of-straightness",
             "crookedness",
-            "initial curvature"
+            "initial curvature",
+            "dent"
           ]
         },
         {
@@ -2694,6 +2821,23 @@
             "batten plates",
             "lacing bars"
           ]
+        },
+        {
+          "name": "Flexural rigidity",
+          "tier": 2,
+          "aliases": [
+            "ei",
+            "bending stiffness"
+          ]
+        },
+        {
+          "name": "Corrosion",
+          "tier": 3,
+          "aliases": [
+            "section loss",
+            "rust"
+          ],
+          "note": "Section loss cuts both area and moment of inertia."
         }
       ]
     },
@@ -2883,7 +3027,9 @@
           "aliases": [
             "extreme fibre",
             "outermost fiber",
-            "c"
+            "c",
+            "fiber stress",
+            "extreme fiber stress"
           ]
         },
         {
@@ -3006,7 +3152,8 @@
           "tier": 3,
           "aliases": [
             "moment curvature",
-            "M = EI kappa"
+            "M = EI kappa",
+            "m/ei"
           ]
         },
         {
@@ -3139,6 +3286,72 @@
           "aliases": [
             "sandwich beam"
           ]
+        },
+        {
+          "name": "Continuous beam",
+          "tier": 2,
+          "aliases": [
+            "continuous span"
+          ]
+        },
+        {
+          "name": "Fixed-end beam",
+          "tier": 2,
+          "aliases": [
+            "fixed beam",
+            "fixed-fixed beam",
+            "built-in beam"
+          ]
+        },
+        {
+          "name": "Overhanging beam",
+          "tier": 2,
+          "aliases": [
+            "overhang",
+            "overhanging"
+          ]
+        },
+        {
+          "name": "Span length",
+          "tier": 2,
+          "aliases": [
+            "span"
+          ]
+        },
+        {
+          "name": "Span-to-depth ratio",
+          "tier": 3,
+          "aliases": [
+            "span to depth",
+            "l/d ratio",
+            "span/depth"
+          ]
+        },
+        {
+          "name": "Macaulay's method",
+          "tier": 3,
+          "aliases": [
+            "macaulay",
+            "singularity functions",
+            "discontinuity functions",
+            "macaulay brackets"
+          ]
+        },
+        {
+          "name": "Virtual work",
+          "tier": 3,
+          "aliases": [
+            "unit load method",
+            "virtual work method",
+            "dummy load method"
+          ]
+        },
+        {
+          "name": "Castigliano's theorem",
+          "tier": 3,
+          "aliases": [
+            "castigliano"
+          ]
         }
       ]
     },
@@ -3185,7 +3398,8 @@
             "VQ/It",
             "shear stress formula",
             "τ = VQ/It",
-            "VQ over It"
+            "VQ over It",
+            "vq/ib"
           ]
         },
         {
@@ -3193,7 +3407,8 @@
           "tier": 1,
           "aliases": [
             "parabolic distribution",
-            "shear stress distribution"
+            "shear stress distribution",
+            "parabola"
           ]
         },
         {
@@ -3266,7 +3481,8 @@
           "tier": 2,
           "aliases": [
             "max shear at neutral axis",
-            "maximum shear stress"
+            "maximum shear stress",
+            "max shear"
           ]
         },
         {
@@ -3483,6 +3699,22 @@
             "Wagner beam"
           ],
           "note": "Post-buckling diagonal tension in thin shear webs."
+        },
+        {
+          "name": "Average shear stress",
+          "tier": 2,
+          "aliases": [
+            "average shear",
+            "v/a",
+            "tau = v/a"
+          ]
+        },
+        {
+          "name": "Box beam",
+          "tier": 2,
+          "aliases": [
+            "box girder"
+          ]
         }
       ]
     },
@@ -3514,7 +3746,9 @@
             "gamma",
             "torsional strain",
             "engineering shear strain",
-            "shear"
+            "shear",
+            "angular strain",
+            "angular distortion"
           ]
         },
         {
@@ -3784,6 +4018,18 @@
           "name": "Eigenstrain",
           "tier": 5,
           "note": "Stress-free strain like thermal expansion or misfit, in Mura's terminology."
+        },
+        {
+          "name": "Hoop strain",
+          "tier": 3,
+          "aliases": [
+            "circumferential strain",
+            "tangential strain"
+          ]
+        },
+        {
+          "name": "Radial strain",
+          "tier": 3
         }
       ]
     },
@@ -3811,7 +4057,9 @@
           "aliases": [
             "phi",
             "twist angle",
-            "TL/JG"
+            "TL/JG",
+            "tl/gj",
+            "phi = tl/jg"
           ]
         },
         {
@@ -3893,7 +4141,8 @@
             "power transmitted",
             "horsepower",
             "power",
-            "P = 2πfT"
+            "P = 2πfT",
+            "p=2pi n t"
           ]
         },
         {
@@ -4087,6 +4336,14 @@
           "tier": 5,
           "aliases": [
             "Saint-Venant semi-inverse method"
+          ]
+        },
+        {
+          "name": "Stress concentration",
+          "tier": 3,
+          "aliases": [
+            "stress concentration factor",
+            "kt"
           ]
         }
       ]
@@ -4415,6 +4672,15 @@
             "Mullins"
           ],
           "note": "Stress softening of rubber after its first loading."
+        },
+        {
+          "name": "Toe region",
+          "tier": 4,
+          "aliases": [
+            "toe",
+            "toe compensation"
+          ],
+          "note": "Initial nonlinear stretch from slack and seating, corrected out before measuring modulus."
         }
       ]
     },
@@ -4439,7 +4705,8 @@
             "stiffness",
             "Ec",
             "Es",
-            "modulus"
+            "modulus",
+            "tensile modulus"
           ]
         },
         {
@@ -4656,6 +4923,30 @@
             "Mooney-Rivlin"
           ],
           "note": "Material constants of a classic rubber (hyperelastic) model."
+        },
+        {
+          "name": "Axial rigidity",
+          "tier": 3,
+          "aliases": [
+            "ea",
+            "axial stiffness"
+          ]
+        },
+        {
+          "name": "Flexural rigidity",
+          "tier": 3,
+          "aliases": [
+            "ei",
+            "bending stiffness"
+          ]
+        },
+        {
+          "name": "Torsional rigidity",
+          "tier": 3,
+          "aliases": [
+            "gj",
+            "torsional stiffness"
+          ]
         }
       ]
     },
@@ -4834,7 +5125,9 @@
           "name": "Absolute maximum shear",
           "tier": 3,
           "aliases": [
-            "out-of-plane shear"
+            "out-of-plane shear",
+            "max shear",
+            "maximum shear stress"
           ],
           "note": "For a thin cylinder it is pr/2t, acting out of plane."
         },
@@ -4954,7 +5247,9 @@
           "tier": 4,
           "aliases": [
             "collapse pressure",
-            "external pressure"
+            "external pressure",
+            "buckling",
+            "vacuum buckling"
           ]
         },
         {
@@ -5042,7 +5337,9 @@
             "geometric discontinuity",
             "discontinuity",
             "abrupt change",
-            "sudden change in diameter"
+            "sudden change in diameter",
+            "geometry change",
+            "change in geometry"
           ]
         },
         {
@@ -5311,6 +5608,14 @@
             "retaining ring groove",
             "circlip groove"
           ]
+        },
+        {
+          "name": "Knot in wood",
+          "tier": 3,
+          "aliases": [
+            "knot",
+            "knothole"
+          ]
         }
       ]
     },
@@ -5346,7 +5651,8 @@
           "name": "Endurance limit",
           "tier": 1,
           "aliases": [
-            "fatigue limit"
+            "fatigue limit",
+            "infinite life"
           ]
         },
         {
@@ -5692,6 +5998,30 @@
             "Elber"
           ],
           "note": "Crack faces touch before full unloading, slowing growth."
+        },
+        {
+          "name": "Crack propagation",
+          "tier": 2,
+          "aliases": [
+            "crack propagation rate"
+          ]
+        },
+        {
+          "name": "Elevated temperature",
+          "tier": 2,
+          "aliases": [
+            "temperature",
+            "high temperature"
+          ]
+        },
+        {
+          "name": "Homologous temperature",
+          "tier": 4,
+          "aliases": [
+            "t/tm",
+            "temperature ratio"
+          ],
+          "note": "Creep matters above roughly 0.4 of the absolute melting temperature."
         }
       ]
     },
@@ -5956,7 +6286,9 @@
           "name": "Thermoelastic stress analysis",
           "tier": 5,
           "aliases": [
-            "TSA"
+            "TSA",
+            "thermography",
+            "infrared thermography"
           ],
           "note": "Infrared camera reads tiny temperature swings that track cyclic stress."
         },
@@ -6264,6 +6596,22 @@
             "EDM"
           ],
           "note": "Leaves a thin re-cast layer with tensile residual stress."
+        },
+        {
+          "name": "Hot-dip galvanizing",
+          "tier": 3,
+          "aliases": [
+            "galvanizing",
+            "galvanising"
+          ]
+        },
+        {
+          "name": "Stamping",
+          "tier": 3,
+          "aliases": [
+            "press forming",
+            "sheet metal stamping"
+          ]
         }
       ]
     },
@@ -6615,6 +6963,67 @@
           "aliases": [
             "propeller"
           ]
+        },
+        {
+          "name": "Tree trunk",
+          "tier": 3,
+          "aliases": [
+            "tree"
+          ]
+        },
+        {
+          "name": "Screwdriver",
+          "tier": 3,
+          "aliases": [
+            "screwdriver shaft"
+          ]
+        },
+        {
+          "name": "Aircraft wing",
+          "tier": 2,
+          "aliases": [
+            "wing",
+            "airplane wing"
+          ]
+        },
+        {
+          "name": "Bicycle frame",
+          "tier": 2,
+          "aliases": [
+            "bike frame"
+          ]
+        },
+        {
+          "name": "Vehicle chassis",
+          "tier": 3,
+          "aliases": [
+            "car frame",
+            "truck frame",
+            "chassis"
+          ]
+        },
+        {
+          "name": "Leaning ladder",
+          "tier": 3,
+          "aliases": [
+            "ladder"
+          ]
+        },
+        {
+          "name": "Ship hull girder",
+          "tier": 4,
+          "aliases": [
+            "ship hull",
+            "hull"
+          ]
+        },
+        {
+          "name": "Basketball hoop pole",
+          "tier": 3,
+          "aliases": [
+            "basketball hoop",
+            "basketball pole"
+          ]
         }
       ]
     },
@@ -6885,7 +7294,8 @@
           "tier": 3,
           "aliases": [
             "plasticized PVC",
-            "vinyl"
+            "vinyl",
+            "pvc"
           ]
         },
         {
@@ -7002,6 +7412,30 @@
           "aliases": [
             "pure vanadium"
           ]
+        },
+        {
+          "name": "PET",
+          "tier": 3,
+          "aliases": [
+            "polyethylene terephthalate",
+            "polyester"
+          ]
+        },
+        {
+          "name": "Mozzarella",
+          "tier": 4,
+          "aliases": [
+            "melted cheese",
+            "string cheese"
+          ]
+        },
+        {
+          "name": "Bread dough",
+          "tier": 4,
+          "aliases": [
+            "dough",
+            "pizza dough"
+          ]
         }
       ]
     },
@@ -7039,7 +7473,8 @@
             "spanner",
             "socket wrench",
             "torque wrench",
-            "lug wrench"
+            "lug wrench",
+            "ratchet"
           ]
         },
         {
@@ -7171,7 +7606,8 @@
             "tap handle",
             "valve stem",
             "valve handle",
-            "spigot"
+            "spigot",
+            "tap"
           ]
         },
         {
@@ -7475,6 +7911,29 @@
             "Z purlin"
           ],
           "note": "Load a channel through its web and it twists: the shear center lies outside the web."
+        },
+        {
+          "name": "Twist tie",
+          "tier": 3
+        },
+        {
+          "name": "Thread-cutting tap",
+          "tier": 3,
+          "aliases": [
+            "threading tap",
+            "tap and die"
+          ]
+        },
+        {
+          "name": "Hand crank",
+          "tier": 3,
+          "aliases": [
+            "crank handle"
+          ]
+        },
+        {
+          "name": "Balloon animal",
+          "tier": 4
         }
       ]
     },
@@ -7562,7 +8021,8 @@
             "π²EI/L²",
             "Euler critical load",
             "Euler column formula",
-            "Euler load"
+            "Euler load",
+            "pi^2 ei/(kl)^2"
           ]
         },
         {
@@ -7861,7 +8321,8 @@
           "aliases": [
             "I = bh³/12",
             "b h cubed over 12",
-            "moment of inertia of a rectangle"
+            "moment of inertia of a rectangle",
+            "bd^3/12"
           ],
           "note": "I of a rectangle about its centroidal axis."
         },
@@ -8039,7 +8500,9 @@
             "EI w'''' = q",
             "beam equation",
             "Euler-Bernoulli",
-            "Euler Bernoulli beam theory"
+            "Euler Bernoulli beam theory",
+            "ei d4y/dx4 = w",
+            "ei y'''' = w"
           ]
         },
         {
@@ -8104,7 +8567,9 @@
             "ln(L/L0)",
             "logarithmic strain",
             "natural strain",
-            "εT = ln(1+ε)"
+            "εT = ln(1+ε)",
+            "ln(1+e)",
+            "epsilon = ln(1+e)"
           ]
         },
         {
@@ -8310,6 +8775,34 @@
             "Wahl correction factor",
             "wahl"
           ]
+        },
+        {
+          "name": "πd⁴/64",
+          "tier": 3,
+          "aliases": [
+            "pi r^4/4"
+          ],
+          "note": "Moment of inertia of a solid circle."
+        },
+        {
+          "name": "wL⁴/384EI",
+          "tier": 4,
+          "note": "Midspan deflection of a fixed-fixed beam under uniform load."
+        },
+        {
+          "name": "ML²/2EI",
+          "tier": 5,
+          "note": "Tip deflection of a cantilever with an end moment."
+        },
+        {
+          "name": "PL²/2EI",
+          "tier": 5,
+          "note": "End slope of a cantilever with a tip load."
+        },
+        {
+          "name": "wL³/6EI",
+          "tier": 5,
+          "note": "End slope of a cantilever under uniform load."
         }
       ]
     },
@@ -8957,6 +9450,23 @@
             "LME"
           ],
           "note": "Molten zinc in galvanizing can crack stressed steel."
+        },
+        {
+          "name": "Sulfate attack",
+          "tier": 4,
+          "aliases": [
+            "chemical attack",
+            "sulfate"
+          ]
+        },
+        {
+          "name": "UV degradation",
+          "tier": 4,
+          "aliases": [
+            "uv damage",
+            "sunlight degradation",
+            "uv"
+          ]
         }
       ]
     },
@@ -9426,6 +9936,38 @@
         {
           "name": "Beryllium",
           "tier": 5
+        },
+        {
+          "name": "Chocolate",
+          "tier": 4,
+          "aliases": [
+            "chocolate bar"
+          ]
+        },
+        {
+          "name": "Dry spaghetti",
+          "tier": 3,
+          "aliases": [
+            "spaghetti",
+            "dry pasta",
+            "pasta"
+          ],
+          "note": "Feynman wondered why it rarely snaps into just two pieces."
+        },
+        {
+          "name": "Crackers",
+          "tier": 4,
+          "aliases": [
+            "saltine"
+          ]
+        },
+        {
+          "name": "Frozen rubber",
+          "tier": 5,
+          "aliases": [
+            "rubber in liquid nitrogen"
+          ],
+          "note": "Below its glass transition rubber shatters."
         }
       ]
     },
@@ -9490,7 +10032,9 @@
             "increase I",
             "larger moment of inertia",
             "more moment of inertia",
-            "bigger I"
+            "bigger I",
+            "increase ei",
+            "increase flexural rigidity"
           ]
         },
         {
@@ -9527,7 +10071,8 @@
             "fixed-fixed",
             "end fixity",
             "moment connections",
-            "rigid connections"
+            "rigid connections",
+            "fixed connection"
           ]
         },
         {
@@ -9701,7 +10246,8 @@
           "tier": 3,
           "aliases": [
             "add knee braces",
-            "kicker"
+            "kicker",
+            "bracing"
           ],
           "note": "Shortens the effective span."
         },
@@ -9779,7 +10325,8 @@
             "doubled joists",
             "two-ply",
             "double up",
-            "doubled beam"
+            "doubled beam",
+            "add another beam"
           ]
         },
         {
@@ -9916,6 +10463,14 @@
             "concrete-filled tube",
             "CFT",
             "concrete fill"
+          ]
+        },
+        {
+          "name": "Use an arch",
+          "tier": 4,
+          "aliases": [
+            "arch",
+            "make it an arch"
           ]
         }
       ]
@@ -10123,7 +10678,8 @@
             "aluminum bat",
             "metal bat",
             "baseball bat",
-            "softball bat"
+            "softball bat",
+            "bat"
           ]
         },
         {
@@ -10452,6 +11008,52 @@
             "pneumatic bones",
             "air sacs in bones"
           ]
+        },
+        {
+          "name": "Drinking straw",
+          "tier": 2
+        },
+        {
+          "name": "Steel utility pole",
+          "tier": 3,
+          "aliases": [
+            "utility pole",
+            "power pole",
+            "transmission pole"
+          ]
+        },
+        {
+          "name": "Pipe railing",
+          "tier": 3,
+          "aliases": [
+            "handrail",
+            "railing",
+            "pipe handrail"
+          ]
+        },
+        {
+          "name": "Aluminum ladder",
+          "tier": 3,
+          "aliases": [
+            "ladder",
+            "ladder rails"
+          ]
+        },
+        {
+          "name": "Tripod legs",
+          "tier": 3,
+          "aliases": [
+            "tripod",
+            "camera tripod"
+          ]
+        },
+        {
+          "name": "Walking cane",
+          "tier": 3,
+          "aliases": [
+            "cane",
+            "walking stick"
+          ]
         }
       ]
     },
@@ -10510,7 +11112,9 @@
           "aliases": [
             "sagging power lines",
             "transmission line",
-            "overhead lines"
+            "overhead lines",
+            "overhead wires",
+            "electrical wires"
           ]
         },
         {
@@ -10540,7 +11144,9 @@
             "rigid pavement",
             "concrete road",
             "highway pavement",
-            "pavement joints"
+            "pavement joints",
+            "concrete slab",
+            "slab on grade"
           ]
         },
         {
@@ -10893,7 +11499,8 @@
           "aliases": [
             "cryogenic tank",
             "lng storage tank",
-            "cryogenic piping"
+            "cryogenic piping",
+            "lng"
           ]
         },
         {
@@ -10976,6 +11583,39 @@
           "aliases": [
             "kovar",
             "hermetic seal"
+          ]
+        },
+        {
+          "name": "Contraction joint",
+          "tier": 2,
+          "aliases": [
+            "control joint",
+            "sawcut joint"
+          ]
+        },
+        {
+          "name": "Gutters",
+          "tier": 3,
+          "aliases": [
+            "rain gutter",
+            "downspout"
+          ]
+        },
+        {
+          "name": "HVAC ductwork",
+          "tier": 3,
+          "aliases": [
+            "duct",
+            "ductwork",
+            "hvac duct"
+          ]
+        },
+        {
+          "name": "Solar panel racking",
+          "tier": 3,
+          "aliases": [
+            "solar panel",
+            "solar array"
           ]
         }
       ]
@@ -11459,6 +12099,1730 @@
             "flight 232"
           ],
           "note": "1989: a fatigue crack in a fan disk led to loss of all hydraulics."
+        },
+        {
+          "name": "Stay cable",
+          "tier": 3,
+          "aliases": [
+            "cable stay"
+          ]
+        },
+        {
+          "name": "Propeller",
+          "tier": 3,
+          "aliases": [
+            "propeller blade"
+          ]
+        },
+        {
+          "name": "Railroad wheel",
+          "tier": 3,
+          "aliases": [
+            "train wheel",
+            "wheel",
+            "car wheel"
+          ]
+        },
+        {
+          "name": "Gusset plate",
+          "tier": 3,
+          "aliases": [
+            "gusset"
+          ]
+        },
+        {
+          "name": "Stringer-to-floor-beam connection",
+          "tier": 4,
+          "aliases": [
+            "stringer",
+            "floor beam",
+            "floor beam connection"
+          ]
+        },
+        {
+          "name": "Bicycle chain",
+          "tier": 3,
+          "aliases": [
+            "chain",
+            "bike chain"
+          ]
+        },
+        {
+          "name": "Reinforcing bar",
+          "tier": 4,
+          "aliases": [
+            "rebar"
+          ],
+          "note": "Rebar fatigue is checked in bridge decks under heavy truck traffic."
+        },
+        {
+          "name": "Asphalt pavement",
+          "tier": 3,
+          "aliases": [
+            "asphalt",
+            "pavement",
+            "alligator cracking"
+          ],
+          "note": "Bottom-up fatigue cracking shows as alligator cracking."
+        },
+        {
+          "name": "Stent",
+          "tier": 4,
+          "aliases": [
+            "heart stent"
+          ]
+        },
+        {
+          "name": "Bone",
+          "tier": 4,
+          "aliases": [
+            "stress fracture"
+          ],
+          "note": "A stress fracture is a fatigue fracture of bone."
+        }
+      ]
+    },
+    {
+      "id": "mom-absorbs-impact",
+      "topic": "mechanics-of-materials",
+      "text": "Name something designed to absorb energy in a crash, impact or earthquake",
+      "difficulty": "intro",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Crumple zone",
+          "tier": 0,
+          "aliases": [
+            "crush zone"
+          ]
+        },
+        {
+          "name": "Airbag",
+          "tier": 0
+        },
+        {
+          "name": "Bike helmet",
+          "tier": 0,
+          "aliases": [
+            "helmet",
+            "bicycle helmet"
+          ]
+        },
+        {
+          "name": "Car bumper",
+          "tier": 0,
+          "aliases": [
+            "bumper"
+          ]
+        },
+        {
+          "name": "Guardrail",
+          "tier": 1,
+          "aliases": [
+            "w-beam guardrail",
+            "highway guardrail",
+            "crash barrier"
+          ]
+        },
+        {
+          "name": "Crash cushion",
+          "tier": 1,
+          "aliases": [
+            "impact attenuator",
+            "sand barrels",
+            "crash attenuator"
+          ]
+        },
+        {
+          "name": "Shock absorber",
+          "tier": 1,
+          "aliases": [
+            "shocks"
+          ]
+        },
+        {
+          "name": "Bubble wrap",
+          "tier": 1
+        },
+        {
+          "name": "Packing foam",
+          "tier": 1,
+          "aliases": [
+            "styrofoam",
+            "packaging foam",
+            "packing peanuts",
+            "foam"
+          ]
+        },
+        {
+          "name": "Hard hat",
+          "tier": 1,
+          "aliases": [
+            "safety helmet"
+          ]
+        },
+        {
+          "name": "Football helmet",
+          "tier": 1
+        },
+        {
+          "name": "Gym mat",
+          "tier": 1,
+          "aliases": [
+            "crash mat",
+            "landing mat",
+            "mats"
+          ]
+        },
+        {
+          "name": "Protective case",
+          "tier": 2,
+          "aliases": [
+            "otterbox",
+            "rugged case"
+          ]
+        },
+        {
+          "name": "Running shoe",
+          "tier": 2,
+          "aliases": [
+            "sneakers",
+            "shoe midsole",
+            "shoes"
+          ]
+        },
+        {
+          "name": "Knee pads",
+          "tier": 2
+        },
+        {
+          "name": "Mouthguard",
+          "tier": 2
+        },
+        {
+          "name": "Dock fender",
+          "tier": 2,
+          "aliases": [
+            "fender",
+            "boat fender",
+            "marine fender",
+            "tire fender"
+          ]
+        },
+        {
+          "name": "Truck-mounted attenuator",
+          "tier": 2,
+          "aliases": [
+            "tma",
+            "crash truck"
+          ]
+        },
+        {
+          "name": "Shin guards",
+          "tier": 2,
+          "aliases": [
+            "shin pads"
+          ]
+        },
+        {
+          "name": "Boxing gloves",
+          "tier": 2
+        },
+        {
+          "name": "Car seat",
+          "tier": 2,
+          "aliases": [
+            "child car seat",
+            "infant car seat",
+            "booster seat"
+          ]
+        },
+        {
+          "name": "Shock-absorbing lanyard",
+          "tier": 2,
+          "aliases": [
+            "lanyard",
+            "fall arrest lanyard",
+            "energy absorber",
+            "personal fall arrest system"
+          ]
+        },
+        {
+          "name": "Safety net",
+          "tier": 2,
+          "aliases": [
+            "fall protection net",
+            "debris net",
+            "net"
+          ]
+        },
+        {
+          "name": "Crash pad",
+          "tier": 2,
+          "aliases": [
+            "bouldering pad"
+          ]
+        },
+        {
+          "name": "Padding",
+          "tier": 2,
+          "aliases": [
+            "cushioning"
+          ]
+        },
+        {
+          "name": "Tire",
+          "tier": 3,
+          "aliases": [
+            "old tires"
+          ]
+        },
+        {
+          "name": "Corrugated cardboard",
+          "tier": 3,
+          "aliases": [
+            "cardboard",
+            "cardboard box"
+          ]
+        },
+        {
+          "name": "Egg drop container",
+          "tier": 2,
+          "aliases": [
+            "egg drop",
+            "egg drop project"
+          ]
+        },
+        {
+          "name": "Seat belt",
+          "tier": 2,
+          "note": "The webbing is designed to stretch, spreading out the stop."
+        },
+        {
+          "name": "Runaway truck ramp",
+          "tier": 3,
+          "aliases": [
+            "arrester bed",
+            "gravel arrester bed",
+            "escape ramp"
+          ]
+        },
+        {
+          "name": "Cable barrier",
+          "tier": 3,
+          "aliases": [
+            "cable median barrier",
+            "cable guardrail"
+          ]
+        },
+        {
+          "name": "Breakaway sign post",
+          "tier": 3,
+          "aliases": [
+            "breakaway support",
+            "slip base",
+            "breakaway pole"
+          ]
+        },
+        {
+          "name": "Collapsible steering column",
+          "tier": 3,
+          "aliases": [
+            "collapsible steering"
+          ]
+        },
+        {
+          "name": "Guardrail end terminal",
+          "tier": 3,
+          "aliases": [
+            "end terminal",
+            "end treatment",
+            "energy-absorbing end terminal"
+          ]
+        },
+        {
+          "name": "Landing gear",
+          "tier": 3,
+          "aliases": [
+            "aircraft landing gear"
+          ]
+        },
+        {
+          "name": "Seismic damper",
+          "tier": 3,
+          "aliases": [
+            "viscous damper",
+            "fluid viscous damper",
+            "damper"
+          ]
+        },
+        {
+          "name": "Base isolator",
+          "tier": 3,
+          "aliases": [
+            "base isolation",
+            "seismic isolator"
+          ]
+        },
+        {
+          "name": "Buffer stop",
+          "tier": 3,
+          "aliases": [
+            "bumping post",
+            "end-of-track bumper",
+            "railway buffer"
+          ]
+        },
+        {
+          "name": "Playground surfacing",
+          "tier": 3,
+          "aliases": [
+            "rubber mulch",
+            "wood chips",
+            "playground mulch",
+            "rubber playground surface"
+          ]
+        },
+        {
+          "name": "Goalie pads",
+          "tier": 3,
+          "aliases": [
+            "hockey goalie pads",
+            "leg pads"
+          ]
+        },
+        {
+          "name": "Aircraft arresting gear",
+          "tier": 4,
+          "aliases": [
+            "arresting cable",
+            "arrestor wire",
+            "arresting wire"
+          ]
+        },
+        {
+          "name": "EMAS",
+          "tier": 4,
+          "aliases": [
+            "engineered materials arresting system",
+            "runway arrestor bed"
+          ],
+          "note": "Crushable concrete blocks past a runway end that stop an overrunning jet."
+        },
+        {
+          "name": "Buckling-restrained brace",
+          "tier": 4,
+          "aliases": [
+            "brb"
+          ]
+        },
+        {
+          "name": "Structural fuse",
+          "tier": 4,
+          "aliases": [
+            "replaceable fuse"
+          ]
+        },
+        {
+          "name": "Rockfall barrier",
+          "tier": 4,
+          "aliases": [
+            "rockfall netting",
+            "rockfall fence",
+            "flexible rockfall barrier"
+          ]
+        },
+        {
+          "name": "Pier fender system",
+          "tier": 4,
+          "aliases": [
+            "pier protection",
+            "bridge pier fender",
+            "protective dolphin"
+          ]
+        },
+        {
+          "name": "SAFER barrier",
+          "tier": 4,
+          "aliases": [
+            "soft wall",
+            "safer wall"
+          ],
+          "note": "Steel-and-foam soft wall on oval racetracks."
+        },
+        {
+          "name": "EPS helmet liner",
+          "tier": 4,
+          "aliases": [
+            "eps foam",
+            "expanded polystyrene liner"
+          ]
+        },
+        {
+          "name": "Crushable honeycomb",
+          "tier": 5,
+          "aliases": [
+            "honeycomb crush core",
+            "aluminum honeycomb"
+          ],
+          "note": "Apollo lunar module legs used crushable aluminum honeycomb cartridges."
+        },
+        {
+          "name": "Hydraulic buffer",
+          "tier": 5,
+          "aliases": [
+            "oil buffer",
+            "hydraulic bumper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mom-sags",
+      "topic": "mechanics-of-materials",
+      "text": "Name something that sags over time or under load",
+      "difficulty": "intro",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Power line",
+          "tier": 0,
+          "aliases": [
+            "electrical wires",
+            "telephone wire",
+            "wires",
+            "utility lines"
+          ]
+        },
+        {
+          "name": "Bookshelf",
+          "tier": 0,
+          "aliases": [
+            "shelf",
+            "shelves",
+            "bookcase"
+          ]
+        },
+        {
+          "name": "Mattress",
+          "tier": 0,
+          "aliases": [
+            "old mattress",
+            "bed"
+          ]
+        },
+        {
+          "name": "Hammock",
+          "tier": 0
+        },
+        {
+          "name": "Clothesline",
+          "tier": 0,
+          "aliases": [
+            "clothes line"
+          ]
+        },
+        {
+          "name": "Roof",
+          "tier": 1,
+          "aliases": [
+            "sagging roof",
+            "roof ridge",
+            "ridge",
+            "roofline",
+            "rafters",
+            "ridge beam"
+          ]
+        },
+        {
+          "name": "Floor",
+          "tier": 1,
+          "aliases": [
+            "sagging floor",
+            "old floor"
+          ]
+        },
+        {
+          "name": "Couch",
+          "tier": 1,
+          "aliases": [
+            "sofa",
+            "couch cushion",
+            "sofa cushion"
+          ]
+        },
+        {
+          "name": "Curtain rod",
+          "tier": 1,
+          "aliases": [
+            "shower rod",
+            "closet rod"
+          ]
+        },
+        {
+          "name": "Drywall ceiling",
+          "tier": 1,
+          "aliases": [
+            "ceiling",
+            "ceiling drywall",
+            "sagging ceiling"
+          ]
+        },
+        {
+          "name": "Tree branch",
+          "tier": 1,
+          "aliases": [
+            "branch",
+            "snow-laden branch"
+          ]
+        },
+        {
+          "name": "Gate",
+          "tier": 1,
+          "aliases": [
+            "sagging gate",
+            "fence gate"
+          ]
+        },
+        {
+          "name": "Floor joist",
+          "tier": 2,
+          "aliases": [
+            "joist",
+            "wood beam",
+            "beam",
+            "girder"
+          ]
+        },
+        {
+          "name": "Door",
+          "tier": 2,
+          "aliases": [
+            "sagging door"
+          ]
+        },
+        {
+          "name": "Rope bridge",
+          "tier": 2,
+          "aliases": [
+            "footbridge",
+            "suspension footbridge"
+          ]
+        },
+        {
+          "name": "Tarp",
+          "tier": 2,
+          "aliases": [
+            "tent",
+            "canopy"
+          ]
+        },
+        {
+          "name": "Trampoline",
+          "tier": 2
+        },
+        {
+          "name": "Old barn",
+          "tier": 2,
+          "aliases": [
+            "barn",
+            "barn roof"
+          ]
+        },
+        {
+          "name": "Deck",
+          "tier": 2,
+          "aliases": [
+            "deck joists",
+            "wood deck"
+          ]
+        },
+        {
+          "name": "Particleboard shelf",
+          "tier": 2,
+          "aliases": [
+            "particle board",
+            "mdf shelf",
+            "ikea shelf"
+          ]
+        },
+        {
+          "name": "Hanging chain",
+          "tier": 2,
+          "aliases": [
+            "chain",
+            "catenary chain"
+          ]
+        },
+        {
+          "name": "String lights",
+          "tier": 2,
+          "aliases": [
+            "christmas lights",
+            "fairy lights"
+          ]
+        },
+        {
+          "name": "Gutter",
+          "tier": 3,
+          "aliases": [
+            "rain gutter"
+          ]
+        },
+        {
+          "name": "Balcony",
+          "tier": 3,
+          "aliases": [
+            "cantilever balcony"
+          ]
+        },
+        {
+          "name": "Concrete slab",
+          "tier": 3,
+          "aliases": [
+            "slab",
+            "floor slab"
+          ]
+        },
+        {
+          "name": "Bridge span",
+          "tier": 3,
+          "aliases": [
+            "bridge",
+            "bridge deck"
+          ]
+        },
+        {
+          "name": "PVC pipe",
+          "tier": 3,
+          "aliases": [
+            "plastic pipe",
+            "pvc"
+          ]
+        },
+        {
+          "name": "Pipe between supports",
+          "tier": 3,
+          "aliases": [
+            "pipe span",
+            "pipe run",
+            "pipe rack"
+          ]
+        },
+        {
+          "name": "Park bench",
+          "tier": 3,
+          "aliases": [
+            "bench",
+            "wooden bench"
+          ]
+        },
+        {
+          "name": "Ceiling tile",
+          "tier": 3,
+          "aliases": [
+            "acoustic tile",
+            "drop ceiling"
+          ]
+        },
+        {
+          "name": "Banner",
+          "tier": 3,
+          "aliases": [
+            "hanging banner",
+            "sign banner"
+          ]
+        },
+        {
+          "name": "Net",
+          "tier": 3,
+          "aliases": [
+            "tennis net",
+            "volleyball net",
+            "badminton net"
+          ]
+        },
+        {
+          "name": "Slackline",
+          "tier": 3,
+          "aliases": [
+            "tightrope"
+          ]
+        },
+        {
+          "name": "Ponding on a flat roof",
+          "tier": 3,
+          "aliases": [
+            "ponding",
+            "flat roof"
+          ]
+        },
+        {
+          "name": "Crane boom",
+          "tier": 3,
+          "aliases": [
+            "boom",
+            "lattice boom"
+          ]
+        },
+        {
+          "name": "Old house",
+          "tier": 2,
+          "aliases": [
+            "house"
+          ]
+        },
+        {
+          "name": "Plywood sheet",
+          "tier": 3,
+          "aliases": [
+            "plywood",
+            "plywood on sawhorses"
+          ]
+        },
+        {
+          "name": "Ski lift cable",
+          "tier": 3,
+          "aliases": [
+            "chairlift cable",
+            "gondola cable"
+          ]
+        },
+        {
+          "name": "Lead roof",
+          "tier": 4,
+          "aliases": [
+            "lead sheet",
+            "lead pipe"
+          ],
+          "note": "Lead creeps at room temperature, so old lead roofs and pipes slowly slump."
+        },
+        {
+          "name": "Creep deflection",
+          "tier": 4,
+          "aliases": [
+            "creep",
+            "long-term deflection",
+            "long term creep"
+          ]
+        },
+        {
+          "name": "Overhead catenary",
+          "tier": 4,
+          "aliases": [
+            "catenary",
+            "overhead contact line"
+          ]
+        },
+        {
+          "name": "Covered bridge",
+          "tier": 4,
+          "aliases": [
+            "timber bridge",
+            "old wooden bridge"
+          ]
+        },
+        {
+          "name": "Spider web",
+          "tier": 4,
+          "aliases": [
+            "cobweb"
+          ]
+        },
+        {
+          "name": "Koror-Babeldaob Bridge",
+          "tier": 5,
+          "aliases": [
+            "koror bridge",
+            "palau bridge"
+          ],
+          "note": "Its record cantilever span sagged over a meter from creep before it collapsed in 1996."
+        },
+        {
+          "name": "Ship hull sagging",
+          "tier": 5,
+          "aliases": [
+            "sagging hull",
+            "hull sag"
+          ],
+          "note": "A hull bends down amidships when a wave crest sits at each end."
+        }
+      ]
+    },
+    {
+      "id": "mom-bends-without-breaking",
+      "topic": "mechanics-of-materials",
+      "text": "Name something that bends a lot without breaking",
+      "difficulty": "intro",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Fishing rod",
+          "tier": 0,
+          "aliases": [
+            "fishing pole"
+          ]
+        },
+        {
+          "name": "Diving board",
+          "tier": 0,
+          "aliases": [
+            "springboard"
+          ]
+        },
+        {
+          "name": "Pole vault pole",
+          "tier": 0,
+          "aliases": [
+            "vaulting pole",
+            "pole vault"
+          ]
+        },
+        {
+          "name": "Bamboo",
+          "tier": 0,
+          "aliases": [
+            "bamboo pole",
+            "bamboo stalk"
+          ]
+        },
+        {
+          "name": "Plastic ruler",
+          "tier": 1,
+          "aliases": [
+            "ruler"
+          ]
+        },
+        {
+          "name": "Tree in the wind",
+          "tier": 1,
+          "aliases": [
+            "tree",
+            "palm tree"
+          ]
+        },
+        {
+          "name": "Archery bow",
+          "tier": 1,
+          "aliases": [
+            "bow",
+            "longbow",
+            "recurve bow"
+          ]
+        },
+        {
+          "name": "Ski",
+          "tier": 1,
+          "aliases": [
+            "skis"
+          ]
+        },
+        {
+          "name": "Snowboard",
+          "tier": 1
+        },
+        {
+          "name": "Garden hose",
+          "tier": 1,
+          "aliases": [
+            "hose"
+          ]
+        },
+        {
+          "name": "Sheet of paper",
+          "tier": 2,
+          "aliases": [
+            "paper",
+            "piece of paper"
+          ]
+        },
+        {
+          "name": "Blade of grass",
+          "tier": 2,
+          "aliases": [
+            "grass",
+            "wheat stalk",
+            "reed"
+          ]
+        },
+        {
+          "name": "Willow branch",
+          "tier": 2,
+          "aliases": [
+            "willow",
+            "branch",
+            "sapling",
+            "twig"
+          ]
+        },
+        {
+          "name": "Skyscraper in the wind",
+          "tier": 2,
+          "aliases": [
+            "skyscraper",
+            "tall building"
+          ]
+        },
+        {
+          "name": "Airplane wing",
+          "tier": 2,
+          "aliases": [
+            "wing",
+            "aircraft wing"
+          ]
+        },
+        {
+          "name": "Leaf spring",
+          "tier": 2
+        },
+        {
+          "name": "Wire",
+          "tier": 2,
+          "aliases": [
+            "copper wire",
+            "electrical wire",
+            "coat hanger"
+          ]
+        },
+        {
+          "name": "Hockey stick",
+          "tier": 2
+        },
+        {
+          "name": "Golf club shaft",
+          "tier": 2,
+          "aliases": [
+            "golf club"
+          ]
+        },
+        {
+          "name": "Tent pole",
+          "tier": 2,
+          "aliases": [
+            "fiberglass tent pole"
+          ]
+        },
+        {
+          "name": "Pool noodle",
+          "tier": 2,
+          "aliases": [
+            "swim noodle"
+          ]
+        },
+        {
+          "name": "Wind turbine blade",
+          "tier": 3,
+          "aliases": [
+            "turbine blade"
+          ]
+        },
+        {
+          "name": "Car antenna",
+          "tier": 3,
+          "aliases": [
+            "whip antenna",
+            "antenna"
+          ]
+        },
+        {
+          "name": "PEX pipe",
+          "tier": 3,
+          "aliases": [
+            "pex",
+            "hdpe pipe",
+            "flexible pipe",
+            "pex tubing"
+          ]
+        },
+        {
+          "name": "Tape measure",
+          "tier": 3,
+          "aliases": [
+            "steel tape",
+            "measuring tape"
+          ]
+        },
+        {
+          "name": "Leaf",
+          "tier": 3,
+          "aliases": [
+            "leaves"
+          ]
+        },
+        {
+          "name": "Human spine",
+          "tier": 3,
+          "aliases": [
+            "spine",
+            "backbone"
+          ]
+        },
+        {
+          "name": "Wire rope",
+          "tier": 3,
+          "aliases": [
+            "steel cable",
+            "cable"
+          ]
+        },
+        {
+          "name": "Feather",
+          "tier": 3
+        },
+        {
+          "name": "Hair",
+          "tier": 3,
+          "aliases": [
+            "human hair",
+            "strand of hair"
+          ]
+        },
+        {
+          "name": "Whip",
+          "tier": 3,
+          "aliases": [
+            "bullwhip"
+          ]
+        },
+        {
+          "name": "Jump rope",
+          "tier": 3,
+          "aliases": [
+            "skipping rope"
+          ]
+        },
+        {
+          "name": "Credit card",
+          "tier": 3,
+          "aliases": [
+            "plastic card"
+          ]
+        },
+        {
+          "name": "Fiberglass rod",
+          "tier": 3,
+          "aliases": [
+            "fiberglass",
+            "fiberglass pole",
+            "driveway marker"
+          ]
+        },
+        {
+          "name": "Leather belt",
+          "tier": 3,
+          "aliases": [
+            "belt"
+          ]
+        },
+        {
+          "name": "Cooked noodle",
+          "tier": 4,
+          "aliases": [
+            "cooked spaghetti",
+            "noodle"
+          ]
+        },
+        {
+          "name": "Arrow",
+          "tier": 4,
+          "aliases": [
+            "arrow shaft",
+            "archer's paradox"
+          ],
+          "note": "An arrow flexes around the bow as it launches, the archer's paradox."
+        },
+        {
+          "name": "Drafting spline",
+          "tier": 4,
+          "aliases": [
+            "flexible curve",
+            "spline"
+          ],
+          "note": "Draftsmen bent thin strips through pins to draw smooth curves."
+        },
+        {
+          "name": "Optical fiber",
+          "tier": 4,
+          "aliases": [
+            "fiber optic cable",
+            "optical fibre",
+            "glass fiber"
+          ]
+        },
+        {
+          "name": "Rubber spatula",
+          "tier": 4,
+          "aliases": [
+            "spatula"
+          ]
+        },
+        {
+          "name": "Flip-flop",
+          "tier": 4,
+          "aliases": [
+            "sandal"
+          ]
+        },
+        {
+          "name": "Running blade",
+          "tier": 4,
+          "aliases": [
+            "blade prosthetic",
+            "prosthetic blade",
+            "carbon fiber prosthetic"
+          ]
+        },
+        {
+          "name": "Fencing foil",
+          "tier": 4,
+          "aliases": [
+            "fencing sword",
+            "foil"
+          ]
+        },
+        {
+          "name": "Spring steel strip",
+          "tier": 4,
+          "aliases": [
+            "spring steel"
+          ]
+        },
+        {
+          "name": "Bending plywood",
+          "tier": 4,
+          "aliases": [
+            "flexible plywood",
+            "bendy plywood"
+          ]
+        },
+        {
+          "name": "Living hinge",
+          "tier": 5,
+          "aliases": [
+            "flexure hinge"
+          ],
+          "note": "A thin plastic web that flexes thousands of times, like a flip-top cap."
+        },
+        {
+          "name": "Compliant mechanism",
+          "tier": 5,
+          "aliases": [
+            "flexure mechanism",
+            "flexure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mom-has-a-spring",
+      "topic": "mechanics-of-materials",
+      "text": "Name something with a spring in it",
+      "difficulty": "intro",
+      "fe": [
+        "mechanics-of-materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Mattress",
+          "tier": 0,
+          "aliases": [
+            "box spring",
+            "bed",
+            "innerspring mattress"
+          ]
+        },
+        {
+          "name": "Retractable pen",
+          "tier": 0,
+          "aliases": [
+            "pen",
+            "click pen",
+            "ballpoint pen",
+            "clicky pen",
+            "clicker"
+          ]
+        },
+        {
+          "name": "Trampoline",
+          "tier": 0
+        },
+        {
+          "name": "Car suspension",
+          "tier": 0,
+          "aliases": [
+            "suspension",
+            "coil spring suspension",
+            "car"
+          ]
+        },
+        {
+          "name": "Pogo stick",
+          "tier": 0,
+          "aliases": [
+            "pogo"
+          ]
+        },
+        {
+          "name": "Stapler",
+          "tier": 1
+        },
+        {
+          "name": "Mousetrap",
+          "tier": 1
+        },
+        {
+          "name": "Clothespin",
+          "tier": 1,
+          "aliases": [
+            "clothes peg",
+            "clothes pin"
+          ]
+        },
+        {
+          "name": "Mechanical watch",
+          "tier": 1,
+          "aliases": [
+            "watch",
+            "wind-up watch",
+            "clock",
+            "wind-up clock"
+          ]
+        },
+        {
+          "name": "Garage door",
+          "tier": 1,
+          "aliases": [
+            "garage door spring"
+          ]
+        },
+        {
+          "name": "Toaster",
+          "tier": 1,
+          "aliases": [
+            "pop-up toaster"
+          ]
+        },
+        {
+          "name": "Tape measure",
+          "tier": 1,
+          "aliases": [
+            "retractable tape measure",
+            "measuring tape"
+          ]
+        },
+        {
+          "name": "Spring scale",
+          "tier": 1,
+          "aliases": [
+            "bathroom scale",
+            "fish scale",
+            "luggage scale",
+            "scale"
+          ]
+        },
+        {
+          "name": "Slinky",
+          "tier": 1
+        },
+        {
+          "name": "Jack-in-the-box",
+          "tier": 2
+        },
+        {
+          "name": "Screen door",
+          "tier": 2,
+          "aliases": [
+            "screen door spring",
+            "storm door"
+          ]
+        },
+        {
+          "name": "Keyboard",
+          "tier": 2,
+          "aliases": [
+            "keyboard keys",
+            "mechanical keyboard"
+          ]
+        },
+        {
+          "name": "Engine valve",
+          "tier": 2,
+          "aliases": [
+            "valve spring",
+            "engine"
+          ]
+        },
+        {
+          "name": "Shock absorber",
+          "tier": 2,
+          "aliases": [
+            "shocks",
+            "coilover"
+          ]
+        },
+        {
+          "name": "Door latch",
+          "tier": 2,
+          "aliases": [
+            "doorknob",
+            "door handle",
+            "latch"
+          ]
+        },
+        {
+          "name": "Binder clip",
+          "tier": 2,
+          "aliases": [
+            "chip clip",
+            "bulldog clip"
+          ]
+        },
+        {
+          "name": "Wind-up toy",
+          "tier": 2,
+          "aliases": [
+            "wind up car"
+          ]
+        },
+        {
+          "name": "Couch",
+          "tier": 2,
+          "aliases": [
+            "sofa",
+            "recliner"
+          ]
+        },
+        {
+          "name": "Office chair",
+          "tier": 2,
+          "aliases": [
+            "chair",
+            "desk chair",
+            "swivel chair"
+          ]
+        },
+        {
+          "name": "Battery compartment",
+          "tier": 2,
+          "aliases": [
+            "tv remote",
+            "remote control",
+            "flashlight"
+          ]
+        },
+        {
+          "name": "Mechanical pencil",
+          "tier": 2,
+          "aliases": [
+            "pencil"
+          ]
+        },
+        {
+          "name": "Door closer",
+          "tier": 2,
+          "aliases": [
+            "self-closing door",
+            "door hinge spring"
+          ]
+        },
+        {
+          "name": "Nerf blaster",
+          "tier": 3,
+          "aliases": [
+            "nerf gun",
+            "dart blaster",
+            "toy gun"
+          ]
+        },
+        {
+          "name": "Pinball plunger",
+          "tier": 3,
+          "aliases": [
+            "pinball",
+            "pinball machine"
+          ]
+        },
+        {
+          "name": "Light switch",
+          "tier": 3,
+          "aliases": [
+            "toggle switch"
+          ]
+        },
+        {
+          "name": "Mouse button",
+          "tier": 3,
+          "aliases": [
+            "mouse",
+            "mouse click"
+          ]
+        },
+        {
+          "name": "Umbrella",
+          "tier": 3,
+          "aliases": [
+            "automatic umbrella"
+          ]
+        },
+        {
+          "name": "Lighter",
+          "tier": 3,
+          "aliases": [
+            "cigarette lighter",
+            "bic lighter"
+          ]
+        },
+        {
+          "name": "Push button",
+          "tier": 3,
+          "aliases": [
+            "button",
+            "push-button switch"
+          ]
+        },
+        {
+          "name": "Pressure relief valve",
+          "tier": 3,
+          "aliases": [
+            "relief valve",
+            "safety valve",
+            "prv"
+          ]
+        },
+        {
+          "name": "Gas strut",
+          "tier": 3,
+          "aliases": [
+            "hood strut",
+            "trunk strut",
+            "gas spring"
+          ]
+        },
+        {
+          "name": "Suspension fork",
+          "tier": 3,
+          "aliases": [
+            "mountain bike fork",
+            "bike shock",
+            "bike suspension"
+          ]
+        },
+        {
+          "name": "Pin tumbler lock",
+          "tier": 3,
+          "aliases": [
+            "lock",
+            "padlock",
+            "door lock"
+          ]
+        },
+        {
+          "name": "Kitchen tongs",
+          "tier": 3,
+          "aliases": [
+            "tongs"
+          ]
+        },
+        {
+          "name": "Pruning shears",
+          "tier": 3,
+          "aliases": [
+            "pruners",
+            "garden shears",
+            "secateurs"
+          ]
+        },
+        {
+          "name": "Hole punch",
+          "tier": 3,
+          "aliases": [
+            "three hole punch"
+          ]
+        },
+        {
+          "name": "Roller shade",
+          "tier": 3,
+          "aliases": [
+            "window shade",
+            "roller blind",
+            "blinds"
+          ]
+        },
+        {
+          "name": "Seat belt retractor",
+          "tier": 3,
+          "aliases": [
+            "seat belt"
+          ]
+        },
+        {
+          "name": "Spring rider",
+          "tier": 3,
+          "aliases": [
+            "playground spring rider",
+            "bouncy horse"
+          ]
+        },
+        {
+          "name": "Spray bottle",
+          "tier": 3,
+          "aliases": [
+            "trigger sprayer"
+          ]
+        },
+        {
+          "name": "Soap pump",
+          "tier": 3,
+          "aliases": [
+            "soap dispenser",
+            "pump bottle",
+            "lotion pump"
+          ]
+        },
+        {
+          "name": "Spring isolator",
+          "tier": 3,
+          "aliases": [
+            "spring mount",
+            "vibration isolator",
+            "spring vibration isolator"
+          ]
+        },
+        {
+          "name": "Lock washer",
+          "tier": 3,
+          "aliases": [
+            "spring washer",
+            "split washer",
+            "split lock washer"
+          ]
+        },
+        {
+          "name": "Retractable dog leash",
+          "tier": 3,
+          "aliases": [
+            "retractable leash"
+          ]
+        },
+        {
+          "name": "Train bogie",
+          "tier": 3,
+          "aliases": [
+            "bogie",
+            "train suspension",
+            "railcar truck"
+          ]
+        },
+        {
+          "name": "Spring door stop",
+          "tier": 3,
+          "aliases": [
+            "doorstop"
+          ]
+        },
+        {
+          "name": "Badge reel",
+          "tier": 4,
+          "aliases": [
+            "id reel",
+            "retractable badge"
+          ]
+        },
+        {
+          "name": "Retractable hose reel",
+          "tier": 4,
+          "aliases": [
+            "hose reel"
+          ]
+        },
+        {
+          "name": "Circuit breaker",
+          "tier": 4,
+          "aliases": [
+            "breaker"
+          ]
+        },
+        {
+          "name": "Elevator buffer",
+          "tier": 4,
+          "aliases": [
+            "spring buffer",
+            "buffer spring"
+          ]
+        },
+        {
+          "name": "Spring hanger",
+          "tier": 4,
+          "aliases": [
+            "variable spring hanger",
+            "constant spring hanger",
+            "pipe spring hanger"
+          ],
+          "note": "Pipe supports that let hot piping move while carrying its weight."
+        },
+        {
+          "name": "Belleville washer",
+          "tier": 4,
+          "aliases": [
+            "disc spring",
+            "conical washer"
+          ]
+        },
+        {
+          "name": "Dial indicator",
+          "tier": 4,
+          "aliases": [
+            "dial gauge"
+          ]
+        },
+        {
+          "name": "Click torque wrench",
+          "tier": 4,
+          "aliases": [
+            "torque wrench"
+          ]
+        },
+        {
+          "name": "Check valve",
+          "tier": 4,
+          "aliases": [
+            "spring check valve"
+          ]
+        },
+        {
+          "name": "Kick drum pedal",
+          "tier": 4,
+          "aliases": [
+            "bass drum pedal",
+            "drum pedal"
+          ]
+        },
+        {
+          "name": "Hairspring",
+          "tier": 5,
+          "aliases": [
+            "balance spring"
+          ],
+          "note": "The fine coil that sets the beat of a mechanical watch."
+        },
+        {
+          "name": "Draft gear",
+          "tier": 5,
+          "aliases": [
+            "railcar draft gear",
+            "coupler draft gear"
+          ],
+          "note": "Spring package behind a railcar coupler that cushions slack action."
         }
       ]
     }

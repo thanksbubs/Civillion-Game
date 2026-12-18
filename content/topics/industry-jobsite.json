@@ -2135,6 +2135,11 @@
             "rail stops"
           ],
           "note": "Required on rail-mounted equipment (OSHA 1926.1415)."
+        },
+        {
+          "name": "Tag line",
+          "tier": 2,
+          "note": "Hand line used to control a suspended load's swing."
         }
       ]
     },
@@ -4259,7 +4264,8 @@
           "tier": 2,
           "note": "A hard hat.",
           "aliases": [
-            "skid lid"
+            "skid lid",
+            "lid"
           ]
         },
         {
@@ -4470,7 +4476,6 @@
         {
           "name": "Persuader",
           "tier": 3,
-          "aliases": [],
           "note": "A big hammer or sledge."
         },
         {
@@ -4748,7 +4753,8 @@
           "name": "Hand saw",
           "tier": 2,
           "aliases": [
-            "crosscut saw"
+            "crosscut saw",
+            "saw"
           ]
         },
         {
@@ -15492,7 +15498,9 @@
             "artifacts",
             "archaeological discovery",
             "historic artifacts",
-            "cultural resources"
+            "cultural resources",
+            "archaeology",
+            "archeology"
           ]
         },
         {
@@ -19168,6 +19176,3304 @@
             "grid squares"
           ],
           "note": "Army prank: grid squares are lines on a map."
+        }
+      ]
+    },
+    {
+      "id": "job-standard-material-size",
+      "topic": "industry-jobsite",
+      "text": "Name a standard size of a common building material, like lumber, block or rebar",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "2x4",
+          "tier": 0,
+          "aliases": [
+            "2 by 4",
+            "two by four",
+            "2x4 stud",
+            "2x4 lumber",
+            "2 by 4 stud"
+          ],
+          "note": "Actually 1-1/2 x 3-1/2 in."
+        },
+        {
+          "name": "2x6",
+          "tier": 0,
+          "aliases": [
+            "2 by 6",
+            "two by six",
+            "2x6 lumber"
+          ],
+          "note": "Actually 1-1/2 x 5-1/2 in."
+        },
+        {
+          "name": "4x4",
+          "tier": 0,
+          "aliases": [
+            "4 by 4",
+            "four by four",
+            "4x4 post"
+          ]
+        },
+        {
+          "name": "4x8 sheet",
+          "tier": 0,
+          "aliases": [
+            "4x8",
+            "4 by 8",
+            "four by eight",
+            "4x8 plywood",
+            "4x8 drywall",
+            "4x8 OSB",
+            "4 by 8 sheet",
+            "4x8 sheet of plywood",
+            "4 ft by 8 ft"
+          ]
+        },
+        {
+          "name": "#4 rebar",
+          "tier": 0,
+          "aliases": [
+            "No. 4 bar",
+            "No. 4",
+            "number 4 bar",
+            "4 bar",
+            "No. 4 rebar",
+            "#4",
+            "half inch rebar",
+            "1/2 inch rebar",
+            "1/2 rebar"
+          ],
+          "note": "1/2 in. nominal diameter."
+        },
+        {
+          "name": "2x8",
+          "tier": 1,
+          "aliases": [
+            "2 by 8",
+            "two by eight"
+          ]
+        },
+        {
+          "name": "2x10",
+          "tier": 1,
+          "aliases": [
+            "2 by 10",
+            "two by ten"
+          ]
+        },
+        {
+          "name": "2x12",
+          "tier": 1,
+          "aliases": [
+            "2 by 12",
+            "two by twelve"
+          ]
+        },
+        {
+          "name": "1x4",
+          "tier": 1,
+          "aliases": [
+            "1 by 4",
+            "one by four"
+          ]
+        },
+        {
+          "name": "6x6",
+          "tier": 1,
+          "aliases": [
+            "6 by 6",
+            "six by six",
+            "6x6 post"
+          ]
+        },
+        {
+          "name": "8x8x16 block",
+          "tier": 1,
+          "aliases": [
+            "8x8x16",
+            "8 inch block",
+            "8 inch CMU",
+            "8x8x16 CMU",
+            "standard block",
+            "8 in. CMU",
+            "eight inch block",
+            "8 inch cinder block"
+          ],
+          "note": "Actually 7-5/8 x 7-5/8 x 15-5/8 in."
+        },
+        {
+          "name": "#5 rebar",
+          "tier": 1,
+          "aliases": [
+            "No. 5 bar",
+            "No. 5",
+            "number 5 bar",
+            "5 bar",
+            "#5",
+            "5/8 rebar",
+            "5/8 inch rebar"
+          ]
+        },
+        {
+          "name": "#3 rebar",
+          "tier": 1,
+          "aliases": [
+            "No. 3 bar",
+            "No. 3",
+            "number 3 bar",
+            "3 bar",
+            "#3",
+            "3/8 rebar",
+            "3/8 inch rebar"
+          ]
+        },
+        {
+          "name": "1/2 inch drywall",
+          "tier": 1,
+          "aliases": [
+            "half inch drywall",
+            "1/2 drywall",
+            "1/2 inch sheetrock",
+            "1/2 sheetrock",
+            "half inch sheetrock",
+            "1/2 gypsum board",
+            "1/2 in. gypsum board"
+          ]
+        },
+        {
+          "name": "5/8 inch drywall",
+          "tier": 1,
+          "aliases": [
+            "5/8 drywall",
+            "5/8 type X",
+            "5/8 sheetrock",
+            "5/8 inch Type X",
+            "5/8 inch sheetrock",
+            "5/8 gypsum board",
+            "5/8 firecode",
+            "5/8 in. gypsum board"
+          ]
+        },
+        {
+          "name": "3/4 inch plywood",
+          "tier": 1,
+          "aliases": [
+            "3/4 plywood",
+            "three quarter plywood",
+            "3/4 ply",
+            "3/4 inch ply",
+            "3/4 in. plywood"
+          ]
+        },
+        {
+          "name": "1x6",
+          "tier": 2,
+          "aliases": [
+            "1 by 6",
+            "one by six"
+          ]
+        },
+        {
+          "name": "1x2",
+          "tier": 2,
+          "aliases": [
+            "1 by 2",
+            "one by two"
+          ]
+        },
+        {
+          "name": "1x8",
+          "tier": 2,
+          "aliases": [
+            "1 by 8",
+            "one by eight"
+          ]
+        },
+        {
+          "name": "1x10",
+          "tier": 2,
+          "aliases": [
+            "1 by 10",
+            "one by ten"
+          ]
+        },
+        {
+          "name": "1x12",
+          "tier": 2,
+          "aliases": [
+            "1 by 12",
+            "one by twelve"
+          ]
+        },
+        {
+          "name": "2x3",
+          "tier": 2,
+          "aliases": [
+            "2 by 3",
+            "two by three"
+          ]
+        },
+        {
+          "name": "4x6",
+          "tier": 2,
+          "aliases": [
+            "4 by 6",
+            "four by six"
+          ]
+        },
+        {
+          "name": "4x12 drywall sheet",
+          "tier": 2,
+          "aliases": [
+            "4x12",
+            "4 by 12",
+            "4x12 sheet",
+            "4x12 drywall",
+            "12 foot drywall",
+            "12 ft sheetrock"
+          ]
+        },
+        {
+          "name": "4x10 sheet",
+          "tier": 2,
+          "aliases": [
+            "4x10",
+            "4 by 10",
+            "4x10 drywall",
+            "10 foot drywall"
+          ]
+        },
+        {
+          "name": "7/16 OSB",
+          "tier": 2,
+          "aliases": [
+            "7/16 inch OSB",
+            "7/16",
+            "7/16 sheathing",
+            "seven sixteenths OSB"
+          ]
+        },
+        {
+          "name": "23/32 subfloor",
+          "tier": 2,
+          "aliases": [
+            "23/32",
+            "23/32 plywood",
+            "23/32 OSB",
+            "23/32 inch subfloor",
+            "3/4 subfloor",
+            "three quarter subfloor"
+          ]
+        },
+        {
+          "name": "1/2 inch plywood",
+          "tier": 2,
+          "aliases": [
+            "1/2 plywood",
+            "half inch plywood",
+            "1/2 ply",
+            "15/32 plywood",
+            "15/32"
+          ]
+        },
+        {
+          "name": "6 inch block",
+          "tier": 2,
+          "aliases": [
+            "6 inch CMU",
+            "6x8x16",
+            "6x8x16 block",
+            "6 in. CMU"
+          ]
+        },
+        {
+          "name": "12 inch block",
+          "tier": 2,
+          "aliases": [
+            "12 inch CMU",
+            "12x8x16",
+            "12x8x16 block",
+            "12 in. CMU"
+          ]
+        },
+        {
+          "name": "4 inch block",
+          "tier": 2,
+          "aliases": [
+            "4 inch CMU",
+            "4x8x16",
+            "4x8x16 block",
+            "4 in. CMU"
+          ]
+        },
+        {
+          "name": "Modular brick",
+          "tier": 2,
+          "aliases": [
+            "standard brick",
+            "modular",
+            "regular brick",
+            "common brick"
+          ],
+          "note": "Nominal 4 x 2-2/3 x 8 in."
+        },
+        {
+          "name": "#6 rebar",
+          "tier": 2,
+          "aliases": [
+            "No. 6 bar",
+            "No. 6",
+            "number 6 bar",
+            "6 bar",
+            "#6",
+            "3/4 rebar",
+            "3/4 inch rebar"
+          ]
+        },
+        {
+          "name": "#7 rebar",
+          "tier": 2,
+          "aliases": [
+            "No. 7 bar",
+            "No. 7",
+            "number 7 bar",
+            "7 bar",
+            "#7",
+            "7/8 rebar"
+          ]
+        },
+        {
+          "name": "#8 rebar",
+          "tier": 2,
+          "aliases": [
+            "No. 8 bar",
+            "No. 8",
+            "number 8 bar",
+            "8 bar",
+            "#8",
+            "1 inch rebar"
+          ]
+        },
+        {
+          "name": "Precut stud",
+          "tier": 2,
+          "aliases": [
+            "92-5/8 stud",
+            "92 5/8 inch stud",
+            "92-5/8",
+            "precut 2x4",
+            "8 foot stud",
+            "8 ft stud"
+          ],
+          "note": "92-5/8 in., for an 8 ft wall with three plates."
+        },
+        {
+          "name": "80 lb bag of concrete",
+          "tier": 2,
+          "aliases": [
+            "80 lb bag",
+            "80 pound bag",
+            "80 lb concrete bag",
+            "80 lb Quikrete",
+            "80 pound bag of concrete"
+          ]
+        },
+        {
+          "name": "60 lb bag of concrete",
+          "tier": 2,
+          "aliases": [
+            "60 lb bag",
+            "60 pound bag",
+            "60 lb concrete bag",
+            "60 lb Quikrete"
+          ]
+        },
+        {
+          "name": "20 ft rebar stick",
+          "tier": 2,
+          "aliases": [
+            "20 foot rebar",
+            "20 ft stick",
+            "20 foot stick of rebar",
+            "20 ft bar",
+            "20 foot bar"
+          ]
+        },
+        {
+          "name": "16d nail",
+          "tier": 2,
+          "aliases": [
+            "16 penny nail",
+            "16d",
+            "16 penny",
+            "16d common",
+            "16d sinker",
+            "sixteen penny"
+          ]
+        },
+        {
+          "name": "8d nail",
+          "tier": 2,
+          "aliases": [
+            "8 penny nail",
+            "8d",
+            "8 penny",
+            "8d common",
+            "eight penny"
+          ]
+        },
+        {
+          "name": "10d nail",
+          "tier": 2,
+          "aliases": [
+            "10 penny nail",
+            "10d",
+            "10 penny",
+            "10d common",
+            "ten penny"
+          ]
+        },
+        {
+          "name": "5/4 deck board",
+          "tier": 2,
+          "aliases": [
+            "5/4",
+            "5/4x6",
+            "five quarter decking",
+            "5/4 decking",
+            "five quarter board"
+          ]
+        },
+        {
+          "name": "1-1/2 x 3-1/2",
+          "tier": 3,
+          "aliases": [
+            "1.5 x 3.5",
+            "actual 2x4 size",
+            "actual size of 2x4"
+          ],
+          "note": "The actual dressed size of a 2x4."
+        },
+        {
+          "name": "#9 rebar",
+          "tier": 3,
+          "aliases": [
+            "No. 9 bar",
+            "No. 9",
+            "number 9 bar",
+            "9 bar",
+            "#9"
+          ]
+        },
+        {
+          "name": "#10 rebar",
+          "tier": 3,
+          "aliases": [
+            "No. 10 bar",
+            "No. 10",
+            "number 10 bar",
+            "10 bar",
+            "#10"
+          ]
+        },
+        {
+          "name": "#11 rebar",
+          "tier": 3,
+          "aliases": [
+            "No. 11 bar",
+            "No. 11",
+            "number 11 bar",
+            "11 bar",
+            "#11"
+          ]
+        },
+        {
+          "name": "1/4 inch drywall",
+          "tier": 3,
+          "aliases": [
+            "1/4 drywall",
+            "quarter inch drywall",
+            "1/4 sheetrock"
+          ]
+        },
+        {
+          "name": "3/8 inch drywall",
+          "tier": 3,
+          "aliases": [
+            "3/8 drywall",
+            "3/8 sheetrock"
+          ]
+        },
+        {
+          "name": "Queen brick",
+          "tier": 3,
+          "aliases": [
+            "queen size brick",
+            "queen"
+          ]
+        },
+        {
+          "name": "King brick",
+          "tier": 3,
+          "aliases": [
+            "king size brick",
+            "king"
+          ]
+        },
+        {
+          "name": "Utility brick",
+          "tier": 3,
+          "aliases": [
+            "utility",
+            "4x4x12 brick"
+          ]
+        },
+        {
+          "name": "Precut 9 ft stud",
+          "tier": 3,
+          "aliases": [
+            "104-5/8 stud",
+            "104 5/8",
+            "9 foot stud",
+            "9 ft stud",
+            "104 5/8 inch stud"
+          ]
+        },
+        {
+          "name": "94 lb bag of cement",
+          "tier": 3,
+          "aliases": [
+            "94 lb bag",
+            "94 pound bag",
+            "sack of cement",
+            "bag of portland cement",
+            "94 lb portland cement",
+            "one sack"
+          ],
+          "note": "A US bag of portland cement holds 1 cubic foot, 94 lb."
+        },
+        {
+          "name": "Half block",
+          "tier": 3,
+          "aliases": [
+            "8x8x8 block",
+            "8x8x8",
+            "half CMU"
+          ]
+        },
+        {
+          "name": "Bond beam block",
+          "tier": 3,
+          "aliases": [
+            "bond beam",
+            "bond beam unit",
+            "U block"
+          ]
+        },
+        {
+          "name": "1-1/8 inch subfloor",
+          "tier": 3,
+          "aliases": [
+            "1-1/8 subfloor",
+            "1 1/8 plywood",
+            "1-1/8 inch plywood",
+            "1-1/8 OSB",
+            "2-4-1"
+          ]
+        },
+        {
+          "name": "6d nail",
+          "tier": 3,
+          "aliases": [
+            "6 penny nail",
+            "6d",
+            "6 penny",
+            "six penny"
+          ]
+        },
+        {
+          "name": "20 ft lumber",
+          "tier": 3,
+          "aliases": [
+            "20 foot board",
+            "20 ft board",
+            "20 foot 2x",
+            "20 foot lumber"
+          ]
+        },
+        {
+          "name": "1/2 inch EMT",
+          "tier": 3,
+          "aliases": [
+            "half inch EMT",
+            "1/2 EMT",
+            "1/2 inch conduit",
+            "1/2 conduit",
+            "10 ft stick of EMT"
+          ]
+        },
+        {
+          "name": "4 inch PVC pipe",
+          "tier": 3,
+          "aliases": [
+            "4 inch PVC",
+            "4 inch pipe",
+            "4 in. PVC",
+            "4 inch sewer pipe"
+          ]
+        },
+        {
+          "name": "#14 rebar",
+          "tier": 4,
+          "aliases": [
+            "No. 14 bar",
+            "No. 14",
+            "number 14 bar",
+            "14 bar",
+            "#14"
+          ]
+        },
+        {
+          "name": "#18 rebar",
+          "tier": 4,
+          "aliases": [
+            "No. 18 bar",
+            "No. 18",
+            "number 18 bar",
+            "18 bar",
+            "#18"
+          ]
+        },
+        {
+          "name": "2x14",
+          "tier": 4,
+          "aliases": [
+            "2 by 14",
+            "two by fourteen"
+          ]
+        },
+        {
+          "name": "11-7/8 I-joist",
+          "tier": 4,
+          "aliases": [
+            "11 7/8 TJI",
+            "11-7/8",
+            "11-7/8 joist"
+          ]
+        },
+        {
+          "name": "9-1/2 I-joist",
+          "tier": 4,
+          "aliases": [
+            "9 1/2 TJI",
+            "9-1/2"
+          ]
+        },
+        {
+          "name": "1-3/4 inch LVL",
+          "tier": 4,
+          "aliases": [
+            "1-3/4 LVL",
+            "1.75 LVL",
+            "1-3/4",
+            "1 3/4 inch"
+          ]
+        },
+        {
+          "name": "54 inch drywall",
+          "tier": 4,
+          "aliases": [
+            "54 inch sheetrock",
+            "54 inch board",
+            "4.5 foot drywall"
+          ],
+          "note": "Sized for 9 ft walls: two 54-in. sheets cover the height."
+        },
+        {
+          "name": "Norman brick",
+          "tier": 4,
+          "aliases": [
+            "norman"
+          ]
+        },
+        {
+          "name": "Engineer brick",
+          "tier": 4,
+          "aliases": [
+            "engineer modular brick",
+            "engineer"
+          ]
+        },
+        {
+          "name": "10 inch block",
+          "tier": 4,
+          "aliases": [
+            "10 inch CMU",
+            "10x8x16",
+            "10 in. CMU"
+          ]
+        },
+        {
+          "name": "16 inch block",
+          "tier": 4,
+          "aliases": [
+            "16x8x16",
+            "16 inch CMU",
+            "16 in. CMU"
+          ]
+        },
+        {
+          "name": "5-1/8 glulam",
+          "tier": 5,
+          "aliases": [
+            "5-1/8",
+            "5 1/8 inch glulam"
+          ]
+        },
+        {
+          "name": "3-1/8 glulam",
+          "tier": 5,
+          "aliases": [
+            "3-1/8",
+            "3 1/8 inch glulam"
+          ]
+        },
+        {
+          "name": "Roman brick",
+          "tier": 5,
+          "aliases": [
+            "roman"
+          ]
+        },
+        {
+          "name": "Jumbo brick",
+          "tier": 5,
+          "aliases": [
+            "jumbo",
+            "jumbo utility brick"
+          ]
+        },
+        {
+          "name": "Half-high block",
+          "tier": 5,
+          "aliases": [
+            "8x4x16",
+            "8x4x16 block",
+            "half high",
+            "half-high CMU"
+          ]
+        },
+        {
+          "name": "Pilaster block",
+          "tier": 5,
+          "aliases": [
+            "pilaster",
+            "pilaster unit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job-finish-installed-late",
+      "topic": "industry-jobsite",
+      "text": "Name a finish or fixture installed near the end of a building job",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Paint",
+          "tier": 0,
+          "aliases": [
+            "painting",
+            "final paint",
+            "finish paint",
+            "paint touch-up",
+            "touch-up paint",
+            "finish coat"
+          ]
+        },
+        {
+          "name": "Carpet",
+          "tier": 0,
+          "aliases": [
+            "carpeting",
+            "carpet tile",
+            "carpet squares",
+            "broadloom"
+          ]
+        },
+        {
+          "name": "Cabinets",
+          "tier": 0,
+          "aliases": [
+            "cabinetry",
+            "kitchen cabinets",
+            "casework"
+          ]
+        },
+        {
+          "name": "Countertops",
+          "tier": 0,
+          "aliases": [
+            "counters",
+            "granite countertops",
+            "quartz countertops",
+            "granite",
+            "quartz",
+            "solid surface"
+          ]
+        },
+        {
+          "name": "Light fixtures",
+          "tier": 0,
+          "aliases": [
+            "lights",
+            "lighting",
+            "fixtures",
+            "lighting fixtures",
+            "luminaires",
+            "light trim"
+          ]
+        },
+        {
+          "name": "Toilets",
+          "tier": 0,
+          "aliases": [
+            "water closets",
+            "commode",
+            "toilet fixtures"
+          ]
+        },
+        {
+          "name": "Flooring",
+          "tier": 1,
+          "aliases": [
+            "floors",
+            "floor finish",
+            "finish flooring",
+            "floor covering"
+          ]
+        },
+        {
+          "name": "Tile",
+          "tier": 1,
+          "aliases": [
+            "tiling",
+            "floor tile",
+            "wall tile",
+            "ceramic tile",
+            "porcelain tile",
+            "tile work"
+          ]
+        },
+        {
+          "name": "Hardwood flooring",
+          "tier": 1,
+          "aliases": [
+            "hardwood",
+            "hardwood floors",
+            "wood floors",
+            "wood flooring"
+          ]
+        },
+        {
+          "name": "Luxury vinyl plank",
+          "tier": 1,
+          "aliases": [
+            "LVP",
+            "vinyl plank",
+            "vinyl flooring",
+            "LVT",
+            "vinyl tile",
+            "luxury vinyl tile",
+            "vinyl",
+            "VCT",
+            "vinyl composition tile"
+          ]
+        },
+        {
+          "name": "Baseboard",
+          "tier": 1,
+          "aliases": [
+            "base trim",
+            "base molding",
+            "base",
+            "wall base",
+            "rubber base",
+            "cove base",
+            "vinyl base"
+          ]
+        },
+        {
+          "name": "Trim",
+          "tier": 1,
+          "aliases": [
+            "finish trim",
+            "trim carpentry",
+            "interior trim",
+            "moulding",
+            "molding",
+            "finish carpentry"
+          ]
+        },
+        {
+          "name": "Interior doors",
+          "tier": 1,
+          "aliases": [
+            "doors",
+            "hanging doors",
+            "door slabs",
+            "prehung doors"
+          ]
+        },
+        {
+          "name": "Door hardware",
+          "tier": 1,
+          "aliases": [
+            "door handles",
+            "doorknobs",
+            "hardware",
+            "locksets",
+            "lever handles",
+            "door hinges",
+            "hinges"
+          ]
+        },
+        {
+          "name": "Sinks",
+          "tier": 1,
+          "aliases": [
+            "lavatories",
+            "lav",
+            "kitchen sink"
+          ]
+        },
+        {
+          "name": "Faucets",
+          "tier": 1,
+          "aliases": [
+            "plumbing trim",
+            "plumbing trim-out"
+          ]
+        },
+        {
+          "name": "Appliances",
+          "tier": 1,
+          "aliases": [
+            "refrigerator",
+            "fridge",
+            "stove",
+            "range",
+            "oven",
+            "dishwasher",
+            "microwave",
+            "washer and dryer"
+          ]
+        },
+        {
+          "name": "Ceiling tiles",
+          "tier": 1,
+          "aliases": [
+            "acoustical ceiling tile",
+            "ACT",
+            "drop ceiling tiles",
+            "acoustic ceiling",
+            "lay-in tiles",
+            "ceiling panels"
+          ]
+        },
+        {
+          "name": "Cover plates",
+          "tier": 1,
+          "aliases": [
+            "outlet covers",
+            "switch plates",
+            "outlet cover plates",
+            "device covers",
+            "wall plates",
+            "faceplates"
+          ]
+        },
+        {
+          "name": "Mirrors",
+          "tier": 1,
+          "aliases": [
+            "bathroom mirror",
+            "vanity mirror"
+          ]
+        },
+        {
+          "name": "Backsplash",
+          "tier": 1,
+          "aliases": [
+            "tile backsplash",
+            "kitchen backsplash"
+          ]
+        },
+        {
+          "name": "Crown molding",
+          "tier": 1,
+          "aliases": [
+            "crown moulding",
+            "crown"
+          ]
+        },
+        {
+          "name": "Window blinds",
+          "tier": 1,
+          "aliases": [
+            "blinds",
+            "window treatments",
+            "shades",
+            "curtains",
+            "drapes",
+            "roller shades"
+          ]
+        },
+        {
+          "name": "Toilet partitions",
+          "tier": 1,
+          "aliases": [
+            "bathroom partitions",
+            "toilet stalls",
+            "stalls",
+            "restroom partitions",
+            "stall partitions"
+          ]
+        },
+        {
+          "name": "Plumbing fixtures",
+          "tier": 1,
+          "aliases": [
+            "fixtures and trim"
+          ]
+        },
+        {
+          "name": "Furniture",
+          "tier": 1,
+          "aliases": [
+            "FF&E",
+            "furnishings",
+            "chairs",
+            "desks",
+            "tables",
+            "office furniture"
+          ]
+        },
+        {
+          "name": "Door casing",
+          "tier": 2,
+          "aliases": [
+            "casing",
+            "window casing",
+            "door trim",
+            "window trim"
+          ]
+        },
+        {
+          "name": "Millwork",
+          "tier": 2,
+          "aliases": [
+            "architectural millwork",
+            "custom millwork",
+            "built-ins"
+          ]
+        },
+        {
+          "name": "Wallpaper",
+          "tier": 2,
+          "aliases": [
+            "wall covering",
+            "vinyl wall covering"
+          ]
+        },
+        {
+          "name": "Light switches",
+          "tier": 2,
+          "aliases": [
+            "switches",
+            "outlets",
+            "receptacles",
+            "devices",
+            "electrical devices",
+            "device trim-out",
+            "electrical trim"
+          ]
+        },
+        {
+          "name": "Shower doors",
+          "tier": 2,
+          "aliases": [
+            "shower glass",
+            "shower enclosure",
+            "glass shower door"
+          ]
+        },
+        {
+          "name": "Toilet accessories",
+          "tier": 2,
+          "aliases": [
+            "bathroom accessories",
+            "towel bars",
+            "toilet paper holders",
+            "restroom accessories",
+            "Div 10 accessories",
+            "paper towel dispensers",
+            "soap dispensers"
+          ]
+        },
+        {
+          "name": "Grab bars",
+          "tier": 2
+        },
+        {
+          "name": "Signage",
+          "tier": 2,
+          "aliases": [
+            "signs",
+            "room signs",
+            "room signage",
+            "wayfinding signs",
+            "ADA signage"
+          ]
+        },
+        {
+          "name": "Handrails",
+          "tier": 2,
+          "aliases": [
+            "stair railings",
+            "railings",
+            "guardrails"
+          ]
+        },
+        {
+          "name": "Closet shelving",
+          "tier": 2,
+          "aliases": [
+            "closet shelves",
+            "shelving",
+            "closet rods",
+            "wire shelving",
+            "closet systems"
+          ]
+        },
+        {
+          "name": "Epoxy flooring",
+          "tier": 2,
+          "aliases": [
+            "epoxy",
+            "epoxy floor",
+            "resinous flooring",
+            "floor coating"
+          ]
+        },
+        {
+          "name": "Polished concrete",
+          "tier": 2,
+          "aliases": [
+            "polished concrete floor",
+            "sealed concrete",
+            "concrete sealer"
+          ]
+        },
+        {
+          "name": "Caulk",
+          "tier": 2,
+          "aliases": [
+            "caulking",
+            "sealant",
+            "finish caulk"
+          ]
+        },
+        {
+          "name": "Ceiling fans",
+          "tier": 2,
+          "aliases": [
+            "fans"
+          ]
+        },
+        {
+          "name": "HVAC grilles",
+          "tier": 2,
+          "aliases": [
+            "diffusers",
+            "registers",
+            "grilles",
+            "air registers",
+            "vents",
+            "return grilles",
+            "supply diffusers"
+          ]
+        },
+        {
+          "name": "Thermostats",
+          "tier": 2
+        },
+        {
+          "name": "Fire extinguisher cabinets",
+          "tier": 2,
+          "aliases": [
+            "extinguisher cabinets",
+            "fire extinguishers",
+            "extinguishers"
+          ]
+        },
+        {
+          "name": "Lockers",
+          "tier": 2
+        },
+        {
+          "name": "Whiteboards",
+          "tier": 2,
+          "aliases": [
+            "markerboards",
+            "visual display boards",
+            "chalkboards"
+          ]
+        },
+        {
+          "name": "Range hood",
+          "tier": 2,
+          "aliases": [
+            "vent hood",
+            "hood",
+            "exhaust hood"
+          ]
+        },
+        {
+          "name": "Stair treads",
+          "tier": 2,
+          "aliases": [
+            "treads",
+            "stair nosing",
+            "nosings"
+          ]
+        },
+        {
+          "name": "Smoke detectors",
+          "tier": 2,
+          "aliases": [
+            "smoke alarms",
+            "fire alarm devices"
+          ]
+        },
+        {
+          "name": "Exit signs",
+          "tier": 2
+        },
+        {
+          "name": "Sprinkler heads",
+          "tier": 2,
+          "aliases": [
+            "sprinkler trim",
+            "escutcheons",
+            "sprinkler escutcheons"
+          ]
+        },
+        {
+          "name": "Landscaping",
+          "tier": 2,
+          "aliases": [
+            "landscape",
+            "plants",
+            "trees",
+            "shrubs",
+            "sod",
+            "mulch"
+          ]
+        },
+        {
+          "name": "Parking lot striping",
+          "tier": 2,
+          "aliases": [
+            "striping",
+            "pavement markings",
+            "parking stripes",
+            "line striping"
+          ]
+        },
+        {
+          "name": "Shower heads",
+          "tier": 2,
+          "aliases": [
+            "shower",
+            "shower trim",
+            "shower valve trim"
+          ]
+        },
+        {
+          "name": "Hand dryers",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Wainscoting",
+          "tier": 3,
+          "aliases": [
+            "wainscot",
+            "beadboard"
+          ]
+        },
+        {
+          "name": "Chair rail",
+          "tier": 3
+        },
+        {
+          "name": "Quarter round",
+          "tier": 3,
+          "aliases": [
+            "shoe molding",
+            "shoe mould",
+            "base shoe"
+          ]
+        },
+        {
+          "name": "Transition strips",
+          "tier": 3,
+          "aliases": [
+            "thresholds",
+            "transitions",
+            "reducer strips",
+            "floor transitions",
+            "T-molding"
+          ]
+        },
+        {
+          "name": "Corner guards",
+          "tier": 3,
+          "aliases": [
+            "wall protection",
+            "crash rails",
+            "bumper guards",
+            "wall guards"
+          ]
+        },
+        {
+          "name": "Acoustic panels",
+          "tier": 3,
+          "aliases": [
+            "acoustical panels",
+            "sound panels",
+            "acoustic wall panels",
+            "fabric wrapped panels"
+          ]
+        },
+        {
+          "name": "Window film",
+          "tier": 3,
+          "aliases": [
+            "window tint",
+            "tint",
+            "glazing film"
+          ]
+        },
+        {
+          "name": "Cabinet hardware",
+          "tier": 3,
+          "aliases": [
+            "cabinet pulls",
+            "pulls",
+            "knobs",
+            "drawer pulls"
+          ]
+        },
+        {
+          "name": "Walk-off mats",
+          "tier": 3,
+          "aliases": [
+            "entrance mats",
+            "floor mats",
+            "entry mats"
+          ]
+        },
+        {
+          "name": "Window sills",
+          "tier": 3,
+          "aliases": [
+            "window stools",
+            "sills",
+            "stool and apron"
+          ]
+        },
+        {
+          "name": "Medicine cabinets",
+          "tier": 3
+        },
+        {
+          "name": "Fireplace mantel",
+          "tier": 3,
+          "aliases": [
+            "mantel",
+            "mantle",
+            "fireplace surround"
+          ]
+        },
+        {
+          "name": "Door stops",
+          "tier": 3,
+          "aliases": [
+            "wall stops"
+          ]
+        },
+        {
+          "name": "Weatherstripping",
+          "tier": 3,
+          "aliases": [
+            "door sweeps",
+            "door seals",
+            "door bottoms"
+          ]
+        },
+        {
+          "name": "Elevator cab finishes",
+          "tier": 3,
+          "aliases": [
+            "elevator cab",
+            "elevator interior",
+            "cab interiors"
+          ]
+        },
+        {
+          "name": "Carpet base",
+          "tier": 3,
+          "aliases": [
+            "wall carpet base"
+          ]
+        },
+        {
+          "name": "Projection screens",
+          "tier": 3,
+          "aliases": [
+            "projector screen",
+            "screens"
+          ]
+        },
+        {
+          "name": "Mailboxes",
+          "tier": 3,
+          "aliases": [
+            "cluster mailboxes"
+          ]
+        },
+        {
+          "name": "Glass railing",
+          "tier": 3,
+          "aliases": [
+            "glass guardrail",
+            "glass rails"
+          ]
+        },
+        {
+          "name": "Window screens",
+          "tier": 3,
+          "aliases": [
+            "screens window",
+            "insect screens"
+          ]
+        },
+        {
+          "name": "Terrazzo",
+          "tier": 3,
+          "aliases": [
+            "terrazzo floor",
+            "terrazzo flooring"
+          ]
+        },
+        {
+          "name": "Gutters",
+          "tier": 3,
+          "aliases": [
+            "downspouts",
+            "gutters and downspouts"
+          ]
+        },
+        {
+          "name": "Shower curtain rods",
+          "tier": 3,
+          "aliases": [
+            "shower rod",
+            "curtain rod"
+          ]
+        },
+        {
+          "name": "Knox box",
+          "tier": 4,
+          "aliases": [
+            "key box",
+            "lockbox",
+            "fire department key box"
+          ]
+        },
+        {
+          "name": "Expansion joint covers",
+          "tier": 4,
+          "aliases": [
+            "joint covers",
+            "EJ covers"
+          ]
+        },
+        {
+          "name": "Grout sealer",
+          "tier": 4,
+          "aliases": [
+            "grout sealing",
+            "sealing grout",
+            "tile sealer"
+          ]
+        },
+        {
+          "name": "Toe kicks",
+          "tier": 4,
+          "aliases": [
+            "cabinet toe kick"
+          ]
+        },
+        {
+          "name": "Wall graphics",
+          "tier": 4,
+          "aliases": [
+            "murals",
+            "graphics",
+            "wall art",
+            "wall decals"
+          ]
+        },
+        {
+          "name": "Cubicle curtains",
+          "tier": 4,
+          "aliases": [
+            "privacy curtains",
+            "hospital curtains",
+            "cubicle tracks"
+          ]
+        },
+        {
+          "name": "Fire department connection signs",
+          "tier": 4,
+          "aliases": [
+            "FDC sign"
+          ]
+        },
+        {
+          "name": "Bike racks",
+          "tier": 4,
+          "aliases": [
+            "bicycle racks"
+          ]
+        },
+        {
+          "name": "Flagpole",
+          "tier": 4
+        },
+        {
+          "name": "Bollard covers",
+          "tier": 4,
+          "aliases": [
+            "bollards"
+          ]
+        },
+        {
+          "name": "Dock bumpers",
+          "tier": 4,
+          "aliases": [
+            "loading dock bumpers",
+            "dock seals",
+            "dock levelers"
+          ]
+        },
+        {
+          "name": "Floor sealer",
+          "tier": 4,
+          "aliases": [
+            "floor finish wax",
+            "floor wax",
+            "wax",
+            "VCT wax",
+            "strip and wax"
+          ]
+        },
+        {
+          "name": "Headwalls",
+          "tier": 5,
+          "aliases": [
+            "patient headwalls",
+            "medical headwalls"
+          ]
+        },
+        {
+          "name": "Raised access flooring",
+          "tier": 5,
+          "aliases": [
+            "access flooring",
+            "raised floor",
+            "access floor"
+          ]
+        },
+        {
+          "name": "Toilet partition hardware",
+          "tier": 5,
+          "aliases": [
+            "partition hardware",
+            "stall hardware",
+            "stall latches"
+          ]
+        },
+        {
+          "name": "Signage plaques",
+          "tier": 5,
+          "aliases": [
+            "dedication plaque",
+            "building plaque",
+            "plaque",
+            "cornerstone plaque"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job-laborer-task",
+      "topic": "industry-jobsite",
+      "text": "Name a task a general laborer might do on a construction site",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Clean up",
+          "tier": 0,
+          "aliases": [
+            "cleaning",
+            "site cleanup",
+            "housekeeping",
+            "sweeping",
+            "sweep",
+            "clean the site",
+            "broom sweeping",
+            "jobsite cleanup",
+            "cleaning up"
+          ]
+        },
+        {
+          "name": "Dig",
+          "tier": 0,
+          "aliases": [
+            "digging",
+            "hand digging",
+            "dig holes",
+            "digging holes",
+            "shoveling",
+            "shovel",
+            "dig trench",
+            "digging trenches",
+            "hand excavation",
+            "trenching",
+            "trench digging"
+          ]
+        },
+        {
+          "name": "Carry material",
+          "tier": 0,
+          "aliases": [
+            "carrying material",
+            "carry",
+            "haul material",
+            "hauling material",
+            "moving material",
+            "move material",
+            "lugging material",
+            "material handling",
+            "humping material"
+          ]
+        },
+        {
+          "name": "Flagging",
+          "tier": 0,
+          "aliases": [
+            "flag traffic",
+            "flagger",
+            "traffic control",
+            "flagging traffic",
+            "hold the sign",
+            "slow stop paddle",
+            "flag"
+          ]
+        },
+        {
+          "name": "Pour concrete",
+          "tier": 0,
+          "aliases": [
+            "place concrete",
+            "placing concrete",
+            "concrete work",
+            "pouring concrete",
+            "concrete",
+            "concrete placement",
+            "help on pours"
+          ]
+        },
+        {
+          "name": "Pick up trash",
+          "tier": 0,
+          "aliases": [
+            "trash pickup",
+            "picking up trash",
+            "haul debris",
+            "debris removal",
+            "remove debris",
+            "trash",
+            "picking up debris",
+            "debris"
+          ]
+        },
+        {
+          "name": "Run a jackhammer",
+          "tier": 1,
+          "aliases": [
+            "jackhammer",
+            "jackhammering",
+            "breaking concrete",
+            "break concrete",
+            "breaker",
+            "chipping hammer"
+          ]
+        },
+        {
+          "name": "Demolition",
+          "tier": 1,
+          "aliases": [
+            "demo",
+            "demo work",
+            "tear out",
+            "tearing out",
+            "demolish",
+            "interior demo",
+            "selective demolition"
+          ]
+        },
+        {
+          "name": "Strip forms",
+          "tier": 1,
+          "aliases": [
+            "stripping forms",
+            "form stripping",
+            "strip",
+            "pull forms",
+            "stripping"
+          ]
+        },
+        {
+          "name": "Set up barricades",
+          "tier": 1,
+          "aliases": [
+            "barricades",
+            "set cones",
+            "cones",
+            "place cones",
+            "set out cones",
+            "traffic cones",
+            "set up cones",
+            "barricading",
+            "set up signs",
+            "signs",
+            "signage"
+          ]
+        },
+        {
+          "name": "Spot equipment",
+          "tier": 1,
+          "aliases": [
+            "spotter",
+            "spotting",
+            "spot for the operator",
+            "spot trucks",
+            "backing spotter",
+            "spotting equipment"
+          ]
+        },
+        {
+          "name": "Unload deliveries",
+          "tier": 1,
+          "aliases": [
+            "unload trucks",
+            "unloading",
+            "load and unload",
+            "unload materials",
+            "unloading trucks",
+            "loading",
+            "load trucks",
+            "unload"
+          ]
+        },
+        {
+          "name": "Compaction",
+          "tier": 1,
+          "aliases": [
+            "compact soil",
+            "run the compactor",
+            "jumping jack",
+            "plate compactor",
+            "tamping",
+            "tamp",
+            "compacting",
+            "run the jumping jack",
+            "run a tamper",
+            "wacker",
+            "compact backfill"
+          ]
+        },
+        {
+          "name": "Rake",
+          "tier": 1,
+          "aliases": [
+            "raking",
+            "rake asphalt",
+            "rake gravel",
+            "asphalt raking",
+            "rake stone",
+            "rake concrete"
+          ]
+        },
+        {
+          "name": "Push a wheelbarrow",
+          "tier": 1,
+          "aliases": [
+            "wheelbarrow",
+            "wheelbarrowing",
+            "run a wheelbarrow",
+            "run the buggy",
+            "concrete buggy"
+          ]
+        },
+        {
+          "name": "Fuel equipment",
+          "tier": 1,
+          "aliases": [
+            "fueling",
+            "fuel",
+            "refuel equipment",
+            "fueling equipment",
+            "fill generators",
+            "fuel the generators"
+          ]
+        },
+        {
+          "name": "Dust control",
+          "tier": 1,
+          "aliases": [
+            "water down dust",
+            "spray water",
+            "wet down",
+            "water truck",
+            "dust suppression",
+            "watering"
+          ]
+        },
+        {
+          "name": "Mix mortar",
+          "tier": 1,
+          "aliases": [
+            "mix mud",
+            "mixing mortar",
+            "mortar mixing",
+            "mixing mud",
+            "run the mixer",
+            "mix concrete",
+            "mixing concrete",
+            "mix grout"
+          ]
+        },
+        {
+          "name": "Tie rebar",
+          "tier": 1,
+          "aliases": [
+            "tying rebar",
+            "tie steel",
+            "rebar tying",
+            "tie bar",
+            "rod busting",
+            "tying steel"
+          ]
+        },
+        {
+          "name": "Vibrate concrete",
+          "tier": 1,
+          "aliases": [
+            "vibrating concrete",
+            "run the vibrator",
+            "vibrator",
+            "consolidate concrete",
+            "stinger",
+            "run the stinger"
+          ]
+        },
+        {
+          "name": "Install silt fence",
+          "tier": 1,
+          "aliases": [
+            "silt fence",
+            "erosion control",
+            "sediment control",
+            "set silt fence",
+            "silt fencing",
+            "straw wattles",
+            "wattles",
+            "hay bales"
+          ]
+        },
+        {
+          "name": "Hand grading",
+          "tier": 1,
+          "aliases": [
+            "grading",
+            "fine grading",
+            "spread dirt",
+            "spreading topsoil",
+            "spread gravel",
+            "spreading gravel",
+            "hand grade",
+            "shape grade",
+            "moving dirt",
+            "move dirt",
+            "spread soil"
+          ]
+        },
+        {
+          "name": "Pump out water",
+          "tier": 2,
+          "aliases": [
+            "dewatering",
+            "pump water",
+            "run the pump",
+            "trash pump",
+            "pumping water",
+            "dewater",
+            "bail water"
+          ]
+        },
+        {
+          "name": "Oil forms",
+          "tier": 2,
+          "aliases": [
+            "clean forms",
+            "form oil",
+            "cleaning forms",
+            "oiling forms",
+            "scrape forms",
+            "spray form release"
+          ]
+        },
+        {
+          "name": "Run errands",
+          "tier": 2,
+          "aliases": [
+            "errands",
+            "parts run",
+            "gopher",
+            "gofer",
+            "go for",
+            "runner",
+            "coffee run",
+            "get coffee",
+            "coffee",
+            "run for parts",
+            "supply run"
+          ]
+        },
+        {
+          "name": "Fire watch",
+          "tier": 2,
+          "aliases": [
+            "fire watch duty",
+            "hot work watch"
+          ]
+        },
+        {
+          "name": "Hole watch",
+          "tier": 2,
+          "aliases": [
+            "confined space attendant",
+            "attendant",
+            "manhole watch",
+            "tank watch"
+          ]
+        },
+        {
+          "name": "Saw cutting",
+          "tier": 2,
+          "aliases": [
+            "saw cut",
+            "cut concrete",
+            "concrete cutting",
+            "run the saw",
+            "cut-off saw",
+            "chop saw",
+            "cutting"
+          ]
+        },
+        {
+          "name": "Build scaffolding",
+          "tier": 2,
+          "aliases": [
+            "scaffolding",
+            "erect scaffold",
+            "scaffold",
+            "set up scaffold",
+            "move scaffold",
+            "scaffold erection"
+          ]
+        },
+        {
+          "name": "Tend masons",
+          "tier": 2,
+          "aliases": [
+            "mason tender",
+            "hod carrier",
+            "hod carrying",
+            "tending masons",
+            "carry block",
+            "stock block",
+            "mason tending",
+            "carry brick",
+            "hod"
+          ]
+        },
+        {
+          "name": "Load the dumpster",
+          "tier": 2,
+          "aliases": [
+            "dumpster",
+            "fill dumpster",
+            "throw in dumpster",
+            "loading dumpster"
+          ]
+        },
+        {
+          "name": "Snow removal",
+          "tier": 2,
+          "aliases": [
+            "shovel snow",
+            "plow snow",
+            "remove snow",
+            "snow shoveling",
+            "salt walks",
+            "ice removal",
+            "snow"
+          ]
+        },
+        {
+          "name": "Stack lumber",
+          "tier": 2,
+          "aliases": [
+            "stack material",
+            "stocking",
+            "stock material",
+            "organize laydown",
+            "laydown area",
+            "sort material",
+            "stage material"
+          ]
+        },
+        {
+          "name": "Sandbags",
+          "tier": 2,
+          "aliases": [
+            "fill sandbags",
+            "sandbagging",
+            "set sandbags"
+          ]
+        },
+        {
+          "name": "Lay pipe",
+          "tier": 2,
+          "aliases": [
+            "pipe laying",
+            "pipelayer",
+            "laying pipe",
+            "install pipe",
+            "pipe crew"
+          ]
+        },
+        {
+          "name": "Check grade",
+          "tier": 2,
+          "aliases": [
+            "grade checker",
+            "grade checking",
+            "grade check",
+            "checking grade",
+            "grade setting",
+            "bluetops",
+            "grade man"
+          ]
+        },
+        {
+          "name": "Clean tools",
+          "tier": 2,
+          "aliases": [
+            "cleaning tools",
+            "wash tools",
+            "tool cleanup",
+            "clean equipment",
+            "wash equipment"
+          ]
+        },
+        {
+          "name": "Washout",
+          "tier": 2,
+          "aliases": [
+            "concrete washout",
+            "wash out trucks",
+            "clean chutes",
+            "chute cleaning",
+            "washing out"
+          ]
+        },
+        {
+          "name": "Cure concrete",
+          "tier": 2,
+          "aliases": [
+            "curing",
+            "curing concrete",
+            "spray curing compound",
+            "wet curing",
+            "cover concrete",
+            "blanket concrete",
+            "curing blankets"
+          ]
+        },
+        {
+          "name": "Pothole utilities",
+          "tier": 2,
+          "aliases": [
+            "potholing",
+            "hand dig around utilities",
+            "daylighting utilities",
+            "locate utilities",
+            "daylight utilities"
+          ]
+        },
+        {
+          "name": "Final clean",
+          "tier": 2,
+          "aliases": [
+            "final cleaning",
+            "window cleaning",
+            "construction clean",
+            "post-construction cleaning",
+            "wipe down"
+          ]
+        },
+        {
+          "name": "Floor protection",
+          "tier": 2,
+          "aliases": [
+            "protect floors",
+            "Ram Board",
+            "protect finished work",
+            "lay protection",
+            "masonite"
+          ]
+        },
+        {
+          "name": "Patch concrete",
+          "tier": 2,
+          "aliases": [
+            "patching",
+            "patch",
+            "grinding concrete",
+            "grind concrete",
+            "rub concrete",
+            "concrete patching"
+          ]
+        },
+        {
+          "name": "Install trench box",
+          "tier": 2,
+          "aliases": [
+            "trench box",
+            "set trench box",
+            "shoring",
+            "trench shoring",
+            "move trench box"
+          ]
+        },
+        {
+          "name": "Backfill",
+          "tier": 2,
+          "aliases": [
+            "backfilling",
+            "fill trenches",
+            "backfill trench",
+            "pipe bedding"
+          ]
+        },
+        {
+          "name": "Landscaping",
+          "tier": 2,
+          "aliases": [
+            "landscape work",
+            "planting",
+            "plant trees",
+            "lay sod",
+            "sod",
+            "mulching",
+            "spread mulch"
+          ]
+        },
+        {
+          "name": "Pressure washing",
+          "tier": 2,
+          "aliases": [
+            "power washing",
+            "pressure wash",
+            "power wash",
+            "wash down"
+          ]
+        },
+        {
+          "name": "Screed concrete",
+          "tier": 2,
+          "aliases": [
+            "screeding",
+            "screed",
+            "strike off",
+            "striking off",
+            "straightedge",
+            "rod off"
+          ]
+        },
+        {
+          "name": "Run a concrete hose",
+          "tier": 2,
+          "aliases": [
+            "pump hose",
+            "hose man",
+            "run the hose",
+            "end hose",
+            "tail hose"
+          ]
+        },
+        {
+          "name": "Set forms",
+          "tier": 2,
+          "aliases": [
+            "building forms",
+            "form setting",
+            "formwork",
+            "setting forms",
+            "help carpenters",
+            "carpenter tender"
+          ]
+        },
+        {
+          "name": "Chipping",
+          "tier": 3,
+          "aliases": [
+            "chip concrete",
+            "chipping concrete",
+            "scabbling",
+            "bush hammering",
+            "bush hammer"
+          ]
+        },
+        {
+          "name": "Asbestos abatement",
+          "tier": 3,
+          "aliases": [
+            "abatement",
+            "asbestos removal",
+            "hazmat abatement"
+          ]
+        },
+        {
+          "name": "Sandblasting",
+          "tier": 3,
+          "aliases": [
+            "abrasive blasting",
+            "media blasting",
+            "blast cleaning"
+          ]
+        },
+        {
+          "name": "Plaster tending",
+          "tier": 3,
+          "aliases": [
+            "tend plasterers",
+            "plasterer tender",
+            "mix plaster",
+            "hod carrier plaster"
+          ]
+        },
+        {
+          "name": "Hydroseeding",
+          "tier": 3,
+          "aliases": [
+            "seeding",
+            "hydroseed",
+            "spread seed",
+            "straw mulch",
+            "erosion blankets",
+            "erosion control blanket"
+          ]
+        },
+        {
+          "name": "Install guardrail",
+          "tier": 3,
+          "aliases": [
+            "guardrail install",
+            "guardrail",
+            "set guardrail",
+            "highway guardrail"
+          ]
+        },
+        {
+          "name": "Lute asphalt",
+          "tier": 3,
+          "aliases": [
+            "lute",
+            "lute man",
+            "luting",
+            "asphalt lute",
+            "lute rake"
+          ]
+        },
+        {
+          "name": "Hold the rod",
+          "tier": 3,
+          "aliases": [
+            "rodman",
+            "chain man",
+            "survey helper",
+            "hold the prism",
+            "hold the rod for survey"
+          ]
+        },
+        {
+          "name": "Set curb forms",
+          "tier": 3,
+          "aliases": [
+            "curb forms",
+            "string line",
+            "set string line",
+            "pull string line"
+          ]
+        },
+        {
+          "name": "Shoot nails",
+          "tier": 3,
+          "aliases": [
+            "nailing",
+            "nailing off",
+            "nail gun",
+            "shoot pins",
+            "pin nailing"
+          ]
+        },
+        {
+          "name": "Drill holes",
+          "tier": 3,
+          "aliases": [
+            "drilling",
+            "core drilling",
+            "hammer drill",
+            "drill anchors",
+            "rotary hammer",
+            "core holes"
+          ]
+        },
+        {
+          "name": "Tear-off",
+          "tier": 3,
+          "aliases": [
+            "roof tear-off",
+            "tear off shingles",
+            "strip roof",
+            "roof stripping"
+          ]
+        },
+        {
+          "name": "Wrap columns",
+          "tier": 3,
+          "aliases": [
+            "protect columns",
+            "column wrap",
+            "column protection"
+          ]
+        },
+        {
+          "name": "Hydro-excavation",
+          "tier": 4,
+          "aliases": [
+            "hydrovac",
+            "vac truck",
+            "vacuum excavation"
+          ]
+        },
+        {
+          "name": "Torch cutting",
+          "tier": 4,
+          "aliases": [
+            "cutting torch",
+            "torching",
+            "oxy-fuel cutting",
+            "burning rebar",
+            "burn steel"
+          ]
+        },
+        {
+          "name": "Grout",
+          "tier": 4,
+          "aliases": [
+            "grouting",
+            "pump grout",
+            "grout block",
+            "grout cores",
+            "grouting CMU"
+          ]
+        },
+        {
+          "name": "Mudjacking",
+          "tier": 4,
+          "aliases": [
+            "slab jacking",
+            "pump foam under slab"
+          ]
+        },
+        {
+          "name": "Pile cutoff",
+          "tier": 4,
+          "aliases": [
+            "cut off piles",
+            "pile cutting",
+            "cutting piles",
+            "pile chipping"
+          ]
+        },
+        {
+          "name": "Wellpoint installation",
+          "tier": 4,
+          "aliases": [
+            "wellpoints"
+          ]
+        },
+        {
+          "name": "Shotcrete",
+          "tier": 5,
+          "aliases": [
+            "gunite",
+            "nozzle",
+            "nozzleman"
+          ]
+        },
+        {
+          "name": "Tremie pour",
+          "tier": 5,
+          "aliases": [
+            "tremie",
+            "tremie pipe",
+            "tremie concrete"
+          ]
+        },
+        {
+          "name": "Tunnel mucking",
+          "tier": 5,
+          "aliases": [
+            "mucking",
+            "muck",
+            "mucker",
+            "muck out"
+          ]
+        },
+        {
+          "name": "Rip-rap placement",
+          "tier": 5,
+          "aliases": [
+            "riprap",
+            "place riprap",
+            "set riprap",
+            "armor stone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job-stolen-from-site",
+      "topic": "industry-jobsite",
+      "text": "Name something thieves commonly steal from construction sites",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Copper wire",
+          "tier": 0,
+          "aliases": [
+            "copper",
+            "wire",
+            "copper wiring",
+            "copper cable",
+            "wiring",
+            "electrical wire",
+            "spools of wire",
+            "wire spools"
+          ]
+        },
+        {
+          "name": "Power tools",
+          "tier": 0,
+          "aliases": [
+            "tools",
+            "hand tools",
+            "drills",
+            "cordless tools",
+            "saws",
+            "Milwaukee tools",
+            "DeWalt tools",
+            "tool bags"
+          ]
+        },
+        {
+          "name": "Generators",
+          "tier": 0,
+          "aliases": [
+            "portable generator",
+            "genset"
+          ]
+        },
+        {
+          "name": "Fuel",
+          "tier": 0,
+          "aliases": [
+            "diesel",
+            "gas",
+            "gasoline",
+            "diesel fuel",
+            "fuel from equipment",
+            "siphoned fuel"
+          ]
+        },
+        {
+          "name": "Heavy equipment",
+          "tier": 0,
+          "aliases": [
+            "equipment",
+            "machinery",
+            "construction equipment"
+          ]
+        },
+        {
+          "name": "Lumber",
+          "tier": 0,
+          "aliases": [
+            "wood",
+            "plywood",
+            "2x4s",
+            "framing lumber",
+            "OSB",
+            "sheathing"
+          ]
+        },
+        {
+          "name": "Skid steer",
+          "tier": 1,
+          "aliases": [
+            "Bobcat",
+            "skid loader",
+            "compact track loader",
+            "CTL"
+          ]
+        },
+        {
+          "name": "Mini excavator",
+          "tier": 1,
+          "aliases": [
+            "mini ex",
+            "compact excavator",
+            "excavator"
+          ]
+        },
+        {
+          "name": "Scrap metal",
+          "tier": 1,
+          "aliases": [
+            "scrap",
+            "metal",
+            "steel",
+            "aluminum",
+            "scrap steel",
+            "brass"
+          ]
+        },
+        {
+          "name": "Appliances",
+          "tier": 1,
+          "aliases": [
+            "refrigerators",
+            "stoves",
+            "dishwashers",
+            "ranges",
+            "new appliances"
+          ]
+        },
+        {
+          "name": "Trailers",
+          "tier": 1,
+          "aliases": [
+            "equipment trailer",
+            "utility trailer",
+            "flatbed trailer"
+          ]
+        },
+        {
+          "name": "Catalytic converters",
+          "tier": 1,
+          "aliases": [
+            "cat converters",
+            "cats"
+          ]
+        },
+        {
+          "name": "Batteries",
+          "tier": 1,
+          "aliases": [
+            "tool batteries",
+            "equipment batteries",
+            "cordless batteries",
+            "truck batteries"
+          ]
+        },
+        {
+          "name": "Air compressors",
+          "tier": 1,
+          "aliases": [
+            "compressor"
+          ]
+        },
+        {
+          "name": "Welders",
+          "tier": 1,
+          "aliases": [
+            "welding machine",
+            "welding leads"
+          ]
+        },
+        {
+          "name": "HVAC units",
+          "tier": 1,
+          "aliases": [
+            "AC units",
+            "air conditioners",
+            "condensers",
+            "condensing units",
+            "HVAC equipment",
+            "air conditioning units",
+            "rooftop units"
+          ]
+        },
+        {
+          "name": "Ladders",
+          "tier": 1,
+          "aliases": [
+            "extension ladder",
+            "step ladder"
+          ]
+        },
+        {
+          "name": "Rebar",
+          "tier": 1,
+          "aliases": [
+            "reinforcing steel",
+            "rebar bundles"
+          ]
+        },
+        {
+          "name": "Survey equipment",
+          "tier": 1,
+          "aliases": [
+            "total station",
+            "surveying equipment",
+            "GPS rover",
+            "survey instruments",
+            "theodolite",
+            "transit"
+          ]
+        },
+        {
+          "name": "Laser levels",
+          "tier": 1,
+          "aliases": [
+            "rotating laser",
+            "construction laser",
+            "grade laser",
+            "pipe laser",
+            "laser"
+          ]
+        },
+        {
+          "name": "Light towers",
+          "tier": 1,
+          "aliases": [
+            "light plant",
+            "portable lights"
+          ]
+        },
+        {
+          "name": "Machine control GPS",
+          "tier": 2,
+          "aliases": [
+            "GPS receivers",
+            "GPS units",
+            "GPS",
+            "machine control",
+            "Trimble GPS",
+            "machine control receivers",
+            "GPS antennas"
+          ]
+        },
+        {
+          "name": "Water heaters",
+          "tier": 2,
+          "aliases": [
+            "tankless water heaters"
+          ]
+        },
+        {
+          "name": "Plumbing fixtures",
+          "tier": 2,
+          "aliases": [
+            "fixtures",
+            "faucets",
+            "toilets",
+            "sinks",
+            "plumbing supplies"
+          ]
+        },
+        {
+          "name": "Light fixtures",
+          "tier": 2,
+          "aliases": [
+            "lights",
+            "lighting fixtures",
+            "lighting"
+          ]
+        },
+        {
+          "name": "Drywall",
+          "tier": 2,
+          "aliases": [
+            "sheetrock",
+            "gypsum board"
+          ]
+        },
+        {
+          "name": "Roofing shingles",
+          "tier": 2,
+          "aliases": [
+            "shingles",
+            "roofing material",
+            "bundles of shingles"
+          ]
+        },
+        {
+          "name": "Doors and windows",
+          "tier": 2,
+          "aliases": [
+            "windows",
+            "doors",
+            "new windows",
+            "interior doors"
+          ]
+        },
+        {
+          "name": "Cabinets",
+          "tier": 2,
+          "aliases": [
+            "cabinetry",
+            "kitchen cabinets"
+          ]
+        },
+        {
+          "name": "Wheelbarrows",
+          "tier": 2,
+          "aliases": [
+            "concrete buggies"
+          ]
+        },
+        {
+          "name": "Concrete saws",
+          "tier": 2,
+          "aliases": [
+            "cut-off saw",
+            "Stihl saw",
+            "chop saw",
+            "quickie saw",
+            "demo saw"
+          ]
+        },
+        {
+          "name": "Chainsaws",
+          "tier": 2
+        },
+        {
+          "name": "Jackhammers",
+          "tier": 2,
+          "aliases": [
+            "breakers",
+            "demolition hammer"
+          ]
+        },
+        {
+          "name": "Plate compactors",
+          "tier": 2,
+          "aliases": [
+            "compactor",
+            "jumping jack",
+            "rammer",
+            "wacker"
+          ]
+        },
+        {
+          "name": "Pressure washers",
+          "tier": 2,
+          "aliases": [
+            "power washer"
+          ]
+        },
+        {
+          "name": "Gang boxes",
+          "tier": 2,
+          "aliases": [
+            "job box",
+            "jobsite box",
+            "tool box",
+            "tool chest",
+            "Knaack box"
+          ]
+        },
+        {
+          "name": "Pickup trucks",
+          "tier": 2,
+          "aliases": [
+            "trucks",
+            "work trucks",
+            "pickup"
+          ]
+        },
+        {
+          "name": "Tailgates",
+          "tier": 2,
+          "aliases": [
+            "truck tailgates"
+          ]
+        },
+        {
+          "name": "Pumps",
+          "tier": 2,
+          "aliases": [
+            "water pumps",
+            "trash pumps",
+            "submersible pump"
+          ]
+        },
+        {
+          "name": "Wire reels",
+          "tier": 2,
+          "aliases": [
+            "cable reels",
+            "cable spools"
+          ]
+        },
+        {
+          "name": "Aluminum siding",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Electrical panels",
+          "tier": 2,
+          "aliases": [
+            "circuit breakers",
+            "breaker panels",
+            "panel",
+            "switchgear"
+          ]
+        },
+        {
+          "name": "Transformers",
+          "tier": 2,
+          "aliases": [
+            "transformer copper"
+          ]
+        },
+        {
+          "name": "Solar panels",
+          "tier": 2,
+          "aliases": [
+            "PV panels",
+            "solar modules"
+          ]
+        },
+        {
+          "name": "Copper grounding",
+          "tier": 2,
+          "aliases": [
+            "ground wire",
+            "grounding wire",
+            "ground rods",
+            "copper ground wire"
+          ]
+        },
+        {
+          "name": "Pipe",
+          "tier": 2,
+          "aliases": [
+            "PVC pipe",
+            "PVC",
+            "steel pipe",
+            "ductile iron pipe",
+            "pipe fittings",
+            "fittings",
+            "copper pipe",
+            "copper tubing"
+          ]
+        },
+        {
+          "name": "Fasteners",
+          "tier": 4,
+          "aliases": [
+            "nails",
+            "screws",
+            "boxes of nails",
+            "boxes of screws",
+            "anchors"
+          ]
+        },
+        {
+          "name": "Manhole covers",
+          "tier": 3,
+          "aliases": [
+            "manhole lids",
+            "grates",
+            "storm grates",
+            "drain grates",
+            "inlet grates",
+            "catch basin grates",
+            "utility covers"
+          ]
+        },
+        {
+          "name": "Steel beams",
+          "tier": 3,
+          "aliases": [
+            "beams",
+            "structural steel",
+            "steel plate"
+          ]
+        },
+        {
+          "name": "Scaffolding",
+          "tier": 3,
+          "aliases": [
+            "scaffold",
+            "scaffold frames",
+            "scaffold planks",
+            "scaffold parts"
+          ]
+        },
+        {
+          "name": "Formwork",
+          "tier": 3,
+          "aliases": [
+            "forms",
+            "form panels",
+            "aluminum forms",
+            "shoring",
+            "shoring posts",
+            "post shores"
+          ]
+        },
+        {
+          "name": "Tiles and flooring",
+          "tier": 3,
+          "aliases": [
+            "tile",
+            "flooring",
+            "hardwood flooring",
+            "carpet"
+          ]
+        },
+        {
+          "name": "Insulation",
+          "tier": 3,
+          "aliases": [
+            "fiberglass insulation",
+            "foam board"
+          ]
+        },
+        {
+          "name": "Traffic cones",
+          "tier": 3,
+          "aliases": [
+            "cones",
+            "barricades",
+            "signs",
+            "construction signs",
+            "road signs",
+            "barrels"
+          ]
+        },
+        {
+          "name": "Hard hats",
+          "tier": 3,
+          "aliases": [
+            "PPE",
+            "safety gear",
+            "vests"
+          ]
+        },
+        {
+          "name": "Concrete mixers",
+          "tier": 3,
+          "aliases": [
+            "cement mixer",
+            "mortar mixer",
+            "mixer"
+          ]
+        },
+        {
+          "name": "Pallets",
+          "tier": 3,
+          "aliases": [
+            "wood pallets",
+            "plastic pallets"
+          ]
+        },
+        {
+          "name": "Brass fittings",
+          "tier": 3,
+          "aliases": [
+            "brass valves",
+            "valves"
+          ]
+        },
+        {
+          "name": "Lead",
+          "tier": 3,
+          "aliases": [
+            "lead flashing",
+            "lead sheet",
+            "lead pipe"
+          ]
+        },
+        {
+          "name": "Heaters",
+          "tier": 3,
+          "aliases": [
+            "propane heaters",
+            "salamander heaters",
+            "construction heaters",
+            "space heaters"
+          ]
+        },
+        {
+          "name": "Propane tanks",
+          "tier": 3,
+          "aliases": [
+            "propane",
+            "propane cylinders",
+            "LP tanks"
+          ]
+        },
+        {
+          "name": "Telehandler",
+          "tier": 3,
+          "aliases": [
+            "forklift",
+            "lull",
+            "reach forklift"
+          ]
+        },
+        {
+          "name": "Scissor lift",
+          "tier": 3,
+          "aliases": [
+            "aerial lift",
+            "man lift"
+          ]
+        },
+        {
+          "name": "Tires",
+          "tier": 3,
+          "aliases": [
+            "wheels",
+            "wheels and tires"
+          ]
+        },
+        {
+          "name": "Security cameras",
+          "tier": 3,
+          "aliases": [
+            "cameras",
+            "jobsite cameras",
+            "trail cameras"
+          ]
+        },
+        {
+          "name": "Water meters",
+          "tier": 4,
+          "aliases": [
+            "meter",
+            "brass water meters"
+          ]
+        },
+        {
+          "name": "Fire hydrant parts",
+          "tier": 4,
+          "aliases": [
+            "hydrant brass",
+            "hydrant caps",
+            "hydrant"
+          ]
+        },
+        {
+          "name": "Guardrail",
+          "tier": 4,
+          "aliases": [
+            "highway guardrail",
+            "guardrail panels"
+          ]
+        },
+        {
+          "name": "Metal roofing",
+          "tier": 4,
+          "aliases": [
+            "sheet metal",
+            "metal panels",
+            "metal roof panels",
+            "flashing"
+          ]
+        },
+        {
+          "name": "Topsoil and gravel",
+          "tier": 4,
+          "aliases": [
+            "soil",
+            "fill dirt",
+            "dirt",
+            "gravel",
+            "stone",
+            "topsoil"
+          ]
+        },
+        {
+          "name": "Bronze plaques",
+          "tier": 4,
+          "aliases": [
+            "plaques",
+            "bronze",
+            "cornerstone plaque"
+          ]
+        },
+        {
+          "name": "Railroad track material",
+          "tier": 4,
+          "aliases": [
+            "railroad spikes",
+            "rail",
+            "tie plates",
+            "railroad ties"
+          ]
+        },
+        {
+          "name": "Fire extinguishers",
+          "tier": 4,
+          "aliases": [
+            "extinguishers"
+          ]
+        },
+        {
+          "name": "Port-a-john",
+          "tier": 4,
+          "aliases": [
+            "porta potty",
+            "portable toilet",
+            "porta john"
+          ]
+        },
+        {
+          "name": "Copper roof flashing",
+          "tier": 5,
+          "aliases": [
+            "copper flashing",
+            "copper gutters",
+            "copper downspouts",
+            "copper roofing"
+          ]
+        },
+        {
+          "name": "Bridge plaques",
+          "tier": 5,
+          "aliases": [
+            "dedication plaque"
+          ]
+        },
+        {
+          "name": "Excavator attachments",
+          "tier": 5,
+          "aliases": [
+            "buckets",
+            "excavator bucket",
+            "attachments",
+            "quick coupler",
+            "thumbs"
+          ]
+        },
+        {
+          "name": "Backflow preventers",
+          "tier": 5,
+          "aliases": [
+            "backflow devices",
+            "RPZ",
+            "brass backflow"
+          ]
+        },
+        {
+          "name": "Lightning rods",
+          "tier": 5,
+          "aliases": [
+            "lightning protection",
+            "copper lightning rods"
+          ]
+        },
+        {
+          "name": "Fire department connections",
+          "tier": 5,
+          "aliases": [
+            "FDC",
+            "FDC caps",
+            "brass FDC caps",
+            "Siamese connection"
+          ]
+        },
+        {
+          "name": "Backhoe",
+          "tier": 2,
+          "aliases": [
+            "backhoe loader"
+          ]
         }
       ]
     }

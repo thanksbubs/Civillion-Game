@@ -93,3 +93,60 @@ Skeptical-PE review of the 4 round-2 draft prompts in `content/drafts/structural
   - AISC 360 E3 (4.71√(E/Fy) boundary, Fcr = 0.877Fe) and E2 user note (Lc/r preferably ≤ 200): aisc.org was not reachable from this session; confirmed from knowledge plus secondary course notes (Purdue CE 470). Fillet weld 1.392 / 0.928 kips/in per sixteenth recomputed: 0.60 × 70 × 0.707/16 = 1.856; × φ 0.75 = 1.392; ÷ Ω 2.00 = 0.928.
   - ACI 318-19 values (cover 3/4, 1-1/2, 3 in; φ 0.9/0.75/0.65; 0.003; εty + 0.003; 0.0018; 57,000√f'c; 7.5√f'c; 2√f'c, 4√f'c; √f'c ≤ 100 psi; 2500 psi minimum), IBC Table 1604.3 (L/360, L/240, L/180), ASCE 7 (40/50/20/100 psf, 15 psf partitions, 0.9D + 1.0W, 0.6D + 0.6W, 0.020hsx) checked from knowledge of the current editions; concrete.org and asce.org were not fetched. Nothing cut.
 - Owner, at merge: cut "Paper tubes" from des-structural-material. A bare "paper" scored it at T5, which rewards a guess more than knowledge of Shigeru Ban's paper-tube buildings.
+
+## Review: round 3 additions (2026-12-18)
+Skeptical-PE review of the round-3 writer pass: ~480 new answers and ~250 aliases on 28 existing prompts, plus the 4 draft prompts (`des-wall-type`, `des-strengthen-existing`, `des-tower-type`, `des-site-visit-check`).
+Counts: prompts reviewed 32 (28 existing with additions + 4 drafts, all 4 drafts kept); answers cut 25 (23 existing-prompt additions + 2 draft); aliases cut 157; retiers 0; added 2 (split out from cut aliases); notes fixed 2; 1 added answer renamed.
+
+Answers cut:
+- `des-member-type-steel-building-bridge` / Moment frame: a lateral system, not a member type.
+- `des-masonry-unit-bond-pattern` / Brick on end: just a description of Soldier, which is already an answer.
+- `des-type-weld-symbol-process` / Oxyacetylene, Laser, Friction, Resistance, Electron beam, Forge, Thermite welding: not arc processes and not AWS weld types; the prompt says "arc welding process".
+- `des-type-weld-symbol-process` / Preheat, Undercut, Porosity, Weld inspection, WPS, Weld tab, Weld access hole: procedure items, defects and details, not a weld type, weld symbol element or process.
+- `des-limit-state-steel-tension-member` / Thread stripping: not an AISC 360 limit state for tension members or their connections.
+- `des-bolt-fastener-tightening-method` / Toggle bolt, Shackle: drywall anchor and rigging hardware, not structural bolts or fasteners.
+- `des-aisc-beam-column-term` / Rm: dropped from the Cb equation after AISC 360-05. Q factor (Qs, Qa): replaced by the effective-area method in AISC 360-16 E7. Neither is in the current spec.
+- `des-structural-material` / Hempcrete: non-loadbearing infill, not a structural material. Cardboard (paper, paper tubes): the owner cut Paper tubes at the round-2 merge because bare "paper" scored at a high tier. This put it back under another name.
+- Draft `des-strengthen-existing` / Replace the member: replacement, not strengthening. Temporary shoring: temporary, does not strengthen the member.
+
+Aliases cut (each one named a different thing, was wrong, or was a vague word that would score):
+- des-type-bridge: interchange (Overpass); ford (Low-water crossing; a ford is not a bridge).
+- des-steel-shape-section-type: HEA, HEB on IPE (European H-sections, not IPE).
+- des-member-type-steel-building-bridge: frame (Bent).
+- des-wood-light-frame-member: deck, decking (Subfloor; an exterior deck is different); cross brace, wall bracing (Let-in bracing); riser (Stair tread).
+- des-masonry-unit-bond-pattern: king/queen size brick (Jumbo brick; different nominal sizes); frogged brick, frog (Cored brick; a frog is a depression, not cores); open end block, H block (Stretcher block; distinct units).
+- des-type-steel-connection: angle connection (ambiguous between single and double angle); UFM, uniform force method (a design method, not a connection); anchor rod (Base plate).
+- des-type-weld-symbol-process: cap pass, fill pass (Root pass); single pass (Multipass, its opposite); 6010, E6010, electrode (E70XX; E6010 is a different electrode).
+- des-concrete-slab-floor-system: form deck (Composite deck; form deck is non-composite); L beam (T-beam floor); thickened edge slab (Monolithic slab; it belongs to Thickened slab).
+- des-failure-mode-rc-beam: arch action (a mechanism, not the failure).
+- des-term-aci-beam-flexure: stress diagram (Strain diagram); number of bars (Bar size).
+- des-rc-column-design-concept: bending moment, moment (Combined axial load and bending); least dimension (Ties); drop panel (Column capital; a slab element); T column, T-shaped column (L-shaped column).
+- des-limit-state-steel-tension-member: gross area, deformation (Yielding); bolt spacing, edge distance, minimum edge distance, spacing (Bolt tearout; geometry, not the limit state); sag, stiffness, vibration (Slenderness limit).
+- des-prestressed-precast-term: compression limit (Allowable tension limit); bar (Prestressing bar, too generic); plant, yard (Precast plant); erection (Handling); NEXT beam (Bulb tee girder; a different section).
+- des-lateral-system-steel: link beam (EBF; a component); tube in tube (Framed tube; a different system); exoskeleton (Braced tube).
+- des-bolt-fastener-tightening-method: bolt (High-strength bolt) and screw (Self-drilling screw), the prompt's own words, which made a bare word score; grade 5 (Grade 8 bolt; a different grade).
+- des-nds-adjustment-factor: slenderness (Column stability factor); edge distance, end distance, spacing (Geometry factor; inputs to C-delta, not the factor).
+- des-lumber-grade-stamp: 4x4 (Posts and Timbers; 4x4 is dimension lumber, P&T is 5x5 and larger); actual size (Nominal size, its opposite).
+- des-masonry-design-term: lintel angle (Shelf angle); expansion (Moisture expansion, too generic); #9, No. 9 (Maximum bar size; No. 9 is the strength-design limit, No. 11 the general one, so the bare number is misleading).
+- des-highway-bridge-part: bascule leaf (Lift span; a different kind of movable span); vertical clearance, clearance (Navigation channel); voussoir, arch ring (Keystone).
+- des-roof-shape-feature: BUR, tar and gravel (Flat roof; a roofing system, not the shape); tower (Conical roof); awning, canopy (Porch roof); ice dam, underlayment, felt, roofing felt (Ice and water shield).
+- des-dead-load-component: servers (movable, live load); anchors, plates, bolts, welds (Misc metals, too generic); cover board, flashing, gutters (Coping); safe (Vault; a safe is movable).
+- des-aisc-beam-column-term: flange local bending (Concentrated loads; that is the J10.1 limit state).
+- des-rebar-detailing-term: 12db (180-degree hook; 12db is the 90-degree hook extension, and the 180 is 4db, at least 2-1/2 in.); bar callout, callout (Placing drawings); each face, EF, top and bottom, T&B (Each way; different notes); blockout (Sleeve).
+- des-steel-connection-part: connection plate, cover plate (Splice plate); wrap plate, side plate (Kidney plate).
+- des-structural-drawing-abbreviation: ID (OD (outside diameter), its opposite); XXS (XS; double extra strong is a different schedule).
+- des-something-engineer-designs: plant (Factory); gazebo, pavilion (Pergola); gate (Fence); embeds, base plate (Anchor bolts); vault (Bunker); repair (Foundation repair, too generic); tieback wall, tieback (Soil nail wall; a different system); levee (Floodwall; earthen, different); canal (Aqueduct); atrium (Skylight); window wall (Storefront); trench, utility trench (Duct bank); minaret, bell tower, clock tower (Steeple).
+- des-structural-material: HSS, pipe (Steel; shapes, not the material); hollow core (Composite steel and concrete; hollow core is precast concrete); mortar (Grout; a different material).
+- des-structural-drawing-item: address, logo (Title block, too generic); importance factor (Risk category).
+- des-number-by-heart: shear flow (VQ/Ib; shear flow is VQ/I); 110 pcf (115 pcf; a different value); 48 tie diameters, 48 db (16 db; a different limit).
+- Draft des-strengthen-existing: steel (Steel plates); column, support (Add a column); beam (Add a beam); span (Reduce the span), the prompt's own words, which let a bare word score; wood, LVL, glulam (Sistering; materials); cable (Post-tensioning); fill (Concrete-filled tube).
+- Draft des-tower-type: office, apartment, hotel (Skyscraper); eiffel tower, eiffel, cn tower, space needle (Observation tower; named structures, and the CN Tower is a communications tower).
+- Draft des-site-visit-check: screws (Nailing); level (Plumbness; level is horizontal); snug tight (Bolt pretension; snug-tight means not pretensioned).
+
+Fixes and additions:
+- des-number-by-heart / 0.004: note said "old" ACI limit. ACI 318-19 9.3.3.1 still requires εt ≥ 0.004 for nonprestressed beams; note corrected.
+- des-number-by-heart / 16 db: note narrowed to the 16 bar diameters limit. Added "48 tie diameters" (T4, ACI 318-19 25.7.2.1) and "VQ/I" (T3, shear flow) as their own answers, so the cut aliases still score correctly.
+- des-something-engineer-designs / Church renamed "House of worship" (aliases church, cathedral, mosque, temple, synagogue), so mosque and temple are not aliases of "Church".
+
+Checked and kept: the code values in des-number-by-heart (unit conversions; 57,000√4000 = 3605 ksi; 33wc^1.5√f'c; DF-L No. 2 E = 1,600,000 psi per the NDS Supplement; 60/29,000 = 0.00207; 0.80 Po for tied columns; L/480 per ACI Table 24.2.2; the 1-8 % column steel ratio; beam deflection and moment formulas, including wL^4/185EI for a propped cantilever); minimum beam depths L/16, L/18.5, L/21, L/8 (ACI Table 9.3.1.1); shear d/4 and 12 in. when Vs > 4√f'c bw d, 2√f'c, 8√f'c; column 0.80/0.85, φ 0.75 spiral, 4 and 6 minimum bars; SpeedCore as C-PSW/CF; KBB, SidePlate and ConXL (AISC 358 prequalified); TMS 402 formerly ACI 530/MSJC; ASTM C90, C270, C476, C62, C216; ASTM A449, A354 BD, A193 B7; metric classes 8.8 and 10.9; precut stud 92-5/8. The new abbreviations are standard; the full-word aliases on them follow the existing pattern on this prompt (e.g. "beam" on BM). WT (weight) kept, though on steel drawings WT more often means a structural tee.
+Unsure, kept: Natural bridge (T4; a landform, but it is on common "types of bridge" lists); Base isolation and Damped frame on the steel LFRS prompt (ASCE 7 treats these as seismic isolation and damping systems, not as the LFRS); A615/A706 aliases on Grade 60 (the specs, not the grade); Bone (T5) as a structural material.

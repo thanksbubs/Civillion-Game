@@ -41,7 +41,8 @@
             "fixed base",
             "encastre",
             "rigid support",
-            "fixed connection"
+            "fixed connection",
+            "cantilever support"
           ]
         },
         {
@@ -162,7 +163,9 @@
           "tier": 3,
           "aliases": [
             "pin in slot",
-            "slotted connection"
+            "slotted connection",
+            "slot",
+            "slotted hole"
           ],
           "note": "Resists force only perpendicular to the slot."
         },
@@ -316,6 +319,35 @@
             "Gerber joint"
           ],
           "note": "Internal hinge placed in a continuous girder to make it statically determinate."
+        },
+        {
+          "name": "Bolted connection",
+          "tier": 2,
+          "aliases": [
+            "bolted joint",
+            "bolts",
+            "bolted"
+          ],
+          "note": "Modeled as a pin (simple shear tab) or as fixed, depending on how much rotation it resists."
+        },
+        {
+          "name": "Welded connection",
+          "tier": 2,
+          "aliases": [
+            "welded joint",
+            "weld",
+            "welded"
+          ],
+          "note": "Usually modeled as rigid (fixed) when it develops the member's moment."
+        },
+        {
+          "name": "Free end",
+          "tier": 2,
+          "aliases": [
+            "free",
+            "unsupported end"
+          ],
+          "note": "The other boundary condition: no reactions at all, as at the tip of a cantilever."
         }
       ]
     },
@@ -375,7 +407,11 @@
           "aliases": [
             "applied load",
             "external force",
-            "external load"
+            "external load",
+            "push",
+            "pull",
+            "pushing force",
+            "pulling force"
           ]
         },
         {
@@ -453,7 +489,8 @@
           "tier": 2,
           "aliases": [
             "V",
-            "internal shear"
+            "internal shear",
+            "shear"
           ]
         },
         {
@@ -673,6 +710,22 @@
             "traction"
           ],
           "note": "Force per unit area acting on a surface."
+        },
+        {
+          "name": "Pressure load",
+          "tier": 2,
+          "aliases": [
+            "pressure",
+            "uniform pressure",
+            "gas pressure"
+          ]
+        },
+        {
+          "name": "Magnetic force",
+          "tier": 4,
+          "aliases": [
+            "magnetic attraction"
+          ]
         }
       ]
     },
@@ -842,7 +895,8 @@
             "loppers",
             "garden shears",
             "hedge shears",
-            "shears"
+            "shears",
+            "hedge clippers"
           ]
         },
         {
@@ -1022,6 +1076,18 @@
         {
           "name": "Umbrella",
           "tier": 5
+        },
+        {
+          "name": "Tweezers",
+          "tier": 2
+        },
+        {
+          "name": "Table",
+          "tier": 3,
+          "aliases": [
+            "picnic table",
+            "folding table"
+          ]
         }
       ]
     },
@@ -1111,7 +1177,9 @@
           "tier": 2,
           "aliases": [
             "overhead sign structure",
-            "sign bridge"
+            "sign bridge",
+            "sign structure",
+            "overhead sign"
           ]
         },
         {
@@ -1362,6 +1430,32 @@
             "hyperboloid tower"
           ],
           "note": "Hyperboloid steel lattice tower in Moscow, 1922."
+        },
+        {
+          "name": "Stadium roof",
+          "tier": 2,
+          "aliases": [
+            "stadium",
+            "arena roof",
+            "long-span roof"
+          ]
+        },
+        {
+          "name": "Windmill tower",
+          "tier": 3,
+          "aliases": [
+            "windmill",
+            "farm windmill"
+          ],
+          "note": "Classic American farm windmills sit on bolted steel lattice towers."
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": 4,
+          "aliases": [
+            "golden gate"
+          ],
+          "note": "A suspension bridge whose deck is stiffened by steel trusses."
         }
       ]
     },
@@ -1538,7 +1632,9 @@
           "name": "Pendulum motion",
           "tier": 3,
           "aliases": [
-            "pendulum"
+            "pendulum",
+            "swinging",
+            "swinging motion"
           ]
         },
         {
@@ -1608,7 +1704,8 @@
           "tier": 4,
           "aliases": [
             "general 3D motion",
-            "three-dimensional motion"
+            "three-dimensional motion",
+            "3d motion"
           ]
         },
         {
@@ -1643,6 +1740,23 @@
             "chaos"
           ],
           "note": "Deterministic but unpredictable, like a double pendulum."
+        },
+        {
+          "name": "Absolute motion",
+          "tier": 3,
+          "aliases": [
+            "absolute velocity",
+            "absolute acceleration"
+          ],
+          "note": "Motion measured from a fixed frame, as opposed to relative motion."
+        },
+        {
+          "name": "Particle motion",
+          "tier": 2,
+          "aliases": [
+            "particle kinematics",
+            "motion of a particle"
+          ]
         }
       ]
     },
@@ -1866,6 +1980,21 @@
             "sn"
           ],
           "note": "Force unit of the old French metre-tonne-second system: 1 kN."
+        },
+        {
+          "name": "Stone",
+          "tier": 4,
+          "note": "14 lb; still used for body weight in the UK."
+        },
+        {
+          "name": "Atomic mass unit",
+          "tier": 5,
+          "aliases": [
+            "amu",
+            "dalton",
+            "Da",
+            "unified atomic mass unit"
+          ]
         }
       ]
     },
@@ -2124,7 +2253,8 @@
           "tier": 4,
           "aliases": [
             "rotation of axes",
-            "inclined axes"
+            "inclined axes",
+            "rotated axis"
           ]
         },
         {
@@ -2284,7 +2414,9 @@
           "aliases": [
             "determinacy",
             "m + r = 2j",
-            "statically determinate"
+            "statically determinate",
+            "m+3=2j",
+            "m=2j-3"
           ]
         },
         {
@@ -2504,6 +2636,13 @@
           "tier": 5,
           "aliases": [],
           "note": "Truss that passes the counting rule but can still move a tiny amount."
+        },
+        {
+          "name": "Influence line",
+          "tier": 3,
+          "aliases": [
+            "influence line for member force"
+          ]
         }
       ]
     },
@@ -2537,7 +2676,8 @@
           "tier": 0,
           "aliases": [
             "normalize",
-            "normalizing"
+            "normalizing",
+            "normalization"
           ]
         },
         {
@@ -2654,7 +2794,8 @@
           "tier": 2,
           "aliases": [
             "slope triangle",
-            "3-4-5 triangle"
+            "3-4-5 triangle",
+            "rise over run"
           ]
         },
         {
@@ -2703,7 +2844,8 @@
             "inverse tangent",
             "arctan",
             "atan",
-            "tan inverse"
+            "tan inverse",
+            "atan2"
           ]
         },
         {
@@ -3074,6 +3216,25 @@
             "Dirichlet stability theorem"
           ],
           "note": "Equilibrium at a minimum of potential energy is stable."
+        },
+        {
+          "name": "Castigliano's theorem",
+          "tier": 4,
+          "aliases": [
+            "castigliano"
+          ],
+          "note": "Energy method for deflections and redundant reactions in statically loaded structures."
+        },
+        {
+          "name": "Maxwell-Betti reciprocal theorem",
+          "tier": 4,
+          "aliases": [
+            "maxwell betti",
+            "betti",
+            "betti theorem",
+            "maxwell's reciprocal theorem",
+            "reciprocal theorem"
+          ]
         }
       ]
     },
@@ -3094,7 +3255,8 @@
             "static",
             "coefficient of static friction",
             "μs",
-            "coefficient of static"
+            "coefficient of static",
+            "static coefficient"
           ]
         },
         {
@@ -3716,6 +3878,15 @@
             "doublet"
           ],
           "note": "Singularity function for a concentrated moment in the load diagram."
+        },
+        {
+          "name": "Integration",
+          "tier": 2,
+          "aliases": [
+            "integrate",
+            "integrating"
+          ],
+          "note": "Shear is the integral of the load, moment the integral of shear."
         }
       ]
     },
@@ -3807,7 +3978,10 @@
           "aliases": [
             "SUVAT",
             "constant acceleration equations",
-            "big four equations"
+            "big four equations",
+            "v=u+at",
+            "v = v0 + at",
+            "suvat equations"
           ]
         },
         {
@@ -4076,6 +4250,11 @@
             "Chasles"
           ],
           "note": "Any rigid-body displacement is a rotation plus a translation along the same axis."
+        },
+        {
+          "name": "Crackle",
+          "tier": 5,
+          "note": "Tongue-in-cheek name for the fifth derivative of position, after snap."
         }
       ]
     },
@@ -4187,7 +4366,11 @@
           "aliases": [
             "M = Iα",
             "sum of moments equals I alpha",
-            "ΣM = Iα"
+            "ΣM = Iα",
+            "t = i alpha",
+            "torque = i alpha",
+            "rotational dynamics",
+            "sum of torques equals i alpha"
           ]
         },
         {
@@ -4437,7 +4620,8 @@
           "aliases": [
             "impulse-momentum theorem",
             "principle of impulse and momentum",
-            "impulse momentum"
+            "impulse momentum",
+            "delta p"
           ]
         },
         {
@@ -4715,7 +4899,9 @@
           "name": "Force gauge",
           "tier": 1,
           "aliases": [
-            "force gage"
+            "force gage",
+            "newton meter",
+            "force meter"
           ]
         },
         {
@@ -4732,7 +4918,8 @@
           "aliases": [
             "strain gage",
             "foil strain gauge",
-            "bonded strain gauge"
+            "bonded strain gauge",
+            "strain sensor"
           ],
           "note": "Measures strain; calibrated, it gives member force, and it is the sensing element of most load cells."
         },
@@ -5052,6 +5239,22 @@
         {
           "name": "Seismoscope",
           "tier": 5
+        },
+        {
+          "name": "Ultrasonic distance sensor",
+          "tier": 3,
+          "aliases": [
+            "ultrasonic sensor",
+            "ultrasonic",
+            "sonar sensor"
+          ]
+        },
+        {
+          "name": "Laser interferometer",
+          "tier": 4,
+          "aliases": [
+            "interferometer"
+          ]
         }
       ]
     },
@@ -5178,7 +5381,8 @@
             "soil conditions",
             "ground stability",
             "soil",
-            "ground"
+            "ground",
+            "foundation"
           ]
         },
         {
@@ -5393,7 +5597,9 @@
             "out of level",
             "crane level",
             "level ground",
-            "crane leveling"
+            "crane leveling",
+            "ground slope",
+            "slope"
           ],
           "note": "A few degrees off level slashes capacity on long booms."
         },
@@ -5476,6 +5682,24 @@
             "dual crane lift",
             "dual lift"
           ]
+        },
+        {
+          "name": "Hook height",
+          "tier": 2,
+          "aliases": [
+            "lift height",
+            "height of lift"
+          ]
+        },
+        {
+          "name": "Visibility",
+          "tier": 3,
+          "aliases": [
+            "blind lift",
+            "blind pick",
+            "line of sight"
+          ],
+          "note": "A blind pick needs a signal person the operator can see."
         }
       ]
     },
@@ -5497,7 +5721,9 @@
             "rod",
             "slender bar",
             "thin bar",
-            "bar"
+            "bar",
+            "beam",
+            "slender beam"
           ]
         },
         {
@@ -5794,7 +6020,8 @@
           "tier": 0,
           "aliases": [
             "gear train",
-            "gearbox"
+            "gearbox",
+            "transmission"
           ]
         },
         {
@@ -5802,14 +6029,17 @@
           "tier": 1,
           "aliases": [
             "belt drive",
-            "pulleys"
+            "pulleys",
+            "belt"
           ]
         },
         {
           "name": "Cam and follower",
           "tier": 1,
           "aliases": [
-            "cam"
+            "cam",
+            "camshaft",
+            "rocker arm"
           ]
         },
         {
@@ -5864,7 +6094,8 @@
             "sprocket",
             "bike chain",
             "bicycle chain",
-            "bicycle drivetrain"
+            "bicycle drivetrain",
+            "chain"
           ]
         },
         {
@@ -6177,6 +6408,22 @@
           "aliases": [
             "Walschaerts",
             "valve gear"
+          ]
+        },
+        {
+          "name": "Lever",
+          "tier": 2,
+          "aliases": [
+            "pivoting lever"
+          ]
+        },
+        {
+          "name": "Steering linkage",
+          "tier": 3,
+          "aliases": [
+            "ackermann steering",
+            "ackermann linkage",
+            "tie rod"
           ]
         }
       ]
@@ -6563,6 +6810,29 @@
             "tombstone"
           ],
           "note": "Toppled headstones have long been used to estimate earthquake shaking."
+        },
+        {
+          "name": "Statue",
+          "tier": 3,
+          "aliases": [
+            "sculpture"
+          ]
+        },
+        {
+          "name": "Portable soccer goal",
+          "tier": 3,
+          "aliases": [
+            "soccer goal"
+          ],
+          "note": "Unanchored goals have tipped over onto players."
+        },
+        {
+          "name": "Portable basketball hoop",
+          "tier": 3,
+          "aliases": [
+            "basketball hoop",
+            "basketball goal"
+          ]
         }
       ]
     },
@@ -6657,7 +6927,8 @@
             "free fall ride",
             "drop ride",
             "freefall tower",
-            "drop tower ride"
+            "drop tower ride",
+            "tower ride"
           ],
           "note": "Free fall at g, then magnetic or friction brakes."
         },
@@ -8016,6 +8287,17 @@
           "name": "Poncelet",
           "tier": 5,
           "note": "Old French power unit: 100 kgf·m/s, about 981 W."
+        },
+        {
+          "name": "Volt-ampere",
+          "tier": 3,
+          "aliases": [
+            "va",
+            "volt amp",
+            "kva",
+            "kilovolt-ampere"
+          ],
+          "note": "Unit of apparent power in AC circuits; equals a watt dimensionally."
         }
       ]
     },
@@ -8037,7 +8319,8 @@
             "ωn",
             "resonant frequency",
             "eigenfrequency",
-            "natural freq"
+            "natural freq",
+            "wn"
           ]
         },
         {
@@ -8277,7 +8560,8 @@
             "harmonic loading",
             "harmonic force",
             "sinusoidal forcing",
-            "harmonic forcing"
+            "harmonic forcing",
+            "harmonics"
           ]
         },
         {
@@ -8594,7 +8878,9 @@
           "name": "Fast Fourier transform",
           "tier": 3,
           "aliases": [
-            "FFT"
+            "FFT",
+            "fourier",
+            "fourier transform"
           ]
         },
         {
@@ -8783,6 +9069,14 @@
             "duffing"
           ],
           "note": "A spring with a cubic stiffness term."
+        },
+        {
+          "name": "Mass",
+          "tier": 1,
+          "aliases": [
+            "inertia",
+            "m"
+          ]
         }
       ]
     },
@@ -9182,7 +9476,8 @@
           "aliases": [
             "car over a bump",
             "car cresting a hill",
-            "vehicle over a crest"
+            "vehicle over a crest",
+            "car on hill"
           ]
         },
         {
@@ -9471,6 +9766,23 @@
             "curve of fastest descent"
           ],
           "note": "Fastest path between two points under gravity: a cycloid, not a straight line."
+        },
+        {
+          "name": "Stacked blocks",
+          "tier": 3,
+          "aliases": [
+            "two blocks",
+            "block on a block",
+            "two stacked blocks"
+          ]
+        },
+        {
+          "name": "Person on a merry-go-round",
+          "tier": 3,
+          "aliases": [
+            "merry go round",
+            "carousel"
+          ]
         }
       ]
     },
@@ -10174,7 +10486,9 @@
           "aliases": [
             "hanging light",
             "hanging lamp",
-            "pendant lamp"
+            "pendant lamp",
+            "light fixture",
+            "hanging light fixture"
           ]
         },
         {
@@ -10628,7 +10942,9 @@
           "aliases": [
             "circular saw",
             "saw blade",
-            "table saw"
+            "table saw",
+            "saw",
+            "buzz saw"
           ]
         },
         {
@@ -11166,6 +11482,69 @@
             "slew ring",
             "turntable bearing"
           ]
+        },
+        {
+          "name": "Doorknob",
+          "tier": 3,
+          "aliases": [
+            "door handle"
+          ]
+        },
+        {
+          "name": "Screwdriver",
+          "tier": 3,
+          "aliases": [
+            "screw",
+            "screwdriver bit"
+          ]
+        },
+        {
+          "name": "Wrench",
+          "tier": 3,
+          "aliases": [
+            "ratchet wrench",
+            "socket wrench"
+          ]
+        },
+        {
+          "name": "Bicycle pedals",
+          "tier": 2,
+          "aliases": [
+            "bike pedal",
+            "pedals",
+            "crankset",
+            "crank"
+          ]
+        },
+        {
+          "name": "Twirling baton",
+          "tier": 3,
+          "aliases": [
+            "baton"
+          ]
+        },
+        {
+          "name": "Spinning coin",
+          "tier": 3,
+          "aliases": [
+            "coin",
+            "coin flip",
+            "flipped coin"
+          ]
+        },
+        {
+          "name": "Bowling ball",
+          "tier": 3,
+          "aliases": [
+            "bowling"
+          ]
+        },
+        {
+          "name": "Toilet paper roll",
+          "tier": 4,
+          "aliases": [
+            "paper towel roll"
+          ]
         }
       ]
     },
@@ -11689,7 +12068,12 @@
             "counterweight",
             "elevator counterweight",
             "bascule counterweight",
-            "gravitational potential energy"
+            "gravitational potential energy",
+            "raised mass",
+            "lifted mass",
+            "rock on a hill",
+            "ball on a hill",
+            "boulder on a hill"
           ]
         },
         {
@@ -11844,7 +12228,10 @@
             "elastic strain energy",
             "bent beam",
             "deformed beam",
-            "strain energy in a beam"
+            "strain energy in a beam",
+            "elastic potential energy",
+            "elastic energy",
+            "spring potential energy"
           ]
         },
         {
@@ -11979,6 +12366,724 @@
             "gravity lamp"
           ],
           "note": "A lamp powered by a slowly falling bag of sand or rocks."
+        },
+        {
+          "name": "Balloon",
+          "tier": 3,
+          "aliases": [
+            "inflated balloon"
+          ],
+          "note": "Stretched rubber plus compressed air: let go and it flies."
+        }
+      ]
+    },
+    {
+      "id": "sta-uses-counterweight",
+      "topic": "statics-dynamics",
+      "text": "Name something that uses a counterweight",
+      "difficulty": "intro",
+      "fe": [
+        "statics"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Tower crane",
+          "tier": 0,
+          "aliases": [
+            "construction crane",
+            "crane"
+          ]
+        },
+        {
+          "name": "Elevator",
+          "tier": 0,
+          "aliases": [
+            "lift",
+            "passenger elevator"
+          ]
+        },
+        {
+          "name": "Trebuchet",
+          "tier": 0
+        },
+        {
+          "name": "Bascule bridge",
+          "tier": 1,
+          "aliases": [
+            "drawbridge",
+            "bascule"
+          ]
+        },
+        {
+          "name": "Mobile crane",
+          "tier": 1,
+          "aliases": [
+            "crawler crane",
+            "truck crane",
+            "rough terrain crane"
+          ]
+        },
+        {
+          "name": "Forklift",
+          "tier": 1,
+          "aliases": [
+            "forklift truck"
+          ]
+        },
+        {
+          "name": "Excavator",
+          "tier": 2,
+          "aliases": [
+            "backhoe excavator",
+            "track hoe"
+          ]
+        },
+        {
+          "name": "Sash window",
+          "tier": 2,
+          "aliases": [
+            "double-hung window",
+            "sash weights",
+            "window sash"
+          ]
+        },
+        {
+          "name": "Vertical lift bridge",
+          "tier": 2,
+          "aliases": [
+            "lift bridge"
+          ]
+        },
+        {
+          "name": "Funicular",
+          "tier": 2,
+          "aliases": [
+            "funicular railway",
+            "incline railway",
+            "cliff railway"
+          ]
+        },
+        {
+          "name": "Balance scale",
+          "tier": 2,
+          "aliases": [
+            "beam balance",
+            "pan balance",
+            "scales",
+            "balance"
+          ]
+        },
+        {
+          "name": "Railroad crossing gate",
+          "tier": 2,
+          "aliases": [
+            "crossing gate",
+            "crossing arm",
+            "railroad gate"
+          ]
+        },
+        {
+          "name": "Parking gate",
+          "tier": 2,
+          "aliases": [
+            "boom barrier",
+            "boom gate",
+            "parking barrier"
+          ]
+        },
+        {
+          "name": "Tractor",
+          "tier": 2,
+          "aliases": [
+            "tractor weights",
+            "farm tractor"
+          ]
+        },
+        {
+          "name": "Atwood machine",
+          "tier": 2,
+          "aliases": [
+            "atwood"
+          ]
+        },
+        {
+          "name": "Seesaw",
+          "tier": 2,
+          "aliases": [
+            "teeter totter"
+          ]
+        },
+        {
+          "name": "Theater fly system",
+          "tier": 3,
+          "aliases": [
+            "fly system",
+            "counterweight rigging",
+            "stage rigging",
+            "fly loft"
+          ]
+        },
+        {
+          "name": "Dumbwaiter",
+          "tier": 3
+        },
+        {
+          "name": "Steelyard",
+          "tier": 3,
+          "aliases": [
+            "steelyard balance"
+          ],
+          "note": "A lever scale: slide the poise along the arm until it balances."
+        },
+        {
+          "name": "Washing machine",
+          "tier": 3,
+          "aliases": [
+            "washer"
+          ],
+          "note": "Concrete blocks on the drum tub tame the spin cycle."
+        },
+        {
+          "name": "Crankshaft",
+          "tier": 3,
+          "aliases": [
+            "crankshaft counterweights"
+          ]
+        },
+        {
+          "name": "Wheel balancing weights",
+          "tier": 3,
+          "aliases": [
+            "wheel weights",
+            "tire balancing",
+            "wheel balancing"
+          ]
+        },
+        {
+          "name": "Hanging mobile",
+          "tier": 3,
+          "aliases": [
+            "mobile",
+            "baby mobile",
+            "calder mobile"
+          ]
+        },
+        {
+          "name": "Dragline",
+          "tier": 3,
+          "aliases": [
+            "dragline excavator"
+          ]
+        },
+        {
+          "name": "Boom lift",
+          "tier": 3,
+          "aliases": [
+            "cherry picker",
+            "aerial lift",
+            "articulating boom lift"
+          ]
+        },
+        {
+          "name": "Suspended scaffold",
+          "tier": 3,
+          "aliases": [
+            "swing stage",
+            "window washing platform"
+          ],
+          "note": "Roof outrigger beams are held down by counterweights."
+        },
+        {
+          "name": "Swing bridge",
+          "tier": 4,
+          "aliases": [
+            "swing span"
+          ]
+        },
+        {
+          "name": "Shadoof",
+          "tier": 4,
+          "aliases": [
+            "well sweep",
+            "shaduf"
+          ],
+          "note": "Ancient water-lifting lever with a weight on the short arm."
+        },
+        {
+          "name": "Chairlift tensioning",
+          "tier": 4,
+          "aliases": [
+            "chairlift",
+            "ski lift",
+            "gondola lift"
+          ],
+          "note": "A hanging counterweight keeps the haul rope taut."
+        },
+        {
+          "name": "Catenary tensioning weights",
+          "tier": 4,
+          "aliases": [
+            "catenary weights",
+            "overhead line weights",
+            "balance weights"
+          ]
+        },
+        {
+          "name": "Balancing pole",
+          "tier": 4,
+          "aliases": [
+            "tightrope pole",
+            "tightrope walker pole"
+          ]
+        },
+        {
+          "name": "Construction hoist",
+          "tier": 4,
+          "aliases": [
+            "personnel hoist",
+            "buck hoist",
+            "material hoist"
+          ]
+        },
+        {
+          "name": "Lock gate balance beam",
+          "tier": 4,
+          "aliases": [
+            "lock gate",
+            "canal lock gate"
+          ]
+        },
+        {
+          "name": "Control surface mass balance",
+          "tier": 5,
+          "aliases": [
+            "mass balance",
+            "aileron mass balance"
+          ],
+          "note": "Weights ahead of an aileron or elevator hinge prevent flutter."
+        },
+        {
+          "name": "Falkirk Wheel",
+          "tier": 5,
+          "aliases": [
+            "falkirk"
+          ],
+          "note": "Rotating boat lift: the two caissons balance each other."
+        },
+        {
+          "name": "Locomotive driving wheels",
+          "tier": 5,
+          "aliases": [
+            "driving wheels",
+            "locomotive wheels",
+            "steam locomotive wheels"
+          ],
+          "note": "Steam locomotive wheels carry weights to balance the rods."
+        }
+      ]
+    },
+    {
+      "id": "sta-slides-or-rolls-downhill",
+      "topic": "statics-dynamics",
+      "text": "Name something that slides or rolls down a slope",
+      "difficulty": "intro",
+      "fe": [
+        "dynamics"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Box on a ramp",
+          "tier": 0,
+          "aliases": [
+            "block on an incline",
+            "crate on a ramp",
+            "block on a ramp",
+            "box on an incline",
+            "sliding block",
+            "box",
+            "crate"
+          ]
+        },
+        {
+          "name": "Sled",
+          "tier": 0,
+          "aliases": [
+            "sledge",
+            "sledding"
+          ]
+        },
+        {
+          "name": "Skier",
+          "tier": 0,
+          "aliases": [
+            "skiing",
+            "skis",
+            "ski"
+          ]
+        },
+        {
+          "name": "Ball",
+          "tier": 0,
+          "aliases": [
+            "rolling ball",
+            "ball rolling downhill",
+            "sphere",
+            "rolling sphere"
+          ]
+        },
+        {
+          "name": "Snowboarder",
+          "tier": 1,
+          "aliases": [
+            "snowboarding",
+            "snowboard"
+          ]
+        },
+        {
+          "name": "Car in neutral",
+          "tier": 1,
+          "aliases": [
+            "runaway car",
+            "rolling car",
+            "car rolling downhill",
+            "car"
+          ]
+        },
+        {
+          "name": "Avalanche",
+          "tier": 1,
+          "aliases": [
+            "snow avalanche",
+            "snow"
+          ]
+        },
+        {
+          "name": "Landslide",
+          "tier": 1,
+          "aliases": [
+            "rockslide",
+            "slope failure"
+          ]
+        },
+        {
+          "name": "Kid on a slide",
+          "tier": 1,
+          "aliases": [
+            "playground slide",
+            "slide",
+            "sliding board",
+            "kid",
+            "child"
+          ]
+        },
+        {
+          "name": "Skateboarder",
+          "tier": 1,
+          "aliases": [
+            "skateboard",
+            "skateboarding",
+            "longboard"
+          ]
+        },
+        {
+          "name": "Marble",
+          "tier": 2,
+          "aliases": [
+            "marble run"
+          ]
+        },
+        {
+          "name": "Toboggan",
+          "tier": 2,
+          "aliases": [
+            "tobogganing"
+          ]
+        },
+        {
+          "name": "Bobsled",
+          "tier": 2,
+          "aliases": [
+            "bobsleigh",
+            "bobsledding"
+          ]
+        },
+        {
+          "name": "Luge",
+          "tier": 2,
+          "aliases": [
+            "luger"
+          ]
+        },
+        {
+          "name": "Water slide rider",
+          "tier": 2,
+          "aliases": [
+            "water slide"
+          ]
+        },
+        {
+          "name": "Roller coaster car",
+          "tier": 2,
+          "aliases": [
+            "roller coaster train",
+            "coaster car"
+          ]
+        },
+        {
+          "name": "Rockfall",
+          "tier": 2,
+          "aliases": [
+            "falling rock",
+            "rolling rock",
+            "boulder",
+            "rolling stone",
+            "rock"
+          ]
+        },
+        {
+          "name": "Shopping cart",
+          "tier": 2,
+          "aliases": [
+            "grocery cart",
+            "runaway shopping cart",
+            "cart"
+          ]
+        },
+        {
+          "name": "Barrel",
+          "tier": 2,
+          "aliases": [
+            "rolling barrel",
+            "drum"
+          ]
+        },
+        {
+          "name": "Bicycle",
+          "tier": 2,
+          "aliases": [
+            "bike",
+            "coasting bike",
+            "downhill bike"
+          ]
+        },
+        {
+          "name": "Tire",
+          "tier": 2,
+          "aliases": [
+            "rolling tire",
+            "wheel",
+            "tyre"
+          ]
+        },
+        {
+          "name": "Cylinder",
+          "tier": 2,
+          "aliases": [
+            "rolling cylinder",
+            "soup can",
+            "can"
+          ]
+        },
+        {
+          "name": "Snowball",
+          "tier": 2,
+          "aliases": [
+            "rolling snowball"
+          ]
+        },
+        {
+          "name": "Wagon",
+          "tier": 2,
+          "aliases": [
+            "red wagon",
+            "little red wagon"
+          ]
+        },
+        {
+          "name": "Hoop",
+          "tier": 3,
+          "aliases": [
+            "ring",
+            "rolling hoop"
+          ]
+        },
+        {
+          "name": "Disk",
+          "tier": 3,
+          "aliases": [
+            "disc",
+            "rolling disk",
+            "coin"
+          ]
+        },
+        {
+          "name": "Debris flow",
+          "tier": 2,
+          "aliases": [
+            "mudflow",
+            "mudslide"
+          ]
+        },
+        {
+          "name": "Wheelchair",
+          "tier": 2,
+          "aliases": [
+            "wheelchair on a ramp"
+          ]
+        },
+        {
+          "name": "Runaway truck",
+          "tier": 3,
+          "aliases": [
+            "runaway truck ramp",
+            "truck with failed brakes",
+            "truck"
+          ]
+        },
+        {
+          "name": "Glacier",
+          "tier": 3
+        },
+        {
+          "name": "Pinewood derby car",
+          "tier": 3,
+          "aliases": [
+            "pinewood derby"
+          ]
+        },
+        {
+          "name": "Soapbox car",
+          "tier": 3,
+          "aliases": [
+            "soap box derby"
+          ]
+        },
+        {
+          "name": "Log",
+          "tier": 3,
+          "aliases": [
+            "rolling log"
+          ]
+        },
+        {
+          "name": "Concrete chute",
+          "tier": 3,
+          "aliases": [
+            "chute",
+            "concrete in a chute",
+            "trash chute",
+            "debris chute"
+          ]
+        },
+        {
+          "name": "Backyard water slide",
+          "tier": 3,
+          "aliases": [
+            "slip n slide",
+            "slip and slide"
+          ]
+        },
+        {
+          "name": "Snow tube",
+          "tier": 3,
+          "aliases": [
+            "snow tubing",
+            "inner tube",
+            "tubing"
+          ]
+        },
+        {
+          "name": "Runaway train",
+          "tier": 3,
+          "aliases": [
+            "train on a grade",
+            "runaway railcar"
+          ]
+        },
+        {
+          "name": "Block of ice",
+          "tier": 3,
+          "aliases": [
+            "ice block",
+            "ice cube"
+          ]
+        },
+        {
+          "name": "Ski jumper",
+          "tier": 3,
+          "aliases": [
+            "ski jump",
+            "ski jumping"
+          ]
+        },
+        {
+          "name": "Skeleton sled",
+          "tier": 4,
+          "aliases": [
+            "skeleton"
+          ]
+        },
+        {
+          "name": "Timber slide",
+          "tier": 4,
+          "aliases": [
+            "log chute",
+            "log slide",
+            "log flume"
+          ],
+          "note": "Historic wooden troughs for running logs down to a river."
+        },
+        {
+          "name": "Spool",
+          "tier": 4,
+          "aliases": [
+            "cable spool",
+            "cable reel",
+            "yo-yo on an incline"
+          ]
+        },
+        {
+          "name": "Penguin",
+          "tier": 4,
+          "aliases": [
+            "tobogganing penguin"
+          ]
+        },
+        {
+          "name": "Sandboard",
+          "tier": 4,
+          "aliases": [
+            "sandboarding",
+            "sand sledding"
+          ]
+        },
+        {
+          "name": "Gravity roller conveyor",
+          "tier": 4,
+          "aliases": [
+            "gravity conveyor",
+            "roller conveyor",
+            "package on a roller conveyor"
+          ]
+        },
+        {
+          "name": "River otter",
+          "tier": 5,
+          "aliases": [
+            "otter"
+          ],
+          "note": "Otters slide down muddy and snowy banks on their bellies."
+        },
+        {
+          "name": "Cheese wheel",
+          "tier": 5,
+          "aliases": [
+            "cheese rolling",
+            "cooper's hill cheese rolling"
+          ],
+          "note": "The Cooper's Hill race in England chases a rolling cheese downhill."
         }
       ]
     }

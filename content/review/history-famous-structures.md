@@ -153,3 +153,31 @@ Reviewer: skeptical-PE/superintendent pass on content/drafts/history-famous-stru
   - Aliases: "Roosevelt Bridge"/"Teddy Roosevelt Bridge" on Theodore Roosevelt Bridge (was core-matching Roosevelt Dam); "Queensboro Bridge"/"59th Street Bridge" on the Ed Koch bridge (was VAGUE; same treatment as Triborough and Tappan Zee); "Cooper River Bridge" on Ravenel.
   - Added Gordie Howe International Bridge (T2), John James Audubon Bridge (T4), John F. Kennedy Memorial Bridge (T4, Louisville), Prince Edward Viaduct (T5).
   - Checked namesakes for Harvard Bridge (John Harvard), Coen Tunnel (J. P. Coen), Washburn Tunnel (Harry L. Washburn).
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 4 new drafts (all kept) + 7 existing prompts with added answers/aliases (4 answers, 18 aliases). Answers cut: 7. Aliases cut: 15. Retiers: 1. Answers added: 1 (split out of an alias).
+
+Existing prompts (topic file):
+- his-famous-architect: cut alias "BIG" on Bjarke Ingels (an everyday word; would score anyone typing "big").
+- his-famous-bridge: cut alias "Tokyo Rainbow Bridge" on Rainbow Bridge (a different bridge; an alias must mean the same answer). Note now describes the 1941 Niagara arch only. Typing "Rainbow Bridge" still scores for either.
+- Hoover Dam Bypass aliases (O'Callaghan, Tillman, "Hoover Dam bridge"), Great Sphinx (T1), Gobekli Tepe (T4), Vessel (T2, 2019): accurate; kept.
+
+his-chicago-landmark (kept, 92 answers): every entry checked as real and in Chicago (demolished ones noted: Home Insurance, Masonic Temple, Tacoma, Garrick, Stock Exchange, Prentice).
+- Aliases cut: "Navy Pier Ferris wheel"/"Centennial Wheel" on Navy Pier (a different structure) -> added Centennial Wheel as its own answer (T3); "the Loop" on Chicago L (a district); "Chicago flood tunnels" on freight tunnels (not a name); "Stock Exchange arch" moved from the Trading Room to Chicago Stock Exchange (the arch is from the building, not the room).
+- "Two Prudential Plaza" renamed "Prudential Plaza": its aliases included One Prudential Plaza / Prudential Building (the 1955 tower), a different building; the complex name covers both.
+- Retier: St. Regis Chicago T1→T2 (2020 tower, not a first answer for most players).
+- Millennium Park kept (a park, but built as a deck over rail yards and garages); note added saying so.
+
+his-london-landmark (kept, 109 answers): all real and in Greater London; dates checked (Thames Tunnel 1843, Crystal Palace 1851/1936, Metropolitan Railway 1863, Old London Bridge to 1831, Rennie's bridge to Lake Havasu 1968, Euston Arch 1962, Coal Exchange 1962, Skylon 1951).
+- Aliases cut: "Trafalgar Square" on Nelson's Column (a square); "Greenwich meridian"/"Prime Meridian" on Royal Observatory (a line, not a structure); "London Hydraulic Power Company" on Wapping station (a company).
+
+his-washington-dc-area-landmark (kept, 102 answers):
+- Cut non-structures: National Mall, Rock Creek Park, Pennsylvania Avenue, National Zoo, Benjamin Banneker Park, Fort McNair, Arlington National Cemetery (structures within them, e.g. Tomb of the Unknown Soldier, Boulder Bridge, Arlington House, remain).
+- "National Harbor" (a development) renamed to its structure, Capital Wheel, with "National Harbor wheel" alias.
+- Cut alias "Capitol Hill" on the Capitol (a neighborhood).
+- Tidal Basin kept with a note on its engineering purpose (dug in the 1880s to flush the Washington Channel).
+
+his-over-budget-behind-schedule (kept, 45 answers): cost/date notes checked (Big Dig $2.8B→$14.6B, Sydney A$7M→A$102M, BER 2020, Bay Bridge ~$6.5B, Water Tunnel No. 3 since 1970, Cologne 1248–1880, Ulm spire 1890).
+- Aliases cut: "high-speed rail" on California HSR (generic; HS2 is also on the list); "Snowy Hydro" on Snowy 2.0 (the company and the original 1949–74 scheme).
+
+- **OWNER FIX** `his-chicago-landmark` / "Guaranteed Rate Field" renamed to "Rate Field" (its name since 2024, per its Wikipedia infobox); the old name stays an alias.

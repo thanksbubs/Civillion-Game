@@ -87,3 +87,18 @@ Reviewed the obvious-answer pass (21 aliases added, 29 answers moved up a tier):
 - eco-city-bond-project: 0 cuts / 0 retiers / 0 added.
 - eco-depreciable-asset: 0 cuts / 0 retiers / 0 added. MACRS notes verified (land improvements 15-yr, solar energy property 5-yr, residential rental 27.5-yr). Software note reworded: off-the-shelf software not expensed outright is amortized straight-line over 36 months (IRC 167(f)). Confirmed land, inventory, patents, goodwill do not score.
 - eco-firm-overhead-expense: 0 cuts / 0 retiers / 0 added. Fixed capitalization of "Holiday party".
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 4 new drafts (all 4 cut) plus added answers/aliases on 20 existing prompts. Answers cut: 1. Aliases cut: 7. Retiers: 0.
+
+- Draft `eco-loan-purchase` ("Name something people commonly take out a loan to buy or pay for"): cut. Personal finance with no engineering angle.
+- Draft `eco-monthly-bill` ("Name a monthly bill or recurring household expense"): cut. Household budgeting, no engineering angle.
+- Draft `eco-college-cost` ("Name a cost of going to college"): cut. Personal finance, no engineering angle.
+- Draft `eco-stock-index-exchange` ("Name a stock market index or stock exchange"): cut. General finance trivia, no engineering angle. (Draft file removed; its sweep-allow entries "student|eco-monthly-bill" and "school|eco-college-cost" removed with it.)
+- `eco-tax-term` / "Withholding": cut. A payroll collection mechanism; it plays no part in an after-tax engineering economy study.
+- `eco-cash-flow-pattern` / "Perpetuity": cut alias "capitalized cost". Capitalized cost is an analysis method (P = A/i), not the cash flow pattern itself.
+- `eco-depreciation` / "Property class": cut alias "class life". Class life (ADR midpoint) is a different quantity that determines the MACRS property class.
+- `eco-cost-estimating-term` / "AACE estimate class": cut alias "AACE". AACE is the organization, not the estimate classification.
+- `eco-replacement-analysis` / "Keep-or-replace decision": cut aliases "keep" and "replace" (re-added after the earlier review cut them). Bare words too vague to award the answer.
+- `eco-infrastructure-financing-source` / "Community Development Block Grant": cut aliases "HUD" and "HUD grants". HUD runs many grant programs; the agency is not the CDBG.
+- Checked and kept: Cash cost / Book cost (Newnan's cash vs book cost; sweep-allow entries "book|" and "cash|eco-cost-concept" are live and justified); SPPW/SPCA/USPW/USCR/USCA/USSF factor names; Discount rate; Price index; CVP analysis; LCCA; Repeatability assumption; book-to-bill, utilization and overhead rates; Working capital; Function analysis phase; Newnan, Blank, Tarquin, DeGarmo, von Neumann; Solar projects.

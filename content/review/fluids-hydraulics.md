@@ -102,3 +102,28 @@ Skeptical-PE pass on the 4 round-2 prompts in content/drafts/fluids-hydraulics.j
   - Aliases: "sewer", "sewage", "force main" on Lift station ("sewer" was matching Grinder pump station at T4); "radiator" on Car engine.
 - flu-pipe-joints: 0 cuts, 0 retiers, 0 added. Aliases: "rubber boot" on Flexible coupling, "hose clamp" on Hose barb, "pipe dope"/"thread sealant" on Threaded joint.
 - flu-pump-problems: 0 cuts, 0 retiers, 1 added (Poor maintenance [T2]). Aliases: "seal", "leak", "leaking pump" on Seal failure (were vague); "noise"/"noisy" on Vibration; "too small"/"pump too small"/"pump too big" on Wrong pump size; "high head" on Higher system head.
+
+## Review: round 3 additions (2026-12-18)
+Skeptical-PE pass on the 4 round-3 draft prompts in content/drafts/fluids-hydraulics.json and on every answer and alias added to existing prompts in content/topics/fluids-hydraulics.json (`git diff`). Checks after edits: `content:drafts check --topic fluids-hydraulics` 0 errors, `content:validate` 0 errors, `content:sweep` 0 flagged, sweep test green.
+
+Counts: 4 draft prompts reviewed (4 kept, 1 reworded, 0 cut); ~200 added answers/aliases on 27 existing prompts reviewed; 1 answer cut; 21 aliases cut; 0 retiers.
+
+Existing prompts (added content only):
+- flu-weir-types: cut J-hook vane [T5]: a stream-restoration rock vane, not a weir.
+- flu-pioneers: cut alias "Jain" on Swamee (Akalank Jain is a different person).
+- flu-dimensionless-numbers: cut alias "Ma number" on Marangoni number ("Ma" is the Mach number's symbol and alias).
+- flu-pressure-head-kinds: cut "pressure rating" on Design pressure (a component rating is not the system design pressure).
+- flu-open-channel-terms: cut "channel width" on Bottom width (ambiguous with Top width).
+- flu-pipe-network-methods: cut "Innovyze" on InfoWorks WS Pro (vendor name; it also makes InfoWater, a separate answer).
+- flu-pump-system-terms: cut "redundancy" on Firm capacity (related concept, not the same term).
+- flu-valve-types: cut "fire hydrant" on Hydrant valve (a hydrant is not a valve type).
+- flu-named-flow-effects: cut "Kolmogorov cascade" on Kolmogorov microscale (the energy cascade is a different idea).
+- flu-coastal-engineering: cut "loading dock" on Dock (a building feature, not coastal).
+- flu-uses-a-pump: cut "perfume" on Spray bottle (too generic; "perfume bottle" and "atomizer" kept).
+- Verified and kept: water surface profile labels (M1-3, S1-3, C1, C3, H2, H3, A2, A3; no H1/A1/C2 offered), Cipolletti 1886, Castelli 1628, Kennedy regime theory 1895, Kirschmer trash-rack losses, the 8 added dimensionless numbers.
+
+Drafts:
+- flu-home-plumbing-parts: kept. Cut "ABS pipe"/"ABS" on PVC pipe (different plastic), "union" on Coupling (different fitting), "grinder pump" on Sewage ejector pump (different pump), "reverse osmosis system"/"RO system" on Water filter.
+- flu-things-that-float: kept, reworded to "Name something that floats in water, natural or engineered" so buoyancy answers from engineering (HDPE pipe, float-in caissons, floating bridges, concrete canoe, EPS) are invited; it tests density/buoyancy, an FE fluids topic. Cut "soap"/"bar of soap" on Ivory soap (most soap sinks).
+- flu-hydraulic-machines: kept. Cut "car" on Car brakes (too generic), "pile hammer" on Hydraulic hammer (collides with Pile driver; many pile hammers are diesel or air), "floodgate" on Gate hoist (the gate, not the hoist).
+- flu-lab-experiments: kept, no changes.

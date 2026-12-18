@@ -109,3 +109,16 @@ Skeptical-PE review of the 4 round-2 draft prompts in content/drafts/mechanics-o
   - Aliases added: "tubular steel", "tubular section", "hollow section", "steel tubing" (HSS; "tubular steel" used to reach Tubular truss T3), "hollow beam", "hollow girder" (Box girder), "pipe column" (Pipe).
   - Known matcher limit, left as is: "solid X" still scores X by partial (name plus extra words), e.g. "solid pipe" → Pipe, "solid shaft" → Drive shaft through its "shaft" core.
   - Wrong inputs checked to score nothing: "drinking straw", "paper straw", "corn stalk", "bat", "utility pole", "solid rod", "I-beam", "column", "chimney", "bottle", "balloon".
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 33 (4 new drafts, 29 existing prompts with added answers/aliases; 84 added answers, 41 alias additions). Prompts cut: 0 (1 draft reworded). Answers cut: 1. Aliases cut: 5. Retiers: 0.
+
+- Formulas checked: πd⁴/64 = πr⁴/4 (solid circle I); wL⁴/384EI (fixed-fixed, UDL, midspan); ML²/2EI (cantilever tip deflection, end moment); PL²/2EI (cantilever end slope, tip load); wL³/6EI (cantilever end slope, UDL); TL/GJ; P = 2πnT; VQ/Ib; M/EI; π²EI/(KL)²; bd³/12; ln(1+e). All correct as labelled; the matcher keeps wL⁴/384EI and 5wL⁴/384EI apart.
+- Draft reworded: mom-absorbs-impact → "Name something designed to absorb energy in a crash, impact or earthquake". Seismic dampers, base isolators, BRBs and structural fuses dissipate earthquake energy rather than crash impact; the new wording makes them valid and gives the prompt more engineering.
+- mom-absorbs-impact: alias "box" cut from Corrugated cardboard (too generic).
+- mom-sags: cut Aging skin (off-domain). Alias "hogging" cut from Ship hull sagging (hogging is the opposite condition).
+- mom-bends-without-breaking: alias "epee" cut from Fencing foil (a different weapon).
+- mom-quantity-could-report-psi-pascals: alias "hardness" cut from Vickers hardness (Rockwell and Shore hardness are dimensionless numbers, not pressures).
+- mom-something-affects-column-s-buckling: alias "damage" cut from Initial imperfections (too vague).
+- Kept mom-has-a-spring: everyday-object prompt, but springs and spring constants are core mechanics and it carries real engineering answers (spring hangers, isolators, relief valves, Belleville washers, draft gear, elevator buffers).
+- Checked and kept: Koror-Babeldaob creep sag and 1996 collapse, lead creep at room temperature, Apollo LM crushable honeycomb, EMAS, homologous temperature ~0.4 Tm, Jominy test, toe compensation, LA abrasion.

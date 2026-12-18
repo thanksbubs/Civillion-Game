@@ -124,3 +124,23 @@ Skeptical-PE review of the 4 round-2 draft prompts in content/drafts/math-statis
   - Aliases cut on Fermat's Last Theorem: "fermat" and "fermat's theorem". They let "Fermat's little theorem", which is not an answer here, score FLT by partial match. Added "FLT" and "fermat's last". A bare "fermat" or "fermat's theorem" still reaches FLT by partial match (the lower tier beats Problem of points), and "fermat('s) little theorem" now scores nothing.
   - Alias cut: "piano movers problem" on Moving sofa problem. The piano mover's problem is a different motion-planning problem.
   - Added aliases "missionaries and cannibals" and "jealous husbands" to River crossing puzzle.
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 33 (4 new drafts, 29 existing prompts with added answers/aliases; 302 added answers, 43 alias additions). Prompts cut: 1 draft (1 reworded). Answers cut: 14. Aliases cut: 13. Retiers: 1.
+
+- Draft cut: mth-type-of-number ("Name a type of number"). School-math trivia (Harshad, surreal, amicable numbers) with no engineering link.
+- Draft reworded: mth-geometry-term → "Name a geometry term an engineer or surveyor uses". Cut the proof-course terms with no engineering use: Proof, Postulate, Theorem, Nine-point circle, Euler line, Excircle, Orthocenter, Cyclic quadrilateral, Euclidean geometry.
+- mth-geometry-term: Pythagorean triple T3 → T2 (the 3-4-5 check for squaring a layout is common field knowledge).
+- Kept mth-algebra-concept: algebra (quadratic formula, logs, matrices, Cramer's rule, Gaussian elimination) is in the FE Reference Handbook math section, like the existing calculus prompt.
+- Kept mth-random-civil-quantity (strong engineering link). Alias "inflation" cut from Interest rate (a different quantity).
+- mth-probability-rule-concept: cut Coin flip, Rolling dice, Deck of cards (examples, not rules, concepts or counting techniques). Aliases "trial" (Bernoulli trial) and "frequency" (Relative frequency) cut as too generic.
+- mth-numerical-integration-ode: cut Finite element method and Finite volume method (PDE discretization methods, not integration rules or ODE solvers).
+- mth-calculus-concept: aliases "sequence" and "infinite sequence" cut from Infinite series (a sequence is not a series).
+- mth-statistical-test: alias "one proportion z test" cut from Two-proportion z-test (a different test).
+- mth-differential-equation-term: alias "roots" cut from Characteristic equation (too generic).
+- mth-complex-number-term: alias "reactance" cut from Complex impedance (reactance is only the imaginary part).
+- mth-spc-quality-control: aliases "yield" (First pass yield) and "shift" (Process shift) cut as too generic.
+- mth-mathematician-method-name: alias "cross" cut from Hardy Cross (common word). Engineer names (Mohr, Rankine, Clapeyron, Hardy Cross) kept, consistent with existing Castigliano, Navier, Airy.
+- mth-excel-function: every added function confirmed to exist in Excel under that exact name (FIND … STDEVA, incl. 365-only VSTACK, HSTACK, TAKE, DROP, TEXTSPLIT, TEXTBEFORE, TEXTAFTER, CHOOSECOLS, TOCOL, TOROW, WRAPCOLS, EXPAND, RANDARRAY, SORTBY). Aliases "covar" and "covariance.p" cut from COVARIANCE.S: COVAR/COVARIANCE.P are the population covariance, a different function.
+- mth-reliability-term: note on "2% in 50 years" reworded; ASCE 7 MCE_R is now risk-targeted, so 2%/50 is called the classic MCE hazard level.
+- mth-famous-problem-puzzle: all 42 added puzzles/paradoxes confirmed real (incl. 196/Lychrel, Instant Insanity, Kirkman's schoolgirl, the 2023 einstein "hat" monotile).

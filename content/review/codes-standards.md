@@ -101,3 +101,33 @@ Reviewer: skeptical-PE pass on content/drafts/codes-standards.json. astm.org and
   - Group definitions checked against the 2021 IBC Ch. 3 structure (A-1..A-5, B, E, F-1/F-2, H-1..H-5, I-1..I-4, M, R-1..R-4, S-1/S-2, U). The ICC site was not reachable from this session; the E/I-4 day-care split (more than five children older than 2½ = E; 2½ or younger, or adults = I-4) was confirmed from adopted-code text found by search (2021 Seattle Building Code 305.2, state amendments of 308.5).
   - Kept "day care" on I-4: 308.5 is titled "Institutional Group I-4, day care facilities". Note reworded to state the E split.
   - Aliases added on Business (304.1 list): "college", "university", "bank", "clinic"/"outpatient clinic", "laboratory"; "gym" on A-3; "I" on Institutional. Business note added.
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 4 new drafts (all kept) + 9 existing prompts with added answers/aliases (4 answers, 203 aliases). Answers cut: 6. Aliases cut: 14. Retiers: 2.
+
+Existing prompts (topic file):
+- cod-us-building-code-design-standard: cut alias "building code" on IBC (it is the prompt's own wording, would score a vague restatement). Kept edition aliases ASCE 7-16/7-22, ACI 318-19/318-25 (ACI CODE-318-25 is published), IBC 2024.
+- cod-standards-organization: kept State DOTs (T3; they publish standard specifications) and NAHB (T5; co-developer with ICC of ICC 700 National Green Building Standard).
+- cod-astm-concrete-aggregate-test: spot-checked every added descriptive alias against its ASTM designation (C39 cylinders, C138 density/yield, C231 pressure/Type B, C173 volumetric, C1064 temperature, C1231 unbonded caps, C617 sulfur capping, C803 Windsor probe, C900 pullout, C1583 pull-off, C470 molds, C1621 J-ring, C702 quartering, etc.); all correct, none cut.
+- cod-fire-life-safety-feature: Noncombustible construction (T3) with Type I/Type II construction aliases kept: IBC Types I and II are the noncombustible construction types.
+- Others (snow density, AASHTO DC/vessel collision, CEN "EN", Standards Australia "AS", "As specified", f'c): accurate; kept.
+
+cod-building-zoning-dimension-limit (kept, 71 answers): verified every numeric note against IBC/IRC/ADA (risers 4–7 in./7-3/4 in., treads 11/10 in., guards 42/36 in., handrail 34–38 in., EERO 5.7/5.0 sq ft, sill 44 in., 1:12 and 1:48 ramps, 30 in. ramp rise, 4-in. sphere, 3/8 in. riser variation, 12 ft flight rise, 0.2 in./occupant, 3-2-10 chimney, 30 in. parapet, 22x30 attic, 900 sq in. shower).
+- Cut "Water heater pan clearance": a drain pan is a required item, not a dimension limit; name was invented.
+- Cut "Flame spread index" and "Plumbing fixture count": a rating and a count, not a dimension or size.
+- Note on Wall opening percentage: dropped "IBC Table 705.8" (table number changes between editions); now cites IBC Chapter 7.
+- Aliases cut (different things): "wall height" on Fence height, "anchor bolt embedment" on Anchor bolt spacing, "footing thickness" on Footing width, "handrail return" on Handrail extension, "toe clearance" on Knee clearance.
+
+cod-common-code-violation (kept, 72 answers):
+- Cut "Missing knob-and-tube upgrade": codes do not generally require existing knob-and-tube to be replaced; not a write-up.
+- Renamed "Missing bonding" to "Missing grounding or bonding" so its grounding aliases mean the same answer.
+- Aliases cut: "fireblocking"/"missing fireblocking" on Missing draftstopping (fireblocking and draftstopping are separate IBC/IRC requirements); "poly" on Missing vapor barrier (too vague).
+- Retier: Missing emergency lighting T5→T3 (a routine fire-marshal write-up, not a deep cut); Missing handrail returns T5→T4.
+
+cod-kind-of-local-code-ordinance (kept, 57 answers):
+- Cut "Animal control ordinance" and "Short-term rental ordinance": no building or infrastructure angle.
+- Aliases cut: "code enforcement" on Property maintenance code (a department, not a code); "solar ready code" on Solar access ordinance (solar-ready construction is a different rule from solar access rights); "wetland buffer" on Riparian buffer ordinance (different resource).
+
+cod-disaster-that-changed-code (kept, 54 answers): checked every note (NBIS after Silver Bridge, SAC/AISC 358 after Northridge, Florida milestone inspections after Surfside, NIST WTC IBC changes, Field Act, Alquist-Priolo, ACI 318 sustained-tension adhesive anchors after the Big Dig, OSHA 1926.705 after L'Ambiance, threshold inspection after Harbour Cay, etc.).
+- Aliases cut: "Field Act" on Long Beach earthquake (the law, not the disaster); "Great Fire" on Great Fire of London (also means Chicago 1871 and Baltimore 1904, both on the list).
+- Great Fire of London note reworded: the Rebuilding of London Act is cited as 1666/1667 depending on calendar; note now avoids the year and says what it required.

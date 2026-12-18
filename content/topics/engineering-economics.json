@@ -970,7 +970,10 @@
         },
         {
           "name": "Explicit cost",
-          "tier": 4
+          "tier": 4,
+          "aliases": [
+            "accounting cost"
+          ]
         },
         {
           "name": "Period cost",
@@ -1032,6 +1035,14 @@
           "name": "Conversion cost",
           "tier": 5,
           "note": "Direct labor plus manufacturing overhead."
+        },
+        {
+          "name": "Cash cost",
+          "tier": 3
+        },
+        {
+          "name": "Book cost",
+          "tier": 3
         }
       ]
     },
@@ -1928,6 +1939,22 @@
             "rule of 78"
           ],
           "note": "Front-loads interest on precomputed loans when paid off early."
+        },
+        {
+          "name": "Subsidized loan",
+          "tier": 3,
+          "aliases": [
+            "subsidized",
+            "Direct Subsidized Loan"
+          ]
+        },
+        {
+          "name": "Unsubsidized loan",
+          "tier": 3,
+          "aliases": [
+            "unsubsidized",
+            "Direct Unsubsidized Loan"
+          ]
         }
       ]
     },
@@ -1951,7 +1978,9 @@
             "P F",
             "P given F",
             "discount factor",
-            "PVIF"
+            "PVIF",
+            "SPPW",
+            "SPPWF"
           ]
         },
         {
@@ -1963,7 +1992,9 @@
             "compound amount factor",
             "FP",
             "F given P",
-            "FVIF"
+            "FVIF",
+            "SPCA",
+            "SPCAF"
           ]
         },
         {
@@ -1977,7 +2008,9 @@
             "P given A",
             "annuity factor",
             "PVIFA",
-            "present value annuity factor"
+            "present value annuity factor",
+            "USPW",
+            "USPWF"
           ]
         },
         {
@@ -1989,7 +2022,8 @@
             "CRF",
             "capital recovery",
             "AP",
-            "A given P"
+            "A given P",
+            "USCR"
           ]
         },
         {
@@ -2001,7 +2035,9 @@
             "series compound amount",
             "FA",
             "F given A",
-            "FVIFA"
+            "FVIFA",
+            "USCA",
+            "USCAF"
           ]
         },
         {
@@ -2013,7 +2049,9 @@
             "sinking fund",
             "SFF",
             "AF",
-            "A given F"
+            "A given F",
+            "USSF",
+            "USSFF"
           ]
         },
         {
@@ -2722,7 +2760,8 @@
             "real rate",
             "inflation-free rate",
             "real discount rate",
-            "inflation-adjusted rate"
+            "inflation-adjusted rate",
+            "real"
           ]
         },
         {
@@ -2760,7 +2799,8 @@
           "name": "Fixed rate",
           "tier": 2,
           "aliases": [
-            "fixed interest rate"
+            "fixed interest rate",
+            "fixed"
           ]
         },
         {
@@ -2768,7 +2808,8 @@
           "tier": 2,
           "aliases": [
             "adjustable rate",
-            "floating rate"
+            "floating rate",
+            "variable"
           ]
         },
         {
@@ -3057,6 +3098,13 @@
             "pure rate",
             "pure rate of interest"
           ]
+        },
+        {
+          "name": "Discount rate",
+          "tier": 1,
+          "aliases": [
+            "discounting rate"
+          ]
         }
       ]
     },
@@ -3159,7 +3207,8 @@
             "ENR CCI",
             "construction cost index",
             "ENR index",
-            "CCI"
+            "CCI",
+            "ENR cost index"
           ]
         },
         {
@@ -3411,6 +3460,13 @@
           "tier": 5,
           "aliases": [
             "Handy-Whitman"
+          ]
+        },
+        {
+          "name": "Price index",
+          "tier": 1,
+          "aliases": [
+            "price indices"
           ]
         }
       ]
@@ -3799,6 +3855,15 @@
             "direct costing",
             "marginal costing"
           ]
+        },
+        {
+          "name": "Cost-volume-profit analysis",
+          "tier": 1,
+          "aliases": [
+            "CVP",
+            "CVP analysis",
+            "cost volume profit"
+          ]
         }
       ]
     },
@@ -3818,7 +3883,8 @@
           "aliases": [
             "benefit-cost ratio",
             "B C ratio",
-            "BCR"
+            "BCR",
+            "B/C"
           ]
         },
         {
@@ -4272,6 +4338,15 @@
           "aliases": [
             "quality-adjusted life year"
           ]
+        },
+        {
+          "name": "Life-cycle cost analysis",
+          "tier": 2,
+          "aliases": [
+            "life cycle cost",
+            "LCCA",
+            "LCC"
+          ]
         }
       ]
     },
@@ -4289,7 +4364,9 @@
           "name": "Income tax",
           "tier": 0,
           "aliases": [
-            "corporate income tax"
+            "corporate income tax",
+            "federal tax",
+            "federal income tax"
           ]
         },
         {
@@ -4363,7 +4440,9 @@
           "name": "Tax deduction",
           "tier": 2,
           "aliases": [
-            "deduction"
+            "deduction",
+            "write-off",
+            "tax write-off"
           ]
         },
         {
@@ -4744,6 +4823,10 @@
           "aliases": [
             "historic rehabilitation tax credit"
           ]
+        },
+        {
+          "name": "Tax rate",
+          "tier": 0
         }
       ]
     },
@@ -4963,7 +5046,9 @@
           "tier": 3,
           "aliases": [
             "analogous estimating",
-            "comparative estimate"
+            "comparative estimate",
+            "analogy",
+            "analogy estimate"
           ]
         },
         {
@@ -5374,7 +5459,8 @@
             "keep or replace",
             "keep vs replace",
             "repair or replace",
-            "repair vs replace"
+            "repair vs replace",
+            "replacement decision"
           ]
         },
         {
@@ -5563,6 +5649,13 @@
             "Bellman equipment replacement"
           ],
           "note": "Bellman's classic formulation of the equipment replacement problem."
+        },
+        {
+          "name": "Repeatability assumption",
+          "tier": 4,
+          "aliases": [
+            "repeatability"
+          ]
         }
       ]
     },
@@ -6129,7 +6222,8 @@
           "name": "User fees",
           "tier": 1,
           "aliases": [
-            "user charges"
+            "user charges",
+            "fees"
           ]
         },
         {
@@ -6200,7 +6294,9 @@
           "tier": 2,
           "aliases": [
             "equity financing",
-            "private equity"
+            "private equity",
+            "private investment",
+            "private capital"
           ]
         },
         {
@@ -7144,6 +7240,31 @@
         {
           "name": "Tobin's q",
           "tier": 5
+        },
+        {
+          "name": "Book-to-bill ratio",
+          "tier": 4,
+          "aliases": [
+            "book to bill"
+          ]
+        },
+        {
+          "name": "Utilization rate",
+          "tier": 2,
+          "aliases": [
+            "utilization",
+            "chargeability",
+            "billable utilization",
+            "chargeable ratio"
+          ]
+        },
+        {
+          "name": "Overhead rate",
+          "tier": 2,
+          "aliases": [
+            "overhead ratio",
+            "OH rate"
+          ]
         }
       ]
     },
@@ -7640,6 +7761,13 @@
           "name": "Extraordinary items",
           "tier": 5,
           "note": "Eliminated from US GAAP by FASB ASU 2015-01; still seen in older statements."
+        },
+        {
+          "name": "Working capital",
+          "tier": 2,
+          "aliases": [
+            "net working capital"
+          ]
         }
       ]
     },
@@ -8045,6 +8173,13 @@
         {
           "name": "VE threshold",
           "tier": 5
+        },
+        {
+          "name": "Function analysis phase",
+          "tier": 2,
+          "aliases": [
+            "analysis phase"
+          ]
         }
       ]
     },
@@ -9760,7 +9895,9 @@
             "PE exam fees",
             "FE exam reimbursement",
             "exam reimbursement",
-            "license fees"
+            "license fees",
+            "PE license reimbursement",
+            "license reimbursement"
           ]
         },
         {
@@ -11577,6 +11714,48 @@
           "aliases": [
             "Buchanan"
           ]
+        },
+        {
+          "name": "John von Neumann",
+          "tier": 4,
+          "aliases": [
+            "von Neumann"
+          ]
+        },
+        {
+          "name": "Donald Newnan",
+          "tier": 4,
+          "aliases": [
+            "Newnan",
+            "Don Newnan"
+          ],
+          "note": "Author of Engineering Economic Analysis."
+        },
+        {
+          "name": "Leland Blank",
+          "tier": 4,
+          "aliases": [
+            "Blank",
+            "Blank and Tarquin"
+          ],
+          "note": "Co-author of Engineering Economy (Blank and Tarquin)."
+        },
+        {
+          "name": "Anthony Tarquin",
+          "tier": 4,
+          "aliases": [
+            "Tarquin"
+          ],
+          "note": "Co-author of Engineering Economy (Blank and Tarquin)."
+        },
+        {
+          "name": "E. Paul DeGarmo",
+          "tier": 5,
+          "aliases": [
+            "DeGarmo",
+            "Paul DeGarmo"
+          ],
+          "note": "Author of the long-running textbook Engineering Economy."
         }
       ]
     },
@@ -12111,6 +12290,15 @@
             "hydropower",
             "hydro plant",
             "hydroelectric dam"
+          ]
+        },
+        {
+          "name": "Solar projects",
+          "tier": 4,
+          "aliases": [
+            "solar",
+            "solar panels",
+            "solar farm"
           ]
         }
       ]

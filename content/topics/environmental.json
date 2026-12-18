@@ -27,7 +27,8 @@
             "C900",
             "PVC pipe",
             "PVC",
-            "HDPE pipe"
+            "HDPE pipe",
+            "water line"
           ]
         },
         {
@@ -43,7 +44,8 @@
           "tier": 1,
           "aliases": [
             "elevated tank",
-            "elevated storage tank"
+            "elevated storage tank",
+            "tower"
           ]
         },
         {
@@ -105,7 +107,9 @@
           "aliases": [
             "PRV",
             "pressure regulating valve",
-            "PRVs"
+            "PRVs",
+            "pressure regulator",
+            "pressure regulating station"
           ]
         },
         {
@@ -389,6 +393,27 @@
           "tier": 5,
           "aliases": [
             "DMA"
+          ]
+        },
+        {
+          "name": "Looped main",
+          "tier": 3,
+          "aliases": [
+            "loop",
+            "looped system",
+            "grid system",
+            "looping",
+            "looped network"
+          ]
+        },
+        {
+          "name": "Rechlorination station",
+          "tier": 4,
+          "aliases": [
+            "chlorine booster station",
+            "booster chlorination",
+            "chlorination station",
+            "chlorine booster"
           ]
         }
       ]
@@ -826,6 +851,14 @@
             "conventional filtration",
             "conventional treatment train"
           ]
+        },
+        {
+          "name": "Clearwell storage",
+          "tier": 3,
+          "aliases": [
+            "clearwell",
+            "chlorine contact basin"
+          ]
         }
       ]
     },
@@ -854,7 +887,9 @@
           "name": "Dissolved oxygen",
           "tier": 0,
           "aliases": [
-            "DO"
+            "DO",
+            "oxygen",
+            "oxygen level"
           ]
         },
         {
@@ -885,7 +920,9 @@
           "name": "Hardness",
           "tier": 1,
           "aliases": [
-            "total hardness"
+            "total hardness",
+            "hardness as CaCO3",
+            "water hardness"
           ]
         },
         {
@@ -1042,7 +1079,11 @@
         },
         {
           "name": "Salinity",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "salt",
+            "salt content"
+          ]
         },
         {
           "name": "Chloride",
@@ -1401,6 +1442,15 @@
           "aliases": [
             "particle counting"
           ]
+        },
+        {
+          "name": "Pathogens",
+          "tier": 3,
+          "aliases": [
+            "microorganisms",
+            "microbes",
+            "pathogenic organisms"
+          ]
         }
       ]
     },
@@ -1450,7 +1500,9 @@
             "SO2",
             "sulfur oxides",
             "SOx",
-            "sulphur dioxide"
+            "sulphur dioxide",
+            "sulfur",
+            "sulphur"
           ]
         },
         {
@@ -1784,6 +1836,28 @@
           "name": "Acrolein",
           "tier": 5,
           "note": "Toxic aldehyde from combustion; a leading noncancer air toxic risk."
+        },
+        {
+          "name": "Vehicle exhaust",
+          "tier": 2,
+          "aliases": [
+            "car exhaust",
+            "exhaust",
+            "auto exhaust",
+            "tailpipe emissions",
+            "exhaust fumes"
+          ]
+        },
+        {
+          "name": "Biological pollutants",
+          "tier": 4,
+          "aliases": [
+            "mold",
+            "mold spores",
+            "pollen",
+            "bioaerosols",
+            "allergens"
+          ]
         }
       ]
     },
@@ -4686,7 +4760,9 @@
           "tier": 2,
           "aliases": [
             "protozoan",
-            "protozoan cysts"
+            "protozoan cysts",
+            "parasites",
+            "parasitic protozoa"
           ]
         },
         {
@@ -6000,7 +6076,9 @@
           "tier": 2,
           "aliases": [
             "CCL",
-            "clay liner"
+            "clay liner",
+            "clay",
+            "clay barrier"
           ]
         },
         {
@@ -9508,7 +9586,9 @@
             "hazardous waste",
             "household chemicals",
             "toxic chemicals",
-            "chemicals"
+            "chemicals",
+            "bleach",
+            "cleaning products"
           ]
         },
         {
@@ -10023,7 +10103,10 @@
           "aliases": [
             "garbage patch",
             "pacific garbage patch",
-            "pacific trash vortex"
+            "pacific trash vortex",
+            "ocean plastic",
+            "plastic in the ocean",
+            "ocean plastic pollution"
           ]
         },
         {
@@ -10445,6 +10528,33 @@
             "hypoxic zone"
           ],
           "note": "Seasonal hypoxia fed by Mississippi River nutrient loads."
+        },
+        {
+          "name": "Ozone hole",
+          "tier": 2,
+          "aliases": [
+            "ozone depletion",
+            "hole in the ozone layer",
+            "Antarctic ozone hole",
+            "ozone layer depletion"
+          ]
+        },
+        {
+          "name": "Acid rain",
+          "tier": 2,
+          "aliases": [
+            "acid deposition",
+            "acid precipitation"
+          ]
+        },
+        {
+          "name": "Amazon deforestation",
+          "tier": 2,
+          "aliases": [
+            "deforestation",
+            "rainforest destruction",
+            "Amazon fires"
+          ]
         }
       ]
     },
@@ -11150,7 +11260,9 @@
             "diesel",
             "oil",
             "crude oil",
-            "jet fuel"
+            "jet fuel",
+            "fuel",
+            "fuel oil spill"
           ]
         },
         {
@@ -12903,7 +13015,9 @@
             "hydroelectric",
             "hydroelectric power",
             "hydroelectricity",
-            "hydroelectric dam"
+            "hydroelectric dam",
+            "dams",
+            "hydro dam"
           ]
         },
         {
@@ -13038,7 +13152,8 @@
             "batteries",
             "grid battery",
             "lithium-ion battery",
-            "battery energy storage"
+            "battery energy storage",
+            "energy storage"
           ]
         },
         {
@@ -13374,7 +13489,9 @@
           "name": "Global warming",
           "tier": 0,
           "aliases": [
-            "warming"
+            "warming",
+            "climate change",
+            "global climate change"
           ]
         },
         {
@@ -13535,7 +13652,10 @@
             "ice melt",
             "melting ice",
             "glacial retreat",
-            "ice sheet melt"
+            "ice sheet melt",
+            "polar ice caps",
+            "ice caps",
+            "melting polar ice caps"
           ]
         },
         {
@@ -13896,6 +14016,24 @@
             "methane leaks",
             "fugitive emissions",
             "methane slip"
+          ]
+        },
+        {
+          "name": "Greenhouse gas emissions",
+          "tier": 1,
+          "aliases": [
+            "emissions",
+            "carbon emissions",
+            "GHG emissions",
+            "CO2 emissions"
+          ]
+        },
+        {
+          "name": "Renewable energy",
+          "tier": 2,
+          "aliases": [
+            "renewables",
+            "clean energy"
           ]
         }
       ]
@@ -14898,6 +15036,2338 @@
             "formazin nephelometric units",
             "FTU",
             "formazin turbidity units"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "env-pollution-source",
+      "topic": "environmental",
+      "text": "Name a source of air or water pollution",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Cars",
+          "tier": 0,
+          "aliases": [
+            "car exhaust",
+            "vehicle exhaust",
+            "vehicles",
+            "automobiles",
+            "traffic",
+            "tailpipe emissions",
+            "exhaust",
+            "auto emissions"
+          ]
+        },
+        {
+          "name": "Factories",
+          "tier": 0,
+          "aliases": [
+            "industry",
+            "industrial discharge",
+            "industrial plants",
+            "manufacturing plants",
+            "industrial pollution"
+          ]
+        },
+        {
+          "name": "Power plants",
+          "tier": 0,
+          "aliases": [
+            "coal power plant",
+            "coal plants",
+            "coal-fired power plant",
+            "smokestacks",
+            "power stations",
+            "coal",
+            "coal burning"
+          ]
+        },
+        {
+          "name": "Agricultural runoff",
+          "tier": 0,
+          "aliases": [
+            "agriculture",
+            "farm runoff",
+            "farms",
+            "farming",
+            "fertilizer runoff",
+            "fertilizer",
+            "crop fields"
+          ]
+        },
+        {
+          "name": "Sewage treatment plants",
+          "tier": 1,
+          "aliases": [
+            "wastewater treatment plant",
+            "WWTP",
+            "sewage",
+            "sewage discharge",
+            "treatment plant effluent",
+            "POTW",
+            "raw sewage"
+          ]
+        },
+        {
+          "name": "Oil spills",
+          "tier": 1,
+          "aliases": [
+            "oil tanker",
+            "tanker spill"
+          ]
+        },
+        {
+          "name": "Septic systems",
+          "tier": 1,
+          "aliases": [
+            "septic tanks",
+            "failing septic systems",
+            "septic"
+          ]
+        },
+        {
+          "name": "Landfills",
+          "tier": 1,
+          "aliases": [
+            "dump",
+            "garbage dump"
+          ]
+        },
+        {
+          "name": "Stormwater runoff",
+          "tier": 1,
+          "aliases": [
+            "urban runoff",
+            "runoff",
+            "storm drains",
+            "stormwater",
+            "street runoff"
+          ]
+        },
+        {
+          "name": "Wildfires",
+          "tier": 1,
+          "aliases": [
+            "forest fires",
+            "wildfire smoke",
+            "brush fires",
+            "fires"
+          ]
+        },
+        {
+          "name": "Diesel trucks",
+          "tier": 1,
+          "aliases": [
+            "trucks",
+            "semi trucks",
+            "diesel engines",
+            "diesel exhaust"
+          ]
+        },
+        {
+          "name": "Airplanes",
+          "tier": 1,
+          "aliases": [
+            "aircraft",
+            "planes",
+            "jets",
+            "airports",
+            "air travel"
+          ]
+        },
+        {
+          "name": "Ships",
+          "tier": 1,
+          "aliases": [
+            "shipping",
+            "boats",
+            "cargo ships",
+            "cruise ships"
+          ]
+        },
+        {
+          "name": "Mining",
+          "tier": 1,
+          "aliases": [
+            "mines",
+            "acid mine drainage",
+            "mine drainage",
+            "coal mining"
+          ]
+        },
+        {
+          "name": "Construction sites",
+          "tier": 1,
+          "aliases": [
+            "construction",
+            "construction runoff",
+            "construction dust"
+          ]
+        },
+        {
+          "name": "Livestock",
+          "tier": 1,
+          "aliases": [
+            "cows",
+            "cattle",
+            "feedlots",
+            "CAFO",
+            "animal feeding operations",
+            "manure",
+            "hog farms",
+            "dairy farms"
+          ]
+        },
+        {
+          "name": "Combined sewer overflows",
+          "tier": 2,
+          "aliases": [
+            "CSO",
+            "sewer overflows"
+          ]
+        },
+        {
+          "name": "Oil refineries",
+          "tier": 2,
+          "aliases": [
+            "refinery"
+          ]
+        },
+        {
+          "name": "Chemical plants",
+          "tier": 2,
+          "aliases": [
+            "petrochemical plants",
+            "chemical factories"
+          ]
+        },
+        {
+          "name": "Volcanoes",
+          "tier": 2,
+          "aliases": [
+            "volcano",
+            "volcanic eruptions"
+          ]
+        },
+        {
+          "name": "Wood stoves",
+          "tier": 2,
+          "aliases": [
+            "wood burning",
+            "fireplaces",
+            "wood-burning stoves"
+          ]
+        },
+        {
+          "name": "Burning trash",
+          "tier": 2,
+          "aliases": [
+            "open burning",
+            "trash burning",
+            "burn barrels",
+            "burning garbage"
+          ]
+        },
+        {
+          "name": "Incinerators",
+          "tier": 2,
+          "aliases": [
+            "waste incinerators",
+            "trash incinerator"
+          ]
+        },
+        {
+          "name": "Gas stations",
+          "tier": 2,
+          "aliases": [
+            "gasoline stations",
+            "gasoline vapor"
+          ]
+        },
+        {
+          "name": "Pesticides",
+          "tier": 2,
+          "aliases": [
+            "pesticide spraying",
+            "herbicides",
+            "insecticides",
+            "crop dusting"
+          ]
+        },
+        {
+          "name": "Leaking underground storage tanks",
+          "tier": 2,
+          "aliases": [
+            "LUST",
+            "leaking USTs",
+            "underground storage tanks",
+            "leaking tanks",
+            "UST",
+            "storage tanks"
+          ]
+        },
+        {
+          "name": "Road dust",
+          "tier": 2,
+          "aliases": [
+            "dust",
+            "windblown dust",
+            "dust storms",
+            "unpaved roads",
+            "dirt roads"
+          ]
+        },
+        {
+          "name": "Cement plants",
+          "tier": 2,
+          "aliases": [
+            "cement kiln"
+          ]
+        },
+        {
+          "name": "Steel mills",
+          "tier": 2,
+          "aliases": [
+            "steel plants"
+          ]
+        },
+        {
+          "name": "Paper mills",
+          "tier": 2,
+          "aliases": [
+            "pulp mills",
+            "pulp and paper mill",
+            "paper"
+          ]
+        },
+        {
+          "name": "Fracking",
+          "tier": 2,
+          "aliases": [
+            "hydraulic fracturing",
+            "oil and gas wells",
+            "oil wells",
+            "gas wells"
+          ]
+        },
+        {
+          "name": "Lawn mowers",
+          "tier": 2,
+          "aliases": [
+            "gas lawn mowers",
+            "small engines",
+            "leaf blowers",
+            "gas leaf blowers"
+          ]
+        },
+        {
+          "name": "Plastic litter",
+          "tier": 2,
+          "aliases": [
+            "plastic",
+            "litter",
+            "trash",
+            "microplastics",
+            "plastic waste",
+            "littering"
+          ]
+        },
+        {
+          "name": "Lawn fertilizer",
+          "tier": 2,
+          "aliases": [
+            "lawns",
+            "lawn care",
+            "lawn chemicals"
+          ]
+        },
+        {
+          "name": "Pet waste",
+          "tier": 2,
+          "aliases": [
+            "dog poop",
+            "dog waste",
+            "pet poop"
+          ]
+        },
+        {
+          "name": "Road salt",
+          "tier": 2,
+          "aliases": [
+            "deicing salt",
+            "salt",
+            "road deicing"
+          ]
+        },
+        {
+          "name": "Soil erosion",
+          "tier": 2,
+          "aliases": [
+            "erosion",
+            "sediment",
+            "eroding streambanks"
+          ]
+        },
+        {
+          "name": "Illegal dumping",
+          "tier": 2,
+          "aliases": [
+            "dumping",
+            "midnight dumping",
+            "fly dumping"
+          ]
+        },
+        {
+          "name": "Cigarette smoke",
+          "tier": 2,
+          "aliases": [
+            "smoking",
+            "cigarettes",
+            "tobacco smoke",
+            "secondhand smoke"
+          ]
+        },
+        {
+          "name": "Gas stoves",
+          "tier": 2,
+          "aliases": [
+            "natural gas stoves",
+            "gas range"
+          ]
+        },
+        {
+          "name": "Pipeline leaks",
+          "tier": 3,
+          "aliases": [
+            "pipeline spill",
+            "pipeline",
+            "pipeline rupture"
+          ]
+        },
+        {
+          "name": "Nonpoint sources",
+          "tier": 3,
+          "aliases": [
+            "nonpoint source pollution",
+            "NPS"
+          ]
+        },
+        {
+          "name": "Point sources",
+          "tier": 3,
+          "aliases": [
+            "point source discharge",
+            "outfall"
+          ]
+        },
+        {
+          "name": "Agricultural burning",
+          "tier": 3,
+          "aliases": [
+            "crop burning",
+            "field burning",
+            "stubble burning"
+          ]
+        },
+        {
+          "name": "Coal ash ponds",
+          "tier": 3,
+          "aliases": [
+            "coal ash",
+            "fly ash ponds",
+            "ash ponds"
+          ]
+        },
+        {
+          "name": "Thermal discharge",
+          "tier": 3,
+          "aliases": [
+            "thermal pollution",
+            "power plant cooling water",
+            "cooling water discharge",
+            "heated discharge"
+          ]
+        },
+        {
+          "name": "Mine tailings",
+          "tier": 3,
+          "aliases": [
+            "tailings",
+            "tailings ponds",
+            "tailings dam"
+          ]
+        },
+        {
+          "name": "Manure lagoons",
+          "tier": 3,
+          "aliases": [
+            "hog lagoons",
+            "animal waste lagoons"
+          ]
+        },
+        {
+          "name": "Sanitary sewer overflows",
+          "tier": 3,
+          "aliases": [
+            "SSO"
+          ]
+        },
+        {
+          "name": "Car washes",
+          "tier": 3,
+          "aliases": [
+            "washing cars",
+            "driveway car washing"
+          ]
+        },
+        {
+          "name": "Golf courses",
+          "tier": 3
+        },
+        {
+          "name": "Aerosol sprays",
+          "tier": 3,
+          "aliases": [
+            "aerosol cans",
+            "hairspray",
+            "spray cans",
+            "consumer products"
+          ]
+        },
+        {
+          "name": "Fireworks",
+          "tier": 3,
+          "aliases": [
+            "fireworks displays"
+          ]
+        },
+        {
+          "name": "Locomotives",
+          "tier": 3,
+          "aliases": [
+            "trains",
+            "diesel locomotives",
+            "diesel trains"
+          ]
+        },
+        {
+          "name": "Ports",
+          "tier": 3,
+          "aliases": [
+            "harbors",
+            "seaports"
+          ]
+        },
+        {
+          "name": "Pharmaceuticals",
+          "tier": 4,
+          "aliases": [
+            "medications",
+            "hospitals",
+            "hospital waste",
+            "medical waste",
+            "pharmaceutical waste"
+          ]
+        },
+        {
+          "name": "Dry cleaners",
+          "tier": 4,
+          "aliases": [
+            "dry cleaning"
+          ]
+        },
+        {
+          "name": "Auto repair shops",
+          "tier": 4,
+          "aliases": [
+            "auto shops",
+            "mechanic shops",
+            "auto body shops",
+            "body shops"
+          ]
+        },
+        {
+          "name": "Asphalt plants",
+          "tier": 4,
+          "aliases": [
+            "hot mix asphalt plant",
+            "HMA plant"
+          ]
+        },
+        {
+          "name": "Firefighting foam",
+          "tier": 4,
+          "aliases": [
+            "AFFF",
+            "aqueous film-forming foam",
+            "PFAS foam"
+          ]
+        },
+        {
+          "name": "Biosolids land application",
+          "tier": 4,
+          "aliases": [
+            "biosolids",
+            "sludge application",
+            "land-applied sludge"
+          ]
+        },
+        {
+          "name": "Ballast water",
+          "tier": 4,
+          "aliases": [
+            "ship ballast water",
+            "ballast discharge"
+          ]
+        },
+        {
+          "name": "Gas flaring",
+          "tier": 4,
+          "aliases": [
+            "flaring",
+            "flares",
+            "oil field flaring"
+          ]
+        },
+        {
+          "name": "Concrete washout",
+          "tier": 4,
+          "aliases": [
+            "washout water"
+          ]
+        },
+        {
+          "name": "Illicit discharges",
+          "tier": 4,
+          "aliases": [
+            "illicit connections",
+            "cross connections"
+          ]
+        },
+        {
+          "name": "Leaking sewers",
+          "tier": 4,
+          "aliases": [
+            "sewer exfiltration",
+            "leaky sewer pipes",
+            "sewer leaks"
+          ]
+        },
+        {
+          "name": "Marinas",
+          "tier": 4,
+          "aliases": [
+            "boat yards"
+          ]
+        },
+        {
+          "name": "Rice paddies",
+          "tier": 5,
+          "aliases": [
+            "rice fields",
+            "rice cultivation",
+            "rice farming"
+          ]
+        },
+        {
+          "name": "Tire wear",
+          "tier": 5,
+          "aliases": [
+            "tire dust",
+            "tire particles",
+            "tire wear particles"
+          ]
+        },
+        {
+          "name": "Brake wear",
+          "tier": 5,
+          "aliases": [
+            "brake dust",
+            "brake pads"
+          ]
+        },
+        {
+          "name": "Waterfowl",
+          "tier": 5,
+          "aliases": [
+            "geese",
+            "ducks",
+            "birds",
+            "bird droppings"
+          ]
+        },
+        {
+          "name": "Atmospheric deposition",
+          "tier": 5,
+          "aliases": [
+            "air deposition",
+            "wet deposition",
+            "dry deposition"
+          ]
+        },
+        {
+          "name": "Abrasive blasting",
+          "tier": 5,
+          "aliases": [
+            "sandblasting"
+          ]
+        },
+        {
+          "name": "Sea spray",
+          "tier": 5,
+          "aliases": [
+            "sea salt",
+            "sea salt aerosol",
+            "ocean spray"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "env-recyclable-material",
+      "topic": "environmental",
+      "text": "Name a material or item that can be recycled",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Aluminum cans",
+          "tier": 0,
+          "aliases": [
+            "aluminum",
+            "aluminium",
+            "cans",
+            "soda cans",
+            "beer cans",
+            "aluminium cans"
+          ]
+        },
+        {
+          "name": "Paper",
+          "tier": 0,
+          "aliases": [
+            "office paper",
+            "printer paper",
+            "white paper",
+            "copy paper"
+          ]
+        },
+        {
+          "name": "Plastic bottles",
+          "tier": 0,
+          "aliases": [
+            "plastic",
+            "water bottles",
+            "PET bottles",
+            "soda bottles",
+            "PET",
+            "PETE",
+            "#1 plastic"
+          ]
+        },
+        {
+          "name": "Glass",
+          "tier": 0,
+          "aliases": [
+            "glass bottles",
+            "glass jars",
+            "bottles",
+            "jars"
+          ]
+        },
+        {
+          "name": "Cardboard",
+          "tier": 0,
+          "aliases": [
+            "corrugated cardboard",
+            "OCC",
+            "cardboard boxes",
+            "boxes",
+            "corrugated boxes"
+          ]
+        },
+        {
+          "name": "Newspaper",
+          "tier": 1,
+          "aliases": [
+            "newsprint"
+          ]
+        },
+        {
+          "name": "Steel cans",
+          "tier": 1,
+          "aliases": [
+            "tin cans",
+            "soup cans",
+            "food cans",
+            "tin"
+          ]
+        },
+        {
+          "name": "Scrap metal",
+          "tier": 1,
+          "aliases": [
+            "metal",
+            "scrap",
+            "scrap iron",
+            "iron"
+          ]
+        },
+        {
+          "name": "Steel",
+          "tier": 1,
+          "aliases": [
+            "structural steel",
+            "steel beams",
+            "scrap steel",
+            "rebar"
+          ]
+        },
+        {
+          "name": "Magazines",
+          "tier": 1,
+          "aliases": [
+            "catalogs"
+          ]
+        },
+        {
+          "name": "Milk jugs",
+          "tier": 1,
+          "aliases": [
+            "HDPE",
+            "plastic jugs",
+            "#2 plastic",
+            "detergent bottles"
+          ]
+        },
+        {
+          "name": "Concrete",
+          "tier": 1,
+          "aliases": [
+            "crushed concrete",
+            "recycled concrete aggregate",
+            "RCA",
+            "broken concrete"
+          ]
+        },
+        {
+          "name": "Asphalt",
+          "tier": 1,
+          "aliases": [
+            "RAP",
+            "reclaimed asphalt pavement",
+            "recycled asphalt",
+            "asphalt pavement",
+            "millings",
+            "asphalt millings"
+          ]
+        },
+        {
+          "name": "Electronics",
+          "tier": 1,
+          "aliases": [
+            "e-waste",
+            "computers",
+            "old phones",
+            "cell phones",
+            "phones",
+            "electronic waste",
+            "TVs"
+          ]
+        },
+        {
+          "name": "Batteries",
+          "tier": 1,
+          "aliases": [
+            "lead-acid batteries",
+            "car batteries",
+            "lithium batteries",
+            "lithium-ion batteries"
+          ]
+        },
+        {
+          "name": "Tires",
+          "tier": 1,
+          "aliases": [
+            "scrap tires",
+            "rubber",
+            "old tires",
+            "crumb rubber"
+          ]
+        },
+        {
+          "name": "Copper",
+          "tier": 1,
+          "aliases": [
+            "copper wire",
+            "copper pipe",
+            "copper wiring"
+          ]
+        },
+        {
+          "name": "Mixed paper",
+          "tier": 1,
+          "aliases": [
+            "junk mail",
+            "mail",
+            "paper bags",
+            "envelopes"
+          ]
+        },
+        {
+          "name": "Paperboard",
+          "tier": 2,
+          "aliases": [
+            "cereal boxes",
+            "boxboard",
+            "chipboard"
+          ]
+        },
+        {
+          "name": "Wood",
+          "tier": 2,
+          "aliases": [
+            "lumber",
+            "scrap wood",
+            "wood waste"
+          ]
+        },
+        {
+          "name": "Pallets",
+          "tier": 2,
+          "aliases": [
+            "wood pallets",
+            "wooden pallets"
+          ]
+        },
+        {
+          "name": "Yard waste",
+          "tier": 2,
+          "aliases": [
+            "leaves",
+            "grass clippings",
+            "brush",
+            "yard trimmings"
+          ]
+        },
+        {
+          "name": "Motor oil",
+          "tier": 2,
+          "aliases": [
+            "used oil",
+            "used motor oil",
+            "oil",
+            "waste oil"
+          ]
+        },
+        {
+          "name": "Plastic bags",
+          "tier": 2,
+          "aliases": [
+            "grocery bags",
+            "plastic film",
+            "shopping bags",
+            "bags"
+          ]
+        },
+        {
+          "name": "Clothing",
+          "tier": 2,
+          "aliases": [
+            "textiles",
+            "clothes",
+            "fabric",
+            "old clothes"
+          ]
+        },
+        {
+          "name": "Appliances",
+          "tier": 2,
+          "aliases": [
+            "white goods",
+            "refrigerators",
+            "washing machines",
+            "old appliances"
+          ]
+        },
+        {
+          "name": "Scrapped cars",
+          "tier": 2,
+          "aliases": [
+            "junk cars",
+            "old cars",
+            "end-of-life vehicles",
+            "junked cars",
+            "cars",
+            "vehicles"
+          ]
+        },
+        {
+          "name": "Aluminum foil",
+          "tier": 2,
+          "aliases": [
+            "foil",
+            "tin foil",
+            "aluminium foil"
+          ]
+        },
+        {
+          "name": "Food waste",
+          "tier": 3,
+          "aliases": [
+            "food scraps",
+            "kitchen scraps",
+            "organics",
+            "compost",
+            "food"
+          ]
+        },
+        {
+          "name": "Books",
+          "tier": 3,
+          "aliases": [
+            "old books",
+            "textbooks"
+          ]
+        },
+        {
+          "name": "Printer cartridges",
+          "tier": 3,
+          "aliases": [
+            "ink cartridges",
+            "toner cartridges",
+            "toner",
+            "ink"
+          ]
+        },
+        {
+          "name": "Fly ash",
+          "tier": 3,
+          "aliases": [
+            "coal ash",
+            "coal fly ash"
+          ]
+        },
+        {
+          "name": "Slag",
+          "tier": 3,
+          "aliases": [
+            "blast furnace slag",
+            "GGBFS",
+            "steel slag",
+            "slag cement"
+          ]
+        },
+        {
+          "name": "Drywall",
+          "tier": 3,
+          "aliases": [
+            "gypsum",
+            "gypsum board",
+            "sheetrock",
+            "wallboard"
+          ]
+        },
+        {
+          "name": "Carpet",
+          "tier": 3,
+          "aliases": [
+            "carpeting"
+          ]
+        },
+        {
+          "name": "Mattresses",
+          "tier": 3
+        },
+        {
+          "name": "Antifreeze",
+          "tier": 3,
+          "aliases": [
+            "coolant",
+            "engine coolant"
+          ]
+        },
+        {
+          "name": "Fluorescent bulbs",
+          "tier": 3,
+          "aliases": [
+            "CFLs",
+            "fluorescent lamps",
+            "fluorescent tubes",
+            "light bulbs"
+          ]
+        },
+        {
+          "name": "Egg cartons",
+          "tier": 3
+        },
+        {
+          "name": "Yogurt cups",
+          "tier": 3,
+          "aliases": [
+            "plastic tubs",
+            "#5 plastic",
+            "polypropylene",
+            "PP",
+            "plastic containers"
+          ]
+        },
+        {
+          "name": "Asphalt shingles",
+          "tier": 3,
+          "aliases": [
+            "roofing shingles",
+            "shingles"
+          ]
+        },
+        {
+          "name": "Brick",
+          "tier": 3,
+          "aliases": [
+            "masonry",
+            "crushed brick"
+          ]
+        },
+        {
+          "name": "Paint",
+          "tier": 3,
+          "aliases": [
+            "latex paint",
+            "leftover paint"
+          ]
+        },
+        {
+          "name": "Cooking oil",
+          "tier": 3,
+          "aliases": [
+            "grease",
+            "used cooking oil",
+            "fryer oil",
+            "fats oils and grease"
+          ]
+        },
+        {
+          "name": "Brass",
+          "tier": 3,
+          "aliases": [
+            "brass fittings",
+            "brass shell casings"
+          ]
+        },
+        {
+          "name": "Juice cartons",
+          "tier": 3,
+          "aliases": [
+            "milk cartons",
+            "cartons",
+            "aseptic cartons",
+            "Tetra Pak",
+            "drink boxes"
+          ]
+        },
+        {
+          "name": "Reclaimed water",
+          "tier": 3,
+          "aliases": [
+            "wastewater",
+            "greywater",
+            "gray water",
+            "recycled water",
+            "treated wastewater",
+            "water"
+          ]
+        },
+        {
+          "name": "Styrofoam",
+          "tier": 4,
+          "aliases": [
+            "polystyrene",
+            "EPS",
+            "foam",
+            "expanded polystyrene",
+            "#6 plastic"
+          ]
+        },
+        {
+          "name": "Precious metals",
+          "tier": 4,
+          "aliases": [
+            "gold",
+            "silver",
+            "platinum",
+            "palladium"
+          ]
+        },
+        {
+          "name": "Lead",
+          "tier": 4,
+          "aliases": [
+            "lead pipe",
+            "lead weights",
+            "lead scrap"
+          ]
+        },
+        {
+          "name": "Catalytic converters",
+          "tier": 4
+        },
+        {
+          "name": "Refrigerant",
+          "tier": 4,
+          "aliases": [
+            "freon",
+            "reclaimed refrigerant"
+          ]
+        },
+        {
+          "name": "Circuit boards",
+          "tier": 4,
+          "aliases": [
+            "printed circuit boards",
+            "motherboards"
+          ]
+        },
+        {
+          "name": "Biosolids",
+          "tier": 4,
+          "aliases": [
+            "sewage sludge",
+            "sludge"
+          ]
+        },
+        {
+          "name": "Solvents",
+          "tier": 4,
+          "aliases": [
+            "spent solvents",
+            "solvent recycling"
+          ]
+        },
+        {
+          "name": "Cullet",
+          "tier": 5,
+          "aliases": [
+            "glass cullet",
+            "crushed glass"
+          ]
+        },
+        {
+          "name": "Railroad ties",
+          "tier": 5,
+          "aliases": [
+            "rail ties",
+            "crossties"
+          ]
+        },
+        {
+          "name": "Ground tire rubber",
+          "tier": 5,
+          "aliases": [
+            "rubberized asphalt",
+            "asphalt rubber"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "env-water-conservation",
+      "topic": "environmental",
+      "text": "Name a way to conserve water at home or in a city",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Shorter showers",
+          "tier": 0,
+          "aliases": [
+            "take shorter showers",
+            "short showers",
+            "shower less"
+          ]
+        },
+        {
+          "name": "Fix leaks",
+          "tier": 0,
+          "aliases": [
+            "fixing leaks",
+            "fix leaky faucets",
+            "repair leaks",
+            "leak repair",
+            "leaky faucet",
+            "fix running toilet",
+            "fix dripping faucets",
+            "fix leaky pipes",
+            "leaks"
+          ]
+        },
+        {
+          "name": "Low-flow toilet",
+          "tier": 0,
+          "aliases": [
+            "low-flush toilet",
+            "high-efficiency toilet",
+            "HET",
+            "efficient toilet"
+          ]
+        },
+        {
+          "name": "Turn off the tap",
+          "tier": 0,
+          "aliases": [
+            "turn off the tap while brushing",
+            "turn off water while brushing",
+            "turn off faucet",
+            "turn off the water",
+            "don't leave the water running"
+          ]
+        },
+        {
+          "name": "Low-flow showerhead",
+          "tier": 0,
+          "aliases": [
+            "efficient showerhead",
+            "low flow shower"
+          ]
+        },
+        {
+          "name": "Rain barrel",
+          "tier": 1,
+          "aliases": [
+            "rainwater harvesting",
+            "rainwater collection",
+            "cistern",
+            "collect rainwater",
+            "rainwater catchment"
+          ]
+        },
+        {
+          "name": "Xeriscaping",
+          "tier": 1,
+          "aliases": [
+            "xeriscape",
+            "drought-tolerant landscaping",
+            "native plants",
+            "drought tolerant plants",
+            "desert landscaping",
+            "native landscaping"
+          ]
+        },
+        {
+          "name": "Water the lawn less",
+          "tier": 1,
+          "aliases": [
+            "water less",
+            "less lawn watering",
+            "don't water the lawn",
+            "less watering"
+          ]
+        },
+        {
+          "name": "Drip irrigation",
+          "tier": 1,
+          "aliases": [
+            "drip",
+            "drip system",
+            "micro irrigation",
+            "drip irrigation system"
+          ]
+        },
+        {
+          "name": "Run full loads",
+          "tier": 1,
+          "aliases": [
+            "full loads",
+            "run dishwasher only when full",
+            "full dishwasher",
+            "full laundry loads",
+            "only run full loads"
+          ]
+        },
+        {
+          "name": "Low-flow faucet",
+          "tier": 1,
+          "aliases": [
+            "faucet aerator",
+            "aerators"
+          ]
+        },
+        {
+          "name": "Water meters",
+          "tier": 1,
+          "aliases": [
+            "metering",
+            "meters",
+            "smart meters",
+            "universal metering"
+          ]
+        },
+        {
+          "name": "Watering restrictions",
+          "tier": 1,
+          "aliases": [
+            "drought restrictions",
+            "watering bans",
+            "water restrictions",
+            "rationing",
+            "water rationing",
+            "lawn watering restrictions",
+            "watering schedule"
+          ]
+        },
+        {
+          "name": "Tiered water pricing",
+          "tier": 2,
+          "aliases": [
+            "tiered rates",
+            "conservation pricing",
+            "increasing block rates",
+            "water pricing",
+            "tiered pricing",
+            "conservation rates"
+          ]
+        },
+        {
+          "name": "Efficient washing machine",
+          "tier": 2,
+          "aliases": [
+            "high-efficiency washer",
+            "front-loading washer",
+            "HE washer",
+            "front loader",
+            "efficient washer"
+          ]
+        },
+        {
+          "name": "Smart irrigation controller",
+          "tier": 2,
+          "aliases": [
+            "smart sprinkler controller",
+            "weather-based irrigation controller",
+            "rain sensor",
+            "soil moisture sensor",
+            "smart sprinklers"
+          ]
+        },
+        {
+          "name": "Greywater reuse",
+          "tier": 2,
+          "aliases": [
+            "graywater",
+            "greywater",
+            "greywater system",
+            "graywater reuse"
+          ]
+        },
+        {
+          "name": "Water reuse",
+          "tier": 2,
+          "aliases": [
+            "reclaimed water",
+            "recycled water",
+            "purple pipe",
+            "water recycling",
+            "wastewater reuse",
+            "water reclamation"
+          ]
+        },
+        {
+          "name": "Leak detection",
+          "tier": 2,
+          "aliases": [
+            "leak detection program",
+            "acoustic leak detection",
+            "leak survey"
+          ]
+        },
+        {
+          "name": "Mulch",
+          "tier": 2,
+          "aliases": [
+            "mulching"
+          ]
+        },
+        {
+          "name": "Replace the lawn",
+          "tier": 2,
+          "aliases": [
+            "turf replacement",
+            "cash for grass",
+            "lawn removal",
+            "artificial turf",
+            "fake grass",
+            "remove lawn",
+            "turf removal"
+          ]
+        },
+        {
+          "name": "Water early or late",
+          "tier": 2,
+          "aliases": [
+            "water in the morning",
+            "water early morning",
+            "water at night",
+            "water in the evening",
+            "water at dawn"
+          ]
+        },
+        {
+          "name": "Shower instead of bath",
+          "tier": 2,
+          "aliases": [
+            "no baths",
+            "skip baths",
+            "take showers instead of baths",
+            "shallow baths"
+          ]
+        },
+        {
+          "name": "Dual-flush toilet",
+          "tier": 2,
+          "aliases": [
+            "dual flush"
+          ]
+        },
+        {
+          "name": "WaterSense fixtures",
+          "tier": 2,
+          "aliases": [
+            "WaterSense",
+            "WaterSense labeled",
+            "efficient fixtures",
+            "water-efficient fixtures",
+            "efficient appliances",
+            "low flow fixtures",
+            "water-efficient appliances"
+          ]
+        },
+        {
+          "name": "Efficient dishwasher",
+          "tier": 3,
+          "aliases": [
+            "Energy Star dishwasher",
+            "use the dishwasher",
+            "water-efficient dishwasher"
+          ]
+        },
+        {
+          "name": "Pool cover",
+          "tier": 3,
+          "aliases": [
+            "swimming pool cover",
+            "cover the pool"
+          ]
+        },
+        {
+          "name": "Sweep instead of hosing",
+          "tier": 3,
+          "aliases": [
+            "sweep driveway",
+            "broom instead of hose",
+            "don't hose the driveway"
+          ]
+        },
+        {
+          "name": "Waterless urinals",
+          "tier": 3,
+          "aliases": [
+            "no-flush urinal"
+          ]
+        },
+        {
+          "name": "Toilet tank displacement",
+          "tier": 3,
+          "aliases": [
+            "brick in toilet",
+            "toilet tank bank",
+            "bottle in toilet tank",
+            "toilet dam",
+            "brick in the toilet tank"
+          ]
+        },
+        {
+          "name": "Pressure management",
+          "tier": 3,
+          "aliases": [
+            "pressure reducing valve",
+            "PRV",
+            "reduce water pressure",
+            "pressure reduction"
+          ]
+        },
+        {
+          "name": "Conservation education",
+          "tier": 3,
+          "aliases": [
+            "education",
+            "outreach",
+            "awareness campaign"
+          ]
+        },
+        {
+          "name": "Rebates",
+          "tier": 3,
+          "aliases": [
+            "toilet rebates",
+            "rebate programs",
+            "fixture rebates"
+          ]
+        },
+        {
+          "name": "Toilet leak check",
+          "tier": 3,
+          "aliases": [
+            "dye tablets",
+            "food coloring in toilet tank",
+            "flapper replacement",
+            "replace toilet flapper",
+            "toilet flapper"
+          ]
+        },
+        {
+          "name": "Water main replacement",
+          "tier": 3,
+          "aliases": [
+            "replace old water mains",
+            "main replacement",
+            "pipe replacement",
+            "replace old pipes"
+          ]
+        },
+        {
+          "name": "Water audit",
+          "tier": 3,
+          "aliases": [
+            "AWWA water audit",
+            "water use audit",
+            "home water audit"
+          ]
+        },
+        {
+          "name": "Shower bucket",
+          "tier": 3,
+          "aliases": [
+            "bucket in the shower",
+            "catch shower water"
+          ]
+        },
+        {
+          "name": "Hot water recirculation",
+          "tier": 3,
+          "aliases": [
+            "recirculating pump",
+            "on-demand hot water",
+            "instant hot water",
+            "hot water recirculating pump"
+          ]
+        },
+        {
+          "name": "Commercial car wash",
+          "tier": 3,
+          "aliases": [
+            "use a car wash",
+            "car wash",
+            "use a commercial car wash"
+          ]
+        },
+        {
+          "name": "Non-revenue water reduction",
+          "tier": 4,
+          "aliases": [
+            "non-revenue water",
+            "NRW",
+            "water loss control",
+            "reduce water loss",
+            "water loss"
+          ]
+        },
+        {
+          "name": "Composting toilet",
+          "tier": 4
+        },
+        {
+          "name": "Insulate hot water pipes",
+          "tier": 4,
+          "aliases": [
+            "pipe insulation",
+            "insulate pipes"
+          ]
+        },
+        {
+          "name": "Mow higher",
+          "tier": 4,
+          "aliases": [
+            "raise mower height",
+            "taller grass",
+            "raise the mower"
+          ]
+        },
+        {
+          "name": "Water budget",
+          "tier": 4,
+          "aliases": [
+            "water budget rates",
+            "budget-based rates"
+          ]
+        },
+        {
+          "name": "Drinking water in the fridge",
+          "tier": 4,
+          "aliases": [
+            "cold water in the fridge",
+            "pitcher in the fridge",
+            "keep water in the fridge"
+          ]
+        },
+        {
+          "name": "Cooling tower cycles",
+          "tier": 5,
+          "aliases": [
+            "cycles of concentration",
+            "increase cycles of concentration",
+            "cooling tower efficiency"
+          ]
+        },
+        {
+          "name": "AC condensate recovery",
+          "tier": 5,
+          "aliases": [
+            "condensate recovery",
+            "condensate capture",
+            "air conditioner condensate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "env-carbon-footprint-reduction",
+      "topic": "environmental",
+      "text": "Name a way to shrink a carbon footprint",
+      "difficulty": "intro",
+      "fe": [
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Drive less",
+          "tier": 0,
+          "aliases": [
+            "driving less",
+            "fewer car trips",
+            "drive fewer miles",
+            "reduce driving"
+          ]
+        },
+        {
+          "name": "Ride a bike",
+          "tier": 0,
+          "aliases": [
+            "biking",
+            "bike to work",
+            "cycling",
+            "bike",
+            "bicycle",
+            "bike more"
+          ]
+        },
+        {
+          "name": "Public transit",
+          "tier": 0,
+          "aliases": [
+            "take the bus",
+            "transit",
+            "public transportation",
+            "ride the bus",
+            "take the train",
+            "mass transit",
+            "subway",
+            "bus",
+            "public"
+          ]
+        },
+        {
+          "name": "Recycle",
+          "tier": 0,
+          "aliases": [
+            "recycling"
+          ]
+        },
+        {
+          "name": "Solar panels",
+          "tier": 0,
+          "aliases": [
+            "rooftop solar",
+            "solar",
+            "install solar panels",
+            "solar power",
+            "PV panels"
+          ]
+        },
+        {
+          "name": "Electric car",
+          "tier": 0,
+          "aliases": [
+            "EV",
+            "electric vehicle",
+            "EVs",
+            "drive an EV"
+          ]
+        },
+        {
+          "name": "Walk",
+          "tier": 1,
+          "aliases": [
+            "walking",
+            "walk to work",
+            "walk more"
+          ]
+        },
+        {
+          "name": "Carpool",
+          "tier": 1,
+          "aliases": [
+            "carpooling",
+            "rideshare",
+            "ridesharing",
+            "vanpool"
+          ]
+        },
+        {
+          "name": "Eat less meat",
+          "tier": 1,
+          "aliases": [
+            "less meat",
+            "vegetarian",
+            "vegan",
+            "plant-based diet",
+            "eat less beef",
+            "go vegan",
+            "meatless Mondays",
+            "go vegetarian"
+          ]
+        },
+        {
+          "name": "LED bulbs",
+          "tier": 1,
+          "aliases": [
+            "LED lighting",
+            "LEDs",
+            "LED light bulbs",
+            "efficient light bulbs",
+            "energy efficient lighting",
+            "LED lights"
+          ]
+        },
+        {
+          "name": "Turn off lights",
+          "tier": 1,
+          "aliases": [
+            "turn lights off",
+            "switch off lights",
+            "lights off"
+          ]
+        },
+        {
+          "name": "Fly less",
+          "tier": 1,
+          "aliases": [
+            "fewer flights",
+            "avoid flying",
+            "less air travel",
+            "don't fly"
+          ]
+        },
+        {
+          "name": "Plant trees",
+          "tier": 1,
+          "aliases": [
+            "tree planting",
+            "trees",
+            "reforestation"
+          ]
+        },
+        {
+          "name": "Hybrid car",
+          "tier": 1,
+          "aliases": [
+            "hybrid",
+            "hybrid vehicle",
+            "Prius"
+          ]
+        },
+        {
+          "name": "Insulate your home",
+          "tier": 1,
+          "aliases": [
+            "insulation",
+            "add insulation",
+            "attic insulation",
+            "insulate"
+          ]
+        },
+        {
+          "name": "Compost",
+          "tier": 1,
+          "aliases": [
+            "composting"
+          ]
+        },
+        {
+          "name": "Work from home",
+          "tier": 1,
+          "aliases": [
+            "telecommute",
+            "telecommuting",
+            "remote work",
+            "work remotely"
+          ]
+        },
+        {
+          "name": "Reduce, reuse, recycle",
+          "tier": 1,
+          "aliases": [
+            "3 Rs",
+            "three Rs"
+          ]
+        },
+        {
+          "name": "Energy efficiency",
+          "tier": 1,
+          "aliases": [
+            "use less energy",
+            "reduce energy use",
+            "less electricity",
+            "save energy",
+            "conserve energy",
+            "energy conservation",
+            "energy efficient",
+            "use less electricity"
+          ]
+        },
+        {
+          "name": "Wind power",
+          "tier": 2,
+          "aliases": [
+            "wind",
+            "wind turbines",
+            "wind energy"
+          ]
+        },
+        {
+          "name": "Use less AC",
+          "tier": 2,
+          "aliases": [
+            "turn off AC",
+            "less air conditioning",
+            "raise the AC",
+            "less AC"
+          ]
+        },
+        {
+          "name": "Heat pump",
+          "tier": 2,
+          "aliases": [
+            "air source heat pump"
+          ]
+        },
+        {
+          "name": "Adjust the thermostat",
+          "tier": 1,
+          "aliases": [
+            "lower the thermostat",
+            "thermostat",
+            "turn down the heat",
+            "turn down the thermostat"
+          ]
+        },
+        {
+          "name": "Smart thermostat",
+          "tier": 2,
+          "aliases": [
+            "programmable thermostat",
+            "Nest"
+          ]
+        },
+        {
+          "name": "Buy local",
+          "tier": 2,
+          "aliases": [
+            "eat local",
+            "local food",
+            "shop local",
+            "buy local food"
+          ]
+        },
+        {
+          "name": "Reduce food waste",
+          "tier": 2,
+          "aliases": [
+            "food waste",
+            "don't waste food",
+            "less food waste"
+          ]
+        },
+        {
+          "name": "Unplug electronics",
+          "tier": 2,
+          "aliases": [
+            "unplug devices",
+            "phantom loads",
+            "vampire loads",
+            "unplug chargers",
+            "unplug appliances"
+          ]
+        },
+        {
+          "name": "Energy Star appliances",
+          "tier": 2,
+          "aliases": [
+            "Energy Star",
+            "efficient appliances",
+            "energy efficient appliances"
+          ]
+        },
+        {
+          "name": "Green power plan",
+          "tier": 2,
+          "aliases": [
+            "buy renewable energy",
+            "green energy plan",
+            "renewable energy credits",
+            "RECs",
+            "community solar",
+            "switch to renewable energy",
+            "green electricity",
+            "renewable energy"
+          ]
+        },
+        {
+          "name": "Air-dry clothes",
+          "tier": 2,
+          "aliases": [
+            "line dry",
+            "hang dry",
+            "clothesline",
+            "air-dry laundry",
+            "line drying"
+          ]
+        },
+        {
+          "name": "Wash in cold water",
+          "tier": 2,
+          "aliases": [
+            "cold water wash",
+            "cold wash",
+            "wash clothes in cold water"
+          ]
+        },
+        {
+          "name": "Seal air leaks",
+          "tier": 2,
+          "aliases": [
+            "weatherstripping",
+            "caulking",
+            "weatherize",
+            "weatherization",
+            "seal drafts"
+          ]
+        },
+        {
+          "name": "Reusable bags",
+          "tier": 2,
+          "aliases": [
+            "reusable shopping bags",
+            "tote bags"
+          ]
+        },
+        {
+          "name": "Reusable water bottle",
+          "tier": 2,
+          "aliases": [
+            "reusable bottle",
+            "refillable water bottle",
+            "refillable bottle"
+          ]
+        },
+        {
+          "name": "Buy less",
+          "tier": 2,
+          "aliases": [
+            "buy less stuff",
+            "consume less",
+            "minimalism",
+            "consume less stuff"
+          ]
+        },
+        {
+          "name": "Carbon offsets",
+          "tier": 2,
+          "aliases": [
+            "offsets",
+            "buy carbon offsets",
+            "carbon credits"
+          ]
+        },
+        {
+          "name": "Fuel-efficient car",
+          "tier": 2,
+          "aliases": [
+            "smaller car",
+            "better gas mileage",
+            "high mpg car",
+            "fuel efficient vehicle"
+          ]
+        },
+        {
+          "name": "Buy secondhand",
+          "tier": 2,
+          "aliases": [
+            "buy used",
+            "secondhand",
+            "thrift stores",
+            "thrift shopping",
+            "thrifting"
+          ]
+        },
+        {
+          "name": "E-bike",
+          "tier": 2,
+          "aliases": [
+            "electric bike"
+          ]
+        },
+        {
+          "name": "Electrify your home",
+          "tier": 3,
+          "aliases": [
+            "all-electric home",
+            "electrification",
+            "go all electric",
+            "electrify"
+          ]
+        },
+        {
+          "name": "Induction stove",
+          "tier": 3,
+          "aliases": [
+            "induction cooktop",
+            "induction cooking",
+            "induction range"
+          ]
+        },
+        {
+          "name": "Home energy audit",
+          "tier": 3,
+          "aliases": [
+            "energy audit"
+          ]
+        },
+        {
+          "name": "Efficient windows",
+          "tier": 3,
+          "aliases": [
+            "double-pane windows",
+            "triple-pane windows",
+            "new windows",
+            "energy efficient windows"
+          ]
+        },
+        {
+          "name": "Cool roof",
+          "tier": 3,
+          "aliases": [
+            "white roof",
+            "reflective roof"
+          ]
+        },
+        {
+          "name": "Repair instead of replace",
+          "tier": 3,
+          "aliases": [
+            "repair things",
+            "fix things",
+            "repair"
+          ]
+        },
+        {
+          "name": "Eco-driving",
+          "tier": 3,
+          "aliases": [
+            "drive slower",
+            "avoid idling",
+            "no idling",
+            "inflate tires",
+            "drive the speed limit",
+            "don't idle"
+          ]
+        },
+        {
+          "name": "Live closer to work",
+          "tier": 3,
+          "aliases": [
+            "move closer to work",
+            "shorter commute"
+          ]
+        },
+        {
+          "name": "Geothermal heat pump",
+          "tier": 3,
+          "aliases": [
+            "ground source heat pump",
+            "geothermal"
+          ]
+        },
+        {
+          "name": "Solar water heater",
+          "tier": 3,
+          "aliases": [
+            "solar hot water"
+          ]
+        },
+        {
+          "name": "Go paperless",
+          "tier": 3,
+          "aliases": [
+            "paperless billing",
+            "paperless",
+            "use less paper"
+          ]
+        },
+        {
+          "name": "Green roof",
+          "tier": 3,
+          "aliases": [
+            "vegetated roof",
+            "living roof"
+          ]
+        },
+        {
+          "name": "Ceiling fans",
+          "tier": 3,
+          "aliases": [
+            "use fans",
+            "fans instead of AC",
+            "fans"
+          ]
+        },
+        {
+          "name": "Nuclear power",
+          "tier": 3,
+          "aliases": [
+            "nuclear",
+            "nuclear energy"
+          ]
+        },
+        {
+          "name": "Shorter showers",
+          "tier": 3,
+          "aliases": [
+            "take shorter showers",
+            "shorter hot showers"
+          ]
+        },
+        {
+          "name": "Smaller home",
+          "tier": 4,
+          "aliases": [
+            "live in a smaller house",
+            "tiny house",
+            "downsize"
+          ]
+        },
+        {
+          "name": "Heat pump water heater",
+          "tier": 4,
+          "aliases": [
+            "hybrid water heater"
+          ]
+        },
+        {
+          "name": "Lower water heater temperature",
+          "tier": 4,
+          "aliases": [
+            "turn down water heater"
+          ]
+        },
+        {
+          "name": "Drink tap water",
+          "tier": 4,
+          "aliases": [
+            "tap water instead of bottled",
+            "skip bottled water"
+          ]
+        },
+        {
+          "name": "Video calls instead of travel",
+          "tier": 4,
+          "aliases": [
+            "video conferencing",
+            "Zoom meetings",
+            "virtual meetings",
+            "teleconference"
+          ]
+        },
+        {
+          "name": "Low-carbon concrete",
+          "tier": 4,
+          "aliases": [
+            "SCMs",
+            "fly ash concrete",
+            "supplementary cementitious materials"
+          ]
+        },
+        {
+          "name": "Reuse existing buildings",
+          "tier": 4,
+          "aliases": [
+            "adaptive reuse",
+            "building reuse",
+            "renovate instead of rebuild"
+          ]
+        },
+        {
+          "name": "Carbon capture",
+          "tier": 4,
+          "aliases": [
+            "carbon capture and storage",
+            "CCS",
+            "carbon sequestration"
+          ]
+        },
+        {
+          "name": "Mass timber",
+          "tier": 5,
+          "aliases": [
+            "CLT",
+            "cross-laminated timber"
+          ]
+        },
+        {
+          "name": "Direct air capture",
+          "tier": 5,
+          "aliases": [
+            "DAC"
+          ]
+        },
+        {
+          "name": "Fix methane leaks",
+          "tier": 5,
+          "aliases": [
+            "methane leak repair",
+            "leak detection and repair",
+            "LDAR"
           ]
         }
       ]

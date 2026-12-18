@@ -124,3 +124,15 @@ Reviewed the obvious-answer pass (20 answers and 51 aliases added, 39 answers mo
 - cm-house-building-step: 0 cuts / 0 retiers / 1 added. Added Hiring a builder (t2; "hire a builder", "get bids", "general contractor" scored nothing).
 - cm-pre-pour-check: 0 cuts / 0 retiers / 0 added. Alias "inspection" on Pre-pour inspection (bare word was vague). Verified the hold-time note: ASTM C94 requires discharge within 1-1/2 h of introducing mixing water (purchaser may waive).
 - cm-bridge-construction-method: 0 cuts / 2 retiers / 1 added. Incremental launching t0 -> t1 (not a first-thought answer for most players; "cantilever", "crane", "precast", "cast in place" are). Float-in t1 -> t2 (keeps tier 1 at 5; niche method). Added Field splicing (t3; "bolting", "welding" are typical inputs). Aliases "formwork", "forms" on Cast-in-place on falsework (were landing on Arch centering via partial). Verified the kite note: Homan Walsh's kite carried the first line across the Niagara gorge in Jan 1848 for Ellet's suspension bridge, which opened in 1848.
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 4 new drafts (all kept) plus added answers/aliases on 25 existing prompts. Answers cut: 1. Aliases cut: 4. Retiers: 4.
+
+- `cm-bim-term-tool` / "Rhino": cut. Rhino is a NURBS surface modeler, not a BIM authoring tool (BIM in Rhino needs add-ons such as VisualARQ).
+- `cm-bim-term-tool` / "SketchUp": retiered 2 → 3. A general 3D modeler; BIM-adjacent at best, so not a first-thought BIM answer.
+- `cm-project-party-role` / "Neighbors": retiered 3 → 4 and cut aliases "community" and "the public". Neighbors are stakeholders, not contract parties; "the public" and "community" are broader groups, not the same answer.
+- `cm-equipment-production-cost-term` / "Rental rate": cut alias "lease". Leasing is a separate acquisition option (long-term, often with purchase terms), not the rental rate.
+- `cm-construction-software` / "RSMeans Data Online": cut alias "Means". The matcher stems it to "mean" (same problem the economics review fixed); "RSMeans" and "rs means" still score.
+- `cm-construction-acronym` (draft) / "EJ": retiered 5 → 4. Expansion joint callouts appear on most structural and paving sheets.
+- `cm-construction-acronym` (draft) / "OC": retiered 1 → 2. Common on drawings, but not among the first acronyms people say.
+- Checked and kept: lean eight wastes (DOWNTIME items) at tier 3; Swell factor; Mast climbing work platform; Civil drawings and Vicinity map; EarthCraft and IS Rating Scheme (both real programs); HCSS and Sage aliases (each lands on a valid product of that vendor); Asana/Trello/monday.com at tier 4; Togal.AI; punch-list and pre-pour aliases; all four drafts (building types, acronyms, PM duties, daily report entries).

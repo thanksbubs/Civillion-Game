@@ -50,7 +50,8 @@
             "firm fixed price",
             "FFP",
             "hard money",
-            "hard money contract"
+            "hard money contract",
+            "stipulated price"
           ]
         },
         {
@@ -63,7 +64,9 @@
             "competitive bid",
             "lowest responsive bidder",
             "open bidding",
-            "open competitive bidding"
+            "open competitive bidding",
+            "lowest bid",
+            "lowest responsible bidder"
           ]
         },
         {
@@ -575,7 +578,10 @@
             "site visit",
             "job walk",
             "mandatory pre-bid",
-            "pre-bid site visit"
+            "pre-bid site visit",
+            "prebid",
+            "site walk",
+            "walkthrough"
           ]
         },
         {
@@ -651,7 +657,8 @@
           "aliases": [
             "low bidder",
             "apparent low bid",
-            "lowest bidder"
+            "lowest bidder",
+            "low bid"
           ]
         },
         {
@@ -1917,7 +1924,9 @@
             "six-week lookahead",
             "3 week schedule",
             "three week schedule",
-            "short-term schedule"
+            "short-term schedule",
+            "four-week lookahead",
+            "4-week lookahead"
           ]
         },
         {
@@ -2146,7 +2155,8 @@
           "name": "Weekly work plan",
           "tier": 3,
           "aliases": [
-            "WWP"
+            "WWP",
+            "weekly schedule"
           ]
         },
         {
@@ -3342,7 +3352,9 @@
           "aliases": [
             "auto liability",
             "business auto",
-            "commercial auto"
+            "commercial auto",
+            "auto insurance",
+            "vehicle insurance"
           ]
         },
         {
@@ -3634,7 +3646,8 @@
           "name": "Meeting minutes",
           "tier": 1,
           "aliases": [
-            "minutes"
+            "minutes",
+            "meeting notes"
           ]
         },
         {
@@ -5092,7 +5105,10 @@
           "aliases": [
             "equipment rental rate",
             "Rental Rate Blue Book",
-            "Blue Book"
+            "Blue Book",
+            "rental",
+            "lease rate",
+            "rental cost"
           ]
         },
         {
@@ -5166,6 +5182,14 @@
             "USACE equipment ownership schedule"
           ],
           "note": "The Corps of Engineers' equipment ownership and operating expense schedule."
+        },
+        {
+          "name": "Swell factor",
+          "tier": 2,
+          "aliases": [
+            "swell",
+            "percent swell"
+          ]
         }
       ]
     },
@@ -5729,7 +5753,8 @@
             "tenting",
             "tarps",
             "tent",
-            "temporary shelter"
+            "temporary shelter",
+            "weather protection"
           ]
         },
         {
@@ -5808,6 +5833,14 @@
             "temporary ditch",
             "temporary culvert",
             "temporary storm drainage"
+          ]
+        },
+        {
+          "name": "Mast climbing work platform",
+          "tier": 3,
+          "aliases": [
+            "mast climber",
+            "mast climbing platform"
           ]
         }
       ]
@@ -6035,7 +6068,10 @@
             "plumbing",
             "mechanical plan",
             "electrical plan",
-            "plumbing plan"
+            "plumbing plan",
+            "HVAC",
+            "HVAC plan",
+            "HVAC drawings"
           ]
         },
         {
@@ -6082,7 +6118,9 @@
           "aliases": [
             "storm drain plan",
             "storm drainage plan",
-            "storm sewer plan"
+            "storm sewer plan",
+            "stormwater plan",
+            "stormwater"
           ]
         },
         {
@@ -6142,7 +6180,8 @@
           "tier": 3,
           "aliases": [
             "3D drawing",
-            "3D model view"
+            "3D model view",
+            "3D"
           ]
         },
         {
@@ -6379,6 +6418,23 @@
           "aliases": [
             "breakout section",
             "partial section"
+          ]
+        },
+        {
+          "name": "Civil drawings",
+          "tier": 1,
+          "aliases": [
+            "civil plans",
+            "civil sheets",
+            "civil"
+          ]
+        },
+        {
+          "name": "Vicinity map",
+          "tier": 2,
+          "aliases": [
+            "location map",
+            "vicinity"
           ]
         }
       ]
@@ -6745,6 +6801,20 @@
         {
           "name": "eQUEST",
           "tier": 5
+        },
+        {
+          "name": "EarthCraft",
+          "tier": 5
+        },
+        {
+          "name": "IS Rating Scheme",
+          "tier": 5,
+          "aliases": [
+            "ISCA",
+            "IS rating",
+            "Infrastructure Sustainability rating"
+          ],
+          "note": "Infrastructure Sustainability Council's rating tool (Australia and New Zealand)."
         }
       ]
     },
@@ -7471,6 +7541,15 @@
           "tier": 2,
           "aliases": [
             "framing carpenter"
+          ]
+        },
+        {
+          "name": "Neighbors",
+          "tier": 4,
+          "aliases": [
+            "neighbours",
+            "adjacent property owners",
+            "abutters"
           ]
         }
       ]
@@ -8983,6 +9062,61 @@
           "aliases": [
             "TPM"
           ]
+        },
+        {
+          "name": "Defects",
+          "tier": 3
+        },
+        {
+          "name": "Overproduction",
+          "tier": 3
+        },
+        {
+          "name": "Waiting",
+          "tier": 3,
+          "aliases": [
+            "waiting time"
+          ]
+        },
+        {
+          "name": "Motion",
+          "tier": 3,
+          "aliases": [
+            "unnecessary motion",
+            "excess motion"
+          ]
+        },
+        {
+          "name": "Transportation",
+          "tier": 3,
+          "aliases": [
+            "transport",
+            "unnecessary transportation"
+          ]
+        },
+        {
+          "name": "Inventory",
+          "tier": 3,
+          "aliases": [
+            "excess inventory"
+          ]
+        },
+        {
+          "name": "Extra processing",
+          "tier": 3,
+          "aliases": [
+            "overprocessing"
+          ]
+        },
+        {
+          "name": "Non-utilized talent",
+          "tier": 3,
+          "aliases": [
+            "unused talent",
+            "underutilized talent",
+            "unused skills",
+            "non-utilized skills"
+          ]
         }
       ]
     },
@@ -9610,6 +9744,13 @@
             "model takeoff",
             "quantity extraction"
           ]
+        },
+        {
+          "name": "SketchUp",
+          "tier": 3,
+          "aliases": [
+            "Trimble SketchUp"
+          ]
         }
       ]
     },
@@ -10024,7 +10165,11 @@
             "wind",
             "weather delays",
             "rain days",
-            "flooding"
+            "flooding",
+            "heat",
+            "heat wave",
+            "lightning",
+            "mud"
           ]
         },
         {
@@ -10088,7 +10233,8 @@
             "errors and omissions",
             "bad design",
             "errors in plans",
-            "plan errors"
+            "plan errors",
+            "redesign"
           ]
         },
         {
@@ -10358,7 +10504,10 @@
             "artifacts",
             "cultural resources",
             "archaeological discovery",
-            "historic artifacts"
+            "historic artifacts",
+            "archaeology",
+            "archeology",
+            "archaeological"
           ]
         },
         {
@@ -10462,7 +10611,8 @@
             "NIMBY",
             "community pushback",
             "neighbor complaints",
-            "neighbors"
+            "neighbors",
+            "noise complaints"
           ]
         },
         {
@@ -10975,7 +11125,9 @@
           "aliases": [
             "OSHA job safety and health poster",
             "It's the Law poster",
-            "OSHA it's the law poster"
+            "OSHA it's the law poster",
+            "safety posters",
+            "posters"
           ]
         },
         {
@@ -11044,7 +11196,8 @@
             "window unit",
             "air conditioning",
             "wall AC unit",
-            "a/c"
+            "a/c",
+            "AC"
           ]
         },
         {
@@ -11357,7 +11510,8 @@
           "aliases": [
             "key box",
             "lockbox",
-            "key lockbox"
+            "key lockbox",
+            "keys"
           ]
         },
         {
@@ -11453,6 +11607,28 @@
             "fax"
           ],
           "note": "Still found in trailers on long-running public jobs."
+        },
+        {
+          "name": "PPE",
+          "tier": 1,
+          "aliases": [
+            "personal protective equipment"
+          ]
+        },
+        {
+          "name": "Snacks",
+          "tier": 2,
+          "aliases": [
+            "candy",
+            "chips"
+          ]
+        },
+        {
+          "name": "Time clock",
+          "tier": 3,
+          "aliases": [
+            "punch clock"
+          ]
         }
       ]
     },
@@ -11475,7 +11651,10 @@
             "longer hours",
             "extended hours",
             "extended workdays",
-            "longer workdays"
+            "longer workdays",
+            "10-hour days",
+            "ten hour days",
+            "longer shifts"
           ]
         },
         {
@@ -12705,7 +12884,8 @@
             "overcrowding",
             "crowded site",
             "limited workspace",
-            "workspace"
+            "workspace",
+            "crowding"
           ]
         },
         {
@@ -13225,6 +13405,25 @@
             "phone use",
             "distractions",
             "phone distractions"
+          ]
+        },
+        {
+          "name": "Worker health",
+          "tier": 3,
+          "aliases": [
+            "health",
+            "illness",
+            "sickness"
+          ]
+        },
+        {
+          "name": "Rest breaks",
+          "tier": 3,
+          "aliases": [
+            "breaks",
+            "lunch breaks",
+            "work breaks",
+            "lunch"
           ]
         }
       ]
@@ -13755,6 +13954,15 @@
             "risk register review",
             "risk review"
           ]
+        },
+        {
+          "name": "Internal staff meeting",
+          "tier": 3,
+          "aliases": [
+            "staff meeting",
+            "internal meeting",
+            "team meeting"
+          ]
         }
       ]
     },
@@ -13837,7 +14045,8 @@
           "name": "HCSS HeavyBid",
           "tier": 2,
           "aliases": [
-            "HeavyBid"
+            "HeavyBid",
+            "HCSS"
           ]
         },
         {
@@ -13854,7 +14063,8 @@
             "Timberline",
             "Sage Timberline",
             "Sage 300",
-            "Sage 300 Construction"
+            "Sage 300 Construction",
+            "Sage"
           ]
         },
         {
@@ -14287,6 +14497,37 @@
           "name": "CoConstruct",
           "tier": 4,
           "note": "Residential builder management software, acquired by Buildertrend in 2021."
+        },
+        {
+          "name": "RSMeans Data Online",
+          "tier": 2,
+          "aliases": [
+            "RSMeans",
+            "RSMeans data"
+          ]
+        },
+        {
+          "name": "Asana",
+          "tier": 4
+        },
+        {
+          "name": "Trello",
+          "tier": 4
+        },
+        {
+          "name": "monday.com",
+          "tier": 4,
+          "aliases": [
+            "monday",
+            "monday dot com"
+          ]
+        },
+        {
+          "name": "Togal.AI",
+          "tier": 5,
+          "aliases": [
+            "Togal"
+          ]
         }
       ]
     },
@@ -14367,7 +14608,8 @@
             "broken glass",
             "cracked glass",
             "cracked window",
-            "broken window"
+            "broken window",
+            "scratches"
           ]
         },
         {
@@ -14377,7 +14619,8 @@
             "ceiling tile",
             "damaged ceiling tile",
             "water stained ceiling tile",
-            "broken ceiling tile"
+            "broken ceiling tile",
+            "stains"
           ]
         },
         {
@@ -14451,7 +14694,8 @@
             "leaky faucet",
             "dripping faucet",
             "faucet",
-            "faucet leak"
+            "faucet leak",
+            "leaks"
           ]
         },
         {
@@ -14463,7 +14707,9 @@
             "circuit directory",
             "missing labels",
             "panel labels",
-            "label breakers"
+            "label breakers",
+            "labels",
+            "labeling"
           ]
         },
         {
@@ -14477,7 +14723,8 @@
             "burnt out bulb",
             "light not working",
             "light fixture",
-            "bulb out"
+            "bulb out",
+            "lights"
           ]
         },
         {
@@ -14498,7 +14745,9 @@
             "dented door",
             "door damage",
             "scratched door",
-            "door ding"
+            "door ding",
+            "doors",
+            "dents"
           ]
         },
         {
@@ -14822,7 +15071,8 @@
             "missing pull",
             "cabinet pulls",
             "door handle",
-            "missing door handle"
+            "missing door handle",
+            "missing screws"
           ]
         },
         {
@@ -15562,6 +15812,15 @@
             "hurricane straps",
             "hurricane ties"
           ]
+        },
+        {
+          "name": "Budgeting",
+          "tier": 2,
+          "aliases": [
+            "budget",
+            "setting a budget",
+            "making a budget"
+          ]
         }
       ]
     },
@@ -15647,7 +15906,8 @@
             "rebar chairs",
             "bolsters",
             "rebar supports",
-            "cover requirements"
+            "cover requirements",
+            "clearance"
           ]
         },
         {
@@ -15929,7 +16189,9 @@
             "truck route",
             "site access",
             "pump location",
-            "truck staging"
+            "truck staging",
+            "traffic",
+            "traffic control"
           ]
         },
         {
@@ -15971,7 +16233,9 @@
             "cleanout",
             "debris in forms",
             "clean out forms",
-            "blow out forms"
+            "blow out forms",
+            "cleanup",
+            "cleaning"
           ]
         },
         {
@@ -16625,6 +16889,2290 @@
             "GRS",
             "integrated bridge system",
             "GRS abutment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-building-type-gc-builds",
+      "topic": "construction-management",
+      "text": "Name a type of building a general contractor might build",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "House",
+          "tier": 0,
+          "aliases": [
+            "home",
+            "single-family home",
+            "single family house",
+            "residence",
+            "residential house"
+          ]
+        },
+        {
+          "name": "Office building",
+          "tier": 0,
+          "aliases": [
+            "office",
+            "office tower",
+            "corporate office"
+          ]
+        },
+        {
+          "name": "School",
+          "tier": 0,
+          "aliases": [
+            "elementary school",
+            "high school",
+            "middle school",
+            "K-12 school"
+          ]
+        },
+        {
+          "name": "Hospital",
+          "tier": 0,
+          "aliases": [
+            "medical center"
+          ]
+        },
+        {
+          "name": "Apartment building",
+          "tier": 0,
+          "aliases": [
+            "apartments",
+            "apartment complex",
+            "multifamily",
+            "multifamily housing"
+          ]
+        },
+        {
+          "name": "Warehouse",
+          "tier": 0
+        },
+        {
+          "name": "Hotel",
+          "tier": 1,
+          "aliases": [
+            "motel"
+          ]
+        },
+        {
+          "name": "Parking garage",
+          "tier": 1,
+          "aliases": [
+            "parking structure",
+            "parking deck",
+            "garage",
+            "parking ramp"
+          ]
+        },
+        {
+          "name": "Stadium",
+          "tier": 1,
+          "aliases": [
+            "ballpark",
+            "football stadium"
+          ]
+        },
+        {
+          "name": "Shopping mall",
+          "tier": 1,
+          "aliases": [
+            "mall",
+            "shopping center",
+            "strip mall",
+            "retail center"
+          ]
+        },
+        {
+          "name": "Church",
+          "tier": 1,
+          "aliases": [
+            "house of worship",
+            "chapel"
+          ]
+        },
+        {
+          "name": "Restaurant",
+          "tier": 1
+        },
+        {
+          "name": "Retail store",
+          "tier": 1,
+          "aliases": [
+            "store",
+            "retail",
+            "big box store",
+            "retail building"
+          ]
+        },
+        {
+          "name": "Condominium",
+          "tier": 1,
+          "aliases": [
+            "condo"
+          ]
+        },
+        {
+          "name": "Skyscraper",
+          "tier": 1,
+          "aliases": [
+            "high-rise",
+            "tower",
+            "high-rise building"
+          ]
+        },
+        {
+          "name": "Factory",
+          "tier": 1,
+          "aliases": [
+            "manufacturing plant",
+            "manufacturing facility",
+            "plant"
+          ]
+        },
+        {
+          "name": "Data center",
+          "tier": 2,
+          "aliases": [
+            "server farm"
+          ]
+        },
+        {
+          "name": "Library",
+          "tier": 2
+        },
+        {
+          "name": "Fire station",
+          "tier": 2,
+          "aliases": [
+            "firehouse",
+            "fire hall"
+          ]
+        },
+        {
+          "name": "Police station",
+          "tier": 2,
+          "aliases": [
+            "police headquarters",
+            "precinct"
+          ]
+        },
+        {
+          "name": "Airport terminal",
+          "tier": 2,
+          "aliases": [
+            "airport",
+            "terminal",
+            "terminal building"
+          ]
+        },
+        {
+          "name": "Gym",
+          "tier": 2,
+          "aliases": [
+            "gymnasium",
+            "fitness center"
+          ]
+        },
+        {
+          "name": "Grocery store",
+          "tier": 2,
+          "aliases": [
+            "supermarket",
+            "grocery"
+          ]
+        },
+        {
+          "name": "Bank",
+          "tier": 2,
+          "aliases": [
+            "bank branch"
+          ]
+        },
+        {
+          "name": "Townhouse",
+          "tier": 2,
+          "aliases": [
+            "townhomes",
+            "rowhouse"
+          ]
+        },
+        {
+          "name": "Dormitory",
+          "tier": 2,
+          "aliases": [
+            "dorm",
+            "residence hall"
+          ]
+        },
+        {
+          "name": "Medical office building",
+          "tier": 2,
+          "aliases": [
+            "MOB",
+            "medical office",
+            "doctor's office"
+          ]
+        },
+        {
+          "name": "Gas station",
+          "tier": 2,
+          "aliases": [
+            "service station",
+            "convenience store",
+            "c-store"
+          ]
+        },
+        {
+          "name": "Movie theater",
+          "tier": 2,
+          "aliases": [
+            "cinema",
+            "theater",
+            "movie theatre",
+            "theatre"
+          ]
+        },
+        {
+          "name": "Arena",
+          "tier": 2,
+          "aliases": [
+            "indoor arena"
+          ]
+        },
+        {
+          "name": "Museum",
+          "tier": 2
+        },
+        {
+          "name": "Distribution center",
+          "tier": 2,
+          "aliases": [
+            "fulfillment center",
+            "logistics center",
+            "DC"
+          ]
+        },
+        {
+          "name": "Laboratory",
+          "tier": 2,
+          "aliases": [
+            "lab",
+            "research lab",
+            "research laboratory"
+          ]
+        },
+        {
+          "name": "Courthouse",
+          "tier": 2,
+          "aliases": [
+            "court building"
+          ]
+        },
+        {
+          "name": "City hall",
+          "tier": 2,
+          "aliases": [
+            "town hall",
+            "municipal building"
+          ]
+        },
+        {
+          "name": "Senior living facility",
+          "tier": 3,
+          "aliases": [
+            "senior living",
+            "assisted living",
+            "assisted living facility",
+            "retirement home",
+            "retirement community"
+          ]
+        },
+        {
+          "name": "Nursing home",
+          "tier": 3,
+          "aliases": [
+            "skilled nursing facility",
+            "SNF",
+            "long-term care facility"
+          ]
+        },
+        {
+          "name": "Jail",
+          "tier": 3,
+          "aliases": [
+            "prison",
+            "detention center",
+            "correctional facility"
+          ]
+        },
+        {
+          "name": "Cold storage warehouse",
+          "tier": 3,
+          "aliases": [
+            "cold storage",
+            "freezer warehouse",
+            "refrigerated warehouse"
+          ]
+        },
+        {
+          "name": "Self-storage facility",
+          "tier": 3,
+          "aliases": [
+            "self storage",
+            "storage units",
+            "mini storage"
+          ]
+        },
+        {
+          "name": "Convention center",
+          "tier": 3,
+          "aliases": [
+            "conference center",
+            "expo center"
+          ]
+        },
+        {
+          "name": "Car dealership",
+          "tier": 3,
+          "aliases": [
+            "dealership",
+            "auto dealership"
+          ]
+        },
+        {
+          "name": "Fast food restaurant",
+          "tier": 3,
+          "aliases": [
+            "fast food",
+            "drive-thru",
+            "drive-through restaurant"
+          ]
+        },
+        {
+          "name": "Mixed-use building",
+          "tier": 3,
+          "aliases": [
+            "mixed use",
+            "mixed-use development"
+          ]
+        },
+        {
+          "name": "Casino",
+          "tier": 3
+        },
+        {
+          "name": "Clinic",
+          "tier": 3,
+          "aliases": [
+            "urgent care",
+            "outpatient clinic",
+            "surgery center"
+          ]
+        },
+        {
+          "name": "Daycare center",
+          "tier": 3,
+          "aliases": [
+            "daycare",
+            "child care center"
+          ]
+        },
+        {
+          "name": "Recreation center",
+          "tier": 3,
+          "aliases": [
+            "rec center",
+            "community center"
+          ]
+        },
+        {
+          "name": "Post office",
+          "tier": 3
+        },
+        {
+          "name": "Barn",
+          "tier": 3,
+          "aliases": [
+            "pole barn"
+          ]
+        },
+        {
+          "name": "Metal building",
+          "tier": 3,
+          "aliases": [
+            "pre-engineered metal building",
+            "PEMB",
+            "steel building",
+            "pre-engineered building"
+          ]
+        },
+        {
+          "name": "Hangar",
+          "tier": 3,
+          "aliases": [
+            "aircraft hangar",
+            "airplane hangar"
+          ]
+        },
+        {
+          "name": "Power plant",
+          "tier": 3,
+          "aliases": [
+            "power station",
+            "generating station"
+          ]
+        },
+        {
+          "name": "Semiconductor fab",
+          "tier": 4,
+          "aliases": [
+            "fab",
+            "chip plant",
+            "semiconductor plant",
+            "chip fab",
+            "wafer fab"
+          ]
+        },
+        {
+          "name": "Pharmaceutical plant",
+          "tier": 4,
+          "aliases": [
+            "pharma plant",
+            "pharmaceutical facility"
+          ]
+        },
+        {
+          "name": "Cleanroom facility",
+          "tier": 4,
+          "aliases": [
+            "cleanroom"
+          ]
+        },
+        {
+          "name": "Natatorium",
+          "tier": 4,
+          "aliases": [
+            "indoor pool",
+            "aquatic center"
+          ]
+        },
+        {
+          "name": "Ice rink",
+          "tier": 4,
+          "aliases": [
+            "ice arena",
+            "hockey rink",
+            "skating rink"
+          ]
+        },
+        {
+          "name": "Greenhouse",
+          "tier": 4
+        },
+        {
+          "name": "Embassy",
+          "tier": 4,
+          "aliases": [
+            "consulate"
+          ]
+        },
+        {
+          "name": "Observatory",
+          "tier": 4
+        },
+        {
+          "name": "Bowling alley",
+          "tier": 4,
+          "aliases": [
+            "bowling center"
+          ]
+        },
+        {
+          "name": "Planetarium",
+          "tier": 5
+        },
+        {
+          "name": "Sound stage",
+          "tier": 5,
+          "aliases": [
+            "film studio"
+          ]
+        },
+        {
+          "name": "Crematorium",
+          "tier": 5,
+          "aliases": [
+            "crematory"
+          ]
+        },
+        {
+          "name": "Mausoleum",
+          "tier": 5
+        },
+        {
+          "name": "BSL-4 laboratory",
+          "tier": 5,
+          "aliases": [
+            "BSL-4 lab",
+            "biosafety level 4 lab",
+            "biocontainment lab"
+          ]
+        },
+        {
+          "name": "Lighthouse",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "cm-construction-acronym",
+      "topic": "construction-management",
+      "text": "Name an acronym or abbreviation you'd hear on a construction project",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "RFI",
+          "tier": 0,
+          "aliases": [
+            "request for information"
+          ]
+        },
+        {
+          "name": "CO",
+          "tier": 0,
+          "aliases": [
+            "change order",
+            "certificate of occupancy"
+          ],
+          "note": "Change order, or certificate of occupancy."
+        },
+        {
+          "name": "GC",
+          "tier": 0,
+          "aliases": [
+            "general contractor"
+          ]
+        },
+        {
+          "name": "PM",
+          "tier": 0,
+          "aliases": [
+            "project manager",
+            "project management"
+          ]
+        },
+        {
+          "name": "OSHA",
+          "tier": 0,
+          "aliases": [
+            "Occupational Safety and Health Administration"
+          ]
+        },
+        {
+          "name": "PPE",
+          "tier": 0,
+          "aliases": [
+            "personal protective equipment"
+          ]
+        },
+        {
+          "name": "CM",
+          "tier": 1,
+          "aliases": [
+            "construction manager",
+            "construction management"
+          ]
+        },
+        {
+          "name": "MEP",
+          "tier": 1,
+          "aliases": [
+            "mechanical electrical plumbing"
+          ]
+        },
+        {
+          "name": "BIM",
+          "tier": 1,
+          "aliases": [
+            "building information modeling",
+            "building information model"
+          ]
+        },
+        {
+          "name": "CPM",
+          "tier": 1,
+          "aliases": [
+            "critical path method"
+          ]
+        },
+        {
+          "name": "NTP",
+          "tier": 1,
+          "aliases": [
+            "notice to proceed"
+          ]
+        },
+        {
+          "name": "HVAC",
+          "tier": 1,
+          "aliases": [
+            "heating ventilation and air conditioning"
+          ]
+        },
+        {
+          "name": "QC",
+          "tier": 1,
+          "aliases": [
+            "quality control"
+          ]
+        },
+        {
+          "name": "QA",
+          "tier": 1,
+          "aliases": [
+            "quality assurance"
+          ]
+        },
+        {
+          "name": "QA/QC",
+          "tier": 1,
+          "aliases": [
+            "QAQC",
+            "quality assurance quality control"
+          ]
+        },
+        {
+          "name": "OC",
+          "tier": 2,
+          "aliases": [
+            "on center"
+          ]
+        },
+        {
+          "name": "SOV",
+          "tier": 2,
+          "aliases": [
+            "schedule of values"
+          ]
+        },
+        {
+          "name": "GMP",
+          "tier": 2,
+          "aliases": [
+            "guaranteed maximum price"
+          ]
+        },
+        {
+          "name": "OAC",
+          "tier": 2,
+          "aliases": [
+            "OAC meeting",
+            "owner architect contractor meeting"
+          ]
+        },
+        {
+          "name": "PO",
+          "tier": 2,
+          "aliases": [
+            "purchase order"
+          ]
+        },
+        {
+          "name": "LDs",
+          "tier": 2,
+          "aliases": [
+            "liquidated damages",
+            "LD"
+          ]
+        },
+        {
+          "name": "JHA",
+          "tier": 2,
+          "aliases": [
+            "job hazard analysis",
+            "JSA",
+            "job safety analysis"
+          ]
+        },
+        {
+          "name": "SDS",
+          "tier": 2,
+          "aliases": [
+            "safety data sheet",
+            "MSDS",
+            "material safety data sheet"
+          ]
+        },
+        {
+          "name": "CMU",
+          "tier": 2,
+          "aliases": [
+            "concrete masonry unit"
+          ]
+        },
+        {
+          "name": "DB",
+          "tier": 2,
+          "aliases": [
+            "design-build"
+          ]
+        },
+        {
+          "name": "DBB",
+          "tier": 2,
+          "aliases": [
+            "design-bid-build"
+          ]
+        },
+        {
+          "name": "CMAR",
+          "tier": 2,
+          "aliases": [
+            "construction manager at risk",
+            "CM at risk",
+            "CM@R"
+          ]
+        },
+        {
+          "name": "VE",
+          "tier": 2,
+          "aliases": [
+            "value engineering"
+          ]
+        },
+        {
+          "name": "O&M",
+          "tier": 2,
+          "aliases": [
+            "O&M manuals",
+            "operation and maintenance"
+          ]
+        },
+        {
+          "name": "SWPPP",
+          "tier": 2,
+          "aliases": [
+            "stormwater pollution prevention plan",
+            "swip",
+            "swppp plan"
+          ]
+        },
+        {
+          "name": "LEED",
+          "tier": 2,
+          "aliases": [
+            "Leadership in Energy and Environmental Design"
+          ]
+        },
+        {
+          "name": "AIA",
+          "tier": 2,
+          "aliases": [
+            "American Institute of Architects"
+          ]
+        },
+        {
+          "name": "ROW",
+          "tier": 2,
+          "aliases": [
+            "right-of-way",
+            "R/W"
+          ]
+        },
+        {
+          "name": "TYP",
+          "tier": 2,
+          "aliases": [
+            "typical"
+          ]
+        },
+        {
+          "name": "NIC",
+          "tier": 2,
+          "aliases": [
+            "not in contract"
+          ]
+        },
+        {
+          "name": "AHJ",
+          "tier": 3,
+          "aliases": [
+            "authority having jurisdiction"
+          ]
+        },
+        {
+          "name": "CCD",
+          "tier": 3,
+          "aliases": [
+            "construction change directive"
+          ]
+        },
+        {
+          "name": "ASI",
+          "tier": 3,
+          "aliases": [
+            "architect's supplemental instructions"
+          ]
+        },
+        {
+          "name": "PCO",
+          "tier": 3,
+          "aliases": [
+            "potential change order",
+            "pending change order"
+          ]
+        },
+        {
+          "name": "COR",
+          "tier": 3,
+          "aliases": [
+            "change order request"
+          ]
+        },
+        {
+          "name": "NCR",
+          "tier": 3,
+          "aliases": [
+            "nonconformance report"
+          ]
+        },
+        {
+          "name": "TI",
+          "tier": 3,
+          "aliases": [
+            "tenant improvement",
+            "TI work"
+          ]
+        },
+        {
+          "name": "EOR",
+          "tier": 3,
+          "aliases": [
+            "engineer of record"
+          ]
+        },
+        {
+          "name": "RFP",
+          "tier": 3,
+          "aliases": [
+            "request for proposal"
+          ]
+        },
+        {
+          "name": "RFQ",
+          "tier": 3,
+          "aliases": [
+            "request for qualifications",
+            "request for quote",
+            "request for quotation"
+          ]
+        },
+        {
+          "name": "IFC",
+          "tier": 3,
+          "aliases": [
+            "issued for construction",
+            "IFC drawings"
+          ]
+        },
+        {
+          "name": "DD",
+          "tier": 3,
+          "aliases": [
+            "design development"
+          ]
+        },
+        {
+          "name": "CDs",
+          "tier": 3,
+          "aliases": [
+            "construction documents",
+            "CD"
+          ]
+        },
+        {
+          "name": "SD",
+          "tier": 3,
+          "aliases": [
+            "schematic design"
+          ]
+        },
+        {
+          "name": "MOT",
+          "tier": 3,
+          "aliases": [
+            "maintenance of traffic"
+          ]
+        },
+        {
+          "name": "TCP",
+          "tier": 3,
+          "aliases": [
+            "traffic control plan"
+          ]
+        },
+        {
+          "name": "DBE",
+          "tier": 3,
+          "aliases": [
+            "disadvantaged business enterprise"
+          ]
+        },
+        {
+          "name": "WBS",
+          "tier": 3,
+          "aliases": [
+            "work breakdown structure"
+          ]
+        },
+        {
+          "name": "LOI",
+          "tier": 3,
+          "aliases": [
+            "letter of intent"
+          ]
+        },
+        {
+          "name": "CSI",
+          "tier": 3,
+          "aliases": [
+            "Construction Specifications Institute"
+          ]
+        },
+        {
+          "name": "TCO",
+          "tier": 3,
+          "aliases": [
+            "temporary certificate of occupancy"
+          ]
+        },
+        {
+          "name": "VDC",
+          "tier": 3,
+          "aliases": [
+            "virtual design and construction"
+          ]
+        },
+        {
+          "name": "AFF",
+          "tier": 3,
+          "aliases": [
+            "above finished floor"
+          ]
+        },
+        {
+          "name": "UNO",
+          "tier": 3,
+          "aliases": [
+            "unless noted otherwise"
+          ]
+        },
+        {
+          "name": "T&M",
+          "tier": 3,
+          "aliases": [
+            "time and materials"
+          ]
+        },
+        {
+          "name": "EMR",
+          "tier": 4,
+          "aliases": [
+            "experience modification rate",
+            "mod rate",
+            "experience mod"
+          ]
+        },
+        {
+          "name": "TRIR",
+          "tier": 4,
+          "aliases": [
+            "total recordable incident rate",
+            "recordable incident rate"
+          ]
+        },
+        {
+          "name": "GWB",
+          "tier": 4,
+          "aliases": [
+            "gypsum wall board",
+            "gypsum board"
+          ]
+        },
+        {
+          "name": "ACT",
+          "tier": 4,
+          "aliases": [
+            "acoustical ceiling tile",
+            "acoustic ceiling tile"
+          ]
+        },
+        {
+          "name": "VCT",
+          "tier": 4,
+          "aliases": [
+            "vinyl composition tile"
+          ]
+        },
+        {
+          "name": "FF&E",
+          "tier": 4,
+          "aliases": [
+            "furniture fixtures and equipment"
+          ]
+        },
+        {
+          "name": "TOS",
+          "tier": 4,
+          "aliases": [
+            "top of steel"
+          ]
+        },
+        {
+          "name": "TOC",
+          "tier": 4,
+          "aliases": [
+            "top of concrete"
+          ]
+        },
+        {
+          "name": "LOTO",
+          "tier": 4,
+          "aliases": [
+            "lockout tagout",
+            "lockout/tagout"
+          ]
+        },
+        {
+          "name": "MBE",
+          "tier": 4,
+          "aliases": [
+            "minority business enterprise"
+          ]
+        },
+        {
+          "name": "PEMB",
+          "tier": 4,
+          "aliases": [
+            "pre-engineered metal building"
+          ]
+        },
+        {
+          "name": "SIP",
+          "tier": 4,
+          "aliases": [
+            "structural insulated panel"
+          ]
+        },
+        {
+          "name": "EIFS",
+          "tier": 4,
+          "aliases": [
+            "exterior insulation and finish system"
+          ]
+        },
+        {
+          "name": "AWP",
+          "tier": 4,
+          "aliases": [
+            "advanced work packaging"
+          ]
+        },
+        {
+          "name": "OCIP",
+          "tier": 5,
+          "aliases": [
+            "owner controlled insurance program"
+          ]
+        },
+        {
+          "name": "CCIP",
+          "tier": 5,
+          "aliases": [
+            "contractor controlled insurance program"
+          ]
+        },
+        {
+          "name": "OFCI",
+          "tier": 5,
+          "aliases": [
+            "owner furnished contractor installed"
+          ]
+        },
+        {
+          "name": "CFCI",
+          "tier": 5,
+          "aliases": [
+            "contractor furnished contractor installed"
+          ]
+        },
+        {
+          "name": "OFOI",
+          "tier": 5,
+          "aliases": [
+            "owner furnished owner installed"
+          ]
+        },
+        {
+          "name": "NFC",
+          "tier": 5,
+          "aliases": [
+            "not for construction"
+          ]
+        },
+        {
+          "name": "EJ",
+          "tier": 4,
+          "aliases": [
+            "expansion joint"
+          ]
+        },
+        {
+          "name": "SF",
+          "tier": 1,
+          "aliases": [
+            "square feet",
+            "square foot",
+            "sq ft"
+          ]
+        },
+        {
+          "name": "CY",
+          "tier": 1,
+          "aliases": [
+            "cubic yards",
+            "yards"
+          ]
+        },
+        {
+          "name": "PE",
+          "tier": 1,
+          "aliases": [
+            "professional engineer"
+          ]
+        },
+        {
+          "name": "DOT",
+          "tier": 1,
+          "aliases": [
+            "department of transportation"
+          ]
+        },
+        {
+          "name": "LF",
+          "tier": 2,
+          "aliases": [
+            "linear feet",
+            "linear foot",
+            "lineal feet"
+          ]
+        },
+        {
+          "name": "LS",
+          "tier": 2,
+          "aliases": [
+            "lump sum"
+          ]
+        },
+        {
+          "name": "ADA",
+          "tier": 2,
+          "aliases": [
+            "Americans with Disabilities Act"
+          ]
+        },
+        {
+          "name": "IBC",
+          "tier": 2,
+          "aliases": [
+            "International Building Code"
+          ]
+        },
+        {
+          "name": "ASTM",
+          "tier": 2,
+          "aliases": [
+            "ASTM International"
+          ]
+        },
+        {
+          "name": "PVC",
+          "tier": 2,
+          "aliases": [
+            "polyvinyl chloride",
+            "PVC pipe"
+          ]
+        },
+        {
+          "name": "SY",
+          "tier": 2,
+          "aliases": [
+            "square yards"
+          ]
+        },
+        {
+          "name": "GFCI",
+          "tier": 3,
+          "aliases": [
+            "ground fault circuit interrupter",
+            "GFI"
+          ]
+        },
+        {
+          "name": "HMA",
+          "tier": 3,
+          "aliases": [
+            "hot mix asphalt"
+          ]
+        },
+        {
+          "name": "PCC",
+          "tier": 3,
+          "aliases": [
+            "portland cement concrete"
+          ]
+        },
+        {
+          "name": "RCP",
+          "tier": 3,
+          "aliases": [
+            "reinforced concrete pipe"
+          ]
+        },
+        {
+          "name": "HDPE",
+          "tier": 3,
+          "aliases": [
+            "high-density polyethylene",
+            "HDPE pipe"
+          ]
+        },
+        {
+          "name": "SOG",
+          "tier": 3,
+          "aliases": [
+            "slab on grade"
+          ]
+        },
+        {
+          "name": "OSB",
+          "tier": 3,
+          "aliases": [
+            "oriented strand board"
+          ]
+        },
+        {
+          "name": "PT",
+          "tier": 3,
+          "aliases": [
+            "post-tensioned",
+            "post-tensioning"
+          ]
+        },
+        {
+          "name": "NFPA",
+          "tier": 3,
+          "aliases": [
+            "National Fire Protection Association"
+          ]
+        },
+        {
+          "name": "TBM",
+          "tier": 3,
+          "aliases": [
+            "tunnel boring machine"
+          ]
+        },
+        {
+          "name": "MSE",
+          "tier": 4,
+          "aliases": [
+            "mechanically stabilized earth",
+            "MSE wall"
+          ]
+        },
+        {
+          "name": "DIP",
+          "tier": 4,
+          "aliases": [
+            "ductile iron pipe"
+          ]
+        },
+        {
+          "name": "WWF",
+          "tier": 4,
+          "aliases": [
+            "welded wire fabric",
+            "welded wire reinforcement",
+            "WWR"
+          ]
+        },
+        {
+          "name": "LVL",
+          "tier": 4,
+          "aliases": [
+            "laminated veneer lumber"
+          ]
+        },
+        {
+          "name": "CLT",
+          "tier": 4,
+          "aliases": [
+            "cross-laminated timber"
+          ]
+        },
+        {
+          "name": "NTE",
+          "tier": 4,
+          "aliases": [
+            "not to exceed"
+          ]
+        },
+        {
+          "name": "NOC",
+          "tier": 4,
+          "aliases": [
+            "notice of completion"
+          ]
+        },
+        {
+          "name": "SSSP",
+          "tier": 4,
+          "aliases": [
+            "site-specific safety plan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-project-manager-duty",
+      "topic": "construction-management",
+      "text": "Name a responsibility of a construction project manager",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Scheduling",
+          "tier": 0,
+          "aliases": [
+            "schedule",
+            "managing the schedule",
+            "project schedule",
+            "schedule management"
+          ]
+        },
+        {
+          "name": "Budgeting",
+          "tier": 0,
+          "aliases": [
+            "budget",
+            "managing the budget",
+            "budget management"
+          ]
+        },
+        {
+          "name": "Communication",
+          "tier": 0,
+          "aliases": [
+            "communicating",
+            "client communication"
+          ]
+        },
+        {
+          "name": "Managing subcontractors",
+          "tier": 0,
+          "aliases": [
+            "subcontractors",
+            "subs",
+            "subcontractor management",
+            "managing subs",
+            "subcontractor coordination"
+          ]
+        },
+        {
+          "name": "Cost control",
+          "tier": 0,
+          "aliases": [
+            "controlling costs",
+            "cost management",
+            "job costing",
+            "cost tracking"
+          ]
+        },
+        {
+          "name": "Safety",
+          "tier": 0,
+          "aliases": [
+            "jobsite safety",
+            "site safety",
+            "safety management"
+          ]
+        },
+        {
+          "name": "Procurement",
+          "tier": 1,
+          "aliases": [
+            "purchasing",
+            "ordering materials",
+            "material procurement"
+          ]
+        },
+        {
+          "name": "Change orders",
+          "tier": 1,
+          "aliases": [
+            "change management",
+            "managing change orders",
+            "change order management"
+          ]
+        },
+        {
+          "name": "RFIs",
+          "tier": 1,
+          "aliases": [
+            "RFI",
+            "requests for information",
+            "RFI management"
+          ]
+        },
+        {
+          "name": "Submittals",
+          "tier": 1,
+          "aliases": [
+            "submittal review",
+            "submittal management"
+          ]
+        },
+        {
+          "name": "Quality control",
+          "tier": 1,
+          "aliases": [
+            "quality",
+            "QC",
+            "quality management",
+            "quality assurance",
+            "QA/QC"
+          ]
+        },
+        {
+          "name": "Meetings",
+          "tier": 1,
+          "aliases": [
+            "running meetings",
+            "project meetings",
+            "OAC meetings",
+            "meeting minutes"
+          ]
+        },
+        {
+          "name": "Pay applications",
+          "tier": 1,
+          "aliases": [
+            "pay apps",
+            "billing",
+            "progress billing",
+            "invoicing",
+            "monthly billing"
+          ]
+        },
+        {
+          "name": "Client relations",
+          "tier": 1,
+          "aliases": [
+            "owner relations",
+            "client management",
+            "keeping the owner happy",
+            "customer service",
+            "relationship with the owner"
+          ]
+        },
+        {
+          "name": "Estimating",
+          "tier": 1,
+          "aliases": [
+            "estimates",
+            "cost estimating",
+            "pricing"
+          ]
+        },
+        {
+          "name": "Documentation",
+          "tier": 1,
+          "aliases": [
+            "record keeping",
+            "documenting",
+            "paperwork"
+          ]
+        },
+        {
+          "name": "Risk management",
+          "tier": 1,
+          "aliases": [
+            "managing risk",
+            "risk"
+          ]
+        },
+        {
+          "name": "Contract administration",
+          "tier": 1,
+          "aliases": [
+            "contract management",
+            "contracts",
+            "managing the contract"
+          ]
+        },
+        {
+          "name": "Buyout",
+          "tier": 2,
+          "aliases": [
+            "subcontract buyout",
+            "buying out the job",
+            "buying out subcontracts",
+            "awarding subcontracts",
+            "hiring subcontractors"
+          ]
+        },
+        {
+          "name": "Permits",
+          "tier": 2,
+          "aliases": [
+            "permitting",
+            "pulling permits"
+          ]
+        },
+        {
+          "name": "Coordination",
+          "tier": 2,
+          "aliases": [
+            "coordinating trades",
+            "trade coordination",
+            "coordinating"
+          ]
+        },
+        {
+          "name": "Closeout",
+          "tier": 2,
+          "aliases": [
+            "project closeout",
+            "closing out the job"
+          ]
+        },
+        {
+          "name": "Forecasting",
+          "tier": 2,
+          "aliases": [
+            "cost forecasting",
+            "cost to complete",
+            "estimate at completion",
+            "cost projections"
+          ]
+        },
+        {
+          "name": "Reporting",
+          "tier": 2,
+          "aliases": [
+            "progress reports",
+            "owner reports",
+            "project reports",
+            "monthly reports"
+          ]
+        },
+        {
+          "name": "Negotiation",
+          "tier": 2,
+          "aliases": [
+            "negotiating"
+          ]
+        },
+        {
+          "name": "Problem solving",
+          "tier": 2,
+          "aliases": [
+            "solving problems",
+            "troubleshooting"
+          ]
+        },
+        {
+          "name": "Staffing",
+          "tier": 2,
+          "aliases": [
+            "managing staff",
+            "managing people",
+            "team management",
+            "hiring"
+          ]
+        },
+        {
+          "name": "Cash flow management",
+          "tier": 2,
+          "aliases": [
+            "cash flow"
+          ]
+        },
+        {
+          "name": "Scheduling inspections",
+          "tier": 2,
+          "aliases": [
+            "inspections",
+            "coordinating inspections"
+          ]
+        },
+        {
+          "name": "Punch list",
+          "tier": 2,
+          "aliases": [
+            "managing the punch list"
+          ]
+        },
+        {
+          "name": "Schedule updates",
+          "tier": 2,
+          "aliases": [
+            "updating the schedule",
+            "look-ahead schedules",
+            "3-week look-ahead"
+          ]
+        },
+        {
+          "name": "Leadership",
+          "tier": 2,
+          "aliases": [
+            "leading the team"
+          ]
+        },
+        {
+          "name": "Claims management",
+          "tier": 3,
+          "aliases": [
+            "claims",
+            "managing claims"
+          ]
+        },
+        {
+          "name": "Value engineering",
+          "tier": 3,
+          "aliases": [
+            "VE"
+          ]
+        },
+        {
+          "name": "Constructability review",
+          "tier": 3,
+          "aliases": [
+            "constructability"
+          ]
+        },
+        {
+          "name": "Preconstruction",
+          "tier": 3,
+          "aliases": [
+            "precon",
+            "pre-construction planning"
+          ]
+        },
+        {
+          "name": "Lien waivers",
+          "tier": 3,
+          "aliases": [
+            "collecting lien waivers"
+          ]
+        },
+        {
+          "name": "Certificates of insurance",
+          "tier": 3,
+          "aliases": [
+            "insurance certificates",
+            "COIs",
+            "COI",
+            "tracking insurance"
+          ]
+        },
+        {
+          "name": "Labor productivity tracking",
+          "tier": 3,
+          "aliases": [
+            "productivity tracking",
+            "tracking productivity",
+            "productivity"
+          ]
+        },
+        {
+          "name": "Monthly cost report",
+          "tier": 3,
+          "aliases": [
+            "cost reports",
+            "job cost report"
+          ]
+        },
+        {
+          "name": "Owner change requests",
+          "tier": 3,
+          "aliases": [
+            "owner requests"
+          ]
+        },
+        {
+          "name": "Site logistics planning",
+          "tier": 3,
+          "aliases": [
+            "site logistics",
+            "logistics",
+            "logistics plan"
+          ]
+        },
+        {
+          "name": "Delay notices",
+          "tier": 3,
+          "aliases": [
+            "notice of delay",
+            "contractual notices",
+            "notice letters"
+          ]
+        },
+        {
+          "name": "Commissioning coordination",
+          "tier": 4,
+          "aliases": [
+            "commissioning",
+            "Cx"
+          ]
+        },
+        {
+          "name": "Warranty management",
+          "tier": 4,
+          "aliases": [
+            "warranties",
+            "warranty items"
+          ]
+        },
+        {
+          "name": "Earned value tracking",
+          "tier": 4,
+          "aliases": [
+            "earned value",
+            "earned value management",
+            "EVM"
+          ]
+        },
+        {
+          "name": "Retainage tracking",
+          "tier": 4,
+          "aliases": [
+            "retainage",
+            "retention"
+          ]
+        },
+        {
+          "name": "Certified payroll",
+          "tier": 4,
+          "aliases": [
+            "prevailing wage compliance",
+            "Davis-Bacon compliance",
+            "payroll compliance"
+          ]
+        },
+        {
+          "name": "Delay analysis",
+          "tier": 4,
+          "aliases": [
+            "time impact analysis",
+            "TIA"
+          ]
+        },
+        {
+          "name": "Schedule of values",
+          "tier": 4,
+          "aliases": [
+            "SOV"
+          ]
+        },
+        {
+          "name": "Lessons learned",
+          "tier": 4
+        },
+        {
+          "name": "DBE compliance",
+          "tier": 5,
+          "aliases": [
+            "DBE tracking",
+            "MBE/WBE compliance",
+            "disadvantaged business enterprise compliance"
+          ]
+        },
+        {
+          "name": "Back-charges",
+          "tier": 5
+        },
+        {
+          "name": "Builder's risk claims",
+          "tier": 5
+        },
+        {
+          "name": "Bond and surety coordination",
+          "tier": 5,
+          "aliases": [
+            "surety",
+            "bonding",
+            "consent of surety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-daily-report-entry",
+      "topic": "construction-management",
+      "text": "Name something recorded on a construction daily report",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Weather",
+          "tier": 0,
+          "aliases": [
+            "weather conditions",
+            "weather report"
+          ]
+        },
+        {
+          "name": "Manpower",
+          "tier": 0,
+          "aliases": [
+            "headcount",
+            "crew size",
+            "workers on site",
+            "labor",
+            "number of workers",
+            "workforce",
+            "crew count",
+            "labor count"
+          ]
+        },
+        {
+          "name": "Work performed",
+          "tier": 0,
+          "aliases": [
+            "work completed",
+            "work done",
+            "activities",
+            "work activities",
+            "daily activities",
+            "tasks completed"
+          ]
+        },
+        {
+          "name": "Equipment on site",
+          "tier": 0,
+          "aliases": [
+            "equipment",
+            "equipment used",
+            "equipment list"
+          ]
+        },
+        {
+          "name": "Deliveries",
+          "tier": 0,
+          "aliases": [
+            "material deliveries",
+            "materials received",
+            "deliveries received"
+          ]
+        },
+        {
+          "name": "Visitors",
+          "tier": 0,
+          "aliases": [
+            "visitor log",
+            "site visitors"
+          ]
+        },
+        {
+          "name": "Temperature",
+          "tier": 1,
+          "aliases": [
+            "temp",
+            "high and low temperature",
+            "air temperature"
+          ]
+        },
+        {
+          "name": "Delays",
+          "tier": 1,
+          "aliases": [
+            "weather delays",
+            "lost time",
+            "downtime"
+          ]
+        },
+        {
+          "name": "Safety incidents",
+          "tier": 1,
+          "aliases": [
+            "accidents",
+            "injuries",
+            "incidents",
+            "safety issues"
+          ]
+        },
+        {
+          "name": "Inspections",
+          "tier": 1,
+          "aliases": [
+            "inspector visits",
+            "inspection results"
+          ]
+        },
+        {
+          "name": "Hours worked",
+          "tier": 1,
+          "aliases": [
+            "labor hours",
+            "man-hours",
+            "work hours",
+            "hours"
+          ]
+        },
+        {
+          "name": "Subcontractors on site",
+          "tier": 1,
+          "aliases": [
+            "subcontractors",
+            "subs on site",
+            "trades on site",
+            "subcontractor crews"
+          ]
+        },
+        {
+          "name": "Date",
+          "tier": 1,
+          "aliases": [
+            "date and day",
+            "day of the week"
+          ]
+        },
+        {
+          "name": "Photos",
+          "tier": 1,
+          "aliases": [
+            "photographs",
+            "site photos",
+            "progress photos",
+            "pictures"
+          ]
+        },
+        {
+          "name": "Precipitation",
+          "tier": 2,
+          "aliases": [
+            "rain",
+            "rainfall",
+            "snow",
+            "snowfall",
+            "rain amount"
+          ]
+        },
+        {
+          "name": "Problems encountered",
+          "tier": 2,
+          "aliases": [
+            "issues",
+            "problems",
+            "site issues",
+            "job issues",
+            "open issues"
+          ]
+        },
+        {
+          "name": "Tests performed",
+          "tier": 2,
+          "aliases": [
+            "testing",
+            "material testing",
+            "tests",
+            "test results"
+          ]
+        },
+        {
+          "name": "Near misses",
+          "tier": 2
+        },
+        {
+          "name": "Toolbox talk",
+          "tier": 2,
+          "aliases": [
+            "safety meeting",
+            "tailgate meeting"
+          ]
+        },
+        {
+          "name": "Meetings held",
+          "tier": 2,
+          "aliases": [
+            "meetings",
+            "meeting notes"
+          ]
+        },
+        {
+          "name": "Owner directives",
+          "tier": 2,
+          "aliases": [
+            "verbal instructions",
+            "directives",
+            "instructions from owner",
+            "owner instructions",
+            "field directives"
+          ]
+        },
+        {
+          "name": "Quantities installed",
+          "tier": 2,
+          "aliases": [
+            "quantities",
+            "production",
+            "installed quantities"
+          ]
+        },
+        {
+          "name": "Location of work",
+          "tier": 2,
+          "aliases": [
+            "work location",
+            "work areas",
+            "areas worked"
+          ]
+        },
+        {
+          "name": "Signature",
+          "tier": 2,
+          "aliases": [
+            "superintendent signature",
+            "signed by superintendent",
+            "sign-off"
+          ]
+        },
+        {
+          "name": "Wind",
+          "tier": 2,
+          "aliases": [
+            "wind speed",
+            "wind conditions",
+            "wind gusts",
+            "high winds"
+          ]
+        },
+        {
+          "name": "Site conditions",
+          "tier": 2,
+          "aliases": [
+            "ground conditions",
+            "jobsite conditions",
+            "field conditions"
+          ]
+        },
+        {
+          "name": "Extra work",
+          "tier": 3,
+          "aliases": [
+            "T&M work",
+            "time and materials work",
+            "force account work",
+            "extra work orders"
+          ]
+        },
+        {
+          "name": "Work stoppage",
+          "tier": 3,
+          "aliases": [
+            "stoppages",
+            "work stopped",
+            "stop work",
+            "shutdown"
+          ]
+        },
+        {
+          "name": "Concrete pours",
+          "tier": 3,
+          "aliases": [
+            "concrete poured",
+            "pours",
+            "concrete placement",
+            "yards poured"
+          ]
+        },
+        {
+          "name": "Equipment breakdowns",
+          "tier": 3,
+          "aliases": [
+            "breakdowns",
+            "equipment downtime",
+            "equipment repairs"
+          ]
+        },
+        {
+          "name": "Utility strikes",
+          "tier": 3,
+          "aliases": [
+            "utility hits",
+            "line strike"
+          ]
+        },
+        {
+          "name": "RFIs issued",
+          "tier": 3,
+          "aliases": [
+            "RFIs",
+            "RFI",
+            "open RFIs"
+          ]
+        },
+        {
+          "name": "Schedule status",
+          "tier": 3,
+          "aliases": [
+            "schedule",
+            "percent complete",
+            "progress"
+          ]
+        },
+        {
+          "name": "Idle equipment",
+          "tier": 3,
+          "aliases": [
+            "equipment idle time",
+            "standby equipment",
+            "equipment standby"
+          ]
+        },
+        {
+          "name": "Changed conditions",
+          "tier": 3,
+          "aliases": [
+            "differing site conditions",
+            "unforeseen conditions"
+          ]
+        },
+        {
+          "name": "Superintendent name",
+          "tier": 3,
+          "aliases": [
+            "prepared by",
+            "foreman name",
+            "foreman"
+          ]
+        },
+        {
+          "name": "Project name",
+          "tier": 3,
+          "aliases": [
+            "job name",
+            "job number",
+            "project number"
+          ]
+        },
+        {
+          "name": "Equipment hours",
+          "tier": 4,
+          "aliases": [
+            "hour meter readings",
+            "equipment meter hours",
+            "machine hours"
+          ]
+        },
+        {
+          "name": "Humidity",
+          "tier": 4,
+          "aliases": [
+            "relative humidity"
+          ]
+        },
+        {
+          "name": "Erosion control condition",
+          "tier": 4,
+          "aliases": [
+            "erosion control",
+            "SWPPP",
+            "silt fence condition",
+            "stormwater controls"
+          ]
+        },
+        {
+          "name": "Dust control",
+          "tier": 4,
+          "aliases": [
+            "dust",
+            "water truck"
+          ]
+        },
+        {
+          "name": "Traffic control",
+          "tier": 4,
+          "aliases": [
+            "traffic control setup",
+            "lane closures",
+            "MOT"
+          ]
+        },
+        {
+          "name": "Cylinders cast",
+          "tier": 4,
+          "aliases": [
+            "concrete cylinders",
+            "test cylinders",
+            "cylinders"
+          ]
+        },
+        {
+          "name": "Ground temperature",
+          "tier": 4,
+          "aliases": [
+            "frost",
+            "frozen ground",
+            "frost depth"
+          ]
+        },
+        {
+          "name": "Batch tickets",
+          "tier": 5,
+          "aliases": [
+            "concrete tickets",
+            "delivery tickets",
+            "truck tickets",
+            "load tickets"
+          ]
+        },
+        {
+          "name": "River stage",
+          "tier": 5,
+          "aliases": [
+            "water level",
+            "tide",
+            "tide level",
+            "river level"
+          ]
+        },
+        {
+          "name": "Dewatering pump readings",
+          "tier": 5,
+          "aliases": [
+            "dewatering",
+            "pumping",
+            "pump hours"
           ]
         }
       ]

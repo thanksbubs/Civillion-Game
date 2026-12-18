@@ -106,3 +106,44 @@ Skeptical-PE pass on the 4 round-2 prompts in content/drafts/hydrology-water-res
   - Kept Fragipan [T5]: a dense restrictive subsoil layer that perches water and limits infiltration (NRCS assigns such soils to wetter hydrologic soil groups). Added a note saying so.
   - Renamed "Caliche" to "Hardpan" (aliases caliche, duripan, claypan, restrictive layer): claypan is not caliche, and hardpan is the general term.
 - hyd-design-data-sources: 0 cuts, 0 retiers, 0 added. Verified that the National Water Prediction Service (water.noaa.gov) replaced AHPS on March 27, 2024 (NWS: https://www.weather.gov/news/241101-national-water-prediction ; Drought.gov NWPS page). Added a note: "Replaced AHPS (water.weather.gov) at water.noaa.gov in March 2024." HEC-RAS and HEC-HMS intentionally do not score: they are models, not design-data sources.
+
+## Review: round 3 additions (2026-12-18)
+Skeptical-PE pass on the 4 round-3 draft prompts in content/drafts/hydrology-water-resources.json and on every answer and alias added to existing prompts in content/topics/hydrology-water-resources.json (`git diff`). Checks after edits: `content:drafts check --topic hydrology-water-resources` 0 errors, `content:validate` 0 errors, `content:sweep` 0 flagged, sweep test green.
+
+Counts: 4 draft prompts reviewed (1 cut, 2 reworked, 1 kept); ~250 added answers/aliases on 29 existing prompts reviewed; 1 answer cut; 22 aliases cut; 0 retiers; 1 note fixed.
+
+Existing prompts (added content only):
+- hyd-water-well-types-parts: cut Wishing well [T4] (decorative, not a water-supply well); cut "pump wire"/"pump cable" on Pump control box (different parts).
+- hyd-stormwater-bmps: cut "pond" on Detention pond (also means a wet/retention pond); cut "green infrastructure", "GI", "GSI", "green stormwater infrastructure" on Low impact development (echo the prompt's own words).
+- hyd-precipitation-measurement: cut "areal average" and "areal average precipitation" on Arithmetic mean method (Thiessen and isohyetal also give an areal average).
+- hyd-watershed-characteristics: Texture ratio note no longer credits Horton (attribution unverified); now just defines it.
+- hyd-groundwater-wells: cut "u" on Well function (u is the argument, not W(u)); cut "Kh" and "Kv" on Anisotropy (each is a conductivity; "Kh/Kv" kept).
+- hyd-modeling-software: cut "Innovyze" on InfoWorks ICM (vendor of InfoSWMM, InfoWater and InfoSewer too).
+- hyd-storm-drain-terms: cut "backflow preventer" on Flap gate (a plumbing cross-connection device); cut "backfill"/"trench backfill" on Pipe bedding (different zone of the trench); cut "oil water separator" on Hydrodynamic separator (a different device).
+- hyd-levee-parts-failures: cut "key trench"/"cutoff trench" on Inspection trench (a cutoff is a seepage barrier; Cutoff wall already owns slurry trench).
+- hyd-flood-causes-besides-rain: cut "fire hydrant" on Water main break.
+- Verified and kept: Coastal A Zone 1.5-3 ft waves and LiMWA; Dickens (A^3/4), Ryves (A^2/3), Inglis formulas; HMR 51/52; HYDRO-35 (1977); Thornthwaite's contingent drought; flood dates (St. Patrick's Day 1936, Kerala 2018, Mumbai 2005, Henan 2021, Edenville 2020, Laurel Run 1977).
+
+Drafts:
+- hyd-water-conservation: cut. It duplicated the environmental draft env-water-conservation ("Name a way to conserve water at home or in a city"), sharing nearly all answers.
+- hyd-famous-rivers → hyd-engineered-rivers, "Name a river that engineers have dammed, leveed or diverted". "Name a famous river" was general geography with no engineering angle. Cut rivers with no main-stem dam, levee system or diversion: Amazon, Mackenzie, Orinoco, Irrawaddy, Lena, Amur, Okavango, Fraser, Limpopo, Shatt al-Arab, Rio de la Plata. Added Feather, Salt, Owens [T4], Chagres, Truckee [T5] with notes, plus notes on the main dams for several others.
+- hyd-famous-lakes-reservoirs → hyd-famous-reservoirs, "Name a reservoir or a lake created by a dam". The lake list was mostly natural-lake trivia (Loch Ness, Crater Lake, pink lakes). Rebuilt as 63 reservoirs, each with its dam/river note (Mead, Powell, Lanier, Shasta, Nasser, Kariba, Volta, Quabbin, Gatun, NYC and Boston supply reservoirs, TVA and Missouri mainstem lakes, international giants).
+- hyd-weather-instruments: kept (precipitation, evaporation and snow data feed hydrologic design). Cut "snow board" on Snow stake (a separate instrument for new snowfall) and "AWOS" on ASOS (a separate FAA system).
+
+## Verification: hyd-engineered-rivers and hyd-famous-reservoirs (2026-12-18)
+Independent skeptical-PE check of the two rebuilt round-3 drafts. Every answer was checked as real, as fitting the prompt (a main-stem dam, levee system or diversion for rivers; a reservoir made by a dam, not a natural lake), and for the dam/river names in its note. Uncertain items were checked on en.wikipedia.org (Cuyahoga River, Kuybyshev Reservoir, Lake Kariba, Kielder Water, Wachusett Dam, Inga dams, Menindee Lakes, Theodore Roosevelt Lake). Checks after edits: `content:drafts check --topic hydrology-water-resources` 0 errors (no near-duplicate of an existing prompt), `content:sweep` 0 flagged.
+
+Counts: 134 answers checked (71 rivers, 63 reservoirs); 0 cut; 1 retier; 4 notes fixed or added on rivers, 2 on reservoirs.
+
+- hyd-engineered-rivers:
+  - Cuyahoga River note fixed: it only cited the 1969 fire, which says nothing about engineering. Now names the dredged Cleveland ship channel and the Gorge Dam at Cuyahoga Falls (removal funded 2023, per Wikipedia).
+  - Red River note fixed: the name covers two rivers and the note only described one. Now names both the Red River Floodway (Red River of the North, Winnipeg) and Denison Dam (southern Red River, Lake Texoma); either is a valid answer.
+  - Darling River retiered 5 → 4: the Darling is the Murray's main tributary and the Menindee Lakes weirs are well known; it is no deeper than the Gila or Klamath [T4]. Tier 5 keeps Chagres and Truckee.
+  - Yukon River note added (Whitehorse Rapids Dam / Schwatka Lake) and Congo River note added (the Inga dams divert part of its flow at Inga Falls): without notes neither reads as an engineered river.
+  - Delaware kept: the main stem is undammed, but the D&R Canal feeder takes water from it and NYC's Cannonsville and Pepacton reservoirs sit on its headwater branches; the existing note says so.
+  - Verified and kept: Klamath (2023–2024 removals, largest in US history), Elwha (Elwha and Glines Canyon dams removed 2011–2014), Kissimmee (C-38, 1960s), Chicago River (reversed 1900), Atchafalaya (Old River Control Structure), Owens (LA Aqueduct 1913), Salt (Roosevelt Dam), Truckee (Derby Dam, Newlands Project), Chagres (Gatun Dam).
+- hyd-famous-reservoirs:
+  - Lake Kariba note: "largest reservoir by volume" → "largest artificial reservoir by volume" (Wikipedia's wording; natural lakes hold more).
+  - Three Gorges Reservoir: added note "Three Gorges Dam, Yangtze." (every other answer names its dam).
+  - All 63 are dam-made reservoirs; none is a natural lake. Verified and kept: Kuybyshev (largest reservoir in Europe by area), Kielder (largest UK reservoir by capacity), Wachusett (completed 1905), Lake Volta (largest by area), Oroville (tallest US dam), Norris (TVA's first dam), Manicouagan (impact crater).
+  - Kept "Roosevelt Lake" on Franklin D. Roosevelt Lake although Theodore Roosevelt Lake (Roosevelt Dam, Salt River) shares the name: both are dam-made, so the input is a correct answer either way.

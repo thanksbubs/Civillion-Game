@@ -101,3 +101,21 @@ Reviewed 15 added answers, 71 added aliases and 26 retiers (Point cloud and Grou
 - sur-famous-map-mapping-project: 3 cuts / 1 retier / 0 added. Owner's ruling: cut Marauder's Map, Map of Middle-earth, Treasure Island map (fictional). Reworded the prompt to "Name a famous real map, atlas or mapping project". Retier: Ordnance Survey T1 to T2 (less familiar to a US audience). Alias: USGS, USGS maps on USGS topographic maps. Checked the notes: Mitchell Map (John Mitchell, 1755, used in the 1783 Treaty of Paris negotiations) is correct. Vinland Map (Yale announced in 2021 that ink analysis showed it is a forgery) is correct. Lewis Evans (1755), Fry-Jefferson (1751), Waldseemüller (1507), Clark (1814) are also correct.
 - sur-cogo-computation: 2 cuts / 0 retiers / 1 added. Cut Intersection of two curves (the same routine as Distance-distance intersection; its aliases moved there) and Spiral-curve-spiral (the same as Spiral curve calculation; SCS and spiraled curve moved there). Moved "reverse curve" off Compound curve (a different curve) and added Reverse curve (T4). Judged bare "leveling" scoring Trigonometric leveling (T3) acceptable: trig leveling (elevation from zenith angle and slope distance) is the one leveling computation a COGO/data-collector routine does. "differential leveling" correctly scores nothing.
 - sur-agency-org-credential: 6 cuts / 0 retiers / 0 added. The prompt says "US", so cut FIG, IHO, ISPRS, IAG (all international). Cut Trig-Star (a contest, not an agency, organization or credential) and Certified Floodplain Manager (an ASFPM floodplain credential, not surveying). Checked: Certified Hydrographer is the THSOA/NSPS hydrographer certification program; it stays T5.
+
+## Review: round 3 additions (2026-12-18)
+
+Reviewed 4 new draft prompts (3 kept, 1 cut) and the additions to 6 existing prompts (7 added answers, ~15 added aliases). 2 answers cut, 0 retiers, 7 aliases cut, 1 answer split out, 1 answer renamed, 1 sweep allow-list entry resolved.
+
+Existing prompts (content/topics/surveying.json):
+- sur-datums, "Geoid": cut again. A geoid model (GEOID18) is a reference surface used with a vertical datum, not a datum. Same ruling as the obvious-answer pass review.
+- sur-area-volume, "Mass diagram": cut again. It plots cumulative earthwork for haul analysis; it does not compute area or volume. Same ruling as the earlier review.
+- sur-instruments, "Machete" aliases "brush axe", "bush axe" and "Hatchet" alias "bush hook": cut; a brush axe (bush hook) is a different clearing tool. Added "Brush axe" (T3; bush axe, bush hook, brush hook).
+- Checked and kept: Hammer, Survey nails (PK/mag nails), Hatchet, Two-way radio (voice radio; the T4 "Radio" is the data radio), prisim/prizm, laptop on Data collector, construction (Construction survey), Banaker, and rod/steel rod (Iron pin).
+
+Drafts (content/drafts/surveying.json):
+- sur-famous-mountain: prompt cut. General geography trivia; only three answers (Diablo, Schiehallion, Chimborazo) had a surveying hook. It cannot be reworded to an engineering prompt without losing most of its answers.
+- sur-landform, "Beach" alias "shoreline": moved to Coastline (it means the coastline, not the beach).
+- sur-field-critter, "Briars" alias "vines": cut (too generic).
+- sur-reason-hire-surveyor, "Buying a house" alias "buying": cut (too generic). "Title insurance" alias "title search": cut (a title company's job, not a surveyor's). "Annexation" alias "rezoning": cut (a different action). "Solar farm layout" renamed "Solar or wind farm layout" so its "wind farm" alias fits.
+- Sweep allow-list: "mountain|sur-field-critter" was stale; replaced by explicit alias "mountain" on Mountain lion.
+- Spot-checked: FAA 1A accuracy certificate (airport obstruction survey), riparian accretion/avulsion, draw/spur/saddle (terrain features). OK.

@@ -126,3 +126,19 @@ Reviewed the obvious-answer pass (10 answers and 53 aliases added, 2 answers mov
 - eth-volunteer-outreach: 0 cuts / 0 retiers / 0 added.
 - eth-decline-project-reason: 0 cuts / 0 retiers / 1 added. Added Illegal request (t2; "illegal", "fraud" scored nothing). Renamed "Skip permits" to "Client wants to skip permits" (kept "skip permits" alias). Contingent-fee note rewritten against the source: NSPE Code III.6.a bars contingent fees where judgment may be compromised, and BER Case 66-11 found contingent-fee expert-witness work unethical (later cases say not per se unethical, so the note cites the case rather than a blanket rule).
 - eth-proposal-content: 0 cuts / 0 retiers / 0 added. Note on Fee: under qualifications-based selection (Brooks Act) fee is negotiated after ranking.
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 4 new drafts (all kept) plus added answers/aliases on 24 existing prompts. Answers cut: 1. Aliases cut: 10 (one moved). Retiers: 1.
+
+- `eth-student-activity` (draft) / "FE exam": cut. An exam, not a competition, club or activity; it also overlaps the exam-prep prompt.
+- `eth-exam-prep` (draft) / "Reference handbook": cut alias "reference manual". That is the CERM (its own answer), not the NCEES handbook.
+- `eth-exam-prep` (draft) / "Review course": alias "school" moved to "School of PE", the answer it actually names (otherwise the sweep flags it reaching School of PE by partial match).
+- `eth-exam-prep` (draft) / "Study schedule": cut aliases "study" and "studying". Bare words too vague; "study" now reads as VAGUE.
+- `eth-other-engineering-discipline` (draft) / "Geological engineering": cut alias "geoengineering". Geoengineering means deliberate climate intervention.
+- `eth-civil-specialty` (draft) / "Coastal engineering": cut alias "ocean engineering". A separate discipline (offshore, naval, ocean systems), listed as its own answer in the other-discipline draft.
+- `eth-project-stakeholder` / "People with disabilities": cut alias "ADA". A law, not a stakeholder group ("ADA community" stays).
+- `eth-nspe-code-duty` / "Seal only your own work": cut aliases "sign and seal" (generic, describes the act not the duty) and "seal only competent work" (that is the competence rule, which has its own answer).
+- `eth-contract-element-clause` / "Statute of frauds": cut alias "written contract". A form of contract, not the rule requiring certain contracts to be written ("in writing" stays, per the note).
+- `eth-ethics-case-study` / "Titanic": retiered 3 → 4. Taught in some ethics courses, but not a standard engineering ethics case.
+- Checked and kept: GBA (formerly ASFE), ASPE, SSRC; Davis's colleague, professional, organization, defensibility and virtue tests; California GE title authority; NCEES Record; F.ASCE; CQE; Instruments of service; Level of effort; AI use policy; Peer review letter; Red Cross, CERT. Draft facts checked: NCEES-approved calculators (Casio fx-115/fx-991, HP 33s/35s, TI-30X/TI-36X); ASCE/AISC steel bridge, Timber-Strong, GeoWall, EERI SDC, ITE Traffic Bowl, ACI FRC bowling ball, EPD and pervious concrete competitions, Mead Prize, NSPS student competition.
+- Unsure, kept: academic degrees (BS, MS, PhD) under "license or professional credential" (they are credentials, if not professional ones); Environmental engineering appears both as a discipline other than civil and as a civil specialty (both are defensible).

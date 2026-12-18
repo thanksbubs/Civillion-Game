@@ -591,7 +591,8 @@
           "name": "Trig substitution",
           "tier": 3,
           "aliases": [
-            "trigonometric substitution"
+            "trigonometric substitution",
+            "trig sub"
           ]
         },
         {
@@ -749,6 +750,62 @@
             "theorem of Pappus"
           ],
           "note": "Area or volume of revolution = generating length or area × distance its centroid travels."
+        },
+        {
+          "name": "Divergence",
+          "tier": 3
+        },
+        {
+          "name": "Power series",
+          "tier": 3,
+          "aliases": [
+            "power series expansion"
+          ]
+        },
+        {
+          "name": "Infinite series",
+          "tier": 2,
+          "aliases": [
+            "series"
+          ]
+        },
+        {
+          "name": "Asymptote",
+          "tier": 2,
+          "aliases": [
+            "vertical asymptote",
+            "horizontal asymptote"
+          ]
+        },
+        {
+          "name": "Absolute extrema",
+          "tier": 3,
+          "aliases": [
+            "absolute max",
+            "absolute min",
+            "global maximum",
+            "global minimum"
+          ]
+        },
+        {
+          "name": "Sum rule",
+          "tier": 2,
+          "aliases": [
+            "sum and difference rule"
+          ]
+        },
+        {
+          "name": "Constant multiple rule",
+          "tier": 3
+        },
+        {
+          "name": "Multivariable calculus",
+          "tier": 2,
+          "aliases": [
+            "multivariable",
+            "calc 3",
+            "vector calculus"
+          ]
         }
       ]
     },
@@ -851,7 +908,10 @@
           "tier": 2,
           "aliases": [
             "double angle identity",
-            "double angle"
+            "double angle",
+            "sin2x",
+            "cos2x",
+            "2sinxcosx"
           ]
         },
         {
@@ -897,7 +957,10 @@
           "aliases": [
             "sum and difference formulas",
             "angle addition formula",
-            "sum formula"
+            "sum formula",
+            "sin(a+b)",
+            "angle subtraction formula",
+            "angle subtraction"
           ]
         },
         {
@@ -1059,6 +1122,29 @@
             "crd"
           ],
           "note": "The ancient Greek trig function used by Ptolemy: crd θ = 2 sin(θ/2)."
+        },
+        {
+          "name": "Unit circle",
+          "tier": 1
+        },
+        {
+          "name": "Special right triangles",
+          "tier": 2,
+          "aliases": [
+            "30-60-90",
+            "45-45-90",
+            "special triangles",
+            "30-60-90 triangle",
+            "45-45-90 triangle"
+          ]
+        },
+        {
+          "name": "Small-angle approximation",
+          "tier": 3,
+          "aliases": [
+            "small angle",
+            "sin x = x"
+          ]
         }
       ]
     },
@@ -1264,7 +1350,8 @@
           "name": "Spherical cap",
           "tier": 3,
           "aliases": [
-            "spherical dome"
+            "spherical dome",
+            "dome"
           ]
         },
         {
@@ -1388,6 +1475,18 @@
           "aliases": [
             "spherical lune"
           ]
+        },
+        {
+          "name": "Wedge",
+          "tier": 3
+        },
+        {
+          "name": "Heptagon",
+          "tier": 4
+        },
+        {
+          "name": "Decagon",
+          "tier": 4
         }
       ]
     },
@@ -1453,7 +1552,9 @@
           "tier": 1,
           "aliases": [
             "expectation",
-            "EV"
+            "EV",
+            "mean",
+            "mean value"
           ]
         },
         {
@@ -1513,14 +1614,16 @@
           "name": "Joint probability",
           "tier": 2,
           "aliases": [
-            "joint distribution"
+            "joint distribution",
+            "p(a and b)"
           ]
         },
         {
           "name": "Union",
           "tier": 2,
           "aliases": [
-            "union of events"
+            "union of events",
+            "p(a or b)"
           ]
         },
         {
@@ -1733,6 +1836,40 @@
           "tier": 5,
           "aliases": [
             "Stirling's formula"
+          ]
+        },
+        {
+          "name": "Bernoulli trial",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Likelihood",
+          "tier": 3,
+          "aliases": [
+            "likelihood function"
+          ]
+        },
+        {
+          "name": "Prior probability",
+          "tier": 3,
+          "aliases": [
+            "prior"
+          ]
+        },
+        {
+          "name": "Posterior probability",
+          "tier": 3,
+          "aliases": [
+            "posterior"
+          ]
+        },
+        {
+          "name": "Relative frequency",
+          "tier": 2,
+          "aliases": [
+            "empirical probability",
+            "experimental probability"
           ]
         }
       ]
@@ -1972,7 +2109,9 @@
           "name": "Pareto distribution",
           "tier": 4,
           "aliases": [
-            "Pareto"
+            "Pareto",
+            "power law",
+            "power-law distribution"
           ]
         },
         {
@@ -2069,6 +2208,32 @@
           "aliases": [
             "Dirichlet"
           ]
+        },
+        {
+          "name": "Empirical distribution",
+          "tier": 4,
+          "aliases": [
+            "empirical"
+          ]
+        },
+        {
+          "name": "Bimodal distribution",
+          "tier": 3,
+          "aliases": [
+            "bimodal"
+          ]
+        },
+        {
+          "name": "Zipf distribution",
+          "tier": 5,
+          "aliases": [
+            "zipf",
+            "zipf's law"
+          ]
+        },
+        {
+          "name": "Chi distribution",
+          "tier": 5
         }
       ]
     },
@@ -2272,7 +2437,8 @@
           "aliases": [
             "correlation test",
             "test for correlation",
-            "test for significance of correlation"
+            "test for significance of correlation",
+            "correlation significance test"
           ],
           "note": "Tests whether the population correlation coefficient is zero."
         },
@@ -2402,6 +2568,64 @@
             "Pettitt"
           ],
           "note": "Rank-based test for a single change point; widely run on streamflow records."
+        },
+        {
+          "name": "Two-proportion z-test",
+          "tier": 3,
+          "aliases": [
+            "proportion test",
+            "z test for proportions"
+          ]
+        },
+        {
+          "name": "A/B test",
+          "tier": 3,
+          "aliases": [
+            "ab test",
+            "split test"
+          ]
+        },
+        {
+          "name": "MANOVA",
+          "tier": 4
+        },
+        {
+          "name": "ANCOVA",
+          "tier": 4
+        },
+        {
+          "name": "G-test",
+          "tier": 5
+        },
+        {
+          "name": "Duncan's multiple range test",
+          "tier": 5,
+          "aliases": [
+            "duncan",
+            "duncan's test"
+          ]
+        },
+        {
+          "name": "Dunnett's test",
+          "tier": 5,
+          "aliases": [
+            "dunnett"
+          ]
+        },
+        {
+          "name": "Bonferroni test",
+          "tier": 4,
+          "aliases": [
+            "bonferroni",
+            "bonferroni correction"
+          ]
+        },
+        {
+          "name": "Bootstrap test",
+          "tier": 4,
+          "aliases": [
+            "bootstrap"
+          ]
         }
       ]
     },
@@ -2488,7 +2712,8 @@
             "predictor",
             "explanatory variable",
             "x variable",
-            "regressor"
+            "regressor",
+            "x"
           ]
         },
         {
@@ -2784,6 +3009,66 @@
             "Anscombe"
           ],
           "note": "Four data sets with identical regression stats but wildly different plots."
+        },
+        {
+          "name": "Positive correlation",
+          "tier": 1
+        },
+        {
+          "name": "Negative correlation",
+          "tier": 1
+        },
+        {
+          "name": "Linearity assumption",
+          "tier": 3,
+          "aliases": [
+            "linearity"
+          ]
+        },
+        {
+          "name": "Nonlinear regression",
+          "tier": 3
+        },
+        {
+          "name": "Logistic regression",
+          "tier": 3
+        },
+        {
+          "name": "Exponential regression",
+          "tier": 3,
+          "aliases": [
+            "exponential fit",
+            "exponential trendline"
+          ]
+        },
+        {
+          "name": "Log transformation",
+          "tier": 3,
+          "aliases": [
+            "log transform",
+            "logarithmic transformation"
+          ]
+        },
+        {
+          "name": "Overfitting",
+          "tier": 3,
+          "aliases": [
+            "overfit"
+          ]
+        },
+        {
+          "name": "Influential point",
+          "tier": 3,
+          "aliases": [
+            "influential observation"
+          ]
+        },
+        {
+          "name": "Bayesian information criterion",
+          "tier": 5,
+          "aliases": [
+            "bic"
+          ]
         }
       ]
     },
@@ -3155,6 +3440,42 @@
           "aliases": [
             "jackknife resampling"
           ]
+        },
+        {
+          "name": "Confidence limits",
+          "tier": 2,
+          "aliases": [
+            "upper bound",
+            "lower bound",
+            "upper confidence limit",
+            "lower confidence limit"
+          ]
+        },
+        {
+          "name": "Bias",
+          "tier": 3,
+          "aliases": [
+            "estimator bias"
+          ]
+        },
+        {
+          "name": "Population mean",
+          "tier": 2,
+          "aliases": [
+            "mu"
+          ]
+        },
+        {
+          "name": "Prediction interval",
+          "tier": 3
+        },
+        {
+          "name": "z-test",
+          "tier": 2
+        },
+        {
+          "name": "t-test",
+          "tier": 2
         }
       ]
     },
@@ -3259,7 +3580,10 @@
           "tier": 2,
           "aliases": [
             "exponential growth",
-            "exponential decay"
+            "exponential decay",
+            "radioactive decay",
+            "population growth",
+            "half-life"
           ]
         },
         {
@@ -3286,7 +3610,8 @@
           "tier": 2,
           "aliases": [
             "auxiliary equation",
-            "characteristic polynomial"
+            "characteristic polynomial",
+            "characteristic roots"
           ]
         },
         {
@@ -3643,6 +3968,64 @@
             "characteristics method"
           ],
           "note": "Turns a hyperbolic PDE into ODEs along characteristic curves; used for water hammer."
+        },
+        {
+          "name": "Order",
+          "tier": 2,
+          "aliases": [
+            "order of a differential equation"
+          ]
+        },
+        {
+          "name": "Degree",
+          "tier": 3,
+          "aliases": [
+            "degree of a differential equation"
+          ]
+        },
+        {
+          "name": "Repeated roots",
+          "tier": 3
+        },
+        {
+          "name": "Complex roots",
+          "tier": 3,
+          "aliases": [
+            "complex conjugate roots"
+          ]
+        },
+        {
+          "name": "Newton's law of cooling",
+          "tier": 3
+        },
+        {
+          "name": "Fourier series",
+          "tier": 3
+        },
+        {
+          "name": "Fourier transform",
+          "tier": 3
+        },
+        {
+          "name": "Finite element method",
+          "tier": 3,
+          "aliases": [
+            "fem",
+            "finite element"
+          ]
+        },
+        {
+          "name": "Constant coefficients",
+          "tier": 2
+        },
+        {
+          "name": "Forcing function",
+          "tier": 2,
+          "aliases": [
+            "forcing term",
+            "input function",
+            "driving function"
+          ]
         }
       ]
     },
@@ -4050,6 +4433,47 @@
           "aliases": [
             "involutory"
           ]
+        },
+        {
+          "name": "Transpose",
+          "tier": 2,
+          "aliases": [
+            "transposed matrix",
+            "matrix transpose"
+          ]
+        },
+        {
+          "name": "Correlation matrix",
+          "tier": 3
+        },
+        {
+          "name": "Incidence matrix",
+          "tier": 4
+        },
+        {
+          "name": "Modal matrix",
+          "tier": 4,
+          "aliases": [
+            "eigenvector matrix",
+            "mode shape matrix"
+          ]
+        },
+        {
+          "name": "Conductance matrix",
+          "tier": 4
+        },
+        {
+          "name": "Matrix of minors",
+          "tier": 4,
+          "aliases": [
+            "minor matrix",
+            "minors"
+          ]
+        },
+        {
+          "name": "Normal matrix",
+          "tier": 5,
+          "note": "Commutes with its conjugate transpose."
         }
       ]
     },
@@ -4105,7 +4529,8 @@
           "tier": 1,
           "aliases": [
             "norm",
-            "vector magnitude"
+            "vector magnitude",
+            "length"
           ]
         },
         {
@@ -4129,7 +4554,9 @@
           "aliases": [
             "addition",
             "adding vectors",
-            "vector sum"
+            "vector sum",
+            "resultant",
+            "head to tail"
           ]
         },
         {
@@ -4413,6 +4840,14 @@
         {
           "name": "Lagrange's identity",
           "tier": 5
+        },
+        {
+          "name": "Parallelogram law",
+          "tier": 2
+        },
+        {
+          "name": "Volume integral",
+          "tier": 3
         }
       ]
     },
@@ -4674,7 +5109,8 @@
           "tier": 4,
           "aliases": [
             "zeta function",
-            "Riemann zeta"
+            "Riemann zeta",
+            "zeta"
           ]
         },
         {
@@ -4709,6 +5145,50 @@
           "name": "Dirichlet series",
           "tier": 5,
           "aliases": []
+        },
+        {
+          "name": "Infinite series",
+          "tier": 2,
+          "aliases": [
+            "infinite sum"
+          ]
+        },
+        {
+          "name": "Convergent series",
+          "tier": 3,
+          "aliases": [
+            "convergent",
+            "absolutely convergent series"
+          ]
+        },
+        {
+          "name": "Divergent series",
+          "tier": 3,
+          "aliases": [
+            "divergent"
+          ]
+        },
+        {
+          "name": "Grandi's series",
+          "tier": 5,
+          "aliases": [
+            "grandi",
+            "1-1+1-1"
+          ]
+        },
+        {
+          "name": "Gabor transform",
+          "tier": 5,
+          "aliases": [
+            "gabor"
+          ]
+        },
+        {
+          "name": "Discrete-time Fourier transform",
+          "tier": 4,
+          "aliases": [
+            "dtft"
+          ]
         }
       ]
     },
@@ -4728,7 +5208,8 @@
           "aliases": [
             "trapezoid rule",
             "trapezoidal method",
-            "trapezoidal"
+            "trapezoidal",
+            "trapz"
           ]
         },
         {
@@ -4775,7 +5256,11 @@
             "left endpoint rule",
             "right endpoint rule",
             "left endpoint",
-            "right endpoint"
+            "right endpoint",
+            "lower sum",
+            "upper sum",
+            "left sum",
+            "right sum"
           ]
         },
         {
@@ -4914,7 +5399,8 @@
           "tier": 3,
           "aliases": [
             "RKF45",
-            "RKF"
+            "RKF",
+            "rk45"
           ]
         },
         {
@@ -5040,6 +5526,14 @@
           "aliases": [
             "Rosenbrock"
           ]
+        },
+        {
+          "name": "Bogacki-Shampine",
+          "tier": 5,
+          "aliases": [
+            "ode23"
+          ],
+          "note": "The 3(2) Runge-Kutta pair behind MATLAB ode23."
         }
       ]
     },
@@ -5193,7 +5687,10 @@
           "tier": 2,
           "aliases": [
             "division",
-            "dividing complex numbers"
+            "dividing complex numbers",
+            "rationalize",
+            "rationalizing the denominator",
+            "multiply by the conjugate"
           ]
         },
         {
@@ -5258,7 +5755,8 @@
           "name": "Cis notation",
           "tier": 3,
           "aliases": [
-            "cis"
+            "cis",
+            "r cis theta"
           ]
         },
         {
@@ -5332,6 +5830,20 @@
           "aliases": [
             "principle of the argument"
           ]
+        },
+        {
+          "name": "Complex impedance",
+          "tier": 3,
+          "aliases": [
+            "impedance"
+          ]
+        },
+        {
+          "name": "Zero",
+          "tier": 3,
+          "aliases": [
+            "zeroes"
+          ]
         }
       ]
     },
@@ -5381,7 +5893,8 @@
           "name": "Convenience sampling",
           "tier": 1,
           "aliases": [
-            "convenience"
+            "convenience",
+            "haphazard sampling"
           ]
         },
         {
@@ -5465,7 +5978,8 @@
           "name": "Factorial design",
           "tier": 2,
           "aliases": [
-            "full factorial"
+            "full factorial",
+            "2^k factorial"
           ]
         },
         {
@@ -5606,7 +6120,8 @@
           "tier": 3,
           "aliases": [
             "confounding variable",
-            "confounder"
+            "confounder",
+            "lurking variable"
           ]
         },
         {
@@ -5774,6 +6289,30 @@
           "aliases": [
             "Halton"
           ]
+        },
+        {
+          "name": "Pilot study",
+          "tier": 3,
+          "aliases": [
+            "pilot test"
+          ]
+        },
+        {
+          "name": "Survey sampling",
+          "tier": 2,
+          "aliases": [
+            "survey",
+            "questionnaire"
+          ]
+        },
+        {
+          "name": "Bootstrap resampling",
+          "tier": 4,
+          "aliases": [
+            "bootstrap sampling",
+            "resampling",
+            "bootstrapping"
+          ]
         }
       ]
     },
@@ -5932,7 +6471,8 @@
           "name": "Brent's method",
           "tier": 3,
           "aliases": [
-            "Brent"
+            "Brent",
+            "fzero"
           ],
           "note": "Hybrid of bisection, secant and inverse quadratic interpolation."
         },
@@ -5949,7 +6489,8 @@
           "aliases": [
             "Nelder-Mead simplex",
             "downhill simplex",
-            "amoeba method"
+            "amoeba method",
+            "fminsearch"
           ]
         },
         {
@@ -6130,6 +6671,28 @@
           "tier": 5,
           "aliases": [
             "Graeffe"
+          ]
+        },
+        {
+          "name": "Adam optimizer",
+          "tier": 4,
+          "aliases": [
+            "adam"
+          ]
+        },
+        {
+          "name": "Gauss-Seidel iteration",
+          "tier": 3,
+          "aliases": [
+            "gauss seidel",
+            "gauss-seidel method"
+          ]
+        },
+        {
+          "name": "Jacobi iteration",
+          "tier": 4,
+          "aliases": [
+            "jacobi method"
           ]
         }
       ]
@@ -6574,6 +7137,96 @@
           "aliases": [
             "simple bounds"
           ]
+        },
+        {
+          "name": "Hazard curve",
+          "tier": 3,
+          "aliases": [
+            "seismic hazard curve"
+          ]
+        },
+        {
+          "name": "Design life",
+          "tier": 2,
+          "aliases": [
+            "service life",
+            "design service life"
+          ]
+        },
+        {
+          "name": "Mean time to failure",
+          "tier": 3,
+          "aliases": [
+            "mttf"
+          ]
+        },
+        {
+          "name": "Availability",
+          "tier": 4
+        },
+        {
+          "name": "System reliability",
+          "tier": 3
+        },
+        {
+          "name": "Ultimate limit state",
+          "tier": 2,
+          "aliases": [
+            "uls",
+            "strength limit state"
+          ]
+        },
+        {
+          "name": "Serviceability limit state",
+          "tier": 2,
+          "aliases": [
+            "sls"
+          ]
+        },
+        {
+          "name": "2% in 50 years",
+          "tier": 3,
+          "note": "The classic MCE hazard level (before risk targeting), about a 2,475-year return period."
+        },
+        {
+          "name": "10% in 50 years",
+          "tier": 3,
+          "note": "About a 475-year return period."
+        },
+        {
+          "name": "Characteristic value",
+          "tier": 3,
+          "aliases": [
+            "characteristic strength"
+          ]
+        },
+        {
+          "name": "Nominal value",
+          "tier": 2,
+          "aliases": [
+            "nominal strength",
+            "nominal load",
+            "nominal resistance"
+          ]
+        },
+        {
+          "name": "Weibull distribution",
+          "tier": 3,
+          "aliases": [
+            "weibull"
+          ]
+        },
+        {
+          "name": "Robustness",
+          "tier": 3
+        },
+        {
+          "name": "Vulnerability function",
+          "tier": 3,
+          "aliases": [
+            "vulnerability",
+            "vulnerability curve"
+          ]
         }
       ]
     },
@@ -6976,6 +7629,112 @@
           "aliases": [
             "Dodge-Romig"
           ]
+        },
+        {
+          "name": "Statistical process control",
+          "tier": 1,
+          "aliases": [
+            "spc"
+          ]
+        },
+        {
+          "name": "Root cause analysis",
+          "tier": 2,
+          "aliases": [
+            "rca"
+          ]
+        },
+        {
+          "name": "5 Whys",
+          "tier": 3,
+          "aliases": [
+            "five whys"
+          ]
+        },
+        {
+          "name": "Standard deviation",
+          "tier": 2
+        },
+        {
+          "name": "Sigma level",
+          "tier": 3,
+          "aliases": [
+            "process sigma"
+          ]
+        },
+        {
+          "name": "First pass yield",
+          "tier": 3,
+          "aliases": [
+            "fpy"
+          ]
+        },
+        {
+          "name": "Inspection",
+          "tier": 2,
+          "aliases": [
+            "quality inspection"
+          ]
+        },
+        {
+          "name": "Nonconformance",
+          "tier": 2,
+          "aliases": [
+            "nonconformance report",
+            "ncr",
+            "nonconforming"
+          ]
+        },
+        {
+          "name": "Six Sigma belts",
+          "tier": 3,
+          "aliases": [
+            "black belt",
+            "green belt",
+            "yellow belt"
+          ]
+        },
+        {
+          "name": "Seven basic quality tools",
+          "tier": 3,
+          "aliases": [
+            "7 qc tools",
+            "seven qc tools",
+            "7 basic tools"
+          ]
+        },
+        {
+          "name": "Control plan",
+          "tier": 4
+        },
+        {
+          "name": "Process shift",
+          "tier": 3,
+          "aliases": [
+            "mean shift"
+          ]
+        },
+        {
+          "name": "Trend",
+          "tier": 3,
+          "aliases": [
+            "trending",
+            "upward trend"
+          ]
+        },
+        {
+          "name": "ISO 9001",
+          "tier": 3,
+          "aliases": [
+            "iso 9000"
+          ]
+        },
+        {
+          "name": "Quality audit",
+          "tier": 3,
+          "aliases": [
+            "audit"
+          ]
         }
       ]
     },
@@ -7014,14 +7773,16 @@
           "name": "Gauss",
           "tier": 1,
           "aliases": [
-            "Carl Friedrich Gauss"
+            "Carl Friedrich Gauss",
+            "gaussian"
           ]
         },
         {
           "name": "Laplace",
           "tier": 1,
           "aliases": [
-            "Pierre-Simon Laplace"
+            "Pierre-Simon Laplace",
+            "laplacian"
           ]
         },
         {
@@ -7161,7 +7922,8 @@
           "name": "Jacobi",
           "tier": 3,
           "aliases": [
-            "Carl Jacobi"
+            "Carl Jacobi",
+            "jacobian"
           ]
         },
         {
@@ -7600,6 +8362,131 @@
             "Richard Courant"
           ],
           "note": "The Courant-Friedrichs-Lewy (CFL) condition for stable time steps."
+        },
+        {
+          "name": "Euclid",
+          "tier": 3
+        },
+        {
+          "name": "Mohr",
+          "tier": 2
+        },
+        {
+          "name": "Spearman",
+          "tier": 4
+        },
+        {
+          "name": "Ritz",
+          "tier": 4
+        },
+        {
+          "name": "Rayleigh",
+          "tier": 3
+        },
+        {
+          "name": "Hardy Cross",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Clapeyron",
+          "tier": 4
+        },
+        {
+          "name": "Macaulay",
+          "tier": 4
+        },
+        {
+          "name": "Kirchhoff",
+          "tier": 4
+        },
+        {
+          "name": "Dijkstra",
+          "tier": 4
+        },
+        {
+          "name": "Kalman",
+          "tier": 4
+        },
+        {
+          "name": "Nyquist",
+          "tier": 4
+        },
+        {
+          "name": "Shannon",
+          "tier": 4
+        },
+        {
+          "name": "Ramanujan",
+          "tier": 4,
+          "note": "His approximation for the perimeter of an ellipse is still the go-to."
+        },
+        {
+          "name": "Jordan",
+          "tier": 3
+        },
+        {
+          "name": "Dantzig",
+          "tier": 4
+        },
+        {
+          "name": "Bellman",
+          "tier": 5
+        },
+        {
+          "name": "Rankine",
+          "tier": 3
+        },
+        {
+          "name": "Pappus",
+          "tier": 3
+        },
+        {
+          "name": "Menelaus",
+          "tier": 5
+        },
+        {
+          "name": "Ptolemy",
+          "tier": 4
+        },
+        {
+          "name": "Thales",
+          "tier": 3
+        },
+        {
+          "name": "Apollonius",
+          "tier": 5
+        },
+        {
+          "name": "Lebesgue",
+          "tier": 5
+        },
+        {
+          "name": "Hesse",
+          "tier": 4,
+          "aliases": [
+            "hessian"
+          ]
+        },
+        {
+          "name": "Vandermonde",
+          "tier": 5
+        },
+        {
+          "name": "Toeplitz",
+          "tier": 5
+        },
+        {
+          "name": "Sturm",
+          "tier": 5
+        },
+        {
+          "name": "Liouville",
+          "tier": 5
+        },
+        {
+          "name": "Wiener",
+          "tier": 5
         }
       ]
     },
@@ -7629,7 +8516,8 @@
           "tier": 0,
           "aliases": [
             "line chart",
-            "line plot"
+            "line plot",
+            "trend chart"
           ]
         },
         {
@@ -8355,6 +9243,62 @@
             "time-location chart",
             "time-distance diagram"
           ]
+        },
+        {
+          "name": "Flowchart",
+          "tier": 2,
+          "aliases": [
+            "process flow diagram"
+          ]
+        },
+        {
+          "name": "Hydraulic grade line",
+          "tier": 3,
+          "aliases": [
+            "hgl"
+          ]
+        },
+        {
+          "name": "Energy grade line",
+          "tier": 4,
+          "aliases": [
+            "egl"
+          ]
+        },
+        {
+          "name": "p-y curve",
+          "tier": 5
+        },
+        {
+          "name": "Time-settlement curve",
+          "tier": 4,
+          "aliases": [
+            "settlement curve",
+            "settlement vs time"
+          ]
+        },
+        {
+          "name": "Candlestick chart",
+          "tier": 5
+        },
+        {
+          "name": "Vector field plot",
+          "tier": 4,
+          "aliases": [
+            "quiver plot",
+            "vector plot"
+          ]
+        },
+        {
+          "name": "Streamline plot",
+          "tier": 4,
+          "aliases": [
+            "streamlines"
+          ]
+        },
+        {
+          "name": "Parametric plot",
+          "tier": 4
         }
       ]
     },
@@ -8390,7 +9334,8 @@
             "parabolic curve",
             "second-degree polynomial",
             "y = x^2",
-            "x^2"
+            "x^2",
+            "vertical curve"
           ]
         },
         {
@@ -9036,6 +9981,55 @@
             "space-filling curve",
             "Peano curve"
           ]
+        },
+        {
+          "name": "Odd function",
+          "tier": 3
+        },
+        {
+          "name": "Even function",
+          "tier": 3
+        },
+        {
+          "name": "Monotonic function",
+          "tier": 4,
+          "aliases": [
+            "monotonic"
+          ]
+        },
+        {
+          "name": "Cumulative distribution function",
+          "tier": 3,
+          "aliases": [
+            "cdf",
+            "cumulative distribution"
+          ]
+        },
+        {
+          "name": "Elastic curve",
+          "tier": 3,
+          "aliases": [
+            "deflection curve",
+            "deflected shape"
+          ]
+        },
+        {
+          "name": "Stress-strain curve",
+          "tier": 2,
+          "aliases": [
+            "stress-strain diagram"
+          ]
+        },
+        {
+          "name": "Circular arc",
+          "tier": 2,
+          "aliases": [
+            "arc"
+          ]
+        },
+        {
+          "name": "Semicircle",
+          "tier": 2
         }
       ]
     },
@@ -9378,6 +10372,10 @@
           "aliases": [
             "skewes"
           ]
+        },
+        {
+          "name": "Universal parabolic constant",
+          "tier": 5
         }
       ]
     },
@@ -9918,6 +10916,56 @@
           "aliases": [
             "stats models"
           ]
+        },
+        {
+          "name": "Financial calculator",
+          "tier": 3,
+          "aliases": [
+            "ba ii plus",
+            "ti ba ii plus"
+          ]
+        },
+        {
+          "name": "Apple Numbers",
+          "tier": 5
+        },
+        {
+          "name": "NCEES-approved calculator",
+          "tier": 2,
+          "aliases": [
+            "ncees calculator",
+            "approved calculator",
+            "fe calculator"
+          ]
+        },
+        {
+          "name": "Smartphone calculator",
+          "tier": 2,
+          "aliases": [
+            "iphone calculator",
+            "calculator app"
+          ]
+        },
+        {
+          "name": "Windows Calculator",
+          "tier": 3
+        },
+        {
+          "name": "HP-35",
+          "tier": 5,
+          "note": "The first handheld scientific calculator, 1972."
+        },
+        {
+          "name": "JASP",
+          "tier": 5
+        },
+        {
+          "name": "jamovi",
+          "tier": 5
+        },
+        {
+          "name": "EViews",
+          "tier": 5
         }
       ]
     },
@@ -10496,6 +11544,60 @@
             "mcnamara"
           ],
           "note": "Trusting only what is easy to count and ignoring the rest."
+        },
+        {
+          "name": "Loss aversion",
+          "tier": 3
+        },
+        {
+          "name": "Social desirability bias",
+          "tier": 3,
+          "aliases": [
+            "self-report bias",
+            "social desirability"
+          ]
+        },
+        {
+          "name": "Illusory correlation",
+          "tier": 3
+        },
+        {
+          "name": "Negativity bias",
+          "tier": 4
+        },
+        {
+          "name": "False consensus effect",
+          "tier": 4,
+          "aliases": [
+            "false consensus"
+          ]
+        },
+        {
+          "name": "Healthy worker effect",
+          "tier": 5
+        },
+        {
+          "name": "Lead time bias",
+          "tier": 5
+        },
+        {
+          "name": "Length time bias",
+          "tier": 5
+        },
+        {
+          "name": "Immortal time bias",
+          "tier": 5
+        },
+        {
+          "name": "Black swan",
+          "tier": 4,
+          "aliases": [
+            "black swan event"
+          ]
+        },
+        {
+          "name": "Narrative fallacy",
+          "tier": 5
         }
       ]
     },
@@ -11289,6 +12391,259 @@
         {
           "name": "SUBTOTAL",
           "tier": 4
+        },
+        {
+          "name": "FIND",
+          "tier": 3
+        },
+        {
+          "name": "SEARCH",
+          "tier": 4
+        },
+        {
+          "name": "UPPER",
+          "tier": 4
+        },
+        {
+          "name": "LOWER",
+          "tier": 4
+        },
+        {
+          "name": "PROPER",
+          "tier": 4
+        },
+        {
+          "name": "ROW",
+          "tier": 3
+        },
+        {
+          "name": "COLUMN",
+          "tier": 3
+        },
+        {
+          "name": "YEAR",
+          "tier": 3
+        },
+        {
+          "name": "MONTH",
+          "tier": 3
+        },
+        {
+          "name": "DAY",
+          "tier": 3
+        },
+        {
+          "name": "HOUR",
+          "tier": 4
+        },
+        {
+          "name": "WEEKDAY",
+          "tier": 4
+        },
+        {
+          "name": "EDATE",
+          "tier": 5
+        },
+        {
+          "name": "RANDARRAY",
+          "tier": 4
+        },
+        {
+          "name": "SORTBY",
+          "tier": 4
+        },
+        {
+          "name": "CUMIPMT",
+          "tier": 5
+        },
+        {
+          "name": "CUMPRINC",
+          "tier": 5
+        },
+        {
+          "name": "FVSCHEDULE",
+          "tier": 5
+        },
+        {
+          "name": "DB",
+          "tier": 5
+        },
+        {
+          "name": "COSH",
+          "tier": 4
+        },
+        {
+          "name": "SINH",
+          "tier": 4
+        },
+        {
+          "name": "TANH",
+          "tier": 4
+        },
+        {
+          "name": "ACOSH",
+          "tier": 5
+        },
+        {
+          "name": "SEC",
+          "tier": 5
+        },
+        {
+          "name": "CSC",
+          "tier": 5
+        },
+        {
+          "name": "COT",
+          "tier": 5
+        },
+        {
+          "name": "SQRTPI",
+          "tier": 5
+        },
+        {
+          "name": "EVEN",
+          "tier": 4
+        },
+        {
+          "name": "ODD",
+          "tier": 4
+        },
+        {
+          "name": "PERCENTRANK",
+          "tier": 4
+        },
+        {
+          "name": "F.DIST",
+          "tier": 5
+        },
+        {
+          "name": "WEIBULL.DIST",
+          "tier": 5
+        },
+        {
+          "name": "LOGNORM.DIST",
+          "tier": 5
+        },
+        {
+          "name": "BETA.DIST",
+          "tier": 5
+        },
+        {
+          "name": "GAMMA.DIST",
+          "tier": 5
+        },
+        {
+          "name": "SUMX2MY2",
+          "tier": 5
+        },
+        {
+          "name": "SUMXMY2",
+          "tier": 5
+        },
+        {
+          "name": "IMAGINARY",
+          "tier": 5
+        },
+        {
+          "name": "IMABS",
+          "tier": 5
+        },
+        {
+          "name": "COMPLEX",
+          "tier": 5
+        },
+        {
+          "name": "DEC2BIN",
+          "tier": 5
+        },
+        {
+          "name": "BIN2DEC",
+          "tier": 5
+        },
+        {
+          "name": "HEX2DEC",
+          "tier": 5
+        },
+        {
+          "name": "ADDRESS",
+          "tier": 4
+        },
+        {
+          "name": "VSTACK",
+          "tier": 4
+        },
+        {
+          "name": "HSTACK",
+          "tier": 4
+        },
+        {
+          "name": "TAKE",
+          "tier": 5
+        },
+        {
+          "name": "DROP",
+          "tier": 5
+        },
+        {
+          "name": "TEXTSPLIT",
+          "tier": 4
+        },
+        {
+          "name": "TEXTBEFORE",
+          "tier": 5
+        },
+        {
+          "name": "TEXTAFTER",
+          "tier": 5
+        },
+        {
+          "name": "CHOOSECOLS",
+          "tier": 5
+        },
+        {
+          "name": "TOCOL",
+          "tier": 5
+        },
+        {
+          "name": "TOROW",
+          "tier": 5
+        },
+        {
+          "name": "WRAPCOLS",
+          "tier": 5
+        },
+        {
+          "name": "EXPAND",
+          "tier": 5
+        },
+        {
+          "name": "HYPERLINK",
+          "tier": 4
+        },
+        {
+          "name": "FIXED",
+          "tier": 5
+        },
+        {
+          "name": "DOLLAR",
+          "tier": 5
+        },
+        {
+          "name": "MAXA",
+          "tier": 5
+        },
+        {
+          "name": "MINA",
+          "tier": 5
+        },
+        {
+          "name": "STDEVA",
+          "tier": 5
+        },
+        {
+          "name": "COVARIANCE.S",
+          "tier": 4,
+          "aliases": []
         }
       ]
     },
@@ -11333,7 +12688,8 @@
           "tier": 0,
           "aliases": [
             "mu",
-            "micron prefix"
+            "micron prefix",
+            "u"
           ]
         },
         {
@@ -11384,7 +12740,10 @@
         },
         {
           "name": "Pico",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "p"
+          ]
         },
         {
           "name": "Peta",
@@ -11392,7 +12751,10 @@
         },
         {
           "name": "Femto",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "f"
+          ]
         },
         {
           "name": "Exa",
@@ -11407,15 +12769,24 @@
         },
         {
           "name": "Kibi",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "ki"
+          ]
         },
         {
           "name": "Mebi",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "mi"
+          ]
         },
         {
           "name": "Gibi",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "gi"
+          ]
         },
         {
           "name": "Zetta",
@@ -11613,7 +12984,8 @@
           "aliases": [
             "divide sign",
             "division symbol",
-            "divided by"
+            "divided by",
+            "obelus"
           ]
         },
         {
@@ -11798,7 +13170,8 @@
           "aliases": [
             "bar",
             "x bar",
-            "mean bar"
+            "mean bar",
+            "overline"
           ]
         },
         {
@@ -12184,6 +13557,131 @@
           "aliases": [
             "kronecker"
           ]
+        },
+        {
+          "name": "Asterisk",
+          "tier": 2,
+          "aliases": [
+            "star"
+          ]
+        },
+        {
+          "name": "Set difference",
+          "tier": 4,
+          "aliases": [
+            "backslash",
+            "set minus"
+          ]
+        },
+        {
+          "name": "Logical and",
+          "tier": 4,
+          "aliases": [
+            "logical conjunction",
+            "wedge"
+          ]
+        },
+        {
+          "name": "Logical or",
+          "tier": 4,
+          "aliases": [
+            "logical disjunction",
+            "vee"
+          ]
+        },
+        {
+          "name": "Negation",
+          "tier": 4,
+          "aliases": [
+            "logical not",
+            "not symbol"
+          ]
+        },
+        {
+          "name": "Maps to arrow",
+          "tier": 4,
+          "aliases": [
+            "maps to",
+            "mapsto"
+          ]
+        },
+        {
+          "name": "Composition circle",
+          "tier": 4,
+          "aliases": [
+            "function composition",
+            "composition"
+          ]
+        },
+        {
+          "name": "Set complement",
+          "tier": 4,
+          "aliases": [
+            "complement"
+          ]
+        },
+        {
+          "name": "Binomial coefficient",
+          "tier": 3,
+          "aliases": [
+            "n choose k",
+            "binomial",
+            "combination",
+            "choose",
+            "ncr"
+          ]
+        },
+        {
+          "name": "Theta",
+          "tier": 2
+        },
+        {
+          "name": "Alpha",
+          "tier": 2
+        },
+        {
+          "name": "Epsilon",
+          "tier": 3
+        },
+        {
+          "name": "Lambda",
+          "tier": 3
+        },
+        {
+          "name": "Per mille sign",
+          "tier": 5,
+          "aliases": [
+            "per mille"
+          ]
+        },
+        {
+          "name": "Number sign",
+          "tier": 4,
+          "aliases": [
+            "hash",
+            "pound sign",
+            "hashtag",
+            "octothorpe"
+          ]
+        },
+        {
+          "name": "Ampersand",
+          "tier": 4
+        },
+        {
+          "name": "Dagger",
+          "tier": 5,
+          "aliases": [
+            "conjugate transpose"
+          ]
+        },
+        {
+          "name": "Laplacian",
+          "tier": 4,
+          "aliases": [
+            "del squared",
+            "nabla squared"
+          ]
         }
       ]
     },
@@ -12222,7 +13720,8 @@
           "name": "Theta",
           "tier": 0,
           "aliases": [
-            "thetta"
+            "thetta",
+            "vartheta"
           ],
           "note": "Angles; angle of twist in some texts."
         },
@@ -12283,7 +13782,8 @@
           "aliases": [
             "epsilion",
             "epsillon",
-            "ipsilon"
+            "ipsilon",
+            "varepsilon"
           ],
           "note": "Normal strain."
         },
@@ -12300,7 +13800,8 @@
           "tier": 2,
           "aliases": [
             "fi",
-            "phee"
+            "phee",
+            "varphi"
           ],
           "note": "Angle of internal friction, resistance factor, angle of twist."
         },
@@ -12396,7 +13897,9 @@
           "tier": 0,
           "aliases": [
             "monty hall",
-            "let's make a deal problem"
+            "let's make a deal problem",
+            "goats and cars",
+            "three door problem"
           ]
         },
         {
@@ -12475,7 +13978,8 @@
             "collatz",
             "3n+1 problem",
             "3n plus 1",
-            "hailstone problem"
+            "hailstone problem",
+            "3x+1"
           ]
         },
         {
@@ -12931,6 +14435,1831 @@
             "cattle problem",
             "cattle of the sun",
             "archimedes cattle"
+          ]
+        },
+        {
+          "name": "Three utilities problem",
+          "tier": 3,
+          "aliases": [
+            "utilities problem",
+            "water gas electricity",
+            "three cottages problem"
+          ]
+        },
+        {
+          "name": "Handshake problem",
+          "tier": 3
+        },
+        {
+          "name": "Wheat and chessboard problem",
+          "tier": 3,
+          "aliases": [
+            "chessboard and rice",
+            "grains of rice",
+            "rice on a chessboard"
+          ]
+        },
+        {
+          "name": "Hilbert's hotel",
+          "tier": 3,
+          "aliases": [
+            "infinite hotel",
+            "hilbert's grand hotel"
+          ]
+        },
+        {
+          "name": "Banach-Tarski paradox",
+          "tier": 4,
+          "aliases": [
+            "banach tarski"
+          ]
+        },
+        {
+          "name": "Russell's paradox",
+          "tier": 4,
+          "aliases": [
+            "barber paradox"
+          ]
+        },
+        {
+          "name": "Twelve coins problem",
+          "tier": 4,
+          "aliases": [
+            "12 coin problem",
+            "counterfeit coin problem"
+          ]
+        },
+        {
+          "name": "Unexpected hanging paradox",
+          "tier": 5,
+          "aliases": [
+            "unexpected hanging",
+            "surprise exam paradox"
+          ]
+        },
+        {
+          "name": "Byzantine generals problem",
+          "tier": 5,
+          "aliases": [
+            "byzantine generals"
+          ]
+        },
+        {
+          "name": "Dining philosophers problem",
+          "tier": 5,
+          "aliases": [
+            "dining philosophers"
+          ]
+        },
+        {
+          "name": "Two generals problem",
+          "tier": 5,
+          "aliases": [
+            "two generals"
+          ]
+        },
+        {
+          "name": "Graph coloring problem",
+          "tier": 3,
+          "aliases": [
+            "graph coloring"
+          ]
+        },
+        {
+          "name": "Eulerian path",
+          "tier": 3,
+          "aliases": [
+            "euler path",
+            "euler circuit",
+            "eulerian circuit"
+          ]
+        },
+        {
+          "name": "Squaring the square",
+          "tier": 5
+        },
+        {
+          "name": "Mutilated chessboard",
+          "tier": 4
+        },
+        {
+          "name": "Kirkman's schoolgirl problem",
+          "tier": 5,
+          "aliases": [
+            "kirkman schoolgirl"
+          ]
+        },
+        {
+          "name": "Instant Insanity",
+          "tier": 5
+        },
+        {
+          "name": "Busy beaver",
+          "tier": 5
+        },
+        {
+          "name": "Ham sandwich theorem",
+          "tier": 5,
+          "aliases": [
+            "ham sandwich"
+          ]
+        },
+        {
+          "name": "Hairy ball theorem",
+          "tier": 5,
+          "aliases": [
+            "hairy ball"
+          ]
+        },
+        {
+          "name": "196 problem",
+          "tier": 5,
+          "aliases": [
+            "lychrel",
+            "lychrel number",
+            "196 algorithm"
+          ]
+        },
+        {
+          "name": "Knights and knaves",
+          "tier": 4
+        },
+        {
+          "name": "Blue-eyed islanders",
+          "tier": 4,
+          "aliases": [
+            "blue eyes puzzle"
+          ]
+        },
+        {
+          "name": "Sleeping Beauty problem",
+          "tier": 5,
+          "aliases": [
+            "sleeping beauty"
+          ]
+        },
+        {
+          "name": "Newcomb's paradox",
+          "tier": 5,
+          "aliases": [
+            "newcomb's problem"
+          ]
+        },
+        {
+          "name": "Two envelopes problem",
+          "tier": 4,
+          "aliases": [
+            "two envelopes"
+          ]
+        },
+        {
+          "name": "St. Petersburg paradox",
+          "tier": 4,
+          "aliases": [
+            "st petersburg"
+          ]
+        },
+        {
+          "name": "Boy or girl paradox",
+          "tier": 5,
+          "aliases": [
+            "boy or girl"
+          ]
+        },
+        {
+          "name": "Bertrand's paradox",
+          "tier": 5
+        },
+        {
+          "name": "Wason selection task",
+          "tier": 5,
+          "aliases": [
+            "wason selection"
+          ]
+        },
+        {
+          "name": "KenKen",
+          "tier": 3
+        },
+        {
+          "name": "Kakuro",
+          "tier": 4
+        },
+        {
+          "name": "Nonogram",
+          "tier": 4,
+          "aliases": [
+            "picross"
+          ]
+        },
+        {
+          "name": "Nim",
+          "tier": 4
+        },
+        {
+          "name": "Lights Out",
+          "tier": 5
+        },
+        {
+          "name": "Magic hexagon",
+          "tier": 5
+        },
+        {
+          "name": "Einstein problem",
+          "tier": 5,
+          "aliases": [
+            "einstein tile",
+            "aperiodic monotile",
+            "hat tile"
+          ],
+          "note": "Found in 2023: a single tile that covers the plane only non-periodically."
+        }
+      ]
+    },
+    {
+      "id": "mth-geometry-term",
+      "topic": "math-statistics",
+      "text": "Name a geometry term an engineer or surveyor uses",
+      "difficulty": "intro",
+      "fe": [
+        "math-stats"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Angle",
+          "tier": 0
+        },
+        {
+          "name": "Circle",
+          "tier": 0
+        },
+        {
+          "name": "Triangle",
+          "tier": 0
+        },
+        {
+          "name": "Square",
+          "tier": 1
+        },
+        {
+          "name": "Polygon",
+          "tier": 2
+        },
+        {
+          "name": "Quadrilateral",
+          "tier": 2
+        },
+        {
+          "name": "Centroid",
+          "tier": 3,
+          "aliases": [
+            "center of a triangle"
+          ]
+        },
+        {
+          "name": "Pi",
+          "tier": 2
+        },
+        {
+          "name": "Degree",
+          "tier": 2
+        },
+        {
+          "name": "Radius",
+          "tier": 0,
+          "aliases": [
+            "radii"
+          ]
+        },
+        {
+          "name": "Diameter",
+          "tier": 0
+        },
+        {
+          "name": "Area",
+          "tier": 0
+        },
+        {
+          "name": "Perimeter",
+          "tier": 0
+        },
+        {
+          "name": "Hypotenuse",
+          "tier": 0
+        },
+        {
+          "name": "Circumference",
+          "tier": 1
+        },
+        {
+          "name": "Vertex",
+          "tier": 1,
+          "aliases": [
+            "vertices",
+            "corner"
+          ]
+        },
+        {
+          "name": "Perpendicular",
+          "tier": 1,
+          "aliases": [
+            "perpendicular lines"
+          ]
+        },
+        {
+          "name": "Parallel",
+          "tier": 1,
+          "aliases": [
+            "parallel lines"
+          ]
+        },
+        {
+          "name": "Right angle",
+          "tier": 1,
+          "aliases": [
+            "90 degree angle",
+            "90 degrees"
+          ]
+        },
+        {
+          "name": "Volume",
+          "tier": 1
+        },
+        {
+          "name": "Chord",
+          "tier": 1
+        },
+        {
+          "name": "Tangent line",
+          "tier": 1,
+          "aliases": [
+            "tangent"
+          ]
+        },
+        {
+          "name": "Acute angle",
+          "tier": 2,
+          "aliases": [
+            "acute"
+          ]
+        },
+        {
+          "name": "Obtuse angle",
+          "tier": 2,
+          "aliases": [
+            "obtuse"
+          ]
+        },
+        {
+          "name": "Congruent",
+          "tier": 2,
+          "aliases": [
+            "congruence",
+            "congruent triangles"
+          ]
+        },
+        {
+          "name": "Similar",
+          "tier": 2,
+          "aliases": [
+            "similarity",
+            "similar triangles"
+          ]
+        },
+        {
+          "name": "Bisector",
+          "tier": 2,
+          "aliases": [
+            "angle bisector",
+            "perpendicular bisector",
+            "bisect"
+          ]
+        },
+        {
+          "name": "Midpoint",
+          "tier": 2
+        },
+        {
+          "name": "Arc",
+          "tier": 2,
+          "aliases": [
+            "arc length"
+          ]
+        },
+        {
+          "name": "Sector",
+          "tier": 2,
+          "aliases": [
+            "circular sector"
+          ]
+        },
+        {
+          "name": "Line segment",
+          "tier": 2,
+          "aliases": [
+            "segment"
+          ]
+        },
+        {
+          "name": "Ray",
+          "tier": 2
+        },
+        {
+          "name": "Point",
+          "tier": 2
+        },
+        {
+          "name": "Plane",
+          "tier": 2
+        },
+        {
+          "name": "Diagonal",
+          "tier": 2
+        },
+        {
+          "name": "Altitude",
+          "tier": 2,
+          "aliases": [
+            "height"
+          ]
+        },
+        {
+          "name": "Complementary angles",
+          "tier": 2,
+          "aliases": [
+            "complementary"
+          ]
+        },
+        {
+          "name": "Supplementary angles",
+          "tier": 2,
+          "aliases": [
+            "supplementary"
+          ]
+        },
+        {
+          "name": "Surface area",
+          "tier": 2
+        },
+        {
+          "name": "Symmetry",
+          "tier": 2,
+          "aliases": [
+            "line of symmetry",
+            "axis of symmetry"
+          ]
+        },
+        {
+          "name": "Reflection",
+          "tier": 2,
+          "aliases": [
+            "reflect",
+            "mirror image"
+          ]
+        },
+        {
+          "name": "Rotation",
+          "tier": 2,
+          "aliases": [
+            "rotate"
+          ]
+        },
+        {
+          "name": "Translation",
+          "tier": 2,
+          "aliases": [
+            "translate",
+            "slide"
+          ]
+        },
+        {
+          "name": "Apothem",
+          "tier": 3
+        },
+        {
+          "name": "Circumcenter",
+          "tier": 3
+        },
+        {
+          "name": "Incenter",
+          "tier": 3
+        },
+        {
+          "name": "Inscribed angle",
+          "tier": 3
+        },
+        {
+          "name": "Central angle",
+          "tier": 3
+        },
+        {
+          "name": "Secant line",
+          "tier": 3,
+          "aliases": [
+            "secant"
+          ]
+        },
+        {
+          "name": "Transversal",
+          "tier": 3
+        },
+        {
+          "name": "Alternate interior angles",
+          "tier": 3,
+          "aliases": [
+            "alternate angles"
+          ]
+        },
+        {
+          "name": "Vertical angles",
+          "tier": 3,
+          "aliases": [
+            "opposite angles"
+          ]
+        },
+        {
+          "name": "Reflex angle",
+          "tier": 3
+        },
+        {
+          "name": "Straight angle",
+          "tier": 3,
+          "aliases": [
+            "180 degrees"
+          ]
+        },
+        {
+          "name": "Exterior angle",
+          "tier": 3
+        },
+        {
+          "name": "Dilation",
+          "tier": 3,
+          "aliases": [
+            "scale factor"
+          ]
+        },
+        {
+          "name": "Collinear",
+          "tier": 3,
+          "aliases": [
+            "collinear points"
+          ]
+        },
+        {
+          "name": "Coplanar",
+          "tier": 3
+        },
+        {
+          "name": "Pythagorean triple",
+          "tier": 2,
+          "aliases": [
+            "3-4-5 triangle"
+          ]
+        },
+        {
+          "name": "Tessellation",
+          "tier": 3,
+          "aliases": [
+            "tiling"
+          ]
+        },
+        {
+          "name": "Circumscribed circle",
+          "tier": 3,
+          "aliases": [
+            "circumcircle"
+          ]
+        },
+        {
+          "name": "Inscribed circle",
+          "tier": 3,
+          "aliases": [
+            "incircle"
+          ]
+        },
+        {
+          "name": "Normal line",
+          "tier": 3,
+          "aliases": [
+            "normal"
+          ]
+        },
+        {
+          "name": "Radian",
+          "tier": 3
+        },
+        {
+          "name": "Locus",
+          "tier": 3,
+          "aliases": [
+            "loci"
+          ]
+        },
+        {
+          "name": "Slope",
+          "tier": 2,
+          "aliases": [
+            "rise over run",
+            "gradient"
+          ]
+        },
+        {
+          "name": "Coordinates",
+          "tier": 2,
+          "aliases": [
+            "coordinate plane",
+            "x axis",
+            "y axis",
+            "cartesian plane"
+          ]
+        },
+        {
+          "name": "Origin",
+          "tier": 2
+        },
+        {
+          "name": "Side",
+          "tier": 1
+        },
+        {
+          "name": "Edge",
+          "tier": 2
+        },
+        {
+          "name": "Face",
+          "tier": 2
+        },
+        {
+          "name": "Base",
+          "tier": 2
+        },
+        {
+          "name": "Leg",
+          "tier": 2
+        },
+        {
+          "name": "Equilateral",
+          "tier": 1,
+          "aliases": [
+            "equilateral triangle"
+          ]
+        },
+        {
+          "name": "Isosceles",
+          "tier": 1,
+          "aliases": [
+            "isosceles triangle"
+          ]
+        },
+        {
+          "name": "Scalene",
+          "tier": 2,
+          "aliases": [
+            "scalene triangle"
+          ]
+        },
+        {
+          "name": "Distance",
+          "tier": 2,
+          "aliases": [
+            "distance formula"
+          ]
+        },
+        {
+          "name": "Concurrent lines",
+          "tier": 4,
+          "aliases": [
+            "concurrency",
+            "concurrent"
+          ]
+        },
+        {
+          "name": "Solid angle",
+          "tier": 4,
+          "aliases": [
+            "steradian"
+          ]
+        },
+        {
+          "name": "Median of a triangle",
+          "tier": 4,
+          "aliases": [
+            "median"
+          ]
+        },
+        {
+          "name": "Sagitta",
+          "tier": 5,
+          "aliases": [
+            "middle ordinate"
+          ],
+          "note": "The height of an arc above its chord; surveyors call it the middle ordinate."
+        }
+      ]
+    },
+    {
+      "id": "mth-algebra-concept",
+      "topic": "math-statistics",
+      "text": "Name an algebra concept, rule or technique",
+      "difficulty": "intro",
+      "fe": [
+        "math-stats"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Quadratic formula",
+          "tier": 0,
+          "aliases": [
+            "quadratic equation formula"
+          ]
+        },
+        {
+          "name": "FOIL",
+          "tier": 0,
+          "aliases": [
+            "foil method"
+          ]
+        },
+        {
+          "name": "Factoring",
+          "tier": 0,
+          "aliases": [
+            "factor",
+            "factorization"
+          ]
+        },
+        {
+          "name": "Slope-intercept form",
+          "tier": 0,
+          "aliases": [
+            "y = mx + b",
+            "slope intercept"
+          ]
+        },
+        {
+          "name": "Completing the square",
+          "tier": 1,
+          "aliases": [
+            "complete the square"
+          ]
+        },
+        {
+          "name": "System of equations",
+          "tier": 1,
+          "aliases": [
+            "simultaneous equations"
+          ]
+        },
+        {
+          "name": "Substitution",
+          "tier": 1,
+          "aliases": [
+            "substitution method"
+          ]
+        },
+        {
+          "name": "Elimination",
+          "tier": 1,
+          "aliases": [
+            "elimination method"
+          ]
+        },
+        {
+          "name": "Exponent rules",
+          "tier": 1,
+          "aliases": [
+            "laws of exponents",
+            "exponent laws",
+            "power rules"
+          ]
+        },
+        {
+          "name": "Order of operations",
+          "tier": 1,
+          "aliases": [
+            "pemdas",
+            "bedmas",
+            "bodmas"
+          ]
+        },
+        {
+          "name": "Distributive property",
+          "tier": 1,
+          "aliases": [
+            "distribution",
+            "distributive law"
+          ]
+        },
+        {
+          "name": "Variable",
+          "tier": 1,
+          "aliases": [
+            "unknown"
+          ]
+        },
+        {
+          "name": "Polynomial",
+          "tier": 1
+        },
+        {
+          "name": "Inequality",
+          "tier": 1
+        },
+        {
+          "name": "Solving for x",
+          "tier": 1,
+          "aliases": [
+            "solve for x",
+            "isolate the variable",
+            "isolating the variable"
+          ]
+        },
+        {
+          "name": "Logarithm",
+          "tier": 1,
+          "aliases": [
+            "log"
+          ]
+        },
+        {
+          "name": "Logarithm rules",
+          "tier": 2,
+          "aliases": [
+            "log rules",
+            "laws of logarithms",
+            "log properties"
+          ]
+        },
+        {
+          "name": "Point-slope form",
+          "tier": 2,
+          "aliases": [
+            "point slope"
+          ]
+        },
+        {
+          "name": "Standard form",
+          "tier": 2
+        },
+        {
+          "name": "Linear equation",
+          "tier": 2
+        },
+        {
+          "name": "Quadratic equation",
+          "tier": 2,
+          "aliases": [
+            "quadratic"
+          ]
+        },
+        {
+          "name": "Function",
+          "tier": 2
+        },
+        {
+          "name": "Domain",
+          "tier": 2
+        },
+        {
+          "name": "Range",
+          "tier": 2
+        },
+        {
+          "name": "Inverse function",
+          "tier": 2,
+          "aliases": [
+            "inverse"
+          ]
+        },
+        {
+          "name": "Absolute value",
+          "tier": 2
+        },
+        {
+          "name": "Commutative property",
+          "tier": 2,
+          "aliases": [
+            "commutative"
+          ]
+        },
+        {
+          "name": "Associative property",
+          "tier": 2,
+          "aliases": [
+            "associative"
+          ]
+        },
+        {
+          "name": "Combining like terms",
+          "tier": 2,
+          "aliases": [
+            "like terms"
+          ]
+        },
+        {
+          "name": "Cross multiplication",
+          "tier": 2,
+          "aliases": [
+            "cross multiply",
+            "cross-multiplying"
+          ]
+        },
+        {
+          "name": "Difference of squares",
+          "tier": 2
+        },
+        {
+          "name": "Discriminant",
+          "tier": 2,
+          "aliases": [
+            "b^2-4ac",
+            "b squared minus 4ac"
+          ]
+        },
+        {
+          "name": "Vertex form",
+          "tier": 2
+        },
+        {
+          "name": "Synthetic division",
+          "tier": 2,
+          "aliases": [
+            "ruffini rule"
+          ]
+        },
+        {
+          "name": "Polynomial long division",
+          "tier": 2,
+          "aliases": [
+            "long division"
+          ]
+        },
+        {
+          "name": "Simplifying radicals",
+          "tier": 2,
+          "aliases": [
+            "radicals"
+          ]
+        },
+        {
+          "name": "Pascal's triangle",
+          "tier": 2
+        },
+        {
+          "name": "Arithmetic sequence",
+          "tier": 2,
+          "aliases": [
+            "arithmetic progression"
+          ]
+        },
+        {
+          "name": "Geometric sequence",
+          "tier": 2,
+          "aliases": [
+            "geometric progression"
+          ]
+        },
+        {
+          "name": "Zero product property",
+          "tier": 2,
+          "aliases": [
+            "zero product rule"
+          ]
+        },
+        {
+          "name": "Rationalizing the denominator",
+          "tier": 2,
+          "aliases": [
+            "rationalize"
+          ]
+        },
+        {
+          "name": "Y-intercept",
+          "tier": 2,
+          "aliases": [
+            "intercept"
+          ]
+        },
+        {
+          "name": "Proportion",
+          "tier": 2,
+          "aliases": [
+            "ratio and proportion"
+          ]
+        },
+        {
+          "name": "Scientific notation",
+          "tier": 2
+        },
+        {
+          "name": "Matrix",
+          "tier": 2,
+          "aliases": [
+            "matrices"
+          ]
+        },
+        {
+          "name": "Algebraic expression",
+          "tier": 2,
+          "aliases": [
+            "expression"
+          ]
+        },
+        {
+          "name": "Parabola",
+          "tier": 2,
+          "aliases": [
+            "graphing a parabola"
+          ]
+        },
+        {
+          "name": "Graphing",
+          "tier": 2,
+          "aliases": [
+            "graph",
+            "graphing equations"
+          ]
+        },
+        {
+          "name": "Exponential function",
+          "tier": 2,
+          "aliases": [
+            "exponential growth",
+            "exponential decay",
+            "exponential"
+          ]
+        },
+        {
+          "name": "Reciprocal",
+          "tier": 2,
+          "aliases": [
+            "multiplicative inverse"
+          ]
+        },
+        {
+          "name": "Greatest common factor",
+          "tier": 2,
+          "aliases": [
+            "gcf",
+            "gcd",
+            "greatest common divisor"
+          ]
+        },
+        {
+          "name": "Least common multiple",
+          "tier": 2,
+          "aliases": [
+            "lcm",
+            "lcd",
+            "least common denominator"
+          ]
+        },
+        {
+          "name": "Factor by grouping",
+          "tier": 2,
+          "aliases": [
+            "grouping"
+          ]
+        },
+        {
+          "name": "Roots of a polynomial",
+          "tier": 2,
+          "aliases": [
+            "roots",
+            "zeros",
+            "zeroes",
+            "x-intercepts"
+          ]
+        },
+        {
+          "name": "Identity property",
+          "tier": 3,
+          "aliases": [
+            "additive identity",
+            "multiplicative identity"
+          ]
+        },
+        {
+          "name": "Cramer's rule",
+          "tier": 3,
+          "aliases": [
+            "cramer"
+          ]
+        },
+        {
+          "name": "Gaussian elimination",
+          "tier": 3,
+          "aliases": [
+            "row reduction",
+            "gauss jordan elimination"
+          ]
+        },
+        {
+          "name": "Binomial theorem",
+          "tier": 3,
+          "aliases": [
+            "binomial expansion"
+          ]
+        },
+        {
+          "name": "Rational root theorem",
+          "tier": 3,
+          "aliases": [
+            "rational zeros theorem"
+          ]
+        },
+        {
+          "name": "Remainder theorem",
+          "tier": 3
+        },
+        {
+          "name": "Factor theorem",
+          "tier": 3
+        },
+        {
+          "name": "Fundamental theorem of algebra",
+          "tier": 3
+        },
+        {
+          "name": "Change of base formula",
+          "tier": 3,
+          "aliases": [
+            "change of base"
+          ]
+        },
+        {
+          "name": "Direct variation",
+          "tier": 3
+        },
+        {
+          "name": "Inverse variation",
+          "tier": 3
+        },
+        {
+          "name": "Function composition",
+          "tier": 3,
+          "aliases": [
+            "composite function",
+            "composition of functions"
+          ]
+        },
+        {
+          "name": "Sum of cubes",
+          "tier": 3,
+          "aliases": [
+            "difference of cubes"
+          ]
+        },
+        {
+          "name": "Extraneous solution",
+          "tier": 3,
+          "aliases": [
+            "extraneous root"
+          ]
+        },
+        {
+          "name": "Partial fraction decomposition",
+          "tier": 3
+        },
+        {
+          "name": "Descartes' rule of signs",
+          "tier": 4,
+          "aliases": [
+            "rule of signs"
+          ]
+        },
+        {
+          "name": "Vieta's formulas",
+          "tier": 4,
+          "aliases": [
+            "vieta"
+          ]
+        },
+        {
+          "name": "Horner's method",
+          "tier": 4,
+          "aliases": [
+            "horner"
+          ]
+        },
+        {
+          "name": "Matrix inverse",
+          "tier": 4,
+          "aliases": [
+            "inverse matrix"
+          ]
+        },
+        {
+          "name": "Group theory",
+          "tier": 5,
+          "aliases": [
+            "groups",
+            "abstract algebra"
+          ],
+          "note": "The algebra of symmetry, used for crystal structures and Rubik's cubes."
+        },
+        {
+          "name": "Galois theory",
+          "tier": 5,
+          "aliases": [
+            "galois"
+          ],
+          "note": "Explains why there is no general formula for fifth-degree equations."
+        }
+      ]
+    },
+    {
+      "id": "mth-random-civil-quantity",
+      "topic": "math-statistics",
+      "text": "Name a civil engineering quantity that varies randomly enough to need statistics",
+      "difficulty": "fe",
+      "fe": [
+        "math-stats"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Rainfall",
+          "tier": 0,
+          "aliases": [
+            "precipitation",
+            "rain",
+            "rainfall depth"
+          ]
+        },
+        {
+          "name": "Concrete strength",
+          "tier": 0,
+          "aliases": [
+            "compressive strength",
+            "f'c",
+            "concrete compressive strength",
+            "cylinder strength"
+          ]
+        },
+        {
+          "name": "Traffic volume",
+          "tier": 0,
+          "aliases": [
+            "traffic",
+            "traffic count",
+            "aadt",
+            "adt"
+          ]
+        },
+        {
+          "name": "Wind speed",
+          "tier": 0,
+          "aliases": [
+            "wind",
+            "hurricane winds",
+            "wind load"
+          ]
+        },
+        {
+          "name": "Flood flow",
+          "tier": 1,
+          "aliases": [
+            "peak flow",
+            "streamflow",
+            "river flow",
+            "flood discharge",
+            "flood",
+            "runoff",
+            "stormwater runoff"
+          ]
+        },
+        {
+          "name": "Earthquake ground motion",
+          "tier": 1,
+          "aliases": [
+            "earthquake",
+            "pga",
+            "peak ground acceleration",
+            "ground acceleration",
+            "earthquake magnitude"
+          ]
+        },
+        {
+          "name": "Live load",
+          "tier": 1,
+          "aliases": [
+            "occupancy load",
+            "floor live load"
+          ]
+        },
+        {
+          "name": "Snow load",
+          "tier": 1,
+          "aliases": [
+            "ground snow load",
+            "snowfall",
+            "snow depth"
+          ]
+        },
+        {
+          "name": "Soil strength",
+          "tier": 1,
+          "aliases": [
+            "soil shear strength",
+            "undrained shear strength",
+            "friction angle",
+            "cohesion",
+            "soil properties"
+          ]
+        },
+        {
+          "name": "Steel yield strength",
+          "tier": 2,
+          "aliases": [
+            "yield strength",
+            "fy",
+            "steel strength"
+          ]
+        },
+        {
+          "name": "Vehicle speed",
+          "tier": 2,
+          "aliases": [
+            "spot speed",
+            "85th percentile speed",
+            "traffic speed",
+            "speed"
+          ]
+        },
+        {
+          "name": "Travel time",
+          "tier": 2,
+          "aliases": [
+            "commute time"
+          ]
+        },
+        {
+          "name": "Wave height",
+          "tier": 2,
+          "aliases": [
+            "significant wave height",
+            "waves"
+          ]
+        },
+        {
+          "name": "Groundwater level",
+          "tier": 2,
+          "aliases": [
+            "water table",
+            "groundwater"
+          ]
+        },
+        {
+          "name": "Water demand",
+          "tier": 2,
+          "aliases": [
+            "water use",
+            "water consumption",
+            "peak demand"
+          ]
+        },
+        {
+          "name": "Air temperature",
+          "tier": 2,
+          "aliases": [
+            "temperature"
+          ]
+        },
+        {
+          "name": "Rainfall intensity",
+          "tier": 2,
+          "aliases": [
+            "storm intensity",
+            "idf"
+          ]
+        },
+        {
+          "name": "Truck weight",
+          "tier": 2,
+          "aliases": [
+            "axle load",
+            "axle weight",
+            "truck loads",
+            "vehicle weight"
+          ]
+        },
+        {
+          "name": "Settlement",
+          "tier": 2,
+          "aliases": [
+            "foundation settlement"
+          ]
+        },
+        {
+          "name": "Asphalt density",
+          "tier": 2,
+          "aliases": [
+            "in-place density",
+            "compaction density",
+            "field density"
+          ]
+        },
+        {
+          "name": "Slump",
+          "tier": 2,
+          "aliases": [
+            "concrete slump"
+          ]
+        },
+        {
+          "name": "Moisture content",
+          "tier": 2,
+          "aliases": [
+            "water content",
+            "soil moisture"
+          ]
+        },
+        {
+          "name": "SPT blow count",
+          "tier": 2,
+          "aliases": [
+            "spt n-value",
+            "n-value",
+            "spt"
+          ]
+        },
+        {
+          "name": "Construction cost",
+          "tier": 2,
+          "aliases": [
+            "bid price",
+            "cost"
+          ]
+        },
+        {
+          "name": "Activity duration",
+          "tier": 2,
+          "aliases": [
+            "task duration",
+            "project duration",
+            "schedule duration"
+          ]
+        },
+        {
+          "name": "Measurement error",
+          "tier": 2,
+          "aliases": [
+            "random error",
+            "survey error",
+            "surveying error"
+          ]
+        },
+        {
+          "name": "Crash frequency",
+          "tier": 2,
+          "aliases": [
+            "crashes",
+            "crash rate",
+            "accidents",
+            "accident rate"
+          ]
+        },
+        {
+          "name": "Pollutant concentration",
+          "tier": 2,
+          "aliases": [
+            "effluent concentration",
+            "pollutant levels",
+            "bod",
+            "pollution",
+            "water quality",
+            "air quality"
+          ]
+        },
+        {
+          "name": "Wastewater flow",
+          "tier": 2,
+          "aliases": [
+            "sewer flow",
+            "sewage flow"
+          ]
+        },
+        {
+          "name": "Air content",
+          "tier": 3,
+          "aliases": [
+            "entrained air",
+            "air content of concrete"
+          ]
+        },
+        {
+          "name": "Hydraulic conductivity",
+          "tier": 3,
+          "aliases": [
+            "permeability"
+          ]
+        },
+        {
+          "name": "Pavement roughness",
+          "tier": 3,
+          "aliases": [
+            "iri",
+            "international roughness index"
+          ]
+        },
+        {
+          "name": "River stage",
+          "tier": 3,
+          "aliases": [
+            "water level",
+            "stage"
+          ]
+        },
+        {
+          "name": "Sediment load",
+          "tier": 3,
+          "aliases": [
+            "sediment yield",
+            "sediment transport"
+          ]
+        },
+        {
+          "name": "Evaporation",
+          "tier": 3,
+          "aliases": [
+            "evaporation rate"
+          ]
+        },
+        {
+          "name": "Infiltration rate",
+          "tier": 3,
+          "aliases": [
+            "infiltration"
+          ]
+        },
+        {
+          "name": "Vehicle arrivals",
+          "tier": 3,
+          "aliases": [
+            "arrival rate",
+            "arrivals",
+            "headway",
+            "time headway"
+          ]
+        },
+        {
+          "name": "Queue length",
+          "tier": 3,
+          "aliases": [
+            "queue"
+          ]
+        },
+        {
+          "name": "Timber strength",
+          "tier": 3,
+          "aliases": [
+            "lumber strength",
+            "wood strength"
+          ]
+        },
+        {
+          "name": "Aggregate gradation",
+          "tier": 3,
+          "aliases": [
+            "gradation"
+          ]
+        },
+        {
+          "name": "Asphalt binder content",
+          "tier": 3,
+          "aliases": [
+            "binder content",
+            "asphalt content"
+          ]
+        },
+        {
+          "name": "Pile capacity",
+          "tier": 3,
+          "aliases": [
+            "pile load capacity"
+          ]
+        },
+        {
+          "name": "Storm surge",
+          "tier": 3
+        },
+        {
+          "name": "Relative humidity",
+          "tier": 3,
+          "aliases": [
+            "humidity"
+          ]
+        },
+        {
+          "name": "Drought",
+          "tier": 3,
+          "aliases": [
+            "drought duration"
+          ]
+        },
+        {
+          "name": "Tide level",
+          "tier": 3,
+          "aliases": [
+            "tide"
+          ]
+        },
+        {
+          "name": "Population growth",
+          "tier": 3,
+          "aliases": [
+            "population",
+            "population forecast"
+          ]
+        },
+        {
+          "name": "Transit ridership",
+          "tier": 3,
+          "aliases": [
+            "ridership"
+          ]
+        },
+        {
+          "name": "Trip generation",
+          "tier": 3,
+          "aliases": [
+            "trips"
+          ]
+        },
+        {
+          "name": "Pavement condition",
+          "tier": 3,
+          "aliases": [
+            "pci",
+            "cracking",
+            "rutting"
+          ]
+        },
+        {
+          "name": "Tornado occurrence",
+          "tier": 4,
+          "aliases": [
+            "tornado",
+            "tornadoes"
+          ]
+        },
+        {
+          "name": "Dead load",
+          "tier": 3,
+          "aliases": [
+            "self weight"
+          ],
+          "note": "Even dead load gets a bias and COV in LRFD calibration."
+        },
+        {
+          "name": "Reservoir inflow",
+          "tier": 3,
+          "aliases": [
+            "inflow"
+          ]
+        },
+        {
+          "name": "Dissolved oxygen",
+          "tier": 3,
+          "aliases": [
+            "do"
+          ]
+        },
+        {
+          "name": "Noise level",
+          "tier": 3,
+          "aliases": [
+            "traffic noise",
+            "sound level"
+          ]
+        },
+        {
+          "name": "Labor productivity",
+          "tier": 3,
+          "aliases": [
+            "productivity",
+            "production rate"
+          ]
+        },
+        {
+          "name": "Weather delays",
+          "tier": 3,
+          "aliases": [
+            "weather days",
+            "rain days"
+          ]
+        },
+        {
+          "name": "Material prices",
+          "tier": 3,
+          "aliases": [
+            "material costs",
+            "steel prices"
+          ]
+        },
+        {
+          "name": "Cone tip resistance",
+          "tier": 4,
+          "aliases": [
+            "cpt tip resistance",
+            "cpt",
+            "qc"
+          ]
+        },
+        {
+          "name": "Compression index",
+          "tier": 4,
+          "aliases": [
+            "compressibility",
+            "cc"
+          ]
+        },
+        {
+          "name": "Soil unit weight",
+          "tier": 4,
+          "aliases": [
+            "unit weight"
+          ]
+        },
+        {
+          "name": "Fabrication tolerance",
+          "tier": 4,
+          "aliases": [
+            "dimensional tolerance",
+            "plate thickness",
+            "dimensions"
+          ]
+        },
+        {
+          "name": "Concrete cover",
+          "tier": 4,
+          "aliases": [
+            "cover depth",
+            "rebar cover"
+          ]
+        },
+        {
+          "name": "Fecal coliform",
+          "tier": 4,
+          "aliases": [
+            "e coli",
+            "bacteria count"
+          ]
+        },
+        {
+          "name": "Sea level",
+          "tier": 4,
+          "aliases": [
+            "sea level rise"
+          ]
+        },
+        {
+          "name": "Ice thickness",
+          "tier": 4,
+          "aliases": [
+            "ice load",
+            "ice"
+          ]
+        },
+        {
+          "name": "Corrosion rate",
+          "tier": 4,
+          "aliases": [
+            "section loss"
+          ]
+        },
+        {
+          "name": "Fatigue life",
+          "tier": 4,
+          "aliases": [
+            "cycles to failure"
+          ]
+        },
+        {
+          "name": "Interest rate",
+          "tier": 4,
+          "aliases": [
+            "discount rate"
+          ]
+        },
+        {
+          "name": "Model uncertainty",
+          "tier": 5,
+          "aliases": [
+            "professional factor",
+            "model error"
+          ],
+          "note": "The ratio of tested to predicted strength is itself a random variable."
+        },
+        {
+          "name": "Weld toe geometry",
+          "tier": 5,
+          "aliases": [
+            "weld profile"
           ]
         }
       ]

@@ -122,7 +122,9 @@
             "accelerating admixture",
             "calcium chloride",
             "set accelerator",
-            "CaCl2"
+            "CaCl2",
+            "non chloride accelerator",
+            "NCA"
           ]
         },
         {
@@ -205,7 +207,9 @@
           "tier": 3,
           "aliases": [
             "calcium nitrite",
-            "corrosion-inhibiting admixture"
+            "corrosion-inhibiting admixture",
+            "CNI",
+            "calcium nitrite inhibitor"
           ],
           "note": "Calcium nitrite is the classic one, protecting rebar against chlorides."
         },
@@ -238,7 +242,9 @@
             "colorant",
             "integral color",
             "integral colour",
-            "color"
+            "color",
+            "coloring",
+            "colour"
           ],
           "note": "Usually iron oxides, dosed as a percentage of cement for colored concrete."
         },
@@ -505,7 +511,10 @@
         },
         {
           "name": "Mass concrete",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "mass"
+          ]
         },
         {
           "name": "Plain concrete",
@@ -539,7 +548,12 @@
           "tier": 2,
           "aliases": [
             "HES concrete",
-            "fast-track concrete"
+            "fast-track concrete",
+            "rapid set concrete",
+            "rapid setting concrete",
+            "fast setting concrete",
+            "quick set concrete",
+            "rapid-set"
           ],
           "note": "Gains strength quickly via Type III cement, accelerators or low w/cm."
         },
@@ -643,7 +657,10 @@
           "name": "Asphalt concrete",
           "tier": 3,
           "aliases": [
-            "AC"
+            "AC",
+            "asphalt",
+            "blacktop",
+            "hot mix asphalt"
           ],
           "note": "Aggregate bound by asphalt binder: the 'blacktop' mix."
         },
@@ -882,6 +899,64 @@
             "pumpable concrete",
             "pump concrete"
           ]
+        },
+        {
+          "name": "Low-carbon concrete",
+          "tier": 3,
+          "aliases": [
+            "green concrete",
+            "low carbon",
+            "sustainable concrete",
+            "carbon neutral concrete",
+            "low-CO2 concrete"
+          ]
+        },
+        {
+          "name": "3D-printed concrete",
+          "tier": 3,
+          "aliases": [
+            "printed concrete",
+            "additive manufacturing concrete"
+          ]
+        },
+        {
+          "name": "Hot-weather concrete",
+          "tier": 3,
+          "aliases": [
+            "hot weather concreting"
+          ]
+        },
+        {
+          "name": "Cold-weather concrete",
+          "tier": 3,
+          "aliases": [
+            "cold weather concreting",
+            "winter concrete"
+          ]
+        },
+        {
+          "name": "CO2-mineralized concrete",
+          "tier": 5,
+          "aliases": [
+            "carbon cured concrete",
+            "carbon injected concrete",
+            "CO2 cured concrete"
+          ]
+        },
+        {
+          "name": "Self-sensing concrete",
+          "tier": 5,
+          "aliases": [
+            "smart concrete"
+          ]
+        },
+        {
+          "name": "High-volume fly ash concrete",
+          "tier": 4,
+          "aliases": [
+            "HVFA",
+            "HVFA concrete"
+          ]
         }
       ]
     },
@@ -1014,7 +1089,9 @@
           "aliases": [
             "compaction",
             "vibration",
-            "vibrating"
+            "vibrating",
+            "honeycombing",
+            "poor consolidation"
           ]
         },
         {
@@ -1339,7 +1416,9 @@
           "aliases": [
             "Type 1S",
             "portland blast-furnace slag cement",
-            "slag cement blend"
+            "slag cement blend",
+            "portland slag cement",
+            "blast furnace slag cement"
           ],
           "note": "ASTM C595 blended cement with slag."
         },
@@ -1348,7 +1427,8 @@
           "tier": 3,
           "aliases": [
             "Type 1P",
-            "portland-pozzolan cement"
+            "portland-pozzolan cement",
+            "pozzolan cement"
           ],
           "note": "ASTM C595 blended cement with fly ash or another pozzolan."
         },
@@ -1402,7 +1482,8 @@
           "name": "Type HE",
           "tier": 3,
           "aliases": [
-            "HE cement"
+            "HE cement",
+            "HE"
           ],
           "note": "ASTM C1157 high early-strength."
         },
@@ -1410,7 +1491,8 @@
           "name": "Type MS",
           "tier": 4,
           "aliases": [
-            "MS cement"
+            "MS cement",
+            "MS"
           ],
           "note": "ASTM C1157 moderate sulfate resistance."
         },
@@ -1418,7 +1500,8 @@
           "name": "Type HS",
           "tier": 4,
           "aliases": [
-            "HS cement"
+            "HS cement",
+            "HS"
           ],
           "note": "ASTM C1157 high sulfate resistance."
         },
@@ -1426,7 +1509,8 @@
           "name": "Type MH",
           "tier": 4,
           "aliases": [
-            "MH cement"
+            "MH cement",
+            "MH"
           ],
           "note": "ASTM C1157 moderate heat of hydration."
         },
@@ -1434,7 +1518,8 @@
           "name": "Type LH",
           "tier": 4,
           "aliases": [
-            "LH cement"
+            "LH cement",
+            "LH"
           ],
           "note": "ASTM C1157 low heat of hydration."
         },
@@ -1553,6 +1638,15 @@
             "C595"
           ],
           "note": "ASTM C595 blended hydraulic cements: Types IL, IS, IP and IT"
+        },
+        {
+          "name": "Slag cement",
+          "tier": 3,
+          "aliases": [
+            "GGBFS",
+            "ground granulated blast furnace slag"
+          ],
+          "note": "ASTM C989 slag cement (GGBFS), a hydraulic cement on its own; Type IS is the blended portland cement."
         }
       ]
     },
@@ -1585,7 +1679,9 @@
             "ASTM C39",
             "cube test",
             "cube strength",
-            "strength"
+            "strength",
+            "compression test",
+            "break"
           ]
         },
         {
@@ -1594,7 +1690,8 @@
           "aliases": [
             "pressure meter",
             "air meter",
-            "pressure method"
+            "pressure method",
+            "air test"
           ]
         },
         {
@@ -1852,7 +1949,8 @@
           "name": "Flow table",
           "tier": 4,
           "aliases": [
-            "flow table test"
+            "flow table test",
+            "flow test"
           ]
         },
         {
@@ -1972,6 +2070,17 @@
             "ASTM C1074"
           ],
           "note": "Estimates in-place strength from temperature history (ASTM C1074)"
+        },
+        {
+          "name": "Water-cement ratio",
+          "tier": 2,
+          "aliases": [
+            "w/c",
+            "w/cm",
+            "water content",
+            "water-cementitious ratio",
+            "w/c ratio"
+          ]
         }
       ]
     },
@@ -2048,7 +2157,9 @@
           "aliases": [
             "thermal stress",
             "temperature change",
-            "temperature"
+            "temperature",
+            "thermal",
+            "temperature cracking"
           ]
         },
         {
@@ -2360,6 +2471,46 @@
             "calcium oxychloride"
           ],
           "note": "Calcium and magnesium chloride deicers react with the paste and damage pavement joints."
+        },
+        {
+          "name": "Creep",
+          "tier": 3,
+          "aliases": [
+            "creep deflection",
+            "creep cracking"
+          ]
+        },
+        {
+          "name": "Water infiltration",
+          "tier": 2,
+          "aliases": [
+            "water",
+            "moisture",
+            "water intrusion",
+            "leaks",
+            "leaking",
+            "water penetration"
+          ]
+        },
+        {
+          "name": "Tree roots",
+          "tier": 3,
+          "aliases": [
+            "roots",
+            "root growth"
+          ]
+        },
+        {
+          "name": "Structural cracking",
+          "tier": 2,
+          "aliases": [
+            "flexural cracking",
+            "shear cracking",
+            "load cracking",
+            "structural cracks",
+            "flexural cracks",
+            "shear cracks"
+          ]
         }
       ]
     },
@@ -2805,7 +2956,10 @@
             "minus 200",
             "P200",
             "wash test",
-            "ASTM C117"
+            "ASTM C117",
+            "fines",
+            "percent fines",
+            "material finer than 200 sieve"
           ],
           "note": "Material finer than the 75-um (No. 200) sieve, by washing."
         },
@@ -2827,7 +2981,9 @@
             "clay lumps",
             "friable particles",
             "cleanliness",
-            "cleanness"
+            "cleanness",
+            "clay content",
+            "clay lumps and friable particles"
           ]
         },
         {
@@ -3186,7 +3342,9 @@
           "aliases": [
             "work hardening",
             "cold working",
-            "cold work"
+            "cold work",
+            "cold rolling",
+            "cold rolled"
           ],
           "note": "Plastic deformation raises strength; annealing removes it."
         },
@@ -3509,6 +3667,22 @@
             "eutectic reaction"
           ],
           "note": "4.3% C on the iron-carbon diagram (ledeburite), distinct from the 0.76% C eutectoid"
+        },
+        {
+          "name": "Hot rolling",
+          "tier": 3,
+          "aliases": [
+            "hot rolled",
+            "hot working"
+          ]
+        },
+        {
+          "name": "Forging",
+          "tier": 3,
+          "aliases": [
+            "forged",
+            "forge"
+          ]
         }
       ]
     },
@@ -3819,7 +3993,8 @@
           "name": "Stress corrosion cracking",
           "tier": 2,
           "aliases": [
-            "SCC"
+            "SCC",
+            "stress corrosion"
           ]
         },
         {
@@ -3938,7 +4113,9 @@
           "aliases": [
             "zinc rich paint",
             "organic zinc",
-            "inorganic zinc"
+            "inorganic zinc",
+            "zinc primer",
+            "cold galvanizing"
           ],
           "note": "Zinc dust in the primer gives sacrificial protection."
         },
@@ -4125,6 +4302,17 @@
             "sherardising"
           ],
           "note": "Diffusion zinc coating applied in a heated drum of zinc dust."
+        },
+        {
+          "name": "Rust-preventive oil",
+          "tier": 3,
+          "aliases": [
+            "oil",
+            "grease",
+            "rust preventive",
+            "cosmoline",
+            "oiling"
+          ]
         }
       ]
     },
@@ -4258,7 +4446,8 @@
             "orthotropic",
             "orthotropy",
             "grain direction",
-            "grain orientation"
+            "grain orientation",
+            "grain"
           ]
         },
         {
@@ -4266,7 +4455,8 @@
           "tier": 2,
           "aliases": [
             "impact strength",
-            "impact bending"
+            "impact bending",
+            "impact resistance"
           ]
         },
         {
@@ -4439,7 +4629,9 @@
           "aliases": [
             "flame spread index",
             "FSI",
-            "flame spread rating"
+            "flame spread rating",
+            "flammability",
+            "combustibility"
           ],
           "note": "Surface burning characteristic (ASTM E84)."
         },
@@ -4489,6 +4681,14 @@
             "heat capacity"
           ],
           "note": "Heat needed to warm wood; rises with moisture content."
+        },
+        {
+          "name": "Color",
+          "tier": 4,
+          "aliases": [
+            "colour",
+            "heartwood color"
+          ]
         }
       ]
     },
@@ -4518,7 +4718,9 @@
           "tier": 0,
           "aliases": [
             "glued laminated timber",
-            "glue-laminated timber"
+            "glue-laminated timber",
+            "laminated timber",
+            "glulam beam"
           ]
         },
         {
@@ -5104,14 +5306,16 @@
             "pressure treated",
             "pressure-treated lumber",
             "PT lumber",
-            "vacuum pressure impregnation"
+            "vacuum pressure impregnation",
+            "PT"
           ]
         },
         {
           "name": "Creosote",
           "tier": 0,
           "aliases": [
-            "coal-tar creosote"
+            "coal-tar creosote",
+            "tar"
           ]
         },
         {
@@ -5152,7 +5356,8 @@
             "boric acid",
             "DOT",
             "disodium octaborate tetrahydrate",
-            "boron"
+            "boron",
+            "borax"
           ]
         },
         {
@@ -5345,7 +5550,8 @@
           "name": "Furfurylation",
           "tier": 5,
           "aliases": [
-            "furfurylated wood"
+            "furfurylated wood",
+            "kebony"
           ],
           "note": "Wood impregnated with furfuryl alcohol and cured."
         },
@@ -5417,6 +5623,15 @@
             "oil-type preservative",
             "oil-based preservative"
           ]
+        },
+        {
+          "name": "Copper sulfate",
+          "tier": 5,
+          "aliases": [
+            "blue vitriol",
+            "copper sulphate"
+          ],
+          "note": "Used in the Boucherie sap-displacement process."
         }
       ]
     },
@@ -5452,7 +5667,11 @@
         },
         {
           "name": "Curing",
-          "tier": 0
+          "tier": 0,
+          "aliases": [
+            "cure",
+            "cured"
+          ]
         },
         {
           "name": "Screeding",
@@ -5522,7 +5741,9 @@
             "sprinkling",
             "water curing",
             "fog spray",
-            "fog misting"
+            "fog misting",
+            "wet cure",
+            "water cure"
           ]
         },
         {
@@ -5639,7 +5860,9 @@
           "tier": 3,
           "aliases": [
             "polyethylene sheeting",
-            "poly sheeting"
+            "poly sheeting",
+            "plastic",
+            "6 mil poly"
           ]
         },
         {
@@ -5794,6 +6017,25 @@
             "prewetted lightweight aggregate"
           ],
           "note": "Saturated lightweight fines release water inside the mix as it hydrates."
+        },
+        {
+          "name": "Swirl finish",
+          "tier": 3,
+          "aliases": [
+            "swirl trowel finish",
+            "swirl float finish"
+          ]
+        },
+        {
+          "name": "Cure and seal",
+          "tier": 3,
+          "aliases": [
+            "sealing",
+            "cure and seal compound",
+            "curing and sealing compound",
+            "concrete sealer"
+          ],
+          "note": "A compound that cures the slab and leaves a protective seal (ASTM C1315)."
         }
       ]
     },
@@ -5909,7 +6151,9 @@
             "RS-1",
             "RS-2",
             "CRS-2",
-            "CRS-1"
+            "CRS-1",
+            "RS",
+            "CRS"
           ]
         },
         {
@@ -5918,7 +6162,9 @@
           "aliases": [
             "medium setting",
             "MS-2",
-            "CMS-2"
+            "CMS-2",
+            "MS",
+            "CMS"
           ]
         },
         {
@@ -5929,7 +6175,9 @@
             "SS-1",
             "SS-1h",
             "CSS-1h",
-            "CSS-1"
+            "CSS-1",
+            "SS",
+            "CSS"
           ]
         },
         {
@@ -6317,7 +6565,10 @@
           "aliases": [
             "Hamburg",
             "Hamburg wheel tracking test",
-            "HWTT"
+            "HWTT",
+            "rutting test",
+            "rut test",
+            "wheel tracking test"
           ],
           "note": "A steel wheel rolls over submerged specimens: rutting and stripping."
         },
@@ -6336,7 +6587,10 @@
             "TSR",
             "Lottman test",
             "modified Lottman",
-            "AASHTO T 283"
+            "AASHTO T 283",
+            "moisture susceptibility",
+            "moisture susceptibility test",
+            "moisture damage test"
           ],
           "note": "Wet over dry indirect tensile strength: moisture susceptibility."
         },
@@ -6354,7 +6608,9 @@
           "tier": 3,
           "aliases": [
             "ignition test",
-            "binder content by ignition"
+            "binder content by ignition",
+            "burn off",
+            "burn-off oven"
           ],
           "note": "Burns off binder to measure asphalt content."
         },
@@ -6685,7 +6941,10 @@
             "Gmm",
             "maximum specific gravity",
             "Rice specific gravity",
-            "Rice"
+            "Rice",
+            "theoretical max",
+            "max theoretical specific gravity",
+            "max specific gravity"
           ]
         },
         {
@@ -6980,6 +7239,18 @@
             "600 kPa"
           ],
           "note": "Superpave gyratory consolidation pressure is 600 kPa."
+        },
+        {
+          "name": "Percent compaction",
+          "tier": 2,
+          "aliases": [
+            "compaction",
+            "relative compaction",
+            "in-place density",
+            "field density",
+            "mat density"
+          ],
+          "note": "In-place density as a percent of Gmm; specs usually want about 92 to 97 percent."
         }
       ]
     },
@@ -7296,6 +7567,50 @@
             "GPM"
           ],
           "note": "In-place corrosion-rate measurement of rebar."
+        },
+        {
+          "name": "Drone inspection",
+          "tier": 3,
+          "aliases": [
+            "drone",
+            "UAV inspection",
+            "UAV"
+          ]
+        },
+        {
+          "name": "Load test",
+          "tier": 3,
+          "aliases": [
+            "proof load test",
+            "load testing",
+            "static load test"
+          ]
+        },
+        {
+          "name": "Vacuum box test",
+          "tier": 4,
+          "aliases": [
+            "leak test",
+            "leak testing",
+            "vacuum box"
+          ]
+        },
+        {
+          "name": "Strain gauge monitoring",
+          "tier": 4,
+          "aliases": [
+            "strain gauges",
+            "strain gage"
+          ]
+        },
+        {
+          "name": "Vibration testing",
+          "tier": 4,
+          "aliases": [
+            "modal testing",
+            "vibration test",
+            "modal analysis test"
+          ]
         }
       ]
     },
@@ -7413,7 +7728,10 @@
           "aliases": [
             "mudjacking",
             "polyjacking",
-            "slab lifting"
+            "slab lifting",
+            "foam jacking",
+            "foam lifting",
+            "polyurethane foam lifting"
           ],
           "note": "Pumping grout or foam under a settled slab to lift it."
         },
@@ -7655,7 +7973,8 @@
           "name": "UHPC overlay",
           "tier": 5,
           "aliases": [
-            "ultra-high performance concrete overlay"
+            "ultra-high performance concrete overlay",
+            "UHPC"
           ],
           "note": "Thin overlay of UHPC on bridge decks."
         },
@@ -8140,6 +8459,17 @@
             "ag"
           ],
           "note": "The thin metal layer in most low-E glass coatings."
+        },
+        {
+          "name": "Cold-formed steel",
+          "tier": 1,
+          "aliases": [
+            "CFS",
+            "light gauge steel",
+            "light-gage steel",
+            "cold formed",
+            "metal studs"
+          ]
         }
       ]
     },
@@ -8456,7 +8786,9 @@
           "name": "SBS",
           "tier": 4,
           "aliases": [
-            "styrene-butadiene-styrene"
+            "styrene-butadiene-styrene",
+            "polymer modified bitumen",
+            "SBS modified bitumen"
           ],
           "note": "Asphalt binder and roofing modifier."
         },
@@ -8611,6 +8943,41 @@
             "ethylene vinyl acetate"
           ],
           "note": "Solar panel encapsulant and asphalt modifier."
+        },
+        {
+          "name": "Geosynthetics",
+          "tier": 2,
+          "aliases": [
+            "geotextile",
+            "geomembrane",
+            "geogrid",
+            "filter fabric"
+          ]
+        },
+        {
+          "name": "Rubber",
+          "tier": 1,
+          "aliases": [
+            "elastomer",
+            "synthetic rubber"
+          ]
+        },
+        {
+          "name": "Foam plastic",
+          "tier": 1,
+          "aliases": [
+            "foam",
+            "rigid foam",
+            "foam insulation",
+            "plastic foam"
+          ]
+        },
+        {
+          "name": "Resin",
+          "tier": 2,
+          "aliases": [
+            "synthetic resin"
+          ]
         }
       ]
     },
@@ -8630,7 +8997,8 @@
           "aliases": [
             "rc",
             "reinforced",
-            "rebar concrete"
+            "rebar concrete",
+            "steel reinforced concrete"
           ]
         },
         {
@@ -9182,6 +9550,28 @@
             "bamboo reinforcement"
           ],
           "note": "A natural fiber composite, used whole, as laminated panels or as reinforcement."
+        },
+        {
+          "name": "Nylon fibers",
+          "tier": 4,
+          "aliases": [
+            "nylon"
+          ]
+        },
+        {
+          "name": "Natural fibers",
+          "tier": 3,
+          "aliases": [
+            "plant fibers"
+          ]
+        },
+        {
+          "name": "Medium-density fiberboard",
+          "tier": 3,
+          "aliases": [
+            "MDF",
+            "fiberboard"
+          ]
         }
       ]
     },
@@ -9203,7 +9593,9 @@
             "class f fly ash",
             "class c fly ash",
             "pulverized fuel ash",
-            "pfa"
+            "pfa",
+            "ash",
+            "coal combustion products"
           ],
           "note": "Coal-combustion byproduct used as a pozzolan."
         },
@@ -9320,7 +9712,8 @@
             "recycled plastic lumber",
             "recycled pet",
             "waste plastic",
-            "recycled hdpe"
+            "recycled hdpe",
+            "composite decking"
           ]
         },
         {
@@ -9411,7 +9804,9 @@
             "spoil",
             "reused soil",
             "onsite fill",
-            "native soil reuse"
+            "native soil reuse",
+            "fill",
+            "reused fill"
           ]
         },
         {
@@ -9644,6 +10039,14 @@
             "vtae"
           ],
           "note": "Asphalt binder extender; its use is debated."
+        },
+        {
+          "name": "Recycled carpet",
+          "tier": 4,
+          "aliases": [
+            "carpet",
+            "carpet fiber"
+          ]
         }
       ]
     },
@@ -9699,7 +10102,9 @@
             "instron",
             "tensile testing machine",
             "tension machine",
-            "load frame"
+            "load frame",
+            "testing machine",
+            "tensile tester"
           ]
         },
         {
@@ -9728,7 +10133,8 @@
             "concrete cylinder molds",
             "cylinder molds 4x8",
             "plastic cylinder molds",
-            "cylinder moulds"
+            "cylinder moulds",
+            "molds"
           ]
         },
         {
@@ -10075,7 +10481,9 @@
             "neoprene caps",
             "pad caps",
             "retainer caps",
-            "neoprene"
+            "neoprene",
+            "cylinder caps",
+            "caps"
           ]
         },
         {
@@ -10152,7 +10560,8 @@
             "wet saw",
             "specimen saw",
             "cut-off saw",
-            "diamond saw"
+            "diamond saw",
+            "saw"
           ]
         },
         {
@@ -10536,6 +10945,45 @@
             "funnel"
           ],
           "note": "Grout fluidity (ASTM C939)."
+        },
+        {
+          "name": "Sample bags",
+          "tier": 3,
+          "aliases": [
+            "bags"
+          ]
+        },
+        {
+          "name": "Spatula",
+          "tier": 3
+        },
+        {
+          "name": "Tongs",
+          "tier": 3
+        },
+        {
+          "name": "Data logger",
+          "tier": 3,
+          "aliases": [
+            "data acquisition",
+            "DAQ"
+          ]
+        },
+        {
+          "name": "Microwave oven",
+          "tier": 4,
+          "aliases": [
+            "microwave"
+          ]
+        },
+        {
+          "name": "Speedy moisture tester",
+          "tier": 4,
+          "aliases": [
+            "speedy",
+            "calcium carbide tester",
+            "speedy moisture meter"
+          ]
         }
       ]
     },
@@ -10663,7 +11111,9 @@
           "tier": 2,
           "aliases": [
             "reflective coated glass",
-            "solar reflective glass"
+            "solar reflective glass",
+            "one way glass",
+            "one-way mirror"
           ]
         },
         {
@@ -10691,7 +11141,9 @@
           "aliases": [
             "bulletproof glass",
             "ballistic glass",
-            "bullet resistant glazing"
+            "bullet resistant glazing",
+            "security glass",
+            "security glazing"
           ]
         },
         {
@@ -11093,6 +11545,16 @@
             "monolithic glass",
             "monolithic glazing"
           ]
+        },
+        {
+          "name": "Window film",
+          "tier": 3,
+          "aliases": [
+            "tint film",
+            "solar film",
+            "security film",
+            "safety film"
+          ]
         }
       ]
     },
@@ -11111,7 +11573,10 @@
           "tier": 0,
           "aliases": [
             "thermal resistance",
-            "rsi"
+            "rsi",
+            "insulation value",
+            "thermal insulation",
+            "insulation"
           ]
         },
         {
@@ -11160,7 +11625,10 @@
           "aliases": [
             "sound transmission class",
             "stc rating",
-            "sound transmission"
+            "sound transmission",
+            "sound insulation",
+            "soundproofing",
+            "sound isolation"
           ]
         },
         {
@@ -11177,7 +11645,9 @@
           "tier": 2,
           "aliases": [
             "thermal inertia",
-            "heat storage capacity"
+            "heat storage capacity",
+            "thermal lag",
+            "time lag"
           ]
         },
         {
@@ -11373,7 +11843,8 @@
           "aliases": [
             "ignitability",
             "autoignition temperature",
-            "ignition point"
+            "ignition point",
+            "flash point"
           ]
         },
         {
@@ -11612,6 +12083,15 @@
             "lsg",
             "light to solar gain"
           ]
+        },
+        {
+          "name": "Smoke toxicity",
+          "tier": 4,
+          "aliases": [
+            "toxicity",
+            "toxic gases",
+            "smoke toxicity index"
+          ]
         }
       ]
     },
@@ -11682,7 +12162,8 @@
             "concrete bridge",
             "overpass",
             "bridge deck",
-            "highway bridge"
+            "highway bridge",
+            "deck"
           ]
         },
         {
@@ -11691,7 +12172,9 @@
           "aliases": [
             "concrete dam",
             "gravity dam",
-            "arch dam"
+            "arch dam",
+            "three gorges dam",
+            "three gorges"
           ]
         },
         {
@@ -12074,7 +12557,10 @@
             "aeration basin",
             "wastewater tank",
             "settling tank",
-            "digester"
+            "digester",
+            "water treatment plant",
+            "wastewater treatment plant",
+            "treatment plant"
           ]
         },
         {
@@ -12240,7 +12726,8 @@
             "concrete utility pole",
             "concrete pole",
             "concrete power pole",
-            "spun pole"
+            "spun pole",
+            "concrete light pole"
           ],
           "note": "Spun prestressed poles carry power lines in many coastal areas."
         },
@@ -12259,7 +12746,101 @@
             "high-rise",
             "concrete building",
             "concrete skyscraper",
-            "concrete tower"
+            "concrete tower",
+            "building"
+          ]
+        },
+        {
+          "name": "Concrete beam",
+          "tier": 1,
+          "aliases": [
+            "beam",
+            "girder",
+            "concrete girder",
+            "precast girder"
+          ]
+        },
+        {
+          "name": "Planter",
+          "tier": 3,
+          "aliases": [
+            "planter box"
+          ]
+        },
+        {
+          "name": "Fountain",
+          "tier": 4
+        },
+        {
+          "name": "Lighthouse",
+          "tier": 4
+        },
+        {
+          "name": "Bollard",
+          "tier": 4
+        },
+        {
+          "name": "Bike path",
+          "tier": 3,
+          "aliases": [
+            "bike lane",
+            "multi-use path",
+            "trail",
+            "bike trail",
+            "greenway"
+          ]
+        },
+        {
+          "name": "Sculpture",
+          "tier": 4,
+          "aliases": [
+            "statue"
+          ]
+        },
+        {
+          "name": "Fence post footing",
+          "tier": 3,
+          "aliases": [
+            "post footing",
+            "fence post",
+            "post base"
+          ]
+        },
+        {
+          "name": "Birdbath",
+          "tier": 4
+        },
+        {
+          "name": "Fire pit",
+          "tier": 4
+        },
+        {
+          "name": "Breakwater",
+          "tier": 3,
+          "aliases": [
+            "jetty"
+          ]
+        },
+        {
+          "name": "Dome",
+          "tier": 3,
+          "aliases": [
+            "concrete dome",
+            "thin shell dome"
+          ]
+        },
+        {
+          "name": "Pantheon",
+          "tier": 3,
+          "note": "Roman concrete dome, still the largest unreinforced concrete dome."
+        },
+        {
+          "name": "Building core",
+          "tier": 3,
+          "aliases": [
+            "core",
+            "stair core",
+            "concrete core"
           ]
         }
       ]
@@ -12348,7 +12929,9 @@
             "skyscraper",
             "building frame",
             "skyscraper frame",
-            "high-rise"
+            "high-rise",
+            "building",
+            "steel frame building"
           ]
         },
         {
@@ -12501,7 +13084,10 @@
             "frying pan",
             "cast iron pan",
             "dutch oven",
-            "pan"
+            "pan",
+            "pots",
+            "pots and pans",
+            "cookware"
           ]
         },
         {
@@ -12947,6 +13533,149 @@
           "aliases": [
             "eyebar"
           ]
+        },
+        {
+          "name": "Steel column",
+          "tier": 1,
+          "aliases": [
+            "column",
+            "HSS column",
+            "pipe column"
+          ]
+        },
+        {
+          "name": "Steel door",
+          "tier": 3,
+          "aliases": [
+            "door",
+            "metal door",
+            "hollow metal door"
+          ]
+        },
+        {
+          "name": "Steel gate",
+          "tier": 4,
+          "aliases": [
+            "gate",
+            "metal gate"
+          ]
+        },
+        {
+          "name": "Wire",
+          "tier": 2,
+          "aliases": [
+            "steel wire",
+            "tie wire",
+            "baling wire"
+          ]
+        },
+        {
+          "name": "Hand tools",
+          "tier": 2,
+          "aliases": [
+            "tools",
+            "pliers",
+            "screwdriver",
+            "crowbar",
+            "pry bar"
+          ]
+        },
+        {
+          "name": "Shovel",
+          "tier": 2,
+          "aliases": [
+            "spade"
+          ]
+        },
+        {
+          "name": "Appliances",
+          "tier": 3,
+          "aliases": [
+            "refrigerator",
+            "fridge",
+            "washing machine",
+            "washer",
+            "dryer",
+            "dishwasher"
+          ]
+        },
+        {
+          "name": "Eiffel Tower",
+          "tier": 3,
+          "aliases": [
+            "eiffel"
+          ],
+          "note": "Puddled (wrought) iron."
+        },
+        {
+          "name": "Filing cabinet",
+          "tier": 4,
+          "aliases": [
+            "file cabinet"
+          ]
+        },
+        {
+          "name": "Locker",
+          "tier": 3
+        },
+        {
+          "name": "Hinge",
+          "tier": 3,
+          "aliases": [
+            "door hinge"
+          ]
+        },
+        {
+          "name": "Staple",
+          "tier": 4
+        },
+        {
+          "name": "Needle",
+          "tier": 4,
+          "aliases": [
+            "sewing needle"
+          ]
+        },
+        {
+          "name": "Axe",
+          "tier": 4,
+          "aliases": [
+            "ax",
+            "hatchet"
+          ]
+        },
+        {
+          "name": "Sword",
+          "tier": 4
+        },
+        {
+          "name": "Suit of armor",
+          "tier": 5,
+          "aliases": [
+            "armor",
+            "armour"
+          ]
+        },
+        {
+          "name": "Cannon",
+          "tier": 5,
+          "aliases": [
+            "cannonball"
+          ]
+        },
+        {
+          "name": "Heavy equipment",
+          "tier": 2,
+          "aliases": [
+            "bulldozer",
+            "dozer",
+            "excavator",
+            "tractor",
+            "forklift",
+            "backhoe",
+            "loader",
+            "construction equipment"
+          ]
         }
       ]
     },
@@ -13051,7 +13780,9 @@
             "wood rot",
             "wood decay",
             "rot fungi",
-            "wood decay fungi"
+            "wood decay fungi",
+            "dry rot",
+            "wet rot"
           ]
         },
         {
@@ -13136,7 +13867,9 @@
         {
           "name": "Carpenter ants",
           "tier": 2,
-          "aliases": []
+          "aliases": [
+            "ants"
+          ]
         },
         {
           "name": "Powderpost beetles",
@@ -13205,7 +13938,8 @@
           "aliases": [
             "dissimilar metals",
             "galvanic action",
-            "bimetallic corrosion"
+            "bimetallic corrosion",
+            "electrolysis"
           ]
         },
         {
@@ -13282,7 +14016,8 @@
             "pigeon droppings",
             "guano",
             "bird poop",
-            "pigeons"
+            "pigeons",
+            "birds"
           ],
           "note": "Acidic droppings stain and etch stone and corrode steel."
         },
@@ -13293,7 +14028,9 @@
             "vehicle impact",
             "collisions",
             "vehicle strike",
-            "truck impact"
+            "truck impact",
+            "cars",
+            "car crash"
           ]
         },
         {
@@ -13357,13 +14094,16 @@
             "truck traffic",
             "trucks",
             "heavy vehicles",
-            "axle loads"
+            "axle loads",
+            "traffic"
           ]
         },
         {
           "name": "Carpenter bees",
           "tier": 3,
-          "aliases": []
+          "aliases": [
+            "bees"
+          ]
         },
         {
           "name": "Cavitation",
@@ -13477,7 +14217,8 @@
             "jet fuel",
             "oil spills",
             "solvents",
-            "petroleum"
+            "petroleum",
+            "oil"
           ],
           "note": "Fuels and solvents soften asphalt pavement."
         },
@@ -13591,6 +14332,83 @@
             "pressure treated lumber"
           ],
           "note": "Copper-rich preservatives corrode plain steel fasteners."
+        },
+        {
+          "name": "Insects",
+          "tier": 1,
+          "aliases": [
+            "bugs",
+            "wood-boring insects"
+          ]
+        },
+        {
+          "name": "Weather",
+          "tier": 1,
+          "aliases": [
+            "weathering",
+            "the elements"
+          ]
+        },
+        {
+          "name": "Age",
+          "tier": 2,
+          "aliases": [
+            "time",
+            "aging",
+            "old age"
+          ]
+        },
+        {
+          "name": "Snow",
+          "tier": 2,
+          "aliases": [
+            "snow load",
+            "snow and ice"
+          ]
+        },
+        {
+          "name": "Tsunami",
+          "tier": 4,
+          "aliases": [
+            "tsunamis"
+          ]
+        },
+        {
+          "name": "Landslide",
+          "tier": 4,
+          "aliases": [
+            "mudslide"
+          ]
+        },
+        {
+          "name": "Beavers",
+          "tier": 5
+        },
+        {
+          "name": "Lack of maintenance",
+          "tier": 2,
+          "aliases": [
+            "neglect",
+            "poor maintenance",
+            "deferred maintenance"
+          ]
+        },
+        {
+          "name": "Vandalism",
+          "tier": 3,
+          "aliases": [
+            "graffiti",
+            "vandals"
+          ]
+        },
+        {
+          "name": "Poor drainage",
+          "tier": 2,
+          "aliases": [
+            "ponding",
+            "bad drainage",
+            "clogged drains"
+          ]
         }
       ]
     },
@@ -13610,7 +14428,8 @@
           "aliases": [
             "caulking",
             "calk",
-            "chalk"
+            "chalk",
+            "sealant"
           ]
         },
         {
@@ -13714,7 +14533,8 @@
             "polyethylene sheeting",
             "6 mil poly",
             "vapour barrier",
-            "poly sheeting"
+            "poly sheeting",
+            "plastic sheeting"
           ]
         },
         {
@@ -13754,7 +14574,8 @@
             "bentonite clay",
             "bentonite panels",
             "volclay",
-            "bentonite waterproofing"
+            "bentonite waterproofing",
+            "clay"
           ]
         },
         {
@@ -13799,7 +14620,9 @@
             "foundation coating",
             "bituminous coating",
             "asphalt emulsion",
-            "tar coating"
+            "tar coating",
+            "asphalt",
+            "asphalt coating"
           ]
         },
         {
@@ -13914,7 +14737,9 @@
             "liquid membrane",
             "liquid rubber",
             "lam",
-            "fluid applied waterproofing"
+            "fluid applied waterproofing",
+            "flex seal",
+            "rubber coating"
           ]
         },
         {
@@ -13935,7 +14760,8 @@
             "drainage mat",
             "dimple mat",
             "drainage composite",
-            "dimpled membrane"
+            "dimpled membrane",
+            "dimple board"
           ]
         },
         {
@@ -14162,6 +14988,2029 @@
             "acrylamide grout"
           ],
           "note": "Injected behind leaking below-grade walls to form a gel curtain."
+        },
+        {
+          "name": "Waterproofing membrane",
+          "tier": 1,
+          "aliases": [
+            "membrane",
+            "sheet waterproofing",
+            "waterproof membrane"
+          ]
+        },
+        {
+          "name": "Waterproofing paint",
+          "tier": 2,
+          "aliases": [
+            "waterproof paint",
+            "drylok",
+            "masonry waterproofer",
+            "waterproofing coating"
+          ]
+        },
+        {
+          "name": "Weatherstripping",
+          "tier": 2,
+          "aliases": [
+            "weatherstrip",
+            "door sweep",
+            "door seal"
+          ]
+        },
+        {
+          "name": "Expanding foam sealant",
+          "tier": 2,
+          "aliases": [
+            "foam",
+            "great stuff",
+            "expanding foam",
+            "canned foam",
+            "foam sealant"
+          ]
+        },
+        {
+          "name": "Footing drain",
+          "tier": 3,
+          "aliases": [
+            "french drain",
+            "perimeter drain",
+            "drain tile",
+            "foundation drain"
+          ]
+        },
+        {
+          "name": "Sump pump",
+          "tier": 4,
+          "aliases": [
+            "sump",
+            "sump pit"
+          ]
+        },
+        {
+          "name": "Gutters",
+          "tier": 3,
+          "aliases": [
+            "rain gutter",
+            "downspout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mat-made-of-wood",
+      "topic": "materials",
+      "text": "Name something that's commonly made of wood",
+      "difficulty": "intro",
+      "fe": [
+        "materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "House framing",
+          "tier": 0,
+          "aliases": [
+            "framing",
+            "house",
+            "wood frame house",
+            "stud walls",
+            "studs",
+            "wood framing"
+          ]
+        },
+        {
+          "name": "Deck",
+          "tier": 0,
+          "aliases": [
+            "wood deck"
+          ]
+        },
+        {
+          "name": "Fence",
+          "tier": 0,
+          "aliases": [
+            "picket fence",
+            "privacy fence"
+          ]
+        },
+        {
+          "name": "Furniture",
+          "tier": 0,
+          "aliases": [
+            "table",
+            "chair",
+            "desk"
+          ]
+        },
+        {
+          "name": "Utility pole",
+          "tier": 0,
+          "aliases": [
+            "pole",
+            "telephone pole",
+            "power pole",
+            "electric pole"
+          ]
+        },
+        {
+          "name": "Pencil",
+          "tier": 0
+        },
+        {
+          "name": "Pallet",
+          "tier": 1,
+          "aliases": [
+            "shipping pallet"
+          ]
+        },
+        {
+          "name": "Cabinets",
+          "tier": 1,
+          "aliases": [
+            "kitchen cabinets",
+            "cupboard"
+          ]
+        },
+        {
+          "name": "Door",
+          "tier": 1,
+          "aliases": [
+            "wood door"
+          ]
+        },
+        {
+          "name": "Hardwood flooring",
+          "tier": 1,
+          "aliases": [
+            "hardwood floor",
+            "wood floor",
+            "flooring",
+            "floorboards"
+          ]
+        },
+        {
+          "name": "Concrete formwork",
+          "tier": 1,
+          "aliases": [
+            "formwork",
+            "forms",
+            "concrete forms",
+            "form boards"
+          ]
+        },
+        {
+          "name": "Roof truss",
+          "tier": 1,
+          "aliases": [
+            "roof",
+            "trusses"
+          ]
+        },
+        {
+          "name": "Baseball bat",
+          "tier": 1,
+          "aliases": [
+            "bat"
+          ]
+        },
+        {
+          "name": "Railroad tie",
+          "tier": 1,
+          "aliases": [
+            "tie",
+            "crosstie",
+            "crossties",
+            "sleeper"
+          ]
+        },
+        {
+          "name": "Boat",
+          "tier": 1,
+          "aliases": [
+            "canoe",
+            "rowboat"
+          ]
+        },
+        {
+          "name": "Barn",
+          "tier": 1
+        },
+        {
+          "name": "Log cabin",
+          "tier": 1,
+          "aliases": [
+            "cabin",
+            "log home"
+          ]
+        },
+        {
+          "name": "Dock",
+          "tier": 2,
+          "aliases": [
+            "boardwalk"
+          ]
+        },
+        {
+          "name": "Wood shingles",
+          "tier": 2,
+          "aliases": [
+            "shingles",
+            "cedar shakes",
+            "shakes"
+          ]
+        },
+        {
+          "name": "Wood siding",
+          "tier": 2,
+          "aliases": [
+            "siding",
+            "clapboard"
+          ]
+        },
+        {
+          "name": "Stairs",
+          "tier": 2,
+          "aliases": [
+            "staircase",
+            "stair treads"
+          ]
+        },
+        {
+          "name": "Bookshelf",
+          "tier": 2,
+          "aliases": [
+            "bookshelves",
+            "shelves",
+            "shelf"
+          ]
+        },
+        {
+          "name": "Bed frame",
+          "tier": 2,
+          "aliases": [
+            "bed"
+          ]
+        },
+        {
+          "name": "Stringed instrument",
+          "tier": 2,
+          "aliases": [
+            "guitar",
+            "acoustic guitar",
+            "violin",
+            "cello",
+            "fiddle"
+          ]
+        },
+        {
+          "name": "Piano",
+          "tier": 2
+        },
+        {
+          "name": "Ladder",
+          "tier": 2,
+          "aliases": [
+            "wooden ladder"
+          ]
+        },
+        {
+          "name": "Barrel",
+          "tier": 2,
+          "aliases": [
+            "wine barrel",
+            "whiskey barrel",
+            "cask"
+          ]
+        },
+        {
+          "name": "Crate",
+          "tier": 2,
+          "aliases": [
+            "wooden crate",
+            "box"
+          ]
+        },
+        {
+          "name": "Picture frame",
+          "tier": 2,
+          "aliases": [
+            "frame"
+          ]
+        },
+        {
+          "name": "Cutting board",
+          "tier": 2,
+          "aliases": [
+            "chopping board",
+            "butcher block"
+          ]
+        },
+        {
+          "name": "Toothpick",
+          "tier": 2
+        },
+        {
+          "name": "Popsicle stick",
+          "tier": 2,
+          "aliases": [
+            "craft stick",
+            "tongue depressor"
+          ]
+        },
+        {
+          "name": "Clothespin",
+          "tier": 2,
+          "aliases": [
+            "clothes pin"
+          ]
+        },
+        {
+          "name": "Matchstick",
+          "tier": 2,
+          "aliases": [
+            "matches"
+          ]
+        },
+        {
+          "name": "Window frame",
+          "tier": 2,
+          "aliases": [
+            "window",
+            "window sash"
+          ]
+        },
+        {
+          "name": "Covered bridge",
+          "tier": 2,
+          "aliases": [
+            "bridge",
+            "wooden bridge",
+            "timber bridge"
+          ]
+        },
+        {
+          "name": "Timber pile",
+          "tier": 2,
+          "aliases": [
+            "piles",
+            "wood pile"
+          ]
+        },
+        {
+          "name": "Cribbing",
+          "tier": 2,
+          "aliases": [
+            "crib",
+            "blocking",
+            "dunnage"
+          ]
+        },
+        {
+          "name": "Paper",
+          "tier": 2,
+          "aliases": [
+            "paper pulp",
+            "wood pulp",
+            "cardboard"
+          ]
+        },
+        {
+          "name": "Wood chips",
+          "tier": 2,
+          "aliases": [
+            "mulch",
+            "sawdust"
+          ]
+        },
+        {
+          "name": "Wood beam",
+          "tier": 1,
+          "aliases": [
+            "beam",
+            "timber beam",
+            "floor joist",
+            "joist"
+          ]
+        },
+        {
+          "name": "Lumber",
+          "tier": 1,
+          "aliases": [
+            "2x4",
+            "2x4s",
+            "boards",
+            "dimensional lumber"
+          ]
+        },
+        {
+          "name": "Plywood",
+          "tier": 1,
+          "aliases": [
+            "OSB",
+            "plywood sheets"
+          ]
+        },
+        {
+          "name": "Wood column",
+          "tier": 2,
+          "aliases": [
+            "column"
+          ]
+        },
+        {
+          "name": "Kitchen utensils",
+          "tier": 2,
+          "aliases": [
+            "wooden spoon",
+            "spoon",
+            "bowl",
+            "salad bowl",
+            "rolling pin"
+          ]
+        },
+        {
+          "name": "Bench",
+          "tier": 2,
+          "aliases": [
+            "park bench"
+          ]
+        },
+        {
+          "name": "Dresser",
+          "tier": 2,
+          "aliases": [
+            "wardrobe",
+            "chest of drawers"
+          ]
+        },
+        {
+          "name": "Tool handle",
+          "tier": 2,
+          "aliases": [
+            "handle",
+            "axe handle",
+            "hammer handle",
+            "broom handle",
+            "broom"
+          ]
+        },
+        {
+          "name": "Toys",
+          "tier": 2,
+          "aliases": [
+            "puzzle",
+            "wooden toys"
+          ]
+        },
+        {
+          "name": "Trim",
+          "tier": 2,
+          "aliases": [
+            "molding",
+            "moulding",
+            "baseboard",
+            "crown molding"
+          ]
+        },
+        {
+          "name": "Bow and arrow",
+          "tier": 3,
+          "aliases": [
+            "bow",
+            "arrow",
+            "longbow"
+          ]
+        },
+        {
+          "name": "Wagon wheel",
+          "tier": 3,
+          "aliases": [
+            "wheel",
+            "wagon",
+            "cart"
+          ]
+        },
+        {
+          "name": "Sauna",
+          "tier": 3
+        },
+        {
+          "name": "Coat hanger",
+          "tier": 3,
+          "aliases": [
+            "hanger"
+          ]
+        },
+        {
+          "name": "Drumsticks",
+          "tier": 3
+        },
+        {
+          "name": "Sled",
+          "tier": 3,
+          "aliases": [
+            "sleigh",
+            "toboggan"
+          ]
+        },
+        {
+          "name": "Mallet",
+          "tier": 3,
+          "aliases": [
+            "gavel",
+            "wooden mallet"
+          ]
+        },
+        {
+          "name": "Easel",
+          "tier": 4
+        },
+        {
+          "name": "Grandfather clock",
+          "tier": 4,
+          "aliases": [
+            "clock"
+          ]
+        },
+        {
+          "name": "Wooden skis",
+          "tier": 4,
+          "aliases": [
+            "skis"
+          ]
+        },
+        {
+          "name": "Glulam beam",
+          "tier": 3,
+          "aliases": [
+            "glulam"
+          ]
+        },
+        {
+          "name": "Mass timber building",
+          "tier": 3,
+          "aliases": [
+            "mass timber",
+            "CLT building",
+            "timber tower"
+          ]
+        },
+        {
+          "name": "Wooden roller coaster",
+          "tier": 3,
+          "aliases": [
+            "roller coaster"
+          ]
+        },
+        {
+          "name": "Oar",
+          "tier": 3,
+          "aliases": [
+            "paddle"
+          ]
+        },
+        {
+          "name": "Skateboard",
+          "tier": 3,
+          "aliases": [
+            "skateboard deck"
+          ]
+        },
+        {
+          "name": "Coffin",
+          "tier": 3,
+          "aliases": [
+            "casket"
+          ]
+        },
+        {
+          "name": "Wooden ship",
+          "tier": 3,
+          "aliases": [
+            "sailing ship",
+            "ship"
+          ]
+        },
+        {
+          "name": "Tree house",
+          "tier": 3
+        },
+        {
+          "name": "Playground equipment",
+          "tier": 3,
+          "aliases": [
+            "playground"
+          ]
+        },
+        {
+          "name": "Pergola",
+          "tier": 3,
+          "aliases": [
+            "gazebo",
+            "arbor",
+            "trellis"
+          ]
+        },
+        {
+          "name": "Sawhorse",
+          "tier": 3
+        },
+        {
+          "name": "Survey stakes",
+          "tier": 3,
+          "aliases": [
+            "stakes",
+            "grade stakes",
+            "hubs",
+            "lath"
+          ]
+        },
+        {
+          "name": "Pole barn",
+          "tier": 3,
+          "aliases": [
+            "post frame building"
+          ]
+        },
+        {
+          "name": "Sign post",
+          "tier": 3,
+          "aliases": [
+            "wood post",
+            "fence post"
+          ]
+        },
+        {
+          "name": "Bowling pin",
+          "tier": 4
+        },
+        {
+          "name": "Hockey stick",
+          "tier": 4
+        },
+        {
+          "name": "Chess pieces",
+          "tier": 4,
+          "aliases": [
+            "chess set",
+            "chessboard"
+          ]
+        },
+        {
+          "name": "Toy blocks",
+          "tier": 4,
+          "aliases": [
+            "building blocks",
+            "blocks",
+            "jenga"
+          ]
+        },
+        {
+          "name": "Golf tee",
+          "tier": 4,
+          "aliases": [
+            "tees"
+          ]
+        },
+        {
+          "name": "Totem pole",
+          "tier": 4
+        },
+        {
+          "name": "Timber trestle",
+          "tier": 4,
+          "aliases": [
+            "trestle",
+            "trestle bridge"
+          ]
+        },
+        {
+          "name": "Guardrail post",
+          "tier": 4,
+          "aliases": [
+            "wood guardrail post"
+          ]
+        },
+        {
+          "name": "Crane mats",
+          "tier": 4,
+          "aliases": [
+            "swamp mats",
+            "timber mats"
+          ]
+        },
+        {
+          "name": "Timber lagging",
+          "tier": 4,
+          "aliases": [
+            "lagging"
+          ]
+        },
+        {
+          "name": "Timber bulkhead",
+          "tier": 4,
+          "aliases": [
+            "bulkhead",
+            "wood bulkhead"
+          ]
+        },
+        {
+          "name": "Spruce Goose",
+          "tier": 5,
+          "aliases": [
+            "H-4 Hercules"
+          ],
+          "note": "The 1947 flying boat was built mostly of laminated birch."
+        },
+        {
+          "name": "Charcoal",
+          "tier": 5,
+          "aliases": [
+            "lump charcoal"
+          ]
+        },
+        {
+          "name": "Corduroy road",
+          "tier": 5,
+          "aliases": [
+            "log road"
+          ]
+        },
+        {
+          "name": "Mine timbers",
+          "tier": 5,
+          "aliases": [
+            "mine props",
+            "mine supports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mat-insulation-type",
+      "topic": "materials",
+      "text": "Name a type of building insulation",
+      "difficulty": "intro",
+      "fe": [
+        "materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Fiberglass",
+          "tier": 0,
+          "aliases": [
+            "fiberglass insulation",
+            "glass wool",
+            "fibreglass",
+            "pink insulation"
+          ]
+        },
+        {
+          "name": "Spray foam",
+          "tier": 0,
+          "aliases": [
+            "foam",
+            "spray foam insulation",
+            "SPF",
+            "spray polyurethane foam",
+            "spray-in foam"
+          ]
+        },
+        {
+          "name": "Batt insulation",
+          "tier": 0,
+          "aliases": [
+            "batts",
+            "R-13",
+            "R-19",
+            "R-30",
+            "insulation batts"
+          ]
+        },
+        {
+          "name": "Rigid foam board",
+          "tier": 0,
+          "aliases": [
+            "rigid",
+            "rigid foam",
+            "foam board",
+            "rigid insulation",
+            "board insulation"
+          ]
+        },
+        {
+          "name": "Cellulose",
+          "tier": 1,
+          "aliases": [
+            "cellulose insulation",
+            "blown cellulose",
+            "newspaper"
+          ]
+        },
+        {
+          "name": "Mineral wool",
+          "tier": 1,
+          "aliases": [
+            "rock wool",
+            "stone wool",
+            "slag wool"
+          ]
+        },
+        {
+          "name": "Blown-in insulation",
+          "tier": 1,
+          "aliases": [
+            "attic insulation",
+            "loose fill",
+            "blown in",
+            "blow-in"
+          ]
+        },
+        {
+          "name": "XPS",
+          "tier": 1,
+          "aliases": [
+            "extruded polystyrene",
+            "pink board",
+            "blue board"
+          ]
+        },
+        {
+          "name": "EPS",
+          "tier": 1,
+          "aliases": [
+            "expanded polystyrene",
+            "styrofoam",
+            "beadboard"
+          ]
+        },
+        {
+          "name": "Polyiso",
+          "tier": 1,
+          "aliases": [
+            "polyisocyanurate",
+            "iso board",
+            "polyiso board"
+          ]
+        },
+        {
+          "name": "Closed-cell spray foam",
+          "tier": 1,
+          "aliases": [
+            "closed cell foam"
+          ]
+        },
+        {
+          "name": "Open-cell spray foam",
+          "tier": 1,
+          "aliases": [
+            "open cell foam"
+          ]
+        },
+        {
+          "name": "Radiant barrier",
+          "tier": 1,
+          "aliases": [
+            "reflective foil",
+            "foil insulation",
+            "reflective insulation",
+            "foil"
+          ]
+        },
+        {
+          "name": "Denim insulation",
+          "tier": 2,
+          "aliases": [
+            "cotton insulation",
+            "recycled denim",
+            "cotton"
+          ]
+        },
+        {
+          "name": "Sheep's wool",
+          "tier": 2,
+          "aliases": [
+            "wool",
+            "wool insulation"
+          ]
+        },
+        {
+          "name": "Cork board",
+          "tier": 2,
+          "aliases": [
+            "cork",
+            "cork insulation"
+          ]
+        },
+        {
+          "name": "Structural insulated panel",
+          "tier": 2,
+          "aliases": [
+            "SIP"
+          ]
+        },
+        {
+          "name": "Insulated concrete forms",
+          "tier": 2,
+          "aliases": [
+            "ICF"
+          ]
+        },
+        {
+          "name": "Vermiculite",
+          "tier": 2,
+          "aliases": [
+            "vermiculite insulation"
+          ]
+        },
+        {
+          "name": "Perlite",
+          "tier": 2,
+          "aliases": [
+            "perlite insulation"
+          ]
+        },
+        {
+          "name": "Aerogel",
+          "tier": 2,
+          "aliases": [
+            "aerogel blanket"
+          ]
+        },
+        {
+          "name": "Continuous insulation",
+          "tier": 2,
+          "aliases": [
+            "ci",
+            "continuous exterior insulation",
+            "exterior insulation"
+          ]
+        },
+        {
+          "name": "Pipe insulation",
+          "tier": 2,
+          "aliases": [
+            "pipe",
+            "pipe wrap",
+            "foam pipe insulation",
+            "pipe lagging"
+          ]
+        },
+        {
+          "name": "Duct insulation",
+          "tier": 2,
+          "aliases": [
+            "duct wrap",
+            "duct liner",
+            "duct board"
+          ]
+        },
+        {
+          "name": "Kraft-faced batts",
+          "tier": 2,
+          "aliases": [
+            "kraft faced",
+            "faced batts"
+          ]
+        },
+        {
+          "name": "Unfaced batts",
+          "tier": 2,
+          "aliases": [
+            "unfaced"
+          ]
+        },
+        {
+          "name": "Injection foam",
+          "tier": 2,
+          "aliases": [
+            "injected foam",
+            "foam injection"
+          ]
+        },
+        {
+          "name": "Asbestos",
+          "tier": 2,
+          "aliases": [
+            "asbestos insulation"
+          ],
+          "note": "Banned in most uses now, but still found in older buildings."
+        },
+        {
+          "name": "Straw bale",
+          "tier": 2,
+          "aliases": [
+            "straw"
+          ]
+        },
+        {
+          "name": "Urea-formaldehyde foam",
+          "tier": 3,
+          "aliases": [
+            "UFFI",
+            "urea formaldehyde"
+          ]
+        },
+        {
+          "name": "Hempcrete",
+          "tier": 3,
+          "aliases": [
+            "hemp insulation",
+            "hemp"
+          ]
+        },
+        {
+          "name": "Wood fiber board",
+          "tier": 3,
+          "aliases": [
+            "wood fibre insulation",
+            "wood fiber insulation",
+            "fiberboard"
+          ]
+        },
+        {
+          "name": "Insulated metal panel",
+          "tier": 3,
+          "aliases": [
+            "IMP",
+            "sandwich panel"
+          ]
+        },
+        {
+          "name": "Polyurethane foam board",
+          "tier": 3,
+          "aliases": [
+            "polyurethane board"
+          ]
+        },
+        {
+          "name": "Perimeter insulation",
+          "tier": 3,
+          "aliases": [
+            "slab edge insulation",
+            "under-slab insulation",
+            "foundation insulation"
+          ]
+        },
+        {
+          "name": "Polyester fiber",
+          "tier": 3,
+          "aliases": [
+            "polyester batts",
+            "polyester insulation"
+          ]
+        },
+        {
+          "name": "Cementitious foam",
+          "tier": 4,
+          "aliases": [
+            "airkrete"
+          ]
+        },
+        {
+          "name": "Phenolic foam",
+          "tier": 4,
+          "aliases": [
+            "phenolic board"
+          ]
+        },
+        {
+          "name": "Vacuum insulation panel",
+          "tier": 4,
+          "aliases": [
+            "VIP",
+            "vacuum insulated panel",
+            "vacuum panels"
+          ]
+        },
+        {
+          "name": "Cellular glass",
+          "tier": 4,
+          "aliases": [
+            "foamglas",
+            "foam glass",
+            "foamed glass"
+          ]
+        },
+        {
+          "name": "Calcium silicate",
+          "tier": 4,
+          "aliases": [
+            "calcium silicate insulation"
+          ]
+        },
+        {
+          "name": "Thermal break",
+          "tier": 4,
+          "aliases": [
+            "structural thermal break"
+          ]
+        },
+        {
+          "name": "Dead air space",
+          "tier": 4,
+          "aliases": [
+            "air space",
+            "air gap",
+            "dead air"
+          ]
+        },
+        {
+          "name": "Eelgrass",
+          "tier": 5,
+          "aliases": [
+            "seaweed insulation"
+          ],
+          "note": "Dried eelgrass quilts were sold as house insulation in the early 1900s."
+        },
+        {
+          "name": "Mycelium insulation",
+          "tier": 5,
+          "aliases": [
+            "mycelium",
+            "mushroom insulation"
+          ]
+        },
+        {
+          "name": "Rice hulls",
+          "tier": 5,
+          "aliases": [
+            "rice hull insulation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mat-surface-material",
+      "topic": "materials",
+      "text": "Name a material used to surface a floor, sidewalk, patio or road",
+      "difficulty": "intro",
+      "fe": [
+        "materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Concrete",
+          "tier": 0,
+          "aliases": [
+            "portland cement concrete",
+            "PCC",
+            "concrete pavement"
+          ]
+        },
+        {
+          "name": "Asphalt",
+          "tier": 0,
+          "aliases": [
+            "asphalt concrete",
+            "blacktop",
+            "HMA",
+            "hot mix asphalt",
+            "tarmac"
+          ]
+        },
+        {
+          "name": "Tile",
+          "tier": 0,
+          "aliases": [
+            "ceramic tile",
+            "floor tile"
+          ]
+        },
+        {
+          "name": "Hardwood",
+          "tier": 0,
+          "aliases": [
+            "wood flooring",
+            "hardwood floor",
+            "wood",
+            "engineered hardwood"
+          ]
+        },
+        {
+          "name": "Carpet",
+          "tier": 0,
+          "aliases": [
+            "carpeting",
+            "rug"
+          ]
+        },
+        {
+          "name": "Brick",
+          "tier": 0,
+          "aliases": [
+            "brick pavers"
+          ]
+        },
+        {
+          "name": "Pavers",
+          "tier": 1,
+          "aliases": [
+            "concrete pavers",
+            "paving stones",
+            "interlocking pavers"
+          ]
+        },
+        {
+          "name": "Gravel",
+          "tier": 1,
+          "aliases": [
+            "crushed stone",
+            "rock",
+            "crushed rock",
+            "pea gravel"
+          ]
+        },
+        {
+          "name": "Stone",
+          "tier": 1,
+          "aliases": [
+            "natural stone",
+            "stone tile"
+          ]
+        },
+        {
+          "name": "Vinyl",
+          "tier": 1,
+          "aliases": [
+            "vinyl flooring",
+            "LVP",
+            "luxury vinyl plank",
+            "sheet vinyl",
+            "VCT",
+            "vinyl tile"
+          ]
+        },
+        {
+          "name": "Laminate",
+          "tier": 1,
+          "aliases": [
+            "laminate flooring"
+          ]
+        },
+        {
+          "name": "Porcelain tile",
+          "tier": 1,
+          "aliases": [
+            "porcelain"
+          ]
+        },
+        {
+          "name": "Linoleum",
+          "tier": 1,
+          "aliases": [
+            "lino"
+          ]
+        },
+        {
+          "name": "Epoxy floor coating",
+          "tier": 1,
+          "aliases": [
+            "resin",
+            "epoxy",
+            "epoxy floor",
+            "epoxy coating"
+          ]
+        },
+        {
+          "name": "Flagstone",
+          "tier": 1
+        },
+        {
+          "name": "Cobblestone",
+          "tier": 1,
+          "aliases": [
+            "cobbles"
+          ]
+        },
+        {
+          "name": "Marble",
+          "tier": 2,
+          "aliases": [
+            "marble tile"
+          ]
+        },
+        {
+          "name": "Granite",
+          "tier": 2,
+          "aliases": [
+            "granite tile"
+          ]
+        },
+        {
+          "name": "Slate",
+          "tier": 2,
+          "aliases": [
+            "slate tile"
+          ]
+        },
+        {
+          "name": "Travertine",
+          "tier": 2,
+          "aliases": [
+            "travertine pavers"
+          ]
+        },
+        {
+          "name": "Terrazzo",
+          "tier": 2,
+          "aliases": [
+            "terrazzo floor"
+          ]
+        },
+        {
+          "name": "Polished concrete",
+          "tier": 2,
+          "aliases": [
+            "polished"
+          ]
+        },
+        {
+          "name": "Stamped concrete",
+          "tier": 2,
+          "aliases": [
+            "stamped"
+          ]
+        },
+        {
+          "name": "Chip seal",
+          "tier": 2,
+          "aliases": [
+            "tar and chip",
+            "oil and chip",
+            "seal coat"
+          ]
+        },
+        {
+          "name": "Pervious concrete",
+          "tier": 2,
+          "aliases": [
+            "porous concrete"
+          ]
+        },
+        {
+          "name": "Porous asphalt",
+          "tier": 2,
+          "aliases": [
+            "open-graded asphalt",
+            "permeable asphalt"
+          ]
+        },
+        {
+          "name": "Permeable pavers",
+          "tier": 2,
+          "aliases": [
+            "permeable pavement",
+            "grass pavers",
+            "grasscrete",
+            "turf block"
+          ]
+        },
+        {
+          "name": "Rubber flooring",
+          "tier": 2,
+          "aliases": [
+            "rubber",
+            "rubber mats",
+            "mat",
+            "rubber mulch",
+            "recycled rubber"
+          ]
+        },
+        {
+          "name": "Cork flooring",
+          "tier": 2,
+          "aliases": [
+            "cork"
+          ]
+        },
+        {
+          "name": "Bamboo flooring",
+          "tier": 2,
+          "aliases": [
+            "bamboo"
+          ]
+        },
+        {
+          "name": "Composite decking",
+          "tier": 2,
+          "aliases": [
+            "composite deck",
+            "trex",
+            "composite"
+          ]
+        },
+        {
+          "name": "Pressure-treated decking",
+          "tier": 2,
+          "aliases": [
+            "treated lumber",
+            "PT decking",
+            "deck boards"
+          ]
+        },
+        {
+          "name": "Exposed aggregate",
+          "tier": 2,
+          "aliases": [
+            "exposed aggregate concrete"
+          ]
+        },
+        {
+          "name": "Floor paint",
+          "tier": 3,
+          "aliases": [
+            "paint",
+            "porch paint",
+            "concrete stain",
+            "stain"
+          ]
+        },
+        {
+          "name": "Decomposed granite",
+          "tier": 3,
+          "aliases": [
+            "DG",
+            "crushed granite"
+          ]
+        },
+        {
+          "name": "Quarry tile",
+          "tier": 3
+        },
+        {
+          "name": "Mosaic tile",
+          "tier": 3,
+          "aliases": [
+            "mosaic"
+          ]
+        },
+        {
+          "name": "Sandstone",
+          "tier": 3,
+          "aliases": [
+            "sandstone pavers"
+          ]
+        },
+        {
+          "name": "Bluestone",
+          "tier": 3,
+          "aliases": [
+            "bluestone pavers"
+          ]
+        },
+        {
+          "name": "Limestone",
+          "tier": 3,
+          "aliases": [
+            "limestone pavers"
+          ]
+        },
+        {
+          "name": "Artificial turf",
+          "tier": 3,
+          "aliases": [
+            "synthetic turf",
+            "astroturf",
+            "turf"
+          ]
+        },
+        {
+          "name": "Pavement sealer",
+          "tier": 3,
+          "aliases": [
+            "sealcoating",
+            "coal tar sealer",
+            "sealer"
+          ]
+        },
+        {
+          "name": "Dirt",
+          "tier": 3,
+          "aliases": [
+            "earth",
+            "soil",
+            "packed earth",
+            "dirt road"
+          ]
+        },
+        {
+          "name": "Wood mulch",
+          "tier": 3,
+          "aliases": [
+            "mulch",
+            "bark mulch",
+            "wood chips"
+          ]
+        },
+        {
+          "name": "Microsurfacing",
+          "tier": 4
+        },
+        {
+          "name": "Slurry seal",
+          "tier": 4,
+          "aliases": [
+            "slurry"
+          ]
+        },
+        {
+          "name": "Polyaspartic coating",
+          "tier": 4,
+          "aliases": [
+            "polyaspartic"
+          ]
+        },
+        {
+          "name": "Diamond plate",
+          "tier": 4,
+          "aliases": [
+            "steel",
+            "checker plate",
+            "steel plate",
+            "tread plate"
+          ]
+        },
+        {
+          "name": "Steel grating",
+          "tier": 4,
+          "aliases": [
+            "grating",
+            "bar grating"
+          ]
+        },
+        {
+          "name": "Belgian block",
+          "tier": 4,
+          "aliases": [
+            "granite setts",
+            "setts"
+          ]
+        },
+        {
+          "name": "Roller-compacted concrete",
+          "tier": 4,
+          "aliases": [
+            "RCC"
+          ]
+        },
+        {
+          "name": "Macadam",
+          "tier": 4,
+          "aliases": [
+            "water-bound macadam",
+            "tar macadam"
+          ]
+        },
+        {
+          "name": "Clay",
+          "tier": 4,
+          "aliases": [
+            "clay court",
+            "crushed brick"
+          ]
+        },
+        {
+          "name": "Crushed oyster shell",
+          "tier": 5,
+          "aliases": [
+            "shell",
+            "crushed shells",
+            "oyster shell",
+            "tabby"
+          ]
+        },
+        {
+          "name": "Glass floor",
+          "tier": 5,
+          "aliases": [
+            "structural glass",
+            "glass"
+          ]
+        },
+        {
+          "name": "Adobe brick",
+          "tier": 5,
+          "aliases": [
+            "adobe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mat-house-exterior",
+      "topic": "materials",
+      "text": "Name a material a house's exterior walls can be built from or covered with",
+      "difficulty": "intro",
+      "fe": [
+        "materials"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Brick",
+          "tier": 0,
+          "aliases": [
+            "brick veneer",
+            "face brick"
+          ]
+        },
+        {
+          "name": "Vinyl siding",
+          "tier": 0,
+          "aliases": [
+            "vinyl"
+          ]
+        },
+        {
+          "name": "Wood siding",
+          "tier": 0,
+          "aliases": [
+            "wood",
+            "clapboard",
+            "lap siding",
+            "wood clapboard"
+          ]
+        },
+        {
+          "name": "Stucco",
+          "tier": 0,
+          "aliases": [
+            "stucco finish",
+            "lime plaster",
+            "render"
+          ]
+        },
+        {
+          "name": "Stone",
+          "tier": 0,
+          "aliases": [
+            "natural stone",
+            "fieldstone",
+            "stone veneer",
+            "limestone",
+            "granite",
+            "sandstone",
+            "marble",
+            "slate"
+          ]
+        },
+        {
+          "name": "Concrete block",
+          "tier": 0,
+          "aliases": [
+            "CMU",
+            "cinder block",
+            "block",
+            "concrete masonry unit"
+          ]
+        },
+        {
+          "name": "Fiber cement siding",
+          "tier": 1,
+          "aliases": [
+            "fiber cement",
+            "hardie board",
+            "hardiplank",
+            "cement board siding"
+          ]
+        },
+        {
+          "name": "Wood framing",
+          "tier": 1,
+          "aliases": [
+            "lumber",
+            "stud walls",
+            "2x4 walls",
+            "wood frame",
+            "stick framing",
+            "studs"
+          ]
+        },
+        {
+          "name": "Poured concrete",
+          "tier": 1,
+          "aliases": [
+            "concrete",
+            "cast-in-place concrete",
+            "concrete walls"
+          ]
+        },
+        {
+          "name": "Aluminum siding",
+          "tier": 1,
+          "aliases": [
+            "aluminum"
+          ]
+        },
+        {
+          "name": "Logs",
+          "tier": 1,
+          "aliases": [
+            "log walls"
+          ]
+        },
+        {
+          "name": "Cedar shakes",
+          "tier": 1,
+          "aliases": [
+            "shakes",
+            "cedar shingles",
+            "wood shingles"
+          ]
+        },
+        {
+          "name": "Metal siding",
+          "tier": 1,
+          "aliases": [
+            "steel siding",
+            "metal panels",
+            "corrugated metal",
+            "metal"
+          ]
+        },
+        {
+          "name": "Glass",
+          "tier": 1,
+          "aliases": [
+            "windows",
+            "glazing",
+            "curtain wall"
+          ]
+        },
+        {
+          "name": "EIFS",
+          "tier": 2,
+          "aliases": [
+            "synthetic stucco",
+            "exterior insulation and finish system",
+            "dryvit"
+          ]
+        },
+        {
+          "name": "Manufactured stone",
+          "tier": 2,
+          "aliases": [
+            "cultured stone",
+            "faux stone",
+            "manufactured stone veneer"
+          ]
+        },
+        {
+          "name": "Adobe",
+          "tier": 2,
+          "aliases": [
+            "adobe brick",
+            "mud brick"
+          ]
+        },
+        {
+          "name": "Rammed earth",
+          "tier": 2,
+          "aliases": [
+            "rammed earth walls"
+          ]
+        },
+        {
+          "name": "Straw bale",
+          "tier": 2,
+          "aliases": [
+            "straw"
+          ]
+        },
+        {
+          "name": "Insulated concrete forms",
+          "tier": 2,
+          "aliases": [
+            "ICF"
+          ]
+        },
+        {
+          "name": "SIPs",
+          "tier": 2,
+          "aliases": [
+            "structural insulated panels"
+          ]
+        },
+        {
+          "name": "Board and batten",
+          "tier": 2
+        },
+        {
+          "name": "Engineered wood siding",
+          "tier": 2,
+          "aliases": [
+            "OSB siding",
+            "composite siding"
+          ]
+        },
+        {
+          "name": "Plywood siding",
+          "tier": 2,
+          "aliases": [
+            "T1-11",
+            "plywood"
+          ]
+        },
+        {
+          "name": "Steel framing",
+          "tier": 2,
+          "aliases": [
+            "steel",
+            "steel studs",
+            "light gauge steel",
+            "cold-formed steel"
+          ]
+        },
+        {
+          "name": "Housewrap",
+          "tier": 2,
+          "aliases": [
+            "tyvek",
+            "weather barrier",
+            "WRB"
+          ]
+        },
+        {
+          "name": "OSB sheathing",
+          "tier": 2,
+          "aliases": [
+            "OSB",
+            "sheathing",
+            "oriented strand board"
+          ]
+        },
+        {
+          "name": "Shiplap",
+          "tier": 2
+        },
+        {
+          "name": "Precast concrete panels",
+          "tier": 3,
+          "aliases": [
+            "precast",
+            "precast panels"
+          ]
+        },
+        {
+          "name": "AAC block",
+          "tier": 3,
+          "aliases": [
+            "aerated concrete",
+            "autoclaved aerated concrete",
+            "AAC"
+          ]
+        },
+        {
+          "name": "Cob",
+          "tier": 3,
+          "aliases": [
+            "cob walls"
+          ]
+        },
+        {
+          "name": "Hempcrete",
+          "tier": 3,
+          "aliases": [
+            "hemp"
+          ]
+        },
+        {
+          "name": "Thin brick",
+          "tier": 3,
+          "aliases": [
+            "brick tile"
+          ]
+        },
+        {
+          "name": "Timber frame",
+          "tier": 3,
+          "aliases": [
+            "timber",
+            "post and beam"
+          ]
+        },
+        {
+          "name": "Earthbag",
+          "tier": 4,
+          "aliases": [
+            "sandbags",
+            "superadobe"
+          ]
+        },
+        {
+          "name": "Copper cladding",
+          "tier": 4,
+          "aliases": [
+            "copper"
+          ]
+        },
+        {
+          "name": "Zinc cladding",
+          "tier": 4,
+          "aliases": [
+            "zinc"
+          ]
+        },
+        {
+          "name": "Terra cotta",
+          "tier": 4,
+          "aliases": [
+            "terra cotta panels"
+          ]
+        },
+        {
+          "name": "Ceramic tile cladding",
+          "tier": 4,
+          "aliases": [
+            "tile",
+            "ceramic tile"
+          ]
+        },
+        {
+          "name": "Hardboard siding",
+          "tier": 4,
+          "aliases": [
+            "masonite"
+          ]
+        },
+        {
+          "name": "Asbestos cement siding",
+          "tier": 4,
+          "aliases": [
+            "asbestos shingles",
+            "transite",
+            "asbestos siding"
+          ]
+        },
+        {
+          "name": "Cross-laminated timber",
+          "tier": 4,
+          "aliases": [
+            "CLT"
+          ]
+        },
+        {
+          "name": "Shipping container",
+          "tier": 4,
+          "aliases": [
+            "container"
+          ]
+        },
+        {
+          "name": "Bamboo",
+          "tier": 4,
+          "aliases": [
+            "bamboo cladding"
+          ]
+        },
+        {
+          "name": "Glass block",
+          "tier": 4
+        },
+        {
+          "name": "Insulbrick",
+          "tier": 5,
+          "aliases": [
+            "asphalt siding",
+            "asphalt brick siding"
+          ]
+        },
+        {
+          "name": "Wattle and daub",
+          "tier": 5,
+          "aliases": [
+            "wattle",
+            "daub"
+          ]
+        },
+        {
+          "name": "Sod",
+          "tier": 5,
+          "aliases": [
+            "sod house",
+            "turf house",
+            "turf"
+          ]
+        },
+        {
+          "name": "Tires",
+          "tier": 5,
+          "aliases": [
+            "earthship",
+            "rammed tires"
+          ]
+        },
+        {
+          "name": "Charred wood",
+          "tier": 5,
+          "aliases": [
+            "shou sugi ban",
+            "yakisugi",
+            "burnt wood"
+          ]
         }
       ]
     }

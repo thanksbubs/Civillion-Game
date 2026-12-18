@@ -23,7 +23,10 @@
             "asphalt concrete",
             "AC",
             "flexible",
-            "hot mix"
+            "hot mix",
+            "tar",
+            "asphalt road",
+            "bituminous pavement"
           ]
         },
         {
@@ -45,7 +48,10 @@
           "tier": 0,
           "aliases": [
             "roadbed soil",
-            "natural subgrade"
+            "natural subgrade",
+            "soil",
+            "native soil",
+            "subgrade soil"
           ]
         },
         {
@@ -78,7 +84,10 @@
           "tier": 1,
           "aliases": [
             "wearing course",
-            "top course"
+            "top course",
+            "top layer",
+            "surface layer",
+            "top coat"
           ]
         },
         {
@@ -529,7 +538,9 @@
             "traffic light",
             "stoplight",
             "signal",
-            "signal head"
+            "signal head",
+            "traffic lite",
+            "signal light"
           ]
         },
         {
@@ -1121,6 +1132,18 @@
             "channelizer",
             "channelization devices"
           ]
+        },
+        {
+          "name": "School zone sign",
+          "tier": 2,
+          "aliases": [
+            "school zone",
+            "school sign",
+            "school crossing sign",
+            "school speed limit sign",
+            "school zone flasher",
+            "school"
+          ]
         }
       ]
     },
@@ -1167,7 +1190,9 @@
             "local street",
             "local",
             "residential street",
-            "residential road"
+            "residential road",
+            "street",
+            "neighborhood street"
           ]
         },
         {
@@ -1473,6 +1498,15 @@
           "name": "Section-line road",
           "tier": 5,
           "note": "Rural road following PLSS section lines."
+        },
+        {
+          "name": "Main street",
+          "tier": 3,
+          "aliases": [
+            "main st",
+            "downtown street",
+            "main drag"
+          ]
         }
       ]
     },
@@ -1532,7 +1566,8 @@
           "aliases": [
             "bulb-out",
             "bump-out",
-            "nub"
+            "nub",
+            "curb bulb"
           ]
         },
         {
@@ -1737,7 +1772,9 @@
           "aliases": [
             "tree planting",
             "trees",
-            "landscaping"
+            "landscaping",
+            "planters",
+            "planter boxes"
           ],
           "note": "Vertical edge elements that make drivers slow down."
         },
@@ -2641,7 +2678,9 @@
           "tier": 2,
           "aliases": [
             "PCE",
-            "ET"
+            "ET",
+            "PCU",
+            "passenger car unit"
           ]
         },
         {
@@ -4592,7 +4631,9 @@
           "tier": 0,
           "aliases": [
             "ruts",
-            "wheel path rutting"
+            "wheel path rutting",
+            "rutt",
+            "rutted"
           ]
         },
         {
@@ -5506,7 +5547,10 @@
             "radar speed study",
             "radar gun",
             "lidar gun",
-            "laser gun"
+            "laser gun",
+            "speed survey",
+            "speed data collection",
+            "speed count"
           ]
         },
         {
@@ -5809,7 +5853,9 @@
           "tier": 4,
           "aliases": [
             "probe data",
-            "GPS probe data"
+            "GPS probe data",
+            "GPS data",
+            "connected vehicle data"
           ],
           "note": "Speeds and travel times from connected phones and vehicles."
         },
@@ -9037,6 +9083,16 @@
             "airport fire station",
             "fire station"
           ]
+        },
+        {
+          "name": "Passenger boarding bridge",
+          "tier": 2,
+          "aliases": [
+            "jet bridge",
+            "jetway",
+            "boarding bridge",
+            "aerobridge"
+          ]
         }
       ]
     },
@@ -9509,7 +9565,9 @@
             "city bus",
             "buses",
             "transit bus",
-            "local bus"
+            "local bus",
+            "busses",
+            "bus service"
           ]
         },
         {
@@ -11030,7 +11088,9 @@
           "aliases": [
             "trucks prohibited",
             "no trucks sign",
-            "no thru trucks"
+            "no thru trucks",
+            "truck restriction",
+            "truck prohibition"
           ]
         },
         {
@@ -12220,7 +12280,11 @@
             "trail",
             "bike trail",
             "greenway",
-            "bikeway"
+            "bikeway",
+            "walking path",
+            "walking trail",
+            "walking and biking trail",
+            "paved trail"
           ]
         },
         {
@@ -15189,7 +15253,8 @@
             "18-wheeler",
             "big rig",
             "trucking",
-            "lorry"
+            "lorry",
+            "semis"
           ]
         },
         {
@@ -15420,8 +15485,7 @@
         },
         {
           "name": "Flatcar",
-          "tier": 3,
-          "aliases": []
+          "tier": 3
         },
         {
           "name": "Weigh station",
@@ -16227,7 +16291,8 @@
           "name": "Flagger",
           "tier": 0,
           "aliases": [
-            "flagman"
+            "flagman",
+            "flagperson"
           ]
         },
         {
@@ -16751,6 +16816,2250 @@
           "aliases": [
             "traffic incident management area",
             "TIMA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-vehicle-on-road",
+      "topic": "transportation",
+      "text": "Name a type of vehicle you'd see on a road or highway",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Car",
+          "tier": 0,
+          "aliases": [
+            "passenger car",
+            "automobile",
+            "auto"
+          ]
+        },
+        {
+          "name": "Pickup truck",
+          "tier": 0,
+          "aliases": [
+            "pickup"
+          ]
+        },
+        {
+          "name": "Semi truck",
+          "tier": 0,
+          "aliases": [
+            "semi",
+            "tractor-trailer",
+            "18-wheeler",
+            "eighteen wheeler",
+            "big rig",
+            "semi-trailer truck",
+            "semis",
+            "truck",
+            "combination truck"
+          ]
+        },
+        {
+          "name": "Bus",
+          "tier": 0,
+          "aliases": [
+            "buses",
+            "transit bus",
+            "city bus",
+            "busses"
+          ]
+        },
+        {
+          "name": "Motorcycle",
+          "tier": 0,
+          "aliases": [
+            "motorbike"
+          ]
+        },
+        {
+          "name": "SUV",
+          "tier": 0,
+          "aliases": [
+            "sport utility vehicle",
+            "crossover",
+            "crossover SUV",
+            "Jeep"
+          ]
+        },
+        {
+          "name": "Bicycle",
+          "tier": 1,
+          "aliases": [
+            "bike",
+            "cyclist",
+            "bicyclist"
+          ]
+        },
+        {
+          "name": "Van",
+          "tier": 1,
+          "aliases": [
+            "minivan",
+            "passenger van"
+          ]
+        },
+        {
+          "name": "Box truck",
+          "tier": 1,
+          "aliases": [
+            "straight truck",
+            "single-unit truck",
+            "moving truck",
+            "U-Haul"
+          ]
+        },
+        {
+          "name": "Dump truck",
+          "tier": 1,
+          "aliases": [
+            "dumper"
+          ]
+        },
+        {
+          "name": "School bus",
+          "tier": 1,
+          "aliases": [
+            "school buses",
+            "yellow bus",
+            "school"
+          ]
+        },
+        {
+          "name": "Ambulance",
+          "tier": 1,
+          "aliases": [
+            "EMS"
+          ]
+        },
+        {
+          "name": "Fire truck",
+          "tier": 1,
+          "aliases": [
+            "fire engine",
+            "ladder truck"
+          ]
+        },
+        {
+          "name": "Police car",
+          "tier": 1,
+          "aliases": [
+            "cop car",
+            "police cruiser",
+            "patrol car",
+            "squad car",
+            "police"
+          ]
+        },
+        {
+          "name": "Taxi",
+          "tier": 1,
+          "aliases": [
+            "cab",
+            "taxicab",
+            "taxis",
+            "Uber"
+          ]
+        },
+        {
+          "name": "RV",
+          "tier": 1,
+          "aliases": [
+            "motorhome",
+            "camper",
+            "recreational vehicle",
+            "RVs"
+          ]
+        },
+        {
+          "name": "Tow truck",
+          "tier": 1,
+          "aliases": [
+            "wrecker"
+          ]
+        },
+        {
+          "name": "Garbage truck",
+          "tier": 1,
+          "aliases": [
+            "trash truck",
+            "refuse truck",
+            "sanitation truck"
+          ]
+        },
+        {
+          "name": "Sedan",
+          "tier": 1
+        },
+        {
+          "name": "Electric car",
+          "tier": 1,
+          "aliases": [
+            "EV",
+            "electric vehicle",
+            "Tesla"
+          ]
+        },
+        {
+          "name": "Concrete mixer truck",
+          "tier": 2,
+          "aliases": [
+            "cement truck",
+            "mixer truck",
+            "concrete truck",
+            "ready-mix truck",
+            "cement mixer"
+          ]
+        },
+        {
+          "name": "Tanker truck",
+          "tier": 2,
+          "aliases": [
+            "tanker",
+            "fuel truck",
+            "gas tanker",
+            "oil tanker truck"
+          ]
+        },
+        {
+          "name": "Flatbed truck",
+          "tier": 2,
+          "aliases": [
+            "flatbed"
+          ]
+        },
+        {
+          "name": "Scooter",
+          "tier": 2,
+          "aliases": [
+            "moped",
+            "motor scooter",
+            "Vespa"
+          ]
+        },
+        {
+          "name": "E-scooter",
+          "tier": 2,
+          "aliases": [
+            "electric scooter",
+            "Bird scooter",
+            "Lime scooter"
+          ]
+        },
+        {
+          "name": "Delivery van",
+          "tier": 2,
+          "aliases": [
+            "Amazon van",
+            "UPS truck",
+            "FedEx truck",
+            "mail truck",
+            "postal truck",
+            "step van",
+            "delivery truck"
+          ]
+        },
+        {
+          "name": "Limousine",
+          "tier": 2,
+          "aliases": [
+            "limo",
+            "stretch limo"
+          ]
+        },
+        {
+          "name": "Farm tractor",
+          "tier": 2,
+          "aliases": [
+            "tractor",
+            "farm equipment"
+          ]
+        },
+        {
+          "name": "Snowplow",
+          "tier": 2,
+          "aliases": [
+            "plow truck"
+          ]
+        },
+        {
+          "name": "Hybrid car",
+          "tier": 2,
+          "aliases": [
+            "hybrid",
+            "Prius"
+          ]
+        },
+        {
+          "name": "Convertible",
+          "tier": 2,
+          "aliases": [
+            "cabriolet"
+          ]
+        },
+        {
+          "name": "Coupe",
+          "tier": 2,
+          "aliases": [
+            "two-door"
+          ]
+        },
+        {
+          "name": "Hatchback",
+          "tier": 2
+        },
+        {
+          "name": "Station wagon",
+          "tier": 2,
+          "aliases": [
+            "wagon"
+          ]
+        },
+        {
+          "name": "Sports car",
+          "tier": 2,
+          "aliases": []
+        },
+        {
+          "name": "Charter bus",
+          "tier": 2,
+          "aliases": [
+            "coach bus",
+            "motorcoach",
+            "Greyhound bus",
+            "tour bus",
+            "coach"
+          ]
+        },
+        {
+          "name": "Self-driving car",
+          "tier": 2,
+          "aliases": [
+            "autonomous vehicle",
+            "driverless car",
+            "robotaxi",
+            "Waymo",
+            "AV",
+            "autonomous car"
+          ]
+        },
+        {
+          "name": "Car carrier",
+          "tier": 3,
+          "aliases": [
+            "car hauler",
+            "auto transporter",
+            "car transporter"
+          ]
+        },
+        {
+          "name": "Golf cart",
+          "tier": 3
+        },
+        {
+          "name": "Street sweeper",
+          "tier": 3,
+          "aliases": [
+            "sweeper"
+          ]
+        },
+        {
+          "name": "Ice cream truck",
+          "tier": 3,
+          "aliases": [
+            "ice cream van"
+          ]
+        },
+        {
+          "name": "Food truck",
+          "tier": 3
+        },
+        {
+          "name": "Hearse",
+          "tier": 3
+        },
+        {
+          "name": "Travel trailer",
+          "tier": 3,
+          "aliases": [
+            "fifth wheel",
+            "fifth-wheel trailer",
+            "pull-behind camper",
+            "camper trailer"
+          ]
+        },
+        {
+          "name": "Armored truck",
+          "tier": 3,
+          "aliases": [
+            "armored car",
+            "Brinks truck"
+          ]
+        },
+        {
+          "name": "Oversize load",
+          "tier": 3,
+          "aliases": [
+            "wide load",
+            "oversize vehicle",
+            "heavy haul",
+            "oversized load"
+          ]
+        },
+        {
+          "name": "Double trailer",
+          "tier": 3,
+          "aliases": [
+            "doubles",
+            "double-trailer truck",
+            "pup trailer",
+            "twin trailers"
+          ]
+        },
+        {
+          "name": "Logging truck",
+          "tier": 3,
+          "aliases": [
+            "log truck",
+            "timber truck"
+          ]
+        },
+        {
+          "name": "Bucket truck",
+          "tier": 3,
+          "aliases": [
+            "cherry picker",
+            "utility truck",
+            "lineman truck"
+          ]
+        },
+        {
+          "name": "Streetcar",
+          "tier": 3,
+          "aliases": [
+            "trolley",
+            "tram"
+          ]
+        },
+        {
+          "name": "Triple trailer",
+          "tier": 4,
+          "aliases": [
+            "triples"
+          ]
+        },
+        {
+          "name": "Horse and buggy",
+          "tier": 4,
+          "aliases": [
+            "buggy",
+            "Amish buggy",
+            "horse-drawn carriage",
+            "horse and carriage"
+          ]
+        },
+        {
+          "name": "Military vehicle",
+          "tier": 4,
+          "aliases": [
+            "Humvee",
+            "military truck",
+            "military convoy"
+          ]
+        },
+        {
+          "name": "Livestock trailer",
+          "tier": 4,
+          "aliases": [
+            "cattle hauler",
+            "cattle truck",
+            "horse trailer"
+          ]
+        },
+        {
+          "name": "Pedicab",
+          "tier": 4,
+          "aliases": [
+            "bike taxi",
+            "rickshaw"
+          ]
+        },
+        {
+          "name": "Low-speed vehicle",
+          "tier": 4,
+          "aliases": [
+            "LSV",
+            "neighborhood electric vehicle",
+            "NEV"
+          ]
+        },
+        {
+          "name": "Mobile home",
+          "tier": 4,
+          "aliases": [
+            "manufactured home",
+            "house being moved"
+          ]
+        },
+        {
+          "name": "Boat trailer",
+          "tier": 4
+        },
+        {
+          "name": "Bobtail",
+          "tier": 5,
+          "aliases": [
+            "bobtail truck",
+            "bobtail tractor"
+          ]
+        },
+        {
+          "name": "Autocycle",
+          "tier": 5,
+          "aliases": [
+            "trike",
+            "three-wheeler",
+            "Slingshot",
+            "three-wheeled motorcycle"
+          ]
+        },
+        {
+          "name": "Pilot car",
+          "tier": 5,
+          "aliases": [
+            "escort vehicle",
+            "escort car",
+            "pilot vehicle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-congestion-cause",
+      "topic": "transportation",
+      "text": "Name a cause of traffic congestion or delay",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Rush hour",
+          "tier": 0,
+          "aliases": [
+            "peak hour",
+            "commute",
+            "rush-hour traffic",
+            "peak period",
+            "morning commute",
+            "evening commute"
+          ]
+        },
+        {
+          "name": "Crash",
+          "tier": 0,
+          "aliases": [
+            "accident",
+            "car accident",
+            "car crash",
+            "wreck",
+            "collision",
+            "fender bender"
+          ]
+        },
+        {
+          "name": "Construction",
+          "tier": 0,
+          "aliases": [
+            "road construction",
+            "roadwork",
+            "construction zone",
+            "work zones"
+          ]
+        },
+        {
+          "name": "Bad weather",
+          "tier": 0,
+          "aliases": [
+            "weather",
+            "storm",
+            "inclement weather"
+          ]
+        },
+        {
+          "name": "Traffic signals",
+          "tier": 0,
+          "aliases": [
+            "traffic lights",
+            "red lights",
+            "poor signal timing",
+            "signal timing",
+            "stoplight",
+            "signals",
+            "bad signal timing"
+          ]
+        },
+        {
+          "name": "Bottleneck",
+          "tier": 0,
+          "aliases": [
+            "choke point"
+          ]
+        },
+        {
+          "name": "Too many cars",
+          "tier": 1,
+          "aliases": [
+            "volume exceeds capacity",
+            "demand exceeds capacity",
+            "high traffic volume",
+            "overcapacity",
+            "too much traffic",
+            "high volume",
+            "too many vehicles",
+            "lack of capacity",
+            "not enough lanes",
+            "volume",
+            "traffic volume"
+          ]
+        },
+        {
+          "name": "Snow and ice",
+          "tier": 1,
+          "aliases": [
+            "snow",
+            "ice",
+            "snowstorm",
+            "icy roads",
+            "snowy roads",
+            "black ice"
+          ]
+        },
+        {
+          "name": "Rain",
+          "tier": 1,
+          "aliases": [
+            "wet roads",
+            "rainstorm",
+            "heavy rain"
+          ]
+        },
+        {
+          "name": "Merging",
+          "tier": 1,
+          "aliases": [
+            "merge",
+            "merging traffic",
+            "zipper merge"
+          ]
+        },
+        {
+          "name": "Rubbernecking",
+          "tier": 1,
+          "aliases": [
+            "gawking",
+            "looky-loos",
+            "gawkers"
+          ]
+        },
+        {
+          "name": "Special events",
+          "tier": 1,
+          "aliases": [
+            "concert",
+            "football game",
+            "game day",
+            "sporting events",
+            "events",
+            "parade",
+            "stadium event"
+          ]
+        },
+        {
+          "name": "Disabled vehicle",
+          "tier": 1,
+          "aliases": [
+            "stalled car",
+            "breakdown",
+            "broken down car",
+            "flat tire",
+            "stalled vehicle",
+            "broken down vehicle"
+          ]
+        },
+        {
+          "name": "Train crossing",
+          "tier": 1,
+          "aliases": [
+            "railroad crossing",
+            "train",
+            "at-grade rail crossing"
+          ]
+        },
+        {
+          "name": "Holiday travel",
+          "tier": 1,
+          "aliases": [
+            "holidays",
+            "Thanksgiving traffic",
+            "holiday traffic"
+          ]
+        },
+        {
+          "name": "Toll plaza",
+          "tier": 1,
+          "aliases": [
+            "toll booths",
+            "tolls"
+          ]
+        },
+        {
+          "name": "School zone",
+          "tier": 1,
+          "aliases": [
+            "school drop-off",
+            "school pickup",
+            "school buses",
+            "school traffic",
+            "school"
+          ]
+        },
+        {
+          "name": "Slow drivers",
+          "tier": 1,
+          "aliases": [
+            "left lane campers",
+            "slowpokes",
+            "slow drivers in left lane"
+          ]
+        },
+        {
+          "name": "Left turns",
+          "tier": 1,
+          "aliases": [
+            "left-turning vehicles",
+            "left turning traffic",
+            "waiting to turn left"
+          ]
+        },
+        {
+          "name": "Bad drivers",
+          "tier": 1,
+          "aliases": [
+            "poor driving",
+            "bad driving"
+          ]
+        },
+        {
+          "name": "Poor road design",
+          "tier": 3,
+          "aliases": [
+            "bad road design",
+            "poor design",
+            "bad design"
+          ]
+        },
+        {
+          "name": "Lane closure",
+          "tier": 2,
+          "aliases": [
+            "closed lane"
+          ]
+        },
+        {
+          "name": "Lane drop",
+          "tier": 2,
+          "aliases": [
+            "lane ends",
+            "lane reduction",
+            "losing a lane"
+          ]
+        },
+        {
+          "name": "Fog",
+          "tier": 2,
+          "aliases": [
+            "dense fog",
+            "low visibility"
+          ]
+        },
+        {
+          "name": "Incident",
+          "tier": 2,
+          "aliases": [
+            "traffic incident"
+          ]
+        },
+        {
+          "name": "Phantom traffic jam",
+          "tier": 2,
+          "aliases": [
+            "shockwave",
+            "stop-and-go waves",
+            "phantom jam",
+            "traffic waves"
+          ]
+        },
+        {
+          "name": "Pedestrians",
+          "tier": 2,
+          "aliases": [
+            "pedestrian crossings",
+            "crosswalks"
+          ]
+        },
+        {
+          "name": "Double parking",
+          "tier": 2,
+          "aliases": [
+            "double-parked cars",
+            "double parked",
+            "double-parked delivery trucks"
+          ]
+        },
+        {
+          "name": "Debris",
+          "tier": 2,
+          "aliases": [
+            "debris in the road",
+            "road debris",
+            "object in road",
+            "lost load"
+          ]
+        },
+        {
+          "name": "Potholes",
+          "tier": 2,
+          "aliases": [
+            "bad roads"
+          ]
+        },
+        {
+          "name": "Weaving",
+          "tier": 2,
+          "aliases": [
+            "weaving section",
+            "lane changing",
+            "lane changes"
+          ]
+        },
+        {
+          "name": "On-ramps",
+          "tier": 2,
+          "aliases": [
+            "on-ramp merges",
+            "ramp merges",
+            "highway on-ramps"
+          ]
+        },
+        {
+          "name": "Police activity",
+          "tier": 2,
+          "aliases": [
+            "police stop",
+            "police chase",
+            "police"
+          ]
+        },
+        {
+          "name": "Road closure",
+          "tier": 2,
+          "aliases": [
+            "detour",
+            "closed road"
+          ]
+        },
+        {
+          "name": "Heavy trucks",
+          "tier": 2,
+          "aliases": [
+            "slow trucks",
+            "heavy vehicles",
+            "truck traffic",
+            "trucks"
+          ]
+        },
+        {
+          "name": "Flooding",
+          "tier": 2,
+          "aliases": [
+            "flooded road",
+            "high water"
+          ]
+        },
+        {
+          "name": "Blocking the box",
+          "tier": 3,
+          "aliases": [
+            "gridlock",
+            "block the box",
+            "blocked intersections"
+          ]
+        },
+        {
+          "name": "Queue spillback",
+          "tier": 3,
+          "aliases": [
+            "spillback",
+            "queues spilling back"
+          ]
+        },
+        {
+          "name": "Cruising for parking",
+          "tier": 3,
+          "aliases": [
+            "looking for parking",
+            "circling for parking",
+            "parking search"
+          ]
+        },
+        {
+          "name": "Drawbridge opening",
+          "tier": 3,
+          "aliases": [
+            "drawbridge",
+            "bridge opening",
+            "bridge lift",
+            "movable bridge"
+          ]
+        },
+        {
+          "name": "Emergency vehicles",
+          "tier": 3,
+          "aliases": [
+            "ambulance",
+            "fire trucks"
+          ]
+        },
+        {
+          "name": "Sun glare",
+          "tier": 3,
+          "aliases": [
+            "glare",
+            "sun in eyes"
+          ]
+        },
+        {
+          "name": "Steep grades",
+          "tier": 3,
+          "aliases": [
+            "grades",
+            "hills",
+            "uphill trucks"
+          ]
+        },
+        {
+          "name": "Narrow lanes",
+          "tier": 3,
+          "aliases": [
+            "narrow roads"
+          ]
+        },
+        {
+          "name": "Distracted drivers",
+          "tier": 3,
+          "aliases": [
+            "texting",
+            "distracted driving",
+            "phones",
+            "cell phones"
+          ]
+        },
+        {
+          "name": "Induced demand",
+          "tier": 3,
+          "aliases": [
+            "latent demand"
+          ]
+        },
+        {
+          "name": "Bus stops",
+          "tier": 3,
+          "aliases": [
+            "buses stopping",
+            "bus pulling over",
+            "buses"
+          ]
+        },
+        {
+          "name": "Protests",
+          "tier": 3,
+          "aliases": [
+            "demonstrations",
+            "march"
+          ]
+        },
+        {
+          "name": "Signal outage",
+          "tier": 3,
+          "aliases": [
+            "broken traffic light",
+            "power outage",
+            "dark signal",
+            "signal malfunction",
+            "traffic light out"
+          ]
+        },
+        {
+          "name": "Stop signs",
+          "tier": 3,
+          "aliases": [
+            "all-way stop",
+            "four-way stop"
+          ]
+        },
+        {
+          "name": "Motorcade",
+          "tier": 4,
+          "aliases": [
+            "presidential motorcade",
+            "VIP motorcade"
+          ]
+        },
+        {
+          "name": "Oversize load",
+          "tier": 4,
+          "aliases": [
+            "wide load"
+          ]
+        },
+        {
+          "name": "Farm equipment",
+          "tier": 4,
+          "aliases": [
+            "tractor on the road",
+            "tractors",
+            "combine"
+          ]
+        },
+        {
+          "name": "Animals on the road",
+          "tier": 4,
+          "aliases": [
+            "deer",
+            "animal in road",
+            "wildlife",
+            "livestock on road",
+            "cattle"
+          ]
+        },
+        {
+          "name": "Funeral procession",
+          "tier": 4,
+          "aliases": [
+            "funeral"
+          ]
+        },
+        {
+          "name": "Rideshare pickups",
+          "tier": 4,
+          "aliases": [
+            "Uber pickups",
+            "Lyft",
+            "ride-hailing",
+            "Uber"
+          ]
+        },
+        {
+          "name": "Landslide",
+          "tier": 4,
+          "aliases": [
+            "rockslide",
+            "mudslide",
+            "rockfall"
+          ]
+        },
+        {
+          "name": "Evacuation",
+          "tier": 4,
+          "aliases": [
+            "hurricane evacuation"
+          ]
+        },
+        {
+          "name": "Tourist traffic",
+          "tier": 4,
+          "aliases": [
+            "tourists",
+            "beach traffic",
+            "summer travel"
+          ]
+        },
+        {
+          "name": "Urban sprawl",
+          "tier": 4,
+          "aliases": [
+            "sprawl",
+            "suburban sprawl"
+          ]
+        },
+        {
+          "name": "Lack of shoulders",
+          "tier": 5,
+          "aliases": [
+            "no shoulders",
+            "narrow shoulders"
+          ]
+        },
+        {
+          "name": "Capacity drop",
+          "tier": 5,
+          "aliases": [
+            "breakdown flow",
+            "flow breakdown"
+          ]
+        },
+        {
+          "name": "Short weaving section",
+          "tier": 5,
+          "aliases": [
+            "short weave"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-crash-cause",
+      "topic": "transportation",
+      "text": "Name a common cause or contributing factor of car crashes",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Speeding",
+          "tier": 0,
+          "aliases": [
+            "speed",
+            "driving too fast",
+            "excessive speed",
+            "too fast",
+            "fast"
+          ]
+        },
+        {
+          "name": "Drunk driving",
+          "tier": 0,
+          "aliases": [
+            "DUI",
+            "DWI",
+            "drinking and driving",
+            "alcohol",
+            "impaired driving",
+            "drunk drivers",
+            "OWI"
+          ]
+        },
+        {
+          "name": "Texting while driving",
+          "tier": 0,
+          "aliases": [
+            "texting",
+            "cell phone",
+            "phone use",
+            "phone",
+            "texting and driving"
+          ]
+        },
+        {
+          "name": "Distracted driving",
+          "tier": 0,
+          "aliases": [
+            "distraction",
+            "distracted drivers",
+            "not paying attention",
+            "inattention"
+          ]
+        },
+        {
+          "name": "Running red lights",
+          "tier": 1,
+          "aliases": [
+            "red light running",
+            "ran a red light",
+            "red lights"
+          ]
+        },
+        {
+          "name": "Tailgating",
+          "tier": 1,
+          "aliases": [
+            "following too closely",
+            "following too close"
+          ]
+        },
+        {
+          "name": "Drowsy driving",
+          "tier": 1,
+          "aliases": [
+            "fatigue",
+            "falling asleep",
+            "tired driver",
+            "asleep at the wheel",
+            "fatigued driving",
+            "sleepy driver"
+          ]
+        },
+        {
+          "name": "Icy roads",
+          "tier": 1,
+          "aliases": [
+            "ice",
+            "black ice",
+            "snow",
+            "snowy roads",
+            "winter weather"
+          ]
+        },
+        {
+          "name": "Wet roads",
+          "tier": 1,
+          "aliases": [
+            "rain",
+            "wet pavement",
+            "rainy weather",
+            "slippery roads",
+            "slick roads"
+          ]
+        },
+        {
+          "name": "Fog",
+          "tier": 1,
+          "aliases": [
+            "low visibility",
+            "poor visibility"
+          ]
+        },
+        {
+          "name": "Failure to yield",
+          "tier": 1,
+          "aliases": [
+            "not yielding",
+            "didn't yield",
+            "failed to yield"
+          ]
+        },
+        {
+          "name": "Running stop signs",
+          "tier": 1,
+          "aliases": [
+            "rolling stop",
+            "ran stop sign",
+            "stop signs"
+          ]
+        },
+        {
+          "name": "Reckless driving",
+          "tier": 1,
+          "aliases": [
+            "aggressive driving",
+            "careless driving",
+            "reckless"
+          ]
+        },
+        {
+          "name": "Drugged driving",
+          "tier": 1,
+          "aliases": [
+            "drugs",
+            "marijuana",
+            "driving high",
+            "drug impairment",
+            "drug impaired"
+          ]
+        },
+        {
+          "name": "Inexperienced drivers",
+          "tier": 1,
+          "aliases": [
+            "teen drivers",
+            "new drivers",
+            "young drivers",
+            "inexperience",
+            "teenagers",
+            "young"
+          ]
+        },
+        {
+          "name": "Unsafe lane changes",
+          "tier": 1,
+          "aliases": [
+            "lane change",
+            "improper lane change",
+            "changing lanes"
+          ]
+        },
+        {
+          "name": "Deer",
+          "tier": 1,
+          "aliases": [
+            "animals",
+            "deer in road",
+            "wildlife",
+            "animal collision",
+            "moose"
+          ]
+        },
+        {
+          "name": "Bad weather",
+          "tier": 1,
+          "aliases": [
+            "weather",
+            "storms",
+            "inclement weather"
+          ]
+        },
+        {
+          "name": "Vehicle defects",
+          "tier": 2,
+          "aliases": [
+            "mechanical failure",
+            "vehicle malfunction",
+            "defective vehicle",
+            "equipment failure",
+            "mechanical problems"
+          ]
+        },
+        {
+          "name": "Road rage",
+          "tier": 2,
+          "aliases": [
+            "angry drivers"
+          ]
+        },
+        {
+          "name": "Too fast for conditions",
+          "tier": 2,
+          "aliases": [
+            "driving too fast for conditions",
+            "unsafe speed"
+          ]
+        },
+        {
+          "name": "Wrong-way driving",
+          "tier": 2,
+          "aliases": [
+            "wrong way driver",
+            "wrong way"
+          ]
+        },
+        {
+          "name": "Potholes",
+          "tier": 2,
+          "aliases": [
+            "poor road conditions",
+            "bad roads",
+            "road conditions"
+          ]
+        },
+        {
+          "name": "Brake failure",
+          "tier": 2,
+          "aliases": [
+            "bad brakes",
+            "faulty brakes",
+            "brakes"
+          ]
+        },
+        {
+          "name": "Tire blowout",
+          "tier": 2,
+          "aliases": [
+            "blowout",
+            "bald tires",
+            "worn tires",
+            "flat tire",
+            "blown tire",
+            "tires"
+          ]
+        },
+        {
+          "name": "Elderly drivers",
+          "tier": 2,
+          "aliases": [
+            "older drivers",
+            "senior drivers"
+          ]
+        },
+        {
+          "name": "Sun glare",
+          "tier": 2,
+          "aliases": [
+            "glare"
+          ]
+        },
+        {
+          "name": "Blind spot",
+          "tier": 2
+        },
+        {
+          "name": "Hydroplaning",
+          "tier": 2,
+          "aliases": [
+            "aquaplaning"
+          ]
+        },
+        {
+          "name": "Night driving",
+          "tier": 2,
+          "aliases": [
+            "darkness",
+            "nighttime",
+            "poor lighting",
+            "dark roads",
+            "dark"
+          ]
+        },
+        {
+          "name": "Sharp curves",
+          "tier": 2,
+          "aliases": [
+            "curves",
+            "dangerous curve"
+          ]
+        },
+        {
+          "name": "Work zones",
+          "tier": 2,
+          "aliases": [
+            "construction zones",
+            "construction"
+          ]
+        },
+        {
+          "name": "Unsafe passing",
+          "tier": 2,
+          "aliases": [
+            "improper passing",
+            "passing on two-lane road",
+            "passing"
+          ]
+        },
+        {
+          "name": "Left turns",
+          "tier": 2,
+          "aliases": [
+            "unprotected left turns",
+            "improper left turn"
+          ]
+        },
+        {
+          "name": "Medical emergency",
+          "tier": 3,
+          "aliases": [
+            "seizure",
+            "heart attack",
+            "diabetic episode",
+            "medical event"
+          ]
+        },
+        {
+          "name": "Jaywalking",
+          "tier": 3,
+          "aliases": [
+            "pedestrians",
+            "pedestrian error"
+          ]
+        },
+        {
+          "name": "Road debris",
+          "tier": 3,
+          "aliases": [
+            "debris",
+            "object in road",
+            "lost load",
+            "unsecured load"
+          ]
+        },
+        {
+          "name": "Rubbernecking",
+          "tier": 3,
+          "aliases": [
+            "gawking"
+          ]
+        },
+        {
+          "name": "Eating while driving",
+          "tier": 3,
+          "aliases": [
+            "eating",
+            "eating and driving"
+          ]
+        },
+        {
+          "name": "Street racing",
+          "tier": 3,
+          "aliases": [
+            "racing",
+            "drag racing"
+          ]
+        },
+        {
+          "name": "Limited sight distance",
+          "tier": 3,
+          "aliases": [
+            "poor sight distance",
+            "obstructed view",
+            "sight obstruction",
+            "blocked view"
+          ]
+        },
+        {
+          "name": "Poor signage",
+          "tier": 3,
+          "aliases": [
+            "missing signs",
+            "faded markings",
+            "worn pavement markings",
+            "bad signage"
+          ]
+        },
+        {
+          "name": "Overcorrecting",
+          "tier": 3,
+          "aliases": [
+            "overcorrection",
+            "overcorrect"
+          ]
+        },
+        {
+          "name": "Adjusting the radio",
+          "tier": 3,
+          "aliases": [
+            "radio",
+            "infotainment",
+            "touchscreen"
+          ]
+        },
+        {
+          "name": "Not wearing glasses",
+          "tier": 4,
+          "aliases": [
+            "poor eyesight",
+            "vision problems",
+            "bad eyesight"
+          ]
+        },
+        {
+          "name": "Edge drop-off",
+          "tier": 4,
+          "aliases": [
+            "pavement edge drop-off",
+            "shoulder drop-off",
+            "dropoff"
+          ]
+        },
+        {
+          "name": "Runaway truck",
+          "tier": 4,
+          "aliases": [
+            "brake fade"
+          ]
+        },
+        {
+          "name": "Dooring",
+          "tier": 4,
+          "aliases": [
+            "car door opened",
+            "doored"
+          ]
+        },
+        {
+          "name": "Slippery pavement",
+          "tier": 4,
+          "aliases": [
+            "low skid resistance",
+            "polished aggregate",
+            "low friction",
+            "bleeding asphalt"
+          ]
+        },
+        {
+          "name": "Short yellow light",
+          "tier": 4,
+          "aliases": [
+            "yellow light too short",
+            "dilemma zone",
+            "short yellow"
+          ]
+        },
+        {
+          "name": "Roadside obstacles",
+          "tier": 4,
+          "aliases": [
+            "trees near the road",
+            "utility poles",
+            "fixed objects"
+          ]
+        },
+        {
+          "name": "Highway hypnosis",
+          "tier": 4,
+          "aliases": [
+            "white line fever"
+          ]
+        },
+        {
+          "name": "GPS distraction",
+          "tier": 4,
+          "aliases": [
+            "adjusting GPS",
+            "navigation system",
+            "GPS"
+          ]
+        },
+        {
+          "name": "Pet in the car",
+          "tier": 4,
+          "aliases": [
+            "dog in lap",
+            "pets"
+          ]
+        },
+        {
+          "name": "Speed differential",
+          "tier": 5,
+          "aliases": [
+            "speed variance"
+          ]
+        },
+        {
+          "name": "Inadequate superelevation",
+          "tier": 5,
+          "aliases": [
+            "insufficient superelevation",
+            "not enough superelevation"
+          ]
+        },
+        {
+          "name": "Overloaded truck",
+          "tier": 5,
+          "aliases": [
+            "shifting load",
+            "shifting cargo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tra-along-interstate",
+      "topic": "transportation",
+      "text": "Name something you'd see along an interstate highway",
+      "difficulty": "intro",
+      "fe": [
+        "transportation"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Rest area",
+          "tier": 0,
+          "aliases": [
+            "rest stop"
+          ]
+        },
+        {
+          "name": "Cars",
+          "tier": 0,
+          "aliases": [
+            "traffic",
+            "vehicles"
+          ]
+        },
+        {
+          "name": "Road signs",
+          "tier": 0,
+          "aliases": [
+            "signs",
+            "signage",
+            "traffic signs",
+            "highway signs"
+          ]
+        },
+        {
+          "name": "Travel lanes",
+          "tier": 1,
+          "aliases": [
+            "lanes"
+          ]
+        },
+        {
+          "name": "Trees",
+          "tier": 2,
+          "aliases": [
+            "forest",
+            "woods"
+          ]
+        },
+        {
+          "name": "Farmland",
+          "tier": 3,
+          "aliases": [
+            "farms",
+            "fields",
+            "cornfields"
+          ]
+        },
+        {
+          "name": "Potholes",
+          "tier": 3
+        },
+        {
+          "name": "Exit sign",
+          "tier": 0,
+          "aliases": [
+            "exit",
+            "guide sign",
+            "green signs",
+            "exit numbers"
+          ]
+        },
+        {
+          "name": "Mile marker",
+          "tier": 0,
+          "aliases": [
+            "milepost"
+          ]
+        },
+        {
+          "name": "Billboard",
+          "tier": 0
+        },
+        {
+          "name": "Gas station",
+          "tier": 0,
+          "aliases": [
+            "fuel station"
+          ]
+        },
+        {
+          "name": "Overpass",
+          "tier": 0,
+          "aliases": [
+            "bridge"
+          ]
+        },
+        {
+          "name": "Guardrail",
+          "tier": 0
+        },
+        {
+          "name": "Weigh station",
+          "tier": 1,
+          "aliases": [
+            "truck scale",
+            "weigh scales"
+          ]
+        },
+        {
+          "name": "Toll plaza",
+          "tier": 1,
+          "aliases": [
+            "toll booth",
+            "tolls",
+            "toll gantry"
+          ]
+        },
+        {
+          "name": "Truck stop",
+          "tier": 1,
+          "aliases": [
+            "travel center",
+            "travel plaza"
+          ]
+        },
+        {
+          "name": "Speed limit sign",
+          "tier": 1,
+          "aliases": [
+            "speed limit"
+          ]
+        },
+        {
+          "name": "Rumble strips",
+          "tier": 1
+        },
+        {
+          "name": "Median",
+          "tier": 1,
+          "aliases": [
+            "grass median"
+          ]
+        },
+        {
+          "name": "Jersey barrier",
+          "tier": 1,
+          "aliases": [
+            "concrete barrier",
+            "concrete median barrier",
+            "median barrier",
+            "barriers"
+          ]
+        },
+        {
+          "name": "Ramp",
+          "tier": 1,
+          "aliases": [
+            "on-ramp",
+            "entrance ramp",
+            "off-ramp",
+            "exit ramp"
+          ]
+        },
+        {
+          "name": "Interchange",
+          "tier": 1,
+          "aliases": [
+            "cloverleaf",
+            "diamond interchange"
+          ]
+        },
+        {
+          "name": "Sound wall",
+          "tier": 1,
+          "aliases": [
+            "noise wall",
+            "noise barrier",
+            "sound barrier"
+          ]
+        },
+        {
+          "name": "Shoulder",
+          "tier": 1,
+          "aliases": [
+            "paved shoulder",
+            "emergency lane",
+            "breakdown lane"
+          ]
+        },
+        {
+          "name": "Construction zone",
+          "tier": 1,
+          "aliases": [
+            "road work",
+            "work zone",
+            "construction"
+          ]
+        },
+        {
+          "name": "Interstate shield",
+          "tier": 2,
+          "aliases": [
+            "interstate sign",
+            "route marker",
+            "route shield",
+            "shield"
+          ]
+        },
+        {
+          "name": "Variable message sign",
+          "tier": 2,
+          "aliases": [
+            "VMS",
+            "message sign",
+            "digital sign",
+            "electronic sign",
+            "DMS",
+            "dynamic message sign",
+            "changeable message sign",
+            "CMS",
+            "message board"
+          ]
+        },
+        {
+          "name": "Traffic camera",
+          "tier": 2,
+          "aliases": [
+            "CCTV camera",
+            "camera"
+          ]
+        },
+        {
+          "name": "Roadkill",
+          "tier": 2,
+          "aliases": [
+            "dead deer",
+            "dead animals"
+          ]
+        },
+        {
+          "name": "Welcome center",
+          "tier": 2,
+          "aliases": [
+            "state welcome center",
+            "visitor center",
+            "information center"
+          ]
+        },
+        {
+          "name": "State line sign",
+          "tier": 2,
+          "aliases": [
+            "welcome to state sign",
+            "state line",
+            "welcome sign"
+          ]
+        },
+        {
+          "name": "Cable barrier",
+          "tier": 2,
+          "aliases": [
+            "cable median barrier",
+            "cable rail"
+          ]
+        },
+        {
+          "name": "Orange barrels",
+          "tier": 2,
+          "aliases": [
+            "barrels",
+            "drums",
+            "traffic cones",
+            "cones"
+          ]
+        },
+        {
+          "name": "Hotels",
+          "tier": 2,
+          "aliases": [
+            "motels",
+            "lodging"
+          ]
+        },
+        {
+          "name": "Fast food restaurants",
+          "tier": 2,
+          "aliases": [
+            "fast food",
+            "restaurants",
+            "McDonald's"
+          ]
+        },
+        {
+          "name": "Highway patrol",
+          "tier": 2,
+          "aliases": [
+            "state trooper",
+            "police",
+            "speed trap",
+            "cop",
+            "troopers"
+          ]
+        },
+        {
+          "name": "Light poles",
+          "tier": 2,
+          "aliases": [
+            "high mast lighting",
+            "highway lighting",
+            "street lights",
+            "high-mast lights",
+            "lights"
+          ]
+        },
+        {
+          "name": "Drainage ditch",
+          "tier": 2,
+          "aliases": [
+            "ditch",
+            "swale"
+          ]
+        },
+        {
+          "name": "Underpass",
+          "tier": 2
+        },
+        {
+          "name": "HOV lane",
+          "tier": 2,
+          "aliases": [
+            "carpool lane"
+          ]
+        },
+        {
+          "name": "Express lanes",
+          "tier": 3,
+          "aliases": [
+            "HOT lane",
+            "managed lanes",
+            "toll lanes"
+          ]
+        },
+        {
+          "name": "Lane markings",
+          "tier": 2,
+          "aliases": [
+            "lane lines",
+            "striping",
+            "white lines",
+            "dashed lines",
+            "pavement markings"
+          ]
+        },
+        {
+          "name": "Raised pavement markers",
+          "tier": 2,
+          "aliases": [
+            "cat's eyes",
+            "reflectors",
+            "Botts' dots",
+            "RPMs",
+            "road reflectors"
+          ]
+        },
+        {
+          "name": "Crash cushion",
+          "tier": 2,
+          "aliases": [
+            "impact attenuator",
+            "attenuator",
+            "crash barrels",
+            "sand barrels"
+          ]
+        },
+        {
+          "name": "Adopt-a-Highway sign",
+          "tier": 2,
+          "aliases": [
+            "adopt a highway"
+          ]
+        },
+        {
+          "name": "Semi trucks",
+          "tier": 2,
+          "aliases": [
+            "semis",
+            "18-wheelers",
+            "trucks",
+            "tractor-trailers"
+          ]
+        },
+        {
+          "name": "Emergency call box",
+          "tier": 3,
+          "aliases": [
+            "call box"
+          ]
+        },
+        {
+          "name": "Tire debris",
+          "tier": 3,
+          "aliases": [
+            "truck tire debris",
+            "gators",
+            "road gator",
+            "blown tire",
+            "tire",
+            "tire treads"
+          ]
+        },
+        {
+          "name": "Logo signs",
+          "tier": 3,
+          "aliases": [
+            "food gas lodging signs",
+            "services signs",
+            "specific service signs"
+          ]
+        },
+        {
+          "name": "Runaway truck ramp",
+          "tier": 3,
+          "aliases": [
+            "truck escape ramp",
+            "escape ramp"
+          ]
+        },
+        {
+          "name": "Median crossover",
+          "tier": 3,
+          "aliases": [
+            "emergency turnaround",
+            "authorized vehicles only",
+            "U-turn"
+          ]
+        },
+        {
+          "name": "Right-of-way fence",
+          "tier": 3,
+          "aliases": [
+            "fence",
+            "ROW fence"
+          ]
+        },
+        {
+          "name": "Culvert",
+          "tier": 3
+        },
+        {
+          "name": "Overhead sign structure",
+          "tier": 3,
+          "aliases": [
+            "sign gantry",
+            "sign bridge",
+            "gantry",
+            "overhead signs"
+          ]
+        },
+        {
+          "name": "Retaining wall",
+          "tier": 3
+        },
+        {
+          "name": "Cell tower",
+          "tier": 3
+        },
+        {
+          "name": "Wildlife crossing",
+          "tier": 3,
+          "aliases": [
+            "wildlife overpass",
+            "animal crossing"
+          ]
+        },
+        {
+          "name": "Delineators",
+          "tier": 3,
+          "aliases": [
+            "delineator posts",
+            "reflector posts",
+            "snow poles"
+          ]
+        },
+        {
+          "name": "Tourist attraction signs",
+          "tier": 3,
+          "aliases": [
+            "brown signs",
+            "attraction signs",
+            "tourist signs"
+          ]
+        },
+        {
+          "name": "Litter",
+          "tier": 3,
+          "aliases": [
+            "trash",
+            "garbage"
+          ]
+        },
+        {
+          "name": "Ramp meter",
+          "tier": 3,
+          "aliases": [
+            "ramp signal",
+            "ramp metering"
+          ]
+        },
+        {
+          "name": "Scenic overlook",
+          "tier": 3,
+          "aliases": [
+            "scenic view",
+            "overlook",
+            "scenic area",
+            "vista point"
+          ]
+        },
+        {
+          "name": "Historical marker",
+          "tier": 3,
+          "aliases": [
+            "historic marker"
+          ]
+        },
+        {
+          "name": "Service patrol truck",
+          "tier": 3,
+          "aliases": [
+            "motorist assistance",
+            "highway helper",
+            "courtesy patrol",
+            "freeway service patrol",
+            "road ranger"
+          ]
+        },
+        {
+          "name": "Chain-up area",
+          "tier": 4,
+          "aliases": [
+            "chain control"
+          ]
+        },
+        {
+          "name": "Road weather station",
+          "tier": 4,
+          "aliases": [
+            "RWIS",
+            "weather station"
+          ]
+        },
+        {
+          "name": "Weigh-in-motion",
+          "tier": 4,
+          "aliases": [
+            "WIM",
+            "WIM sensor"
+          ]
+        },
+        {
+          "name": "Traffic counter",
+          "tier": 4,
+          "aliases": [
+            "tube counters",
+            "road tubes",
+            "count station"
+          ]
+        },
+        {
+          "name": "Snow fence",
+          "tier": 4
+        },
+        {
+          "name": "Expansion joints",
+          "tier": 4,
+          "aliases": [
+            "bridge joints"
+          ]
+        },
+        {
+          "name": "Mowing crew",
+          "tier": 4,
+          "aliases": [
+            "mowers",
+            "mowing"
+          ]
+        },
+        {
+          "name": "Glare screen",
+          "tier": 5,
+          "aliases": [
+            "anti-glare screen",
+            "glare fence"
+          ]
+        },
+        {
+          "name": "Truck parking",
+          "tier": 4,
+          "aliases": [
+            "truck parking area"
+          ]
+        },
+        {
+          "name": "Reference location sign",
+          "tier": 5,
+          "aliases": [
+            "enhanced reference location sign",
+            "tenth-mile marker"
           ]
         }
       ]

@@ -187,3 +187,29 @@ Reviewer: skeptical-PE/superintendent pass on content/drafts/industry-jobsite.js
 - job-fools-errand-item: 0 cuts / 0 retiers / 0 added.
   - Removed alias "spirit level bubbles": "spirit level" (a real tool) was matching. "bubble level" still fuzzy-matches Bubbles for the level; left, since that is the prank a player means.
   - Golden rivet (shipyard), chem light batteries and box of grid squares (Army) are well-known folklore pranks; kept at T4/T5.
+
+## Review: round 3 additions (2026-12-18)
+Prompts reviewed: 4 new drafts (all kept, 1 reworded) + 4 existing prompts with added answers/aliases (1 answer, 5 aliases). Answers cut: 3. Aliases cut: 21. Retiers: 0. Answers added: 1 (split out of an alias).
+
+Existing prompts (topic file):
+- job-jobsite-slang: cut alias "hard hat" on Brain bucket (the standard term, not slang). Kept "lid".
+- job-hand-power-tool: kept "saw" on Hand saw (bare generic tools like Hammer and Drill score at T0 here too).
+- Tag line (T2, crane prompt) and "archaeology" on Archaeological find: accurate; kept.
+
+job-standard-material-size (kept):
+- Reworded to "Name a standard size of a common building material, like lumber, block or rebar": the list already held nails, bagged concrete, cement, EMT and PVC, which the old text ("lumber, sheet goods, block or rebar") excluded.
+- Checked bar diameters (#3–#18), CMU actual sizes, modular brick, 92-5/8 and 104-5/8 precuts, 94 lb = 1 cu ft cement bag, 54-in. board for 9 ft walls, glulam widths.
+- Aliases: cut "48/24 rated" on 1-1/8 subfloor (48/24 is a sheathing span rating; 1-1/8 panels are 48 oc / 2-4-1) and added "2-4-1"; cut "3 1/2 inch" on 1-1/2 x 3-1/2 and "stud length" on Precut stud (too vague).
+
+job-finish-installed-late (kept):
+- Cut "Water heater" (set at plumbing rough/top-out, not a finish item) and "Fire-rated door labels" (applied at the factory).
+- "Bollards" renamed "Bollard covers" (bollards are set early in concrete; the covers go on late); "bollards" kept as alias.
+- Aliases cut: "paper towel dispensers"/"soap dispensers" moved from Hand dryers to Toilet accessories; "irrigation" on Landscaping (installed before planting); "screen doors" on Window screens.
+
+job-laborer-task (kept):
+- Cut "Make concrete cylinders": done by a certified field testing technician (ACI), not a general laborer.
+- Aliases cut on Asbestos abatement: "lead abatement", "mold remediation" (different work).
+
+job-stolen-from-site (kept):
+- Aliases cut (different things): "copper pipe"/"copper tubing" moved from Copper wire to Pipe; "backhoe" on Mini excavator -> added Backhoe as its own answer (T2); "aluminum gutters"/"aluminum scaffolding" on Aluminum siding; "inverters" on Solar panels; "trench plates"/"road plates" on Steel beams; "boom lift" on Scissor lift; "mulch" on Topsoil.
+- "Topsoil" renamed "Topsoil and gravel" so its gravel/stone aliases fit.

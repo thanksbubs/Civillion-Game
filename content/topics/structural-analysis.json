@@ -36,14 +36,18 @@
         },
         {
           "name": "K truss",
-          "tier": 1
+          "tier": 1,
+          "aliases": [
+            "K"
+          ]
         },
         {
           "name": "Fink truss",
           "tier": 1,
           "aliases": [
             "Fink",
-            "W truss"
+            "W truss",
+            "french truss"
           ]
         },
         {
@@ -106,7 +110,9 @@
           "name": "Space truss",
           "tier": 2,
           "aliases": [
-            "space frame"
+            "space frame",
+            "3D truss",
+            "three-dimensional truss"
           ]
         },
         {
@@ -499,7 +505,27 @@
           "name": "Bridge truss",
           "tier": 2,
           "aliases": [
-            "truss bridge"
+            "truss bridge",
+            "bridge"
+          ]
+        },
+        {
+          "name": "Steel truss",
+          "tier": 2
+        },
+        {
+          "name": "Wood truss",
+          "tier": 2,
+          "aliases": [
+            "timber truss",
+            "wooden truss"
+          ]
+        },
+        {
+          "name": "Box truss",
+          "tier": 4,
+          "aliases": [
+            "stage truss"
           ]
         }
       ]
@@ -877,7 +903,9 @@
           "aliases": [
             "equilibrium",
             "equations of equilibrium",
-            "statics"
+            "statics",
+            "free body diagram",
+            "FBD"
           ],
           "note": "Sum of forces and moments equals zero."
         },
@@ -888,7 +916,9 @@
             "stiffness method",
             "matrix stiffness method",
             "displacement method",
-            "stiffness"
+            "stiffness",
+            "matrix method",
+            "matrix analysis"
           ]
         },
         {
@@ -962,7 +992,8 @@
           "name": "Energy methods",
           "tier": 2,
           "aliases": [
-            "strain energy method"
+            "strain energy method",
+            "energy"
           ],
           "note": "Deflections from work and strain energy."
         },
@@ -981,7 +1012,10 @@
           "aliases": [
             "linear analysis",
             "first-order analysis",
-            "first order elastic analysis"
+            "first order elastic analysis",
+            "elastic analysis",
+            "linear elastic analysis",
+            "static analysis"
           ],
           "note": "Small-displacement, linear elastic analysis."
         },
@@ -1016,7 +1050,8 @@
           "name": "Plastic analysis",
           "tier": 3,
           "aliases": [
-            "limit analysis"
+            "limit analysis",
+            "plastic"
           ]
         },
         {
@@ -1101,7 +1136,9 @@
           "tier": 3,
           "aliases": [
             "linear buckling analysis",
-            "eigenvalue buckling analysis"
+            "eigenvalue buckling analysis",
+            "buckling",
+            "eigenvalue buckling"
           ],
           "note": "Finds critical load factors and buckled shapes."
         },
@@ -1251,6 +1288,54 @@
             "two cycle method"
           ],
           "note": "Shortened moment distribution with two balancing cycles."
+        },
+        {
+          "name": "Dynamic analysis",
+          "tier": 2,
+          "aliases": [
+            "dynamic",
+            "structural dynamics"
+          ]
+        },
+        {
+          "name": "Hand calculation",
+          "tier": 1,
+          "aliases": [
+            "hand calc",
+            "back of the envelope"
+          ]
+        },
+        {
+          "name": "Shear and moment diagrams",
+          "tier": 1,
+          "aliases": [
+            "V and M diagrams",
+            "shear diagram",
+            "moment diagram",
+            "area method"
+          ]
+        },
+        {
+          "name": "Beam tables",
+          "tier": 2,
+          "aliases": [
+            "beam formulas",
+            "beam design formulas",
+            "AISC beam diagrams"
+          ]
+        },
+        {
+          "name": "Tributary area method",
+          "tier": 2,
+          "aliases": [
+            "tributary area",
+            "load takedown",
+            "gravity load takedown"
+          ]
+        },
+        {
+          "name": "Zero-force members",
+          "tier": 2
         }
       ]
     },
@@ -1302,7 +1387,8 @@
             "degree of static indeterminacy",
             "static indeterminacy",
             "degree of redundancy",
-            "number of redundants"
+            "number of redundants",
+            "DSI"
           ]
         },
         {
@@ -1384,7 +1470,8 @@
             "degree of kinematic indeterminacy",
             "degrees of freedom",
             "kinematically indeterminate",
-            "DOF"
+            "DOF",
+            "DKI"
           ]
         },
         {
@@ -1512,6 +1599,46 @@
             "equilibrium matrix rank"
           ],
           "note": "Linear-algebra test of stability: a rank deficiency reveals a mechanism."
+        },
+        {
+          "name": "Number of unknowns",
+          "tier": 1,
+          "aliases": [
+            "unknowns",
+            "unknown reactions",
+            "reactions"
+          ]
+        },
+        {
+          "name": "Equations of equilibrium",
+          "tier": 1,
+          "aliases": [
+            "equilibrium equations",
+            "3 equations",
+            "three equations",
+            "equilibrium"
+          ]
+        },
+        {
+          "name": "Support types",
+          "tier": 2,
+          "aliases": [
+            "fixed",
+            "pinned",
+            "roller",
+            "supports",
+            "fixed support",
+            "pin support",
+            "roller support"
+          ]
+        },
+        {
+          "name": "Neutral equilibrium",
+          "tier": 3,
+          "aliases": [
+            "neutral",
+            "neutrally stable"
+          ]
         }
       ]
     },
@@ -1604,7 +1731,8 @@
           "name": "Roof truss",
           "tier": 2,
           "aliases": [
-            "truss"
+            "truss",
+            "roof"
           ]
         },
         {
@@ -1729,7 +1857,9 @@
           "name": "Bedrock",
           "tier": 3,
           "aliases": [
-            "rock"
+            "rock",
+            "earth",
+            "ground"
           ]
         },
         {
@@ -1875,6 +2005,28 @@
             "shores"
           ],
           "note": "Temporary gravity load path while fresh concrete gains strength."
+        },
+        {
+          "name": "Frame",
+          "tier": 2,
+          "aliases": [
+            "bent",
+            "portal frame"
+          ]
+        },
+        {
+          "name": "Slab on grade",
+          "tier": 2,
+          "aliases": [
+            "SOG"
+          ]
+        },
+        {
+          "name": "Stay cable",
+          "tier": 3,
+          "aliases": [
+            "cable stay"
+          ]
         }
       ]
     },
@@ -1900,7 +2052,10 @@
           "tier": 0,
           "aliases": [
             "COF",
-            "carryover"
+            "carryover",
+            "0.5",
+            "one half",
+            "1/2"
           ]
         },
         {
@@ -1952,7 +2107,8 @@
             "4EI/L",
             "absolute stiffness",
             "stiffness",
-            "far end fixed"
+            "far end fixed",
+            "K"
           ]
         },
         {
@@ -2026,7 +2182,10 @@
           "tier": 3,
           "aliases": [
             "balancing",
-            "balance the joint"
+            "balance the joint",
+            "iteration",
+            "cycle",
+            "balancing cycle"
           ]
         },
         {
@@ -2157,6 +2316,28 @@
             "Menabrea's theorem"
           ],
           "note": "Redundants take the values that minimize strain energy."
+        },
+        {
+          "name": "Joint rotation",
+          "tier": 2,
+          "aliases": [
+            "rotation"
+          ]
+        },
+        {
+          "name": "Deflection",
+          "tier": 2,
+          "aliases": [
+            "displacement"
+          ]
+        },
+        {
+          "name": "Equilibrium",
+          "tier": 1,
+          "aliases": [
+            "equilibrium equations",
+            "statics"
+          ]
         }
       ]
     },
@@ -2398,6 +2579,20 @@
           "name": "Uniqueness theorem",
           "tier": 5,
           "note": "Plastic analysis: a load that is both upper and lower bound is the collapse load."
+        },
+        {
+          "name": "External work",
+          "tier": 2,
+          "aliases": [
+            "work done by loads"
+          ]
+        },
+        {
+          "name": "Kinetic energy",
+          "tier": 3,
+          "aliases": [
+            "KE"
+          ]
         }
       ]
     },
@@ -2492,7 +2687,9 @@
           "aliases": [
             "series of concentrated loads",
             "wheel loads",
-            "axle loads"
+            "axle loads",
+            "series of loads",
+            "moving concentrated loads"
           ]
         },
         {
@@ -2689,6 +2886,38 @@
             "permit load",
             "overweight permit"
           ]
+        },
+        {
+          "name": "Maximum shear",
+          "tier": 2,
+          "aliases": [
+            "max shear",
+            "maximum shear force"
+          ]
+        },
+        {
+          "name": "Live load",
+          "tier": 1,
+          "aliases": [
+            "vehicle live load"
+          ]
+        },
+        {
+          "name": "Crane runway load",
+          "tier": 3,
+          "aliases": [
+            "crane",
+            "crane loads",
+            "moving crane"
+          ]
+        },
+        {
+          "name": "Train load",
+          "tier": 3,
+          "aliases": [
+            "train",
+            "railroad loading"
+          ]
         }
       ]
     },
@@ -2749,7 +2978,9 @@
             "member too short",
             "misalignment",
             "fit up error",
-            "fabrication tolerance"
+            "fabrication tolerance",
+            "construction error",
+            "erection error"
           ]
         },
         {
@@ -2947,6 +3178,21 @@
             "DEF"
           ],
           "note": "Expansion of concrete from late ettringite formation."
+        },
+        {
+          "name": "Elastic shortening",
+          "tier": 4,
+          "aliases": [
+            "elastic shortening of prestress"
+          ]
+        },
+        {
+          "name": "Prestress relaxation",
+          "tier": 4,
+          "aliases": [
+            "relaxation",
+            "tendon relaxation"
+          ]
         }
       ]
     },
@@ -3088,7 +3334,9 @@
           "aliases": [
             "metal roof deck",
             "roof decking",
-            "roof"
+            "roof",
+            "deck",
+            "metal deck"
           ]
         },
         {
@@ -3255,7 +3503,8 @@
             "crossties",
             "cross-ties",
             "continuous cross ties",
-            "continuous ties"
+            "continuous ties",
+            "ties"
           ]
         },
         {
@@ -3267,7 +3516,8 @@
           "tier": 4,
           "aliases": [
             "passive resistance",
-            "passive pressure"
+            "passive pressure",
+            "soil"
           ]
         },
         {
@@ -3282,7 +3532,10 @@
           "name": "Strap ties",
           "tier": 4,
           "aliases": [
-            "strapping"
+            "strapping",
+            "hurricane ties",
+            "hurricane straps",
+            "hurricane clips"
           ],
           "note": "Straps that transfer forces across openings and between floors."
         },
@@ -3319,6 +3572,14 @@
             "slab-on-grade tie"
           ],
           "note": "Ties footings together and can take base shear in friction."
+        },
+        {
+          "name": "Prefabricated shear panel",
+          "tier": 3,
+          "aliases": [
+            "strongwall",
+            "hardy frame"
+          ]
         }
       ]
     },
@@ -3892,6 +4153,98 @@
             "Richard Courant"
           ],
           "note": "1943 paper often cited as the origin of the finite element method."
+        },
+        {
+          "name": "Coulomb",
+          "tier": 2,
+          "aliases": [
+            "charles coulomb"
+          ]
+        },
+        {
+          "name": "Varignon",
+          "tier": 3,
+          "aliases": [
+            "varignon's theorem"
+          ]
+        },
+        {
+          "name": "Galileo",
+          "tier": 2,
+          "aliases": [
+            "galileo galilei"
+          ],
+          "note": "His 1638 cantilever problem is the first beam analysis."
+        },
+        {
+          "name": "Tresca",
+          "tier": 3
+        },
+        {
+          "name": "Von Mises",
+          "tier": 2,
+          "aliases": [
+            "mises"
+          ]
+        },
+        {
+          "name": "Jacobi",
+          "tier": 4,
+          "aliases": [
+            "jacobi method"
+          ]
+        },
+        {
+          "name": "Lame",
+          "tier": 4,
+          "aliases": [
+            "lame's equations"
+          ]
+        },
+        {
+          "name": "Wohler",
+          "tier": 4,
+          "aliases": [
+            "S-N curve"
+          ]
+        },
+        {
+          "name": "Miner",
+          "tier": 3,
+          "aliases": [
+            "palmgren",
+            "palmgren-miner",
+            "miner's rule"
+          ]
+        },
+        {
+          "name": "Seidel",
+          "tier": 4,
+          "aliases": [
+            "gauss-seidel"
+          ]
+        },
+        {
+          "name": "Whipple",
+          "tier": 4,
+          "aliases": [
+            "squire whipple"
+          ],
+          "note": "Wrote the first rational truss analysis (1847)."
+        },
+        {
+          "name": "Fourier",
+          "tier": 3,
+          "aliases": [
+            "fourier series"
+          ]
+        },
+        {
+          "name": "Laplace",
+          "tier": 4,
+          "aliases": [
+            "laplace transform"
+          ]
         }
       ]
     },
@@ -3924,7 +4277,10 @@
           "tier": 0,
           "aliases": [
             "matrix inverse",
-            "inverse matrix"
+            "inverse matrix",
+            "inversion",
+            "matrix inversion",
+            "invert"
           ]
         },
         {
@@ -3956,7 +4312,8 @@
             "linear system",
             "simultaneous equations",
             "KU=F",
-            "F=KU"
+            "F=KU",
+            "linear equations"
           ],
           "note": "The equilibrium equations solved in matrix analysis."
         },
@@ -4001,7 +4358,11 @@
           "aliases": [
             "Gauss elimination",
             "row reduction",
-            "Gauss-Jordan"
+            "Gauss-Jordan",
+            "RREF",
+            "reduced row echelon",
+            "reduced row echelon form",
+            "row echelon form"
           ]
         },
         {
@@ -4102,7 +4463,8 @@
           "name": "LU decomposition",
           "tier": 3,
           "aliases": [
-            "LU factorization"
+            "LU factorization",
+            "LU"
           ]
         },
         {
@@ -4366,6 +4728,68 @@
             "Jacobi iteration"
           ],
           "note": "Iterative linear solver and eigenvalue method."
+        },
+        {
+          "name": "Augmented matrix",
+          "tier": 3,
+          "aliases": [
+            "augmented"
+          ]
+        },
+        {
+          "name": "Cofactor",
+          "tier": 3,
+          "aliases": [
+            "cofactor matrix"
+          ]
+        },
+        {
+          "name": "Adjoint",
+          "tier": 3,
+          "aliases": [
+            "adjugate",
+            "adjoint matrix"
+          ]
+        },
+        {
+          "name": "Zero matrix",
+          "tier": 3,
+          "aliases": [
+            "null matrix"
+          ]
+        },
+        {
+          "name": "Tensor",
+          "tier": 4,
+          "aliases": [
+            "stress tensor"
+          ]
+        },
+        {
+          "name": "Unit vector",
+          "tier": 4
+        },
+        {
+          "name": "Basis",
+          "tier": 4,
+          "aliases": [
+            "basis vectors"
+          ]
+        },
+        {
+          "name": "Singular value decomposition",
+          "tier": 5,
+          "aliases": [
+            "SVD"
+          ]
+        },
+        {
+          "name": "QR decomposition",
+          "tier": 5,
+          "aliases": [
+            "QR",
+            "QR factorization"
+          ]
         }
       ]
     },
@@ -4385,7 +4809,10 @@
           "aliases": [
             "linear elastic behavior",
             "linear elasticity",
-            "elastic"
+            "elastic",
+            "hookes law",
+            "material linearity",
+            "linear material"
           ]
         },
         {
@@ -4393,7 +4820,10 @@
           "tier": 0,
           "aliases": [
             "small displacements",
-            "small deformations"
+            "small deformations",
+            "small angles",
+            "small strains",
+            "geometric linearity"
           ]
         },
         {
@@ -4405,7 +4835,10 @@
             "frictionless joints",
             "hinged joints",
             "pinned connections",
-            "hinged connections"
+            "hinged connections",
+            "perfect pins",
+            "ideal pins",
+            "no friction"
           ]
         },
         {
@@ -4606,7 +5039,11 @@
           "name": "Static loading",
           "tier": 3,
           "aliases": [
-            "quasi-static"
+            "quasi-static",
+            "static",
+            "static loads",
+            "equivalent static",
+            "equivalent static load"
           ]
         },
         {
@@ -4615,7 +5052,8 @@
           "aliases": [
             "2D model",
             "plane frame",
-            "planar model"
+            "planar model",
+            "2D"
           ]
         },
         {
@@ -4757,6 +5195,49 @@
             "PR connections"
           ],
           "note": "Connections modeled with finite rotational springs."
+        },
+        {
+          "name": "Symmetry",
+          "tier": 2,
+          "aliases": [
+            "symmetric",
+            "symmetric structure",
+            "symmetric loading",
+            "half model"
+          ]
+        },
+        {
+          "name": "Continuum",
+          "tier": 3,
+          "aliases": [
+            "continuous medium",
+            "continuum mechanics"
+          ]
+        },
+        {
+          "name": "Line elements",
+          "tier": 3,
+          "aliases": [
+            "stick model",
+            "stick elements",
+            "wireframe model"
+          ]
+        },
+        {
+          "name": "Inextensible members",
+          "tier": 4,
+          "aliases": [
+            "inextensible",
+            "inextensible cables"
+          ]
+        },
+        {
+          "name": "Knife-edge support",
+          "tier": 4,
+          "aliases": [
+            "knife edge",
+            "point support"
+          ]
         }
       ]
     },
@@ -4836,7 +5317,11 @@
             "KL",
             "effective length factor",
             "K factor",
-            "K"
+            "K",
+            "end conditions",
+            "end restraint",
+            "pinned-pinned",
+            "fixed-fixed"
           ]
         },
         {
@@ -4911,7 +5396,9 @@
             "WLB",
             "flange local buckling",
             "web local buckling",
-            "web buckling"
+            "web buckling",
+            "panel buckling",
+            "plate local buckling"
           ],
           "note": "Slender plate elements buckle before the member."
         },
@@ -5045,7 +5532,10 @@
           "aliases": [
             "moment amplification",
             "B1",
-            "B2"
+            "B2",
+            "moment magnification",
+            "moment magnifier",
+            "magnification factor"
           ]
         },
         {
@@ -5266,6 +5756,45 @@
             "Hopf"
           ],
           "note": "Equilibrium loses stability into growing oscillation, as in flutter under follower loads."
+        },
+        {
+          "name": "Elastic buckling",
+          "tier": 2,
+          "aliases": [
+            "elastic buckling load"
+          ]
+        },
+        {
+          "name": "Web crippling",
+          "tier": 3,
+          "aliases": [
+            "crippling",
+            "web local crippling"
+          ]
+        },
+        {
+          "name": "Kink band",
+          "tier": 4,
+          "aliases": [
+            "kink",
+            "kinking"
+          ]
+        },
+        {
+          "name": "Divergence",
+          "tier": 4,
+          "aliases": [
+            "torsional divergence",
+            "aerodynamic divergence"
+          ]
+        },
+        {
+          "name": "Stiffeners",
+          "tier": 3,
+          "aliases": [
+            "web stiffeners",
+            "bearing stiffeners"
+          ]
         }
       ]
     },
@@ -5318,7 +5847,8 @@
             "BCs",
             "fixed support",
             "supports",
-            "restraints"
+            "restraints",
+            "BC"
           ]
         },
         {
@@ -5379,7 +5909,8 @@
           "name": "Plate element",
           "tier": 2,
           "aliases": [
-            "plate bending element"
+            "plate bending element",
+            "plate"
           ]
         },
         {
@@ -5484,7 +6015,9 @@
           "tier": 2,
           "aliases": [
             "linear static",
-            "linear analysis"
+            "linear analysis",
+            "static",
+            "static analysis"
           ],
           "note": "Small displacements, linear material."
         },
@@ -5519,7 +6052,8 @@
           "tier": 3,
           "aliases": [
             "CST",
-            "triangular element"
+            "triangular element",
+            "triangle"
           ],
           "note": "Three-node triangle; strain is constant within the element."
         },
@@ -5823,6 +6357,169 @@
           "name": "Lagrange multiplier",
           "tier": 5,
           "note": "Enforces constraints exactly with added unknowns."
+        },
+        {
+          "name": "Deformed shape",
+          "tier": 2,
+          "aliases": [
+            "deformation",
+            "deflected shape",
+            "displaced shape"
+          ]
+        },
+        {
+          "name": "Load case",
+          "tier": 2,
+          "aliases": [
+            "loading",
+            "load combination"
+          ]
+        },
+        {
+          "name": "Material model",
+          "tier": 2,
+          "aliases": [
+            "material properties",
+            "constitutive model",
+            "material law"
+          ]
+        },
+        {
+          "name": "Element distortion",
+          "tier": 3,
+          "aliases": [
+            "skewed elements",
+            "distortion",
+            "distorted elements",
+            "element quality",
+            "skew"
+          ]
+        },
+        {
+          "name": "Strain-displacement matrix",
+          "tier": 3,
+          "aliases": [
+            "B matrix"
+          ]
+        },
+        {
+          "name": "Constitutive matrix",
+          "tier": 3,
+          "aliases": [
+            "D matrix",
+            "elasticity matrix",
+            "material matrix"
+          ]
+        },
+        {
+          "name": "Explicit analysis",
+          "tier": 3,
+          "aliases": [
+            "explicit",
+            "explicit dynamics",
+            "explicit solver"
+          ]
+        },
+        {
+          "name": "Implicit analysis",
+          "tier": 3,
+          "aliases": [
+            "implicit",
+            "implicit solver"
+          ]
+        },
+        {
+          "name": "Time step",
+          "tier": 3
+        },
+        {
+          "name": "Dynamic analysis",
+          "tier": 2,
+          "aliases": [
+            "dynamic",
+            "transient analysis"
+          ]
+        },
+        {
+          "name": "Mode shape",
+          "tier": 2
+        },
+        {
+          "name": "Buckling analysis",
+          "tier": 2,
+          "aliases": [
+            "buckling",
+            "linear buckling",
+            "eigenvalue buckling"
+          ]
+        },
+        {
+          "name": "Geometry",
+          "tier": 2,
+          "aliases": [
+            "CAD geometry",
+            "CAD model",
+            "CAD import"
+          ]
+        },
+        {
+          "name": "Element type",
+          "tier": 2,
+          "aliases": [
+            "element formulation"
+          ]
+        },
+        {
+          "name": "Thermal analysis",
+          "tier": 3,
+          "aliases": [
+            "thermal",
+            "thermal load",
+            "heat transfer"
+          ]
+        },
+        {
+          "name": "Convergence tolerance",
+          "tier": 3,
+          "aliases": [
+            "tolerance",
+            "residual tolerance"
+          ]
+        },
+        {
+          "name": "Error estimation",
+          "tier": 4,
+          "aliases": [
+            "error estimate",
+            "error estimator",
+            "adaptive meshing",
+            "adaptive refinement"
+          ]
+        },
+        {
+          "name": "Pressure load",
+          "tier": 2,
+          "aliases": [
+            "pressure",
+            "surface pressure"
+          ]
+        },
+        {
+          "name": "Body force",
+          "tier": 3,
+          "aliases": [
+            "gravity load",
+            "gravity",
+            "self-weight"
+          ]
+        },
+        {
+          "name": "Stress concentration",
+          "tier": 2,
+          "aliases": [
+            "stress raiser",
+            "hot spot"
+          ]
         }
       ]
     },
@@ -5859,7 +6556,8 @@
             "Mp",
             "full plastic moment",
             "fully plastic",
-            "fully plastic moment"
+            "fully plastic moment",
+            "full plastification"
           ]
         },
         {
@@ -5883,7 +6581,8 @@
           "aliases": [
             "ultimate load",
             "plastic collapse load",
-            "limit load"
+            "limit load",
+            "ultimate strength"
           ]
         },
         {
@@ -6185,6 +6884,22 @@
           "aliases": [
             "kinematic shakedown theorem"
           ]
+        },
+        {
+          "name": "Reserve strength",
+          "tier": 3,
+          "aliases": [
+            "overstrength",
+            "reserve capacity"
+          ]
+        },
+        {
+          "name": "Redundancy",
+          "tier": 2,
+          "aliases": [
+            "redundant",
+            "degree of redundancy"
+          ]
         }
       ]
     },
@@ -6206,7 +6921,8 @@
             "sum of reactions",
             "reactions equal loads",
             "statics",
-            "sum of forces"
+            "sum of forces",
+            "reactions vs loads"
           ]
         },
         {
@@ -6215,7 +6931,10 @@
           "aliases": [
             "hand calc",
             "independent check",
-            "wL^2/8"
+            "wL^2/8",
+            "back of envelope",
+            "spot check",
+            "approximate check"
           ]
         },
         {
@@ -6273,7 +6992,9 @@
             "order of magnitude check",
             "order of magnitude",
             "rule of thumb",
-            "smell test"
+            "smell test",
+            "engineering judgment",
+            "does it look right"
           ],
           "note": "Do results make engineering sense?"
         },
@@ -6369,7 +7090,10 @@
           "aliases": [
             "total mass",
             "seismic mass",
-            "mass"
+            "mass",
+            "weight check",
+            "total weight",
+            "building weight"
           ],
           "note": "Compare model mass and seismic weight with a hand estimate."
         },
@@ -6530,7 +7254,8 @@
           "tier": 5,
           "aliases": [
             "ill-conditioning",
-            "ill-conditioned stiffness matrix"
+            "ill-conditioned stiffness matrix",
+            "condition number"
           ],
           "note": "Very large stiffness contrasts can corrupt the solution."
         },
@@ -6565,6 +7290,58 @@
           "aliases": [
             "compare to previous model",
             "model comparison"
+          ]
+        },
+        {
+          "name": "Compare to other software",
+          "tier": 2,
+          "aliases": [
+            "compare software",
+            "run in different software",
+            "second program",
+            "independent model"
+          ]
+        },
+        {
+          "name": "Stress contours",
+          "tier": 2,
+          "aliases": [
+            "stress check",
+            "stress plot",
+            "contour plot",
+            "stresses"
+          ]
+        },
+        {
+          "name": "Span-to-depth check",
+          "tier": 3,
+          "aliases": [
+            "span to depth",
+            "span-depth ratio",
+            "L/d check"
+          ]
+        },
+        {
+          "name": "Model graphics review",
+          "tier": 2,
+          "aliases": [
+            "graphics",
+            "3D view",
+            "render",
+            "animation",
+            "plot",
+            "extruded view"
+          ]
+        },
+        {
+          "name": "Unity check",
+          "tier": 2,
+          "aliases": [
+            "code check",
+            "DCR",
+            "demand-capacity ratio",
+            "utilization",
+            "stress ratio"
           ]
         }
       ]
@@ -7038,7 +7815,8 @@
           "tier": 3,
           "aliases": [
             "vs30",
-            "vs"
+            "vs",
+            "shear wave"
           ],
           "note": "Sets site class."
         },
@@ -7046,7 +7824,9 @@
           "name": "Design earthquake",
           "tier": 3,
           "aliases": [
-            "DE"
+            "DE",
+            "DBE",
+            "design basis earthquake"
           ],
           "note": "Two-thirds of the MCER."
         },
@@ -7189,6 +7969,144 @@
             "nonparallel systems"
           ],
           "note": "Horizontal irregularity Type 5."
+        },
+        {
+          "name": "Magnitude",
+          "tier": 1,
+          "aliases": [
+            "moment magnitude",
+            "richter",
+            "richter scale",
+            "Mw"
+          ]
+        },
+        {
+          "name": "Intensity",
+          "tier": 2,
+          "aliases": [
+            "modified mercalli",
+            "mercalli",
+            "MMI"
+          ]
+        },
+        {
+          "name": "Epicenter",
+          "tier": 2,
+          "aliases": [
+            "epicentre"
+          ]
+        },
+        {
+          "name": "Hypocenter",
+          "tier": 3,
+          "aliases": [
+            "focus",
+            "hypocentre"
+          ]
+        },
+        {
+          "name": "Liquefaction",
+          "tier": 2,
+          "aliases": [
+            "soil liquefaction"
+          ]
+        },
+        {
+          "name": "Resonance",
+          "tier": 2,
+          "aliases": [
+            "resonant response"
+          ]
+        },
+        {
+          "name": "Seismic hazard map",
+          "tier": 3,
+          "aliases": [
+            "USGS",
+            "USGS map",
+            "hazard map",
+            "seismic zone",
+            "seismic map"
+          ]
+        },
+        {
+          "name": "ASCE 7",
+          "tier": 2,
+          "aliases": [
+            "ASCE 7-22",
+            "ASCE 7-16",
+            "ASCE 7-10"
+          ]
+        },
+        {
+          "name": "Nonstructural components",
+          "tier": 3,
+          "aliases": [
+            "Fp",
+            "nonstructural",
+            "component force",
+            "component anchorage"
+          ]
+        },
+        {
+          "name": "Soil-structure interaction",
+          "tier": 4,
+          "aliases": [
+            "SSI"
+          ]
+        },
+        {
+          "name": "Site amplification",
+          "tier": 3,
+          "aliases": [
+            "amplification",
+            "soil amplification"
+          ]
+        },
+        {
+          "name": "Story stiffness",
+          "tier": 3,
+          "aliases": [
+            "lateral stiffness",
+            "stiffness"
+          ]
+        },
+        {
+          "name": "Overturning",
+          "tier": 3,
+          "aliases": [
+            "overturning moment"
+          ]
+        },
+        {
+          "name": "Story height",
+          "tier": 3,
+          "aliases": [
+            "hsx"
+          ]
+        },
+        {
+          "name": "Damping devices",
+          "tier": 3,
+          "aliases": [
+            "dampers",
+            "supplemental damping"
+          ]
+        },
+        {
+          "name": "Special moment frame",
+          "tier": 3,
+          "aliases": [
+            "SMF",
+            "special moment-resisting frame"
+          ]
+        },
+        {
+          "name": "Shear wall",
+          "tier": 2,
+          "aliases": [
+            "special shear wall"
+          ]
         }
       ]
     },
@@ -7244,7 +8162,8 @@
           "name": "Concrete cracking",
           "tier": 1,
           "aliases": [
-            "cracking"
+            "cracking",
+            "concrete"
           ]
         },
         {
@@ -7272,7 +8191,8 @@
           "name": "Cable sag",
           "tier": 2,
           "aliases": [
-            "sagging cable"
+            "sagging cable",
+            "sag"
           ]
         },
         {
@@ -7298,7 +8218,8 @@
           "aliases": [
             "p-y curves",
             "soil nonlinearity",
-            "soil"
+            "soil",
+            "liquefaction"
           ],
           "note": "Nonlinear p-y, t-z and q-z springs for piles and foundations."
         },
@@ -7351,7 +8272,8 @@
           "tier": 3,
           "aliases": [
             "bolt slip",
-            "slip"
+            "slip",
+            "connection"
           ]
         },
         {
@@ -7417,7 +8339,8 @@
           "aliases": [
             "dampers",
             "viscous dampers",
-            "nonlinear viscous dampers"
+            "nonlinear viscous dampers",
+            "damping devices"
           ],
           "note": "Force proportional to velocity to a power under 1."
         },
@@ -7526,7 +8449,9 @@
           "aliases": [
             "temperature",
             "elevated temperature",
-            "fire"
+            "fire",
+            "thermal",
+            "temperature effects"
           ],
           "note": "Stiffness and strength fall with heat."
         },
@@ -7571,6 +8496,23 @@
           "name": "Snap-back",
           "tier": 5,
           "note": "Past the limit point, load and displacement both decrease."
+        },
+        {
+          "name": "Composite action",
+          "tier": 4,
+          "aliases": [
+            "partial composite action",
+            "shear connector slip"
+          ]
+        },
+        {
+          "name": "Changing support conditions",
+          "tier": 2,
+          "aliases": [
+            "support conditions",
+            "support uplift",
+            "support lift-off"
+          ]
         }
       ]
     },
@@ -7592,7 +8534,8 @@
             "alternative load path",
             "alternate path method",
             "load redistribution",
-            "redistribution"
+            "redistribution",
+            "redundant load paths"
           ]
         },
         {
@@ -7644,7 +8587,9 @@
           "name": "Catenary action",
           "tier": 2,
           "aliases": [
-            "catenary"
+            "catenary",
+            "tensile membrane action",
+            "tensile catenary action"
           ],
           "note": "Beams sag far enough to carry load as tension cables."
         },
@@ -7679,7 +8624,9 @@
           "tier": 2,
           "aliases": [
             "Oklahoma City bombing",
-            "Murrah Building"
+            "Murrah Building",
+            "alfred p murrah",
+            "alfred p. murrah federal building"
           ],
           "note": "1995 bombing: the blast took out columns under a transfer girder and much of the building fell."
         },
@@ -7688,7 +8635,9 @@
           "tier": 2,
           "aliases": [
             "integrity reinforcement",
-            "integrity steel"
+            "integrity steel",
+            "ACI integrity",
+            "structural integrity steel"
           ],
           "note": "ACI 318 continuous bars meant to hold the structure together after local damage."
         },
@@ -7708,7 +8657,10 @@
             "explosion",
             "blast load",
             "explosive loading",
-            "gas explosion"
+            "gas explosion",
+            "bomb",
+            "bombing",
+            "terrorism"
           ],
           "note": "A classic initiating event."
         },
@@ -7770,7 +8722,9 @@
           "name": "UFC 4-023-03",
           "tier": 3,
           "aliases": [
-            "UFC"
+            "UFC",
+            "DoD",
+            "DoD guidelines"
           ],
           "note": "DoD Unified Facilities Criteria for resisting progressive collapse."
         },
@@ -7826,7 +8780,9 @@
           "tier": 3,
           "aliases": [
             "vehicular collision",
-            "vehicle collision"
+            "vehicle collision",
+            "impact",
+            "truck impact"
           ],
           "note": "Initiating event for column loss."
         },
@@ -7930,7 +8886,9 @@
           "tier": 4,
           "aliases": [
             "debris loading",
-            "falling debris"
+            "falling debris",
+            "aircraft impact",
+            "plane impact"
           ],
           "note": "Debris from upper floors overloads floors below."
         },
@@ -7974,6 +8932,22 @@
             "Lian Yak Building"
           ],
           "note": "Singapore, 1986."
+        },
+        {
+          "name": "Partial collapse",
+          "tier": 2,
+          "aliases": [
+            "local collapse"
+          ]
+        },
+        {
+          "name": "Hyatt Regency walkway",
+          "tier": 3,
+          "aliases": [
+            "hyatt regency",
+            "hyatt regency collapse"
+          ],
+          "note": "Kansas City, 1981: a changed hanger-rod detail doubled the load on one connection."
         }
       ]
     },
@@ -8099,7 +9073,11 @@
           "aliases": [
             "differential settlement",
             "settling",
-            "sinking foundation"
+            "sinking foundation",
+            "sinking",
+            "shifting",
+            "sinkhole",
+            "movement"
           ]
         },
         {
@@ -8159,7 +9137,9 @@
             "water staining",
             "water stains",
             "water infiltration",
-            "water damage"
+            "water damage",
+            "moisture",
+            "wet spots"
           ]
         },
         {
@@ -8305,7 +9285,8 @@
           "aliases": [
             "partition gaps",
             "gap between wall and ceiling",
-            "wall pulling away"
+            "wall pulling away",
+            "gaps"
           ]
         },
         {
@@ -8330,7 +9311,8 @@
           "aliases": [
             "cracked glass",
             "glass breakage",
-            "cracked windows"
+            "cracked windows",
+            "broken windows"
           ]
         },
         {
@@ -8341,7 +9323,11 @@
             "twisted members",
             "deformed members",
             "distortion",
-            "bent steel"
+            "bent steel",
+            "deformation",
+            "damaged members",
+            "dents",
+            "dented members"
           ]
         },
         {
@@ -8530,6 +9516,81 @@
             "rock pockets"
           ],
           "note": "A placement defect rather than distress, but logged in every condition survey."
+        },
+        {
+          "name": "Swaying",
+          "tier": 2,
+          "aliases": [
+            "shaking",
+            "excessive vibration",
+            "movement under wind",
+            "sway"
+          ]
+        },
+        {
+          "name": "Mold",
+          "tier": 2,
+          "aliases": [
+            "mildew",
+            "mold growth"
+          ]
+        },
+        {
+          "name": "Discoloration",
+          "tier": 2,
+          "aliases": [
+            "stains",
+            "staining"
+          ]
+        },
+        {
+          "name": "Vegetation growth",
+          "tier": 3,
+          "aliases": [
+            "vegetation",
+            "plants growing",
+            "plants",
+            "algae",
+            "moss",
+            "tree roots"
+          ]
+        },
+        {
+          "name": "Musty odor",
+          "tier": 4,
+          "aliases": [
+            "odor",
+            "smell",
+            "musty smell"
+          ]
+        },
+        {
+          "name": "Fire damage",
+          "tier": 2,
+          "aliases": [
+            "charring",
+            "charred wood",
+            "burn marks",
+            "fire"
+          ]
+        },
+        {
+          "name": "Impact damage",
+          "tier": 2,
+          "aliases": [
+            "vehicle impact",
+            "collision damage",
+            "gouges"
+          ]
+        },
+        {
+          "name": "Missing members",
+          "tier": 2,
+          "aliases": [
+            "missing bracing",
+            "missing parts",
+            "removed members"
+          ]
         }
       ]
     },
@@ -8639,7 +9700,11 @@
             "awning",
             "gas station canopy",
             "entrance canopy",
-            "marquee"
+            "marquee",
+            "carport",
+            "bus stop",
+            "bus shelter",
+            "loading dock canopy"
           ]
         },
         {
@@ -8778,7 +9843,9 @@
           "tier": 3,
           "aliases": [
             "monopole sign",
-            "pole sign"
+            "pole sign",
+            "sign",
+            "street sign"
           ]
         },
         {
@@ -8788,7 +9855,9 @@
             "monopole",
             "cell phone tower",
             "communication tower",
-            "monopole tower"
+            "monopole tower",
+            "antenna",
+            "antenna mast"
           ]
         },
         {
@@ -8908,7 +9977,11 @@
           "tier": 4,
           "aliases": [
             "wall-mounted jib crane",
-            "pillar jib crane"
+            "pillar jib crane",
+            "boom",
+            "excavator arm",
+            "backhoe",
+            "bucket truck"
           ]
         },
         {
@@ -8932,7 +10005,8 @@
           "aliases": [
             "overhanging rock",
             "cliff overhang",
-            "overhang rock"
+            "overhang rock",
+            "rock"
           ]
         },
         {
@@ -8982,7 +10056,8 @@
           "aliases": [
             "cctv building",
             "cctv tower",
-            "big pants"
+            "big pants",
+            "CCTV"
           ],
           "note": "Beijing; a 75 m cantilevered overhang."
         },
@@ -8992,7 +10067,8 @@
           "aliases": [
             "laterally loaded pile",
             "lateral pile",
-            "free-head pile"
+            "free-head pile",
+            "pile"
           ]
         },
         {
@@ -9004,6 +10080,96 @@
             "torroja grandstand"
           ],
           "note": "Torroja's thin-shell concrete grandstand roof near Madrid, cantilevered about 13 m."
+        },
+        {
+          "name": "Cantilever beam",
+          "tier": 1,
+          "aliases": [
+            "cantilevered beam"
+          ]
+        },
+        {
+          "name": "Tooth",
+          "tier": 3,
+          "aliases": [
+            "teeth"
+          ]
+        },
+        {
+          "name": "Desk",
+          "tier": 3,
+          "aliases": [
+            "desk overhang",
+            "table overhang",
+            "countertop overhang"
+          ]
+        },
+        {
+          "name": "Car spoiler",
+          "tier": 3,
+          "aliases": [
+            "spoiler",
+            "rear wing"
+          ]
+        },
+        {
+          "name": "Desk lamp",
+          "tier": 3,
+          "aliases": [
+            "lamp",
+            "lamp arm",
+            "swing arm lamp"
+          ]
+        },
+        {
+          "name": "Guitar neck",
+          "tier": 4,
+          "aliases": [
+            "neck of a guitar"
+          ]
+        },
+        {
+          "name": "Hand tool handle",
+          "tier": 3,
+          "aliases": [
+            "hammer handle",
+            "wrench",
+            "screwdriver",
+            "door handle",
+            "lever"
+          ]
+        },
+        {
+          "name": "Ski jump",
+          "tier": 4,
+          "aliases": [
+            "ski jump ramp"
+          ]
+        },
+        {
+          "name": "Mast",
+          "tier": 3,
+          "aliases": [
+            "ship mast",
+            "sailboat mast"
+          ]
+        },
+        {
+          "name": "Cantilevered house",
+          "tier": 4,
+          "aliases": [
+            "cantilevered building",
+            "cantilevered room"
+          ]
+        },
+        {
+          "name": "Nail in a wall",
+          "tier": 2,
+          "aliases": [
+            "nail",
+            "peg",
+            "wall peg"
+          ]
         }
       ]
     },
@@ -9033,7 +10199,9 @@
             "second moment of area",
             "area moment of inertia",
             "second moment",
-            "moi"
+            "moi",
+            "I",
+            "moment of area"
           ]
         },
         {
@@ -9068,7 +10236,9 @@
           "aliases": [
             "hogging moment",
             "negative",
-            "hogging"
+            "hogging",
+            "support moment",
+            "negative support moment"
           ]
         },
         {
@@ -9077,7 +10247,9 @@
           "aliases": [
             "sagging moment",
             "positive",
-            "sagging"
+            "sagging",
+            "span moment",
+            "midspan positive moment"
           ]
         },
         {
@@ -9095,7 +10267,11 @@
           "aliases": [
             "moment about a point",
             "moment about an axis",
-            "force moment"
+            "force moment",
+            "moment arm",
+            "lever arm",
+            "clockwise moment",
+            "counterclockwise moment"
           ]
         },
         {
@@ -9236,7 +10412,9 @@
             "max moment",
             "mmax",
             "peak moment",
-            "maximum bending moment"
+            "maximum bending moment",
+            "wL^2/8",
+            "simple span moment"
           ]
         },
         {
@@ -9313,7 +10491,9 @@
           "tier": 3,
           "aliases": [
             "base overturning moment",
-            "column base moment"
+            "column base moment",
+            "reaction moment",
+            "fixed base moment"
           ]
         },
         {
@@ -9465,6 +10645,14 @@
             "earthquake moment"
           ],
           "note": "Rigidity × fault area × slip; the basis of moment magnitude."
+        },
+        {
+          "name": "Cantilever moment",
+          "tier": 4,
+          "aliases": [
+            "wL^2/2",
+            "cantilever end moment"
+          ]
         }
       ]
     },
@@ -9581,7 +10769,9 @@
             "rhythmic loading",
             "concert",
             "music",
-            "loud music"
+            "loud music",
+            "bass",
+            "speakers"
           ]
         },
         {
@@ -9668,7 +10858,10 @@
             "more stiffness",
             "stiffness",
             "bracing",
-            "add bracing"
+            "add bracing",
+            "thicker slab",
+            "bigger beams",
+            "stiffer floor"
           ]
         },
         {
@@ -9731,7 +10924,9 @@
             "treadmills",
             "gym equipment",
             "dropped weights",
-            "weight drops"
+            "weight drops",
+            "gym",
+            "weights dropping"
           ]
         },
         {
@@ -10021,6 +11216,39 @@
             "elevator machinery",
             "lifts"
           ]
+        },
+        {
+          "name": "Thunder",
+          "tier": 3,
+          "aliases": [
+            "thunderclap"
+          ]
+        },
+        {
+          "name": "Aircraft",
+          "tier": 3,
+          "aliases": [
+            "airplanes",
+            "aircraft flyover",
+            "jets"
+          ]
+        },
+        {
+          "name": "Avoid resonance",
+          "tier": 2,
+          "aliases": [
+            "resonance",
+            "resonance avoidance"
+          ]
+        },
+        {
+          "name": "Ice loads on cables",
+          "tier": 4,
+          "aliases": [
+            "ice",
+            "iced cables",
+            "ice galloping"
+          ]
         }
       ]
     },
@@ -10086,7 +11314,10 @@
           "aliases": [
             "microsoft excel",
             "spreadsheet",
-            "excel spreadsheet"
+            "excel spreadsheet",
+            "python",
+            "python script",
+            "hand calcs"
           ]
         },
         {
@@ -10094,7 +11325,8 @@
           "tier": 1,
           "aliases": [
             "acad",
-            "autocad structural detailing"
+            "autocad structural detailing",
+            "cad"
           ],
           "note": "Drafting rather than analysis, but most structural drawings are drawn in it."
         },
@@ -10135,7 +11367,11 @@
           "tier": 2,
           "aliases": [
             "mathcad prime",
-            "ptc mathcad"
+            "ptc mathcad",
+            "smath",
+            "maple",
+            "mathematica",
+            "wolfram"
           ]
         },
         {
@@ -10547,6 +11783,68 @@
           "name": "FEMAP",
           "tier": 5,
           "aliases": []
+        },
+        {
+          "name": "Rhino and Grasshopper",
+          "tier": 3,
+          "aliases": [
+            "rhino",
+            "grasshopper",
+            "rhinoceros"
+          ]
+        },
+        {
+          "name": "Bentley OpenBridge",
+          "tier": 3,
+          "aliases": [
+            "openbridge",
+            "bentley",
+            "openbridge modeler"
+          ]
+        },
+        {
+          "name": "MicroStation",
+          "tier": 3
+        },
+        {
+          "name": "SolidWorks",
+          "tier": 3,
+          "aliases": [
+            "solidworks simulation"
+          ]
+        },
+        {
+          "name": "Inventor",
+          "tier": 4,
+          "aliases": [
+            "autodesk inventor"
+          ]
+        },
+        {
+          "name": "CATIA",
+          "tier": 4,
+          "aliases": [
+            "catia v5"
+          ]
+        },
+        {
+          "name": "PLAXIS",
+          "tier": 3,
+          "aliases": [
+            "plaxis 2d",
+            "plaxis 3d"
+          ]
+        },
+        {
+          "name": "FLAC",
+          "tier": 4,
+          "aliases": [
+            "flac3d"
+          ]
+        },
+        {
+          "name": "RISA-2D",
+          "tier": 3
         }
       ]
     },
@@ -10724,7 +12022,8 @@
             "utilization ratio",
             "interaction ratio",
             "factor of safety",
-            "safety factor"
+            "safety factor",
+            "design ratios"
           ]
         },
         {
@@ -10781,7 +12080,8 @@
           "aliases": [
             "mass participation",
             "participating mass",
-            "modal participation"
+            "modal participation",
+            "participation factor"
           ]
         },
         {
@@ -10994,6 +12294,31 @@
             "moment-curvature",
             "section curvature"
           ]
+        },
+        {
+          "name": "Camber",
+          "tier": 3,
+          "aliases": [
+            "required camber",
+            "precamber"
+          ]
+        },
+        {
+          "name": "Velocity",
+          "tier": 3,
+          "aliases": [
+            "floor velocity"
+          ]
+        },
+        {
+          "name": "Total weight",
+          "tier": 3,
+          "aliases": [
+            "weight",
+            "building weight",
+            "structure weight",
+            "total load"
+          ]
         }
       ]
     },
@@ -11102,7 +12427,8 @@
             "guy cable",
             "guy line",
             "guyed tower",
-            "guyed mast"
+            "guyed mast",
+            "guy"
           ]
         },
         {
@@ -11190,13 +12516,13 @@
           "tier": 2,
           "aliases": [
             "cobweb",
-            "spider silk"
+            "spider silk",
+            "web"
           ]
         },
         {
           "name": "Bowstring",
-          "tier": 2,
-          "aliases": []
+          "tier": 2
         },
         {
           "name": "Lifting sling",
@@ -11205,7 +12531,11 @@
             "sling",
             "wire rope sling",
             "rigging sling",
-            "nylon sling"
+            "nylon sling",
+            "strap",
+            "ratchet strap",
+            "tow strap",
+            "towing"
           ]
         },
         {
@@ -11218,7 +12548,8 @@
             "gondola",
             "aerial tramway",
             "cable car",
-            "ski lift"
+            "ski lift",
+            "tram"
           ]
         },
         {
@@ -11405,7 +12736,9 @@
           "aliases": [
             "tension diagonal",
             "pratt truss diagonal",
-            "tension web member"
+            "tension web member",
+            "rebar in tension",
+            "tension rebar"
           ]
         },
         {
@@ -11585,6 +12918,110 @@
             "suspended building",
             "hangers from a hat truss"
           ]
+        },
+        {
+          "name": "Muscle",
+          "tier": 3
+        },
+        {
+          "name": "Hair",
+          "tier": 3
+        },
+        {
+          "name": "Thread",
+          "tier": 2,
+          "aliases": [
+            "sewing thread",
+            "yarn",
+            "string of yarn"
+          ]
+        },
+        {
+          "name": "Dental floss",
+          "tier": 3,
+          "aliases": [
+            "floss"
+          ]
+        },
+        {
+          "name": "Shoelace",
+          "tier": 3,
+          "aliases": [
+            "laces"
+          ]
+        },
+        {
+          "name": "Swing chain",
+          "tier": 2,
+          "aliases": [
+            "swing",
+            "swing set",
+            "rope swing"
+          ]
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": 1,
+          "aliases": [
+            "golden gate",
+            "golden gate cables"
+          ]
+        },
+        {
+          "name": "Winch cable",
+          "tier": 3,
+          "aliases": [
+            "winch",
+            "winch line",
+            "pulley rope"
+          ]
+        },
+        {
+          "name": "Fence wire",
+          "tier": 3,
+          "aliases": [
+            "barbed wire",
+            "wire fence",
+            "high-tensile fence wire"
+          ]
+        },
+        {
+          "name": "Brake cable",
+          "tier": 3,
+          "aliases": [
+            "bike brake cable",
+            "bicycle brake cable",
+            "bicycle brake"
+          ]
+        },
+        {
+          "name": "Necklace",
+          "tier": 3,
+          "aliases": [
+            "pendant chain"
+          ]
+        },
+        {
+          "name": "Banjo head",
+          "tier": 3,
+          "aliases": [
+            "banjo"
+          ]
+        },
+        {
+          "name": "Plumb bob string",
+          "tier": 4,
+          "aliases": [
+            "plumb bob",
+            "plumb line"
+          ]
+        },
+        {
+          "name": "Hanging bridge",
+          "tier": 3,
+          "aliases": [
+            "suspended footbridge"
+          ]
         }
       ]
     },
@@ -11603,7 +13040,9 @@
           "tier": 0,
           "aliases": [
             "pillar",
-            "post"
+            "post",
+            "studs",
+            "stud wall"
           ]
         },
         {
@@ -11647,7 +13086,11 @@
             "bearing wall",
             "masonry wall",
             "brick wall",
-            "wall"
+            "wall",
+            "CMU",
+            "CMU wall",
+            "block wall",
+            "masonry"
           ]
         },
         {
@@ -11683,7 +13126,11 @@
             "chair leg",
             "stool leg",
             "chair",
-            "stool"
+            "stool",
+            "table",
+            "bed",
+            "bed legs",
+            "bed frame"
           ]
         },
         {
@@ -11807,7 +13254,9 @@
             "jack",
             "hydraulic jack",
             "bottle jack",
-            "floor jack"
+            "floor jack",
+            "piston",
+            "connecting rod"
           ]
         },
         {
@@ -11835,7 +13284,10 @@
           "tier": 3,
           "aliases": [
             "trunk",
-            "tree"
+            "tree",
+            "telephone pole",
+            "pole",
+            "utility pole"
           ]
         },
         {
@@ -12107,6 +13559,107 @@
           "aliases": [
             "fan vaulting"
           ]
+        },
+        {
+          "name": "Caryatid",
+          "tier": 3
+        },
+        {
+          "name": "Colosseum",
+          "tier": 3,
+          "aliases": [
+            "coliseum"
+          ]
+        },
+        {
+          "name": "Concrete cylinder",
+          "tier": 2,
+          "aliases": [
+            "cylinder",
+            "test cylinder"
+          ]
+        },
+        {
+          "name": "Teeth",
+          "tier": 3,
+          "aliases": [
+            "tooth",
+            "molars"
+          ]
+        },
+        {
+          "name": "Knees",
+          "tier": 3,
+          "aliases": [
+            "knee joint"
+          ]
+        },
+        {
+          "name": "Brace",
+          "tier": 2,
+          "aliases": [
+            "compression brace",
+            "kicker"
+          ]
+        },
+        {
+          "name": "Tripod",
+          "tier": 3,
+          "aliases": [
+            "easel"
+          ]
+        },
+        {
+          "name": "Sawhorse",
+          "tier": 3,
+          "aliases": [
+            "trestle"
+          ]
+        },
+        {
+          "name": "Spring",
+          "tier": 3,
+          "aliases": [
+            "coil spring",
+            "compression spring",
+            "shock absorber"
+          ]
+        },
+        {
+          "name": "Pogo stick",
+          "tier": 3,
+          "aliases": [
+            "pogo"
+          ]
+        },
+        {
+          "name": "Cardboard box",
+          "tier": 3,
+          "aliases": [
+            "box",
+            "stacked boxes"
+          ]
+        },
+        {
+          "name": "Soda can",
+          "tier": 3,
+          "aliases": [
+            "can",
+            "aluminum can",
+            "beer can"
+          ]
+        },
+        {
+          "name": "Crutches",
+          "tier": 3,
+          "aliases": [
+            "cane",
+            "walking stick"
+          ]
+        },
+        {
+          "name": "Kickstand",
+          "tier": 3
         }
       ]
     },
@@ -12129,7 +13682,11 @@
             "x-bracing",
             "diagonal bracing",
             "braced frame",
-            "steel bracing"
+            "steel bracing",
+            "chevron",
+            "SCBF",
+            "concentric braces",
+            "chevron bracing"
           ]
         },
         {
@@ -12147,7 +13704,9 @@
             "tmd",
             "mass damper",
             "pendulum damper",
-            "giant pendulum"
+            "giant pendulum",
+            "taipei 101",
+            "pendulum"
           ],
           "note": "Taipei 101's 660-tonne pendulum is the famous one."
         },
@@ -12159,7 +13718,9 @@
             "seismic isolation",
             "isolators",
             "isolation bearings",
-            "lead-rubber bearings"
+            "lead-rubber bearings",
+            "friction pendulum",
+            "sliding bearing"
           ],
           "note": "For earthquakes."
         },
@@ -12238,7 +13799,8 @@
           "tier": 2,
           "aliases": [
             "hat truss",
-            "belt wall"
+            "belt wall",
+            "truss"
           ]
         },
         {
@@ -12285,7 +13847,9 @@
             "taper",
             "tapered shape",
             "tapered building",
-            "tapering the building"
+            "tapering the building",
+            "pyramid shape",
+            "tapered"
           ],
           "note": "Changing width with height confuses vortex shedding."
         },
@@ -12297,7 +13861,8 @@
             "make it shorter",
             "shorter",
             "lower height",
-            "fewer stories"
+            "fewer stories",
+            "fewer floors"
           ]
         },
         {
@@ -12326,7 +13891,17 @@
             "aerodynamic shape",
             "streamlined shape",
             "aerodynamics",
-            "aerodynamic modification"
+            "aerodynamic modification",
+            "building shape",
+            "shape",
+            "streamlining",
+            "wind tunnel",
+            "spoilers",
+            "fins",
+            "strakes",
+            "vortex",
+            "helical",
+            "spiral"
           ]
         },
         {
@@ -12337,7 +13912,9 @@
             "sloshing damper",
             "water tank damper",
             "sloshing tank",
-            "water damper"
+            "water damper",
+            "liquid damper",
+            "water tank"
           ]
         },
         {
@@ -12360,7 +13937,9 @@
             "porosity",
             "wind holes",
             "open floors",
-            "through openings"
+            "through openings",
+            "perforations",
+            "porous facade"
           ],
           "note": "Shanghai World Financial Center's top opening, for example."
         },
@@ -12389,7 +13968,9 @@
           "aliases": [
             "high-strength concrete",
             "stiffer concrete",
-            "higher modulus concrete"
+            "higher modulus concrete",
+            "stronger concrete",
+            "stronger materials"
           ],
           "note": "Raises the elastic modulus, so members get stiffer."
         },
@@ -12512,7 +14093,10 @@
             "foundation fixity",
             "deeper foundation",
             "piled raft",
-            "stiffer soil springs"
+            "stiffer soil springs",
+            "piles",
+            "anchors",
+            "rock anchors"
           ]
         },
         {
@@ -12604,6 +14188,40 @@
             "more stiffness",
             "stiffer building"
           ]
+        },
+        {
+          "name": "Guy cables",
+          "tier": 3,
+          "aliases": [
+            "guy wires",
+            "cables",
+            "stay cables"
+          ]
+        },
+        {
+          "name": "Perimeter moment frame",
+          "tier": 3,
+          "aliases": [
+            "perimeter frame"
+          ]
+        },
+        {
+          "name": "Thicker walls",
+          "tier": 3,
+          "aliases": [
+            "thicker shear walls",
+            "thicker core walls"
+          ]
+        },
+        {
+          "name": "Add mass",
+          "tier": 3,
+          "aliases": [
+            "heavier",
+            "heavier building",
+            "more mass"
+          ],
+          "note": "Helps with wind: a heavier building accelerates less, so occupants feel less motion. In an earthquake extra mass adds force."
         }
       ]
     },
@@ -12626,7 +14244,12 @@
             "units mismatch",
             "mixed units",
             "unit conversion error",
-            "unit mistake"
+            "unit mistake",
+            "kips vs pounds",
+            "feet vs inches",
+            "decimal error",
+            "misplaced decimal",
+            "wrong exponent"
           ]
         },
         {
@@ -12652,7 +14275,8 @@
             "bad boundary conditions",
             "boundary conditions",
             "support conditions",
-            "incorrect boundary conditions"
+            "incorrect boundary conditions",
+            "over restrained"
           ]
         },
         {
@@ -12664,7 +14288,10 @@
             "wrong material",
             "wrong elastic modulus",
             "material properties",
-            "wrong modulus of elasticity"
+            "wrong modulus of elasticity",
+            "wrong density",
+            "wrong poisson",
+            "wrong weight"
           ]
         },
         {
@@ -12676,7 +14303,9 @@
             "wrong i",
             "wrong moment of inertia",
             "section properties",
-            "wrong shape"
+            "wrong shape",
+            "wrong thickness",
+            "wrong size"
           ]
         },
         {
@@ -12759,7 +14388,9 @@
             "gaps between nodes",
             "unmerged nodes",
             "disconnected members",
-            "missing connection"
+            "missing connection",
+            "nodes not merged",
+            "merge nodes"
           ]
         },
         {
@@ -12769,7 +14400,8 @@
             "overlapping members",
             "duplicate elements",
             "duplicate nodes",
-            "double members"
+            "double members",
+            "overlapping elements"
           ]
         },
         {
@@ -12791,7 +14423,11 @@
             "beta angle",
             "flipped local axis",
             "local axis",
-            "wrong orientation"
+            "wrong orientation",
+            "wrong axes",
+            "global vs local",
+            "wrong axis",
+            "local vs global"
           ]
         },
         {
@@ -12834,7 +14470,9 @@
             "typo",
             "input error",
             "data entry error",
-            "input typo"
+            "input typo",
+            "human error",
+            "fat finger"
           ]
         },
         {
@@ -12919,7 +14557,9 @@
             "rigid supports instead of springs",
             "foundation flexibility ignored",
             "ignoring soil structure interaction",
-            "subgrade modulus"
+            "subgrade modulus",
+            "wrong spring stiffness",
+            "wrong springs"
           ]
         },
         {
@@ -12965,7 +14605,9 @@
             "wrong analysis type",
             "linear instead of nonlinear",
             "linear when nonlinear",
-            "ignoring nonlinearity"
+            "ignoring nonlinearity",
+            "static instead of dynamic",
+            "ignoring dynamics"
           ]
         },
         {
@@ -13181,6 +14823,2040 @@
             "wrong j",
             "torsional stiffness",
             "warping"
+          ]
+        },
+        {
+          "name": "Garbage in, garbage out",
+          "tier": 1,
+          "aliases": [
+            "GIGO"
+          ]
+        },
+        {
+          "name": "Wrong code edition",
+          "tier": 2,
+          "aliases": [
+            "wrong code",
+            "outdated code",
+            "old code"
+          ]
+        },
+        {
+          "name": "Wrong importance factor",
+          "tier": 2,
+          "aliases": [
+            "wrong risk category"
+          ]
+        },
+        {
+          "name": "Wrong load magnitude",
+          "tier": 2,
+          "aliases": [
+            "load magnitude",
+            "wrong load value"
+          ]
+        },
+        {
+          "name": "Not checking results",
+          "tier": 2,
+          "aliases": [
+            "not checking",
+            "blind trust in software",
+            "no hand check",
+            "black box"
+          ]
+        },
+        {
+          "name": "Wrong effective length",
+          "tier": 3,
+          "aliases": [
+            "wrong k factor",
+            "effective length",
+            "unbraced length",
+            "wrong unbraced length"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-reanalysis-reason",
+      "topic": "structural-analysis",
+      "text": "Name a reason an existing building might need a new structural analysis",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Renovation",
+          "tier": 0,
+          "aliases": [
+            "remodel",
+            "remodeling",
+            "alteration"
+          ]
+        },
+        {
+          "name": "Addition",
+          "tier": 0,
+          "aliases": [
+            "new floor",
+            "building addition",
+            "adding a floor",
+            "vertical addition",
+            "adding stories"
+          ]
+        },
+        {
+          "name": "Change of use",
+          "tier": 0,
+          "aliases": [
+            "change in occupancy",
+            "change of occupancy",
+            "new use",
+            "occupancy change"
+          ]
+        },
+        {
+          "name": "Structural damage",
+          "tier": 0,
+          "aliases": [
+            "damage",
+            "damaged"
+          ]
+        },
+        {
+          "name": "Earthquake",
+          "tier": 0,
+          "aliases": [
+            "seismic event",
+            "after an earthquake"
+          ]
+        },
+        {
+          "name": "Increased loads",
+          "tier": 0,
+          "aliases": [
+            "new loads",
+            "heavier loads",
+            "added load",
+            "load increase",
+            "overload",
+            "more load"
+          ]
+        },
+        {
+          "name": "New equipment",
+          "tier": 0,
+          "aliases": [
+            "heavy equipment",
+            "new mechanical equipment",
+            "new rooftop unit",
+            "rooftop unit",
+            "RTU",
+            "new HVAC"
+          ]
+        },
+        {
+          "name": "Solar panels",
+          "tier": 1,
+          "aliases": [
+            "rooftop solar",
+            "PV panels",
+            "solar array",
+            "solar"
+          ]
+        },
+        {
+          "name": "Fire",
+          "tier": 1,
+          "aliases": [
+            "fire damage"
+          ]
+        },
+        {
+          "name": "Deterioration",
+          "tier": 1,
+          "aliases": [
+            "corrosion",
+            "rot",
+            "decay",
+            "rust"
+          ]
+        },
+        {
+          "name": "Cracking",
+          "tier": 1,
+          "aliases": [
+            "cracks",
+            "new cracks"
+          ]
+        },
+        {
+          "name": "Settlement",
+          "tier": 1,
+          "aliases": [
+            "foundation settlement",
+            "differential settlement",
+            "sinking"
+          ]
+        },
+        {
+          "name": "Removing a wall",
+          "tier": 1,
+          "aliases": [
+            "wall removal",
+            "removing a column",
+            "removing a load-bearing wall",
+            "column removal",
+            "remove a wall"
+          ]
+        },
+        {
+          "name": "New openings",
+          "tier": 1,
+          "aliases": [
+            "cutting an opening",
+            "slab opening",
+            "floor opening",
+            "new stair opening",
+            "new penetration"
+          ]
+        },
+        {
+          "name": "Seismic retrofit",
+          "tier": 1,
+          "aliases": [
+            "retrofit",
+            "seismic upgrade",
+            "strengthening"
+          ]
+        },
+        {
+          "name": "Code change",
+          "tier": 1,
+          "aliases": [
+            "new code",
+            "code update",
+            "updated code",
+            "code upgrade"
+          ]
+        },
+        {
+          "name": "Excessive deflection",
+          "tier": 1,
+          "aliases": [
+            "sagging",
+            "deflection",
+            "sagging floor"
+          ]
+        },
+        {
+          "name": "Hurricane",
+          "tier": 1,
+          "aliases": [
+            "wind",
+            "wind damage",
+            "tornado",
+            "storm damage"
+          ]
+        },
+        {
+          "name": "Flood",
+          "tier": 1,
+          "aliases": [
+            "flood damage",
+            "flooding"
+          ]
+        },
+        {
+          "name": "Property sale",
+          "tier": 2,
+          "aliases": [
+            "sale",
+            "due diligence",
+            "buying the building",
+            "property condition assessment",
+            "PCA",
+            "acquisition"
+          ]
+        },
+        {
+          "name": "Insurance requirement",
+          "tier": 2,
+          "aliases": [
+            "insurance",
+            "insurance claim"
+          ]
+        },
+        {
+          "name": "Floor vibration complaints",
+          "tier": 2,
+          "aliases": [
+            "vibration",
+            "bouncy floors",
+            "floor vibration"
+          ]
+        },
+        {
+          "name": "Green roof",
+          "tier": 2,
+          "aliases": [
+            "roof garden",
+            "rooftop garden",
+            "rooftop deck"
+          ]
+        },
+        {
+          "name": "Snow drift",
+          "tier": 2,
+          "aliases": [
+            "snow",
+            "snow load",
+            "heavier snow",
+            "new taller building next door",
+            "adjacent taller building",
+            "drifting snow"
+          ]
+        },
+        {
+          "name": "Vehicle impact",
+          "tier": 2,
+          "aliases": [
+            "car crash",
+            "truck hit",
+            "car hit the building"
+          ]
+        },
+        {
+          "name": "Adjacent excavation",
+          "tier": 2,
+          "aliases": [
+            "excavation next door",
+            "adjacent construction",
+            "construction next door"
+          ]
+        },
+        {
+          "name": "Rooftop antenna",
+          "tier": 2,
+          "aliases": [
+            "cell antenna",
+            "cell tower on roof",
+            "telecom equipment"
+          ]
+        },
+        {
+          "name": "Heavier storage",
+          "tier": 2,
+          "aliases": [
+            "storage",
+            "high-density storage",
+            "compact shelving",
+            "library stacks",
+            "file storage"
+          ]
+        },
+        {
+          "name": "Ponding",
+          "tier": 2,
+          "aliases": [
+            "roof ponding",
+            "water ponding"
+          ]
+        },
+        {
+          "name": "Reroofing",
+          "tier": 2,
+          "aliases": [
+            "new roofing",
+            "roof overlay",
+            "extra layer of roofing",
+            "roof replacement"
+          ]
+        },
+        {
+          "name": "Retrofit ordinance",
+          "tier": 2,
+          "aliases": [
+            "soft-story ordinance",
+            "mandatory retrofit",
+            "local ordinance",
+            "ordinance"
+          ]
+        },
+        {
+          "name": "Adaptive reuse",
+          "tier": 2,
+          "aliases": [
+            "office to residential",
+            "conversion",
+            "building conversion"
+          ]
+        },
+        {
+          "name": "Condition assessment",
+          "tier": 2,
+          "aliases": [
+            "inspection",
+            "inspection findings",
+            "failed inspection",
+            "inspection report"
+          ]
+        },
+        {
+          "name": "Construction defect",
+          "tier": 2,
+          "aliases": [
+            "defects",
+            "construction error",
+            "as-built discrepancy",
+            "built wrong"
+          ]
+        },
+        {
+          "name": "Tenant improvement",
+          "tier": 2,
+          "aliases": [
+            "TI",
+            "tenant fit-out",
+            "fit out"
+          ]
+        },
+        {
+          "name": "Assembly occupancy",
+          "tier": 2,
+          "aliases": [
+            "crowds",
+            "event space",
+            "heavier occupancy"
+          ]
+        },
+        {
+          "name": "Rooftop pool",
+          "tier": 2,
+          "aliases": [
+            "hot tub",
+            "swimming pool",
+            "pool"
+          ]
+        },
+        {
+          "name": "Building age",
+          "tier": 2,
+          "aliases": [
+            "age",
+            "old age",
+            "aging",
+            "old building"
+          ]
+        },
+        {
+          "name": "Partial collapse",
+          "tier": 2,
+          "aliases": [
+            "collapse",
+            "failure",
+            "local failure"
+          ]
+        },
+        {
+          "name": "Water damage",
+          "tier": 2,
+          "aliases": [
+            "leaks",
+            "water leaks"
+          ]
+        },
+        {
+          "name": "Hanging loads",
+          "tier": 3,
+          "aliases": [
+            "hanging equipment",
+            "rigging points",
+            "stage rigging",
+            "catwalk"
+          ]
+        },
+        {
+          "name": "Crane or hoist",
+          "tier": 3,
+          "aliases": [
+            "crane",
+            "new crane",
+            "hoist",
+            "monorail",
+            "bridge crane"
+          ]
+        },
+        {
+          "name": "Historic preservation",
+          "tier": 3,
+          "aliases": [
+            "historic renovation",
+            "historic building",
+            "landmark"
+          ]
+        },
+        {
+          "name": "Termites",
+          "tier": 3,
+          "aliases": [
+            "termite damage"
+          ]
+        },
+        {
+          "name": "Explosion",
+          "tier": 3,
+          "aliases": [
+            "blast",
+            "gas explosion"
+          ]
+        },
+        {
+          "name": "Building permit",
+          "tier": 3,
+          "aliases": [
+            "permit",
+            "permit requirement",
+            "city requires it"
+          ]
+        },
+        {
+          "name": "Security upgrade",
+          "tier": 3,
+          "aliases": [
+            "blast resistance",
+            "anti-terrorism",
+            "blast upgrade"
+          ]
+        },
+        {
+          "name": "Forensic investigation",
+          "tier": 4,
+          "aliases": [
+            "litigation",
+            "lawsuit",
+            "expert witness",
+            "forensic"
+          ]
+        },
+        {
+          "name": "Building recertification",
+          "tier": 4,
+          "aliases": [
+            "recertification",
+            "40-year recertification",
+            "milestone inspection"
+          ],
+          "note": "Florida made milestone inspections statewide after the 2021 Champlain Towers South collapse; Miami-Dade and Broward already had 40-year recertification."
+        },
+        {
+          "name": "Building relocation",
+          "tier": 4,
+          "aliases": [
+            "moving the building",
+            "moving a house",
+            "house moving"
+          ]
+        },
+        {
+          "name": "House raising",
+          "tier": 4,
+          "aliases": [
+            "raising the house",
+            "elevating above flood",
+            "lifting a house"
+          ]
+        },
+        {
+          "name": "Fatigue cracking",
+          "tier": 4,
+          "aliases": [
+            "fatigue"
+          ]
+        },
+        {
+          "name": "Adjacent demolition",
+          "tier": 4,
+          "aliases": [
+            "demolition next door",
+            "neighbor demolished"
+          ]
+        },
+        {
+          "name": "Climate-driven load updates",
+          "tier": 5,
+          "aliases": [
+            "new climate data",
+            "updated snow maps",
+            "updated wind maps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-arch-type",
+      "topic": "structural-analysis",
+      "text": "Name a type of arch, by shape or by support",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Semicircular arch",
+          "tier": 0,
+          "aliases": [
+            "round arch",
+            "roman arch",
+            "semicircle"
+          ]
+        },
+        {
+          "name": "Pointed arch",
+          "tier": 0,
+          "aliases": [
+            "gothic arch",
+            "pointed"
+          ]
+        },
+        {
+          "name": "Parabolic arch",
+          "tier": 0,
+          "aliases": [
+            "parabolic",
+            "parabola"
+          ]
+        },
+        {
+          "name": "Catenary arch",
+          "tier": 0,
+          "aliases": [
+            "catenary"
+          ]
+        },
+        {
+          "name": "Three-hinged arch",
+          "tier": 0,
+          "aliases": [
+            "3-hinged arch",
+            "three hinged",
+            "three-pinned arch",
+            "3 hinge"
+          ]
+        },
+        {
+          "name": "Two-hinged arch",
+          "tier": 0,
+          "aliases": [
+            "2-hinged arch",
+            "two hinged",
+            "two-pinned arch",
+            "2 hinge"
+          ]
+        },
+        {
+          "name": "Fixed arch",
+          "tier": 1,
+          "aliases": [
+            "hingeless arch",
+            "fixed-end arch",
+            "fixed-fixed arch",
+            "fixed"
+          ]
+        },
+        {
+          "name": "Tied arch",
+          "tier": 1,
+          "aliases": [
+            "bowstring arch",
+            "tied"
+          ]
+        },
+        {
+          "name": "Segmental arch",
+          "tier": 1,
+          "aliases": [
+            "segmental"
+          ]
+        },
+        {
+          "name": "Flat arch",
+          "tier": 1,
+          "aliases": [
+            "jack arch",
+            "flat"
+          ]
+        },
+        {
+          "name": "Horseshoe arch",
+          "tier": 1,
+          "aliases": [
+            "moorish arch",
+            "horseshoe"
+          ]
+        },
+        {
+          "name": "Corbel arch",
+          "tier": 1,
+          "aliases": [
+            "corbeled arch",
+            "corbelled arch",
+            "false arch"
+          ]
+        },
+        {
+          "name": "Through arch",
+          "tier": 1
+        },
+        {
+          "name": "Deck arch",
+          "tier": 1,
+          "aliases": [
+            "deck",
+            "upper deck arch"
+          ]
+        },
+        {
+          "name": "Elliptical arch",
+          "tier": 2,
+          "aliases": [
+            "elliptic arch",
+            "ellipse",
+            "elliptical"
+          ]
+        },
+        {
+          "name": "Lancet arch",
+          "tier": 2,
+          "aliases": [
+            "lancet"
+          ]
+        },
+        {
+          "name": "Ogee arch",
+          "tier": 2,
+          "aliases": [
+            "ogee"
+          ]
+        },
+        {
+          "name": "Tudor arch",
+          "tier": 2,
+          "aliases": [
+            "four-centered arch",
+            "four-centred arch",
+            "tudor"
+          ]
+        },
+        {
+          "name": "Trefoil arch",
+          "tier": 2,
+          "aliases": [
+            "trefoil"
+          ]
+        },
+        {
+          "name": "Basket-handle arch",
+          "tier": 2,
+          "aliases": [
+            "three-centered arch",
+            "basket arch",
+            "basket handle"
+          ]
+        },
+        {
+          "name": "Relieving arch",
+          "tier": 2,
+          "aliases": [
+            "discharging arch",
+            "relief arch"
+          ]
+        },
+        {
+          "name": "Masonry arch",
+          "tier": 2,
+          "aliases": [
+            "stone arch",
+            "voussoir arch",
+            "brick arch"
+          ]
+        },
+        {
+          "name": "Concrete arch",
+          "tier": 2,
+          "aliases": [
+            "concrete",
+            "reinforced concrete arch"
+          ]
+        },
+        {
+          "name": "Steel arch",
+          "tier": 2,
+          "aliases": [
+            "steel",
+            "steel arch rib"
+          ]
+        },
+        {
+          "name": "Timber arch",
+          "tier": 2,
+          "aliases": [
+            "timber",
+            "wood",
+            "glulam arch",
+            "wood arch",
+            "wooden arch"
+          ]
+        },
+        {
+          "name": "Open-spandrel arch",
+          "tier": 2,
+          "aliases": [
+            "open spandrel"
+          ]
+        },
+        {
+          "name": "Closed-spandrel arch",
+          "tier": 2,
+          "aliases": [
+            "closed spandrel",
+            "filled spandrel arch",
+            "filled spandrel"
+          ]
+        },
+        {
+          "name": "Half-through arch",
+          "tier": 2,
+          "aliases": [
+            "half through"
+          ]
+        },
+        {
+          "name": "Triumphal arch",
+          "tier": 2,
+          "aliases": [
+            "arc de triomphe",
+            "arch of triumph"
+          ]
+        },
+        {
+          "name": "Natural arch",
+          "tier": 2,
+          "aliases": [
+            "natural",
+            "rock arch",
+            "natural bridge"
+          ]
+        },
+        {
+          "name": "Equilateral arch",
+          "tier": 3,
+          "aliases": [
+            "equilateral"
+          ]
+        },
+        {
+          "name": "Funicular arch",
+          "tier": 3,
+          "aliases": [
+            "funicular"
+          ]
+        },
+        {
+          "name": "Blind arch",
+          "tier": 3,
+          "aliases": [
+            "blind arcade"
+          ]
+        },
+        {
+          "name": "Flying arch",
+          "tier": 3,
+          "aliases": [
+            "flying buttress"
+          ]
+        },
+        {
+          "name": "Network arch",
+          "tier": 3,
+          "aliases": [
+            "network tied arch"
+          ]
+        },
+        {
+          "name": "Proscenium arch",
+          "tier": 3,
+          "aliases": [
+            "proscenium"
+          ]
+        },
+        {
+          "name": "Multifoil arch",
+          "tier": 3,
+          "aliases": [
+            "scalloped arch",
+            "cusped arch",
+            "multifoil"
+          ]
+        },
+        {
+          "name": "Keyhole arch",
+          "tier": 3,
+          "aliases": [
+            "keyhole"
+          ]
+        },
+        {
+          "name": "Rampant arch",
+          "tier": 4,
+          "aliases": [
+            "rampant"
+          ]
+        },
+        {
+          "name": "Skew arch",
+          "tier": 4,
+          "aliases": [
+            "skew bridge",
+            "skewed arch"
+          ]
+        },
+        {
+          "name": "Inverted arch",
+          "tier": 4,
+          "aliases": [
+            "inverted"
+          ]
+        },
+        {
+          "name": "Shouldered arch",
+          "tier": 4,
+          "aliases": [
+            "shouldered"
+          ]
+        },
+        {
+          "name": "Transverse arch",
+          "tier": 4,
+          "aliases": [
+            "transverse rib"
+          ]
+        },
+        {
+          "name": "Stilted arch",
+          "tier": 4,
+          "aliases": [
+            "stilted"
+          ]
+        },
+        {
+          "name": "Cinquefoil arch",
+          "tier": 5,
+          "aliases": [
+            "cinquefoil"
+          ]
+        },
+        {
+          "name": "Strainer arch",
+          "tier": 5,
+          "aliases": [
+            "scissor arch"
+          ],
+          "note": "Wells Cathedral's crossing, 1338."
+        },
+        {
+          "name": "Diaphragm arch",
+          "tier": 5,
+          "aliases": [
+            "diaphragm"
+          ]
+        },
+        {
+          "name": "Chancel arch",
+          "tier": 5,
+          "aliases": [
+            "chancel"
+          ]
+        },
+        {
+          "name": "Rainbow arch",
+          "tier": 5,
+          "aliases": [
+            "marsh arch",
+            "marsh rainbow arch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-failure-cause",
+      "topic": "structural-analysis",
+      "text": "Name a cause of structural failure or collapse",
+      "difficulty": "intro",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Overloading",
+          "tier": 0,
+          "aliases": [
+            "overload",
+            "too much load",
+            "overloaded"
+          ]
+        },
+        {
+          "name": "Earthquake",
+          "tier": 0,
+          "aliases": [
+            "seismic"
+          ]
+        },
+        {
+          "name": "Corrosion",
+          "tier": 0,
+          "aliases": [
+            "rust",
+            "rusting"
+          ]
+        },
+        {
+          "name": "Fire",
+          "tier": 0,
+          "aliases": [
+            "wildfire"
+          ]
+        },
+        {
+          "name": "Design error",
+          "tier": 0,
+          "aliases": [
+            "human error",
+            "poor design",
+            "design mistake",
+            "engineering error",
+            "calculation error",
+            "bad design",
+            "undersized members"
+          ]
+        },
+        {
+          "name": "Poor construction",
+          "tier": 0,
+          "aliases": [
+            "construction error",
+            "bad construction",
+            "shoddy construction",
+            "construction defects"
+          ]
+        },
+        {
+          "name": "High winds",
+          "tier": 0,
+          "aliases": [
+            "wind",
+            "wind load",
+            "strong winds"
+          ]
+        },
+        {
+          "name": "Hurricane",
+          "tier": 1,
+          "aliases": [
+            "typhoon",
+            "cyclone"
+          ]
+        },
+        {
+          "name": "Tornado",
+          "tier": 1,
+          "aliases": [
+            "tornadoes"
+          ]
+        },
+        {
+          "name": "Flood",
+          "tier": 1,
+          "aliases": [
+            "flooding"
+          ]
+        },
+        {
+          "name": "Heavy snow",
+          "tier": 1,
+          "aliases": [
+            "snow load",
+            "snow"
+          ]
+        },
+        {
+          "name": "Foundation settlement",
+          "tier": 1,
+          "aliases": [
+            "settlement",
+            "differential settlement",
+            "sinking"
+          ]
+        },
+        {
+          "name": "Fatigue",
+          "tier": 1,
+          "aliases": [
+            "metal fatigue",
+            "fatigue cracking"
+          ]
+        },
+        {
+          "name": "Buckling",
+          "tier": 1,
+          "aliases": [
+            "instability",
+            "column buckling"
+          ]
+        },
+        {
+          "name": "Aging and deterioration",
+          "tier": 1,
+          "aliases": [
+            "deterioration",
+            "age",
+            "aging",
+            "weathering",
+            "old age"
+          ]
+        },
+        {
+          "name": "Lack of maintenance",
+          "tier": 1,
+          "aliases": [
+            "poor maintenance",
+            "neglect",
+            "deferred maintenance"
+          ]
+        },
+        {
+          "name": "Explosion",
+          "tier": 1,
+          "aliases": [
+            "blast",
+            "gas explosion",
+            "bomb"
+          ]
+        },
+        {
+          "name": "Vehicle impact",
+          "tier": 1,
+          "aliases": [
+            "truck impact",
+            "car crash",
+            "impact"
+          ]
+        },
+        {
+          "name": "Scour",
+          "tier": 1,
+          "aliases": [
+            "bridge scour"
+          ]
+        },
+        {
+          "name": "Resonance",
+          "tier": 1,
+          "aliases": [
+            "vibration",
+            "resonant vibration"
+          ]
+        },
+        {
+          "name": "Connection failure",
+          "tier": 1,
+          "aliases": [
+            "connection",
+            "bad connection",
+            "failed connection",
+            "weld failure",
+            "bolt failure"
+          ]
+        },
+        {
+          "name": "Ship collision",
+          "tier": 2,
+          "aliases": [
+            "ship",
+            "vessel impact",
+            "barge strike",
+            "ship impact"
+          ]
+        },
+        {
+          "name": "Ponding",
+          "tier": 2,
+          "aliases": [
+            "rain ponding",
+            "roof ponding"
+          ]
+        },
+        {
+          "name": "Landslide",
+          "tier": 2,
+          "aliases": [
+            "slope failure",
+            "mudslide"
+          ]
+        },
+        {
+          "name": "Sinkhole",
+          "tier": 2
+        },
+        {
+          "name": "Liquefaction",
+          "tier": 2,
+          "aliases": [
+            "soil liquefaction"
+          ]
+        },
+        {
+          "name": "Wood rot",
+          "tier": 2,
+          "aliases": [
+            "rot",
+            "decay",
+            "dry rot"
+          ]
+        },
+        {
+          "name": "Termites",
+          "tier": 2,
+          "aliases": [
+            "termite damage"
+          ]
+        },
+        {
+          "name": "Material defect",
+          "tier": 2,
+          "aliases": [
+            "bad material",
+            "substandard material",
+            "defective steel",
+            "defective materials"
+          ]
+        },
+        {
+          "name": "Unauthorized alterations",
+          "tier": 2,
+          "aliases": [
+            "illegal alterations",
+            "removing columns",
+            "unpermitted renovation"
+          ]
+        },
+        {
+          "name": "Formwork failure",
+          "tier": 2,
+          "aliases": [
+            "falsework collapse",
+            "shoring failure",
+            "formwork collapse"
+          ]
+        },
+        {
+          "name": "Premature form removal",
+          "tier": 2,
+          "aliases": [
+            "early stripping",
+            "removing shores early",
+            "early form removal"
+          ]
+        },
+        {
+          "name": "Inadequate bracing",
+          "tier": 2,
+          "aliases": [
+            "lack of bracing",
+            "missing bracing",
+            "temporary bracing"
+          ]
+        },
+        {
+          "name": "Ice storm",
+          "tier": 2,
+          "aliases": [
+            "ice load",
+            "icing",
+            "ice"
+          ]
+        },
+        {
+          "name": "Tsunami",
+          "tier": 2,
+          "aliases": [
+            "tsunamis"
+          ]
+        },
+        {
+          "name": "Terrorist attack",
+          "tier": 2,
+          "aliases": [
+            "terrorism",
+            "attack"
+          ]
+        },
+        {
+          "name": "Water infiltration",
+          "tier": 2,
+          "aliases": [
+            "water damage",
+            "leaks",
+            "water"
+          ]
+        },
+        {
+          "name": "Punching shear",
+          "tier": 2,
+          "aliases": [
+            "punching"
+          ]
+        },
+        {
+          "name": "Brittle fracture",
+          "tier": 2,
+          "aliases": [
+            "fracture",
+            "brittle failure"
+          ]
+        },
+        {
+          "name": "Aeroelastic flutter",
+          "tier": 2,
+          "aliases": [
+            "flutter"
+          ]
+        },
+        {
+          "name": "Vortex shedding",
+          "tier": 3,
+          "aliases": [
+            "vortex-induced vibration"
+          ]
+        },
+        {
+          "name": "Aircraft impact",
+          "tier": 3,
+          "aliases": [
+            "plane crash",
+            "airplane"
+          ]
+        },
+        {
+          "name": "Lightning",
+          "tier": 3,
+          "aliases": [
+            "lightning strike"
+          ]
+        },
+        {
+          "name": "Frost heave",
+          "tier": 3,
+          "aliases": [
+            "frost"
+          ]
+        },
+        {
+          "name": "Expansive soil",
+          "tier": 3,
+          "aliases": [
+            "swelling clay",
+            "heave",
+            "expansive clay"
+          ]
+        },
+        {
+          "name": "Mining subsidence",
+          "tier": 3,
+          "aliases": [
+            "subsidence"
+          ]
+        },
+        {
+          "name": "Thermal expansion",
+          "tier": 3,
+          "aliases": [
+            "temperature",
+            "thermal stress",
+            "temperature change"
+          ]
+        },
+        {
+          "name": "Erection error",
+          "tier": 3,
+          "aliases": [
+            "instability during erection",
+            "erection",
+            "construction sequence"
+          ]
+        },
+        {
+          "name": "Chloride attack",
+          "tier": 3,
+          "aliases": [
+            "road salt",
+            "deicing salt",
+            "salt"
+          ]
+        },
+        {
+          "name": "Crowd loading",
+          "tier": 3,
+          "aliases": [
+            "crowds",
+            "overcrowding",
+            "people jumping"
+          ]
+        },
+        {
+          "name": "Soft story",
+          "tier": 3,
+          "aliases": [
+            "weak story"
+          ]
+        },
+        {
+          "name": "Poor communication",
+          "tier": 3,
+          "aliases": [
+            "miscommunication",
+            "shop drawing error",
+            "change in detail"
+          ]
+        },
+        {
+          "name": "Inadequate inspection",
+          "tier": 3,
+          "aliases": [
+            "no inspection",
+            "poor inspection",
+            "lack of inspection"
+          ]
+        },
+        {
+          "name": "Creep",
+          "tier": 4,
+          "aliases": [
+            "creep deformation"
+          ]
+        },
+        {
+          "name": "Hydrogen embrittlement",
+          "tier": 4,
+          "aliases": [
+            "embrittlement"
+          ]
+        },
+        {
+          "name": "Stress corrosion cracking",
+          "tier": 4,
+          "aliases": [
+            "SCC"
+          ]
+        },
+        {
+          "name": "Alkali-silica reaction",
+          "tier": 4,
+          "aliases": [
+            "ASR"
+          ]
+        },
+        {
+          "name": "Pounding",
+          "tier": 4,
+          "aliases": [
+            "building pounding"
+          ]
+        },
+        {
+          "name": "Value engineering",
+          "tier": 4,
+          "aliases": [
+            "cost cutting",
+            "cheap materials"
+          ]
+        },
+        {
+          "name": "Corruption",
+          "tier": 4,
+          "aliases": [
+            "bribery",
+            "fraud"
+          ]
+        },
+        {
+          "name": "Overtopping",
+          "tier": 4,
+          "aliases": [
+            "dam overtopping"
+          ]
+        },
+        {
+          "name": "Internal erosion",
+          "tier": 4,
+          "aliases": [
+            "piping"
+          ]
+        },
+        {
+          "name": "Hail",
+          "tier": 4,
+          "aliases": [
+            "hailstorm"
+          ]
+        },
+        {
+          "name": "War damage",
+          "tier": 4,
+          "aliases": [
+            "war",
+            "military attack"
+          ]
+        },
+        {
+          "name": "Vandalism",
+          "tier": 4,
+          "aliases": [
+            "sabotage"
+          ]
+        },
+        {
+          "name": "Shear failure",
+          "tier": 2,
+          "aliases": [
+            "shear"
+          ]
+        },
+        {
+          "name": "Negligence",
+          "tier": 3,
+          "aliases": [
+            "greed",
+            "gross negligence"
+          ]
+        },
+        {
+          "name": "Lamellar tearing",
+          "tier": 5,
+          "aliases": [
+            "lamellar tear"
+          ]
+        },
+        {
+          "name": "Pyrrhotite",
+          "tier": 5,
+          "aliases": [
+            "pyrrhotite in concrete"
+          ]
+        },
+        {
+          "name": "Volcanic ash",
+          "tier": 5,
+          "aliases": [
+            "ashfall",
+            "volcano"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-model-input",
+      "topic": "structural-analysis",
+      "text": "Name an input you need to build a structural analysis model",
+      "difficulty": "fe",
+      "fe": [
+        "structural"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Geometry",
+          "tier": 0,
+          "aliases": [
+            "length",
+            "dimensions",
+            "coordinates",
+            "node coordinates",
+            "span lengths",
+            "member lengths",
+            "spans"
+          ]
+        },
+        {
+          "name": "Loads",
+          "tier": 0,
+          "aliases": [
+            "applied loads",
+            "load cases",
+            "dead load",
+            "live load"
+          ]
+        },
+        {
+          "name": "Supports",
+          "tier": 0,
+          "aliases": [
+            "support conditions",
+            "boundary conditions",
+            "restraints",
+            "fixity"
+          ]
+        },
+        {
+          "name": "Material properties",
+          "tier": 0,
+          "aliases": [
+            "material"
+          ]
+        },
+        {
+          "name": "Modulus of elasticity",
+          "tier": 0,
+          "aliases": [
+            "modulus",
+            "E",
+            "elastic modulus"
+          ]
+        },
+        {
+          "name": "Section properties",
+          "tier": 0,
+          "aliases": [
+            "sections",
+            "member sizes",
+            "cross sections",
+            "section sizes"
+          ]
+        },
+        {
+          "name": "Moment of inertia",
+          "tier": 1,
+          "aliases": [
+            "I",
+            "second moment of area",
+            "Ix"
+          ]
+        },
+        {
+          "name": "Cross-sectional area",
+          "tier": 1,
+          "aliases": [
+            "area",
+            "A"
+          ]
+        },
+        {
+          "name": "Load combinations",
+          "tier": 1,
+          "aliases": [
+            "load combos",
+            "combinations"
+          ]
+        },
+        {
+          "name": "Member connectivity",
+          "tier": 1,
+          "aliases": [
+            "connectivity",
+            "member incidences",
+            "element connectivity"
+          ]
+        },
+        {
+          "name": "Nodes",
+          "tier": 1,
+          "aliases": [
+            "joints",
+            "node locations"
+          ]
+        },
+        {
+          "name": "Member end releases",
+          "tier": 1,
+          "aliases": [
+            "hinges",
+            "releases",
+            "pinned ends",
+            "end conditions",
+            "end releases"
+          ]
+        },
+        {
+          "name": "Self-weight",
+          "tier": 1,
+          "aliases": [
+            "weight",
+            "density",
+            "unit weight",
+            "material density",
+            "dead weight"
+          ]
+        },
+        {
+          "name": "Units",
+          "tier": 1,
+          "aliases": [
+            "unit system"
+          ]
+        },
+        {
+          "name": "Poisson's ratio",
+          "tier": 2,
+          "aliases": [
+            "nu",
+            "poisson"
+          ]
+        },
+        {
+          "name": "Shear modulus",
+          "tier": 2,
+          "aliases": [
+            "G",
+            "modulus of rigidity"
+          ]
+        },
+        {
+          "name": "Torsional constant",
+          "tier": 2,
+          "aliases": [
+            "J"
+          ]
+        },
+        {
+          "name": "Mass",
+          "tier": 2,
+          "aliases": [
+            "seismic mass",
+            "mass source"
+          ]
+        },
+        {
+          "name": "Damping ratio",
+          "tier": 2,
+          "aliases": [
+            "damping"
+          ]
+        },
+        {
+          "name": "Diaphragm assumption",
+          "tier": 2,
+          "aliases": [
+            "diaphragms",
+            "rigid diaphragm",
+            "semirigid diaphragm"
+          ]
+        },
+        {
+          "name": "Spring stiffness",
+          "tier": 2,
+          "aliases": [
+            "springs",
+            "soil springs",
+            "spring supports"
+          ]
+        },
+        {
+          "name": "Element types",
+          "tier": 2,
+          "aliases": [
+            "elements",
+            "element formulation"
+          ]
+        },
+        {
+          "name": "Mesh",
+          "tier": 2,
+          "aliases": [
+            "mesh size",
+            "meshing"
+          ]
+        },
+        {
+          "name": "Analysis type",
+          "tier": 2,
+          "aliases": [
+            "linear or nonlinear",
+            "static or dynamic",
+            "linear static"
+          ]
+        },
+        {
+          "name": "Response spectrum",
+          "tier": 2,
+          "aliases": [
+            "design spectrum",
+            "spectrum"
+          ]
+        },
+        {
+          "name": "Wind loads",
+          "tier": 2,
+          "aliases": [
+            "wind"
+          ]
+        },
+        {
+          "name": "Seismic loads",
+          "tier": 2,
+          "aliases": [
+            "earthquake loads",
+            "seismic"
+          ]
+        },
+        {
+          "name": "Snow load",
+          "tier": 2,
+          "aliases": [
+            "snow"
+          ]
+        },
+        {
+          "name": "Thermal loads",
+          "tier": 2,
+          "aliases": [
+            "temperature change",
+            "temperature"
+          ]
+        },
+        {
+          "name": "Story heights",
+          "tier": 2,
+          "aliases": [
+            "floor heights",
+            "levels"
+          ]
+        },
+        {
+          "name": "Grid lines",
+          "tier": 2,
+          "aliases": [
+            "grids"
+          ]
+        },
+        {
+          "name": "Local axes",
+          "tier": 2,
+          "aliases": [
+            "axes",
+            "member orientation",
+            "beta angle",
+            "orientation"
+          ]
+        },
+        {
+          "name": "Concrete strength",
+          "tier": 2,
+          "aliases": [
+            "f'c"
+          ]
+        },
+        {
+          "name": "Yield strength",
+          "tier": 2,
+          "aliases": [
+            "Fy",
+            "yield stress"
+          ]
+        },
+        {
+          "name": "Plate thickness",
+          "tier": 2,
+          "aliases": [
+            "thickness",
+            "shell thickness",
+            "slab thickness"
+          ]
+        },
+        {
+          "name": "Design code",
+          "tier": 2,
+          "aliases": [
+            "code",
+            "building code"
+          ]
+        },
+        {
+          "name": "Drawings",
+          "tier": 2,
+          "aliases": [
+            "architectural drawings",
+            "plans"
+          ]
+        },
+        {
+          "name": "Rigid end offsets",
+          "tier": 3,
+          "aliases": [
+            "end offsets",
+            "rigid zones"
+          ]
+        },
+        {
+          "name": "Cracked section modifiers",
+          "tier": 3,
+          "aliases": [
+            "stiffness modifiers",
+            "property modifiers",
+            "cracking factors"
+          ]
+        },
+        {
+          "name": "P-delta settings",
+          "tier": 3,
+          "aliases": [
+            "P-delta",
+            "second-order effects"
+          ]
+        },
+        {
+          "name": "Live load patterns",
+          "tier": 3,
+          "aliases": [
+            "pattern loading",
+            "load patterns"
+          ]
+        },
+        {
+          "name": "Moving loads",
+          "tier": 3,
+          "aliases": [
+            "vehicle loads",
+            "lanes",
+            "traffic lanes"
+          ]
+        },
+        {
+          "name": "Ground motion records",
+          "tier": 3,
+          "aliases": [
+            "ground motions",
+            "accelerograms",
+            "time history records"
+          ]
+        },
+        {
+          "name": "Coefficient of thermal expansion",
+          "tier": 3,
+          "aliases": [
+            "alpha",
+            "CTE",
+            "thermal coefficient"
+          ]
+        },
+        {
+          "name": "Insertion points",
+          "tier": 3,
+          "aliases": [
+            "cardinal points"
+          ]
+        },
+        {
+          "name": "Support settlement",
+          "tier": 3,
+          "aliases": [
+            "settlements",
+            "imposed displacements"
+          ]
+        },
+        {
+          "name": "Number of modes",
+          "tier": 3,
+          "aliases": [
+            "modes"
+          ]
+        },
+        {
+          "name": "Geotechnical report",
+          "tier": 3,
+          "aliases": [
+            "soil",
+            "soil report",
+            "soil parameters",
+            "geotech report"
+          ]
+        },
+        {
+          "name": "Modulus of subgrade reaction",
+          "tier": 3,
+          "aliases": [
+            "subgrade modulus",
+            "ks"
+          ]
+        },
+        {
+          "name": "Accidental eccentricity",
+          "tier": 4,
+          "aliases": [
+            "accidental torsion",
+            "5% eccentricity"
+          ]
+        },
+        {
+          "name": "Notional loads",
+          "tier": 4
+        },
+        {
+          "name": "Construction stages",
+          "tier": 4,
+          "aliases": [
+            "staged construction",
+            "construction sequence"
+          ]
+        },
+        {
+          "name": "Stress-strain curve",
+          "tier": 4,
+          "aliases": [
+            "constitutive model",
+            "material model"
+          ]
+        },
+        {
+          "name": "Plastic hinge properties",
+          "tier": 4,
+          "aliases": [
+            "hinge properties"
+          ]
+        },
+        {
+          "name": "Shear area",
+          "tier": 4,
+          "aliases": [
+            "shear deformation area",
+            "Av"
+          ]
+        },
+        {
+          "name": "Warping constant",
+          "tier": 5,
+          "aliases": [
+            "Cw"
+          ]
+        },
+        {
+          "name": "Convergence tolerance",
+          "tier": 5,
+          "aliases": [
+            "tolerance"
+          ]
+        },
+        {
+          "name": "Load increments",
+          "tier": 5,
+          "aliases": [
+            "steps",
+            "load steps"
           ]
         }
       ]

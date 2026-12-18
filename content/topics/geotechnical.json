@@ -139,7 +139,9 @@
             "stem wall",
             "stem wall footing",
             "inverted T footing",
-            "T-shaped footing"
+            "T-shaped footing",
+            "frost wall",
+            "frost wall foundation"
           ],
           "note": "Short foundation wall on a strip footing; common in houses."
         },
@@ -443,6 +445,17 @@
           "name": "Composite pile",
           "tier": 5,
           "note": "Pile of two materials, e.g., timber below the water table with concrete above."
+        },
+        {
+          "name": "Permanent wood foundation",
+          "tier": 4,
+          "aliases": [
+            "PWF",
+            "wood foundation",
+            "treated wood foundation",
+            "all-weather wood foundation"
+          ],
+          "note": "Pressure-treated wood stud foundation walls on a gravel footing; covered by the IRC."
         }
       ]
     },
@@ -666,7 +679,10 @@
           "tier": 3,
           "aliases": [
             "stone masonry wall",
-            "dry stone wall"
+            "dry stone wall",
+            "dry stack wall",
+            "dry stacked wall",
+            "stacked stone wall"
           ],
           "note": "Gravity wall of stone or block units."
         },
@@ -1203,7 +1219,13 @@
           "tier": 2,
           "aliases": [
             "Proctor rammer",
-            "compaction hammer"
+            "compaction hammer",
+            "Proctor",
+            "standard Proctor",
+            "modified Proctor",
+            "Proctor apparatus",
+            "standard Proctor hammer",
+            "modified Proctor hammer"
           ]
         },
         {
@@ -1301,7 +1323,9 @@
             "tamper weight",
             "pounder",
             "dynamic compaction",
-            "dynamic compaction weight"
+            "dynamic compaction weight",
+            "drop hammer",
+            "crane and weight"
           ],
           "note": "Heavy crane-dropped weight used for dynamic compaction."
         },
@@ -1787,6 +1811,19 @@
         {
           "name": "Mylonite",
           "tier": 5
+        },
+        {
+          "name": "Flagstone",
+          "tier": 3,
+          "note": "Trade name for sandstone, slate or limestone that splits into flat slabs."
+        },
+        {
+          "name": "Oolite",
+          "tier": 5,
+          "aliases": [
+            "oolitic limestone"
+          ],
+          "note": "Limestone made of ooids, small concentric carbonate grains."
         }
       ]
     },
@@ -2391,7 +2428,8 @@
             "boring",
             "borehole",
             "test boring",
-            "drilling"
+            "drilling",
+            "auger boring"
           ]
         },
         {
@@ -2516,7 +2554,10 @@
             "desk study",
             "background review",
             "records review",
-            "desktop review"
+            "desktop review",
+            "soil survey",
+            "soil survey review",
+            "NRCS soil survey"
           ],
           "note": "Review of existing maps, reports and records before fieldwork."
         },
@@ -2613,7 +2654,8 @@
             "DCP test",
             "dynamic cone",
             "dynamic cone penetration test",
-            "dynamic cone penetrometer test"
+            "dynamic cone penetrometer test",
+            "DCPT"
           ],
           "note": "Hand-driven cone; blows per depth correlate to strength."
         },
@@ -3050,6 +3092,20 @@
             "Clegg impact tester",
             "Clegg impact soil tester"
           ]
+        },
+        {
+          "name": "Probe rod",
+          "tier": 3,
+          "aliases": [
+            "probing",
+            "hand probe",
+            "soil probe",
+            "steel probe",
+            "probe rod test",
+            "T-bar probe",
+            "rod probing"
+          ],
+          "note": "Pushing a steel rod by hand to feel for soft spots, fill depth or shallow rock."
         }
       ]
     },
@@ -3559,7 +3615,9 @@
           "name": "Expansion index",
           "tier": 4,
           "aliases": [
-            "EI"
+            "EI",
+            "swell potential",
+            "expansion potential"
           ],
           "note": "ASTM D4829 rating of expansion potential."
         },
@@ -3641,6 +3699,19 @@
             "in situ density",
             "bulk density",
             "total unit weight"
+          ]
+        },
+        {
+          "name": "USCS group symbol",
+          "tier": 1,
+          "aliases": [
+            "USCS",
+            "USCS classification",
+            "Unified Soil Classification",
+            "unified soil classification system",
+            "group symbol",
+            "USCS symbol",
+            "group name"
           ]
         }
       ]
@@ -4262,7 +4333,12 @@
           "aliases": [
             "Terzaghi and Peck apparent pressure",
             "Peck apparent pressure",
-            "apparent pressure envelope"
+            "apparent pressure envelope",
+            "trapezoidal",
+            "trapezoidal pressure diagram",
+            "trapezoidal diagram",
+            "Peck diagram",
+            "Terzaghi-Peck diagram"
           ],
           "note": "Empirical envelopes for braced excavation struts."
         },
@@ -4422,7 +4498,10 @@
           "tier": 4,
           "aliases": [
             "point load",
-            "point surcharge"
+            "point surcharge",
+            "Boussinesq",
+            "Boussinesq surcharge",
+            "modified Boussinesq"
           ]
         },
         {
@@ -4470,6 +4549,26 @@
             "Bell's solution"
           ],
           "note": "1915 extension of Rankine to soils with cohesion."
+        },
+        {
+          "name": "Lateral earth pressure coefficient",
+          "tier": 1,
+          "aliases": [
+            "K",
+            "coefficient of lateral earth pressure",
+            "earth pressure coefficient",
+            "lateral pressure coefficient"
+          ]
+        },
+        {
+          "name": "Triangular pressure distribution",
+          "tier": 2,
+          "aliases": [
+            "triangular",
+            "triangular distribution",
+            "triangular pressure diagram",
+            "triangular load"
+          ]
         }
       ]
     },
@@ -4543,7 +4642,10 @@
         {
           "name": "N gamma",
           "tier": 2,
-          "note": "Bearing capacity factor for soil weight below the footing."
+          "note": "Bearing capacity factor for soil weight below the footing.",
+          "aliases": [
+            "Ngama"
+          ]
         },
         {
           "name": "Ultimate bearing capacity",
@@ -4787,6 +4889,13 @@
             "De Beer"
           ],
           "note": "Shape factors (1970) used in Vesic's bearing capacity equation."
+        },
+        {
+          "name": "Bearing capacity factors",
+          "tier": 1,
+          "aliases": [
+            "BC factors"
+          ]
         }
       ]
     },
@@ -5360,6 +5469,80 @@
           "aliases": [
             "slope circle failure"
           ]
+        },
+        {
+          "name": "Toe of slope",
+          "tier": 1,
+          "aliases": [
+            "toe",
+            "slope toe"
+          ]
+        },
+        {
+          "name": "Crest of slope",
+          "tier": 1,
+          "aliases": [
+            "crest",
+            "slope crest",
+            "top of slope",
+            "top of bank"
+          ]
+        },
+        {
+          "name": "Head scarp",
+          "tier": 3,
+          "aliases": [
+            "scarp",
+            "main scarp",
+            "landslide scarp"
+          ],
+          "note": "Steep exposed surface at the top of a landslide where the mass pulled away."
+        },
+        {
+          "name": "Angle of repose",
+          "tier": 2,
+          "aliases": [
+            "repose angle",
+            "natural slope angle"
+          ]
+        },
+        {
+          "name": "Mass wasting",
+          "tier": 3,
+          "aliases": [
+            "mass movement",
+            "mass wasting event"
+          ]
+        },
+        {
+          "name": "Shear key",
+          "tier": 4,
+          "aliases": [
+            "keyway",
+            "key trench"
+          ],
+          "note": "Trench of compacted fill or rock cut into firm ground at the toe to add sliding resistance."
+        },
+        {
+          "name": "Buttress fill",
+          "tier": 3,
+          "aliases": [
+            "buttress",
+            "rock buttress",
+            "stabilization fill",
+            "toe buttress",
+            "earth buttress"
+          ],
+          "note": "Heavy fill placed at the toe to add resisting force."
+        },
+        {
+          "name": "Benching",
+          "tier": 3,
+          "aliases": [
+            "benches",
+            "slope benching",
+            "terracing"
+          ]
         }
       ]
     },
@@ -5801,6 +5984,79 @@
           "name": "Thixotropy",
           "tier": 5,
           "note": "Strength regained with time after remolding, at constant water content."
+        },
+        {
+          "name": "Triaxial test",
+          "tier": 1,
+          "aliases": [
+            "triaxial",
+            "triaxial compression test",
+            "triaxial shear test"
+          ]
+        },
+        {
+          "name": "Direct shear test",
+          "tier": 1,
+          "aliases": [
+            "direct shear",
+            "shear box test",
+            "shear box",
+            "DS test"
+          ]
+        },
+        {
+          "name": "Vane shear test",
+          "tier": 2,
+          "aliases": [
+            "vane shear",
+            "field vane",
+            "vane test",
+            "VST"
+          ]
+        },
+        {
+          "name": "Unconsolidated-undrained test",
+          "tier": 2,
+          "aliases": [
+            "UU",
+            "UU test",
+            "UU triaxial",
+            "unconsolidated undrained",
+            "Q test",
+            "quick test"
+          ]
+        },
+        {
+          "name": "Consolidated-undrained test",
+          "tier": 2,
+          "aliases": [
+            "CU test",
+            "CIU",
+            "CU triaxial",
+            "consolidated undrained",
+            "R test"
+          ]
+        },
+        {
+          "name": "Consolidated-drained test",
+          "tier": 2,
+          "aliases": [
+            "CD",
+            "CD test",
+            "CID",
+            "CD triaxial",
+            "consolidated drained",
+            "S test",
+            "slow test"
+          ]
+        },
+        {
+          "name": "Shear band",
+          "tier": 5,
+          "aliases": [
+            "strain localization"
+          ],
+          "note": "Thin zone where strain localizes as a soil specimen fails."
         }
       ]
     },
@@ -6146,7 +6402,8 @@
             "swelling soil",
             "heaving clay",
             "heaving soil",
-            "clay swelling"
+            "clay swelling",
+            "shrinking clay"
           ]
         },
         {
@@ -6227,7 +6484,9 @@
             "overload",
             "excess load",
             "excessive loading",
-            "added load"
+            "added load",
+            "surcharge",
+            "surcharge load"
           ]
         },
         {
@@ -6240,7 +6499,13 @@
             "organic material",
             "organic matter",
             "organics",
-            "buried organics"
+            "buried organics",
+            "wood debris",
+            "buried wood",
+            "construction debris",
+            "buried debris",
+            "rotting organics",
+            "decomposing organics"
           ]
         },
         {
@@ -6276,7 +6541,9 @@
             "water main break",
             "main break",
             "sewer leak",
-            "leaking sewer"
+            "leaking sewer",
+            "broken sewer",
+            "broken water line"
           ]
         },
         {
@@ -6297,7 +6564,10 @@
             "moisture variation",
             "wetting",
             "wetting and drying",
-            "seasonal moisture change"
+            "seasonal moisture change",
+            "saturation",
+            "soil saturation",
+            "flooding"
           ]
         },
         {
@@ -6347,7 +6617,10 @@
           "aliases": [
             "hydrocollapse",
             "collapse settlement",
-            "loess collapse"
+            "loess collapse",
+            "hydrocompaction",
+            "hydroconsolidation",
+            "soil collapse"
           ],
           "note": "Dry, loose soil that collapses when wetted."
         },
@@ -6357,7 +6630,9 @@
           "aliases": [
             "subsidence",
             "mine collapse",
-            "abandoned mine"
+            "abandoned mine",
+            "underground mining",
+            "mining"
           ]
         },
         {
@@ -7333,7 +7608,9 @@
           "name": "Microtunneling",
           "tier": 1,
           "aliases": [
-            "microtunnelling"
+            "microtunnelling",
+            "MTBM",
+            "microtunnel boring machine"
           ]
         },
         {
@@ -7549,7 +7826,8 @@
           "tier": 4,
           "aliases": [
             "guided boring",
-            "pilot tube"
+            "pilot tube",
+            "guided auger boring"
           ],
           "note": "Guided pilot tubes set line and grade before upsizing."
         },
@@ -8223,7 +8501,10 @@
           "tier": 4,
           "aliases": [
             "fundamental site period",
-            "Ts"
+            "Ts",
+            "natural period",
+            "site natural period",
+            "predominant period"
           ],
           "note": "Natural period of the soil column, about 4H/Vs."
         },
@@ -8358,6 +8639,68 @@
           "aliases": [
             "earthquake waves"
           ]
+        },
+        {
+          "name": "Site resonance",
+          "tier": 3,
+          "aliases": [
+            "resonance",
+            "soil resonance",
+            "double resonance"
+          ],
+          "note": "Shaking amplified when ground motion matches the soil column period (Mexico City 1985)."
+        },
+        {
+          "name": "Subduction zone",
+          "tier": 3,
+          "aliases": [
+            "subduction",
+            "subduction earthquake",
+            "megathrust",
+            "megathrust earthquake"
+          ]
+        },
+        {
+          "name": "Mapped spectral accelerations",
+          "tier": 3,
+          "aliases": [
+            "Ss",
+            "S1",
+            "Ss and S1",
+            "mapped acceleration parameters",
+            "MCER spectral accelerations"
+          ],
+          "note": "ASCE 7 mapped MCER short-period (Ss) and 1-s (S1) accelerations."
+        },
+        {
+          "name": "Design spectral accelerations",
+          "tier": 3,
+          "aliases": [
+            "SDS",
+            "SD1",
+            "SDS and SD1"
+          ],
+          "note": "ASCE 7 design values: two-thirds of the site-modified MCER accelerations."
+        },
+        {
+          "name": "Site coefficients",
+          "tier": 3,
+          "aliases": [
+            "Fa",
+            "Fv",
+            "Fa and Fv"
+          ],
+          "note": "ASCE 7 short- and long-period site amplification factors."
+        },
+        {
+          "name": "Kappa",
+          "tier": 5,
+          "aliases": [
+            "kappa0",
+            "kappa zero",
+            "high-frequency decay"
+          ],
+          "note": "Spectral decay parameter for high-frequency ground motion at a site."
         }
       ]
     },
@@ -8476,7 +8819,10 @@
         },
         {
           "name": "Organic soil",
-          "tier": 2
+          "tier": 2,
+          "aliases": [
+            "humus"
+          ]
         },
         {
           "name": "Fill",
@@ -8570,7 +8916,9 @@
           "name": "Bentonite",
           "tier": 2,
           "aliases": [
-            "bentonite clay"
+            "bentonite clay",
+            "montmorillonite clay",
+            "smectite clay"
           ]
         },
         {
@@ -8655,7 +9003,10 @@
         },
         {
           "name": "Marine clay",
-          "tier": 3
+          "tier": 3,
+          "aliases": [
+            "bay mud"
+          ]
         },
         {
           "name": "Quick clay",
@@ -8838,7 +9189,8 @@
           "tier": 4,
           "aliases": [
             "kaolin clay",
-            "china clay"
+            "china clay",
+            "kaolinite clay"
           ],
           "note": "Clay made mostly of kaolinite."
         },
@@ -8914,7 +9266,11 @@
         {
           "name": "Spodosol",
           "tier": 5,
-          "note": "USDA soil order of acidic, sandy forest soils."
+          "note": "USDA soil order of acidic, sandy forest soils.",
+          "aliases": [
+            "podzol",
+            "podsol"
+          ]
         },
         {
           "name": "Gelisol",
@@ -8930,6 +9286,31 @@
           "name": "Inceptisol",
           "tier": 5,
           "note": "USDA soil order of soils with weak horizon development."
+        },
+        {
+          "name": "Cobbles",
+          "tier": 2,
+          "note": "Particles 3 to 12 in. (75 to 300 mm) in USCS."
+        },
+        {
+          "name": "Boulders",
+          "tier": 2,
+          "note": "Particles larger than 12 in. (300 mm) in USCS."
+        },
+        {
+          "name": "Decomposed granite",
+          "tier": 3,
+          "aliases": [
+            "DG",
+            "decomposed granite soil",
+            "granitic residual soil",
+            "grus"
+          ]
+        },
+        {
+          "name": "Regolith",
+          "tier": 4,
+          "note": "All loose material over bedrock: soil, sediment and weathered rock."
         }
       ]
     },
@@ -9375,6 +9756,34 @@
           "name": "Antigorite",
           "tier": 5,
           "note": "Platy serpentine mineral."
+        },
+        {
+          "name": "Limonite",
+          "tier": 4,
+          "note": "Hydrated iron oxide mixture that stains soils yellow-brown."
+        },
+        {
+          "name": "Chalcedony",
+          "tier": 4,
+          "aliases": [
+            "calcedony"
+          ],
+          "note": "Microcrystalline quartz; reactive in alkali-silica reaction."
+        },
+        {
+          "name": "Marcasite",
+          "tier": 4,
+          "note": "Iron sulfide polymorph of pyrite."
+        },
+        {
+          "name": "Anorthite",
+          "tier": 5,
+          "note": "Calcium end-member of plagioclase feldspar."
+        },
+        {
+          "name": "Labradorite",
+          "tier": 5,
+          "note": "Plagioclase feldspar with a blue play of colour."
         }
       ]
     },
@@ -9411,7 +9820,9 @@
             "base resistance",
             "end bearing capacity",
             "point bearing",
-            "point resistance"
+            "point resistance",
+            "toe bearing",
+            "tip bearing"
           ]
         },
         {
@@ -9750,7 +10161,9 @@
           "aliases": [
             "temporary casing",
             "permanent casing",
-            "steel casing"
+            "steel casing",
+            "full depth casing",
+            "casing method"
           ]
         },
         {
@@ -10278,6 +10691,68 @@
             "spud"
           ],
           "note": "Punching a pilot hole through hard layers or obstructions with a heavy steel spud."
+        },
+        {
+          "name": "Wet method",
+          "tier": 3,
+          "aliases": [
+            "slurry method",
+            "wet construction",
+            "slurry displacement method",
+            "wet hole"
+          ],
+          "note": "Drilled shaft excavated under slurry or water, concrete tremied from the bottom."
+        },
+        {
+          "name": "Dry method",
+          "tier": 3,
+          "aliases": [
+            "dry construction",
+            "dry hole",
+            "dry shaft"
+          ],
+          "note": "Drilled shaft excavated and concreted with no water in the hole."
+        },
+        {
+          "name": "Embedment length",
+          "tier": 2,
+          "aliases": [
+            "embedment",
+            "embedment depth",
+            "pile embedment",
+            "penetration depth"
+          ]
+        },
+        {
+          "name": "Base cleanout",
+          "tier": 4,
+          "aliases": [
+            "bottom cleanout",
+            "cleaning bucket",
+            "clean-out bucket",
+            "base cleaning",
+            "bottom cleaning"
+          ],
+          "note": "Removing loose spoil from the bottom of a drilled shaft before concreting."
+        },
+        {
+          "name": "Shaft inspection device",
+          "tier": 5,
+          "aliases": [
+            "SID",
+            "mini SID",
+            "shaft camera"
+          ],
+          "note": "Camera bell lowered into a drilled shaft to inspect base cleanliness."
+        },
+        {
+          "name": "Gamma-gamma logging",
+          "tier": 5,
+          "aliases": [
+            "GGL",
+            "gamma-gamma"
+          ],
+          "note": "Radiation-based density logging in access tubes to find drilled shaft defects."
         }
       ]
     },
@@ -10336,7 +10811,8 @@
             "settlement point",
             "settlement monitoring point",
             "survey target",
-            "monitoring point"
+            "monitoring point",
+            "settlement monument"
           ]
         },
         {
@@ -10360,7 +10836,8 @@
           "name": "Tiltmeter",
           "tier": 2,
           "aliases": [
-            "tilt sensor"
+            "tilt sensor",
+            "tilt beam"
           ]
         },
         {
@@ -10382,7 +10859,8 @@
           "aliases": [
             "crack meter",
             "crack monitor",
-            "crack gage"
+            "crack gage",
+            "crack pin"
           ]
         },
         {
@@ -10529,7 +11007,10 @@
             "distributed fiber optic sensing",
             "DFOS",
             "fibre optic sensor",
-            "fiber optic cable"
+            "fiber optic cable",
+            "FBG",
+            "fiber Bragg grating",
+            "fiber optic"
           ]
         },
         {
@@ -11200,7 +11681,8 @@
           "aliases": [
             "Fundão dam",
             "Bento Rodrigues",
-            "Mariana"
+            "Mariana",
+            "Samarco"
           ],
           "note": "Brazil, 2015: a tailings dam liquefied."
         },
@@ -11535,6 +12017,38 @@
             "Point Fermin"
           ],
           "note": "San Pedro, California, 1929: a slow coastal slide carried homes toward the sea, leaving the ruins called Sunken City."
+        },
+        {
+          "name": "Bayou Corne sinkhole",
+          "tier": 4,
+          "aliases": [
+            "Bayou Corne"
+          ],
+          "note": "2012 Louisiana sinkhole from a collapsed salt-dome brine cavern."
+        },
+        {
+          "name": "Thredbo landslide",
+          "tier": 4,
+          "aliases": [
+            "Thredbo"
+          ],
+          "note": "1997 Australian alpine village slide that destroyed two ski lodges."
+        },
+        {
+          "name": "Xinmo landslide",
+          "tier": 5,
+          "aliases": [
+            "Xinmo"
+          ],
+          "note": "2017 rock avalanche that buried a village in Sichuan, China."
+        },
+        {
+          "name": "Malin landslide",
+          "tier": 5,
+          "aliases": [
+            "Malin"
+          ],
+          "note": "2014 landslide that buried a village in Maharashtra, India."
         }
       ]
     },
@@ -11780,7 +12294,8 @@
             "safety hammer",
             "donut hammer",
             "trip hammer",
-            "SPT hammer"
+            "SPT hammer",
+            "auto hammer"
           ]
         },
         {
@@ -12092,7 +12607,8 @@
             "loss of circulation",
             "circulation loss",
             "mud loss",
-            "drill water return"
+            "drill water return",
+            "water loss"
           ],
           "note": "Lost drilling fluid can flag voids, karst or open fractures."
         },
@@ -12455,7 +12971,8 @@
             "buried electric",
             "electrical line",
             "underground power line",
-            "electrical conduit"
+            "electrical conduit",
+            "buried cable"
           ]
         },
         {
@@ -12475,7 +12992,10 @@
             "abandoned foundation",
             "foundation remnants",
             "old basement",
-            "buried foundation"
+            "buried foundation",
+            "concrete",
+            "buried concrete",
+            "old slab"
           ]
         },
         {
@@ -12519,7 +13039,8 @@
             "oil tank",
             "buried tank",
             "heating oil tank",
-            "gasoline tank"
+            "gasoline tank",
+            "tank"
           ]
         },
         {
@@ -12542,7 +13063,11 @@
             "rubble",
             "construction debris",
             "concrete rubble",
-            "buried trash"
+            "buried trash",
+            "tires",
+            "buried tires",
+            "wood",
+            "buried wood"
           ]
         },
         {
@@ -12646,7 +13171,9 @@
             "old well",
             "abandoned water well",
             "abandoned oil well",
-            "old water well"
+            "old water well",
+            "well",
+            "water well"
           ]
         },
         {
@@ -12761,7 +13288,9 @@
             "frost",
             "frozen soil",
             "frost layer",
-            "permafrost"
+            "permafrost",
+            "ice",
+            "ice lens"
           ]
         },
         {
@@ -12846,7 +13375,10 @@
             "coal ash",
             "cinder fill",
             "slag",
-            "slag fill"
+            "slag fill",
+            "ash",
+            "fly ash",
+            "clinker"
           ]
         },
         {
@@ -12877,7 +13409,11 @@
             "Belgian block",
             "old brick street",
             "buried brick pavement",
-            "old pavement"
+            "old pavement",
+            "asphalt",
+            "old asphalt",
+            "buried pavement",
+            "buried asphalt"
           ]
         },
         {
@@ -12931,6 +13467,23 @@
           "tier": 5,
           "aliases": [
             "erratic"
+          ]
+        },
+        {
+          "name": "Spring",
+          "tier": 3,
+          "aliases": [
+            "groundwater spring",
+            "seep"
+          ]
+        },
+        {
+          "name": "Animal burrow",
+          "tier": 4,
+          "aliases": [
+            "burrow",
+            "rodent burrow",
+            "gopher hole"
           ]
         }
       ]
@@ -13080,7 +13633,9 @@
             "fuel tank",
             "gas tank",
             "buried tank",
-            "oil tank"
+            "oil tank",
+            "tank",
+            "storage tank"
           ]
         },
         {
@@ -13193,7 +13748,8 @@
             "underground powerhouse",
             "hydroelectric powerhouse",
             "powerhouse cavern",
-            "underground hydro plant"
+            "underground hydro plant",
+            "underground power plant"
           ]
         },
         {
@@ -13342,7 +13898,8 @@
             "SURF",
             "neutrino detector",
             "Homestake",
-            "Gran Sasso"
+            "Gran Sasso",
+            "underground lab"
           ]
         },
         {
@@ -13453,7 +14010,8 @@
             "drain tile",
             "underdrain",
             "footing drain",
-            "perforated pipe"
+            "perforated pipe",
+            "drain"
           ]
         },
         {
@@ -13475,6 +14033,36 @@
             "seepage pit",
             "infiltration chamber"
           ]
+        },
+        {
+          "name": "Grease interceptor",
+          "tier": 3,
+          "aliases": [
+            "grease trap"
+          ]
+        },
+        {
+          "name": "Fiber optic cable",
+          "tier": 2,
+          "aliases": [
+            "fiber optic",
+            "fiber line",
+            "buried fiber",
+            "fiber cable",
+            "telecom cable"
+          ]
+        },
+        {
+          "name": "Swimming pool",
+          "tier": 2,
+          "aliases": [
+            "pool",
+            "in-ground pool"
+          ]
+        },
+        {
+          "name": "Elevator pit",
+          "tier": 3
         }
       ]
     },
@@ -14224,6 +14812,110 @@
             "Goodman joint element"
           ],
           "note": "Rock mechanics pioneer; joint element for jointed rock."
+        },
+        {
+          "name": "Osterberg",
+          "tier": 4,
+          "aliases": [
+            "Jorj Osterberg",
+            "Jorj O. Osterberg"
+          ],
+          "note": "Invented the O-cell bidirectional pile load test."
+        },
+        {
+          "name": "Hiley",
+          "tier": 4,
+          "aliases": [
+            "Hiley formula"
+          ],
+          "note": "Hiley pile driving formula (1925)."
+        },
+        {
+          "name": "Wellington",
+          "tier": 5,
+          "aliases": [
+            "A. M. Wellington",
+            "Arthur Wellington"
+          ],
+          "note": "Published the Engineering News (ENR) pile formula in 1888."
+        },
+        {
+          "name": "Reynolds",
+          "tier": 4,
+          "aliases": [
+            "Osborne Reynolds"
+          ],
+          "note": "Named and described dilatancy of granular media (1885)."
+        },
+        {
+          "name": "Smith",
+          "tier": 4,
+          "aliases": [
+            "E. A. L. Smith"
+          ],
+          "note": "Smith (1960): the wave equation model for pile driving."
+        },
+        {
+          "name": "Goble",
+          "tier": 5,
+          "aliases": [
+            "George Goble",
+            "Goble and Rausche"
+          ],
+          "note": "Goble and Rausche: pile driving analyzer, Case method and CAPWAP."
+        },
+        {
+          "name": "Campanella",
+          "tier": 5,
+          "aliases": [
+            "Dick Campanella",
+            "Robertson and Campanella"
+          ],
+          "note": "Robertson and Campanella CPT interpretation and soil behaviour charts."
+        },
+        {
+          "name": "Tokimatsu",
+          "tier": 5,
+          "aliases": [
+            "Tokimatsu and Seed"
+          ],
+          "note": "Tokimatsu and Seed (1987): earthquake settlement of sands."
+        },
+        {
+          "name": "Bray",
+          "tier": 5,
+          "aliases": [
+            "Jonathan Bray",
+            "Bray and Sancio"
+          ],
+          "note": "Bray and Sancio liquefaction susceptibility criteria for fine-grained soils."
+        },
+        {
+          "name": "Olson",
+          "tier": 5,
+          "aliases": [
+            "Scott Olson",
+            "Olson and Stark"
+          ],
+          "note": "Olson and Stark liquefied shear strength ratio."
+        },
+        {
+          "name": "Leps",
+          "tier": 5,
+          "aliases": [
+            "Thomas Leps",
+            "Leps curve"
+          ],
+          "note": "Leps (1970) curves for rockfill shear strength."
+        },
+        {
+          "name": "Lowe and Karafiath",
+          "tier": 5,
+          "aliases": [
+            "Lowe",
+            "Karafiath"
+          ],
+          "note": "Lowe-Karafiath slope stability method (1960)."
         }
       ]
     },
@@ -14277,7 +14969,10 @@
           "aliases": [
             "foundation type",
             "foundation design",
-            "recommended foundation"
+            "recommended foundation",
+            "shallow foundations",
+            "shallow foundation recommendations",
+            "footing recommendations"
           ]
         },
         {
@@ -14355,7 +15050,9 @@
             "equivalent fluid weight",
             "active pressure",
             "at-rest pressure",
-            "retaining wall design parameters"
+            "retaining wall design parameters",
+            "retaining wall recommendations",
+            "wall design parameters"
           ]
         },
         {
@@ -14404,7 +15101,9 @@
             "earthwork",
             "grading",
             "fill placement",
-            "grading recommendations"
+            "grading recommendations",
+            "fill requirements",
+            "fill specifications"
           ]
         },
         {
@@ -14416,7 +15115,8 @@
             "excavation recommendations",
             "OSHA soil type",
             "temporary shoring",
-            "excavation support"
+            "excavation support",
+            "temporary slopes"
           ]
         },
         {
@@ -14855,6 +15555,1919 @@
             "hydraulic conductivity",
             "coefficient of permeability",
             "k value permeability"
+          ]
+        },
+        {
+          "name": "Site description",
+          "tier": 2,
+          "aliases": [
+            "site conditions",
+            "existing site conditions",
+            "site and project description"
+          ]
+        },
+        {
+          "name": "Introduction",
+          "tier": 3,
+          "aliases": [
+            "intro",
+            "purpose"
+          ]
+        },
+        {
+          "name": "Conclusions",
+          "tier": 2,
+          "aliases": [
+            "conclusions and recommendations"
+          ]
+        },
+        {
+          "name": "Appendices",
+          "tier": 3,
+          "aliases": [
+            "appendix"
+          ]
+        },
+        {
+          "name": "References",
+          "tier": 4,
+          "aliases": [
+            "reference list",
+            "bibliography"
+          ]
+        },
+        {
+          "name": "Geologic hazards",
+          "tier": 3,
+          "aliases": [
+            "geohazards",
+            "landslide hazard",
+            "fault hazard",
+            "fault rupture hazard"
+          ]
+        },
+        {
+          "name": "Underpinning recommendations",
+          "tier": 4,
+          "aliases": [
+            "underpinning"
+          ]
+        },
+        {
+          "name": "GBA information sheet",
+          "tier": 5,
+          "aliases": [
+            "GBA insert",
+            "GBA"
+          ],
+          "note": "Geoprofessional Business Association insert explaining a report's limits."
+        }
+      ]
+    },
+    {
+      "id": "geo-landslide-triggers",
+      "topic": "geotechnical",
+      "text": "Name something that can trigger a landslide or slope failure",
+      "difficulty": "intro",
+      "fe": [
+        "geotechnical"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Heavy rain",
+          "tier": 0,
+          "aliases": [
+            "rain",
+            "rainfall",
+            "intense rainfall",
+            "rainstorm",
+            "prolonged rainfall",
+            "storm"
+          ]
+        },
+        {
+          "name": "Earthquake",
+          "tier": 0,
+          "aliases": [
+            "seismic shaking",
+            "ground shaking",
+            "seismic activity"
+          ]
+        },
+        {
+          "name": "Excavating the toe",
+          "tier": 1,
+          "aliases": [
+            "toe excavation",
+            "cutting the toe",
+            "undercutting the toe",
+            "toe removal",
+            "removing the toe",
+            "undercutting"
+          ]
+        },
+        {
+          "name": "Snowmelt",
+          "tier": 1,
+          "aliases": [
+            "melting snow",
+            "spring thaw"
+          ]
+        },
+        {
+          "name": "Removing vegetation",
+          "tier": 1,
+          "aliases": [
+            "deforestation",
+            "clear cutting",
+            "logging",
+            "tree removal",
+            "vegetation removal",
+            "clearing"
+          ]
+        },
+        {
+          "name": "Rising groundwater",
+          "tier": 1,
+          "aliases": [
+            "high groundwater",
+            "high water table",
+            "rising water table",
+            "pore pressure increase",
+            "increased pore pressure",
+            "pore water pressure",
+            "saturation",
+            "saturated soil",
+            "saturated slope"
+          ]
+        },
+        {
+          "name": "Wildfire",
+          "tier": 1,
+          "aliases": [
+            "burn scar",
+            "forest fire",
+            "fire"
+          ]
+        },
+        {
+          "name": "Stream erosion at the toe",
+          "tier": 2,
+          "aliases": [
+            "stream erosion",
+            "river erosion",
+            "toe erosion",
+            "scour",
+            "river undercutting",
+            "stream undercutting"
+          ]
+        },
+        {
+          "name": "Wave erosion",
+          "tier": 2,
+          "aliases": [
+            "coastal erosion",
+            "wave action",
+            "waves"
+          ]
+        },
+        {
+          "name": "Loading the crest",
+          "tier": 2,
+          "aliases": [
+            "fill at the top",
+            "surcharge",
+            "overloading the crest",
+            "crest loading",
+            "building at the top",
+            "adding fill",
+            "fill placement"
+          ]
+        },
+        {
+          "name": "Oversteepening",
+          "tier": 2,
+          "aliases": [
+            "steepening the slope",
+            "steep cut",
+            "cut slope",
+            "road cut"
+          ]
+        },
+        {
+          "name": "Leaking pipes",
+          "tier": 2,
+          "aliases": [
+            "water main break",
+            "broken pipe",
+            "leaking water line",
+            "leaking pool",
+            "pipe leak"
+          ]
+        },
+        {
+          "name": "Rapid drawdown",
+          "tier": 2,
+          "aliases": [
+            "sudden drawdown",
+            "reservoir drawdown"
+          ]
+        },
+        {
+          "name": "Freeze-thaw",
+          "tier": 2,
+          "aliases": [
+            "freeze thaw cycles",
+            "frost wedging",
+            "ice wedging",
+            "frost action"
+          ]
+        },
+        {
+          "name": "Weathering",
+          "tier": 2,
+          "aliases": [
+            "chemical weathering",
+            "rock weathering"
+          ]
+        },
+        {
+          "name": "Vibration",
+          "tier": 2,
+          "aliases": [
+            "construction vibration",
+            "pile driving",
+            "traffic vibration"
+          ]
+        },
+        {
+          "name": "Blasting",
+          "tier": 2,
+          "aliases": [
+            "explosives",
+            "rock blasting"
+          ]
+        },
+        {
+          "name": "Volcanic eruption",
+          "tier": 2,
+          "aliases": [
+            "volcano",
+            "eruption",
+            "volcanic activity"
+          ]
+        },
+        {
+          "name": "Poor drainage",
+          "tier": 2,
+          "aliases": [
+            "clogged drains",
+            "blocked drains",
+            "drainage failure",
+            "poor surface drainage"
+          ]
+        },
+        {
+          "name": "Irrigation",
+          "tier": 2,
+          "aliases": [
+            "overwatering",
+            "lawn watering",
+            "landscape irrigation"
+          ]
+        },
+        {
+          "name": "Septic leach field",
+          "tier": 3,
+          "aliases": [
+            "septic system",
+            "septic drain field",
+            "leach field",
+            "drain field"
+          ]
+        },
+        {
+          "name": "Mining",
+          "tier": 3,
+          "aliases": [
+            "undermining",
+            "mine collapse",
+            "quarrying"
+          ]
+        },
+        {
+          "name": "Weak clay layer",
+          "tier": 3,
+          "aliases": [
+            "weak layer",
+            "weak seam",
+            "clay seam",
+            "adverse bedding",
+            "daylighting bedding",
+            "bedding planes"
+          ],
+          "note": "A thin weak bed dipping out of the slope can control failure."
+        },
+        {
+          "name": "Liquefaction",
+          "tier": 3,
+          "aliases": [
+            "soil liquefaction"
+          ]
+        },
+        {
+          "name": "Reservoir filling",
+          "tier": 3,
+          "aliases": [
+            "reservoir impoundment",
+            "filling a reservoir",
+            "impoundment"
+          ],
+          "note": "Raising pore pressure in valley walls, as at Vajont (1963)."
+        },
+        {
+          "name": "Water-filled tension cracks",
+          "tier": 3,
+          "aliases": [
+            "tension cracks",
+            "cracks filling with water"
+          ]
+        },
+        {
+          "name": "Thawing permafrost",
+          "tier": 3,
+          "aliases": [
+            "permafrost thaw",
+            "permafrost"
+          ]
+        },
+        {
+          "name": "Burrowing animals",
+          "tier": 3,
+          "aliases": [
+            "animal burrows",
+            "rodents",
+            "gophers"
+          ]
+        },
+        {
+          "name": "Root wedging",
+          "tier": 3,
+          "aliases": [
+            "tree roots",
+            "roots"
+          ]
+        },
+        {
+          "name": "Retaining wall failure",
+          "tier": 3,
+          "aliases": [
+            "failed retaining wall",
+            "wall failure"
+          ]
+        },
+        {
+          "name": "Hurricane",
+          "tier": 3,
+          "aliases": [
+            "tropical storm",
+            "typhoon",
+            "cyclone"
+          ]
+        },
+        {
+          "name": "Rain on snow",
+          "tier": 4,
+          "aliases": [
+            "rain on snowpack"
+          ]
+        },
+        {
+          "name": "Atmospheric river",
+          "tier": 4,
+          "aliases": [
+            "pineapple express"
+          ]
+        },
+        {
+          "name": "Glacial debuttressing",
+          "tier": 4,
+          "aliases": [
+            "glacier retreat",
+            "debuttressing",
+            "glacial retreat"
+          ],
+          "note": "Retreating ice removes support from oversteepened valley walls."
+        },
+        {
+          "name": "Strain softening",
+          "tier": 4,
+          "aliases": [
+            "progressive failure",
+            "strength loss",
+            "softening"
+          ]
+        },
+        {
+          "name": "Rock dissolution",
+          "tier": 4,
+          "aliases": [
+            "karst dissolution",
+            "dissolution",
+            "solution weathering"
+          ]
+        },
+        {
+          "name": "Canal leakage",
+          "tier": 4,
+          "aliases": [
+            "leaking canal",
+            "ditch leakage"
+          ]
+        },
+        {
+          "name": "Clay swelling",
+          "tier": 4,
+          "aliases": [
+            "swelling",
+            "expansive clay"
+          ]
+        },
+        {
+          "name": "Stress relief",
+          "tier": 5,
+          "aliases": [
+            "unloading",
+            "rebound",
+            "stress release"
+          ],
+          "note": "Removing overburden opens joints and weakens the slope over time."
+        },
+        {
+          "name": "Windthrow",
+          "tier": 5,
+          "aliases": [
+            "blown down trees",
+            "uprooted trees"
+          ]
+        },
+        {
+          "name": "Induced seismicity",
+          "tier": 5,
+          "aliases": [
+            "fracking",
+            "induced earthquakes",
+            "wastewater injection"
+          ]
+        },
+        {
+          "name": "Gas hydrate dissociation",
+          "tier": 5,
+          "aliases": [
+            "gas hydrates",
+            "methane hydrate"
+          ],
+          "note": "Proposed trigger for large submarine slides such as Storegga."
+        },
+        {
+          "name": "Rapid sedimentation",
+          "tier": 5,
+          "aliases": [
+            "underconsolidated sediment",
+            "delta front sedimentation"
+          ],
+          "note": "Fast deposition leaves excess pore pressure; a cause of submarine slides."
+        }
+      ]
+    },
+    {
+      "id": "geo-fill-materials",
+      "topic": "geotechnical",
+      "text": "Name a material used as fill or backfill on a construction project",
+      "difficulty": "intro",
+      "fe": [
+        "geotechnical",
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Gravel",
+          "tier": 0
+        },
+        {
+          "name": "Sand",
+          "tier": 0,
+          "aliases": [
+            "fill sand"
+          ]
+        },
+        {
+          "name": "Soil",
+          "tier": 0,
+          "aliases": [
+            "dirt",
+            "earth",
+            "native soil",
+            "on-site soil",
+            "excavated soil",
+            "native material"
+          ]
+        },
+        {
+          "name": "Crushed stone",
+          "tier": 0,
+          "aliases": [
+            "crushed rock",
+            "crushed gravel",
+            "stone"
+          ]
+        },
+        {
+          "name": "Structural fill",
+          "tier": 1,
+          "aliases": [
+            "engineered fill",
+            "compacted fill",
+            "structural backfill"
+          ]
+        },
+        {
+          "name": "Clay",
+          "tier": 1,
+          "aliases": [
+            "clay fill",
+            "clay soil"
+          ]
+        },
+        {
+          "name": "Topsoil",
+          "tier": 1,
+          "aliases": [
+            "loam"
+          ]
+        },
+        {
+          "name": "Pea gravel",
+          "tier": 1,
+          "aliases": [
+            "pea stone",
+            "pea rock"
+          ]
+        },
+        {
+          "name": "Flowable fill",
+          "tier": 1,
+          "aliases": [
+            "CLSM",
+            "controlled low strength material",
+            "slurry backfill",
+            "flowable backfill",
+            "flowfill",
+            "unshrinkable fill"
+          ]
+        },
+        {
+          "name": "Road base",
+          "tier": 1,
+          "aliases": [
+            "aggregate base",
+            "base course",
+            "ABC",
+            "crushed aggregate base",
+            "dense graded aggregate",
+            "DGA",
+            "crusher run",
+            "quarry process",
+            "base rock",
+            "road base gravel"
+          ]
+        },
+        {
+          "name": "Recycled concrete",
+          "tier": 1,
+          "aliases": [
+            "RCA",
+            "crushed concrete",
+            "recycled concrete aggregate",
+            "recycled aggregate"
+          ]
+        },
+        {
+          "name": "Select fill",
+          "tier": 2,
+          "aliases": [
+            "select backfill",
+            "select material",
+            "select borrow"
+          ]
+        },
+        {
+          "name": "Common fill",
+          "tier": 2,
+          "aliases": [
+            "general fill",
+            "borrow",
+            "borrow material",
+            "common borrow",
+            "common earth"
+          ]
+        },
+        {
+          "name": "Rockfill",
+          "tier": 2,
+          "aliases": [
+            "shot rock",
+            "quarry run",
+            "blasted rock"
+          ]
+        },
+        {
+          "name": "Open-graded stone",
+          "tier": 2,
+          "aliases": [
+            "57 stone",
+            "#57 stone",
+            "no. 57 stone",
+            "clean stone",
+            "drainage stone",
+            "washed stone",
+            "drain rock",
+            "clean gravel",
+            "open graded aggregate",
+            "#57",
+            "no 57"
+          ]
+        },
+        {
+          "name": "Stone screenings",
+          "tier": 2,
+          "aliases": [
+            "screenings",
+            "stone dust",
+            "rock dust",
+            "quarry dust",
+            "quarry fines",
+            "crusher fines"
+          ]
+        },
+        {
+          "name": "Granular fill",
+          "tier": 2,
+          "aliases": [
+            "granular backfill",
+            "free-draining fill",
+            "free draining backfill",
+            "granular material"
+          ]
+        },
+        {
+          "name": "Lean concrete",
+          "tier": 2,
+          "aliases": [
+            "lean mix",
+            "lean mix concrete",
+            "mass concrete fill"
+          ]
+        },
+        {
+          "name": "Lime-treated soil",
+          "tier": 3,
+          "aliases": [
+            "lime stabilized soil",
+            "lime treated subgrade",
+            "lime-stabilized subgrade",
+            "lime-modified soil"
+          ]
+        },
+        {
+          "name": "Cement-treated base",
+          "tier": 3,
+          "aliases": [
+            "CTB",
+            "soil cement",
+            "cement treated soil",
+            "cement stabilized base",
+            "cement-modified soil"
+          ]
+        },
+        {
+          "name": "Geofoam",
+          "tier": 3,
+          "aliases": [
+            "EPS geofoam",
+            "EPS",
+            "expanded polystyrene",
+            "EPS blocks",
+            "foam blocks"
+          ]
+        },
+        {
+          "name": "Lightweight aggregate",
+          "tier": 3,
+          "aliases": [
+            "expanded shale",
+            "expanded clay",
+            "expanded slate",
+            "LWA",
+            "lightweight fill"
+          ]
+        },
+        {
+          "name": "Fly ash",
+          "tier": 3,
+          "aliases": [
+            "coal fly ash"
+          ]
+        },
+        {
+          "name": "Bottom ash",
+          "tier": 3,
+          "aliases": [
+            "boiler ash"
+          ]
+        },
+        {
+          "name": "Slag",
+          "tier": 3,
+          "aliases": [
+            "blast furnace slag",
+            "steel slag",
+            "iron slag"
+          ]
+        },
+        {
+          "name": "Tire shreds",
+          "tier": 3,
+          "aliases": [
+            "tire derived aggregate",
+            "TDA",
+            "shredded tires",
+            "tire chips"
+          ]
+        },
+        {
+          "name": "Recycled asphalt",
+          "tier": 3,
+          "aliases": [
+            "RAP",
+            "reclaimed asphalt pavement",
+            "asphalt millings",
+            "millings",
+            "recycled asphalt pavement"
+          ]
+        },
+        {
+          "name": "Dredged material",
+          "tier": 3,
+          "aliases": [
+            "dredge spoil",
+            "dredged sand"
+          ]
+        },
+        {
+          "name": "Bedding sand",
+          "tier": 3,
+          "aliases": [
+            "concrete sand",
+            "pipe bedding sand"
+          ]
+        },
+        {
+          "name": "Cellular concrete",
+          "tier": 3,
+          "aliases": [
+            "foamed concrete",
+            "foam concrete",
+            "low density cellular concrete",
+            "LDCC",
+            "lightweight cellular concrete"
+          ]
+        },
+        {
+          "name": "Decomposed granite",
+          "tier": 3,
+          "aliases": [
+            "DG",
+            "granite fines"
+          ]
+        },
+        {
+          "name": "Crushed glass",
+          "tier": 4,
+          "aliases": [
+            "recycled glass",
+            "glass cullet",
+            "cullet"
+          ]
+        },
+        {
+          "name": "Foamed glass aggregate",
+          "tier": 4,
+          "aliases": [
+            "foam glass",
+            "FGA",
+            "cellular glass aggregate"
+          ]
+        },
+        {
+          "name": "Pumice",
+          "tier": 4,
+          "aliases": [
+            "pumice fill"
+          ]
+        },
+        {
+          "name": "Hydraulic fill",
+          "tier": 4,
+          "aliases": [
+            "pumped sand",
+            "dredged fill"
+          ]
+        },
+        {
+          "name": "Shell",
+          "tier": 4,
+          "aliases": [
+            "oyster shell",
+            "shell fill",
+            "crushed shell",
+            "shell rock"
+          ]
+        },
+        {
+          "name": "Wood chips",
+          "tier": 4,
+          "aliases": [
+            "wood fiber",
+            "sawdust",
+            "wood chip fill"
+          ],
+          "note": "Lightweight fill over soft ground; FHWA lists wood fiber as a lightweight fill."
+        },
+        {
+          "name": "Caliche",
+          "tier": 4,
+          "aliases": [
+            "caliche base"
+          ]
+        },
+        {
+          "name": "Limerock",
+          "tier": 4,
+          "aliases": [
+            "limerock base"
+          ],
+          "note": "Crushed limestone base widely used in Florida."
+        },
+        {
+          "name": "Quarry spalls",
+          "tier": 4,
+          "aliases": [
+            "spalls",
+            "rock spalls"
+          ]
+        },
+        {
+          "name": "Cinders",
+          "tier": 5,
+          "aliases": [
+            "cinder fill",
+            "clinker"
+          ]
+        },
+        {
+          "name": "Crushed brick",
+          "tier": 5,
+          "aliases": [
+            "recycled brick",
+            "brick rubble"
+          ]
+        },
+        {
+          "name": "Mine waste rock",
+          "tier": 5,
+          "aliases": [
+            "mine spoil",
+            "waste rock"
+          ]
+        },
+        {
+          "name": "Crushed coral",
+          "tier": 5,
+          "aliases": [
+            "coral fill",
+            "coral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-projects-needing-geotech",
+      "topic": "geotechnical",
+      "text": "Name a project that needs a geotechnical investigation before it is designed",
+      "difficulty": "intro",
+      "fe": [
+        "geotechnical"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "Building",
+          "tier": 0,
+          "aliases": [
+            "office building",
+            "commercial building",
+            "new building"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "tier": 0,
+          "aliases": [
+            "overpass",
+            "highway bridge"
+          ]
+        },
+        {
+          "name": "Dam",
+          "tier": 0,
+          "aliases": [
+            "earth dam",
+            "concrete dam"
+          ]
+        },
+        {
+          "name": "Road",
+          "tier": 0,
+          "aliases": [
+            "highway",
+            "roadway",
+            "freeway",
+            "interstate"
+          ]
+        },
+        {
+          "name": "Tunnel",
+          "tier": 0
+        },
+        {
+          "name": "Skyscraper",
+          "tier": 1,
+          "aliases": [
+            "high-rise",
+            "tall building",
+            "tower"
+          ]
+        },
+        {
+          "name": "House",
+          "tier": 1,
+          "aliases": [
+            "home",
+            "residence",
+            "single-family home",
+            "residential building"
+          ]
+        },
+        {
+          "name": "Retaining wall",
+          "tier": 1,
+          "aliases": [
+            "MSE wall"
+          ]
+        },
+        {
+          "name": "Levee",
+          "tier": 1,
+          "aliases": [
+            "dike"
+          ]
+        },
+        {
+          "name": "Parking garage",
+          "tier": 1,
+          "aliases": [
+            "parking structure",
+            "parking deck"
+          ]
+        },
+        {
+          "name": "Landfill",
+          "tier": 1,
+          "aliases": [
+            "sanitary landfill"
+          ]
+        },
+        {
+          "name": "Pipeline",
+          "tier": 1,
+          "aliases": [
+            "gas pipeline",
+            "oil pipeline"
+          ]
+        },
+        {
+          "name": "Wind turbine",
+          "tier": 1,
+          "aliases": [
+            "wind farm"
+          ]
+        },
+        {
+          "name": "Airport runway",
+          "tier": 1,
+          "aliases": [
+            "runway",
+            "airport",
+            "airfield",
+            "taxiway"
+          ]
+        },
+        {
+          "name": "School",
+          "tier": 2,
+          "aliases": [
+            "university building"
+          ]
+        },
+        {
+          "name": "Hospital",
+          "tier": 2,
+          "aliases": [
+            "medical center"
+          ]
+        },
+        {
+          "name": "Warehouse",
+          "tier": 2,
+          "aliases": [
+            "distribution center",
+            "industrial building",
+            "factory"
+          ]
+        },
+        {
+          "name": "Apartment complex",
+          "tier": 2,
+          "aliases": [
+            "apartments",
+            "apartment building",
+            "condos"
+          ]
+        },
+        {
+          "name": "Cell tower",
+          "tier": 2,
+          "aliases": [
+            "communication tower",
+            "telecom tower",
+            "radio tower",
+            "monopole"
+          ]
+        },
+        {
+          "name": "Transmission line",
+          "tier": 2,
+          "aliases": [
+            "transmission tower",
+            "power line",
+            "electrical tower",
+            "power pole"
+          ]
+        },
+        {
+          "name": "Solar farm",
+          "tier": 2,
+          "aliases": [
+            "solar array",
+            "solar plant",
+            "solar field"
+          ]
+        },
+        {
+          "name": "Water tank",
+          "tier": 2,
+          "aliases": [
+            "water tower",
+            "storage tank",
+            "elevated tank",
+            "tank"
+          ]
+        },
+        {
+          "name": "Parking lot",
+          "tier": 2,
+          "aliases": [
+            "pavement",
+            "paved lot"
+          ]
+        },
+        {
+          "name": "Stadium",
+          "tier": 2,
+          "aliases": [
+            "arena",
+            "sports complex"
+          ]
+        },
+        {
+          "name": "Railroad",
+          "tier": 2,
+          "aliases": [
+            "rail line",
+            "railway",
+            "train tracks",
+            "light rail"
+          ]
+        },
+        {
+          "name": "Subway",
+          "tier": 2,
+          "aliases": [
+            "metro",
+            "subway station"
+          ]
+        },
+        {
+          "name": "Sewer line",
+          "tier": 2,
+          "aliases": [
+            "sewer",
+            "utility line",
+            "water main",
+            "storm sewer"
+          ]
+        },
+        {
+          "name": "Pump station",
+          "tier": 2,
+          "aliases": [
+            "lift station",
+            "pumping station"
+          ]
+        },
+        {
+          "name": "Treatment plant",
+          "tier": 2,
+          "aliases": [
+            "water treatment plant",
+            "wastewater treatment plant",
+            "WWTP",
+            "WTP"
+          ]
+        },
+        {
+          "name": "Power plant",
+          "tier": 2,
+          "aliases": [
+            "power station",
+            "generating station"
+          ]
+        },
+        {
+          "name": "Embankment",
+          "tier": 2,
+          "aliases": [
+            "highway embankment",
+            "fill embankment",
+            "road embankment"
+          ]
+        },
+        {
+          "name": "Culvert",
+          "tier": 2,
+          "aliases": [
+            "box culvert"
+          ]
+        },
+        {
+          "name": "Detention pond",
+          "tier": 2,
+          "aliases": [
+            "stormwater pond",
+            "retention pond",
+            "basin"
+          ]
+        },
+        {
+          "name": "Sound wall",
+          "tier": 3,
+          "aliases": [
+            "noise wall",
+            "noise barrier"
+          ]
+        },
+        {
+          "name": "Sign structure",
+          "tier": 3,
+          "aliases": [
+            "overhead sign",
+            "highway sign",
+            "sign bridge",
+            "billboard"
+          ]
+        },
+        {
+          "name": "High-mast light pole",
+          "tier": 3,
+          "aliases": [
+            "light pole",
+            "high mast lighting",
+            "light standard"
+          ]
+        },
+        {
+          "name": "Nuclear power plant",
+          "tier": 3,
+          "aliases": [
+            "nuclear plant",
+            "nuclear reactor"
+          ]
+        },
+        {
+          "name": "Port",
+          "tier": 3,
+          "aliases": [
+            "pier",
+            "wharf",
+            "marine terminal",
+            "dock",
+            "harbor"
+          ]
+        },
+        {
+          "name": "Seawall",
+          "tier": 3,
+          "aliases": [
+            "bulkhead"
+          ]
+        },
+        {
+          "name": "Offshore wind farm",
+          "tier": 3,
+          "aliases": [
+            "offshore wind",
+            "offshore wind turbine"
+          ]
+        },
+        {
+          "name": "Offshore platform",
+          "tier": 3,
+          "aliases": [
+            "oil platform",
+            "oil rig",
+            "drilling platform"
+          ]
+        },
+        {
+          "name": "Data center",
+          "tier": 3
+        },
+        {
+          "name": "Swimming pool",
+          "tier": 3,
+          "aliases": [
+            "pool",
+            "in-ground pool"
+          ]
+        },
+        {
+          "name": "Grain silo",
+          "tier": 3,
+          "aliases": [
+            "silo",
+            "grain elevator"
+          ]
+        },
+        {
+          "name": "Canal",
+          "tier": 3,
+          "aliases": [
+            "irrigation canal"
+          ]
+        },
+        {
+          "name": "Mine",
+          "tier": 3,
+          "aliases": [
+            "open pit mine",
+            "quarry"
+          ]
+        },
+        {
+          "name": "Tailings dam",
+          "tier": 4,
+          "aliases": [
+            "tailings storage facility",
+            "tailings impoundment"
+          ]
+        },
+        {
+          "name": "LNG tank",
+          "tier": 4,
+          "aliases": [
+            "LNG storage tank",
+            "liquefied natural gas tank",
+            "LNG"
+          ]
+        },
+        {
+          "name": "Navigation lock",
+          "tier": 4,
+          "aliases": [
+            "lock and dam",
+            "lock"
+          ]
+        },
+        {
+          "name": "Rocket launch pad",
+          "tier": 4,
+          "aliases": [
+            "launch pad",
+            "launch complex"
+          ]
+        },
+        {
+          "name": "Geothermal plant",
+          "tier": 4,
+          "aliases": [
+            "geothermal power plant"
+          ]
+        },
+        {
+          "name": "Ski lift",
+          "tier": 5,
+          "aliases": [
+            "chairlift",
+            "gondola"
+          ]
+        },
+        {
+          "name": "Radio telescope",
+          "tier": 5,
+          "aliases": [
+            "telescope",
+            "observatory"
+          ]
+        },
+        {
+          "name": "Particle accelerator",
+          "tier": 5,
+          "aliases": [
+            "collider",
+            "synchrotron"
+          ]
+        },
+        {
+          "name": "Nuclear waste repository",
+          "tier": 5,
+          "aliases": [
+            "waste repository",
+            "geologic repository"
+          ]
+        },
+        {
+          "name": "Hotel",
+          "tier": 2,
+          "aliases": [
+            "resort"
+          ]
+        },
+        {
+          "name": "Shopping mall",
+          "tier": 2,
+          "aliases": [
+            "mall",
+            "shopping center",
+            "retail center"
+          ]
+        },
+        {
+          "name": "Church",
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "geo-difficult-site-conditions",
+      "topic": "geotechnical",
+      "text": "Name a site condition that makes a project harder or more expensive to build",
+      "difficulty": "fe",
+      "fe": [
+        "geotechnical",
+        "construction"
+      ],
+      "addedOn": "2026-12-20",
+      "answers": [
+        {
+          "name": "High groundwater",
+          "tier": 0,
+          "aliases": [
+            "high water table",
+            "shallow groundwater",
+            "groundwater",
+            "shallow water table"
+          ]
+        },
+        {
+          "name": "Shallow rock",
+          "tier": 0,
+          "aliases": [
+            "rock",
+            "shallow bedrock",
+            "bedrock",
+            "ledge",
+            "hard rock"
+          ]
+        },
+        {
+          "name": "Expansive clay",
+          "tier": 0,
+          "aliases": [
+            "expansive soil",
+            "swelling clay",
+            "shrink-swell soil"
+          ]
+        },
+        {
+          "name": "Steep slopes",
+          "tier": 0,
+          "aliases": [
+            "steep terrain",
+            "hillside",
+            "sloping site"
+          ]
+        },
+        {
+          "name": "Soft clay",
+          "tier": 1,
+          "aliases": [
+            "soft soil",
+            "weak soil",
+            "soft ground"
+          ]
+        },
+        {
+          "name": "Uncontrolled fill",
+          "tier": 1,
+          "aliases": [
+            "fill",
+            "undocumented fill",
+            "old fill",
+            "existing fill",
+            "unsuitable fill"
+          ]
+        },
+        {
+          "name": "Contaminated soil",
+          "tier": 1,
+          "aliases": [
+            "contamination",
+            "brownfield",
+            "hazardous waste",
+            "contaminated groundwater"
+          ]
+        },
+        {
+          "name": "Sinkholes",
+          "tier": 1,
+          "aliases": [
+            "karst",
+            "karst terrain"
+          ]
+        },
+        {
+          "name": "Wetlands",
+          "tier": 1,
+          "aliases": [
+            "marsh",
+            "swamp"
+          ]
+        },
+        {
+          "name": "Floodplain",
+          "tier": 1,
+          "aliases": [
+            "flood zone",
+            "flooding",
+            "flood hazard"
+          ]
+        },
+        {
+          "name": "Boulders",
+          "tier": 1,
+          "aliases": [
+            "cobbles and boulders",
+            "cobbles"
+          ]
+        },
+        {
+          "name": "Landslide",
+          "tier": 1,
+          "aliases": [
+            "unstable slope",
+            "slope instability",
+            "landslide area"
+          ]
+        },
+        {
+          "name": "Peat",
+          "tier": 1,
+          "aliases": [
+            "organic soil",
+            "muck",
+            "organics",
+            "peat bog"
+          ]
+        },
+        {
+          "name": "Liquefiable soil",
+          "tier": 2,
+          "aliases": [
+            "liquefaction",
+            "liquefaction potential",
+            "liquefiable sand"
+          ]
+        },
+        {
+          "name": "Collapsible soil",
+          "tier": 2,
+          "aliases": [
+            "loess",
+            "hydrocollapse"
+          ]
+        },
+        {
+          "name": "Running sand",
+          "tier": 2,
+          "aliases": [
+            "loose sand",
+            "flowing sand",
+            "quicksand",
+            "caving soil"
+          ]
+        },
+        {
+          "name": "Active fault",
+          "tier": 2,
+          "aliases": [
+            "fault",
+            "fault zone",
+            "fault rupture"
+          ]
+        },
+        {
+          "name": "Underground utilities",
+          "tier": 2,
+          "aliases": [
+            "buried utilities",
+            "utilities",
+            "utility conflicts",
+            "existing utilities"
+          ]
+        },
+        {
+          "name": "Deep frost",
+          "tier": 2,
+          "aliases": [
+            "frost",
+            "frost depth",
+            "frost-susceptible soil",
+            "frost heave"
+          ]
+        },
+        {
+          "name": "Permafrost",
+          "tier": 2,
+          "aliases": [
+            "frozen ground",
+            "frozen soil"
+          ]
+        },
+        {
+          "name": "Buried obstructions",
+          "tier": 2,
+          "aliases": [
+            "obstructions",
+            "old foundations",
+            "buried debris"
+          ]
+        },
+        {
+          "name": "Abandoned mines",
+          "tier": 2,
+          "aliases": [
+            "mine workings",
+            "old mines",
+            "mine subsidence",
+            "undermined ground"
+          ]
+        },
+        {
+          "name": "Limited access",
+          "tier": 2,
+          "aliases": [
+            "tight site",
+            "small site",
+            "urban site",
+            "limited laydown",
+            "no laydown area",
+            "congested site"
+          ]
+        },
+        {
+          "name": "Adjacent buildings",
+          "tier": 2,
+          "aliases": [
+            "neighboring buildings",
+            "adjacent structures",
+            "neighbors",
+            "existing structures"
+          ]
+        },
+        {
+          "name": "Corrosive soil",
+          "tier": 2,
+          "aliases": [
+            "corrosivity",
+            "sulfates",
+            "high sulfates",
+            "chlorides"
+          ]
+        },
+        {
+          "name": "Endangered species",
+          "tier": 2,
+          "aliases": [
+            "protected species",
+            "threatened species",
+            "habitat"
+          ]
+        },
+        {
+          "name": "Archaeological site",
+          "tier": 2,
+          "aliases": [
+            "cultural resources",
+            "artifacts",
+            "burial ground",
+            "historic artifacts",
+            "archaeology",
+            "archeology"
+          ]
+        },
+        {
+          "name": "High seismicity",
+          "tier": 2,
+          "aliases": [
+            "seismic zone",
+            "earthquake zone",
+            "high seismic area"
+          ]
+        },
+        {
+          "name": "Tidal influence",
+          "tier": 3,
+          "aliases": [
+            "tides",
+            "tidal site",
+            "tidal water"
+          ]
+        },
+        {
+          "name": "Artesian pressure",
+          "tier": 3,
+          "aliases": [
+            "artesian water",
+            "artesian conditions",
+            "flowing artesian"
+          ]
+        },
+        {
+          "name": "Sensitive clay",
+          "tier": 3,
+          "aliases": [
+            "quick clay",
+            "sensitive soil"
+          ]
+        },
+        {
+          "name": "Dispersive clay",
+          "tier": 3,
+          "aliases": [
+            "dispersive soil"
+          ]
+        },
+        {
+          "name": "Methane",
+          "tier": 3,
+          "aliases": [
+            "landfill gas",
+            "soil gas",
+            "methane gas"
+          ]
+        },
+        {
+          "name": "Radon",
+          "tier": 3,
+          "aliases": [
+            "radon gas"
+          ]
+        },
+        {
+          "name": "Hardpan",
+          "tier": 3,
+          "aliases": [
+            "caliche",
+            "cemented soil",
+            "cemented layer"
+          ]
+        },
+        {
+          "name": "Perched water",
+          "tier": 3,
+          "aliases": [
+            "perched groundwater",
+            "perched water table"
+          ]
+        },
+        {
+          "name": "Variable rock surface",
+          "tier": 3,
+          "aliases": [
+            "pinnacled rock",
+            "rock pinnacles",
+            "pinnacles",
+            "irregular bedrock"
+          ]
+        },
+        {
+          "name": "Unexploded ordnance",
+          "tier": 3,
+          "aliases": [
+            "UXO",
+            "old munitions"
+          ]
+        },
+        {
+          "name": "Overhead power lines",
+          "tier": 3,
+          "aliases": [
+            "power lines",
+            "overhead lines"
+          ]
+        },
+        {
+          "name": "Noise restrictions",
+          "tier": 3,
+          "aliases": [
+            "noise ordinance",
+            "work hour limits",
+            "work hours"
+          ]
+        },
+        {
+          "name": "Historic structures",
+          "tier": 3,
+          "aliases": [
+            "historic buildings",
+            "vibration-sensitive buildings",
+            "landmarks"
+          ]
+        },
+        {
+          "name": "Scour",
+          "tier": 3,
+          "aliases": [
+            "river scour",
+            "stream scour"
+          ]
+        },
+        {
+          "name": "Land subsidence",
+          "tier": 3,
+          "aliases": [
+            "subsidence",
+            "ground subsidence"
+          ]
+        },
+        {
+          "name": "Glacial till",
+          "tier": 3,
+          "aliases": [
+            "till",
+            "boulder clay",
+            "dense till"
+          ]
+        },
+        {
+          "name": "Weathered rock",
+          "tier": 3,
+          "aliases": [
+            "highly weathered rock",
+            "saprolite"
+          ]
+        },
+        {
+          "name": "Swelling shale",
+          "tier": 4,
+          "aliases": [
+            "expansive shale",
+            "clay shale"
+          ]
+        },
+        {
+          "name": "Pyritic shale",
+          "tier": 4,
+          "aliases": [
+            "pyrite",
+            "pyritic rock",
+            "sulfide-bearing rock"
+          ],
+          "note": "Pyrite oxidizes, forms gypsum and can heave slabs."
+        },
+        {
+          "name": "Gypsum",
+          "tier": 4,
+          "aliases": [
+            "gypsiferous soil",
+            "soluble rock",
+            "evaporites"
+          ]
+        },
+        {
+          "name": "Bay mud",
+          "tier": 4,
+          "aliases": [
+            "soft marine clay",
+            "marine clay"
+          ]
+        },
+        {
+          "name": "Existing tunnel below",
+          "tier": 4,
+          "aliases": [
+            "subway below",
+            "tunnel below",
+            "subway tunnel",
+            "existing tunnel"
+          ]
+        },
+        {
+          "name": "Salt water",
+          "tier": 4,
+          "aliases": [
+            "saline groundwater",
+            "brackish water",
+            "seawater"
+          ]
+        },
+        {
+          "name": "Acid sulfate soil",
+          "tier": 5,
+          "aliases": [
+            "cat clay"
+          ],
+          "note": "Iron sulfide soils that turn strongly acidic when drained or excavated."
+        },
+        {
+          "name": "Sabkha",
+          "tier": 5,
+          "aliases": [
+            "salt flat soil",
+            "coastal sabkha"
+          ]
+        },
+        {
+          "name": "Lahar zone",
+          "tier": 5,
+          "aliases": [
+            "lahar",
+            "volcanic mudflow hazard"
+          ]
+        },
+        {
+          "name": "Severe weather",
+          "tier": 1,
+          "aliases": [
+            "weather",
+            "bad weather",
+            "rain",
+            "snow",
+            "cold weather",
+            "extreme heat",
+            "wet weather"
+          ]
+        },
+        {
+          "name": "Heavy traffic",
+          "tier": 2,
+          "aliases": [
+            "traffic",
+            "traffic control",
+            "busy road"
           ]
         }
       ]
