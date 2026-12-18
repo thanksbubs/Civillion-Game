@@ -82,3 +82,14 @@ Flagged items checked and kept: ASCE 7-16 Ch. 3 dead load (built-in partitions a
 - `des-rebar-detailing-term`: 0 / 0 / 4 added (Temperature and shrinkage reinforcement T2, Welded wire reinforcement T2, Galvanized bars T4, Stainless steel bars T4).
 - `des-steel-connection-part`: 0 / 0 / 2 added (Self-drilling screw T3, Post-installed anchor T3); alias "tab" on Shear tab.
 - `des-structural-drawing-abbreviation`: 0 / 0 / 14 added (K, FDN T2; B.O., EA, MTL, WD, PC, WF, GR, SMF T3; ABV, BLW, SCBF, BRBF T4).
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE review of the 4 round-2 draft prompts in `content/drafts/structural-design.json`; 10-43 typical and wrong inputs per prompt spot-checked with content:try.
+- `des-something-engineer-designs`: 0 cuts / 0 retiers / 0 added. Kept "Aquarium" (large acrylic tanks and their supports are engineered) and "Tree house" (permitted tree houses need engineered attachments and platforms) at T4.
+- `des-structural-material`: 0 cuts / 0 retiers / 0 added. Cut alias "plastic" on FRP (unreinforced plastic is not a structural material; "fiber reinforced plastic" stays). Kept "paper"/"cardboard" on Paper tubes (Shigeru Ban; the name partial-matches "paper" anyway).
+- `des-structural-drawing-item`: 0 cuts / 0 retiers / 0 added.
+- `des-number-by-heart`: 0 cuts / 0 retiers / 0 added; cut vague alias "reaction" on wL/2. Code values checked:
+  - OSHA 1926.755(a)(1) 4 anchor rods per column and 1926.756(a)(1) at least two bolts per connection before releasing the hoisting line: confirmed on osha.gov.
+  - AISC 360 E3 (4.71√(E/Fy) boundary, Fcr = 0.877Fe) and E2 user note (Lc/r preferably ≤ 200): aisc.org was not reachable from this session; confirmed from knowledge plus secondary course notes (Purdue CE 470). Fillet weld 1.392 / 0.928 kips/in per sixteenth recomputed: 0.60 × 70 × 0.707/16 = 1.856; × φ 0.75 = 1.392; ÷ Ω 2.00 = 0.928.
+  - ACI 318-19 values (cover 3/4, 1-1/2, 3 in; φ 0.9/0.75/0.65; 0.003; εty + 0.003; 0.0018; 57,000√f'c; 7.5√f'c; 2√f'c, 4√f'c; √f'c ≤ 100 psi; 2500 psi minimum), IBC Table 1604.3 (L/360, L/240, L/180), ASCE 7 (40/50/20/100 psf, 15 psf partitions, 0.9D + 1.0W, 0.6D + 0.6W, 0.020hsx) checked from knowledge of the current editions; concrete.org and asce.org were not fetched. Nothing cut.
+- Owner, at merge: cut "Paper tubes" from des-structural-material. A bare "paper" scored it at T5, which rewards a guess more than knowledge of Shigeru Ban's paper-tube buildings.

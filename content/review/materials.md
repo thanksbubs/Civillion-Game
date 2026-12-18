@@ -86,3 +86,14 @@ Skeptical-PE review of the 7 draft prompts in `content/drafts/materials.json`; s
 - `mat-testing-lab-equipment`: 0 cuts / 0 retiers / 8 added (Tape measure T2 for slump, Stopwatch T3, Graduated cylinder T3, Hot plate T3 per C566, Wheelbarrow T3 per C172, Sand cone T3, Beaker T4, Flow cone T4 per C939); alias "forney" on Compression testing machine.
 - `mat-glass-glazing-type`: 0 cuts / 0 retiers / 1 added (Single glazing T2); alias "opaque glass" on Spandrel glass.
 - `mat-building-material-physical-property`: 0 cuts / 0 retiers / 0 added. Checked: vapor retarder classes (I ≤0.1, II ≤1.0, III ≤10 perm), 1.5 in./hr nominal char rate (NDS), E648 critical radiant flux. Bare "density" left unscored (not a thermal/moisture/fire/acoustic property as such).
+
+## New prompts review, round 2 (2026-12-18)
+Skeptical-PE review of the 4 round-2 draft prompts in `content/drafts/materials.json`; 10-26 typical, misspelled and wrong inputs per prompt spot-checked with content:try.
+- `mat-made-of-concrete`: 0 cuts / 0 retiers / 1 added (Concrete high-rise T2: "skyscraper", "high-rise" scored nothing). Dropped redundant aliases "parking lots", "benches".
+- `mat-made-of-steel-iron`: 0 cuts / 0 retiers / 0 added; alias "pan" on Cast iron skillet.
+- `mat-material-enemy`: 0 cuts / 0 retiers / 0 added. Bare "rust"/"corrosion" stay vague (they are the damage the prompt names, not the cause).
+- `mat-waterproofing-sealing`: 2 cuts / 0 retiers / 0 added.
+  - Cut "Exterior paint": ordinary paint is a finish, not a waterproofing or sealing product; the valid case is covered by Elastomeric coating.
+  - Cut "Linseed oil" (with "tung oil", "oil finish"): a wood finish with weak, short-lived water repellency; not something used to waterproof a building today; its real role (glazing putty) is under Window sealant.
+  - Kept "Roof shingles" (T2): shingles are the roof's water-shedding covering; added a note saying so.
+  - Building paper: cut alias "kraft paper" (plain kraft is not water-resistive; asphalt-saturated kraft stays). Kept "paper": the trade calls it that ("two layers of paper" under stucco), and the core matcher maps bare "paper" there anyway.
