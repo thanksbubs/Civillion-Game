@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { Link } from "react-router-dom";
 import { dailyNumber, dateKey, msUntilNextDay } from "../../engine/dates.ts";
 import { FE_SPEC_LABEL } from "../../engine/fe.ts";
@@ -18,6 +18,8 @@ const hms = (ms: number) =>
     .join(":");
 
 export function Home() {
+  const daily = useRef<HTMLDivElement>(null);
+  const dailyBottom = useBottom(daily);
   const now = useNow(1000);
   const today = dateKey(now);
   const no = dailyNumber(today, DAILY_EPOCH);
@@ -43,8 +45,8 @@ export function Home() {
   return (
     <div className="home">
       <section className="home-stage" aria-labelledby="home-h">
-        <HomeScene ft={siteFt} done={!!played} />
-        <div className="home-daily">
+        <HomeScene ft={siteFt} done={!!played} inset={dailyBottom} />
+        <div className="home-daily" ref={daily}>
           <p className="home-kicker">{started ? `Daily #${no} · ${nice}` : `Daily #1 opens ${DAILY_EPOCH}`}</p>
           <h1 id="home-h" className="home-title">
             Name the answer nobody else thinks of.
@@ -56,8 +58,8 @@ export function Home() {
             </p>
           ) : (
             <p className="home-sub">
-              Seven prompts, 25 seconds each. Common answers lay a floor; deep cuts top out a skyscraper. One attempt,
-              the same prompts for everyone, new at midnight Eastern.
+              Seven prompts, 25 seconds each. Common answers lay a floor; deep cuts top out a skyscraper.{" "}
+              <span className="home-sub-more">One attempt, the same prompts for everyone, new at midnight Eastern.</span>
             </p>
           )}
           <div className="home-actions">
@@ -141,14 +143,30 @@ export function Home() {
   );
 }
 
-function HomeScene({ ft, done }: { ft: number; done: boolean }) {
+/** The stage behind the daily panel. Below 900 px the panel sits on top, so the tower is drawn under it (`inset`). */
+function HomeScene({ ft, done, inset }: { ft: number; done: boolean; inset: number }) {
   const box = useRef<HTMLDivElement>(null);
   const size = useSize(box);
   const wide = size.w >= 900;
-  const layout = useSceneLayout(size, ft, MILESTONES, done ? "done" : "build", 24, wide ? 0.68 : 0.5);
+  const layout = useSceneLayout(size, ft, MILESTONES, done ? "done" : "build", wide ? 24 : inset + 40, wide ? 0.68 : 0.5);
   return (
     <div className="home-scene" ref={box}>
       <Scene layout={layout} milestones={MILESTONES} mode={done ? "done" : "build"} datums={false} />
     </div>
   );
+}
+
+/** Where an element's bottom edge sits inside its offset parent, kept current as it resizes. */
+function useBottom(ref: RefObject<HTMLElement | null>): number {
+  const [bottom, setBottom] = useState(0);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const measure = () => setBottom(el.offsetTop + el.offsetHeight);
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
+  return bottom;
 }

@@ -5,7 +5,8 @@ import { topicInfo } from "../../engine/topics.ts";
 import { Pips } from "../components/Pips.tsx";
 import { Timer } from "../components/Timer.tsx";
 import { TierBadge } from "../components/TierBadge.tsx";
-import { Scene, useSceneLayout, useSize, type SceneMode } from "../components/Scene.tsx";
+import { FLOOR_FT, Scene, useSceneLayout, useSize, type SceneMode } from "../components/Scene.tsx";
+import { playBuild, playMilestone } from "../lib/sound.ts";
 import { useNow } from "../hooks/useNow.ts";
 import { useRound, type Outcome } from "../hooks/useRound.ts";
 import { MILESTONES } from "../lib/content.ts";
@@ -92,6 +93,19 @@ export function RoundScreen({
   useEffect(() => {
     if (r.status === "revealing") nextBtn.current?.focus();
   }, [r.status]);
+  // Sound (off unless turned on in Settings; useRound plays the tier chime): floors clanking up, a chime
+  // when the tower passes a landmark.
+  const revealed = r.status === "revealing" ? r.idx : -1;
+  useEffect(() => {
+    if (revealed < 0) return;
+    const tier = r.outcomes[revealed]?.tier;
+    if (tier == null) return;
+    const gained = feetFor(pointsFor(tier));
+    playBuild(gained / FLOOR_FT);
+    if (MILESTONES.some((m) => m.ft > towerFt - gained && m.ft <= towerFt)) playMilestone();
+    // only when a prompt is revealed
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [revealed]);
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault();

@@ -1,3 +1,4 @@
+import { PageStage } from "../components/PageStage.tsx";
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { addDays, dailyNumber, dateKey, isDateKey } from "../../engine/dates.ts";
@@ -40,13 +41,14 @@ function friendly(e: unknown): string {
 export function Leaderboards() {
   if (!BACKEND_ENABLED)
     return (
-      <div className="card center stack narrow">
-        <h1>Leaderboards</h1>
-        <p className="muted">This copy of Civillion runs offline only, so there are no shared leaderboards.</p>
-        <Link className="btn btn-primary" to="/">
-          Back home
-        </Link>
-      </div>
+      <PageStage title="Leaderboards" narrow>
+        <div className="card center stack">
+          <p className="muted">This copy of Civillion runs offline only, so there are no shared leaderboards.</p>
+          <Link className="btn btn-primary" to="/">
+            Back home
+          </Link>
+        </div>
+      </PageStage>
     );
   return <LeaderboardsOnline />;
 }
@@ -111,169 +113,170 @@ function LeaderboardsOnline() {
   const guest = !user || user.anonymous;
 
   return (
-    <div className="stack">
-      <h1>Leaderboards</h1>
-      <div className="lb-controls">
-        <label className="lb-scope">
-          <span className="field-label">Showing</span>
-          <select className="input" data-testid="lb-scope" value={scope} onChange={(e) => setScope(e.target.value)}>
-            <option value="">Everyone</option>
-            {groups.map((g) => (
-              <option key={g.id} value={g.id}>
-                {g.name}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
+    <PageStage title="Leaderboards">
+      <div className="stack">
+        <div className="lb-controls">
+          <label className="lb-scope">
+            <span className="field-label">Showing</span>
+            <select className="input" data-testid="lb-scope" value={scope} onChange={(e) => setScope(e.target.value)}>
+              <option value="">Everyone</option>
+              {groups.map((g) => (
+                <option key={g.id} value={g.id}>
+                  {g.name}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
 
-      <Tabs
-        label="Leaderboard"
-        tabs={
-          [
-            ["daily", "Daily"],
-            ["alltime", "All-time"],
-            ["streaks", "Streaks"],
-          ] as const
-        }
-        value={board}
-        onChange={setBoard}
-      >
-        <section className="card stack">
-          <div className="row lb-head">
-            <h2>
-              {board === "daily"
-                ? day === today
-                  ? "Today’s daily"
-                  : `Daily #${dailyNumber(day, DAILY_EPOCH)}`
-                : board === "alltime"
-                  ? "Total height climbed"
-                  : "Daily streaks"}
-              <span className="lb-scope-name">· {scopeName}</span>
-            </h2>
-            {board === "daily" && (
-              <div className="row lb-days">
-                <button
-                  className="btn btn-sm lb-day-btn"
-                  type="button"
-                  onClick={() => setDay(addDays(day, -1))}
-                  disabled={day <= DAILY_EPOCH}
-                  aria-label="Previous day"
-                >
-                  <Icon name="back" size={18} />
-                </button>
-                <input
-                  className="input lb-date"
-                  type="date"
-                  aria-label="Day"
-                  value={day}
-                  min={DAILY_EPOCH}
-                  max={today}
-                  onChange={(e) => isDateKey(e.target.value) && e.target.value <= today && setDay(e.target.value)}
-                />
-                <button
-                  className="btn btn-sm lb-day-btn"
-                  type="button"
-                  onClick={() => setDay(addDays(day, 1))}
-                  disabled={day >= today}
-                  aria-label="Next day"
-                >
-                  <Icon name="arrow" size={18} />
-                </button>
-              </div>
-            )}
-          </div>
-          {error ? (
-            <p role="alert">{error}</p>
-          ) : !rows ? (
-            <p className="muted" aria-live="polite">
-              Loading…
-            </p>
-          ) : !rows.length ? (
-            <p className="muted">
-              {board === "daily" && day === today ? "No ranked scores yet today. " : "Nothing here yet. "}
-              {board !== "streaks" && day === today && <Link to="/daily">Play the daily</Link>}
-            </p>
-          ) : (
-            <table className="lb-table" data-testid="lb-table">
-              <thead>
-                <tr>
-                  <th scope="col">#</th>
-                  <th scope="col">Player</th>
-                  {board === "daily" && (
-                    <th scope="col" className="lb-sq-col">
-                      Answers
-                    </th>
-                  )}
-                  {board === "streaks" ? (
-                    <>
-                      <th scope="col" className="num">
-                        Current
-                      </th>
-                      <th scope="col" className="num">
-                        Best
-                      </th>
-                    </>
-                  ) : (
-                    <th scope="col" className="num">
-                      Height
-                    </th>
-                  )}
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((r, i) => (
-                  <tr
-                    key={i}
-                    className={r.is_me ? "me" : undefined}
-                    aria-current={r.is_me ? "true" : undefined}
-                    data-testid={r.is_me ? "lb-me" : "lb-row"}
+        <Tabs
+          label="Leaderboard"
+          tabs={
+            [
+              ["daily", "Daily"],
+              ["alltime", "All-time"],
+              ["streaks", "Streaks"],
+            ] as const
+          }
+          value={board}
+          onChange={setBoard}
+        >
+          <section className="card stack">
+            <div className="row lb-head">
+              <h2>
+                {board === "daily"
+                  ? day === today
+                    ? "Today’s daily"
+                    : `Daily #${dailyNumber(day, DAILY_EPOCH)}`
+                  : board === "alltime"
+                    ? "Total height climbed"
+                    : "Daily streaks"}
+                <span className="lb-scope-name">· {scopeName}</span>
+              </h2>
+              {board === "daily" && (
+                <div className="row lb-days">
+                  <button
+                    className="btn btn-sm lb-day-btn"
+                    type="button"
+                    onClick={() => setDay(addDays(day, -1))}
+                    disabled={day <= DAILY_EPOCH}
+                    aria-label="Previous day"
                   >
-                    <td className="mono">{r.rank}</td>
-                    <th scope="row">
-                      {r.display_name}
-                      {r.is_me && <span className="badge">You</span>}
-                    </th>
+                    <Icon name="back" size={18} />
+                  </button>
+                  <input
+                    className="input lb-date"
+                    type="date"
+                    aria-label="Day"
+                    value={day}
+                    min={DAILY_EPOCH}
+                    max={today}
+                    onChange={(e) => isDateKey(e.target.value) && e.target.value <= today && setDay(e.target.value)}
+                  />
+                  <button
+                    className="btn btn-sm lb-day-btn"
+                    type="button"
+                    onClick={() => setDay(addDays(day, 1))}
+                    disabled={day >= today}
+                    aria-label="Next day"
+                  >
+                    <Icon name="arrow" size={18} />
+                  </button>
+                </div>
+              )}
+            </div>
+            {error ? (
+              <p role="alert">{error}</p>
+            ) : !rows ? (
+              <p className="muted" aria-live="polite">
+                Loading…
+              </p>
+            ) : !rows.length ? (
+              <p className="muted">
+                {board === "daily" && day === today ? "No ranked scores yet today. " : "Nothing here yet. "}
+                {board !== "streaks" && day === today && <Link to="/daily">Play the daily</Link>}
+              </p>
+            ) : (
+              <table className="lb-table" data-testid="lb-table">
+                <thead>
+                  <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Player</th>
                     {board === "daily" && (
-                      <td
-                        className="lb-sq"
-                        aria-label={`${(r.tiers ?? []).filter((t) => t >= 0).length} of ${(r.tiers ?? []).length} answered`}
-                      >
-                        {squares(r.tiers)}
-                      </td>
+                      <th scope="col" className="lb-sq-col">
+                        Answers
+                      </th>
                     )}
-                    {board === "daily" && <td className="num mono">{fmtInt(feetFor(r.points ?? 0))} ft</td>}
-                    {board === "alltime" && (
-                      <td className="num mono">
-                        {fmtInt(feetFor(r.total_points ?? 0))} ft
-                        <span className="muted small">
-                          {" "}
-                          · {r.dailies} {r.dailies === 1 ? "day" : "days"}
-                        </span>
-                      </td>
-                    )}
-                    {board === "streaks" && (
+                    {board === "streaks" ? (
                       <>
-                        <td className="num mono">{r.current_streak}</td>
-                        <td className="num mono">{r.longest_streak}</td>
+                        <th scope="col" className="num">
+                          Current
+                        </th>
+                        <th scope="col" className="num">
+                          Best
+                        </th>
                       </>
+                    ) : (
+                      <th scope="col" className="num">
+                        Height
+                      </th>
                     )}
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-          {guest && (
-            <p className="small muted">
-              {me ? "You’re playing as a guest, so only you see your row. " : "Guests aren’t listed publicly. "}
-              <Link to="/account">Sign in</Link> to appear on the leaderboards and keep your streak on every device.
-            </p>
-          )}
-        </section>
-      </Tabs>
+                </thead>
+                <tbody>
+                  {rows.map((r, i) => (
+                    <tr
+                      key={i}
+                      className={r.is_me ? "me" : undefined}
+                      aria-current={r.is_me ? "true" : undefined}
+                      data-testid={r.is_me ? "lb-me" : "lb-row"}
+                    >
+                      <td className="mono">{r.rank}</td>
+                      <th scope="row">
+                        {r.display_name}
+                        {r.is_me && <span className="badge">You</span>}
+                      </th>
+                      {board === "daily" && (
+                        <td
+                          className="lb-sq"
+                          aria-label={`${(r.tiers ?? []).filter((t) => t >= 0).length} of ${(r.tiers ?? []).length} answered`}
+                        >
+                          {squares(r.tiers)}
+                        </td>
+                      )}
+                      {board === "daily" && <td className="num mono">{fmtInt(feetFor(r.points ?? 0))} ft</td>}
+                      {board === "alltime" && (
+                        <td className="num mono">
+                          {fmtInt(feetFor(r.total_points ?? 0))} ft
+                          <span className="muted small">
+                            {" "}
+                            · {r.dailies} {r.dailies === 1 ? "day" : "days"}
+                          </span>
+                        </td>
+                      )}
+                      {board === "streaks" && (
+                        <>
+                          <td className="num mono">{r.current_streak}</td>
+                          <td className="num mono">{r.longest_streak}</td>
+                        </>
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+            {guest && (
+              <p className="small muted">
+                {me ? "You’re playing as a guest, so only you see your row. " : "Guests aren’t listed publicly. "}
+                <Link to="/account">Sign in</Link> to appear on the leaderboards and keep your streak on every device.
+              </p>
+            )}
+          </section>
+        </Tabs>
 
-      <GroupsCard groups={groups} reload={loadGroups} onPick={(id) => setScope(id)} />
-    </div>
+        <GroupsCard groups={groups} reload={loadGroups} onPick={(id) => setScope(id)} />
+      </div>
+    </PageStage>
   );
 }
 

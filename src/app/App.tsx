@@ -55,7 +55,8 @@ function Layout() {
   }, []);
   const { pathname } = useLocation();
   const playing = /^\/(daily|practice|fe)$/.test(pathname);
-  const fullBleed = playing || pathname === "/" || pathname.startsWith("/results/");
+  const staged = ["/stats", "/settings", "/account", "/leaderboards"].includes(pathname);
+  const fullBleed = playing || staged || pathname === "/" || pathname.startsWith("/results/");
   useEffect(() => {
     window.scrollTo(0, 0);
     if (!playing) document.getElementById("main")?.focus({ preventScroll: true });

@@ -564,7 +564,7 @@ select.input {
   gap: var(--s2);
   padding: var(--s1) var(--s2);
   border-radius: var(--r1);
-  background: var(--tc);
+  background: var(--tb, var(--tc));
   color: var(--tci);
   font-size: var(--fs-1);
   font-weight: 700;
@@ -581,14 +581,17 @@ select.input {
 }
 .tier-2 {
   --tc: var(--t2);
+  --tb: var(--t2-badge);
   --tci: var(--t2-ink);
 }
 .tier-3 {
   --tc: var(--t3);
+  --tb: var(--t3-badge);
   --tci: var(--t3-ink);
 }
 .tier-4 {
   --tc: var(--t4);
+  --tb: var(--t4-badge);
   --tci: var(--t4-ink);
 }
 .tier-5 {
@@ -1084,7 +1087,8 @@ main:focus {
   position: relative;
   isolation: isolate;
   display: grid;
-  min-height: 31rem;
+  /* phones: the stage fills the screen under the header, leaving a peek of what follows */
+  min-height: clamp(31rem, 100svh - var(--header-h) - var(--s7), 46rem);
   overflow: hidden;
   background: var(--bg);
 }
@@ -1124,6 +1128,11 @@ main:focus {
 }
 .home-daily p {
   margin: 0;
+}
+@media (max-width: 37.49em) {
+  .home-sub-more {
+    display: none;
+  }
 }
 .home-kicker {
   font-size: var(--fs-2);
@@ -1710,6 +1719,86 @@ main.main-play {
 /* ---------- results ---------- */
 main.main-bleed {
   padding: 0 0 var(--s7);
+}
+
+/* ---------- page banner (Stats, Settings, Account, Leaderboards) ---------- */
+.page-stage {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  height: clamp(10rem, 22vw, 14rem);
+  margin-bottom: var(--s5);
+  overflow: hidden;
+  background: var(--bg);
+}
+/* drawn a little taller than the banner so the ground falls below it and the skyline meets the page */
+.page-stage-scene {
+  position: absolute;
+  inset: 0 0 calc(-1 * var(--s8));
+  pointer-events: none;
+}
+.page-stage-scene .scene {
+  opacity: 0.85;
+}
+/* the city fades into the page, and stays quiet behind the title */
+.page-stage-scene::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 var(--s8);
+  background:
+    linear-gradient(to bottom, transparent 60%, var(--bg)),
+    linear-gradient(to right, color-mix(in srgb, var(--bg) 75%, transparent), transparent 60%);
+}
+.page-stage-text {
+  position: relative;
+  padding-bottom: var(--s3);
+}
+.page-stage h1 {
+  margin: 0;
+}
+.page-lede {
+  margin: var(--s1) 0 0;
+  color: var(--ink-2);
+}
+.study-next {
+  display: grid;
+  justify-items: start;
+  gap: var(--s3);
+}
+.study-next h2,
+.study-next p {
+  margin: 0;
+}
+.study-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  counter-reset: study;
+}
+.study-list li {
+  counter-increment: study;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s1) var(--s3);
+  padding: var(--s2) 0;
+  border-bottom: var(--bw-1) solid var(--rule);
+}
+.study-list li::before {
+  content: counter(study);
+  font-family: var(--font-num);
+  font-weight: 800;
+  color: var(--accent-text);
+  min-width: var(--s4);
+}
+.study-name {
+  font-weight: 700;
+  flex: 1;
+}
+.page-narrow {
+  max-width: calc(var(--measure) + 2 * clamp(var(--s3), 3vw, var(--s5)));
 }
 .results-stage {
   position: relative;

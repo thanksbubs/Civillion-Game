@@ -129,7 +129,8 @@ const Backdrop = memo(function Backdrop({
 }) {
   const r = rng(narrow ? 11 : 5);
   const sunX = w * (narrow ? 0.84 : 0.94);
-  const sunY = groundY * (narrow ? 0.3 : 0.16);
+  // low in the sky, but never clipped by the top of a short scene (page banners)
+  const sunY = Math.max(groundY * (narrow ? 0.3 : 0.16), narrow ? 42 : 58);
   const stars = [];
   for (let i = 0; i < Math.round(w / 9); i++)
     stars.push(

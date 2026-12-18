@@ -13,6 +13,7 @@ import { BACKEND_ENABLED, SITE_URL } from "../lib/config.ts";
 import { MILESTONES, loadPrompts } from "../lib/content.ts";
 import { toReveal, type RevealPrompt } from "../lib/round.ts";
 import { shareOrCopy } from "../lib/share.ts";
+import { playToppingOut } from "../lib/sound.ts";
 import { storedDailyReveal, useReveals } from "../state/reveals.ts";
 import { useStats } from "../state/stats.ts";
 
@@ -29,6 +30,12 @@ export function Results() {
   const wideStage = size.w >= 900;
   const layout = useSceneLayout(size, feetFor(rec?.points ?? 0), MILESTONES, "done", 24, wideStage ? 0.34 : 0.5, true);
   const now = useNow(1000, rec?.mode === "daily");
+
+  // the tower rises from the ground on arrival; the bell rings as the spire goes on (sound is opt-in)
+  const hasTower = (rec?.points ?? 0) > 0;
+  useEffect(() => {
+    if (hasTower) playToppingOut();
+  }, [id, hasTower]);
 
   useEffect(() => {
     if (reveal || !rec) return;

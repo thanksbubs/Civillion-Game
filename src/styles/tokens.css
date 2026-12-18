@@ -161,7 +161,11 @@
   --t4: #6b46e0;
   --t4-ink: #ffffff;
   --t5: #ff6b1a;
-  --t5-ink: #1a0b02;
+  --t5-ink: #000000;
+  /* badge fills where the tier colour itself would fall short of 7:1 with its ink (AAA) */
+  --t2-badge: #3fbf80;
+  --t3-badge: #1d4ea6;
+  --t4-badge: #5634c9;
 
   /* ---------- dusk (default) ---------- */
   --bg: var(--n-900);

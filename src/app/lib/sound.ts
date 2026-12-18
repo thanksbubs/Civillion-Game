@@ -29,6 +29,32 @@ function tone(freq: number, at: number, dur: number, type: OscillatorType = "sin
   o.stop(t + dur + 0.02);
 }
 
+let noiseBuf: AudioBuffer | null = null;
+/** A short filtered noise burst: steel on steel, a bolt gun, a hook settling. */
+function noise(at: number, dur: number, gain: number, freq: number, q = 6) {
+  const c = ac();
+  if (!c) return;
+  if (!noiseBuf) {
+    noiseBuf = c.createBuffer(1, Math.round(c.sampleRate * 0.5), c.sampleRate);
+    const d = noiseBuf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  }
+  const t = c.currentTime + at;
+  const src = c.createBufferSource();
+  src.buffer = noiseBuf;
+  const f = c.createBiquadFilter();
+  f.type = "bandpass";
+  f.frequency.setValueAtTime(freq, t);
+  f.Q.setValueAtTime(q, t);
+  const g = c.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(gain, t + 0.005);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  src.connect(f).connect(g).connect(c.destination);
+  src.start(t);
+  src.stop(t + dur + 0.02);
+}
+
 /** Rising arpeggio: more notes for rarer tiers. */
 export function playTier(tier: number) {
   const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5, 1568];
@@ -45,4 +71,26 @@ export function playLoseLife() {
   tone(392, 0, 0.15, "square", 0.05);
   tone(311, 0.14, 0.15, "square", 0.05);
   tone(247, 0.28, 0.35, "square", 0.05);
+}
+/** Floors going up: a few soft steel clanks spread over the rise (more for a bigger answer). */
+export function playBuild(floors: number) {
+  const n = Math.max(1, Math.min(6, Math.round(floors / 2)));
+  for (let i = 0; i < n; i++) {
+    const at = 0.25 + (i * 0.8) / n;
+    noise(at, 0.07, 0.07, 2200 + (i % 2) * 500, 9);
+    tone(170 + (i % 3) * 18, at, 0.09, "triangle", 0.035);
+  }
+}
+/** The tower passes a landmark: a clear two-note chime once it has risen. */
+export function playMilestone(at = 1) {
+  tone(784, at, 0.55, "sine", 0.06);
+  tone(1174.66, at + 0.1, 0.7, "sine", 0.05);
+}
+/** Results: the spire goes on. A small bell over a last clank. */
+export function playToppingOut() {
+  noise(1.7, 0.1, 0.08, 1600, 7);
+  for (const [i, f] of [523.25, 659.25, 783.99, 1046.5].entries()) {
+    tone(f, 1.85 + i * 0.11, 1.1, "sine", 0.05);
+    tone(f * 2.76, 1.85 + i * 0.11, 0.35, "sine", 0.012);
+  }
 }

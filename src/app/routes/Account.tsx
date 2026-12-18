@@ -1,3 +1,4 @@
+import { PageStage } from "../components/PageStage.tsx";
 import { useEffect, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { BACKEND_ENABLED } from "../lib/config.ts";
@@ -11,7 +12,8 @@ const redirectTo = () => `${location.origin}/account`;
 function authMessage(e: unknown): string {
   const err = e as { message?: string; code?: string; status?: number };
   const m = err?.message ?? "";
-  if (err?.code === "invalid_credentials" || /Invalid login credentials/i.test(m)) return "That email and password don’t match.";
+  if (err?.code === "invalid_credentials" || /Invalid login credentials/i.test(m))
+    return "That email and password don’t match.";
   if (/rate limit|too many/i.test(m) || err?.status === 429) return "Too many attempts. Wait a minute and try again.";
   if (/fetch|network/i.test(m)) return "Couldn’t reach the server. Check your connection.";
   if (/password/i.test(m) && /least|short|weak/i.test(m)) return "Use a password of at least 8 characters.";
@@ -20,7 +22,10 @@ function authMessage(e: unknown): string {
 
 const alreadyExists = (e: unknown) => {
   const err = e as { message?: string; code?: string };
-  return /email_exists|identity_already_exists|user_already_exists/.test(err?.code ?? "") || /already (been )?(registered|exists|linked)/i.test(err?.message ?? "");
+  return (
+    /email_exists|identity_already_exists|user_already_exists/.test(err?.code ?? "") ||
+    /already (been )?(registered|exists|linked)/i.test(err?.message ?? "")
+  );
 };
 
 export function Account() {
@@ -29,13 +34,14 @@ export function Account() {
   }, []);
   if (!BACKEND_ENABLED)
     return (
-      <div className="card center stack narrow">
-        <h1>Account</h1>
-        <p className="muted">This copy of Civillion runs offline only. Your stats are saved on this device.</p>
-        <Link className="btn btn-primary" to="/">
-          Back home
-        </Link>
-      </div>
+      <PageStage title="Account" narrow>
+        <div className="card center stack">
+          <p className="muted">This copy of Civillion runs offline only. Your stats are saved on this device.</p>
+          <Link className="btn btn-primary" to="/">
+            Back home
+          </Link>
+        </div>
+      </PageStage>
     );
   return <AccountOnline />;
 }
@@ -49,24 +55,24 @@ function AccountOnline() {
   });
   if (status !== "ready")
     return (
-      <div className="stack narrow">
-        <h1>Account</h1>
+      <PageStage title="Account" narrow>
         <p className="muted" aria-live="polite">
           Loading…
         </p>
-      </div>
+      </PageStage>
     );
   return (
-    <div className="stack narrow">
-      <h1>Account</h1>
-      {urlError && (
-        <p className="card" role="alert">
-          Sign-in didn’t complete: {urlError}
-        </p>
-      )}
-      {user && !user.anonymous ? <SignedIn /> : <SignIn guest={Boolean(user)} />}
-      <DisplayName />
-    </div>
+    <PageStage title="Account" lede="Sign in to keep your streak and appear on leaderboards." narrow>
+      <div className="stack">
+        {urlError && (
+          <p className="card" role="alert">
+            Sign-in didn’t complete: {urlError}
+          </p>
+        )}
+        {user && !user.anonymous ? <SignedIn /> : <SignIn guest={Boolean(user)} />}
+        <DisplayName />
+      </div>
+    </PageStage>
   );
 }
 
@@ -99,7 +105,10 @@ function SignIn({ guest }: { guest: boolean }) {
         if (!error) return `Check ${email} for a confirmation link. Your guest history stays with you.`;
         if (!alreadyExists(error)) throw error;
       }
-      const { error } = await c.auth.signInWithOtp({ email, options: { emailRedirectTo: redirectTo(), shouldCreateUser: true } });
+      const { error } = await c.auth.signInWithOtp({
+        email,
+        options: { emailRedirectTo: redirectTo(), shouldCreateUser: true },
+      });
       if (error) throw error;
       return `Check ${email} for a sign-in link.`;
     });
@@ -224,7 +233,12 @@ function SignedIn() {
   };
 
   const del = async () => {
-    if (!confirm("Delete your account? Your leaderboard results, groups and saved stats are removed for good. Stats on this device stay until you reset them.")) return;
+    if (
+      !confirm(
+        "Delete your account? Your leaderboard results, groups and saved stats are removed for good. Stats on this device stay until you reset them.",
+      )
+    )
+      return;
     setBusy(true);
     setMsg("");
     try {
@@ -244,7 +258,12 @@ function SignedIn() {
       <h2 id="acct-h">Signed in</h2>
       <p>
         <strong>{user.email ?? "Google account"}</strong>
-        {via.length > 0 && <span className="muted small"> · via {via.map((p) => (p === "email" ? "email" : p[0]!.toUpperCase() + p.slice(1))).join(", ")}</span>}
+        {via.length > 0 && (
+          <span className="muted small">
+            {" "}
+            · via {via.map((p) => (p === "email" ? "email" : p[0]!.toUpperCase() + p.slice(1))).join(", ")}
+          </span>
+        )}
       </p>
       <p className="small muted">Your daily results, streaks and stats are saved to this account.</p>
       <div className="row">
@@ -275,7 +294,7 @@ function DisplayName() {
     <section className="card stack" aria-labelledby="dn-h">
       <h2 id="dn-h">Display name</h2>
       <label className="legend" htmlFor="dn-input">
-        Shown on leaderboards and in parties
+        Shown next to your score on leaderboards and to other players in party rooms
       </label>
       <form
         className="row"
@@ -317,10 +336,22 @@ function DisplayName() {
 function GoogleMark() {
   return (
     <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-      <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.8 6C12.4 13.7 17.7 9.5 24 9.5z" />
-      <path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.5 5.8c4.4-4 6.8-10 6.8-17.2z" />
-      <path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.7l-7.8-6A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6z" />
-      <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6C6.6 42.6 14.6 48 24 48z" />
+      <path
+        fill="#EA4335"
+        d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.8 6C12.4 13.7 17.7 9.5 24 9.5z"
+      />
+      <path
+        fill="#4285F4"
+        d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.5 5.8c4.4-4 6.8-10 6.8-17.2z"
+      />
+      <path
+        fill="#FBBC05"
+        d="M10.5 28.7A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.7l-7.8-6A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6z"
+      />
+      <path
+        fill="#34A853"
+        d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6C6.6 42.6 14.6 48 24 48z"
+      />
     </svg>
   );
 }
