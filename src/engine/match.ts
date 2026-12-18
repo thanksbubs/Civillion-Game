@@ -40,6 +40,8 @@ export interface CompiledAnswer {
   keys: Key[];
   /** Word lists used for partial matching (core words removed when that leaves something). */
   toks: string[][];
+  /** Full word lists of names whose core words could not be a key; compared with everything the player typed. */
+  ftoks: string[][];
 }
 
 export interface CompiledPrompt {
@@ -77,6 +79,7 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
     const core = new Map<string, string>();
     const roots = new Map<string, [string, number]>();
     const toks: string[][] = [];
+    const ftoks: string[][] = [];
     const seen = new Set<string>();
     for (const n of names) {
       const ki = keyInfo(n, coreWords);
@@ -87,14 +90,17 @@ export function compilePrompt(p: Pick<Prompt, "id" | "text" | "answers">): Compi
         core.set(ki.core, ki.sig);
         roots.set(ki.core, [rootKey(ki.coreTokens), ki.coreTokens.length]);
       }
-      const w = ki.coreTokens.length ? ki.coreTokens : ki.tokens;
-      const sig = w.join(" ");
+      // Partial matching uses the core words only when they could be a key themselves: "Bid schedule" (prompt word
+      // "bid" removed) must not turn every "… schedule" into a hit.
+      const asFull = ki.coreTokens.length > 0 && !coreKeyOk(ki.coreTokens);
+      const w = asFull ? ki.tokens : ki.coreTokens.length ? ki.coreTokens : ki.tokens;
+      const sig = (asFull ? "f:" : "c:") + w.join(" ");
       if (!seen.has(sig)) {
         seen.add(sig);
-        toks.push(w);
+        (asFull ? ftoks : toks).push(w);
       }
     }
-    const a: CompiledAnswer = { i, name: ans.name, tier: ans.tier, keys: [], toks };
+    const a: CompiledAnswer = { i, name: ans.name, tier: ans.tier, keys: [], toks, ftoks };
     if (ans.note) a.note = ans.note;
     return { a, full, core, roots };
   });
@@ -266,16 +272,17 @@ export function match(cp: CompiledPrompt, input: string, used?: ReadonlySet<numb
   const iNum = iw.filter(hasDigit);
   let touched = 0; // answers containing the lone typed word at all, even below the partial threshold
   for (const a of cp.answers) {
-    if (lone !== null && a.toks.some((aw) => aw.some((y) => wordEq(lone, y, false)))) touched++;
+    if (lone !== null && [...a.toks, ...a.ftoks].some((aw) => aw.some((y) => wordEq(lone, y, false)))) touched++;
     // Numbers must agree across the answer's name and aliases: "ACI 302" is not part of "ACI 318" (alias "ACI"),
     // though "ACI 318-19" is.
     if (iNum.length) {
-      const aNum = a.toks.flatMap((aw) => aw.filter(hasDigit));
+      const aNum = [...a.toks, ...a.ftoks].flatMap((aw) => aw.filter(hasDigit));
       if (aNum.length && !iNum.some((x) => aNum.includes(x))) continue;
     }
     let sc = 0;
     // Word endings only count when several words are typed: a lone "place" is not "Hot weather placing".
     for (const aw of a.toks) sc = Math.max(sc, partialScore(iw, aw, lone === null));
+    for (const aw of a.ftoks) sc = Math.max(sc, partialScore(ki.tokens, aw, lone === null));
     if (sc <= 0) continue;
     related = true;
     // A lone word only partially matches if it is distinctive: 5+ letters, not vague or banned.

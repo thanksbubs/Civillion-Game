@@ -236,6 +236,21 @@ describe("partial matches", () => {
   });
 });
 
+describe("a vague core word is not a partial-match handle", () => {
+  it("'schedule of values' does not score Bid schedule just because 'bid' is a prompt word", () => {
+    const bid = mk("Name a document, form or event in a construction bid process", [
+      "Bid bond",
+      "Bid schedule",
+      "Addendum",
+      "Prebid meeting",
+    ]);
+    expect(name(match(bid, "schedule of values"))).not.toBe("Bid schedule");
+    expect(name(match(bid, "project schedule"))).not.toBe("Bid schedule");
+    expect(name(match(bid, "bid schedule"))).toBe("Bid schedule");
+    expect(name(match(bid, "bid schedule form"))).toBe("Bid schedule");
+  });
+});
+
 describe("vague single words never award obscure answers", () => {
   it("stiffness does not award Stiffness matrix", () => {
     expect(name(match(structural, "stiffness"))).not.toBe("Stiffness matrix");
