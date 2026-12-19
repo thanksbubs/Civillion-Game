@@ -26,7 +26,7 @@ export function ListRow({
       <span className="lrow-main">
         <span className="lrow-name">
           {name}
-          {mine && <span className="lrow-mine"> · yours</span>}
+          {mine && <span className="lrow-mine">yours</span>}
         </span>
         {note && <span className="lrow-note">{note}</span>}
       </span>

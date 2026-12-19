@@ -75,7 +75,7 @@ function Seats({ ctrl, s }: { ctrl: PartyController; s: PartyState }) {
             <span className="seat-name" data-testid="seat-name">
               {p.name}
               {ctrl.me?.id === p.id && <span className="badge">You</span>}
-              {ctrl.mode === "online" && s.hostId === p.id && <span className="muted small"> · host</span>}
+              {ctrl.mode === "online" && s.hostId === p.id && <span className="muted small"> (host)</span>}
             </span>
             <span className="seat-meta">
               {p.left ? (
@@ -85,7 +85,7 @@ function Seats({ ctrl, s }: { ctrl: PartyController; s: PartyState }) {
               ) : (
                 <Hats p={p} max={s.settings.lives} />
               )}
-              {present && !p.left && !present.has(p.id) && <span className="small muted"> · reconnecting</span>}
+              {present && !p.left && !present.has(p.id) && <span className="small muted"> (reconnecting)</span>}
             </span>
           </li>
         );
@@ -122,7 +122,7 @@ function Leftovers({ cp, s }: { cp: CompiledPrompt | null; s: PartyState }) {
   return (
     <div className="stack">
       <p className="small muted">
-        {s.said.length} said · {total} still out there
+        {s.said.length} said, {total} still out there
       </p>
       <div className="left-grid">
         <AnswerList items={rare} title="Rarest still out there" id="left-rare" />
@@ -148,7 +148,7 @@ function Lobby({
   const topics = s.settings.topics.length ? s.settings.topics.map((t) => topicInfo(t).short).join(", ") : "All topics";
   return (
     <div className="card stack party-lobby">
-      <div className="kicker">Hard Hat Party · lobby</div>
+      <div className="kicker">Hard Hat Party lobby</div>
       {code && (
         <div className="room-code-box">
           <span className="small muted">Room code</span>
@@ -170,7 +170,7 @@ function Lobby({
       )}
       <Seats ctrl={ctrl} s={s} />
       <p className="small muted">
-        {s.settings.lives} hard hats each · {s.settings.turnSeconds} s per turn · {topics}
+        {s.settings.lives} hard hats each, {s.settings.turnSeconds} s per turn, {topics}
       </p>
       <div className="row">
         {ctrl.isHost ? (
@@ -378,7 +378,7 @@ function LostLife({
         )}
         {ctrl.mode === "online" && voters.length > 0 && (
           <span className="small muted" role="status">
-            {s.ready.length} of {voters.length} ready{ctrl.isHost ? " · your Skip moves everyone on" : ""}
+            {s.ready.length} of {voters.length} ready{ctrl.isHost ? ". Your Skip moves everyone on." : ""}
           </span>
         )}
       </div>

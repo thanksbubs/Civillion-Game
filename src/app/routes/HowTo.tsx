@@ -35,7 +35,7 @@ export function HowTo() {
 
         <h2>The skyscraper</h2>
         <p>
-          Every point adds {FT_PER_POINT} feet to your tower. A perfect round passes real structures on the way up, from
+          Every point adds {FT_PER_POINT} feet to your tower. A perfect round passes famous structures on the way up, from
           the Statue of Liberty to the Burj Khalifa. Heights come from official and CTBUH sources.
         </p>
 

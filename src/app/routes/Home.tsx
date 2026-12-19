@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type RefObject } from "react";
+import { Suspense, lazy, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { Link } from "react-router-dom";
 import { dailyNumber, dateKey, msUntilNextDay } from "../../engine/dates.ts";
 import { FE_SPEC_LABEL } from "../../engine/fe.ts";
@@ -8,9 +8,12 @@ import { Scene, useSceneLayout, useSize } from "../components/Scene.tsx";
 import { TopicPicker, resolveTopics } from "../components/TopicPicker.tsx";
 import { useNow } from "../hooks/useNow.ts";
 import { DAILY_EPOCH } from "../lib/config.ts";
-import { MILESTONES, PROMPT_INDEX, topicsWithContent } from "../lib/content.ts";
+import { LIVE_PROMPTS, MILESTONES, TOPICS_WITH_CONTENT } from "../lib/summary.ts";
 import { useSettings } from "../state/settings.ts";
 import { dailyRecord, streaks, useStats } from "../state/stats.ts";
+
+// below the fold, so it loads after first paint and stays out of the initial bundle
+const Blueprint = lazy(() => import("../components/Blueprint.tsx").then((m) => ({ default: m.Blueprint })));
 
 const hms = (ms: number) =>
   [Math.floor(ms / 3.6e6), Math.floor((ms % 3.6e6) / 6e4), Math.floor((ms % 6e4) / 1000)]
@@ -28,7 +31,7 @@ export function Home() {
   const { current } = streaks(rounds, today);
   const sel = useSettings((s) => s.practiceTopics);
   const set = useSettings((s) => s.set);
-  const available = topicsWithContent();
+  const available = TOPICS_WITH_CONTENT;
   const chosen = resolveTopics(sel, available);
   const started = no >= 1;
 
@@ -47,7 +50,7 @@ export function Home() {
       <section className="home-stage" aria-labelledby="home-h">
         <HomeScene ft={siteFt} done={!!played} inset={dailyBottom} />
         <div className="home-daily" ref={daily}>
-          <p className="home-kicker">{started ? `Daily #${no} · ${nice}` : `Daily #1 opens ${DAILY_EPOCH}`}</p>
+          <p className="home-kicker">{started ? `Daily #${no} for ${nice}` : `Daily #1 opens ${DAILY_EPOCH}`}</p>
           <h1 id="home-h" className="home-title">
             Name the answer nobody else thinks of.
           </h1>
@@ -59,7 +62,9 @@ export function Home() {
           ) : (
             <p className="home-sub">
               Seven prompts, 25 seconds each. Common answers lay a floor; deep cuts top out a skyscraper.{" "}
-              <span className="home-sub-more">One attempt, the same prompts for everyone, new at midnight Eastern.</span>
+              <span className="home-sub-more">
+                One attempt, the same prompts for everyone, new at midnight Eastern.
+              </span>
             </p>
           )}
           <div className="home-actions">
@@ -70,7 +75,7 @@ export function Home() {
                 </Link>
               ) : (
                 <Link className="btn btn-primary btn-lg" to="/daily">
-                  Play Daily #{no} <Icon name="arrow" size={18} />
+                  Play Daily #{no}
                 </Link>
               ))}
             {current > 0 && (
@@ -82,62 +87,68 @@ export function Home() {
         </div>
       </section>
 
-      <div className="wrap home-modes">
-        <h2 className="home-modes-h">More ways to play</h2>
-        <ul className="modes">
-          <li className="mode-row" id="practice">
-            <div className="mode-text">
-              <h3 id="practice-h">Practice</h3>
-              <p>Unlimited rounds on the topics you pick. Works offline.</p>
-            </div>
-            <div className="mode-go">
-              {chosen.length ? (
-                <Link className="btn btn-primary" to="/practice">
-                  Start practice
+      <div className="home-lower">
+        <Suspense fallback={null}>
+          <Blueprint />
+        </Suspense>
+        <div className="wrap home-modes">
+          <h2 className="home-modes-h">More ways to play</h2>
+          <ul className="modes">
+            <li className="mode-row" id="practice">
+              <div className="mode-text">
+                <h3 id="practice-h">Practice</h3>
+                <p>Unlimited rounds on the topics you pick. Works offline.</p>
+              </div>
+              <div className="mode-go">
+                {chosen.length ? (
+                  <Link className="btn btn-primary" to="/practice">
+                    Start practice
+                  </Link>
+                ) : (
+                  <button className="btn btn-primary" disabled>
+                    Pick a topic to start
+                  </button>
+                )}
+              </div>
+              <div className="mode-extra">
+                <TopicPicker
+                  value={sel}
+                  onChange={(v) => set({ practiceTopics: v })}
+                  available={available}
+                  label="Practice topics"
+                />
+              </div>
+            </li>
+            <li className="mode-row">
+              <div className="mode-text">
+                <h3 id="fe-mode-h">FE Exam Mode</h3>
+                <p>Prompts drawn in proportion to the {FE_SPEC_LABEL}. Ends with a weak-areas report.</p>
+              </div>
+              <div className="mode-go">
+                <Link className="btn" to="/fe">
+                  Start FE round
                 </Link>
-              ) : (
-                <button className="btn btn-primary" disabled>
-                  Pick a topic to start
-                </button>
-              )}
-            </div>
-            <div className="mode-extra">
-              <TopicPicker
-                value={sel}
-                onChange={(v) => set({ practiceTopics: v })}
-                available={available}
-                label="Practice topics"
-              />
-            </div>
-          </li>
-          <li className="mode-row">
-            <div className="mode-text">
-              <h3 id="fe-mode-h">FE Exam Mode</h3>
-              <p>Prompts drawn in proportion to the {FE_SPEC_LABEL}. Ends with a weak-areas report.</p>
-            </div>
-            <div className="mode-go">
-              <Link className="btn" to="/fe">
-                Start FE round
-              </Link>
-            </div>
-          </li>
-          <li className="mode-row">
-            <div className="mode-text">
-              <h3 id="party-h">Hard Hat Party</h3>
-              <p>
-                Take turns on one prompt, on one screen or online. Three hard hats each; last engineer standing wins.
-              </p>
-            </div>
-            <div className="mode-go">
-              <Link className="btn" to="/party">
-                Set up a party
-              </Link>
-            </div>
-          </li>
-        </ul>
-        <p className="home-foot">
-          {PROMPT_INDEX.filter((p) => !p.retiredOn).length} prompts across {available.length} topics · <Link to="/how-to-play">How to play</Link>
-        </p>
+              </div>
+            </li>
+            <li className="mode-row">
+              <div className="mode-text">
+                <h3 id="party-h">Hard Hat Party</h3>
+                <p>
+                  Take turns on one prompt, on one screen or online. Three hard hats each; last engineer standing wins.
+                </p>
+              </div>
+              <div className="mode-go">
+                <Link className="btn" to="/party">
+                  Set up a party
+                </Link>
+              </div>
+            </li>
+          </ul>
+          <p className="home-foot">
+            {fmtInt(LIVE_PROMPTS)} prompts across {available.length} topics.{" "}
+            <Link to="/how-to-play">How to play</Link>
+          </p>
+        </div>
       </div>
     </div>
   );
@@ -148,7 +159,14 @@ function HomeScene({ ft, done, inset }: { ft: number; done: boolean; inset: numb
   const box = useRef<HTMLDivElement>(null);
   const size = useSize(box);
   const wide = size.w >= 900;
-  const layout = useSceneLayout(size, ft, MILESTONES, done ? "done" : "build", wide ? 24 : inset + 40, wide ? 0.68 : 0.5);
+  const layout = useSceneLayout(
+    size,
+    ft,
+    MILESTONES,
+    done ? "done" : "build",
+    wide ? 24 : inset + 40,
+    wide ? 0.68 : 0.5,
+  );
   return (
     <div className="home-scene" ref={box}>
       <Scene layout={layout} milestones={MILESTONES} mode={done ? "done" : "build"} datums={false} />

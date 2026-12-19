@@ -119,11 +119,51 @@ export function useSceneLayout(
   };
 }
 
-function rng(seed: number) {
+export function rng(seed: number) {
   let s = seed >>> 0;
   return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
 }
-const f1 = (n: number) => Math.round(n * 10) / 10;
+export const f1 = (n: number) => Math.round(n * 10) / 10;
+
+/**
+ * A rooftop for a background building, so the skyline reads as a city rather than a bar chart:
+ * setbacks, a spire, a pitched crown, a water tank on legs, a plant room, a slanted top, or nothing.
+ */
+export function roof(r: () => number, x: number, y: number, bw: number, bh: number): string | null {
+  const kind = Math.floor(r() * 9);
+  const cx = x + bw / 2;
+  switch (kind) {
+    case 0: {
+      // two setbacks
+      const a = Math.min(bh * 0.16, 26);
+      return `M${f1(x + bw * 0.12)} ${f1(y)}h${f1(bw * 0.76)}v${f1(-a)}h${f1(-bw * 0.76)}z M${f1(x + bw * 0.28)} ${f1(y - a)}h${f1(bw * 0.44)}v${f1(-a * 0.7)}h${f1(-bw * 0.44)}z`;
+    }
+    case 1: {
+      // spire with a mast
+      const sh = Math.min(bh * 0.45, 46);
+      return `M${f1(cx - bw * 0.16)} ${f1(y)}L${f1(cx)} ${f1(y - sh)}L${f1(cx + bw * 0.16)} ${f1(y)}z M${f1(cx - 0.6)} ${f1(y - sh)}h1.2v${f1(-sh * 0.35)}h-1.2z`;
+    }
+    case 2:
+      // pitched crown
+      return `M${f1(x)} ${f1(y)}L${f1(cx)} ${f1(y - Math.min(bw * 0.38, 22))}L${f1(x + bw)} ${f1(y)}z`;
+    case 3: {
+      // water tank on legs, off centre
+      const tx = x + bw * (0.2 + r() * 0.45);
+      return `M${f1(tx)} ${f1(y)}v-5h1v5z M${f1(tx + 6)} ${f1(y)}v-5h1v5z M${f1(tx - 1)} ${f1(y - 5)}h9v-6l-4.5 -3l-4.5 3z`;
+    }
+    case 4:
+      // plant room
+      return `M${f1(x + bw * 0.22)} ${f1(y)}h${f1(bw * 0.5)}v-6h${f1(-bw * 0.5)}z`;
+    case 5:
+      // slanted top
+      return `M${f1(x)} ${f1(y)}L${f1(x + bw)} ${f1(y - Math.min(bw * 0.45, 26))}L${f1(x + bw)} ${f1(y)}z`;
+    case 6:
+      // antenna
+      return `M${f1(x + bw * 0.4)} ${f1(y)}h2v-12h-2z`;
+    default:
+      return null;
+  }
+}
 
 /** Background city, stars and clouds. Depends only on the size, so it is drawn once per resize. */
 export const Backdrop = memo(function Backdrop({
@@ -190,8 +230,8 @@ export const Backdrop = memo(function Backdrop({
       const y = groundY - bh;
       const k = blocks.length;
       blocks.push(<rect key={k} x={f1(x)} y={f1(y)} width={f1(bw)} height={f1(bh)} fill={fill} />);
-      if (r() < 0.25)
-        blocks.push(<rect key={k + "a"} x={f1(x + bw * 0.4)} y={f1(y - 10)} width="2" height="10" fill={fill} />);
+      const top = roof(r, x, y, bw, bh);
+      if (top) blocks.push(<path key={k + "a"} d={top} fill={fill} />);
       if (lit && bh > 16)
         blocks.push(
           <rect
@@ -253,6 +293,34 @@ export const Backdrop = memo(function Backdrop({
         <circle cx={f1(sunX)} cy={f1(sunY)} r={narrow ? 15 : 20} fill="var(--sun)" />
       </g>
       {clouds}
+      {/* air traffic: one airliner each way, high over the city, nav lights on */}
+      <g className="planes">
+        {[
+          { y: groundY * (narrow ? 0.2 : 0.12), dir: 1 },
+          { y: groundY * (narrow ? 0.33 : 0.26), dir: -1 },
+        ].map((p, i) => (
+          <g
+            key={i}
+            className={p.dir > 0 ? "plane plane-east" : "plane plane-west"}
+            style={{ "--fly": `${f1(w + 160)}px` } as CSSProperties}
+          >
+            <g
+              transform={
+                p.dir > 0
+                  ? `translate(-80 ${f1(p.y)}) scale(${narrow ? 1 : 1.4})`
+                  : `translate(${f1(w + 80)} ${f1(p.y)}) scale(${narrow ? -0.8 : -1.1} ${narrow ? 0.8 : 1.1})`
+              }
+            >
+              <path
+                d="M0 0h22q5 0 7 2.2q-2 2.2-7 2.2h-22z M9 2.6l6 7h3.4l-3-7z M10 1.2l4-4.5h2.6l-2.2 4.5z M0 0l-2.6-6h3.2l4 6z"
+                fill="var(--plane)"
+              />
+              <circle className="nav" cx="13" cy="9.4" r="0.9" fill="var(--obstruction)" />
+              <circle className="strobe" cx="-1.6" cy="-5.6" r="1" fill="var(--star)" />
+            </g>
+          </g>
+        ))}
+      </g>
       <g className="city">{blocks}</g>
       <g className="flickers">{flickers}</g>
       {/* first light: a flock low over the city at any height (hidden at dusk) */}
@@ -287,6 +355,85 @@ const WALL_CELLS = (() => {
     }
   return out;
 })();
+
+/**
+ * Street life in front of the site: a dump truck and a mixer drive through, an excavator digs by the
+ * hoarding. Under reduced motion the trucks stay parked where they are drawn and the arm stops.
+ */
+const Traffic = memo(function Traffic({
+  w,
+  h,
+  groundY,
+  siteL,
+  siteR,
+  narrow,
+}: {
+  w: number;
+  h: number;
+  groundY: number;
+  siteL: number;
+  siteR: number;
+  narrow: boolean;
+}) {
+  const street = Math.max(0, h - groundY);
+  if (street < 24 || w < 300) return null;
+  const s = narrow ? 1 : 1.55;
+  const road = groundY + street * 0.72;
+  const truckX = Math.max(16, siteL * 0.35);
+  const mixerX = Math.min(w - 60, siteR + (w - siteR) * 0.5);
+  const digX = siteR + 18 < w - 70 ? siteR + 14 : siteL - 70 > 10 ? siteL - 70 : -1;
+  const drive = (x: number, dir: 1 | -1): CSSProperties =>
+    ({
+      "--from": `${f1(dir > 0 ? -(x + 60) : w - x + 60)}px`,
+      "--to": `${f1(dir > 0 ? w - x + 60 : -(x + 60))}px`,
+    }) as CSSProperties;
+  return (
+    <g className="traffic" aria-hidden="true">
+      <rect x="0" y={f1(road + 1)} width={w} height="1.2" fill="var(--ground-line)" opacity="0.6" />
+      <g className="vehicle vehicle-east" style={drive(truckX, 1)}>
+        <g transform={`translate(${f1(truckX)} ${f1(road)}) scale(${s})`}>
+          <path d="M0 -14h21l-1 10h-18z" fill="var(--crane)" />
+          <path d="M22 -12h6l3 4v4h-9z" fill="var(--crane)" />
+          <rect x="25.5" y="-11" width="3" height="3" fill="var(--glass-2)" />
+          <rect x="0" y="-4.5" width="31" height="2.2" fill="var(--steel)" />
+          <circle cx="6" cy="-1.8" r="2.6" fill="var(--steel)" />
+          <circle cx="25" cy="-1.8" r="2.6" fill="var(--steel)" />
+          <circle cx="31" cy="-6" r="0.9" fill="var(--lit)" />
+        </g>
+      </g>
+      <g className="vehicle vehicle-west" style={drive(mixerX, -1)}>
+        <g transform={`translate(${f1(mixerX)} ${f1(road)}) scale(${-s} ${s})`}>
+          <ellipse cx="11" cy="-9.5" rx="9.5" ry="5.6" transform="rotate(-14 11 -9.5)" fill="var(--concrete)" />
+          <path
+            className="drum-fin"
+            d="M4 -12l6 7 M10 -15l6 8 M16 -16l4 6"
+            stroke="var(--ground-line)"
+            strokeWidth="1"
+          />
+          <path d="M22 -12h6l3 4v4h-9z" fill="var(--crane)" />
+          <rect x="25.5" y="-11" width="3" height="3" fill="var(--glass-2)" />
+          <rect x="0" y="-4.5" width="31" height="2.2" fill="var(--steel)" />
+          <circle cx="5" cy="-1.8" r="2.6" fill="var(--steel)" />
+          <circle cx="11" cy="-1.8" r="2.6" fill="var(--steel)" />
+          <circle cx="25" cy="-1.8" r="2.6" fill="var(--steel)" />
+          <circle cx="31" cy="-6" r="0.9" fill="var(--lit)" />
+        </g>
+      </g>
+      {digX > 0 && (
+        <g transform={`translate(${f1(digX)} ${f1(road)}) scale(${s})`}>
+          <rect x="0" y="-4" width="26" height="4" rx="2" fill="var(--steel)" />
+          <path d="M3 -5h16v-9h-6l-2 3h-8z" fill="var(--crane)" />
+          <rect x="13.5" y="-13" width="4" height="4" fill="var(--glass-2)" />
+          <g className="dig-arm" style={{ transformOrigin: "4px -10px" }}>
+            <path d="M4 -10l-10 -10l-2 2l10 9z" fill="var(--crane)" />
+            <path d="M-7 -19l-6 12l2 1l6 -12z" fill="var(--crane)" />
+            <path d="M-13 -7l-4 3l5 2l1 -4z" fill="var(--steel)" />
+          </g>
+        </g>
+      )}
+    </g>
+  );
+});
 
 export function Scene({
   layout,
@@ -552,7 +699,7 @@ export function Scene({
                     ) : (
                       <text x={labelX} y={y - 5} textAnchor="end">
                         {done ? "✓ " : ""}
-                        {m.name} · {fmtInt(m.ft)} ft
+                        {m.name}, {fmtInt(m.ft)} ft
                       </text>
                     )}
                   </g>
@@ -793,6 +940,7 @@ export function Scene({
         {/* ground and the site hoarding */}
         <rect x="0" y={groundY} width={w} height={Math.max(0, h - groundY)} fill="var(--ground)" />
         <rect x="0" y={groundY} width={w} height="2" fill="var(--ground-line)" />
+        <Traffic w={w} h={h} groundY={groundY} siteL={x0 - 40} siteR={x0 + bw + 40} narrow={narrow} />
         <rect
           x={x0 - 40}
           y={groundY - 9}

@@ -151,7 +151,7 @@ function LeaderboardsOnline() {
                   : board === "alltime"
                     ? "Total height climbed"
                     : "Daily streaks"}
-                <span className="lb-scope-name">· {scopeName}</span>
+                <span className="lb-scope-name">({scopeName})</span>
               </h2>
               {board === "daily" && (
                 <div className="row lb-days">
@@ -250,7 +250,7 @@ function LeaderboardsOnline() {
                           {fmtInt(feetFor(r.total_points ?? 0))} ft
                           <span className="muted small">
                             {" "}
-                            · {r.dailies} {r.dailies === 1 ? "day" : "days"}
+                            ({r.dailies} {r.dailies === 1 ? "day" : "days"})
                           </span>
                         </td>
                       )}

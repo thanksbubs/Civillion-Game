@@ -149,7 +149,7 @@ export function RoundScreen({
         <Timer deadline={r.deadline} total={SECONDS_PER_PROMPT} now={now} running={r.status === "playing"} />
         <p className="qbox-meta">
           <span data-testid="prompt-topic">{topicInfo(prompt.topic).name}</span>
-          <span aria-hidden="true"> · </span>
+          <span aria-hidden="true">, </span>
           <span>{DIFF_LABEL[prompt.difficulty]}</span>
         </p>
         <h1 id="prompt-text" className="prompt-text">

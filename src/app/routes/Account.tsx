@@ -261,7 +261,7 @@ function SignedIn() {
         {via.length > 0 && (
           <span className="muted small">
             {" "}
-            · via {via.map((p) => (p === "email" ? "email" : p[0]!.toUpperCase() + p.slice(1))).join(", ")}
+            via {via.map((p) => (p === "email" ? "email" : p[0]!.toUpperCase() + p.slice(1))).join(", ")}
           </span>
         )}
       </p>

@@ -19,7 +19,7 @@ function Strength({ label, a, verdict }: { label: string; a: Accuracy; verdict?:
       <div className="strength-head">
         <span className="strength-name">{label}</span>
         <span className="small muted">
-          {pct}% answered · {avg} avg pts · {a.played} played
+          {pct}% answered, {avg} avg pts, {a.played} played
         </span>
         {verdict && <span className={`fe-v fe-v-${verdict}`}>{verdict}</span>}
       </div>
@@ -131,7 +131,7 @@ export function Stats() {
               .map((r) => (
                 <li key={r.id}>
                   <Link to={`/results/${r.id}`}>
-                    {r.mode === "daily" ? `Daily #${r.dailyNo}` : r.mode === "fe" ? "FE round" : "Practice"} ·{" "}
+                    {r.mode === "daily" ? `Daily #${r.dailyNo}` : r.mode === "fe" ? "FE round" : "Practice"},{" "}
                     {r.dateKey}
                   </Link>
                   <span className="mono">{fmtInt(feetFor(r.points))} ft</span>

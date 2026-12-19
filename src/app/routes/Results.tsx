@@ -4,6 +4,7 @@ import { dateKey, msUntilNextDay } from "../../engine/dates.ts";
 import { FE_AREAS, feAreaReport, feVerdict } from "../../engine/fe.ts";
 import { feetFor, fmtInt, heightVerdict } from "../../engine/scoring.ts";
 import { shareText } from "../../engine/share.ts";
+import { CityPanorama } from "../components/CityPanorama.tsx";
 import { ReviewList, type ReviewItem } from "../components/ReviewList.tsx";
 import { Toast, useToast } from "../components/Toast.tsx";
 import { Pips } from "../components/Pips.tsx";
@@ -107,7 +108,7 @@ export function Results() {
         <section className="results-summary" style={summaryStyle} aria-labelledby="res-h">
           <p className="results-kicker">
             {rec.mode === "daily"
-              ? `Daily #${rec.dailyNo} · ${rec.dateKey}`
+              ? `Daily #${rec.dailyNo}, ${rec.dateKey}`
               : rec.mode === "fe"
                 ? "FE Exam Mode"
                 : "Practice"}
@@ -119,8 +120,8 @@ export function Results() {
           </h1>
           <p className="results-verdict">{verdict}</p>
           <p className="results-meta">
-            {fmtInt(rec.points)} points · {answered} of {rec.items.length} answered
-            {rec.mode === "daily" && !rec.ranked && BACKEND_ENABLED && <> · unranked (played offline)</>}
+            {fmtInt(rec.points)} points, {answered} of {rec.items.length} answered
+            {rec.mode === "daily" && !rec.ranked && BACKEND_ENABLED && <>. Unranked: played offline.</>}
           </p>
           <Pips results={rec.items.map((i) => i.tier)} current={-1} total={rec.items.length} />
           <pre className="share-preview" aria-label="Share preview">
@@ -152,6 +153,9 @@ export function Results() {
         </section>
       </div>
 
+      <div className="results-backdrop" aria-hidden="true">
+        <CityPanorama />
+      </div>
       <div className="wrap stack results-body">
         {rec.mode === "fe" && fe.length > 0 && (
           <section className="card" aria-labelledby="fe-h">
@@ -167,7 +171,7 @@ export function Results() {
                     <li key={a.area} className={`fe-row fe-${v}`} data-testid="fe-row" data-verdict={v}>
                       <span>{FE_AREAS.find((x) => x.id === a.area)!.name}</span>
                       <span className="small muted">
-                        {a.points} pts · {a.prompts - a.misses}/{a.prompts}
+                        {a.points} pts, {a.prompts - a.misses}/{a.prompts}
                       </span>
                       <span className={`fe-v fe-v-${v}`}>
                         {v === "weak" ? "Weak" : v === "strong" ? "Strong" : "OK"}
@@ -181,7 +185,7 @@ export function Results() {
         )}
 
         <section aria-labelledby="rev-h">
-          <h2 id="rev-h">Review: every answer, rarest first</h2>
+          <h2 id="rev-h">Every answer</h2>
           {reveal === null ? (
             <p className="muted">Loading answers…</p>
           ) : items.length ? (

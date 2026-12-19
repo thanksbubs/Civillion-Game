@@ -3,15 +3,13 @@
  * under /content/<topic>.json that load on demand (and are precached for offline practice).
  */
 import indexJson from "../../generated/prompt-index.json";
-import milestonesJson from "../../../content/milestones.json";
 import { compilePrompt, type CompiledPrompt } from "../../engine/match.ts";
 import { createScheduler, type Scheduler } from "../../engine/schedule.ts";
-import type { Milestone } from "../../engine/scoring.ts";
 import type { Prompt, PromptMeta, TopicFile, TopicId } from "../../engine/types.ts";
 import { DAILY_EPOCH } from "./config.ts";
 
 export const PROMPT_INDEX = indexJson as PromptMeta[];
-export const MILESTONES = (milestonesJson as { milestones: Milestone[] }).milestones;
+export { MILESTONES } from "./summary.ts";
 const META = new Map(PROMPT_INDEX.map((p) => [p.id, p]));
 export const promptMeta = (id: string): PromptMeta | undefined => META.get(id);
 export const topicsWithContent = (): TopicId[] => [...new Set(PROMPT_INDEX.map((p) => p.topic))];

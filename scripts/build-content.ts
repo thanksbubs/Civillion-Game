@@ -33,6 +33,14 @@ for (const [topic, ps] of byTopic) writeFileSync(join(pub, `${topic}.json`), JSO
 
 const index = prompts.map(toMeta);
 writeFileSync(join(gen, "prompt-index.json"), JSON.stringify(index));
+// Home needs only counts; keeping the full index out of its import graph keeps the first load small.
+writeFileSync(
+  join(gen, "content-summary.json"),
+  JSON.stringify({
+    livePrompts: index.filter((p) => !p.retiredOn).length,
+    topics: [...new Set(index.map((p) => p.topic))],
+  }),
+);
 const fingerprint = indexFingerprint(index);
 const meta = {
   fingerprint,
