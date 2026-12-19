@@ -20410,6 +20410,1822 @@
           ]
         }
       ]
+    },
+    {
+      "id": "flu-water-hammer-control",
+      "topic": "fluids-hydraulics",
+      "text": "Name a way to prevent or control water hammer (pressure surge) in a pipeline",
+      "difficulty": "practitioner",
+      "fe": [
+        "fluid-mechanics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Close valves slowly",
+          "tier": 0,
+          "aliases": [
+            "slow valve closure",
+            "slow closing valve",
+            "slow closure",
+            "close valves gradually"
+          ]
+        },
+        {
+          "name": "Surge tank",
+          "tier": 0,
+          "aliases": [
+            "surge tower",
+            "surge chamber"
+          ]
+        },
+        {
+          "name": "Water hammer arrestor",
+          "tier": 0,
+          "aliases": [
+            "hammer arrestor",
+            "water hammer arrester",
+            "shock arrestor",
+            "arrestor",
+            "arrester"
+          ]
+        },
+        {
+          "name": "Air chamber",
+          "tier": 1,
+          "aliases": [
+            "air cushion",
+            "air chamber stub"
+          ]
+        },
+        {
+          "name": "Pressure relief valve",
+          "tier": 1,
+          "aliases": [
+            "relief valve",
+            "surge relief valve",
+            "pressure relief"
+          ]
+        },
+        {
+          "name": "Surge anticipator valve",
+          "tier": 2,
+          "aliases": [
+            "surge anticipating valve",
+            "surge anticipation valve",
+            "anticipator valve"
+          ]
+        },
+        {
+          "name": "Hydropneumatic tank",
+          "tier": 1,
+          "aliases": [
+            "hydropneumatic surge tank",
+            "surge vessel",
+            "air vessel",
+            "bladder tank",
+            "accumulator",
+            "bladder surge vessel"
+          ]
+        },
+        {
+          "name": "Variable frequency drive",
+          "tier": 1,
+          "aliases": [
+            "VFD",
+            "variable speed drive",
+            "VSD",
+            "variable speed pump"
+          ]
+        },
+        {
+          "name": "Soft starter",
+          "tier": 1,
+          "aliases": [
+            "reduced voltage starter"
+          ]
+        },
+        {
+          "name": "Larger pipe",
+          "tier": 1,
+          "aliases": [
+            "bigger pipe",
+            "upsize pipe",
+            "larger pipe diameter",
+            "increase pipe size"
+          ]
+        },
+        {
+          "name": "Lower flow velocity",
+          "tier": 1,
+          "aliases": [
+            "reduce velocity",
+            "lower velocity",
+            "limit velocity",
+            "slower flow"
+          ]
+        },
+        {
+          "name": "Air valves",
+          "tier": 1,
+          "aliases": [
+            "air release valve",
+            "ARV",
+            "air vacuum valve",
+            "air/vacuum valve",
+            "combination air valve"
+          ]
+        },
+        {
+          "name": "Non-slam check valve",
+          "tier": 2,
+          "aliases": [
+            "silent check valve",
+            "nozzle check valve",
+            "spring-loaded check valve"
+          ]
+        },
+        {
+          "name": "Flywheel",
+          "tier": 2,
+          "aliases": [
+            "pump flywheel",
+            "added inertia",
+            "increase pump inertia"
+          ]
+        },
+        {
+          "name": "Pipe anchoring",
+          "tier": 2,
+          "aliases": [
+            "thrust blocks",
+            "thrust restraint",
+            "pipe restraints",
+            "pipe straps",
+            "anchor the pipe",
+            "pipe supports"
+          ]
+        },
+        {
+          "name": "Pressure reducing valve",
+          "tier": 2,
+          "aliases": [
+            "PRV",
+            "pressure regulator",
+            "lower water pressure",
+            "reduce static pressure"
+          ]
+        },
+        {
+          "name": "Bleed air from lines",
+          "tier": 2,
+          "aliases": [
+            "bleed air",
+            "purge air",
+            "remove trapped air",
+            "fill lines slowly"
+          ]
+        },
+        {
+          "name": "Controlled-closure check valve",
+          "tier": 3,
+          "aliases": [
+            "slow-closing check valve",
+            "dashpot check valve",
+            "cushioned check valve",
+            "oil dashpot"
+          ]
+        },
+        {
+          "name": "Pump control valve",
+          "tier": 3,
+          "aliases": [
+            "pump check valve",
+            "electrically operated pump control valve"
+          ]
+        },
+        {
+          "name": "Bypass line",
+          "tier": 3,
+          "aliases": [
+            "pump bypass",
+            "bypass valve",
+            "bypass pipe"
+          ]
+        },
+        {
+          "name": "Standpipe",
+          "tier": 3,
+          "aliases": [
+            "open standpipe",
+            "open surge tank"
+          ]
+        },
+        {
+          "name": "One-way surge tank",
+          "tier": 3,
+          "aliases": [
+            "feed tank",
+            "one way tank"
+          ]
+        },
+        {
+          "name": "Staged pump shutdown",
+          "tier": 3,
+          "aliases": [
+            "pump sequencing",
+            "ramp down pumps",
+            "controlled pump shutdown",
+            "slow pump shutdown"
+          ]
+        },
+        {
+          "name": "Higher pressure class pipe",
+          "tier": 3,
+          "aliases": [
+            "higher pressure rating",
+            "thicker pipe",
+            "stronger pipe"
+          ]
+        },
+        {
+          "name": "Lower wave speed pipe",
+          "tier": 3,
+          "aliases": [
+            "plastic pipe",
+            "PVC pipe",
+            "HDPE pipe",
+            "flexible pipe",
+            "lower wave celerity"
+          ],
+          "note": "Plastic pipe's lower wave speed shrinks the Joukowsky pressure rise (Δp = ρaΔv) for the same velocity change."
+        },
+        {
+          "name": "Vacuum breaker",
+          "tier": 3,
+          "aliases": [
+            "vacuum relief valve",
+            "vacuum breaker valve"
+          ]
+        },
+        {
+          "name": "Transient analysis",
+          "tier": 3,
+          "aliases": [
+            "surge analysis",
+            "transient modeling",
+            "water hammer analysis",
+            "hydraulic transient analysis",
+            "surge modeling"
+          ]
+        },
+        {
+          "name": "Closure longer than 2L/a",
+          "tier": 4,
+          "aliases": [
+            "2L/a",
+            "critical closure time",
+            "slower than 2L/a",
+            "longer than critical time"
+          ],
+          "note": "Closing slower than one wave round trip, 2L/a, lets the relief wave return before closure ends, so the rise stays below the instant-closure Joukowsky value."
+        },
+        {
+          "name": "Air inlet valve",
+          "tier": 4,
+          "aliases": [
+            "air admission valve",
+            "vacuum valve",
+            "air inflow valve"
+          ]
+        },
+        {
+          "name": "Method of characteristics",
+          "tier": 4,
+          "aliases": [
+            "MOC"
+          ],
+          "note": "The standard numerical method for transient (water hammer) analysis in pipe networks."
+        },
+        {
+          "name": "Valve stroking",
+          "tier": 5,
+          "aliases": [
+            "two-stage valve closure",
+            "two stage closure",
+            "optimal valve closure"
+          ],
+          "note": "Closing a valve on a planned fast-then-slow schedule so the surge never tops a set limit; from Streeter and Wylie's work."
+        },
+        {
+          "name": "Rupture disc",
+          "tier": 5,
+          "aliases": [
+            "burst disc",
+            "bursting disc",
+            "rupture disk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flu-low-water-pressure-causes",
+      "topic": "fluids-hydraulics",
+      "text": "Name a reason water pressure might be low at a faucet, shower or fire hydrant",
+      "difficulty": "intro",
+      "fe": [
+        "fluid-mechanics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Leak",
+          "tier": 0,
+          "aliases": [
+            "leaking pipe",
+            "leaky pipes",
+            "water leak"
+          ]
+        },
+        {
+          "name": "Clogged aerator",
+          "tier": 0,
+          "aliases": [
+            "aerator",
+            "dirty aerator",
+            "clogged faucet aerator"
+          ]
+        },
+        {
+          "name": "Main break",
+          "tier": 0,
+          "aliases": [
+            "water main break",
+            "broken main",
+            "burst pipe",
+            "broken pipe",
+            "pipe burst"
+          ]
+        },
+        {
+          "name": "High demand",
+          "tier": 0,
+          "aliases": [
+            "peak demand",
+            "everyone using water",
+            "too many fixtures running",
+            "high water usage",
+            "peak hour"
+          ]
+        },
+        {
+          "name": "Partially closed valve",
+          "tier": 0,
+          "aliases": [
+            "closed valve",
+            "valve partly closed",
+            "valve not fully open",
+            "half-closed valve",
+            "shutoff valve partly closed"
+          ]
+        },
+        {
+          "name": "Elevation",
+          "tier": 1,
+          "aliases": [
+            "high elevation",
+            "house on a hill",
+            "uphill",
+            "top floor",
+            "upper floor",
+            "elevation difference"
+          ]
+        },
+        {
+          "name": "Faulty pressure regulator",
+          "tier": 1,
+          "aliases": [
+            "pressure regulator",
+            "bad PRV",
+            "PRV failure",
+            "pressure reducing valve",
+            "failed pressure reducing valve",
+            "PRV"
+          ]
+        },
+        {
+          "name": "Mineral buildup",
+          "tier": 1,
+          "aliases": [
+            "scale",
+            "scaling",
+            "limescale",
+            "calcium buildup",
+            "hard water deposits",
+            "mineral deposits",
+            "hard water",
+            "clogged pipes"
+          ]
+        },
+        {
+          "name": "Corroded pipes",
+          "tier": 1,
+          "aliases": [
+            "corrosion",
+            "old galvanized pipes",
+            "galvanized pipe",
+            "rusted pipes",
+            "rust"
+          ]
+        },
+        {
+          "name": "Clogged showerhead",
+          "tier": 1,
+          "aliases": [
+            "showerhead",
+            "dirty showerhead"
+          ]
+        },
+        {
+          "name": "Pump failure",
+          "tier": 1,
+          "aliases": [
+            "booster pump failure",
+            "broken pump",
+            "well pump failure",
+            "pump outage"
+          ]
+        },
+        {
+          "name": "Undersized pipe",
+          "tier": 1,
+          "aliases": [
+            "small pipe",
+            "pipe too small",
+            "small service line",
+            "undersized service line",
+            "undersized main"
+          ]
+        },
+        {
+          "name": "Low tank level",
+          "tier": 1,
+          "aliases": [
+            "empty water tower",
+            "low water tower",
+            "low storage tank",
+            "tank drained",
+            "low reservoir"
+          ]
+        },
+        {
+          "name": "Flow restrictor",
+          "tier": 1,
+          "aliases": [
+            "low-flow showerhead",
+            "low flow fixture",
+            "restrictor"
+          ]
+        },
+        {
+          "name": "Firefighting demand",
+          "tier": 1,
+          "aliases": [
+            "firefighting",
+            "fire flow demand",
+            "fire department pumping"
+          ]
+        },
+        {
+          "name": "Kinked supply line",
+          "tier": 1,
+          "aliases": [
+            "kinked hose",
+            "kinked line",
+            "kink"
+          ]
+        },
+        {
+          "name": "Hydrant flushing",
+          "tier": 2,
+          "aliases": [
+            "main flushing",
+            "water main flushing",
+            "flushing"
+          ]
+        },
+        {
+          "name": "Tuberculation",
+          "tier": 2,
+          "aliases": [
+            "tubercles",
+            "tuberculated pipe"
+          ]
+        },
+        {
+          "name": "Power outage",
+          "tier": 2,
+          "aliases": [
+            "power failure",
+            "blackout"
+          ]
+        },
+        {
+          "name": "Frozen pipe",
+          "tier": 2,
+          "aliases": [
+            "freezing",
+            "ice in pipe"
+          ]
+        },
+        {
+          "name": "Clogged filter",
+          "tier": 2,
+          "aliases": [
+            "dirty filter",
+            "whole house filter",
+            "clogged sediment filter",
+            "filter"
+          ]
+        },
+        {
+          "name": "Water softener problem",
+          "tier": 2,
+          "aliases": [
+            "clogged water softener",
+            "water softener",
+            "softener"
+          ]
+        },
+        {
+          "name": "Debris in line",
+          "tier": 2,
+          "aliases": [
+            "debris",
+            "sediment",
+            "sand in pipes",
+            "sediment in pipes"
+          ]
+        },
+        {
+          "name": "Friction loss",
+          "tier": 2,
+          "aliases": [
+            "head loss",
+            "pipe friction",
+            "friction"
+          ]
+        },
+        {
+          "name": "Worn faucet cartridge",
+          "tier": 2,
+          "aliases": [
+            "faucet cartridge",
+            "bad cartridge",
+            "worn cartridge",
+            "cartridge"
+          ]
+        },
+        {
+          "name": "Air in lines",
+          "tier": 2,
+          "aliases": [
+            "air lock",
+            "air in pipes",
+            "air pocket",
+            "trapped air",
+            "air"
+          ]
+        },
+        {
+          "name": "Low well yield",
+          "tier": 2,
+          "aliases": [
+            "dry well",
+            "well running dry",
+            "low water table"
+          ]
+        },
+        {
+          "name": "Pressure switch setting",
+          "tier": 2,
+          "aliases": [
+            "pressure switch",
+            "low cut-in pressure",
+            "bad pressure switch"
+          ]
+        },
+        {
+          "name": "Waterlogged pressure tank",
+          "tier": 3,
+          "aliases": [
+            "waterlogged tank",
+            "bad pressure tank",
+            "bladder failure",
+            "pressure tank"
+          ]
+        },
+        {
+          "name": "Partially closed curb stop",
+          "tier": 3,
+          "aliases": [
+            "curb stop",
+            "curb stop partly closed",
+            "meter valve",
+            "meter valve partly closed"
+          ]
+        },
+        {
+          "name": "Dead-end main",
+          "tier": 3,
+          "aliases": [
+            "dead end",
+            "end of the line"
+          ]
+        },
+        {
+          "name": "Long service line",
+          "tier": 3,
+          "aliases": [
+            "long service",
+            "long pipe run",
+            "far from main"
+          ]
+        },
+        {
+          "name": "Backflow preventer",
+          "tier": 3,
+          "aliases": [
+            "RPZ",
+            "backflow device",
+            "clogged backflow preventer"
+          ]
+        },
+        {
+          "name": "Undersized meter",
+          "tier": 3,
+          "aliases": [
+            "small meter",
+            "meter too small",
+            "water meter"
+          ]
+        },
+        {
+          "name": "Clogged inlet screen",
+          "tier": 3,
+          "aliases": [
+            "inlet screen",
+            "strainer",
+            "clogged strainer"
+          ]
+        },
+        {
+          "name": "Hydrant not fully open",
+          "tier": 3,
+          "aliases": [
+            "hydrant partly open",
+            "hydrant half open"
+          ]
+        },
+        {
+          "name": "Pressure management",
+          "tier": 3,
+          "aliases": [
+            "reduced system pressure",
+            "utility lowered pressure"
+          ],
+          "note": "Utilities sometimes lower pressure on purpose to cut leakage and main breaks."
+        },
+        {
+          "name": "Broken valve stem",
+          "tier": 4,
+          "aliases": [
+            "sheared valve stem",
+            "stuck valve",
+            "broken gate valve",
+            "valve stem broken"
+          ],
+          "note": "A sheared stem can leave a gate valve shut while the crew believes it is open."
+        },
+        {
+          "name": "Pressure zone edge",
+          "tier": 4,
+          "aliases": [
+            "edge of pressure zone",
+            "high point of pressure zone",
+            "wrong pressure zone"
+          ]
+        },
+        {
+          "name": "Closed boundary valve",
+          "tier": 4,
+          "aliases": [
+            "closed zone valve",
+            "closed interconnect",
+            "closed loop valve"
+          ]
+        },
+        {
+          "name": "Altitude valve failure",
+          "tier": 4,
+          "aliases": [
+            "altitude valve",
+            "altitude valve stuck"
+          ]
+        },
+        {
+          "name": "Low Hazen-Williams C",
+          "tier": 5,
+          "aliases": [
+            "low C factor",
+            "C factor drop",
+            "rough pipe",
+            "low C value"
+          ],
+          "note": "As pipe ages and roughens its Hazen-Williams C drops, raising friction loss at the same flow."
+        },
+        {
+          "name": "Partly closed corporation stop",
+          "tier": 5,
+          "aliases": [
+            "corporation stop",
+            "corp stop",
+            "corp"
+          ],
+          "note": "The corporation stop is the tap valve at the main where a house service line starts."
+        }
+      ]
+    },
+    {
+      "id": "flu-bernoulli-venturi-things",
+      "topic": "fluids-hydraulics",
+      "text": "Name a device or everyday thing that works by the Bernoulli or Venturi effect",
+      "difficulty": "intro",
+      "fe": [
+        "fluid-mechanics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Venturi meter",
+          "tier": 0,
+          "aliases": [
+            "venturi",
+            "venturi tube"
+          ]
+        },
+        {
+          "name": "Airplane wing",
+          "tier": 0,
+          "aliases": [
+            "wing",
+            "airfoil",
+            "aerofoil",
+            "aircraft wing"
+          ],
+          "note": "Faster flow over the wing means lower pressure, though a full account of lift also involves the wing turning the flow down."
+        },
+        {
+          "name": "Carburetor",
+          "tier": 0,
+          "aliases": [
+            "carb",
+            "carburettor",
+            "carburetter"
+          ]
+        },
+        {
+          "name": "Pitot tube",
+          "tier": 0,
+          "aliases": [
+            "pitot",
+            "pitot-static tube"
+          ]
+        },
+        {
+          "name": "Perfume atomizer",
+          "tier": 1,
+          "aliases": [
+            "atomizer",
+            "atomiser",
+            "perfume bottle",
+            "perfume sprayer"
+          ]
+        },
+        {
+          "name": "Orifice meter",
+          "tier": 1,
+          "aliases": [
+            "orifice plate",
+            "orifice"
+          ]
+        },
+        {
+          "name": "Bunsen burner",
+          "tier": 1,
+          "aliases": [
+            "bunsen"
+          ]
+        },
+        {
+          "name": "Spray gun",
+          "tier": 1,
+          "aliases": [
+            "paint spray gun",
+            "siphon spray gun",
+            "siphon-feed spray gun"
+          ]
+        },
+        {
+          "name": "Hose-end sprayer",
+          "tier": 1,
+          "aliases": [
+            "garden hose sprayer",
+            "fertilizer hose sprayer"
+          ]
+        },
+        {
+          "name": "Ejector",
+          "tier": 1,
+          "aliases": [
+            "eductor",
+            "jet pump",
+            "venturi ejector",
+            "steam ejector"
+          ]
+        },
+        {
+          "name": "Hot tub jets",
+          "tier": 1,
+          "aliases": [
+            "jacuzzi jets",
+            "spa jets",
+            "whirlpool jets"
+          ]
+        },
+        {
+          "name": "Helicopter rotor",
+          "tier": 2,
+          "aliases": [
+            "helicopter",
+            "rotor blade",
+            "helicopter blades"
+          ]
+        },
+        {
+          "name": "Wind turbine blade",
+          "tier": 2,
+          "aliases": [
+            "wind turbine"
+          ]
+        },
+        {
+          "name": "Frisbee",
+          "tier": 3,
+          "aliases": [
+            "flying disc"
+          ]
+        },
+        {
+          "name": "Sail",
+          "tier": 2,
+          "aliases": [
+            "sailboat sail"
+          ]
+        },
+        {
+          "name": "Flow nozzle",
+          "tier": 2,
+          "aliases": [
+            "nozzle meter"
+          ]
+        },
+        {
+          "name": "Aspirator",
+          "tier": 2,
+          "aliases": [
+            "water aspirator",
+            "filter pump",
+            "vacuum aspirator"
+          ]
+        },
+        {
+          "name": "Airbrush",
+          "tier": 2
+        },
+        {
+          "name": "Airspeed indicator",
+          "tier": 2,
+          "aliases": [
+            "pitot-static system",
+            "airspeed gauge"
+          ]
+        },
+        {
+          "name": "Roof uplift in wind",
+          "tier": 2,
+          "aliases": [
+            "roof blown off",
+            "roof uplift",
+            "wind uplift on roofs"
+          ]
+        },
+        {
+          "name": "Gas grill burner",
+          "tier": 2,
+          "aliases": [
+            "grill venturi",
+            "burner venturi tube",
+            "venturi tube on grill"
+          ]
+        },
+        {
+          "name": "Chlorine gas injector",
+          "tier": 3,
+          "aliases": [
+            "chlorinator ejector",
+            "gas chlorinator",
+            "chlorine ejector"
+          ],
+          "note": "Gas chlorinators draw chlorine in under vacuum made by water rushing through a venturi."
+        },
+        {
+          "name": "Fertilizer injector",
+          "tier": 3,
+          "aliases": [
+            "venturi fertilizer injector",
+            "Mazzei injector",
+            "fertigation injector",
+            "venturi injector"
+          ]
+        },
+        {
+          "name": "Foam eductor",
+          "tier": 3,
+          "aliases": [
+            "foam proportioner",
+            "inline eductor",
+            "foam inductor"
+          ]
+        },
+        {
+          "name": "Venturi scrubber",
+          "tier": 3
+        },
+        {
+          "name": "Venturi flume",
+          "tier": 3,
+          "aliases": []
+        },
+        {
+          "name": "Ship squat",
+          "tier": 3,
+          "aliases": [
+            "squat"
+          ],
+          "note": "A ship moving in shallow water speeds the flow under its hull, the pressure drops, and it sits lower in the water."
+        },
+        {
+          "name": "Ground effect car",
+          "tier": 3,
+          "aliases": [
+            "venturi tunnels",
+            "underbody venturi",
+            "F1 floor",
+            "ground effect"
+          ]
+        },
+        {
+          "name": "Faucet aerator",
+          "tier": 3,
+          "aliases": [
+            "aerator",
+            "sink aerator"
+          ]
+        },
+        {
+          "name": "Siphon sandblaster",
+          "tier": 3,
+          "aliases": [
+            "siphon blaster",
+            "siphon-feed sandblaster"
+          ]
+        },
+        {
+          "name": "Aquarium protein skimmer",
+          "tier": 3,
+          "aliases": [
+            "protein skimmer",
+            "aquarium venturi",
+            "powerhead venturi"
+          ]
+        },
+        {
+          "name": "Jet nebulizer",
+          "tier": 3,
+          "aliases": [
+            "nebulizer",
+            "nebuliser"
+          ]
+        },
+        {
+          "name": "Ship-to-ship interaction",
+          "tier": 4,
+          "aliases": [
+            "passing ship suction",
+            "bank suction",
+            "bank effect"
+          ]
+        },
+        {
+          "name": "Giffard injector",
+          "tier": 4,
+          "aliases": [
+            "steam injector",
+            "locomotive injector"
+          ],
+          "note": "Henri Giffard's steam injector (patented 1858) forces feedwater into a boiler using the boiler's own steam jet."
+        },
+        {
+          "name": "Ridge vent",
+          "tier": 4,
+          "aliases": [
+            "roof ridge vent"
+          ]
+        },
+        {
+          "name": "Dall tube",
+          "tier": 5
+        },
+        {
+          "name": "Scuba regulator venturi",
+          "tier": 5,
+          "aliases": [
+            "venturi assist",
+            "scuba regulator"
+          ]
+        },
+        {
+          "name": "Prairie dog burrow",
+          "tier": 5,
+          "aliases": [
+            "prairie dog mound"
+          ],
+          "note": "Steven Vogel showed wind over mounds of different heights pulls air through prairie dog burrows."
+        }
+      ]
+    },
+    {
+      "id": "flu-reduce-head-loss",
+      "topic": "fluids-hydraulics",
+      "text": "Name a way to cut head loss or pumping energy in a pipe system",
+      "difficulty": "fe",
+      "fe": [
+        "fluid-mechanics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Larger pipe",
+          "tier": 0,
+          "aliases": [
+            "bigger pipe",
+            "increase diameter",
+            "larger diameter",
+            "upsize pipe",
+            "increase pipe size",
+            "bigger diameter",
+            "lower velocity",
+            "reduce velocity"
+          ]
+        },
+        {
+          "name": "Smoother pipe",
+          "tier": 0,
+          "aliases": [
+            "smooth pipe",
+            "lower roughness",
+            "smoother material",
+            "reduce roughness",
+            "less roughness",
+            "plastic pipe",
+            "PVC pipe",
+            "HDPE pipe"
+          ]
+        },
+        {
+          "name": "Fewer fittings",
+          "tier": 0,
+          "aliases": [
+            "fewer bends",
+            "fewer elbows",
+            "remove fittings",
+            "fewer valves",
+            "less fittings"
+          ]
+        },
+        {
+          "name": "Shorter pipe",
+          "tier": 0,
+          "aliases": [
+            "shorter pipe run",
+            "shorten the pipe",
+            "shorter route",
+            "shorter length",
+            "reduce length"
+          ]
+        },
+        {
+          "name": "Lower flow rate",
+          "tier": 1,
+          "aliases": [
+            "reduce flow",
+            "less flow",
+            "lower flow",
+            "reduce flow rate"
+          ]
+        },
+        {
+          "name": "Long-radius elbows",
+          "tier": 1,
+          "aliases": [
+            "long radius bends",
+            "sweep bends",
+            "sweeps",
+            "long sweep",
+            "gradual bends"
+          ]
+        },
+        {
+          "name": "Variable frequency drive",
+          "tier": 1,
+          "aliases": [
+            "VFD",
+            "variable speed drive",
+            "VSD",
+            "variable speed pump"
+          ]
+        },
+        {
+          "name": "Clean the pipe",
+          "tier": 1,
+          "aliases": [
+            "pipe cleaning",
+            "pigging",
+            "pig",
+            "remove buildup",
+            "descaling"
+          ]
+        },
+        {
+          "name": "Line the pipe",
+          "tier": 1,
+          "aliases": [
+            "pipe lining",
+            "cement mortar lining",
+            "epoxy lining",
+            "lining"
+          ]
+        },
+        {
+          "name": "Right-size the pump",
+          "tier": 1,
+          "aliases": [
+            "pump sizing",
+            "properly sized pump",
+            "smaller pump"
+          ]
+        },
+        {
+          "name": "High-efficiency pump",
+          "tier": 1,
+          "aliases": [
+            "efficient pump",
+            "more efficient pump"
+          ]
+        },
+        {
+          "name": "Open valves fully",
+          "tier": 1,
+          "aliases": [
+            "fully open valves",
+            "open valves",
+            "valves fully open"
+          ]
+        },
+        {
+          "name": "Avoid throttling",
+          "tier": 2,
+          "aliases": [
+            "no throttling",
+            "stop throttling",
+            "remove throttling"
+          ]
+        },
+        {
+          "name": "Gradual transitions",
+          "tier": 2,
+          "aliases": [
+            "gradual contraction",
+            "gradual expansion",
+            "tapered reducer",
+            "conical diffuser",
+            "diffuser"
+          ]
+        },
+        {
+          "name": "Bellmouth entrance",
+          "tier": 2,
+          "aliases": [
+            "rounded entrance",
+            "bell mouth",
+            "bell-mouthed inlet",
+            "rounded inlet"
+          ]
+        },
+        {
+          "name": "Low-loss valves",
+          "tier": 2,
+          "aliases": [
+            "full port valve",
+            "full-bore ball valve",
+            "full port",
+            "full bore valve"
+          ]
+        },
+        {
+          "name": "Remove trapped air",
+          "tier": 2,
+          "aliases": [
+            "air release valves",
+            "air valves",
+            "bleed air",
+            "remove air pockets"
+          ]
+        },
+        {
+          "name": "Operate near BEP",
+          "tier": 2,
+          "aliases": [
+            "best efficiency point",
+            "BEP",
+            "run at BEP"
+          ]
+        },
+        {
+          "name": "High-efficiency motor",
+          "tier": 2,
+          "aliases": [
+            "premium efficiency motor",
+            "efficient motor",
+            "premium motor"
+          ]
+        },
+        {
+          "name": "Parallel pipes",
+          "tier": 2,
+          "aliases": [
+            "looping",
+            "add a parallel line",
+            "twin main",
+            "parallel line"
+          ]
+        },
+        {
+          "name": "Clean strainers",
+          "tier": 2,
+          "aliases": [
+            "clean filters",
+            "clean screens"
+          ]
+        },
+        {
+          "name": "Impeller trimming",
+          "tier": 3,
+          "aliases": [
+            "trim impeller",
+            "trimmed impeller"
+          ]
+        },
+        {
+          "name": "Drag reducing agent",
+          "tier": 3,
+          "aliases": [
+            "DRA",
+            "drag reducer",
+            "polymer additive",
+            "drag reducing additive",
+            "drag-reducing polymer"
+          ],
+          "note": "Long-chain polymers in ppm doses damp turbulence; used in crude and refined product pipelines."
+        },
+        {
+          "name": "Reduce static lift",
+          "tier": 3,
+          "aliases": [
+            "lower static head",
+            "raise suction level",
+            "raise wet well level",
+            "reduce elevation difference"
+          ]
+        },
+        {
+          "name": "Gravity flow",
+          "tier": 3,
+          "aliases": [
+            "gravity feed",
+            "use gravity"
+          ]
+        },
+        {
+          "name": "Lower viscosity",
+          "tier": 3,
+          "aliases": [
+            "heat the fluid",
+            "reduce viscosity",
+            "warmer fluid"
+          ]
+        },
+        {
+          "name": "Larger suction pipe",
+          "tier": 3,
+          "aliases": [
+            "bigger suction pipe",
+            "larger suction line"
+          ]
+        },
+        {
+          "name": "Lower pressure setpoint",
+          "tier": 3,
+          "aliases": [
+            "pressure management",
+            "reduce pressure setpoint"
+          ]
+        },
+        {
+          "name": "Ice pigging",
+          "tier": 4,
+          "aliases": [
+            "ice pig",
+            "ice slurry pigging"
+          ]
+        },
+        {
+          "name": "Foam swab",
+          "tier": 4,
+          "aliases": [
+            "poly pig",
+            "swabbing",
+            "foam pig"
+          ]
+        },
+        {
+          "name": "Turning vanes",
+          "tier": 4,
+          "aliases": [
+            "guide vanes",
+            "splitter vanes",
+            "vaned elbow"
+          ]
+        },
+        {
+          "name": "Pump scheduling",
+          "tier": 4,
+          "aliases": [
+            "optimize pump scheduling",
+            "pump scheduling optimization",
+            "pump optimization"
+          ]
+        },
+        {
+          "name": "Raise Hazen-Williams C",
+          "tier": 4,
+          "aliases": [
+            "higher C factor",
+            "increase C factor",
+            "higher Hazen-Williams C"
+          ]
+        },
+        {
+          "name": "Riblets",
+          "tier": 5,
+          "aliases": [
+            "riblet surface",
+            "sharkskin surface",
+            "shark skin"
+          ],
+          "note": "Tiny streamwise grooves that trim turbulent skin friction by several percent, as on shark skin."
+        },
+        {
+          "name": "Toms effect",
+          "tier": 5,
+          "aliases": [
+            "Toms phenomenon",
+            "polymer drag reduction"
+          ],
+          "note": "B. A. Toms reported in 1948 that a dash of polymer slashes turbulent pipe friction; the basis of drag reducing agents."
+        }
+      ]
+    },
+    {
+      "id": "flu-nozzle-jet-uses",
+      "topic": "fluids-hydraulics",
+      "text": "Name something that uses a nozzle or a fluid jet to do its job",
+      "difficulty": "intro",
+      "fe": [
+        "fluid-mechanics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Fire hose",
+          "tier": 0,
+          "aliases": [
+            "fire hose nozzle",
+            "fire nozzle"
+          ]
+        },
+        {
+          "name": "Garden hose nozzle",
+          "tier": 0,
+          "aliases": [
+            "hose nozzle",
+            "spray nozzle",
+            "garden hose"
+          ]
+        },
+        {
+          "name": "Pressure washer",
+          "tier": 0,
+          "aliases": [
+            "power washer",
+            "pressure washing",
+            "power washing"
+          ]
+        },
+        {
+          "name": "Sprinkler",
+          "tier": 0,
+          "aliases": [
+            "lawn sprinkler",
+            "irrigation sprinkler"
+          ]
+        },
+        {
+          "name": "Shower head",
+          "tier": 0,
+          "aliases": [
+            "shower"
+          ]
+        },
+        {
+          "name": "Jet engine",
+          "tier": 0,
+          "aliases": [
+            "jet",
+            "turbojet",
+            "turbofan"
+          ]
+        },
+        {
+          "name": "Rocket engine",
+          "tier": 1,
+          "aliases": [
+            "rocket",
+            "rocket nozzle"
+          ]
+        },
+        {
+          "name": "Waterjet cutter",
+          "tier": 1,
+          "aliases": [
+            "water jet cutting",
+            "waterjet",
+            "abrasive waterjet"
+          ]
+        },
+        {
+          "name": "Fountain",
+          "tier": 1,
+          "aliases": [
+            "water fountain",
+            "decorative fountain"
+          ]
+        },
+        {
+          "name": "Fire sprinkler",
+          "tier": 1,
+          "aliases": [
+            "sprinkler head",
+            "fire sprinkler head"
+          ]
+        },
+        {
+          "name": "Spray paint can",
+          "tier": 1,
+          "aliases": [
+            "aerosol can",
+            "spray can",
+            "aerosol",
+            "spray paint"
+          ]
+        },
+        {
+          "name": "Fuel injector",
+          "tier": 1,
+          "aliases": [
+            "fuel injection",
+            "injector"
+          ]
+        },
+        {
+          "name": "Jet ski",
+          "tier": 1,
+          "aliases": [
+            "PWC",
+            "wave runner"
+          ]
+        },
+        {
+          "name": "Inkjet printer",
+          "tier": 1,
+          "aliases": [
+            "inkjet"
+          ]
+        },
+        {
+          "name": "Hot tub jets",
+          "tier": 1,
+          "aliases": [
+            "jacuzzi",
+            "spa jets",
+            "jacuzzi jets"
+          ]
+        },
+        {
+          "name": "Car wash",
+          "tier": 1
+        },
+        {
+          "name": "Fire extinguisher",
+          "tier": 1,
+          "aliases": [
+            "extinguisher"
+          ]
+        },
+        {
+          "name": "Spray bottle",
+          "tier": 1,
+          "aliases": [
+            "squirt bottle",
+            "trigger sprayer"
+          ]
+        },
+        {
+          "name": "Water gun",
+          "tier": 1,
+          "aliases": [
+            "squirt gun",
+            "super soaker"
+          ]
+        },
+        {
+          "name": "Paint sprayer",
+          "tier": 1,
+          "aliases": [
+            "airless sprayer",
+            "paint spray gun",
+            "spray gun"
+          ]
+        },
+        {
+          "name": "Pelton wheel",
+          "tier": 2,
+          "aliases": [
+            "Pelton turbine",
+            "impulse turbine",
+            "Pelton"
+          ]
+        },
+        {
+          "name": "Water cannon",
+          "tier": 2
+        },
+        {
+          "name": "Sandblaster",
+          "tier": 2,
+          "aliases": [
+            "sandblasting",
+            "abrasive blasting",
+            "media blasting"
+          ]
+        },
+        {
+          "name": "Shotcrete nozzle",
+          "tier": 2,
+          "aliases": [
+            "shotcrete",
+            "gunite",
+            "sprayed concrete"
+          ]
+        },
+        {
+          "name": "Jet grouting",
+          "tier": 2,
+          "aliases": [
+            "jet grout"
+          ]
+        },
+        {
+          "name": "Hydro excavation",
+          "tier": 2,
+          "aliases": [
+            "hydrovac"
+          ]
+        },
+        {
+          "name": "Sewer jetter",
+          "tier": 2,
+          "aliases": [
+            "hydro jetting",
+            "sewer jetting",
+            "jet rodding",
+            "jetter",
+            "jet vac"
+          ]
+        },
+        {
+          "name": "Snowmaking gun",
+          "tier": 2,
+          "aliases": [
+            "snow gun",
+            "snow cannon",
+            "snowmaker",
+            "snow making machine"
+          ]
+        },
+        {
+          "name": "Dishwasher",
+          "tier": 2,
+          "aliases": [
+            "dishwasher spray arm"
+          ]
+        },
+        {
+          "name": "Bidet",
+          "tier": 2
+        },
+        {
+          "name": "Water flosser",
+          "tier": 2,
+          "aliases": [
+            "Waterpik",
+            "oral irrigator"
+          ]
+        },
+        {
+          "name": "Crop sprayer",
+          "tier": 2,
+          "aliases": [
+            "boom sprayer",
+            "agricultural sprayer"
+          ]
+        },
+        {
+          "name": "Center pivot irrigation",
+          "tier": 2,
+          "aliases": [
+            "center pivot",
+            "pivot irrigation"
+          ]
+        },
+        {
+          "name": "Cutting torch",
+          "tier": 2,
+          "aliases": [
+            "welding torch",
+            "oxy torch",
+            "oxyacetylene torch",
+            "blowtorch"
+          ]
+        },
+        {
+          "name": "Hand dryer",
+          "tier": 2,
+          "aliases": [
+            "jet hand dryer",
+            "Dyson Airblade"
+          ]
+        },
+        {
+          "name": "Leaf blower",
+          "tier": 2,
+          "aliases": [
+            "backpack blower"
+          ]
+        },
+        {
+          "name": "Air blow gun",
+          "tier": 3,
+          "aliases": [
+            "blow gun",
+            "air nozzle",
+            "compressed air nozzle"
+          ]
+        },
+        {
+          "name": "Hydrodemolition",
+          "tier": 3,
+          "aliases": [
+            "hydroblasting"
+          ]
+        },
+        {
+          "name": "Fire monitor",
+          "tier": 3,
+          "aliases": [
+            "deck gun",
+            "water monitor",
+            "master stream"
+          ]
+        },
+        {
+          "name": "Hydroseeder",
+          "tier": 3,
+          "aliases": [
+            "hydroseeding",
+            "hydromulching"
+          ]
+        },
+        {
+          "name": "Jet boat",
+          "tier": 3,
+          "aliases": [
+            "jet drive",
+            "waterjet propulsion"
+          ]
+        },
+        {
+          "name": "Steam turbine",
+          "tier": 3,
+          "aliases": [
+            "steam nozzle",
+            "impulse steam turbine"
+          ]
+        },
+        {
+          "name": "Pile jetting",
+          "tier": 3,
+          "aliases": [
+            "jetting piles",
+            "jetted piles",
+            "water jetting"
+          ]
+        },
+        {
+          "name": "Gas stove burner",
+          "tier": 3,
+          "aliases": [
+            "gas burner",
+            "stove burner",
+            "burner orifice"
+          ]
+        },
+        {
+          "name": "Air knife",
+          "tier": 4,
+          "aliases": [
+            "air knives"
+          ]
+        },
+        {
+          "name": "De Laval nozzle",
+          "tier": 4,
+          "aliases": [
+            "convergent-divergent nozzle",
+            "Laval nozzle",
+            "CD nozzle"
+          ]
+        },
+        {
+          "name": "Water injection dredger",
+          "tier": 5,
+          "aliases": [
+            "water injection dredging",
+            "WID"
+          ],
+          "note": "Low-pressure water jets fluidize bed silt so it flows away as a density current; no pumping of spoil."
+        },
+        {
+          "name": "Radial jet drilling",
+          "tier": 5,
+          "aliases": [
+            "water jet drilling",
+            "jet drilling"
+          ],
+          "note": "High-pressure water jets bore small lateral holes out from a well to boost its yield."
+        }
+      ]
     }
   ]
 }

@@ -159,3 +159,30 @@ Standard numbers (drafter wrote them from memory): confirmed on en.wikipedia.org
   - Cut Vessel impact, Berthing load and Mooring load (forces from vessels, not from the water).
   - Cut aliases "friction" and "fluid friction" on Bed shear stress (generic).
   - Cut alias "lateral pressure" on Hydrostatic pressure (also earth pressure).
+
+## Review: round 5 prompts (2026-12-18)
+Skeptical-PE pass on the 6 round-5 draft prompts in content/drafts/fluids-hydraulics.json. Checks after edits: `content:drafts check --topic fluids-hydraulics` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 5 kept, 1 cut, 0 reworded; 6 answers cut; 4 aliases cut; 1 retier; 2 notes fixed.
+
+Facts checked: Toms 1948 polymer drag reduction (Wikipedia, Toms effect); Giffard injector (Wikipedia, Injector: invented early 1850s, patented in France 1858). AWWA C651 (tablet, continuous-feed and slug methods), C600 and C605 went out with the cut prompt.
+
+- flu-pipeline-acceptance-tests: CUT. Near-duplicate of the codes-standards draft cod-pipe-acceptance-test ("Name a test, check or step before a new water main or sewer line goes into service"): almost the same text and 27 of 38 answers shared by name or alias (the validator compares answer names only, so it slipped under the 50% check). It also shares 21 answers with the construction-management draft cm-water-sewer-pipe-install-step. Narrowing would have left a thin, mostly duplicated list. If the codes-standards review cuts its version instead, this prompt can come back from the round-5 draft.
+- flu-water-hammer-control: kept.
+  - Retier Surge anticipator valve T1→T2 (a pump-station specialty valve).
+  - Fixed note on Closure longer than 2L/a ("well below" overstated; the rise stays below Joukowsky because the relief wave returns before closure ends).
+- flu-low-water-pressure-causes: kept.
+- flu-bernoulli-venturi-things: kept. Cut every answer whose Bernoulli/Venturi explanation is disputed or wrong:
+  - Cut Ball in air jet (held by flow curvature / Coanda effect; the Bernoulli story is a known misconception).
+  - Cut Train slipstream (the pull is air dragged along by the train's boundary layer and the pressure pulse, not Bernoulli).
+  - Cut Wind between tall buildings (wind-engineering studies show the "Venturi effect" in building passages is largely absent; flow diverts around the pair).
+  - Cut Umbrella flipping (mostly stagnation pressure under the canopy, not Bernoulli suction).
+  - Cut Chimney draft (draft is mainly the stack effect; wind suction at the top is secondary).
+  - Cut Venturi mask (despite the name, air is entrained by jet shear mixing, not by a Venturi pressure drop).
+  - Kept Airplane wing (the pressure difference Bernoulli describes is real; the note already says flow turning is part of the full story), and the airfoil family (helicopter rotor, wind turbine blade, sail, Frisbee).
+  - Cut aliases "race car" and "race car wing" on Ground effect car (a rear wing is an inverted airfoil, not the venturi floor; "race car" is vague).
+  - Cut alias "flume" on Venturi flume (generic).
+  - Cut alias "injector" on Giffard injector (generic; the prompt has two other injectors). Note now says "patented 1858" (Giffard invented it in 1852).
+- flu-reduce-head-loss: kept.
+- flu-nozzle-jet-uses: kept.
+- Coordinator note: the codes-standards twin (cod-pipe-acceptance-test) is also cut; the question is still largely covered by cm-water-sewer-pipe-install-step (testing and disinfection steps), so neither version ships.

@@ -155,3 +155,15 @@ Prompts reviewed: 6. Kept: 5. Cut: 1. Reworded: 0. Answers cut: 1 (in kept promp
 - `cm-make-ready-constraint` / "Funding": cut alias "payment". Payment is not a precondition for a crew to start a task.
 - Checked and kept: `cm-project-kpi` shares 11 earned value answers (SPI, CPI, CV, SV, EV, EAC, ETC, VAC, TCPI, critical ratio, percent complete) with live `cm-earned-value-term`. That is under the overlap limit, and the prompt is much broader (safety, quality, RFIs, cash), so it doesn't play as a repeat. Also kept the general conditions items that some estimators carry as markups instead (bonds, insurance, tower crane).
 - Tool note: `content:drafts check` does not report schema errors whose location is the topic file (for example a note over 160 characters). It just prints "0 draft prompts, 0 answers — 0 errors", so that output means the drafts failed to load, not that they passed.
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded: 1. Answers cut: 0. Aliases cut: 4. Retiers: 3.
+
+- `cm-new-road-build-step`: reworded "from clearing the land to opening it to traffic" to "from planning to opening it to traffic". Design, Right-of-way acquisition, Environmental permits and Utility relocation all come before clearing, so the old range excluded answers the prompt keeps.
+- `cm-new-road-build-step` / "Utility locates": retier 4→3. 811 locates are everyday practice (tier 0 in the pipe prompt); 3 reflects that fewer people think of them for a road job.
+- `cm-new-road-build-step` / "As-built drawings": retier 4→3, consistent with the pipe prompt.
+- `cm-new-road-build-step` / "Raised pavement markers": retier 5→4. RPMs are familiar to any roadway engineer; not a deep cut.
+- `cm-new-road-build-step` / "Geotextile": cut alias "geogrid". A geogrid is a reinforcement grid, a different product from geotextile fabric.
+- `cm-water-sewer-pipe-install-step` / "Warning tape": cut alias "caution tape". Caution tape is barricade tape, not buried detectable warning tape.
+- `cm-water-sewer-pipe-install-step` / "Initial backfill": cut aliases "embedment" and "pipe embedment". Embedment (ASTM D2321) covers bedding, haunching and initial backfill together, which are separate answers here.
+- Checked and kept: AWWA C651 tablet, continuous-feed (24 h hold) and slug methods and their notes; air, vacuum, mandrel, infiltration/exfiltration tests; lamping; blue tops note; prime vs tack coat; RCSC pre-installation verification (Skidmore-Wilhelm) note; multiple lift rigging and CDZ (OSHA Subpart R); AIA G702/G703 lines (original contract sum, net change by change orders, contract sum to date, total completed and stored, total earned less retainage, less previous certificates, current payment due, balance to finish including retainage) and notarization; bill of sale and consent of surety; all above-ceiling and pre-bid site visit answers.

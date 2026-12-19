@@ -131,3 +131,14 @@ Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 1 answer cut, 1 retier, 5 a
 - sur-gnss-bad-position, "Satellite clock error" alias "receiver clock error": cut (a different error source; receiver clock bias is solved for in the position).
 - Checked and kept: Selective availability (off May 2000), GPS week rollover (1024-week counter), plate-motion epoch note, trunnion axis check, laser Class 3R note.
 - sur-monument-disturbance, sur-crew-hazard, sur-line-of-sight-obstruction: no changes.
+
+## Review: round 5 prompts (2026-12-18)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 1 reworded. 1 answer cut, 3 retiers, 1 answer renamed, 10 aliases cut, 1 alias fixed, 1 alias added, 1 note fixed.
+
+- sur-earth-observation-satellite: checked that every mission and sensor is real, correctly spelled and not GNSS. Retiers: Sentinel T0 to T1 (rarer than Landsat for this audience; sur-photogrammetry already has it a tier above Landsat), ICESat T1 to T2 and GRACE T1 to T2 (familiar mainly to geodesists and hydrologists). Cut aliases "maxar" (WorldView) and "planet labs" (PlanetScope). They are company names, and each company also flies other listed satellites (GeoEye-1, SkySat). Cut the GOCE full-name alias (longer than 6 words; no one types it in 25 s). Added "sentinel-3" alias to Sentinel, because the number rule would otherwise block it. Seasat note reworded to "carried one of the first spaceborne SARs" (Wikipedia does not support "first civil SAR"). Checked: NISAR launched 30 July 2025, IKONOS (1999, first publicly available 1 m imagery), SWOT (2022), GEDI on the ISS.
+- sur-deformation-monitoring-target, "Seawall": renamed "Seawall or coastal bluff" so that its aliases "coastal cliff" and "bluff" fit.
+- sur-relies-on-surveyor: reworded to "Name a profession, business or agency that relies on a land surveyor's work". DOT, FEMA, the building department, the tax assessor, courts and airport authority are agencies. Cut aliases: "flood insurance" (a product), "tax collector" (does not use surveys), "landscaper" and "landscaping company" (not a landscape architect), "concrete finisher" (a different trade), "precision agriculture" (a practice, not a profession) and "soil scientist" (not a septic designer).
+- sur-survey-job-role: fixed alias casing "bLM cadastral surveyor" to "blm cadastral surveyor". It overlaps eth-firm-job-title on a few titles (party chief, survey technician, CAD technician, GIS analyst), but most of the list is surveying-specific.
+- sur-surveys-disagree-reason, "Earth curvature": cut. On a property-sized survey, curvature is negligible and is not a realistic reason two surveys disagree (grid vs ground covers the real projection effect). It shares some terms with sur-errors and sur-boundary, but the framing is different. Kept.
+- sur-boundary-research-record: no changes. Checked: ICC railroad valuation maps (early 1900s), Sanborn maps.

@@ -162,3 +162,25 @@ Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 0 answers cut; 1 answer a
 - hyd-house-rainwater-features: kept. Cut alias "slope" on Grading (generic); cut "pervious concrete" on Permeable pavers (a different product).
 - hyd-dam-inspection-warning-signs: kept, no changes. Overlaps hyd-levee-parts-failures on about 16 of 51 answers (embankment failure signs), well under the limit.
 - hyd-streambank-stabilization: kept. Cut alias "seawall" on Bulkhead (a coastal structure). Overlaps hyd-erosion-sediment-control on about 18 of 57 answers, under the limit.
+
+## Review: round 5 prompts (2026-12-18)
+Skeptical-PE pass on the 6 round-5 draft prompts in content/drafts/hydrology-water-resources.json. Checks after edits: `content:drafts check --topic hydrology-water-resources` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 1 reworded; 2 answers cut; 4 aliases cut; 1 answer renamed; 2 retiers.
+
+Facts checked: USGS water year Oct 1–Sep 30 (Wikipedia, Water year); AWWA M36 water audit manual and ILI = CARL/UARL (Wikipedia, Non-revenue water). Not on an allowed source but kept as well established: SNOW-17 (Anderson's NWS temperature-index model), SNODAS (NOAA NOHRSC), USGS guidance of 25–30 measurement verticals with ideally no more than 5% of flow in one (Turnipseed and Sauer, USGS TM 3-A8). Flagged to the maintainer.
+
+- hyd-snow-hydrology: kept.
+  - Cut alias "density" on Snow density (generic).
+  - Retier Snow pillow T1→T2 and Snow course T1→T2 (western-US snow survey gear; not what most FE students say first).
+- hyd-well-yield-loss: kept.
+  - Renamed Stream depletion → Loss of stream recharge, aliases "stream disconnection", "losing connection to stream", "stream dried up" ("stream depletion" is the standard term for a well depleting a stream, the opposite direction).
+- hyd-streamflow-gaging: kept.
+  - Cut alias "streamflow" on Discharge (the prompt's own word).
+- hyd-groundwater-recharge: kept.
+- hyd-urban-flood-hotspots: kept.
+  - Cut Highway sag inlets (same place as Sag in the road, which already takes "sag inlet").
+  - Cut Sunny-day flooding spots (tidal flooding without rain; the prompt asks about a heavy storm).
+- hyd-water-demand-terms: kept, reworded "Name a water demand category or term a water utility plans for" → "Name a water use category or water demand term used in water supply planning" (Thermoelectric, Mining, Aquaculture, Livestock, Self-supplied and Instream flow are USGS water-use categories outside a utility's own demand; every answer fits the new text).
+  - Cut alias "municipal use" on Institutional (municipal use usually means public supply as a whole).
+  - Cut alias "water loss" on Unaccounted-for water (also real losses / NRW).

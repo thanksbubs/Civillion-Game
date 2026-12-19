@@ -128,3 +128,16 @@ Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded/narrowed: 2 (one renamed). Answer
 - `eco-cost-saving-idea` / "Mass timber": cut. Whether it is cheaper than steel or concrete is disputed; its claimed savings are mostly schedule.
 - `eco-cost-saving-idea` / "Phased construction": cut. Phasing spreads funding over time but usually raises total construction cost.
 - Checked and kept: `eco-economy-study-decision` (all answers are real economy-study decisions); Percent for art (~1%); FF&E, OCIP, bond issuance costs; Wall-to-floor ratio and net-to-gross notes; Design-build delivery and Performance-based seismic design as cost-saving ideas.
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded/narrowed: 1. Answers cut: 10. Aliases cut: 3. Retiers: 0. Notes fixed: 1.
+
+- `eco-highway-cost-driver` narrowed to "Name a site condition or design feature that makes a new highway cost more per mile to build". As drafted it was a word-for-word twin of live `eco-building-cost-driver` and its market answers repeated that prompt and `eco-bid-over-estimate-reason`. The site/design angle (bridges, ROW, terrain, interchanges, rock, wetlands, permafrost) is the distinct part.
+  - Cut 8 market or contracting answers that no longer fit: Labor costs, Material prices, Escalation, Few bidders, Small project size, Accelerated schedule, Permitting, Night work (also under Work hour restrictions in `eco-bid-over-estimate-reason`).
+  - Kept Traffic control and Phased construction (forced by existing traffic on the site), Remote location and Short construction season (site conditions).
+- `eco-pays-back-upgrade` / "Jointless bridge": cut. Integral-abutment bridges usually cost less up front too (no bearings or joints), so it doesn't fit "costs more up front".
+- `eco-pays-back-upgrade` / "Weathering steel": cut. FHWA presents weathering steel as cutting initial cost by eliminating paint, so it isn't an up-front premium.
+- `eco-pays-back-upgrade`: checked overlap with `eco-life-cycle-cost-category` (cost categories, not upgrades), `eco-cost-saving-idea` (the opposite: cutting first cost) and `env-carbon-footprint-reduction` (carbon, not payback). Distinct; kept.
+- `eco-jobsite-injury-cost` / "Uninsured costs": cut aliases "hidden costs" (the prompt's own words) and "indirect costs" (restates the prompt's "hidden" and would score a tier-5 for no real answer).
+- `eco-rent-vs-buy-equipment` / "Off the balance sheet": cut alias "operating lease"; under ASC 842 operating leases are on the balance sheet. Note reworded: the 12-months-or-less exemption is an election ("can elect to keep ... off the balance sheet"), not automatic.
+- Checked and kept: gradient note (first G at end of year 2); financing-cost double count; multiple IRRs; transfers in societal B/C; reinvestment-rate note (standard textbook framing); AWWA/plant O&M items (ozone/LOX, dechlorination with sodium bisulfite or SO2, demand charges); EMR; below-breakeven-hours note; wet (operated) rental.

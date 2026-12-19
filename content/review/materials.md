@@ -123,3 +123,21 @@ Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 2. Aliases cut 8. Ret
 - `mat-hot-cold-weather-precaution`: cut alias "weather" on Check the forecast (the prompt's own word).
 
 Checked and kept: C39 loading-rate band, C31 level-surface rule, will-call and pump primer ordering, Sasobit/Evotherm/zeolite WMA, REOB/VTAE, Elvaloy RET, TLA, Gilsonite, vented heaters and gradual cooldown (ACI 306), liquid nitrogen cooling, SCM benefits (DEF mitigation, ITZ, brighter slag concrete).
+
+## Review: round 5 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 2. Answers cut 34. Answers added 1 (split from an alias). Aliases cut or moved 11. Retiers 4.
+
+- `mat-genericized-brand-name`: cut Weed Eater (a lawn tool, not a construction product); Bondo (genericized for auto body filler, not in construction); Typar (a Tyvek competitor nobody uses as the generic word); Phillips screw (an eponymous patented design, not a clearly genericized trademark); BX cable (could not confirm that BX started as a trade name).
+- `mat-genericized-brand-name` / Porta Potti: cut aliases "porta john", "port a john" (Porta-John is a different brand).
+- `mat-genericized-brand-name` notes: Spackle is now an abandoned Muralo trademark; Linoleum note no longer gives a decade (Wikipedia gives no ruling date); Styrofoam note now says "any polystyrene foam". Escalator (Otis registration until 1950) confirmed on Wikipedia.
+- `mat-made-of-aluminum`: reworded to "Name something in construction or infrastructure that's commonly made of aluminum" so every answer has a construction angle. Cut the consumer, vehicle and aerospace answers: Soda can, Aluminum foil, Airplane, Boat, Bicycle frame, Car wheels, Patio furniture, Cookware, Baseball bat, Truck trailer, Car body panels, Engine block, Laptop case, Heat sink, Rail car, Wheelchair, Crutches, Tent poles, Satellite, Ship superstructure.
+- `mat-made-of-aluminum`: cut Smithfield Street Bridge deck (the 1933 aluminum deck could not be confirmed on Wikipedia or the ASCE landmark page).
+- `mat-made-of-aluminum`: Arvida Bridge note fixed. It was not the first all-aluminum bridge (the 1946 Massena, NY railroad bridge came first), so the note now says it is one of the first and still the longest. Renamed Washington Monument capstone to Washington Monument apex (the capstone is marble; the 100 oz aluminum tip sits on top), with "capstone" kept as an alias.
+- `mat-made-of-aluminum`: split Screed out of Bull float. The aliases "screed", "straightedge" and "concrete screed" named a different tool, so they now belong to a new Screed answer (T2). Cut aliases "roof" (Aluminum roofing), "duct" (Dryer vent duct) and "boat ramp" (Boat dock; ramps are concrete). All three were too generic or named a different thing.
+- `mat-made-of-aluminum` retiers (after the rewording): Siding T1→T0 and Gutters T1→T0 (the first things people say now), Road signs T2→T1, Aluminum roofing T3→T2.
+- `mat-tree-wood-construction`: reworded to "Name a tree whose wood is used for framing, timber, panels, piles, poles, posts or decking". Cut the furniture, cabinet and millwork species, which have no structural or site use: Maple, Mahogany, Walnut, Cherry, Ash, Hickory, Alder, Sapele.
+- `mat-sold-by-the-bag` / Paver base: moved aliases "paver sand", "leveling sand" and "bedding sand" to Sand (paver base is crushed stone; bedding sand is a separate bagged product).
+- `mat-made-in-kiln-furnace` / Tempered glass: cut alias "safety glass" (laminated safety glass is not furnace-tempered).
+
+Checked and kept: every asbestos product (EPA-listed items such as chalkboards, elevator brake shoes, cooling-tower fill, ebony arc chutes and Zonolite are correct); the kiln and furnace notes (silica fume from silicon-metal EAFs, Lustron porcelain enamel, mineral wool cupola); the bagged-product list. Overlap: the brand prompt shares 9 tool names with `job-hand-power-tool`, but it asks a different question (genericized trademarks), so it was kept. Aluminum overlaps `mat-made-of-steel-iron` only on common objects.

@@ -164,3 +164,15 @@ Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 2. Aliases cut 4. Ret
 - `des-structural-submittal`: cut alias "rotational capacity test" on Pre-installation verification (a different ASTM F3125 test).
 
 Checked and kept: ASCE 7 garage loads (40 psf, 3,000 lb wheel load), short-column effect, encapsulated PT, interstitial floors, AISC fabricator certification.
+
+## Review: round 5 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 1. Answers cut 5. Aliases cut 7. Retiers 0.
+
+- `des-letter-named-member`: reworded to "...named for the letter it looks like" because 13 answers repeated `des-steel-shape-section-type`. Cut S shape and M shape (S = standard and M = miscellaneous, not letter shapes). Renamed W shape to H-beam (W stands for wide flange; the section looks like an H), with aliases "h-section" and "h shape"; "w section" and "wide flange" were dropped. Kept C, MC, L, WT, ST and MT (channel, angle and tee shapes look like their letters). Every designation was checked against AISC usage (W, S, M, HP, C, MC, L, WT, MT, ST), as were X, K, V, inverted-V/chevron and inverted-Y bracing, the W (Fink) truss, the K-truss, the USACE T-wall, H-frame scaffold, and T-, U-, J- and L-bolts.
+- `des-house-survive-storm-quake`: cut Roof-to-wall connectors (the same thing as Hurricane straps; its names moved there as aliases). Cut alias "strong-wall" from Steel moment frame at garage (a prefab shear wall, not a moment frame).
+- `des-wood-framing-connector`: cut Stud protector plate (protects pipes; it connects nothing) and Strong-Wall (a prefab shear wall panel, not a connector). Cut aliases "bracket" (Framing angle; too generic), "rafter tie" (Hurricane tie; a rafter tie is a wood member) and "megant" (Concealed beam hanger; could not confirm the product).
+- `des-metal-building-component`: cut alias "eave" from Eave trim (ambiguous with Eave strut).
+- `des-heavy-floor-item`: kept. Its overlap with the analysis draft was removed by cutting `ana-point-load-item`. The library stack room note (ASCE 7, 150 psf) is correct.
+- `des-cut-embodied-carbon`: kept. It shares 11 answers with `eco-cost-saving-idea` and 4 with `env-carbon-footprint-reduction`, but asks a distinct question; there was no basis to cut valid answers. ASTM C1866 (ground-glass pozzolan), Type IL, A913 and HYBRIT were checked.
+- `des-wood-framing-connector`: it shares 8 common connectors with `job-fastener-concrete-anchor` (25%), which is acceptable for a specialist connector prompt.

@@ -21652,6 +21652,2891 @@
           "note": "SPI x CPI, flags jobs slipping on both cost and time"
         }
       ]
+    },
+    {
+      "id": "cm-new-road-build-step",
+      "topic": "construction-management",
+      "text": "Name a step in building a new road, from planning to opening it to traffic",
+      "difficulty": "intro",
+      "fe": [
+        "construction",
+        "transportation"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Clearing and grubbing",
+          "tier": 0,
+          "aliases": [
+            "clearing",
+            "grubbing",
+            "clear and grub",
+            "land clearing",
+            "clear the land"
+          ]
+        },
+        {
+          "name": "Excavation",
+          "tier": 0,
+          "aliases": [
+            "excavate",
+            "digging",
+            "cuts",
+            "roadway excavation"
+          ]
+        },
+        {
+          "name": "Paving",
+          "tier": 0,
+          "aliases": [
+            "pave",
+            "asphalt",
+            "pour concrete",
+            "asphalt paving",
+            "laying asphalt",
+            "concrete paving",
+            "lay asphalt"
+          ]
+        },
+        {
+          "name": "Compaction",
+          "tier": 0,
+          "aliases": [
+            "compact",
+            "compacting",
+            "rolling",
+            "compact the soil"
+          ]
+        },
+        {
+          "name": "Grading",
+          "tier": 0,
+          "aliases": [
+            "grade",
+            "rough grading",
+            "fine grading",
+            "finish grading"
+          ]
+        },
+        {
+          "name": "Surveying",
+          "tier": 0,
+          "aliases": [
+            "survey",
+            "staking",
+            "survey staking",
+            "layout",
+            "construction staking",
+            "stake out"
+          ]
+        },
+        {
+          "name": "Striping",
+          "tier": 1,
+          "aliases": [
+            "pavement markings",
+            "line painting",
+            "paint lines",
+            "paint stripes",
+            "stripe"
+          ]
+        },
+        {
+          "name": "Base course",
+          "tier": 1,
+          "aliases": [
+            "base",
+            "aggregate base",
+            "gravel base",
+            "lay base",
+            "crushed stone base"
+          ]
+        },
+        {
+          "name": "Subgrade preparation",
+          "tier": 1,
+          "aliases": [
+            "subgrade",
+            "subgrade prep",
+            "prepare subgrade"
+          ]
+        },
+        {
+          "name": "Embankment",
+          "tier": 1,
+          "aliases": [
+            "fill",
+            "embankment construction"
+          ]
+        },
+        {
+          "name": "Erosion control",
+          "tier": 1,
+          "aliases": [
+            "silt fence",
+            "SWPPP",
+            "erosion and sediment control",
+            "sediment control"
+          ]
+        },
+        {
+          "name": "Traffic control",
+          "tier": 1,
+          "aliases": [
+            "maintenance of traffic",
+            "MOT",
+            "work zone traffic control",
+            "traffic control plan"
+          ]
+        },
+        {
+          "name": "Curb and gutter",
+          "tier": 1,
+          "aliases": [
+            "curbs",
+            "gutters"
+          ]
+        },
+        {
+          "name": "Signs",
+          "tier": 1,
+          "aliases": [
+            "signage",
+            "sign installation",
+            "install signs",
+            "road signs"
+          ]
+        },
+        {
+          "name": "Right-of-way acquisition",
+          "tier": 1,
+          "aliases": [
+            "right of way",
+            "ROW",
+            "buy land",
+            "land acquisition",
+            "ROW acquisition",
+            "buying right-of-way"
+          ]
+        },
+        {
+          "name": "Utility relocation",
+          "tier": 1,
+          "aliases": [
+            "utilities",
+            "move utilities",
+            "relocate utilities",
+            "utility work"
+          ]
+        },
+        {
+          "name": "Design",
+          "tier": 1,
+          "aliases": [
+            "road design",
+            "design plans",
+            "plans",
+            "engineering design"
+          ]
+        },
+        {
+          "name": "Culverts",
+          "tier": 2,
+          "aliases": [
+            "culvert installation",
+            "pipe culverts",
+            "box culvert"
+          ]
+        },
+        {
+          "name": "Storm drains",
+          "tier": 2,
+          "aliases": [
+            "storm sewer",
+            "inlets",
+            "storm drainage",
+            "drainage pipe",
+            "drainage"
+          ]
+        },
+        {
+          "name": "Proof rolling",
+          "tier": 2,
+          "aliases": [
+            "proof roll"
+          ]
+        },
+        {
+          "name": "Subbase",
+          "tier": 2,
+          "aliases": [
+            "subbase course",
+            "granular subbase"
+          ]
+        },
+        {
+          "name": "Guardrail",
+          "tier": 2,
+          "aliases": [
+            "guardrail installation",
+            "barrier"
+          ]
+        },
+        {
+          "name": "Sidewalks",
+          "tier": 2
+        },
+        {
+          "name": "Seeding",
+          "tier": 2,
+          "aliases": [
+            "seed and mulch",
+            "hydroseeding",
+            "topsoil",
+            "revegetation",
+            "sod",
+            "landscaping",
+            "hydroseed"
+          ]
+        },
+        {
+          "name": "Shoulders",
+          "tier": 2,
+          "aliases": [
+            "shoulder construction",
+            "build shoulders"
+          ]
+        },
+        {
+          "name": "Density testing",
+          "tier": 2,
+          "aliases": [
+            "compaction testing",
+            "nuclear density test",
+            "nuke gauge",
+            "density tests",
+            "compaction tests"
+          ]
+        },
+        {
+          "name": "Environmental permits",
+          "tier": 2,
+          "aliases": [
+            "permits",
+            "permitting",
+            "NEPA",
+            "environmental review",
+            "environmental clearance"
+          ]
+        },
+        {
+          "name": "Mobilization",
+          "tier": 2,
+          "aliases": [
+            "mobilize"
+          ]
+        },
+        {
+          "name": "Tack coat",
+          "tier": 2,
+          "aliases": [
+            "tack",
+            "tack coat application"
+          ]
+        },
+        {
+          "name": "Prime coat",
+          "tier": 2,
+          "aliases": [
+            "prime",
+            "priming"
+          ]
+        },
+        {
+          "name": "Final inspection",
+          "tier": 2,
+          "aliases": [
+            "inspection",
+            "final walkthrough"
+          ]
+        },
+        {
+          "name": "Opening to traffic",
+          "tier": 2,
+          "aliases": [
+            "ribbon cutting",
+            "grand opening",
+            "open to traffic",
+            "open the road"
+          ]
+        },
+        {
+          "name": "Ditches",
+          "tier": 3,
+          "aliases": [
+            "roadside ditch",
+            "ditching"
+          ]
+        },
+        {
+          "name": "Subgrade stabilization",
+          "tier": 3,
+          "aliases": [
+            "lime stabilization",
+            "cement stabilization",
+            "soil stabilization",
+            "chemical stabilization",
+            "stabilize subgrade"
+          ]
+        },
+        {
+          "name": "Geotextile",
+          "tier": 3,
+          "aliases": [
+            "geotextile fabric",
+            "fabric",
+            "filter fabric",
+            "separation fabric"
+          ]
+        },
+        {
+          "name": "Underdrains",
+          "tier": 3,
+          "aliases": [
+            "edge drains"
+          ]
+        },
+        {
+          "name": "Surface course",
+          "tier": 3,
+          "aliases": [
+            "wearing course",
+            "top course",
+            "surface layer",
+            "final lift",
+            "top lift"
+          ]
+        },
+        {
+          "name": "Binder course",
+          "tier": 3,
+          "aliases": [
+            "intermediate course",
+            "binder",
+            "binder lift"
+          ]
+        },
+        {
+          "name": "Joint sawing",
+          "tier": 3,
+          "aliases": [
+            "saw joints",
+            "sawing joints",
+            "sawcutting joints",
+            "saw cut joints"
+          ]
+        },
+        {
+          "name": "Curing",
+          "tier": 3,
+          "aliases": [
+            "cure",
+            "pavement curing",
+            "curing compound"
+          ]
+        },
+        {
+          "name": "Rumble strips",
+          "tier": 3
+        },
+        {
+          "name": "Bridge construction",
+          "tier": 3,
+          "aliases": [
+            "bridges",
+            "build bridges"
+          ]
+        },
+        {
+          "name": "Retaining walls",
+          "tier": 3
+        },
+        {
+          "name": "Lighting",
+          "tier": 3,
+          "aliases": [
+            "street lights",
+            "roadway lighting",
+            "light poles"
+          ]
+        },
+        {
+          "name": "Traffic signals",
+          "tier": 3,
+          "aliases": [
+            "signals",
+            "signal installation"
+          ]
+        },
+        {
+          "name": "Detours",
+          "tier": 3
+        },
+        {
+          "name": "Sound walls",
+          "tier": 4,
+          "aliases": [
+            "noise walls",
+            "noise barriers",
+            "sound barriers"
+          ]
+        },
+        {
+          "name": "Smoothness testing",
+          "tier": 4,
+          "aliases": [
+            "ride quality testing",
+            "IRI testing",
+            "profilograph",
+            "smoothness",
+            "ride quality"
+          ]
+        },
+        {
+          "name": "Pavement coring",
+          "tier": 4,
+          "aliases": [
+            "cores",
+            "coring",
+            "core samples"
+          ]
+        },
+        {
+          "name": "Undercutting",
+          "tier": 4,
+          "aliases": [
+            "undercut",
+            "remove unsuitable soils",
+            "muck excavation",
+            "unsuitable material removal",
+            "mucking out"
+          ]
+        },
+        {
+          "name": "Wetland mitigation",
+          "tier": 4,
+          "aliases": [
+            "wetlands",
+            "mitigation"
+          ]
+        },
+        {
+          "name": "Test strip",
+          "tier": 4,
+          "aliases": [
+            "control strip",
+            "test section"
+          ]
+        },
+        {
+          "name": "Punch list",
+          "tier": 4
+        },
+        {
+          "name": "As-built drawings",
+          "tier": 3,
+          "aliases": [
+            "as-builts",
+            "record drawings"
+          ]
+        },
+        {
+          "name": "Utility locates",
+          "tier": 3,
+          "aliases": [
+            "811",
+            "call 811",
+            "locates",
+            "one call",
+            "call before you dig"
+          ]
+        },
+        {
+          "name": "Surcharge loading",
+          "tier": 5,
+          "aliases": [
+            "preloading",
+            "surcharge",
+            "preload",
+            "surcharging"
+          ],
+          "note": "A temporary fill piled on soft ground to squeeze out settlement before paving."
+        },
+        {
+          "name": "Wick drains",
+          "tier": 5,
+          "aliases": [
+            "prefabricated vertical drains",
+            "PVDs",
+            "PVD",
+            "vertical drains"
+          ]
+        },
+        {
+          "name": "Raised pavement markers",
+          "tier": 4,
+          "aliases": [
+            "RPMs",
+            "reflectors",
+            "cat's eyes",
+            "road reflectors"
+          ]
+        },
+        {
+          "name": "Blue tops",
+          "tier": 5,
+          "aliases": [
+            "blue top stakes"
+          ],
+          "note": "Grade stakes painted blue on top that mark finished subgrade or base elevation."
+        }
+      ]
+    },
+    {
+      "id": "cm-water-sewer-pipe-install-step",
+      "topic": "construction-management",
+      "text": "Name a step in installing a new water main or sewer line",
+      "difficulty": "fe",
+      "fe": [
+        "construction",
+        "water-resources-environmental"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Excavation",
+          "tier": 0,
+          "aliases": [
+            "excavate",
+            "dig the trench",
+            "trenching",
+            "trench excavation",
+            "digging"
+          ]
+        },
+        {
+          "name": "Backfill",
+          "tier": 0,
+          "aliases": [
+            "backfilling",
+            "backfill the trench"
+          ]
+        },
+        {
+          "name": "Lay pipe",
+          "tier": 0,
+          "aliases": [
+            "pipe laying",
+            "laying pipe",
+            "install pipe",
+            "pipe installation"
+          ]
+        },
+        {
+          "name": "Compaction",
+          "tier": 0,
+          "aliases": [
+            "compact",
+            "compacting",
+            "tamping",
+            "compact backfill"
+          ]
+        },
+        {
+          "name": "Utility locates",
+          "tier": 0,
+          "aliases": [
+            "811",
+            "call 811",
+            "locates",
+            "one call",
+            "call before you dig",
+            "locate utilities"
+          ]
+        },
+        {
+          "name": "Trench box",
+          "tier": 1,
+          "aliases": [
+            "shoring",
+            "trench shield",
+            "trench protection",
+            "shore the trench"
+          ]
+        },
+        {
+          "name": "Pipe bedding",
+          "tier": 1,
+          "aliases": [
+            "bedding stone",
+            "bedding material",
+            "bed the pipe"
+          ]
+        },
+        {
+          "name": "Pressure test",
+          "tier": 1,
+          "aliases": [
+            "hydrostatic test",
+            "hydro test",
+            "pressure testing",
+            "leak test",
+            "leakage test",
+            "hydrostatic testing"
+          ]
+        },
+        {
+          "name": "Dewatering",
+          "tier": 1,
+          "aliases": [
+            "pump water out",
+            "wellpoints",
+            "dewater"
+          ]
+        },
+        {
+          "name": "Survey layout",
+          "tier": 1,
+          "aliases": [
+            "staking",
+            "survey",
+            "layout",
+            "line and grade",
+            "surveying",
+            "stake the line"
+          ]
+        },
+        {
+          "name": "Pavement restoration",
+          "tier": 1,
+          "aliases": [
+            "restore pavement",
+            "repave",
+            "patch paving",
+            "road restoration",
+            "restoration",
+            "trench patch"
+          ]
+        },
+        {
+          "name": "Traffic control",
+          "tier": 1,
+          "aliases": [
+            "MOT",
+            "flaggers",
+            "maintenance of traffic"
+          ]
+        },
+        {
+          "name": "Saw cutting",
+          "tier": 1,
+          "aliases": [
+            "sawcut",
+            "sawcut pavement",
+            "cut pavement"
+          ]
+        },
+        {
+          "name": "Joining pipe",
+          "tier": 1,
+          "aliases": [
+            "pipe joints",
+            "make joints",
+            "push-on joints",
+            "connect pipe",
+            "joint the pipe",
+            "make up joints"
+          ]
+        },
+        {
+          "name": "Disinfection",
+          "tier": 2,
+          "aliases": [
+            "chlorination",
+            "disinfect",
+            "chlorinate",
+            "disinfect the main"
+          ]
+        },
+        {
+          "name": "Flushing",
+          "tier": 2,
+          "aliases": [
+            "flush",
+            "flush the main",
+            "flush the line"
+          ]
+        },
+        {
+          "name": "Bacteriological test",
+          "tier": 2,
+          "aliases": [
+            "bac-t test",
+            "bacti test",
+            "bac-T",
+            "coliform test",
+            "bac-t sample",
+            "bacteriological sampling"
+          ]
+        },
+        {
+          "name": "Thrust blocks",
+          "tier": 2,
+          "aliases": [
+            "thrust blocking",
+            "concrete thrust block"
+          ]
+        },
+        {
+          "name": "Haunching",
+          "tier": 2,
+          "aliases": [
+            "haunch",
+            "haunching zone",
+            "haunch the pipe"
+          ]
+        },
+        {
+          "name": "Initial backfill",
+          "tier": 2,
+          "aliases": [
+            "pipe zone backfill"
+          ]
+        },
+        {
+          "name": "Tie-in",
+          "tier": 2,
+          "aliases": [
+            "connection to existing",
+            "connect to existing main",
+            "tie-ins"
+          ]
+        },
+        {
+          "name": "Valves",
+          "tier": 2,
+          "aliases": [
+            "install valves",
+            "gate valves",
+            "valve installation"
+          ]
+        },
+        {
+          "name": "Fire hydrants",
+          "tier": 2,
+          "aliases": [
+            "hydrants",
+            "install hydrants"
+          ]
+        },
+        {
+          "name": "Manholes",
+          "tier": 2,
+          "aliases": [
+            "set manholes",
+            "manhole installation"
+          ]
+        },
+        {
+          "name": "Grade check",
+          "tier": 2,
+          "aliases": [
+            "check grade",
+            "pipe laser",
+            "grade",
+            "shoot grade"
+          ]
+        },
+        {
+          "name": "CCTV inspection",
+          "tier": 2,
+          "aliases": [
+            "TV inspection",
+            "camera inspection",
+            "video inspection",
+            "televising",
+            "CCTV",
+            "sewer camera"
+          ]
+        },
+        {
+          "name": "Service connections",
+          "tier": 2,
+          "aliases": [
+            "services",
+            "laterals",
+            "service lines",
+            "house connections",
+            "service taps"
+          ]
+        },
+        {
+          "name": "Bypass pumping",
+          "tier": 2,
+          "aliases": [
+            "bypass",
+            "sewer bypass",
+            "bypass pump"
+          ]
+        },
+        {
+          "name": "Compaction testing",
+          "tier": 2,
+          "aliases": [
+            "density test",
+            "nuclear gauge",
+            "density testing",
+            "compaction tests"
+          ]
+        },
+        {
+          "name": "Erosion control",
+          "tier": 2,
+          "aliases": [
+            "silt fence",
+            "inlet protection",
+            "sediment control"
+          ]
+        },
+        {
+          "name": "Mandrel test",
+          "tier": 3,
+          "aliases": [
+            "deflection test",
+            "mandrel",
+            "mandrel testing",
+            "go no-go mandrel"
+          ]
+        },
+        {
+          "name": "Air test",
+          "tier": 3,
+          "aliases": [
+            "low-pressure air test",
+            "air testing"
+          ]
+        },
+        {
+          "name": "Tracer wire",
+          "tier": 3,
+          "aliases": [
+            "locating wire",
+            "locate wire",
+            "trace wire"
+          ]
+        },
+        {
+          "name": "Warning tape",
+          "tier": 3,
+          "aliases": [
+            "detectable warning tape",
+            "marking tape",
+            "utility warning tape"
+          ]
+        },
+        {
+          "name": "Restrained joints",
+          "tier": 3,
+          "aliases": [
+            "joint restraint",
+            "megalug",
+            "restraint"
+          ]
+        },
+        {
+          "name": "Wet tap",
+          "tier": 3,
+          "aliases": [
+            "hot tap",
+            "tapping sleeve",
+            "tapping sleeve and valve",
+            "live tap"
+          ]
+        },
+        {
+          "name": "Pipe inspection",
+          "tier": 3,
+          "aliases": [
+            "inspect pipe",
+            "check pipe for damage"
+          ]
+        },
+        {
+          "name": "As-built drawings",
+          "tier": 3,
+          "aliases": [
+            "as-builts",
+            "record drawings"
+          ]
+        },
+        {
+          "name": "Final backfill",
+          "tier": 3,
+          "aliases": [
+            "final backfill compaction"
+          ]
+        },
+        {
+          "name": "Rock excavation",
+          "tier": 3,
+          "aliases": [
+            "blasting",
+            "rock removal",
+            "rock trenching"
+          ]
+        },
+        {
+          "name": "Lowering pipe",
+          "tier": 3,
+          "aliases": [
+            "pipe slings",
+            "lift pipe",
+            "lower pipe into trench",
+            "lowering in"
+          ]
+        },
+        {
+          "name": "Infiltration test",
+          "tier": 3,
+          "aliases": [
+            "infiltration testing"
+          ]
+        },
+        {
+          "name": "Vacuum test",
+          "tier": 3,
+          "aliases": [
+            "manhole vacuum test",
+            "vacuum testing"
+          ]
+        },
+        {
+          "name": "Stringing pipe",
+          "tier": 3,
+          "aliases": [
+            "string pipe",
+            "pipe stringing",
+            "stringing"
+          ]
+        },
+        {
+          "name": "Polywrap",
+          "tier": 3,
+          "aliases": [
+            "polyethylene encasement",
+            "polyethylene wrap",
+            "poly encasement"
+          ]
+        },
+        {
+          "name": "Exfiltration test",
+          "tier": 4,
+          "aliases": [
+            "exfiltration testing"
+          ]
+        },
+        {
+          "name": "Customer notification",
+          "tier": 4,
+          "aliases": [
+            "shutdown notice",
+            "water shutdown",
+            "notify customers",
+            "shut off water",
+            "shutdown"
+          ]
+        },
+        {
+          "name": "Temporary water service",
+          "tier": 4,
+          "aliases": [
+            "temporary water",
+            "temp water",
+            "temporary bypass piping"
+          ]
+        },
+        {
+          "name": "Pigging",
+          "tier": 4,
+          "aliases": [
+            "poly pig",
+            "pig",
+            "swabbing",
+            "swab"
+          ]
+        },
+        {
+          "name": "Cathodic protection",
+          "tier": 4,
+          "aliases": [
+            "anodes",
+            "sacrificial anodes"
+          ]
+        },
+        {
+          "name": "Concrete encasement",
+          "tier": 4,
+          "aliases": [
+            "encasement",
+            "encase pipe",
+            "concrete encase"
+          ]
+        },
+        {
+          "name": "Tablet method",
+          "tier": 5,
+          "aliases": [
+            "chlorine tablets",
+            "HTH tablets",
+            "calcium hypochlorite tablets"
+          ],
+          "note": "AWWA C651 lets crews glue hypochlorite tablets inside pipe as it's laid."
+        },
+        {
+          "name": "Continuous feed method",
+          "tier": 5,
+          "aliases": [
+            "continuous feed",
+            "continuous-feed disinfection"
+          ],
+          "note": "AWWA C651: chlorine fed into the main while it fills, then held 24 hours."
+        },
+        {
+          "name": "Slug method",
+          "tier": 5,
+          "aliases": [
+            "slug chlorination",
+            "slug"
+          ],
+          "note": "AWWA C651: a high-strength chlorine slug moved slowly through the main."
+        },
+        {
+          "name": "Lamping",
+          "tier": 5,
+          "aliases": [
+            "lamp test",
+            "lamping sewer",
+            "lamping the line"
+          ],
+          "note": "Shining a light down a sewer run to check it's straight between manholes."
+        }
+      ]
+    },
+    {
+      "id": "cm-steel-building-erection-step",
+      "topic": "construction-management",
+      "text": "Name a step in erecting a structural steel building frame",
+      "difficulty": "fe",
+      "fe": [
+        "construction",
+        "structural"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Set columns",
+          "tier": 0,
+          "aliases": [
+            "erect columns",
+            "columns",
+            "column erection",
+            "stand columns",
+            "setting columns"
+          ]
+        },
+        {
+          "name": "Set beams",
+          "tier": 0,
+          "aliases": [
+            "beams",
+            "hang beams",
+            "beam erection",
+            "setting beams",
+            "hanging iron"
+          ]
+        },
+        {
+          "name": "Bolting",
+          "tier": 0,
+          "aliases": [
+            "bolt up",
+            "bolting connections",
+            "bolts",
+            "bolt connections"
+          ]
+        },
+        {
+          "name": "Welding",
+          "tier": 0,
+          "aliases": [
+            "weld",
+            "field welding",
+            "field welds"
+          ]
+        },
+        {
+          "name": "Crane picks",
+          "tier": 0,
+          "aliases": [
+            "hoisting",
+            "rigging",
+            "lifting",
+            "crane",
+            "crane lifts",
+            "picks",
+            "hoist steel"
+          ]
+        },
+        {
+          "name": "Anchor bolts",
+          "tier": 1,
+          "aliases": [
+            "anchor rods",
+            "set anchor bolts",
+            "anchor bolt layout"
+          ]
+        },
+        {
+          "name": "Foundations",
+          "tier": 1,
+          "aliases": [
+            "footings",
+            "pour footings",
+            "piers"
+          ]
+        },
+        {
+          "name": "Plumbing up",
+          "tier": 1,
+          "aliases": [
+            "plumb",
+            "plumbing",
+            "plumb and square",
+            "plumb the columns",
+            "plumb up"
+          ]
+        },
+        {
+          "name": "Metal decking",
+          "tier": 1,
+          "aliases": [
+            "decking",
+            "deck",
+            "lay deck",
+            "install deck",
+            "metal deck",
+            "floor deck",
+            "roof deck"
+          ]
+        },
+        {
+          "name": "Bracing",
+          "tier": 1,
+          "aliases": [
+            "braces",
+            "install bracing",
+            "cross bracing",
+            "permanent bracing"
+          ]
+        },
+        {
+          "name": "Topping out",
+          "tier": 1,
+          "aliases": [
+            "topping-out ceremony",
+            "top out",
+            "last beam"
+          ]
+        },
+        {
+          "name": "Steel delivery",
+          "tier": 1,
+          "aliases": [
+            "delivery",
+            "truck delivery"
+          ]
+        },
+        {
+          "name": "Temporary bracing",
+          "tier": 1,
+          "aliases": [
+            "guy cables",
+            "guying",
+            "temporary guys",
+            "temp bracing",
+            "guy wires"
+          ]
+        },
+        {
+          "name": "Shakeout",
+          "tier": 2,
+          "aliases": [
+            "sorting steel",
+            "sort pieces"
+          ]
+        },
+        {
+          "name": "Base plates",
+          "tier": 2,
+          "aliases": [
+            "set base plates",
+            "setting plates",
+            "leveling plates"
+          ]
+        },
+        {
+          "name": "Grouting",
+          "tier": 2,
+          "aliases": [
+            "grout base plates",
+            "grout",
+            "non-shrink grout"
+          ]
+        },
+        {
+          "name": "Shear studs",
+          "tier": 2,
+          "aliases": [
+            "studs",
+            "stud welding",
+            "shoot studs",
+            "headed studs",
+            "weld studs"
+          ]
+        },
+        {
+          "name": "Connecting",
+          "tier": 2,
+          "aliases": [
+            "connections",
+            "making connections",
+            "connectors",
+            "connector crew",
+            "raising gang",
+            "raising"
+          ]
+        },
+        {
+          "name": "Erection plan",
+          "tier": 2,
+          "aliases": [
+            "erection drawings",
+            "erection sequence",
+            "site-specific erection plan",
+            "sequence"
+          ]
+        },
+        {
+          "name": "Survey layout",
+          "tier": 2,
+          "aliases": [
+            "layout",
+            "column lines",
+            "gridlines",
+            "survey"
+          ]
+        },
+        {
+          "name": "Bolt tightening",
+          "tier": 2,
+          "aliases": [
+            "tightening",
+            "snug tight",
+            "pretensioning",
+            "turn-of-nut",
+            "torquing bolts",
+            "TC bolts",
+            "twist-off bolts",
+            "tension control bolts",
+            "torque bolts"
+          ]
+        },
+        {
+          "name": "Inspection",
+          "tier": 2,
+          "aliases": [
+            "special inspection",
+            "steel inspection",
+            "bolt inspection",
+            "weld inspection"
+          ]
+        },
+        {
+          "name": "Fireproofing",
+          "tier": 2,
+          "aliases": [
+            "spray fireproofing",
+            "SFRM",
+            "spray-on fireproofing"
+          ]
+        },
+        {
+          "name": "Joists",
+          "tier": 2,
+          "aliases": [
+            "steel joists",
+            "bar joists",
+            "set joists"
+          ]
+        },
+        {
+          "name": "Concrete on deck",
+          "tier": 2,
+          "aliases": [
+            "pour slab",
+            "pour deck",
+            "slab on deck",
+            "pour floors"
+          ]
+        },
+        {
+          "name": "Perimeter cables",
+          "tier": 2,
+          "aliases": [
+            "perimeter safety cable",
+            "cabling",
+            "safety cables"
+          ]
+        },
+        {
+          "name": "Girts and purlins",
+          "tier": 3,
+          "aliases": [
+            "girts",
+            "purlins"
+          ]
+        },
+        {
+          "name": "Shimming",
+          "tier": 3,
+          "aliases": [
+            "shims",
+            "shim packs"
+          ]
+        },
+        {
+          "name": "Leveling nuts",
+          "tier": 3,
+          "aliases": [
+            "setting nuts"
+          ]
+        },
+        {
+          "name": "Bridging",
+          "tier": 3,
+          "aliases": [
+            "joist bridging",
+            "bridging rows",
+            "install bridging"
+          ]
+        },
+        {
+          "name": "Fit-up",
+          "tier": 3,
+          "aliases": [
+            "drift pins",
+            "drifting"
+          ]
+        },
+        {
+          "name": "Shop drawings",
+          "tier": 3,
+          "aliases": [
+            "detailing",
+            "steel detailing"
+          ]
+        },
+        {
+          "name": "Pour stops",
+          "tier": 3,
+          "aliases": [
+            "edge angle",
+            "edge form"
+          ]
+        },
+        {
+          "name": "Touch-up painting",
+          "tier": 3,
+          "aliases": [
+            "touch-up",
+            "touch up paint",
+            "field painting"
+          ]
+        },
+        {
+          "name": "Ultrasonic testing",
+          "tier": 3,
+          "aliases": [
+            "UT",
+            "weld UT",
+            "UT testing"
+          ]
+        },
+        {
+          "name": "Embeds",
+          "tier": 3,
+          "aliases": [
+            "embed plates",
+            "embedded plates"
+          ]
+        },
+        {
+          "name": "Deck welding",
+          "tier": 3,
+          "aliases": [
+            "puddle welds",
+            "deck welds",
+            "deck attachment",
+            "puddle welding"
+          ]
+        },
+        {
+          "name": "Sidelap fastening",
+          "tier": 3,
+          "aliases": [
+            "sidelap",
+            "button punching",
+            "button punch",
+            "sidelap screws"
+          ]
+        },
+        {
+          "name": "Column splices",
+          "tier": 3,
+          "aliases": [
+            "splices",
+            "splicing"
+          ]
+        },
+        {
+          "name": "Laydown area",
+          "tier": 3,
+          "aliases": [
+            "staging",
+            "steel laydown",
+            "staging area"
+          ]
+        },
+        {
+          "name": "Erection aids",
+          "tier": 4,
+          "aliases": [
+            "lifting lugs",
+            "erection seats",
+            "erection angles"
+          ]
+        },
+        {
+          "name": "Controlled decking zone",
+          "tier": 4,
+          "aliases": [
+            "CDZ"
+          ]
+        },
+        {
+          "name": "Taglines",
+          "tier": 4
+        },
+        {
+          "name": "Multiple lift rigging",
+          "tier": 4,
+          "aliases": [
+            "christmas treeing",
+            "christmas tree",
+            "multiple lift",
+            "christmas tree rigging"
+          ]
+        },
+        {
+          "name": "Final plumb survey",
+          "tier": 4,
+          "aliases": [
+            "as-built survey",
+            "plumbness survey",
+            "column plumbness survey",
+            "final plumb"
+          ]
+        },
+        {
+          "name": "Pre-installation verification",
+          "tier": 5,
+          "aliases": [
+            "Skidmore",
+            "Skidmore-Wilhelm",
+            "bolt calibration",
+            "pre-installation verification testing",
+            "pre-installation testing"
+          ],
+          "note": "RCSC: test sample bolt assemblies in a tension calibrator before installing them."
+        },
+        {
+          "name": "Faying surface prep",
+          "tier": 5,
+          "aliases": [
+            "faying surfaces",
+            "blast faying surfaces",
+            "slip-critical surface prep",
+            "faying surface preparation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-above-drop-ceiling",
+      "topic": "construction-management",
+      "text": "Name something you'd find above the drop ceiling in an office building",
+      "difficulty": "intro",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Ductwork",
+          "tier": 0,
+          "aliases": [
+            "HVAC",
+            "ducts",
+            "HVAC ducts",
+            "air ducts",
+            "ducting"
+          ]
+        },
+        {
+          "name": "Wiring",
+          "tier": 0,
+          "aliases": [
+            "electrical",
+            "wires",
+            "electrical wires",
+            "cables",
+            "electrical wiring"
+          ]
+        },
+        {
+          "name": "Sprinkler pipes",
+          "tier": 0,
+          "aliases": [
+            "sprinklers",
+            "fire sprinkler pipe",
+            "sprinkler piping",
+            "sprinkler lines",
+            "sprinkler mains",
+            "branch lines"
+          ]
+        },
+        {
+          "name": "Light fixtures",
+          "tier": 0,
+          "aliases": [
+            "lights",
+            "lighting",
+            "fixtures"
+          ]
+        },
+        {
+          "name": "Pipes",
+          "tier": 0,
+          "aliases": [
+            "plumbing",
+            "piping",
+            "plumbing pipes"
+          ]
+        },
+        {
+          "name": "Conduit",
+          "tier": 1,
+          "aliases": [
+            "electrical conduit",
+            "EMT"
+          ]
+        },
+        {
+          "name": "Data cables",
+          "tier": 1,
+          "aliases": [
+            "network cables",
+            "Ethernet cable",
+            "Cat 6",
+            "Cat 5",
+            "low voltage cable",
+            "low-voltage wiring"
+          ]
+        },
+        {
+          "name": "Hanger wire",
+          "tier": 1,
+          "aliases": [
+            "hangers",
+            "ceiling wire",
+            "grid wire",
+            "ceiling hangers"
+          ]
+        },
+        {
+          "name": "Steel beams",
+          "tier": 1,
+          "aliases": [
+            "beams",
+            "steel",
+            "structural steel"
+          ]
+        },
+        {
+          "name": "Insulation",
+          "tier": 1,
+          "aliases": [
+            "duct insulation",
+            "pipe insulation",
+            "batt insulation"
+          ]
+        },
+        {
+          "name": "Dust",
+          "tier": 1,
+          "aliases": [
+            "dirt",
+            "cobwebs"
+          ]
+        },
+        {
+          "name": "Junction boxes",
+          "tier": 1,
+          "aliases": [
+            "j-box"
+          ]
+        },
+        {
+          "name": "VAV boxes",
+          "tier": 1,
+          "aliases": [
+            "VAV",
+            "variable air volume box"
+          ]
+        },
+        {
+          "name": "Metal deck",
+          "tier": 1,
+          "aliases": [
+            "deck",
+            "decking",
+            "floor deck",
+            "roof deck",
+            "underside of deck"
+          ]
+        },
+        {
+          "name": "Joists",
+          "tier": 1,
+          "aliases": [
+            "bar joists",
+            "steel joists",
+            "open web joists"
+          ]
+        },
+        {
+          "name": "Cable tray",
+          "tier": 2,
+          "aliases": [
+            "wire tray",
+            "ladder tray"
+          ]
+        },
+        {
+          "name": "Fireproofing",
+          "tier": 2,
+          "aliases": [
+            "spray fireproofing",
+            "SFRM",
+            "spray-on fireproofing"
+          ]
+        },
+        {
+          "name": "Return air plenum",
+          "tier": 2,
+          "aliases": [
+            "plenum",
+            "return plenum",
+            "return air",
+            "ceiling plenum"
+          ]
+        },
+        {
+          "name": "Fire dampers",
+          "tier": 2,
+          "aliases": [
+            "smoke damper",
+            "dampers",
+            "fire smoke damper"
+          ]
+        },
+        {
+          "name": "Drain lines",
+          "tier": 2,
+          "aliases": [
+            "drain pipe",
+            "waste pipe",
+            "sanitary pipe",
+            "waste lines",
+            "sanitary lines"
+          ]
+        },
+        {
+          "name": "Water lines",
+          "tier": 2,
+          "aliases": [
+            "domestic water",
+            "copper pipe",
+            "water pipe",
+            "PEX",
+            "domestic water piping"
+          ]
+        },
+        {
+          "name": "Chilled water pipes",
+          "tier": 2,
+          "aliases": [
+            "chilled water",
+            "CHW",
+            "chilled water piping",
+            "chilled water lines"
+          ]
+        },
+        {
+          "name": "Hot water pipes",
+          "tier": 2,
+          "aliases": [
+            "heating hot water",
+            "hot water lines",
+            "HHW",
+            "hot water piping"
+          ]
+        },
+        {
+          "name": "Fan coil units",
+          "tier": 2,
+          "aliases": [
+            "fan coil",
+            "FCU"
+          ]
+        },
+        {
+          "name": "All-thread rod",
+          "tier": 2,
+          "aliases": [
+            "all thread",
+            "threaded rod"
+          ]
+        },
+        {
+          "name": "Unistrut",
+          "tier": 2,
+          "aliases": [
+            "strut",
+            "Unistrut channel",
+            "strut channel"
+          ]
+        },
+        {
+          "name": "Concrete slab",
+          "tier": 2,
+          "aliases": [
+            "slab",
+            "underside of slab",
+            "floor slab",
+            "slab above"
+          ]
+        },
+        {
+          "name": "Flex duct",
+          "tier": 3,
+          "aliases": [
+            "flexible duct",
+            "flex",
+            "diffuser ducts"
+          ]
+        },
+        {
+          "name": "Smoke detectors",
+          "tier": 3,
+          "aliases": [
+            "duct detector",
+            "duct smoke detector"
+          ]
+        },
+        {
+          "name": "Mice",
+          "tier": 3,
+          "aliases": [
+            "mouse",
+            "rodents",
+            "rats",
+            "mouse droppings",
+            "dead mouse"
+          ]
+        },
+        {
+          "name": "Wi-Fi access points",
+          "tier": 3,
+          "aliases": [
+            "access points",
+            "WAP",
+            "wireless access point",
+            "wifi"
+          ]
+        },
+        {
+          "name": "Abandoned cable",
+          "tier": 3,
+          "aliases": [
+            "old cable",
+            "dead cable",
+            "abandoned wiring",
+            "old wiring"
+          ]
+        },
+        {
+          "name": "Seismic bracing",
+          "tier": 3,
+          "aliases": [
+            "sway bracing",
+            "seismic restraints",
+            "seismic brace",
+            "sway braces"
+          ]
+        },
+        {
+          "name": "Beam clamps",
+          "tier": 3
+        },
+        {
+          "name": "J-hooks",
+          "tier": 3
+        },
+        {
+          "name": "Firestopping",
+          "tier": 3,
+          "aliases": [
+            "fire caulk",
+            "firestop",
+            "fire caulking"
+          ]
+        },
+        {
+          "name": "Gas line",
+          "tier": 3,
+          "aliases": [
+            "gas pipe",
+            "natural gas line",
+            "gas piping"
+          ]
+        },
+        {
+          "name": "Roof drain leaders",
+          "tier": 3,
+          "aliases": [
+            "roof drain piping",
+            "storm leaders",
+            "rain leaders",
+            "roof drain lines",
+            "roof drains"
+          ]
+        },
+        {
+          "name": "Condensate lines",
+          "tier": 3,
+          "aliases": [
+            "condensate drain",
+            "condensate piping"
+          ]
+        },
+        {
+          "name": "Refrigerant lines",
+          "tier": 3,
+          "aliases": [
+            "refrigerant piping",
+            "line sets"
+          ]
+        },
+        {
+          "name": "Exhaust fans",
+          "tier": 3,
+          "aliases": [
+            "inline fan"
+          ]
+        },
+        {
+          "name": "Asbestos",
+          "tier": 3,
+          "aliases": [
+            "asbestos insulation",
+            "asbestos fireproofing",
+            "asbestos pipe wrap"
+          ]
+        },
+        {
+          "name": "Pipe hangers",
+          "tier": 3,
+          "aliases": [
+            "clevis hangers"
+          ]
+        },
+        {
+          "name": "Speaker back boxes",
+          "tier": 4,
+          "aliases": [
+            "speakers",
+            "ceiling speakers",
+            "PA speakers",
+            "speaker cans"
+          ]
+        },
+        {
+          "name": "Mold",
+          "tier": 4,
+          "aliases": [
+            "mildew",
+            "water damage",
+            "water stains"
+          ]
+        },
+        {
+          "name": "Trapeze hangers",
+          "tier": 4,
+          "aliases": [
+            "trapeze",
+            "trapezes"
+          ]
+        },
+        {
+          "name": "Head-of-wall joint",
+          "tier": 4,
+          "aliases": [
+            "head of wall",
+            "slip track",
+            "deflection track",
+            "top track"
+          ]
+        },
+        {
+          "name": "Fire alarm cable",
+          "tier": 4,
+          "aliases": [
+            "fire alarm wire",
+            "fire alarm wiring",
+            "FPLP cable",
+            "red fire alarm cable"
+          ]
+        },
+        {
+          "name": "Plenum-rated cable",
+          "tier": 4,
+          "aliases": [
+            "plenum cable",
+            "CMP cable",
+            "CMP"
+          ]
+        },
+        {
+          "name": "Building automation controllers",
+          "tier": 4,
+          "aliases": [
+            "DDC controllers",
+            "BAS controllers",
+            "controls wiring",
+            "thermostat wire"
+          ]
+        },
+        {
+          "name": "Joist bridging",
+          "tier": 4,
+          "aliases": [
+            "bridging"
+          ]
+        },
+        {
+          "name": "Lighting control power packs",
+          "tier": 5,
+          "aliases": [
+            "power packs",
+            "occupancy sensor power pack",
+            "relay packs"
+          ]
+        },
+        {
+          "name": "Wall-to-deck partitions",
+          "tier": 5,
+          "aliases": [
+            "full-height walls",
+            "walls to deck",
+            "rated walls"
+          ],
+          "note": "Rated or acoustic walls run past the ceiling grid up to the deck above."
+        }
+      ]
+    },
+    {
+      "id": "cm-pay-application-item",
+      "topic": "construction-management",
+      "text": "Name something on or attached to a contractor's monthly pay application",
+      "difficulty": "practitioner",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Schedule of values",
+          "tier": 0,
+          "aliases": [
+            "SOV"
+          ]
+        },
+        {
+          "name": "Retainage",
+          "tier": 0,
+          "aliases": [
+            "retention",
+            "retainage withheld",
+            "retainage held"
+          ]
+        },
+        {
+          "name": "Percent complete",
+          "tier": 0,
+          "aliases": [
+            "percentage complete",
+            "percent of work completed",
+            "percent completed"
+          ]
+        },
+        {
+          "name": "Current payment due",
+          "tier": 0,
+          "aliases": [
+            "amount due",
+            "payment due",
+            "amount requested",
+            "invoice amount",
+            "amount this period"
+          ]
+        },
+        {
+          "name": "Change orders",
+          "tier": 0,
+          "aliases": [
+            "approved change orders",
+            "net change by change orders",
+            "change order summary",
+            "change order log"
+          ]
+        },
+        {
+          "name": "Lien waivers",
+          "tier": 1,
+          "aliases": [
+            "lien releases",
+            "waivers",
+            "waiver of lien"
+          ]
+        },
+        {
+          "name": "Original contract sum",
+          "tier": 1,
+          "aliases": [
+            "contract sum",
+            "contract amount",
+            "contract value",
+            "original contract amount"
+          ]
+        },
+        {
+          "name": "Work completed this period",
+          "tier": 1,
+          "aliases": [
+            "this period",
+            "work this period",
+            "current work completed",
+            "completed this period"
+          ]
+        },
+        {
+          "name": "Stored materials",
+          "tier": 1,
+          "aliases": [
+            "materials stored",
+            "materials presently stored",
+            "stored materials inventory"
+          ]
+        },
+        {
+          "name": "Previous payments",
+          "tier": 1,
+          "aliases": [
+            "less previous certificates",
+            "previous certificates for payment",
+            "prior payments",
+            "previous applications",
+            "previously billed"
+          ]
+        },
+        {
+          "name": "Balance to finish",
+          "tier": 1,
+          "aliases": [
+            "balance to finish including retainage",
+            "remaining balance",
+            "balance remaining"
+          ]
+        },
+        {
+          "name": "Contractor's signature",
+          "tier": 1,
+          "aliases": [
+            "signature",
+            "contractor certification",
+            "signed"
+          ]
+        },
+        {
+          "name": "Architect's certification",
+          "tier": 1,
+          "aliases": [
+            "architect's certificate for payment",
+            "engineer's certification",
+            "owner approval",
+            "approval signature",
+            "engineer approval",
+            "architect approval"
+          ]
+        },
+        {
+          "name": "AIA G702",
+          "tier": 2,
+          "aliases": [
+            "G702",
+            "application and certificate for payment"
+          ]
+        },
+        {
+          "name": "AIA G703",
+          "tier": 2,
+          "aliases": [
+            "G703",
+            "continuation sheet"
+          ]
+        },
+        {
+          "name": "Notarization",
+          "tier": 2,
+          "aliases": [
+            "notarized",
+            "notary",
+            "notary seal",
+            "notary stamp"
+          ]
+        },
+        {
+          "name": "Contract sum to date",
+          "tier": 2,
+          "aliases": [
+            "revised contract sum",
+            "adjusted contract sum"
+          ]
+        },
+        {
+          "name": "Total completed and stored",
+          "tier": 2,
+          "aliases": [
+            "completed and stored to date",
+            "total completed to date"
+          ]
+        },
+        {
+          "name": "Application number",
+          "tier": 2,
+          "aliases": [
+            "pay app number",
+            "application no",
+            "pay application number"
+          ]
+        },
+        {
+          "name": "Billing period",
+          "tier": 2,
+          "aliases": [
+            "period to",
+            "period ending",
+            "pay period"
+          ]
+        },
+        {
+          "name": "Certified payroll",
+          "tier": 2,
+          "aliases": [
+            "payroll reports",
+            "WH-347"
+          ]
+        },
+        {
+          "name": "Subcontractor lien waivers",
+          "tier": 2,
+          "aliases": [
+            "sub waivers",
+            "subcontractor waivers",
+            "sub lien waivers",
+            "supplier lien waivers"
+          ]
+        },
+        {
+          "name": "Conditional lien waiver",
+          "tier": 2,
+          "aliases": [
+            "conditional waiver"
+          ]
+        },
+        {
+          "name": "Unconditional lien waiver",
+          "tier": 2,
+          "aliases": [
+            "unconditional waiver"
+          ]
+        },
+        {
+          "name": "Schedule update",
+          "tier": 2,
+          "aliases": [
+            "updated schedule",
+            "project schedule update"
+          ]
+        },
+        {
+          "name": "Invoices for stored materials",
+          "tier": 2,
+          "aliases": [
+            "material invoices",
+            "stored material invoices",
+            "supplier invoices"
+          ]
+        },
+        {
+          "name": "Quantities installed",
+          "tier": 2,
+          "aliases": [
+            "unit price quantities",
+            "measured quantities",
+            "pay quantities",
+            "quantities"
+          ]
+        },
+        {
+          "name": "Supporting documentation",
+          "tier": 2,
+          "aliases": [
+            "backup",
+            "backup documentation"
+          ]
+        },
+        {
+          "name": "Pencil draft",
+          "tier": 3,
+          "aliases": [
+            "pencil copy",
+            "pencil requisition",
+            "pencil review",
+            "pencil pay app",
+            "pencil"
+          ],
+          "note": "An informal draft pay app walked through with the owner before the formal one."
+        },
+        {
+          "name": "Sworn statement",
+          "tier": 3,
+          "aliases": [
+            "contractor's sworn statement",
+            "sworn statement of contractor"
+          ]
+        },
+        {
+          "name": "Total earned less retainage",
+          "tier": 3,
+          "aliases": [
+            "earned less retainage"
+          ]
+        },
+        {
+          "name": "Mobilization line item",
+          "tier": 3,
+          "aliases": [
+            "mobilization",
+            "mobilization line"
+          ]
+        },
+        {
+          "name": "Retainage reduction",
+          "tier": 4,
+          "aliases": [
+            "reduce retainage",
+            "retainage release",
+            "release of retainage"
+          ]
+        },
+        {
+          "name": "Bill of sale",
+          "tier": 4,
+          "note": "Often required to bill for materials stored off site, so title passes to the owner."
+        },
+        {
+          "name": "Stored materials insurance",
+          "tier": 4,
+          "aliases": [
+            "insurance on stored materials",
+            "proof of insurance for stored materials"
+          ]
+        },
+        {
+          "name": "Consent of surety",
+          "tier": 4,
+          "aliases": [
+            "surety consent"
+          ]
+        },
+        {
+          "name": "DBE payment report",
+          "tier": 4,
+          "aliases": [
+            "DBE report",
+            "DBE utilization report",
+            "prompt payment certification",
+            "DBE payments"
+          ]
+        },
+        {
+          "name": "As-built update",
+          "tier": 4,
+          "aliases": [
+            "updated as-builts",
+            "as-built markups",
+            "redlines up to date"
+          ]
+        },
+        {
+          "name": "Progress photos",
+          "tier": 4,
+          "aliases": [
+            "photos",
+            "site photos",
+            "progress photographs"
+          ]
+        },
+        {
+          "name": "Monthly progress report",
+          "tier": 4,
+          "aliases": [
+            "progress report",
+            "narrative report"
+          ]
+        },
+        {
+          "name": "Bonds and insurance line item",
+          "tier": 4,
+          "aliases": [
+            "bonds and insurance",
+            "bond line item"
+          ]
+        },
+        {
+          "name": "Joint check agreement",
+          "tier": 5,
+          "aliases": [
+            "joint checks"
+          ]
+        },
+        {
+          "name": "Off-site storage inspection",
+          "tier": 5,
+          "aliases": [
+            "stored materials inspection",
+            "warehouse inspection",
+            "offsite storage verification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cm-prebid-site-visit-item",
+      "topic": "construction-management",
+      "text": "Name something an estimator looks at on a pre-bid site visit",
+      "difficulty": "fe",
+      "fe": [
+        "construction"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Site access",
+          "tier": 0,
+          "aliases": [
+            "access",
+            "access roads",
+            "entrances",
+            "delivery access",
+            "truck access",
+            "access points"
+          ]
+        },
+        {
+          "name": "Soil conditions",
+          "tier": 0,
+          "aliases": [
+            "soil",
+            "ground conditions",
+            "soil type"
+          ]
+        },
+        {
+          "name": "Existing utilities",
+          "tier": 0,
+          "aliases": [
+            "utilities",
+            "utility locations",
+            "underground utilities"
+          ]
+        },
+        {
+          "name": "Traffic",
+          "tier": 0,
+          "aliases": [
+            "traffic conditions",
+            "traffic volume",
+            "traffic patterns"
+          ]
+        },
+        {
+          "name": "Topography",
+          "tier": 0,
+          "aliases": [
+            "terrain",
+            "slopes",
+            "grades",
+            "site grades",
+            "topo"
+          ]
+        },
+        {
+          "name": "Existing structures",
+          "tier": 0,
+          "aliases": [
+            "existing buildings",
+            "buildings to demolish",
+            "structures"
+          ]
+        },
+        {
+          "name": "Groundwater",
+          "tier": 1,
+          "aliases": [
+            "water table",
+            "standing water",
+            "wet areas",
+            "wet ground"
+          ]
+        },
+        {
+          "name": "Laydown area",
+          "tier": 1,
+          "aliases": [
+            "staging area",
+            "storage space",
+            "laydown space",
+            "staging"
+          ]
+        },
+        {
+          "name": "Overhead power lines",
+          "tier": 1,
+          "aliases": [
+            "power lines",
+            "overhead lines",
+            "overhead utilities"
+          ]
+        },
+        {
+          "name": "Parking",
+          "tier": 1,
+          "aliases": [
+            "worker parking",
+            "parking for workers",
+            "employee parking"
+          ]
+        },
+        {
+          "name": "Neighbors",
+          "tier": 1,
+          "aliases": [
+            "adjacent properties",
+            "adjacent buildings",
+            "nearby residents",
+            "neighboring buildings"
+          ]
+        },
+        {
+          "name": "Trees",
+          "tier": 1,
+          "aliases": [
+            "vegetation",
+            "clearing",
+            "tree removal"
+          ]
+        },
+        {
+          "name": "Site drainage",
+          "tier": 1,
+          "aliases": [
+            "drainage",
+            "drainage patterns"
+          ]
+        },
+        {
+          "name": "Rock",
+          "tier": 1,
+          "aliases": [
+            "rock outcrops",
+            "ledge",
+            "boulders"
+          ]
+        },
+        {
+          "name": "Demolition",
+          "tier": 1,
+          "aliases": [
+            "demo",
+            "demolition scope"
+          ]
+        },
+        {
+          "name": "Haul routes",
+          "tier": 1,
+          "aliases": [
+            "haul road",
+            "truck routes"
+          ]
+        },
+        {
+          "name": "Crane location",
+          "tier": 2,
+          "aliases": [
+            "crane",
+            "crane access",
+            "crane setup",
+            "crane placement"
+          ]
+        },
+        {
+          "name": "Dump site",
+          "tier": 2,
+          "aliases": [
+            "disposal site",
+            "spoils disposal",
+            "landfill",
+            "dump",
+            "disposal"
+          ]
+        },
+        {
+          "name": "Material sources",
+          "tier": 2,
+          "aliases": [
+            "quarries",
+            "borrow pit",
+            "borrow source",
+            "asphalt plant",
+            "concrete plant",
+            "batch plant"
+          ]
+        },
+        {
+          "name": "Temporary power",
+          "tier": 2,
+          "aliases": [
+            "power source",
+            "temp power",
+            "electrical service"
+          ]
+        },
+        {
+          "name": "Water source",
+          "tier": 2,
+          "aliases": [
+            "water for construction",
+            "temporary water",
+            "hydrant",
+            "fire hydrants"
+          ]
+        },
+        {
+          "name": "Contamination",
+          "tier": 2,
+          "aliases": [
+            "contaminated soil",
+            "hazardous materials",
+            "hazmat"
+          ]
+        },
+        {
+          "name": "Wetlands",
+          "tier": 2
+        },
+        {
+          "name": "Weight limits",
+          "tier": 2,
+          "aliases": [
+            "road weight limits",
+            "bridge weight limits",
+            "load limits",
+            "posted bridges"
+          ]
+        },
+        {
+          "name": "Work hour restrictions",
+          "tier": 2,
+          "aliases": [
+            "noise ordinance",
+            "work hour limits",
+            "working hours",
+            "work hours"
+          ]
+        },
+        {
+          "name": "Site security",
+          "tier": 2,
+          "aliases": [
+            "security",
+            "theft risk",
+            "vandalism"
+          ]
+        },
+        {
+          "name": "Overhead clearance",
+          "tier": 2,
+          "aliases": [
+            "height restrictions",
+            "low clearance",
+            "low bridges",
+            "clearances"
+          ]
+        },
+        {
+          "name": "Pavement condition",
+          "tier": 2,
+          "aliases": [
+            "existing pavement condition",
+            "existing pavement"
+          ]
+        },
+        {
+          "name": "Occupied building",
+          "tier": 2,
+          "aliases": [
+            "occupants",
+            "occupied facility",
+            "working around occupants",
+            "building occupants"
+          ]
+        },
+        {
+          "name": "Discrepancies with plans",
+          "tier": 2,
+          "aliases": [
+            "plan discrepancies",
+            "field verify dimensions",
+            "conditions differing from drawings",
+            "field verification"
+          ]
+        },
+        {
+          "name": "Obstructions",
+          "tier": 2,
+          "aliases": [
+            "obstacles",
+            "site obstructions"
+          ]
+        },
+        {
+          "name": "Existing fencing",
+          "tier": 3,
+          "aliases": [
+            "fences",
+            "fencing"
+          ]
+        },
+        {
+          "name": "Labor availability",
+          "tier": 3,
+          "aliases": [
+            "local labor",
+            "labor market",
+            "local workforce"
+          ]
+        },
+        {
+          "name": "Local subcontractors",
+          "tier": 3,
+          "aliases": [
+            "subcontractor availability",
+            "local subs"
+          ]
+        },
+        {
+          "name": "Erosion control needs",
+          "tier": 3,
+          "aliases": [
+            "erosion",
+            "sediment control"
+          ]
+        },
+        {
+          "name": "Survey control",
+          "tier": 3,
+          "aliases": [
+            "benchmarks",
+            "control points",
+            "survey monuments",
+            "monuments"
+          ]
+        },
+        {
+          "name": "Railroad",
+          "tier": 3,
+          "aliases": [
+            "railroad tracks",
+            "railroad crossing",
+            "rail lines",
+            "railroad right-of-way"
+          ]
+        },
+        {
+          "name": "Streams",
+          "tier": 3,
+          "aliases": [
+            "creeks",
+            "rivers",
+            "waterways",
+            "stream crossings"
+          ]
+        },
+        {
+          "name": "Cell coverage",
+          "tier": 3,
+          "aliases": [
+            "cell service",
+            "internet access",
+            "cell signal"
+          ]
+        },
+        {
+          "name": "Pedestrians",
+          "tier": 3,
+          "aliases": [
+            "pedestrian traffic",
+            "foot traffic",
+            "sidewalk traffic"
+          ]
+        },
+        {
+          "name": "Supplier distance",
+          "tier": 3,
+          "aliases": [
+            "supply houses",
+            "distance to suppliers",
+            "nearby suppliers"
+          ]
+        },
+        {
+          "name": "Flood risk",
+          "tier": 3,
+          "aliases": [
+            "floodplain",
+            "flooding",
+            "seasonal flooding"
+          ]
+        },
+        {
+          "name": "Signs of settlement",
+          "tier": 4,
+          "aliases": [
+            "settlement",
+            "cracks in adjacent buildings",
+            "existing cracks",
+            "existing damage"
+          ]
+        },
+        {
+          "name": "Boring locations",
+          "tier": 4,
+          "aliases": [
+            "test pits",
+            "borings"
+          ]
+        },
+        {
+          "name": "Utility markings",
+          "tier": 4,
+          "aliases": [
+            "paint marks",
+            "utility flags",
+            "locate marks"
+          ]
+        },
+        {
+          "name": "Weather exposure",
+          "tier": 4,
+          "aliases": [
+            "exposure",
+            "wind exposure",
+            "microclimate"
+          ]
+        },
+        {
+          "name": "Crew lodging",
+          "tier": 4,
+          "aliases": [
+            "lodging",
+            "hotels",
+            "per diem",
+            "housing for crews"
+          ]
+        },
+        {
+          "name": "Fuel availability",
+          "tier": 5,
+          "aliases": [
+            "fuel",
+            "fueling",
+            "fuel stations"
+          ]
+        },
+        {
+          "name": "Protected species habitat",
+          "tier": 5,
+          "aliases": [
+            "nesting birds",
+            "endangered species",
+            "bird nests",
+            "protected species"
+          ]
+        }
+      ]
     }
   ]
 }

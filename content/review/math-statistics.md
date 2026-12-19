@@ -156,3 +156,25 @@ Prompts reviewed: 6. Kept: 6. Cut: 0. Answers cut: 4. Retiers: 3. Aliases cut: 1
   - Overlap with sta-fbd-statics-mistake resolved by narrowing that prompt (see statics-dynamics log).
 - mth-outlier-handling: Grubbs' test and Dixon's Q test T1 → T2 (named tests not in the FE handbook). Checked ASTM E178 title and C39/C670 acceptable range.
 - mth-found-by-calculus, mth-exponential-or-log: no changes. Checked capstan, Green-Ampt, Thiem, strand relaxation (log time), Duhamel notes.
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6 (2 reworded). Cut: 0. Answers cut: 41. Answers added: 15 (4 percent, 11 ratio). Retiers: 0. Aliases cut: 9 (plus 2 redundant aliases on new answers).
+
+Repeat check on the four "a quantity that is a percent / average / angle / ratio" prompts:
+- The angle prompt repeated live sur-angles-directions (bearing, azimuth, deflection, zenith, vertical, horizontal, interior angles, declination, convergence). Reworded to "Name an angle used in civil engineering design or construction (not a survey angle or direction)". Cut Bearing, Azimuth, Deflection angle, Vertical angle, Horizontal angle, Interior angle, Zenith angle, Magnetic declination, Grid convergence, Latitude, Longitude. Kept Central angle (the Δ of a highway curve is a design value).
+- The ratio prompt was too broad: almost every dimensionless quantity is a ratio (moisture content, porosity, Reynolds number), so many valid inputs would have missed, and it repeated the percent prompt and flu-dimensionless-numbers. Reworded to "Name a civil engineering quantity with the word ratio in its name". Cut answers whose usual name has no "ratio": Factor of safety, Specific gravity, Grade, Coefficient of uniformity, Peak hour factor, Hydraulic gradient, Runoff coefficient, Strain, Earth pressure coefficient, Coefficient of curvature, Clay sensitivity, Mechanical advantage, Shape factor, Clay activity, Liquidity index, Pile group efficiency, Gear ratio (mechanical, not civil). Renamed Deflection ratio → Span-to-deflection ratio. Added ratio-named answers players will type: Cyclic stress ratio, Cyclic resistance ratio, Energy ratio (SPT), Aggregate-cement ratio, Dilution ratio (T3); Stress ratio (fatigue R), Recompression ratio, Dust-to-binder ratio, Sediment delivery ratio, Volume-to-surface ratio (T4); Sampler area ratio (T5).
+- The percent prompt: cut Reinforcement ratio (now in the ratio prompt, and usually written as a decimal ρ). Added common inputs that were missing: Internal rate of return, Liquid limit (T1), Plastic limit, Plasticity index (T2). Cut Percent followers: the HCM 7th edition claim could not be checked on an allowed source.
+- The average prompt overlaps nothing live beyond a few answers. Kept.
+
+Fact checks (only en.wikipedia.org was reachable; asce.org/concrete.org pages did not carry the facts, transportation.org was blocked):
+- Confirmed (Wikipedia): NAAQS forms (SO2 99th percentile of 1-h daily max; 24-h PM2.5 98th percentile; ozone annual 4th-highest daily max 8-h); Lead and Copper Rule action level triggered when >10% of tap samples exceed it (90th percentile); 475-yr = 10% in 50 yr (Seismic hazard); secondary treatment 30 mg/L BOD monthly average, weekly up to 50% higher; IRI as average rectified suspension velocity / speed (in/mi).
+- Not confirmable on allowed sites, so cut: 700-year wind (ASCE 7 Risk Cat II MRI), 1000-year earthquake (AASHTO 7% in 75 yr), 10-year wind for serviceability, Required average strength (f'cr 1-in-100 basis), L10 noise level (23 CFR 772), 98% reliability PG grade, 5% fractile anchor strength, Maximum considered tsunami (2,475-yr), AASHTO R 9 and 23 CFR 637 (acceptance prompt), Percent followers (HCM 7th).
+- Notes removed, answers kept (the answer stands without the edition claim): 50-year wind (ASCE 7-05 note), 50-year ground snow (ASCE 7-16 2% note). Strength test (average prompt): removed the ACI "two 6x12 or three 4x8 cylinders" note and the "average of two cylinders" aliases; a strength test is still an average of cylinders.
+
+Per prompt:
+- mth-civil-quantity-percent: as above.
+- mth-return-period-percentile-design: as above (8 cut).
+- mth-quantity-defined-average: alias cuts "average dry weather flow" (Average daily flow: ADWF is a different quantity), "annual rainfall" (one year's total is not an average), "travel time" (not defined as an average), "temperature" (too generic).
+- mth-quantity-measured-angle: reworded; 11 cut as above.
+- mth-quantity-ratio: reworded; 17 cut, 1 renamed, 11 added as above.
+- mth-statistical-acceptance-term: cut AASHTO R 9 and 23 CFR 637 (not confirmable); Control chart (a process-control tool, already in mth-spc-quality-control, not an acceptance-plan term).

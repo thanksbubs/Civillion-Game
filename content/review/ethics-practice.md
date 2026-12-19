@@ -154,3 +154,24 @@ Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded: 0. Answers cut: 10. Aliases cut:
 - `eth-business-development` / "Shortlisting": cut. Being shortlisted is a stage in a selection, not a way to find or win work, and Interviews already covers it.
 - `eth-non-engineer-collaborator`: cut aliases that name a different profession: "meteorologist" (Hydrologist); "financial analyst", "financial advisor", "municipal advisor" (Economist); "industrial hygienist" (Toxicologist); "agronomist" (Soil scientist); "fire protection consultant" (Code consultant; fire protection engineers are engineers); "real estate agent" (Real estate appraiser).
 - Checked and kept: `eth-public-involvement` (all valid outreach methods; CSS, Section 106, tribal consultation correct); `eth-career-milestone` (ASCE Distinguished Member, formerly Honorary Member, is the highest grade; Dist.M.ASCE designation correct); `eth-forensic-investigation` (Chinese drywall, pyrite/pyrrhotite, hydrogen embrittlement, ASR, galloping, vortex shedding all real forensic subjects). The overlap with `eth-license-credential`, `eth-proposal-content` and `eth-consultant-selection-fee` is small and from a different angle.
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 5. Cut: 1 (48 answers). Reworded: 0. Answers cut (kept prompts): 6. Answers renamed: 1. Aliases cut: 7. Retiers: 1.
+
+- Draft `eth-code-protects-hazard` cut (deleted from the draft). Natural and building hazards (fire, earthquake, wind, radon, frost heave) are codes content, not professional practice, and they sit alongside live `cod-fire-life-safety-feature` and `cod-disaster-that-changed-code`. Could be re-homed in codes-standards by that topic's owner.
+- `eth-title-block-item` and `eth-calc-sheet-item` kept: both are document-practice prompts (seal, license and COA numbers, checker/drafter, revision control, calc documentation) in line with live `eth-quality-control-practice`, `eth-sealed-document` and `eth-report-section`; no live prompt asks for title block or calc sheet contents ("Title block" is only an answer elsewhere).
+- `eth-title-block-item` / "Call 811 logo": cut. The 811 graphic goes on plan sheets, not reliably in the title block.
+- `eth-title-block-item` / "QR code": cut. Unconfirmable as a title block item in standard practice.
+- `eth-title-block-item` / "Border zone references": cut. Zone letters/numbers are on the sheet border (ASME Y14.1), not in the title block.
+- `eth-calc-sheet-item` / "Safety factor": renamed "Safety or resistance factor" (alias "safety factor" added). Its aliases "resistance factor" and "phi" are LRFD resistance factors, a different thing from an ASD safety factor; the name now covers both.
+- `eth-calc-sheet-item` / "Unit conversions": retier 5→3. Not a deep cut next to "Units" at tier 0.
+- `eth-eit-first-year-task` / "Smoke testing": cut alias "dye testing". Dye testing is a separate I&I test.
+- `eth-plan-review-comment` / "Common path of egress travel": cut alias "dead-end corridors" (a separate IBC limit, 1020.5).
+- `eth-plan-review-comment` / "Fireblocking": cut alias "draftstopping" (a separate IBC 718 requirement).
+- `eth-public-works-law-program` / "Americans with Disabilities Act": cut. It governs accessibility, not bidding, contracting or paying workers.
+- `eth-public-works-law-program` / "Uniform Relocation Act": cut. It governs land acquisition and relocation, not bidding, contracting or pay.
+- `eth-public-works-law-program` / "Heard Act": cut. Repealed and replaced by the Miller Act in 1935, so it no longer "sets rules".
+- `eth-public-works-law-program` / "Equal Employment Opportunity": cut aliases "Executive Order 11246", "EO 11246" and "affirmative action". EO 11246 was rescinded on January 21, 2025 (Wikipedia).
+- `eth-public-works-law-program` / "Copeland Act": cut alias "weekly payroll statements" (that is the certified payroll requirement, a separate answer). Copeland Act checked on Wikipedia: 1934, anti-kickback, weekly compliance statements.
+- Checked and kept: Executive Order 14063 note (signed Feb 4, 2022; PLAs on federal construction projects of $35 million or more; Wikipedia shows no revocation); Build America, Buy America Act (part of the 2021 Infrastructure Investment and Jobs Act); FHWA-1273; 2 CFR 200; Anti-Deficiency Act; IBC special inspections, deferred submittals, incidental use separations, MAQs.
+- Spot check: cut "Executive Order 14063" from eth-public-works-law-program; its current status after 2025 federal procurement changes could not be confirmed.

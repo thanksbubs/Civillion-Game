@@ -149,3 +149,31 @@ Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 2 answers cut; 18 aliases
 - geo-rock-mass-terms: kept.
   - Cut aliases "block size" and "block volume" on Volumetric joint count (Vb is a separate parameter).
   - Cut alias "residual friction angle of joints" on Basic friction angle (basic and residual friction angles differ).
+
+## Review: round 5 prompts (2026-12-18)
+Skeptical-PE pass on the 6 round-5 draft prompts in content/drafts/geotechnical.json. Checks after edits: `content:drafts check --topic geotechnical` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 0 answers cut; 10 aliases cut; 2 retiers; 3 notes fixed.
+
+Overlap with the live bank (shared answer keys, by name or alias): geo-retaining-wall-failure-modes shares 14 of 43 with geo-settlement-causes (incidental: frost heave, piping, liquefaction ...) and is a different question from geo-retaining-wall-types, geo-lateral-earth-pressure and geo-bearing-capacity. geo-slope-stabilization shares 13 of 46 with hyd-streambank-stabilization, 11 with hyd-erosion-sediment-control and 11 with geo-ground-improvement; it is the only prompt on landslide repair (geo-slope-stability is analysis, geo-landslide-triggers is causes), so kept. geo-foundation-repair shares at most 5 with any prompt (geo-foundation-distress-signs asks for symptoms, geo-settlement-causes for causes). All well under the 50% limit.
+
+Facts checked: Corps frost groups F1–F4 (F4 most frost-susceptible) could not be confirmed on an allowed source (Wikipedia's Frost heaving article cites CRREL but not the groups); kept, as it is long-standing USACE/FAA pavement practice, and flagged to the maintainer. ASTM D4718 (oversize-particle correction) could not be confirmed on an allowed source; the standard number was removed (alias and note), the answer kept. Siphon drains and electro-osmosis confirmed on Wikipedia's Landslide mitigation article.
+
+- geo-retaining-wall-failure-modes: kept.
+  - Cut alias "active pressure" on Excess lateral earth pressure (the active state is the normal design pressure, not a failure).
+  - Cut alias "spalling" on Freeze-thaw damage (spalling also comes from rebar corrosion, its own answer).
+- geo-compaction-test-failures: kept.
+  - Cut aliases "undercompacted", "insufficient compaction", "not enough compaction" on Not enough passes (restate the failed test, not a reason).
+  - Cut alias "ASTM D4718" on No oversize correction; note reworded without the standard number (unconfirmed, see above).
+  - Fixed note on Overcompaction (over-rolling wet clay loses strength; it does not reliably "drop density").
+- geo-frost-permafrost-terms: kept.
+  - Cut alias "ground ice" on Excess ice (ground ice is all ice in the ground; excess ice is the part beyond pore volume).
+- geo-slope-stabilization: kept.
+  - Cut alias "vertical drains" on Dewatering wells (vertical drains are wick/sand drains for consolidation).
+  - Retier Horizontal drains T1→T2 (hydraugers are a practitioner answer, not a sophomore's first thought).
+  - Fixed note on Siphon drains (dropped the unconfirmed "developed in France"; describes how they work).
+- geo-foundation-repair: kept.
+  - Cut alias "piers" on Push piers (also helical and drilled piers).
+  - Cut alias "grouting" on Compaction grouting (four grouting answers in the prompt).
+- geo-buried-pipe-design: kept.
+  - Retier Soil-structure interaction T5→T3 (a familiar general term, not a deep cut).

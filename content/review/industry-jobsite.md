@@ -244,3 +244,28 @@ job-knot-hitch (kept):
 job-protect-finished-work (kept):
 - Renamed "Door skins" to "Door covers" ("door skin" is usually the door's face veneer); "door skins" kept as alias.
 - Aliases cut as too generic: "tape" (Painter's tape), "locks" (Gang box), "caution" (Caution tape), "paper" (Kraft paper).
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6 (kept 6, cut 0, reworded 2). Answers cut: 59. Retiers: 2. Renames: 4. Aliases cut: 16.
+
+job-excavator-backhoe-part -> id job-excavator-part (kept, reworded, 31 answers):
+- 31 of 63 answers overlapped job-equipment-walkaround-check (and 14 job-crane-part-safety-device). Reworded to "Name a part of an excavator's digging end, swing system or undercarriage" so it is about excavator anatomy, not a generic machine walkaround. Id changed to match (draft only, never scheduled).
+- Cut as outside the new text (cab/house items or backhoe-only): Cab, Counterweight, Joysticks, Outriggers, Loader bucket, Engine, Undercarriage, Tires, Fuel tank, Seat, Hydraulic pump, Hydraulic tank, Radiator, Upper structure, ROPS, Loader arms, Battery, Work lights, Backup alarm, Horn, Mirrors, Main control valve, FOPS, Grease fittings, Travel pedals, Machine control, Extendahoe, Stabilizer pads, DEF tank, Air filter, Pilot control lockout, Boom transport lock.
+- Renamed Belly guard -> Track guards (belly pan sits under the house, not the undercarriage). Swing frame aliases/note narrowed to the mini-excavator boom swing. Aliases cut: "hoe bucket", "backhoe boom", "front blade"; "check valves" on Load-holding valves (generic).
+
+job-paving-equipment-tool (kept, reworded, 41 answers):
+- Overlapped job-heavy-construction-equipment (20), mat-placing-finishing (18) and job-hand-power-tool (17). Reworded to "Name a machine, tool or paver part used on an asphalt paving job": drops the concrete-finishing repeat and adds paver parts (screed, hopper, augers, slat conveyors, tow point, extensions, grade sensors) as the fresh angle.
+- Cut concrete-only items: Concrete truck, Slipform paver, Bull float, Tining rake, Cure and texture machine, Dowel baskets, Curb machine, Edger, Jointer, Vibratory screed, Concrete vibrator, Dowel bar inserter, Concrete spreader, Diamond grinder, Burlap drag, Joint sealant, Hand trowel, Magnesium float.
+- Cut Tack coat (a material, not a machine or tool), Crack sealing machine (maintenance, not paving), Cheek plates (unconfirmable as a paver term), Pugmill (plant/base equipment, not an asphalt paving tool).
+- Renamed Concrete saw -> Pavement saw (sawcutting asphalt tie-ins), retier T0 -> T1; Profilograph -> Inertial profiler (the asphalt smoothness tool). Aliases cut: "jumping jack" on Plate compactor (a rammer, a different machine), "asphalt recycler" on Hot box (a different machine), "profiler" (also means a cold planer), "cores" on Core drill.
+
+job-certification-card (kept, 49 answers):
+- Cut PE license, EIT, PMP, LEED AP, CCM: engineer/manager credentials, not a construction worker's or inspector's; they also drove most of the overlap with eth-license-credential.
+- Renamed "PDCA pile driving inspector" -> "Pile driving inspector": no PDCA inspector certification found (PDCA runs a course; state DOTs such as Florida CTQP qualify inspectors). Note added.
+- Aliases cut: "master plumber" on Master electrician (moved to Plumbing license); "ACI lab tech" and "concrete lab technician" on ACI Strength Testing Technician (ACI's Concrete Laboratory Testing Technician is a separate certification).
+
+job-earthwork-grading-task (kept, no changes): 19/52 shared with job-laborer-task but a different question; all tasks real, tiers fine.
+
+job-move-material-no-crane (kept): aliases "zip line" and "cable car" cut from Highline cableway (different things).
+
+job-storm-prep (kept): Tower crane free slew T1 -> T2 (weathervaning is not what most players say first).

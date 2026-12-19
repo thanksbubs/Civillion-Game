@@ -222,3 +222,52 @@ Prompts reviewed 6, kept 6, cut 0, reworded 1 (`his-china-structure`). Answers c
 - "Ain Dubai" note kept: it reopened 26 Dec 2024 and is still the largest observation wheel.
 - Alias cuts: "Ferris Wheel" on Original Ferris Wheel (the generic word for every observation wheel; a bare "ferris wheel" still reaches the namesake by partial match, which is acceptable); "4th-dimension coaster" on Eejanaika (a ride type, not this ride).
 - Retier "High Roller" 0→1.
+
+## Review: round 5 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 1 (`his-built-to-move`). Answers cut 31, answers added 3, aliases cut 15, retiers 2, notes fixed 33. Every answer and note was checked on en.wikipedia.org. Answers that Wikipedia does not support were cut, even where engineering sources support them. Recent claims confirmed: Kiruna Church moved 5 km over two days in August 2025; the Expo 2025 Grand Ring has the Guinness record for largest wooden architectural structure (61,035.55 m²); Daikin Park was renamed on 1 Jan 2025 (moot, because stadiums were cut); Ascent MKE (86.6 m, 2022) is the tallest mass timber building; Golden Gate got lateral and diagonal bracing in 1953–54 after the 1 Dec 1951 windstorm.
+Overlap: `his-built-to-move` shared 16 of 61 answers with `his-famous-stadium` (retractable roofs), so it was narrowed to exclude stadiums. After that it shares 8 answers with `his-coastal-flood-work` and 5 with `his-famous-canal`, which is acceptable for a different question. `his-vibration-fix-landmark` shares 13 answers with `his-famous-skyscraper`, but it asks a different, engineering-specific question, so it stays. `his-leaning-sinking-structure` shares 8 of 27 answers with `geo-famous-ground-failures` (geotechnical topic); it is kept because half its list is deliberate leans and bell towers that the geo prompt does not cover.
+
+### his-built-to-move (kept, reworded, 41 answers)
+- Reword: "…built to move: a movable bridge, retractable roof, storm barrier or boat lift" → "Name a famous non-stadium structure built to move, such as a movable bridge, storm barrier or boat lift". The retractable-roof stadiums repeated `his-famous-stadium`.
+- Cut 19 stadiums/arenas: Rogers Centre, Mercedes-Benz Stadium, AT&T Stadium, Wimbledon Centre Court, Arthur Ashe Stadium, Chase Field, T-Mobile Park, American Family Field, Daikin Park, NRG Stadium, Lucas Oil Stadium, State Farm Stadium, Olympic Stadium Montreal, Globe Life Field, loanDepot park, Sapporo Dome, Tottenham Hotspur Stadium, Singapore National Stadium, Rod Laver Arena.
+- Cut "Ramspol storm surge barrier": no Wikipedia article or mention found to confirm it.
+- Alias cuts: "AK bridge" (not a used name); "Chicago bascule bridge" on DuSable (Chicago has dozens); "Duluth bridge" (Duluth has several); "Suez Canal swing bridge" on El Ferdan (a second Suez swing bridge opened in 2024).
+- Note fixes: Slauerhoff (Wikipedia says the road section is swung by arms, not "a single arm"); Erasmus (Wikipedia: "largest and heaviest" bascule in Western Europe, not "among the largest"); El Ferdan (added: longest swing bridge in the world).
+
+### his-leaning-sinking-structure (kept, 27 answers)
+- Note fix "Leaning Tower of Dallas": the failed implosion was in February 2020, not 2024; the core was knocked down on 3 March 2020.
+- Note fix "Mexico City Metropolitan Cathedral": engineers excavated under it 1993–98 (Wikipedia wording).
+- Note fix "Auditorium Building": its foundations are grillage/pyramidal spread footings, not "floating foundations".
+- Note added "Palacio de Bellas Artes": has sunk about 4 m.
+- Alias cuts: "Asinelli Tower" on Garisenda (the other Bologna tower, a different structure); "Dallas" on Leaning Tower of Dallas (a city).
+- Pisa note confirmed (38 m³ of soil removed, tilt cut by 45 cm, 1993–2001).
+
+### his-construction-innovation (kept, 82 answers)
+- Alias cuts: "hydraulics" on Hydraulic excavator (a field, not the machine); "TNT" on Dynamite (a different explosive); "tracks" on Continuous track (too generic); "plasticizer" on Superplasticizer (a normal-range water reducer is a different admixture); "sprayed concrete lining" on NATM (a different tunnelling method).
+- "EDM"/"electronic distance measurement" moved off Total station into its own answer (T3): it is a separate, earlier invention.
+- Note fixes: Dynamite (invented 1866, patented 1867); Steam hammer (Nasmyth and Bourdon independently, 1839); Ground freezing (the "Poetsch 1883 patent" is not on Wikipedia; Wikipedia gives first use in 1862 at Swansea); Safety elevator (invented 1853, demonstrated 1854); Tunneling shield (patented with Lord Cochrane); Hydraulic lime (Eddystone dates 1755–59).
+- Confirmed: Aspdin 1824, Ransome 1884, Hardy Cross 1930, Vidal 1960s, Hennebique 1892.
+
+### his-famous-timber-structure (kept, 37 answers)
+- Cut "Richmond Olympic Oval": 335,280 m³ of concrete and 5,600 t of steel; only the roof panels are wood, so it is not mainly timber.
+- Cut "Wooden roller coasters": a generic type rather than a structure, and its alias The Beast is already in `his-wheel-coaster`.
+- Renamed "Salt Lake Tabernacle" → "Salt Lake Tabernacle roof" and "Centre Pompidou-Metz" → "Centre Pompidou-Metz roof": the buildings are sandstone and steel/concrete; the timber roofs are what qualify (same pattern as Westminster Hall roof). The old names stay as aliases.
+- Alias cuts: "covered bridge" on Madison County (generic, matches every covered bridge on the list); "hammerbeam roof" on Westminster Hall (a roof type); "Rhine bridge" on Caesar's bridge (generic).
+- Note fixes: Yingxian Pagoda (Wikipedia: oldest fully wooden pagoda in China, 67 m; "tallest" removed); Ascent (tallest when completed in 2022); Tillamook (world's largest clear-span wooden structure).
+
+### his-vibration-fix-landmark (kept, 41 answers)
+- Cut as not confirmable on Wikipedia (no article, or the article doesn't mention the fix): Apple Park, Kyobashi Seiwa Building, William Clayton Building, Foothill Law and Justice Center, USC University Hospital, Solferino footbridge, Great Belt Bridge (guide vanes).
+- "Comcast Center" alias moved off Comcast Technology Center into its own answer (T4): it is a different tower with its own 300,000-gal tuned liquid column damper.
+- Note fixes: Tomb of Cyrus (Wikipedia says it was built *without* mortar; now "often cited as the oldest base-isolated structure"); Shanghai Tower ("eddy-current" not confirmed; now "the world's largest damper when installed"); Burj Khalifa (setbacks break up vortices; "spiral of wings" removed); City and County Building ("first historic retrofit" not confirmed; now "reopened in 1989 on base isolation"); Bronx–Whitestone (Wikipedia gives "early 1940s", not 1946, and the fairings went on in 2003); Torre Mayor (96 dampers); Sabiha Gökçen ("hundreds of friction pendulum isolators" not confirmed); LA City Hall and Oakland City Hall notes added.
+- Retiers: Volgograd Bridge 4→5 and One Rincon Hill 4→5 (deep cuts, and they refill tier 5 after the cuts).
+- Confirmed: Taipei 101 (660 t, floors 87–92), Golden Gate 1953–54 bracing, CN Tower, Sydney Tower and SWFC listed in Wikipedia's tuned mass damper article, Erasmus rain-wind cable dampers, Volgograd 2010.
+
+### his-relocated-structure (kept, 31 answers)
+- Note fix "London Bridge": only the 1831 granite facing went to Arizona, rebuilt over a reinforced-concrete core (sold 1968, opened 1971).
+- Note fix "Shanghai Concert Hall": Wikipedia gives 2007 for the move, which conflicts with the draft's 2003, so the year was dropped (5,800 t, 66.4 m).
+- Note fix "John Brown's Fort": moved to Chicago for the Columbian Exposition, back to Harpers Ferry in 1895.
+- Note fix "Indiana Bell Building": the rotated building is in Indianapolis (Wikipedia: AT&T Building (Indianapolis)); 1930, 90 degrees, service kept running.
+- Alias cut: "Kiruna" on Kiruna Church (a city).
+- Added "Smeaton's Tower" (T4): Smeaton's Eddystone Lighthouse, dismantled and rebuilt on Plymouth Hoe.
+- Confirmed: Cape Hatteras 2,900 ft (1999), Fairmount Hotel 1985, Empire Theatre 168 ft (1998), Vatican obelisk 1586, Agecroft Hall (rebuilt 1926–28), St Mary Aldermanbury in Fulton, Kiruna Church August 2025.

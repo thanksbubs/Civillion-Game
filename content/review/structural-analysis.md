@@ -127,3 +127,15 @@ Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 0. Aliases cut 11. An
 - `ana-extra-deflection-cause`: note on Ignored long-term multiplier checked: ACI 318 λΔ = ξ/(1 + 50ρ′) is correct.
 
 Checked and kept: Hartford Civic Center space-frame collapse (1978), Kresge/TWA/Kingdome/Los Manantiales/Palazzetto/L'Oceanogràfic shells, ISS truss, Freyssinet/Mesnager concrete hinges, Gerber hinge, Williot diagram, tripartite plot, mechano-sorptive creep, tension stiffening.
+
+## Review: round 5 prompts (2026-12-18)
+
+Prompts reviewed 6, kept 5, cut 1, reworded 0. Answers cut 2 (not counting the cut prompt). Aliases cut or moved 4. Retiers 3.
+
+- Cut prompt `ana-point-load-item`. It shared 14 to 16 answers (piano, safe, aquarium, hot tub, bathtub, forklift, server racks, transformer, statue...) with draft `des-heavy-floor-item` and 14 with `des-dead-load-component`. It was also too open-ended: any object can be modeled as a point load. Its ASCE 7 Table 4.3-1 note (2,000 lb office concentrated load) was correct.
+- `ana-everyday-beam-both-ends`: renamed Uneven bars to Gymnastics bars, so "parallel bars", "high bar" and "horizontal bar" are true aliases rather than different apparatus. Cut alias "goal post" from Soccer goal crossbar (the post is the vertical member).
+- `ana-moving-load-structure`: cut Ship lift (a syncrolift platform is not a moving-load structure, and travelift was a different machine). Cut alias "escalator" from Moving walkway (a different thing). Retier Crane runway T0→T1 (not a first answer for students).
+- `ana-construction-stage-load`: cut ASCE 37 (a standard, not a load or condition). Moved alias "tower crane" from Tower crane tie-in to Crane loads (typing "tower crane" means the crane's loads). Retier Overhang bracket loads T4→T5 (a bridge-girder specialist check) and Early-age shrinkage T5→T4 (plastic shrinkage is common knowledge). The OSHA 1926.502(d)(15) note (5,000 lb per worker or a qualified-person design with a safety factor of 2) is correct.
+- `ana-eccentric-load-source`: cut alias "accidental torsion" from Accidental eccentricity (seismic diaphragm torsion is a different concept).
+
+Checked and kept: the spring-model list (Housner sloshing, Krawinkler panel zone, p-y/t-z/q-z springs, gap elements), the xylophone node note (about 22% in from each end), and the eccentric-load sources (WT connected by flange, thermal bow, EBF links). Overlap with the bank was 12 answers or fewer per prompt, all generic members or loads.

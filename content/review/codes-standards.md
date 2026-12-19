@@ -159,3 +159,31 @@ cod-code-adoption-enforcement-term (kept):
 cod-required-label-marking (kept, reworded):
 - Reworded to "Name a label, stamp or marking that a code or standard requires on a building, product or piece of equipment": the list already held markings on buildings (occupant load and live load signs, NFPA 704 diamond, fire barrier stencil) and on PPE/equipment (Z87, hard hat, ladder, cylinders), which "on a building product" excluded.
 - Spot check: cut "Steel frame joint details" from cod-ibc-special-inspection-item; current IBC Chapter 17 no longer lists it as its own item (it comes through AISC 360 Chapter N).
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6 (kept 5, cut 1, reworded 0). Answers cut: 2 (plus the 33 on the cut prompt). Answers added: 2. Retiers: 0. Aliases cut: 15. Notes fixed: 5.
+
+cod-pipe-acceptance-test (CUT): near-duplicate of flu-pipeline-acceptance-tests in the fluids-hydraulics draft (26 of 33 answers shared, same question).
+
+cod-code-category-class (kept, 54 answers): checked each answer is a real category/class/rating from the named code (ASCE 7 Risk Category/SDC/exposure/enclosure/surface roughness/snow exposure/thermal condition; IBC occupancy, construction type, interior finish class, fire-protection rating, STC/IIC; ACI 318 exposure classes and tension-controlled sections; AISC compactness and fatigue categories; RCSC joint types and slip classes; ASTM C150/C270/C76/D448/E108; ANSI A14 ladders, Z89.1 hard hats, ISEA 107 garments; AASHTO LRFD seismic zones and operational importance; NFPA 13 hazard classes; NEC Art. 500; NEMA 250; AWPA Use Categories; AWWA pressure classes; FEMA dam hazard potential).
+- Cut "IP rating": IEC 60529 is an international standard, not a US code or standard.
+- Bolt group: aliases and note updated; AISC 360-22 renamed the groups by strength (Group 120, 144, 150, 200); 360-16's Groups A/B/C kept as aliases.
+- Flood Design Class verified: ASCE 24-14 and 24-24 assign Flood Design Classes 1 to 4.
+
+cod-osha-silica-rule (kept, 51 answers): spot-checked on osha.gov 1926.1153: notification within five working days, medical surveillance at 30+ respirator days/year, NIOSH B Reader, RCS = quartz, cristobalite and/or tridymite, ECP must describe access restriction, Table 1 rows (iii) fiber-cement, (xvii)/(xviii) heavy equipment.
+- Enclosed cab note fixed: Table 1 offers it for vehicle-mounted drilling rigs and heavy equipment, not milling machines.
+- Alias "quartz" cut from Respirable crystalline silica and added as its own answer "Quartz" (T3), parallel to Cristobalite/Tridymite.
+- Alias "ventilation" cut from Local exhaust ventilation (too generic).
+- Kept alias "person" on Competent person (the sweep would otherwise flag "person"); in this prompt it can only mean that answer. Note reworded.
+
+cod-osha-scaffold-rule (kept, 52 answers): spot-checked on osha.gov 1926.451: tie spacing 20/26 ft, rest platforms every 35 ft, six broken wires in one lay, stall load <= 3x rated load, windscreens only if scaffold secured, shore/lean-to prohibited, crossbrace as midrail at 20-30 in, deflection 1/60 span, no opaque finishes. All correct.
+- Aliases cut: "capacity" (Four times the intended load), "fall protection" (also PFAS and guardrails), "level" and "plumb and level" (OSHA says plumb and braced, not level).
+- No riding rolling scaffolds: note added that riding is allowed under the strict conditions of 1926.452(w).
+
+cod-construction-tolerance-acceptance (kept, 44 answers): ACI 318 cylinder acceptance (avg of 3 consecutive >= f'c, none more than 500 psi below for f'c <= 5000 psi) and core acceptance (avg >= 85% f'c, none < 75%) confirmed; AISC COSP 1:500 plumbness OK.
+- Cut "Drum revolutions": ASTM C94 dropped the 300-revolution limit in 2013. Time to discharge note fixed to say only the 90-minute limit remains (waivable by the purchaser).
+- Added "Fireproofing bond strength" (T4; IBC 1705.14) and cut it as an alias of Fireproofing density (a separate test).
+- Aliases cut: "yield" (Unit weight; a different quantity), "undercut" (Weld visual acceptance; a defect, not the check), "liquid limit" (Plasticity index limit; a different limit), "pile" (Pile location tolerance; too generic).
+
+cod-aws-d11-term (kept, 64 answers): terms checked against D1.1 usage (prequalified WPS, essential variables, weld tabs, piping porosity, CVN, macroetch, reduced-section tension, cyclically/statically loaded, tubular, WPQR, 6-month continuity).
+- Aliases cut: "electrogas"/"EGW" on Electroslag welding (a separate process), "laminations" on Lamellar tearing (a base-metal flaw, not the same thing), "gap" on Root opening (too generic).

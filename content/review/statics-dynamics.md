@@ -129,3 +129,13 @@ Prompts reviewed: 6. Kept: 6 (1 reworded). Cut: 0. Answers cut: 18. Retiers: 2. 
 - sta-banks-to-take-a-curve: alias cuts "road", "highway", "curved road" (Highway curve: bare words, and not every road is banked); "boat" (Speedboat: displacement hulls heel outward); "pump track" (Mountain bike berm: a different thing). Checked banking notes: Daytona ~31°, Talladega ~33°, Shanghai maglev guideway banked.
 - sta-friction-holds-grips: cut Friction damper and Friction pendulum bearing (friction there dissipates energy while slipping; it does not hold); Violin bow (stick-slip excitation, not a grip). Overlap with sta-friction-concept-problem checked: a few shared items (belt, clutch, wedge, ladder), framing differs (objects vs concepts).
 - sta-slow-or-stop-moving, sta-part-designed-to-move: no changes. Checked Mianus River (1983) pin-and-hanger note, STU behaviour, Gateshead tilt span, Scherzer rolling lift.
+
+## Review: round 5 prompts (2026-12-18)
+Prompts reviewed: 6. Kept: 6 (0 reworded). Cut: 0. Answers cut: 1. Retiers: 2. Aliases cut: 6.
+
+- sta-impact-sudden-load: Ship collision T0 → T1 (not a first answer next to vehicle crash, blast, quake, falling object); Tank sloshing T5 → T4 (convective sloshing is standard tank design, not a true deep cut). Checked Ronan Point (1968 gas explosion), helipad impact, locomotive hammer blow (dynamic augment from driver counterweights).
+- sta-holds-down-uplift: alias cut "thickened slab" (Mat foundation): a thickened slab edge is a different thing from a mat.
+- sta-reduce-friction-slide: no changes. Checked PTFE on polished stainless sliding bearings, bentonite lubrication in pipe jacking, bitumen slip coat for downdrag, graphite-plugged bronze plates.
+- sta-cg-outside-material: no changes (each answer checked: centroid falls in the hollow or outside the thin material).
+- sta-two-force-member-real: alias cuts "linkage" (Link: a linkage is a mechanism, not one member); "piston rod" (Connecting rod: a piston rod is a different part).
+- sta-crash-reconstruction: kept engineering-focused. Cut Cellphone records (investigative records, not an engineering measurement or calculation). Alias cuts "rollover speed", "critical sliding velocity" (Static stability factor: different metrics); "crush energy" (Kinetic energy: crush energy is the energy absorbed in deformation, a separate quantity tied to crush stiffness coefficients). Checked chord/middle-ordinate radius, Campbell A and B coefficients, lamp filament hot shock.
