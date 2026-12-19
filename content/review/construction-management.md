@@ -167,3 +167,17 @@ Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded: 1. Answers cut: 0. Aliases cut: 
 - `cm-water-sewer-pipe-install-step` / "Warning tape": cut alias "caution tape". Caution tape is barricade tape, not buried detectable warning tape.
 - `cm-water-sewer-pipe-install-step` / "Initial backfill": cut aliases "embedment" and "pipe embedment". Embedment (ASTM D2321) covers bedding, haunching and initial backfill together, which are separate answers here.
 - Checked and kept: AWWA C651 tablet, continuous-feed (24 h hold) and slug methods and their notes; air, vacuum, mandrel, infiltration/exfiltration tests; lamping; blue tops note; prime vs tack coat; RCSC pre-installation verification (Skidmore-Wilhelm) note; multiple lift rigging and CDZ (OSHA Subpart R); AIA G702/G703 lines (original contract sum, net change by change orders, contract sum to date, total completed and stored, total earned less retainage, less previous certificates, current payment due, balance to finish including retainage) and notarization; bill of sale and consent of surety; all above-ceiling and pre-bid site visit answers.
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded: 1. Answers cut: 1. Answers added: 1. Aliases cut: 4. Retiers: 0.
+
+- `cm-before-drywall`: reworded "…inspected inside a wall before…" to "…inspected before the drywall goes up". Kept answers such as Windows installed, Dry-in and Photos of open walls are not "inside a wall"; the new text fits every answer.
+- `cm-before-drywall` / "Rough-in inspection": cut alias "inspections" (only the prompt's own word; it would score a vague input).
+- `cm-long-lead-item` / "Electrical panels": cut alias "panels" (too generic; it could equally mean precast or metal panels).
+- `cm-long-lead-item` / "Bridge cranes": cut alias "crane rails" (the runway rail is a different item from the crane).
+- `cm-weather-sensitive-activity` / "Dust control": cut. Weather does not shut dust control down; wind makes it more necessary.
+- `cm-weather-sensitive-activity` / "Microsurfacing": cut alias "slurry seal" (a different surface treatment); added "Slurry seal" as its own answer at tier 4 (also temperature and rain limited).
+- `cm-gc-job-title`: tried adding "Scheduler"; dropped because "schedule" fuzzes into it in the sweep.
+- `cm-batch-ticket` / "Revolution counter": added note (ASTM C94 lists the revolution-counter reading among optional purchaser-required ticket information).
+- `cm-highway-pay-item` / "Trainees": note checked and kept. FHWA's on-the-job training program (23 CFR 230 Subpart A) reimburses contractors a set hourly rate per trainee on federal-aid contracts, typically as a bid-tab pay item.
+- Checked and kept without changes: `cm-long-lead-item`, `cm-highway-pay-item` tiers and aliases.

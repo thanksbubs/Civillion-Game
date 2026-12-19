@@ -177,3 +177,19 @@ Facts checked: Corps frost groups F1–F4 (F4 most frost-susceptible) could not 
   - Cut alias "grouting" on Compaction grouting (four grouting answers in the prompt).
 - geo-buried-pipe-design: kept.
   - Retier Soil-structure interaction T5→T3 (a familiar general term, not a deep cut).
+
+## Review: round 6 prompts (2026-12-19)
+Skeptical-PE pass on the 6 round-6 draft prompts in content/drafts/geotechnical.json. Checks after edits: `content:drafts check --topic geotechnical` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 0 answers cut; 3 aliases cut; 1 retier.
+
+- geo-compacted-fill-structures: kept. Breakwater, jetty, groin and riprap revetment read as "rock fill" structures, so they stay under the current text.
+  - Cut alias "abutment" on Bridge approach embankment (an abutment is usually a concrete substructure, not the fill).
+  - Retier Airfield fill T3→T2 ("runway" is a fairly common answer here).
+- geo-why-deep-foundations: kept, no changes. V-zone note checked: NFIP requires new buildings in coastal high hazard areas to be elevated on pilings or columns.
+- geo-tunnel-parts: kept, no changes.
+- geo-ground-anchor-types: kept.
+  - Cut alias "guy wire" on Guy anchor (the wire is not the anchor).
+  - Cut alias "anchor rod" on Tie rod (AISC's term for column anchor bolts cast into concrete, a different thing).
+- geo-drilled-shaft-problems: kept, no changes. Each problem checked as a real, correctly named drilled-shaft construction issue (caving/sloughing, groundwater inflow, obstructions, soft or dirty bottom, necking, voids and soil/slurry inclusions, slurry loss, cage uplift and racking, tremie seal loss, concrete contamination, stuck casing, casing-pull arching, filter cake, bleed channels, rock-socket smear, slurry sand content).
+- geo-retaining-wall-parts: kept, no changes.

@@ -141,3 +141,14 @@ Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded/narrowed: 1. Answers cut: 10. Ali
 - `eco-jobsite-injury-cost` / "Uninsured costs": cut aliases "hidden costs" (the prompt's own words) and "indirect costs" (restates the prompt's "hidden" and would score a tier-5 for no real answer).
 - `eco-rent-vs-buy-equipment` / "Off the balance sheet": cut alias "operating lease"; under ASC 842 operating leases are on the balance sheet. Note reworded: the 12-months-or-less exemption is an election ("can elect to keep ... off the balance sheet"), not automatic.
 - Checked and kept: gradient note (first G at end of year 2); financing-cost double count; multiple IRRs; transfers in societal B/C; reinvestment-rate note (standard textbook framing); AWWA/plant O&M items (ozone/LOX, dechlorination with sodium bisulfite or SO2, demand charges); EMR; below-breakeven-hours note; wet (operated) rental.
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6. Kept: 6. Cut: 0. Reworded: 0. Answers cut: 3. Retiers: 1. Notes fixed: 2.
+
+- `eco-performance-pay-adjustment` / "Retainage": cut. Retainage is security held against completion, not an incentive or penalty tied to how well or how fast the work is done.
+- `eco-performance-pay-adjustment` / "Fuel price adjustment": cut. It is market price escalation and does not depend on contractor performance.
+- `eco-performance-pay-adjustment` / "Road user costs": cut. RUC is the basis used to size I/D and lane rental amounts, not an incentive or pay adjustment itself.
+- `eco-performance-pay-adjustment` / "Backcharges": retier 0→1. Real, but not the first thing most players say next to LDs and bonuses.
+- `eco-rehab-not-replace` / "Section 106": note reworded. Section 106 is a consultation process (consider effects, look at ways to avoid harm), not a rule that favours rehab.
+- `eco-rehab-not-replace` / "Section 4(f)": note reworded to the actual test (a transportation project may not use a historic site, a historic bridge included, if a prudent and feasible alternative exists).
+- Checked and kept: FHWA National Highway Construction Cost Index (quarterly, from state DOT bid data); USACE EP 1110-1-8 (Construction Equipment Ownership and Operating Expense Schedule); Coast Guard bridge permit note; nickel surcharge and hot-rolled coil notes.

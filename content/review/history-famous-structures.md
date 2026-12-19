@@ -271,3 +271,40 @@ Overlap: `his-built-to-move` shared 16 of 61 answers with `his-famous-stadium` (
 - Alias cut: "Kiruna" on Kiruna Church (a city).
 - Added "Smeaton's Tower" (T4): Smeaton's Eddystone Lighthouse, dismantled and rebuilt on Plymouth Hoe.
 - Confirmed: Cape Hatteras 2,900 ft (1999), Fairmount Hotel 1985, Empire Theatre 168 ft (1998), Vatican obelisk 1586, Agecroft Hall (rebuilt 1926–28), St Mary Aldermanbury in Fulton, Kiruna Church August 2025.
+
+## Review: round 6 prompts (2026-12-19)
+
+Prompts reviewed: 6 · kept: 6 (1 reworded) · cut: 0 · answers cut: 3 (plus 1 alias split into its own answer) · retiers: 0 · alias cuts: 12 · notes fixed or added: 21.
+Facts checked against en.wikipedia.org raw wikitext and search (and asce.org for Hoover Dam).
+
+### his-record-holder-height-span-length (kept, 75 answers)
+- Cut "Pan-American Highway": Wikipedia does not confirm a world length record (only book titles), and it is a route network more than a structure.
+- Cut "Yongning Pagoda": Wikipedia's tallest-structure table says its height is unknown and may have been below the Great Pyramid, so the record is unconfirmed.
+- Alias cuts: "Lincoln" (also the Lincoln Memorial/Tunnel); "Clifton Bridge" on Niagara Clifton (that is Bristol's Clifton Suspension Bridge, a different bridge); "Falls View Bridge" (the steel arch that replaced it in 1897–99, a different bridge); "Beipanjiang Bridge" on Duge (several Beipanjiang bridges exist); "St. Nikolai" and "Nikolaikirche" on St. Nikolai Hamburg (dozens of churches share the name).
+- Note fixes: Kingda Ka (closed in November 2024, not 2025); Falcons Flight (opened 31 December 2025); Ulm Minster (no longer the tallest church: Sagrada Família passed it in October 2025; it was the tallest building 1890–1901); Channel Tunnel wording.
+- Notes added stating the record: Changtai (1,176 m, longest cable-stayed span, opened September 2025, passed Russky), Huajiang (625 m deck height, opened 28 September 2025, passed Duge), Jinping-I (305 m, tallest dam since 2013), 1915 Çanakkale (2,023 m, longest suspension span since 2022), Hoover Dam (ASCE: a dam of unprecedented height; Wikipedia does not state the record, so kept on the ASCE wording), Niagara Clifton (1869–1883), Park Row (tallest office building 1899–1908), Wheeling (from 1849).
+- Confirmed records: Danyang–Kunshan, HZMB, Pontchartrain, Lærdal, Seikan, Gotthard Base, Simplon (1906–82), Delaware Aqueduct, Grand Canal, Trans-Siberian, Great Wall; Grande Dixence, Nurek; Quebec, Forth, GWB, Golden Gate, Verrazzano, Humber, Akashi, Brooklyn, Williamsburg, Bear Mountain, Ben Franklin, Ambassador, Union Chain, Menai, Fribourg, Wheeling, Roebling; Bayonne, New River Gorge, Chaotianmen, Pingnan Third; Pont de Normandie, Tatara, Russky; Millau; Singer, MetLife, Woolworth, Chrysler, Park Row; Ostankino, KVLY, Warsaw mast, Washington Monument; Lincoln, Beauvais, Stralsund, Strasbourg, St Nikolai, Rouen, Cologne (all in Wikipedia's history of the tallest structures).
+
+### his-earthquake-damaged-structure (kept, 52 answers)
+- Every incident confirmed on Wikipedia, including the tier 4–5 entries: Struve Slough (Loma Prieta article: twin bridges near Watsonville failed), Statistics House (partial collapse in the 2016 Kaikōura earthquake, demolished 2018), Ryōunkaku (1923), Government Hill school (1964 Alaska), Alto Río (2010 Chile), Juárez Hospital and Hotel Regis and Nuevo León (1985 Mexico City), L'Aquila student dormitory (2009), Beichuan (2008), Zipingpu, Shigang (1999), Sheffield Dam (1925), Carmo Convent (1755), Long Beach schools (1933).
+- Alias cuts: "National Palace" on the Haiti palace (generic); "Sichuan schools" on Beichuan (generic, many schools).
+- Aliases added: "Beichuan High School" (Wikipedia's title); "Rönesans Rezidans" (Wikipedia's spelling).
+- Renamed "Marina District" → "Marina District buildings" (a neighbourhood is not a structure; old name kept as alias).
+- Note added: Struve Slough.
+
+### his-japan-structure (kept, 58 answers)
+- All answers are in Japan. Imperial Hotel note confirmed (Wikipedia: "famously survived" the 1923 earthquake); Sky Gate Bridge R tanker strike in Typhoon Jebi (2018) confirmed.
+- Alias cuts: "high-speed rail" on Shinkansen and "maglev" on Chuo Shinkansen (generic technologies, not the project); "Kansai" on Kansai Airport (a region).
+
+### his-middle-east-structure (kept, 74 answers; reworded)
+- Reworded to "…in the Middle East, counting Egypt, Turkey and Iran": 27 answers are in those three countries (pyramids, Suez, Aswan, Istanbul's European-side landmarks, Persepolis, qanats…). Wikipedia's Middle East includes all three, but players define the region differently, so the text now says so.
+- Cut "Ishtar Gate": the original gate was taken to the Pergamon Museum in Berlin; only a replica stands in Iraq.
+- "Kaaba" moved off Masjid al-Haram into its own answer (T1): it is a separate structure inside the mosque.
+- Alias cut: "ziggurat" on Ziggurat of Ur (generic; other ziggurats such as Chogha Zanbil exist).
+
+### his-pre-engine-construction-method (kept, 65 answers)
+- Every tool or method predates engines and electricity (black powder blasting is from the 1600s, before Newcomen's 1712 engine; drop-hammer pile drivers and open timber caissons were worked by hand, horses or gins). No cuts.
+
+### his-struck-by-ship-plane-vehicle (kept, 26 answers)
+- Every incident confirmed on Wikipedia, including the tier 4–5 entries: Lixinsha (container ship, 22 February 2024), Pelican Island Causeway (barge strike in May 2024, from Wikipedia's "2024 in the United States" and Galveston Bay articles), Brooklyn Bridge (Cuauhtémoc, 17 May 2025), Spokane Street (1978 freighter), Echelon (2010 Austin attack), St George Wharf (2013 helicopter), Kegworth.
+- Note fixes: Lake Pontchartrain Causeway (Wikipedia confirms the 1964 barge strike only, not 1974); Spokane Street Bridge (the freighter's name is not on Wikipedia; the 1924 bridge was hit); Jiujiang Bridge (it is the Foshan bridge, not the Jiujiang Yangtze River Bridge); Queen Isabella (eight killed).

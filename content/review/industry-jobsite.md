@@ -269,3 +269,23 @@ job-earthwork-grading-task (kept, no changes): 19/52 shared with job-laborer-tas
 job-move-material-no-crane (kept): aliases "zip line" and "cable car" cut from Highline cableway (different things).
 
 job-storm-prep (kept): Tower crane free slew T1 -> T2 (weathervaning is not what most players say first).
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6 (kept 6, cut 0, reworded 1). Answers cut: 0. Retiers: 0. Renames: 4. Aliases cut: 5.
+
+job-crane-accident-cause (kept, 44 answers): no changes; Taipei 101 note checked (March 2002 quake dropped two cranes from the tower).
+
+job-neighbor-noise-vibration-control (kept, reworded, 38 answers):
+- Reworded "Name a way a jobsite keeps noise or vibration from bothering the neighbors" to "Name a way a contractor manages construction noise or vibration near neighbors": pre-construction surveys, crack monitors, notices, hotlines and relocation manage the impact but do not keep noise or vibration from reaching anyone.
+
+job-tower-crane-pick (kept, 55 answers):
+- Renamed Mini excavator -> "Mini excavator or skid steer" (skid steer/Bobcat aliases were a different machine), Transformers -> "Transformers and switchgear", Cooling tower -> "Cooling tower or chiller", so no alias names a different thing.
+- Alias "mast" cut from Spire (in a tower crane prompt it reads as the crane's own mast).
+
+job-heat-illness-prevention (kept, 36 answers):
+- Alias "start" cut from Work early (too generic). Renamed to "Early start time" and dropped the two-word aliases "start early"/"early start", so a lone "start" (1 of 3 name words) no longer partially matches; content:try confirms "start early", "early start", "starting early", "work early" still score and "start" is vague.
+
+job-jobsite-photo-reason (kept, 38 answers): no changes.
+
+job-railroad-track-equipment (kept, 52 answers):
+- Aliases cut: "locomotive crane" (Burro crane; a Burro is a small rail crane, a locomotive crane is a bigger, different machine), "bar" (Lining bar; generic, also fits claw bar).

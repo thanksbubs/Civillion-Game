@@ -184,3 +184,28 @@ Facts checked: USGS water year Oct 1–Sep 30 (Wikipedia, Water year); AWWA M36 
 - hyd-water-demand-terms: kept, reworded "Name a water demand category or term a water utility plans for" → "Name a water use category or water demand term used in water supply planning" (Thermoelectric, Mining, Aquaculture, Livestock, Self-supplied and Instream flow are USGS water-use categories outside a utility's own demand; every answer fits the new text).
   - Cut alias "municipal use" on Institutional (municipal use usually means public supply as a whole).
   - Cut alias "water loss" on Unaccounted-for water (also real losses / NRW).
+
+## Review: round 6 prompts (2026-12-19)
+Skeptical-PE pass on the 6 round-6 draft prompts in content/drafts/hydrology-water-resources.json. Checks after edits: `content:drafts check --topic hydrology-water-resources` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 1 reworded; 6 answers cut; 1 answer renamed; 3 aliases cut, 1 alias moved, 1 alias added; 1 retier.
+
+- hyd-fish-passage: kept, no changes. `content:try` confirms "fish pass", "fish passes" and "fishpass" all score Fish ladder (exact), so no extra answer was needed.
+- hyd-named-aquifers: kept, reworded "Name a major aquifer or aquifer system, anywhere in the world" → "Name a specific aquifer that a city or region pumps its water from" (gives it a water-supply angle instead of pure geography; every kept answer is pumped for municipal or irrigation supply).
+  - Each name checked on en.wikipedia.org (List of aquifers, List of aquifers in the United States, Category:Aquifers, and the articles Snake River Aquifer, Geography of Memphis, Trinity Group, Goliad Formation (Gulf Coast aquifer), Union Pacific Railroad (Chicot Aquifer), Dakota Formation, Denver Basin, Columbia Plateau Aquifer System, El Paso (Hueco Bolson), Arbuckle Mountains, Pecos Spring (Edwards-Trinity Plateau), Navajo water rights (Navajo aquifer), River Idle (Sherwood Sandstone aquifer), Aquifer (Chalk Group), Geography of Long Island (Lloyd, Magothy), Disi aquifer, Water supply and sanitation in Palestine (Gaza Coastal Aquifer), Gnangara Mound).
+  - Cut Mississippi River Valley alluvial aquifer (not confirmable by name on Wikipedia).
+  - Cut Northwestern Sahara Aquifer System (Wikipedia has only "Bas Saharan Basin"; the NWSAS name is not confirmed there).
+  - Cut Alter do Chao Aquifer (not on Wikipedia).
+  - Cut alias "Saq-Ram aquifer" on Disi Aquifer (Wikipedia confirms "Saq Aquifer" only).
+  - Added alias "North China Aquifer System" on North China Plain aquifer (the List of aquifers name).
+- hyd-culvert-clogs: kept.
+  - Cut Grease (fats, oils and grease clog sanitary sewers, not culverts or storm inlets).
+  - Retier Tumbleweeds T4→T5 (a western deep cut; T5 was left empty by the Grease cut).
+- hyd-flood-protection-measures: kept, no changes.
+- hyd-dam-parts: kept, no changes.
+- hyd-ancient-water-tech: kept. Each kept answer moves, lifts or stores water.
+  - Cut Terraces (land shaping for farming, not a way to move, lift or store water).
+  - Cut Chinampa (raised farm plots in a lake; does not move, lift or store water).
+  - Cut alias "mill wheel" on Waterwheel (a mill wheel drives a mill; it does not lift water).
+  - Moved alias "Persian wheel" from Noria to Sakia (the Persian wheel is the animal-driven saqiya, not the current-driven noria).
+  - Renamed Rain barrel → Water jar, aliases rainwater jar, rain jar, rain barrel, clay pot, water pot, amphora (a rain barrel is modern; traditional storage is the jar or pot); cut alias "pot" (generic; "pot" still scores via core).

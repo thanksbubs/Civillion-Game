@@ -141,3 +141,14 @@ Prompts reviewed 6, kept 6, cut 0, reworded 2. Answers cut 34. Answers added 1 (
 - `mat-made-in-kiln-furnace` / Tempered glass: cut alias "safety glass" (laminated safety glass is not furnace-tempered).
 
 Checked and kept: every asbestos product (EPA-listed items such as chalkboards, elevator brake shoes, cooling-tower fill, ebony arc chutes and Zonolite are correct); the kiln and furnace notes (silica fume from silicon-metal EAFs, Lustron porcelain enamel, mineral wool cupola); the bagged-product list. Overlap: the brand prompt shares 9 tool names with `job-hand-power-tool`, but it asks a different question (genericized trademarks), so it was kept. Aluminum overlaps `mat-made-of-steel-iron` only on common objects.
+
+## Review: round 6 prompts (2026-12-19)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 1. Aliases cut 6. Retiers 2.
+
+- `mat-lightweight-aggregate-fill`: cut alias "clay" from Expanded clay (raw clay is not a lightweight aggregate) and "slag" from Expanded slag (ordinary air-cooled slag is normal-weight).
+- `mat-mined-raw-material`: retier Bauxite T0→T1 (not a first answer for civil players). Cut alias "bitumen" from Natural asphalt (most bitumen is refined from crude, not mined). Cut alias "rutile" from Ilmenite (a different titanium mineral); note reworded to match.
+- `mat-fresh-concrete-description`: cut alias "nice" from Workable (a vague word, not a concrete description).
+- `mat-formed-surface-defect`: cut Dusting (a defect of troweled slabs, not formed wall or column faces). Retier Efflorescence T4→T2 (widely known). Cut alias "map cracking" from Crazing (map cracking is the coarser pattern typical of ASR, a different defect).
+
+Checked and kept: the ACI 347.3R surface-void note, ASTM A143 for galvanizing embrittlement, 475 C (885 F) embrittlement, blue brittleness, arc strikes, the ASTM C330/C331 natural and manufactured lightweight aggregates (pumice, scoria, tuff, cinders, expanded shale/clay/slate/slag, diatomite), barite heavyweight aggregate, Coquina at Castillo de San Marcos, and the brash-break, gribble and hourglass-pile wood notes.

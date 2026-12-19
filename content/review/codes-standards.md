@@ -187,3 +187,33 @@ cod-construction-tolerance-acceptance (kept, 44 answers): ACI 318 cylinder accep
 
 cod-aws-d11-term (kept, 64 answers): terms checked against D1.1 usage (prequalified WPS, essential variables, weld tabs, piping porosity, CVN, macroetch, reduced-section tension, cyclically/statically loaded, tubular, WPQR, 6-month continuity).
 - Aliases cut: "electrogas"/"EGW" on Electroslag welding (a separate process), "laminations" on Lamellar tearing (a base-metal flaw, not the same thing), "gap" on Root opening (too generic).
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6 (kept 6, cut 0, reworded 0). Answers cut: 1. Retiers: 5. Aliases cut: 7. Notes fixed: 1.
+Network: ecfr.gov, fhwa.dot.gov blocked and Wikipedia's API rate-limited; NBI facts checked against en.wikipedia.org "National Bridge Inventory" and "Fracture critical bridge" (20 ft rule, items 58-62, sufficiency 55/30/15, functionally obsolete no longer tracked, 2022 NBIS redundancy terms). Intervals (24/48 routine, 60 underwater, 12 reduced), NSTM, program manager and team leader kept on reviewer knowledge of 23 CFR 650 Subpart C; no draft note states an interval number, so nothing hinges on an unconfirmed figure.
+
+cod-design-value-by-location (kept, 45 answers):
+- Retier: Flood zone T1 -> T0 (what nearly everyone says first); Base flood elevation T0 -> T1.
+- Site-hazard answers (fault, liquefaction, landslide, karst, expansive soil zones) left in place by design; overlap with eth-reuse-old-design already handled there.
+
+cod-backyard-deck-requirement (kept, 45 answers): no changes; IRC R507/R311/R312 items (36 in guard, 4 in and 4-3/8 in spheres, 4-riser handrail, 7-3/4 in riser, 10 in tread, 40 psf + 10 psf, D7032 composite decking, no ledger on veneer, 36 in egress clearance under decks) check out.
+
+cod-spec-section-article (kept, 51 answers):
+- Aliases cut as different headings: "alternates", "allowances" (Unit prices; sibling paragraphs under price and payment), "commissioning" (System startup; separate article), "scheduling" (Sequencing; separate paragraph).
+- Retier: Samples T2 -> T1 (as common as Product data).
+- Kept the minor SectionFormat headings Owner-furnished products (Part 2), Installers, Re-installation, Closeout activities (Part 3) on reviewer knowledge of the SectionFormat article list; csiresources.org not reachable to re-check.
+
+cod-aashto-publication (kept, 34 answers):
+- Cut AASHTOWare: a software product line, not a manual, guide or specification.
+- Added alias "Guide for the Design of Park-and-Ride Facilities" (the full title) to Guide for Park-and-Ride Facilities.
+- HOV Facilities Guide, Park-and-Ride Guide and Bridge Temporary Works Guide Spec kept: real AASHTO titles (HOV guide 3rd ed. 2004; park-and-ride 2nd ed. 2004; temporary works guide spec 1995, 2nd ed.).
+
+cod-ppe-rigging-standard (kept, 41 answers):
+- Note fixed on RR-C-271: it is the federal spec for chain and attachments (shackles among them), not a shackle-only spec.
+- Kept ISEA 121 (dropped-object prevention), ISEA 138 (impact-resistant hand protection), A10.48 (communication structures), ASTM A1023 (stranded carbon steel wire rope): numbers and subjects check out.
+
+cod-nbis-bridge-inspection-term (kept, 38 answers):
+- Aliases cut: "bridge rating" (Condition rating; vague, could mean load rating), "hands-on inspection" and "arm's length inspection" (In-depth inspection; hands-on is the NSTM/fracture-critical requirement, not the in-depth definition).
+- Retier: Team leader T1 -> T2 (NBIS staffing role, not a first answer for FE students).
+
+Lead reviewer sign-off (2026-12-19): the items the reviewer kept from memory were checked a second time against my own knowledge and all stay. AASHTO titles: Guide for High-Occupancy Vehicle Facilities, Guide for the Design of Park-and-Ride Facilities, and Guide Design Specifications for Bridge Temporary Works. Standards: ANSI/ISEA 121 (dropped-object prevention), ANSI/ISEA 138 (impact-protective gloves), ANSI/ASSP A10.48 (communication structures), ASTM A1023 (stranded steel wire rope) and federal spec RR-C-271 (chain and attachments). SectionFormat headings: Owner-Furnished Products, Installers, Re-Installation and Closeout Activities. The publisher sites could not be reached from this session.

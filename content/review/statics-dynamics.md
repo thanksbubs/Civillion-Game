@@ -139,3 +139,15 @@ Prompts reviewed: 6. Kept: 6 (0 reworded). Cut: 0. Answers cut: 1. Retiers: 2. A
 - sta-cg-outside-material: no changes (each answer checked: centroid falls in the hollow or outside the thin material).
 - sta-two-force-member-real: alias cuts "linkage" (Link: a linkage is a mechanism, not one member); "piston rod" (Connecting rod: a piston rod is a different part).
 - sta-crash-reconstruction: kept engineering-focused. Cut Cellphone records (investigative records, not an engineering measurement or calculation). Alias cuts "rollover speed", "critical sliding velocity" (Static stability factor: different metrics); "crush energy" (Kinetic energy: crush energy is the energy absorbed in deformation, a separate quantity tied to crush stiffness coefficients). Checked chord/middle-ordinate radius, Campbell A and B coefficients, lamp filament hot shock.
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6. Kept: 6 (0 reworded). Cut: 0. Answers cut: 3. Retiers: 2. Aliases cut: 2; aliases added: 2. Notes fixed: 2.
+
+Fact checks (own knowledge): 49 CFR 393.110 (an article over 10 ft: two tie-downs for the first 10 ft plus one per extra 10 ft or fraction; shorter articles need one or two by length and weight) and 393.106(d) (aggregate working load limit at least 1/2 the cargo weight) confirmed.
+
+- sta-statics-solution-step: Use the method of joints T3 → T2 (the first truss method every statics student learns).
+- sta-speed-acceleration-unit: cut Mach number (a dimensionless speed ratio, not a unit).
+- sta-textbook-neglect: added aliases "gravity", "neglect gravity" to Weight of the members, so a lone "gravity" (players mean self-weight) scores T0 instead of the T3 Change in gravity with height. Cut Shear deformation (a mechanics of materials beam assumption, not a statics or dynamics textbook simplification).
+- sta-equipment-tipover-cause: no changes.
+- sta-truck-load-securement: cut Tarp (covers a load, does not keep it from sliding). Cut alias "one tie-down per 10 feet" on Minimum number of tie-downs (misstates the rule: the first 10 ft needs two). Notes on Minimum number of tie-downs and Aggregate working load limit reworded to cite 393.110 and 393.106(d) and say the 10-ft rule is for articles over 10 ft.
+- sta-speed-braking-design-value: cut alias "braking" on Braking distance (the prompt's own word). Stopping distance on a downgrade T5 → T3 (the grade term in the FE braking-distance formula; not a deep cut).

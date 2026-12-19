@@ -139,3 +139,15 @@ Prompts reviewed 6, kept 5, cut 1, reworded 0. Answers cut 2 (not counting the c
 - `ana-eccentric-load-source`: cut alias "accidental torsion" from Accidental eccentricity (seismic diaphragm torsion is a different concept).
 
 Checked and kept: the spring-model list (Housner sloshing, Krawinkler panel zone, p-y/t-z/q-z springs, gap elements), the xylophone node note (about 22% in from each end), and the eccentric-load sources (WT connected by flange, thermal bow, EBF links). Overlap with the bank was 12 answers or fewer per prompt, all generic members or loads.
+
+## Review: round 6 prompts (2026-12-19)
+
+Prompts reviewed 6, kept 6, cut 0, reworded 0. Answers cut 3. Aliases cut 7. Retiers 0. Notes fixed 1.
+
+- `ana-wind-governed-structure`: cut Suspension bridge (main cables and towers are governed by gravity; wind and aeroelastic stability are critical checks, not the usual governing load; its alias "cable-stayed bridge" was also a different structure). Cut Ferris wheel (could not confirm wind usually governs). Cut aliases "storage tank", "tank" and "silo" from Empty storage tank (a full tank or silo is governed by its contents).
+- `ana-crowd-vibration-structure`: cut aliases "temporary grandstand" and "temporary seating" from Temporary stage (a different structure, covered by Grandstand). Broughton note reworded: Wikipedia says the 1831 collapse followed soldiers marching in step but the inquiry blamed a badly forged stay-chain bolt, so "partly from resonance" was replaced with the marching fact.
+- `ana-unmodeled-stiffness`: cut Window and door frames (negligible racking stiffness; not a real source of unmodeled stiffness).
+- `ana-lateral-load`: cut alias "frost heave" from Frost thrust (heave is vertical uplift, a different action).
+
+Checked and kept: the Forth Bridge human-cantilever note (Wikipedia: Watanabe supported between Fowler and Baker, who represent the cantilevers, 1887); the Millennium Bridge note (opened 10 June 2000, closed 12 June); ASCE 7 irregularity names (stiffness/soft story, out-of-plane offset, nonparallel systems = horizontal type 5); Westergaard hydrodynamic pressure; AREMA nosing force; Mola kit, Gaudí's Colònia Güell hanging model, Frei Otto soap films.
+Overlap: `ana-wind-governed-structure` and `ana-lateral-load` share no answers (structures vs. loads). The wind prompt shares about 17 names with `des-something-engineer-designs` (under 50 %), but that prompt is "anything a structural engineer designs", so the question is different. `ana-lateral-load` shares at most 5 names with any bank prompt; it is narrower than `sta-force-load-draw-free-body` and `cod-asce7-load-combination-load` and asks for sideways loads only.

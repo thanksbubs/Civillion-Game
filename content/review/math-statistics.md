@@ -178,3 +178,15 @@ Per prompt:
 - mth-quantity-measured-angle: reworded; 11 cut as above.
 - mth-quantity-ratio: reworded; 17 cut, 1 renamed, 11 added as above.
 - mth-statistical-acceptance-term: cut AASHTO R 9 and 23 CFR 637 (not confirmable); Control chart (a process-control tool, already in mth-spc-quality-control, not an acceptance-plan term).
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6. Kept: 6 (0 reworded). Cut: 0. Answers cut: 7. Retiers: 0. Aliases cut: 4.
+
+Fact checks (own knowledge): ACI 318 Ec = 57,000√f'c psi (or 33 wc^1.5 √f'c) and fr = 7.5λ√f'c psi; ASCE 7 Ta = Ct·hn^x (x = 0.75, 0.8 or 0.9); AASHTO LRFD (ΔF)n = (A/N)^(1/3); Vc = 2λ√f'c bw d; Kirpich, NRCS lag, Swamee-Jain, Parshall, Lacey and Snyder exponents. All confirmed.
+
+- mth-fe-calculator-function: every remaining function checked against the NCEES-approved models (Casio fx-115/fx-991, TI-30X/TI-36X Pro, HP 33s/35s); each is on at least one of them. Cut Random number and Base-N mode (on the calculators, but no use on the FE Civil exam, so they do not "save time on the FE"), Reset (clears the calculator; saves no time).
+- mth-equation-root-or-power: cut Pythagorean theorem (a² + b² = c²: squares only, no root or power ≥ 3 as stated), Fillet weld throat (0.707a is a plain coefficient), Crest vertical curve length formula (L = AS²/2158: a square, no root or power ≥ 3). Cut alias "Basquin" on AASHTO fatigue resistance (Basquin's law is the general S-N power law, a different relation).
+- mth-sign-convention: no changes.
+- mth-unit-conversion: input "14.5" normalized to "145" and scored 145 psi per MPa (1 MPa ≈ 145 psi; 14.5 psi is 1 bar). Cut alias "145" and cut 14.5 psi per bar (the matcher joins decimals, so 14.5 and 145 cannot be told apart; bar is the rarer unit in US civil practice). "14.5" and "145" now score nothing. Known limit: "14.5 psi" still partially matches 145 psi per MPa, and "1.47" (mph to ft/s) exact-matches 14.7 psi per atmosphere, for the same decimal reason.
+- mth-curve-fit-relationship: cut alias "constitutive model" on Resilient modulus model (too generic).
+- mth-system-of-equations: cut alias "traverse adjustment" on Least-squares survey adjustment (compass/transit rule traverse adjustments are not simultaneous equations).

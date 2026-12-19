@@ -154,3 +154,16 @@ Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 0 answers cut, 0 retiers, 1
 - tra-winter-road-maintenance: no changes. No live prompt covers winter maintenance. It shares only Ice and Snow with tra-slippery-road-cause.
 - tra-highway-plan-sheet: no changes. It shares a few title-block items (seal, scale, north arrow, revision block, project number) with the ethics draft eth-title-block-item, but they are valid in a plan set and it is a small share of 54 answers.
 - tra-highway-tunnel-system: no changes. No overlap with his-famous-tunnel or geo-tunneling-trenchless (those are about names and construction methods).
+
+## Review: round 6 prompts (2026-12-19)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 1 reworded. 2 answers cut, 2 retiers, 1 answer added (split out), 1 answer renamed, 2 aliases moved, 1 note fixed.
+
+- tra-stopping-distance-factor, "Deceleration rate": note fixed. The 11.2 ft/s² (3.4 m/s²) value comes from NCHRP Report 400 (1997) and the AASHTO Green Book adopted it; the note now says so (checked on Wikipedia, citing NCHRP 400 p. I-13).
+- tra-stopping-distance-factor, "Tire temperature" renamed "Tire or pavement temperature" so its "pavement temperature" alias fits (pavement temperature is a different thing from tire temperature); added "tire temperature", "cold pavement".
+- tra-pavement-condition-evaluation: retier Pavement Condition Index T1 to T0 (the standard rating most people name first) and Ground penetrating radar T0 to T1 (a less common first answer than PCI). Cut "Nuclear density gauge" (a construction compaction QA test, not a condition evaluation of an existing pavement). Moved "rolling wheel deflectometer"/"rwd" off "Traffic speed deflectometer" (a different device) to a new answer "Rolling wheel deflectometer" (T5).
+- tra-pavement-condition-evaluation, PASER: confirmed. Pavement Surface Evaluation and Rating, a 1–10 visual rating from the University of Wisconsin–Madison Transportation Information Center (Wikipedia).
+- tra-speed-limit-factor: USLIMITS2 confirmed as FHWA's web-based speed-limit tool (cited to FHWA on Wikipedia "Speed limit"). The "multiples of 5 mph" note is kept: MUTCD 2009 Section 2B.13 (11th edition Section 2B.21) requires posted speed limits in multiples of 5 mph. The FHWA MUTCD site is not reachable from this session, so this one is from memory, backed by the state rules on Wikipedia that round to the nearest 5 mph.
+- tra-night-weather-visibility-feature: reworded to "Name a road feature that helps drivers see or follow the road at night or in bad weather" so that rumble strips, Botts' dots and profiled markings (felt and heard more than seen) fit. Cut "Road weather information system" (a sensor station for road maintenance crews; it does not help drivers see or follow the road).
+- tra-night-weather-visibility-feature, "fog lights" scoring Street lights (T0): accepted and logged. Fog lights are a vehicle part, not a road feature, so a decoy answer would be wrong. The partial match comes from the word "lights", which correctly scores Street lights on its own. Narrowing Street lights' aliases does not help. Low cost (T0, 10 pts).
+- tra-early-pavement-failure-cause, tra-transit-late-reason: no changes. Checked: low-air-voids note (~3%), sulfate heave note, Amtrak host-railroad note (most of its route miles run on freight railroads).

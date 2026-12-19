@@ -17464,6 +17464,2084 @@
           "note": "A hot filament stretches in an impact, showing the lamp was on."
         }
       ]
+    },
+    {
+      "id": "sta-statics-solution-step",
+      "topic": "statics-dynamics",
+      "text": "Name a step in solving a statics equilibrium problem",
+      "difficulty": "intro",
+      "fe": [
+        "statics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Draw a free-body diagram",
+          "tier": 0,
+          "aliases": [
+            "FBD",
+            "free body diagram",
+            "draw FBD"
+          ]
+        },
+        {
+          "name": "Sum the forces",
+          "tier": 0,
+          "aliases": [
+            "sum forces equal zero",
+            "force equilibrium",
+            "sigma F = 0",
+            "sum fx",
+            "sum fy",
+            "sum forces in x and y"
+          ]
+        },
+        {
+          "name": "Sum the moments",
+          "tier": 0,
+          "aliases": [
+            "take moments",
+            "moment equilibrium",
+            "sigma M = 0",
+            "sum moments equal zero",
+            "take moments about a point"
+          ]
+        },
+        {
+          "name": "Write the equilibrium equations",
+          "tier": 0,
+          "aliases": [
+            "equilibrium equations",
+            "write equations",
+            "set up equilibrium equations",
+            "set up equilibrium",
+            "equations of equilibrium"
+          ]
+        },
+        {
+          "name": "Solve for the reactions",
+          "tier": 0,
+          "aliases": [
+            "find reactions",
+            "solve reactions",
+            "support reactions",
+            "reactions"
+          ]
+        },
+        {
+          "name": "Resolve forces into components",
+          "tier": 1,
+          "aliases": [
+            "break forces into components",
+            "components",
+            "x and y components",
+            "resolve forces",
+            "force components",
+            "resolve into components"
+          ]
+        },
+        {
+          "name": "Choose a coordinate system",
+          "tier": 1,
+          "aliases": [
+            "pick axes",
+            "set up axes",
+            "coordinate axes",
+            "choose axes",
+            "coordinate system",
+            "set up coordinate system"
+          ]
+        },
+        {
+          "name": "Choose a moment point",
+          "tier": 1,
+          "aliases": [
+            "moment center",
+            "pick a moment point",
+            "choose a point",
+            "pick moment center"
+          ]
+        },
+        {
+          "name": "Check units",
+          "tier": 1,
+          "aliases": [
+            "unit check",
+            "check your units",
+            "units"
+          ]
+        },
+        {
+          "name": "Sketch the problem",
+          "tier": 1,
+          "aliases": [
+            "draw a sketch",
+            "sketch",
+            "draw the problem",
+            "draw a picture"
+          ]
+        },
+        {
+          "name": "Label the unknowns",
+          "tier": 1,
+          "aliases": [
+            "identify unknowns",
+            "list unknowns",
+            "name the unknowns"
+          ]
+        },
+        {
+          "name": "Check your work",
+          "tier": 1,
+          "aliases": [
+            "check work",
+            "double-check",
+            "double check the math"
+          ]
+        },
+        {
+          "name": "Read the problem carefully",
+          "tier": 1,
+          "aliases": [
+            "read the problem",
+            "understand the problem"
+          ]
+        },
+        {
+          "name": "Identify the supports",
+          "tier": 2,
+          "aliases": [
+            "identify support types",
+            "support conditions",
+            "identify support conditions"
+          ]
+        },
+        {
+          "name": "Choose a sign convention",
+          "tier": 2,
+          "aliases": [
+            "sign convention",
+            "pick a sign convention",
+            "set sign convention"
+          ]
+        },
+        {
+          "name": "Count unknowns and equations",
+          "tier": 2,
+          "aliases": [
+            "count unknowns",
+            "check determinacy",
+            "unknowns vs equations",
+            "statically determinate check",
+            "count equations"
+          ]
+        },
+        {
+          "name": "Replace distributed loads with resultants",
+          "tier": 2,
+          "aliases": [
+            "resultant of distributed load",
+            "equivalent point load",
+            "distributed load resultant",
+            "find resultant force",
+            "resultant"
+          ]
+        },
+        {
+          "name": "Solve the simultaneous equations",
+          "tier": 2,
+          "aliases": [
+            "solve equations",
+            "simultaneous equations",
+            "solve system of equations",
+            "solve the system"
+          ]
+        },
+        {
+          "name": "List the given information",
+          "tier": 2,
+          "aliases": [
+            "list knowns",
+            "list givens",
+            "givens",
+            "knowns",
+            "write down givens"
+          ]
+        },
+        {
+          "name": "Convert units",
+          "tier": 2,
+          "aliases": [
+            "unit conversion",
+            "convert to consistent units"
+          ]
+        },
+        {
+          "name": "Assume directions for unknown forces",
+          "tier": 2,
+          "aliases": [
+            "assume direction",
+            "assume tension",
+            "guess direction"
+          ]
+        },
+        {
+          "name": "Draw shear and moment diagrams",
+          "tier": 2,
+          "aliases": [
+            "shear and moment diagrams",
+            "V and M diagrams",
+            "moment diagram",
+            "shear diagram"
+          ]
+        },
+        {
+          "name": "Find two-force members",
+          "tier": 3,
+          "aliases": [
+            "identify two-force members",
+            "two force members",
+            "2-force members"
+          ]
+        },
+        {
+          "name": "Find zero-force members",
+          "tier": 3,
+          "aliases": [
+            "identify zero-force members",
+            "zero force members"
+          ]
+        },
+        {
+          "name": "Use the method of joints",
+          "tier": 2,
+          "aliases": [
+            "method of joints",
+            "joint method"
+          ]
+        },
+        {
+          "name": "Use the method of sections",
+          "tier": 3,
+          "aliases": [
+            "method of sections",
+            "cut a section",
+            "take a section"
+          ]
+        },
+        {
+          "name": "Check with a leftover equation",
+          "tier": 3,
+          "aliases": [
+            "check with another equation",
+            "use leftover equation",
+            "extra equation check",
+            "redundant equation check"
+          ]
+        },
+        {
+          "name": "Flip negative forces",
+          "tier": 3,
+          "aliases": [
+            "negative means opposite direction",
+            "reverse negative forces",
+            "negative sign means wrong direction",
+            "flip the direction"
+          ]
+        },
+        {
+          "name": "Convert mass to weight",
+          "tier": 3,
+          "aliases": [
+            "W = mg",
+            "mass to weight",
+            "multiply by g",
+            "weight from mass"
+          ]
+        },
+        {
+          "name": "Find the angles",
+          "tier": 3,
+          "aliases": [
+            "calculate angles",
+            "work out the geometry",
+            "find the geometry"
+          ]
+        },
+        {
+          "name": "Do a sanity check",
+          "tier": 3,
+          "aliases": [
+            "sanity check",
+            "reasonableness check",
+            "order of magnitude check",
+            "does it make sense"
+          ]
+        },
+        {
+          "name": "Take the frame apart",
+          "tier": 4,
+          "aliases": [
+            "take the frame apart into members",
+            "disassemble the frame",
+            "separate members",
+            "take apart the frame",
+            "dismember the frame",
+            "break into parts",
+            "separate free bodies"
+          ]
+        },
+        {
+          "name": "Equal and opposite connection forces",
+          "tier": 4,
+          "aliases": [
+            "Newton's third law at pins",
+            "equal and opposite at pins",
+            "action reaction",
+            "equal and opposite forces"
+          ]
+        },
+        {
+          "name": "Use three-force member concurrency",
+          "tier": 4,
+          "aliases": [
+            "three-force member",
+            "concurrent forces",
+            "three force body",
+            "forces meet at a point"
+          ]
+        },
+        {
+          "name": "Use symmetry",
+          "tier": 4,
+          "aliases": [
+            "symmetry",
+            "symmetric loading"
+          ]
+        },
+        {
+          "name": "Check tipping versus sliding",
+          "tier": 4,
+          "aliases": [
+            "tipping vs sliding",
+            "tip or slide",
+            "tipping or sliding",
+            "check tipping"
+          ]
+        },
+        {
+          "name": "Draw a force polygon",
+          "tier": 5,
+          "aliases": [
+            "force polygon",
+            "graphical method",
+            "graphical check",
+            "graphical solution",
+            "Bow's notation"
+          ]
+        },
+        {
+          "name": "Use virtual work",
+          "tier": 5,
+          "aliases": [
+            "virtual work",
+            "principle of virtual work"
+          ]
+        },
+        {
+          "name": "Use Varignon's theorem",
+          "tier": 5,
+          "aliases": [
+            "Varignon",
+            "Varignon's theorem",
+            "principle of moments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-speed-acceleration-unit",
+      "topic": "statics-dynamics",
+      "text": "Name a unit of speed, acceleration or rotation rate",
+      "difficulty": "intro",
+      "fe": [
+        "dynamics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Miles per hour",
+          "tier": 0,
+          "aliases": [
+            "mph",
+            "mi/hr",
+            "mi/h"
+          ]
+        },
+        {
+          "name": "Meters per second",
+          "tier": 0,
+          "aliases": [
+            "m/s",
+            "mps",
+            "metres per second",
+            "m/sec",
+            "meters/second",
+            "m per s"
+          ]
+        },
+        {
+          "name": "Feet per second",
+          "tier": 0,
+          "aliases": [
+            "ft/s",
+            "fps",
+            "ft/sec",
+            "feet/sec",
+            "foot per second",
+            "ft per sec",
+            "ft per second",
+            "feet per sec",
+            "feet/second"
+          ]
+        },
+        {
+          "name": "Kilometers per hour",
+          "tier": 0,
+          "aliases": [
+            "km/h",
+            "kph",
+            "kmh",
+            "km/hr",
+            "kilometres per hour"
+          ]
+        },
+        {
+          "name": "Revolutions per minute",
+          "tier": 0,
+          "aliases": [
+            "rpm",
+            "rev/min",
+            "revs per minute"
+          ]
+        },
+        {
+          "name": "Feet per second squared",
+          "tier": 1,
+          "aliases": [
+            "ft/s^2",
+            "ft/sec^2",
+            "feet per second per second"
+          ]
+        },
+        {
+          "name": "Meters per second squared",
+          "tier": 1,
+          "aliases": [
+            "m/s^2",
+            "meters per second per second",
+            "metres per second squared"
+          ]
+        },
+        {
+          "name": "g",
+          "tier": 1,
+          "aliases": [
+            "g's",
+            "g-force",
+            "gee",
+            "standard gravity",
+            "gravities"
+          ]
+        },
+        {
+          "name": "Knots",
+          "tier": 1,
+          "aliases": [
+            "kt",
+            "kts",
+            "nautical miles per hour"
+          ]
+        },
+        {
+          "name": "Radians per second",
+          "tier": 1,
+          "aliases": [
+            "rad/s",
+            "rad/sec"
+          ]
+        },
+        {
+          "name": "Feet per minute",
+          "tier": 2,
+          "aliases": [
+            "fpm",
+            "ft/min",
+            "feet/min"
+          ]
+        },
+        {
+          "name": "Degrees per second",
+          "tier": 2,
+          "aliases": [
+            "deg/s",
+            "°/s"
+          ]
+        },
+        {
+          "name": "Inches per second",
+          "tier": 2,
+          "aliases": [
+            "in/s",
+            "ips",
+            "in/sec"
+          ],
+          "note": "Peak particle velocity limits for blasting and pile-driving vibration are usually in in/s."
+        },
+        {
+          "name": "Radians per second squared",
+          "tier": 2,
+          "aliases": [
+            "rad/s^2"
+          ]
+        },
+        {
+          "name": "Revolutions per second",
+          "tier": 2,
+          "aliases": [
+            "rev/s",
+            "rps",
+            "rev/sec",
+            "rev per second",
+            "revolutions/second"
+          ]
+        },
+        {
+          "name": "Millimeters per second",
+          "tier": 2,
+          "aliases": [
+            "mm/s",
+            "mm/sec",
+            "millimetres per second"
+          ]
+        },
+        {
+          "name": "Hertz",
+          "tier": 2,
+          "aliases": [
+            "Hz",
+            "cycles per second",
+            "cps"
+          ]
+        },
+        {
+          "name": "Gal",
+          "tier": 3,
+          "aliases": [
+            "galileo",
+            "cm/s^2",
+            "centimeters per second squared"
+          ],
+          "note": "The gal (1 cm/s²) is used in seismology and gravimetry."
+        },
+        {
+          "name": "Centimeters per second",
+          "tier": 3,
+          "aliases": [
+            "cm/s",
+            "cm/sec",
+            "centimetres per second"
+          ]
+        },
+        {
+          "name": "Meters per minute",
+          "tier": 3,
+          "aliases": [
+            "m/min",
+            "metres per minute"
+          ]
+        },
+        {
+          "name": "Inches per second squared",
+          "tier": 3,
+          "aliases": [
+            "in/s^2",
+            "in/sec^2"
+          ]
+        },
+        {
+          "name": "Percent of g",
+          "tier": 3,
+          "aliases": [
+            "fraction of g"
+          ]
+        },
+        {
+          "name": "Feet per day",
+          "tier": 4,
+          "aliases": [
+            "ft/day",
+            "ft/d",
+            "feet/day"
+          ],
+          "note": "Groundwater seepage velocities are often quoted in ft/day."
+        },
+        {
+          "name": "Milli-g",
+          "tier": 4,
+          "aliases": [
+            "thousandths of g"
+          ]
+        },
+        {
+          "name": "Kilometers per second",
+          "tier": 4,
+          "aliases": [
+            "km/s",
+            "km/sec"
+          ]
+        },
+        {
+          "name": "Miles per hour per second",
+          "tier": 4,
+          "aliases": [
+            "mph/s",
+            "mphps",
+            "mph per second"
+          ],
+          "note": "Rail braking and acceleration rates are often given in mph/s."
+        },
+        {
+          "name": "Furlongs per fortnight",
+          "tier": 5,
+          "aliases": [
+            "furlongs/fortnight"
+          ]
+        },
+        {
+          "name": "Micro-g",
+          "tier": 5,
+          "aliases": []
+        },
+        {
+          "name": "Kilometers per hour per second",
+          "tier": 5,
+          "aliases": [
+            "km/h/s",
+            "kph per second",
+            "km/h per second"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-textbook-neglect",
+      "topic": "statics-dynamics",
+      "text": "Name something a statics or dynamics textbook problem tells you to neglect",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "dynamics"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Friction",
+          "tier": 0,
+          "aliases": [
+            "frictionless",
+            "no friction",
+            "friction force",
+            "smooth surface"
+          ]
+        },
+        {
+          "name": "Air resistance",
+          "tier": 0,
+          "aliases": [
+            "air drag",
+            "drag",
+            "wind resistance",
+            "aerodynamic drag",
+            "air friction"
+          ]
+        },
+        {
+          "name": "Weight of the members",
+          "tier": 0,
+          "aliases": [
+            "self-weight",
+            "member weight",
+            "weightless members",
+            "weight of the beam",
+            "weight",
+            "massless members",
+            "dead weight",
+            "gravity",
+            "neglect gravity"
+          ]
+        },
+        {
+          "name": "Mass of the pulley",
+          "tier": 0,
+          "aliases": [
+            "massless pulley",
+            "pulley mass",
+            "pulley weight",
+            "weightless pulley"
+          ]
+        },
+        {
+          "name": "Mass of the rope",
+          "tier": 1,
+          "aliases": [
+            "massless rope",
+            "rope mass",
+            "cable weight",
+            "weight of the cable",
+            "massless string",
+            "string mass",
+            "massless cable",
+            "rope weight",
+            "mass of the cable",
+            "cable mass"
+          ]
+        },
+        {
+          "name": "Pulley friction",
+          "tier": 1,
+          "aliases": [
+            "frictionless pulley",
+            "pulley bearing friction"
+          ]
+        },
+        {
+          "name": "Friction at the pins",
+          "tier": 1,
+          "aliases": [
+            "frictionless pins",
+            "pin friction",
+            "smooth pins",
+            "frictionless hinges",
+            "hinge friction"
+          ]
+        },
+        {
+          "name": "Rope stretch",
+          "tier": 1,
+          "aliases": [
+            "inextensible rope",
+            "inextensible cable",
+            "cable stretch",
+            "string stretch",
+            "inextensible string",
+            "rope elongation"
+          ]
+        },
+        {
+          "name": "Deformation",
+          "tier": 1,
+          "aliases": [
+            "rigid body",
+            "member deformation",
+            "deflection",
+            "elasticity",
+            "elastic deformation"
+          ]
+        },
+        {
+          "name": "Size of the object",
+          "tier": 1,
+          "aliases": [
+            "treat as a particle",
+            "particle",
+            "point mass",
+            "dimensions of the body",
+            "object size"
+          ]
+        },
+        {
+          "name": "Mass of the spring",
+          "tier": 1,
+          "aliases": [
+            "massless spring",
+            "spring mass",
+            "spring weight"
+          ]
+        },
+        {
+          "name": "Rolling resistance",
+          "tier": 2,
+          "aliases": [
+            "rolling friction"
+          ]
+        },
+        {
+          "name": "Rotation of the Earth",
+          "tier": 2,
+          "aliases": [
+            "Earth's rotation",
+            "Coriolis effect",
+            "Coriolis",
+            "spin of the Earth"
+          ]
+        },
+        {
+          "name": "Wind",
+          "tier": 2,
+          "aliases": [
+            "wind load",
+            "crosswind"
+          ]
+        },
+        {
+          "name": "Thickness of the member",
+          "tier": 2,
+          "aliases": [
+            "member thickness",
+            "beam depth",
+            "plate thickness",
+            "thickness"
+          ]
+        },
+        {
+          "name": "Damping",
+          "tier": 2,
+          "aliases": [
+            "no damping",
+            "undamped",
+            "damping losses"
+          ]
+        },
+        {
+          "name": "Energy lost in a collision",
+          "tier": 2,
+          "aliases": [
+            "perfectly elastic collision",
+            "elastic impact",
+            "collision energy loss",
+            "energy loss"
+          ]
+        },
+        {
+          "name": "Slipping",
+          "tier": 2,
+          "aliases": [
+            "no slip",
+            "rolls without slipping",
+            "slip"
+          ]
+        },
+        {
+          "name": "Change in gravity with height",
+          "tier": 3,
+          "aliases": [
+            "variation of gravity",
+            "constant g",
+            "gravity variation"
+          ]
+        },
+        {
+          "name": "Curvature of the Earth",
+          "tier": 3,
+          "aliases": [
+            "flat Earth",
+            "earth curvature"
+          ]
+        },
+        {
+          "name": "Thermal expansion",
+          "tier": 3,
+          "aliases": [
+            "temperature effects",
+            "temperature change",
+            "thermal effects",
+            "temperature"
+          ]
+        },
+        {
+          "name": "Rotational inertia of the wheels",
+          "tier": 3,
+          "aliases": [
+            "wheel inertia",
+            "wheel mass",
+            "mass of the wheels"
+          ]
+        },
+        {
+          "name": "Sag of the cable",
+          "tier": 3,
+          "aliases": [
+            "cable sag",
+            "rope sag",
+            "sag"
+          ]
+        },
+        {
+          "name": "Moments at the joints",
+          "tier": 3,
+          "aliases": [
+            "joint moments",
+            "joint rigidity"
+          ]
+        },
+        {
+          "name": "Vibration",
+          "tier": 3,
+          "aliases": [
+            "oscillation"
+          ]
+        },
+        {
+          "name": "Non-impulsive forces",
+          "tier": 4,
+          "aliases": [
+            "weight during impact"
+          ],
+          "note": "Over a very short impact, finite forces like weight add almost no impulse."
+        },
+        {
+          "name": "Second-order effects",
+          "tier": 4,
+          "aliases": [
+            "P-delta"
+          ]
+        },
+        {
+          "name": "Buoyancy of air",
+          "tier": 4,
+          "aliases": [
+            "air buoyancy",
+            "buoyant force of air"
+          ]
+        },
+        {
+          "name": "Bearing friction",
+          "tier": 4,
+          "aliases": [
+            "axle friction",
+            "bearing losses",
+            "journal friction"
+          ]
+        },
+        {
+          "name": "Relativistic effects",
+          "tier": 5,
+          "aliases": [
+            "relativity",
+            "special relativity",
+            "relativistic mass"
+          ]
+        },
+        {
+          "name": "Gravitational pull between the bodies",
+          "tier": 5,
+          "aliases": [
+            "mutual attraction",
+            "gravity between objects",
+            "gravitational attraction between bodies"
+          ]
+        },
+        {
+          "name": "Gyroscopic effects",
+          "tier": 5,
+          "aliases": [
+            "gyroscopic moments",
+            "precession"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-equipment-tipover-cause",
+      "topic": "statics-dynamics",
+      "text": "Name a reason a forklift, aerial lift, telehandler or excavator tips over",
+      "difficulty": "fe",
+      "fe": [
+        "statics",
+        "construction"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Overloading",
+          "tier": 0,
+          "aliases": [
+            "overload",
+            "overloaded",
+            "too heavy a load",
+            "load too heavy",
+            "exceeding capacity",
+            "over capacity",
+            "too much weight",
+            "too heavy"
+          ]
+        },
+        {
+          "name": "Soft ground",
+          "tier": 0,
+          "aliases": [
+            "soft soil",
+            "unstable ground",
+            "ground gave way",
+            "ground failure",
+            "mud",
+            "poor ground",
+            "soft ground conditions"
+          ]
+        },
+        {
+          "name": "High wind",
+          "tier": 0,
+          "aliases": [
+            "wind",
+            "wind gust",
+            "gusts",
+            "strong wind",
+            "weather",
+            "bad weather"
+          ]
+        },
+        {
+          "name": "Uneven ground",
+          "tier": 0,
+          "aliases": [
+            "sloped ground",
+            "not level",
+            "out of level",
+            "uneven surface",
+            "sloping ground",
+            "unlevel ground",
+            "slope",
+            "working on a slope"
+          ]
+        },
+        {
+          "name": "Outriggers not extended",
+          "tier": 1,
+          "aliases": [
+            "outriggers not set",
+            "outriggers retracted",
+            "outriggers",
+            "no outriggers",
+            "stabilizers not deployed",
+            "stabilizers",
+            "outriggers not fully extended"
+          ]
+        },
+        {
+          "name": "Boom extended too far",
+          "tier": 1,
+          "aliases": [
+            "booming out too far",
+            "load radius too long",
+            "extending boom too far",
+            "too far out",
+            "too much reach",
+            "overextended boom"
+          ]
+        },
+        {
+          "name": "Swinging too fast",
+          "tier": 1,
+          "aliases": [
+            "fast swing",
+            "slewing too fast",
+            "swing speed",
+            "swinging fast"
+          ]
+        },
+        {
+          "name": "Sudden stop",
+          "tier": 1,
+          "aliases": [
+            "jerky operation",
+            "abrupt stop",
+            "shock loading",
+            "sudden braking",
+            "braking hard"
+          ]
+        },
+        {
+          "name": "Side loading",
+          "tier": 1,
+          "aliases": [
+            "side pull",
+            "dragging the load",
+            "side load"
+          ]
+        },
+        {
+          "name": "Missing counterweight",
+          "tier": 1,
+          "aliases": [
+            "wrong counterweight",
+            "insufficient counterweight",
+            "counterweight",
+            "not enough counterweight"
+          ]
+        },
+        {
+          "name": "Working near an excavation edge",
+          "tier": 1,
+          "aliases": [
+            "near a trench",
+            "close to excavation",
+            "trench edge",
+            "excavation edge",
+            "edge of excavation",
+            "too close to an excavation"
+          ]
+        },
+        {
+          "name": "Traveling with the load raised",
+          "tier": 1,
+          "aliases": [
+            "driving with the boom raised",
+            "driving with the platform raised",
+            "raised load while driving",
+            "driving elevated",
+            "boom up while driving",
+            "driving with boom up",
+            "load raised",
+            "forks raised"
+          ]
+        },
+        {
+          "name": "Turning too fast",
+          "tier": 1,
+          "aliases": [
+            "sharp turn",
+            "cornering too fast",
+            "turning too sharply",
+            "turning on a slope",
+            "speeding",
+            "driving too fast",
+            "excessive speed"
+          ]
+        },
+        {
+          "name": "Operator error",
+          "tier": 1,
+          "aliases": [
+            "operator mistake",
+            "human error",
+            "untrained operator"
+          ]
+        },
+        {
+          "name": "Outrigger pad sinking",
+          "tier": 2,
+          "aliases": [
+            "outrigger punch-through",
+            "punch through",
+            "outrigger sinking",
+            "no cribbing",
+            "no outrigger pads",
+            "outrigger punching through"
+          ]
+        },
+        {
+          "name": "Hitting a pothole or drop-off",
+          "tier": 2,
+          "aliases": [
+            "pothole",
+            "curb",
+            "drop-off",
+            "driving into a hole",
+            "hole"
+          ]
+        },
+        {
+          "name": "Bypassing a safety interlock",
+          "tier": 2,
+          "aliases": [
+            "LMI bypass",
+            "bypassing LMI",
+            "disabled tilt alarm",
+            "tilt alarm",
+            "disabled safety device",
+            "load moment indicator",
+            "LMI",
+            "overriding the interlock"
+          ]
+        },
+        {
+          "name": "Void under the machine",
+          "tier": 2,
+          "aliases": [
+            "void under outrigger",
+            "buried pipe",
+            "collapsed culvert",
+            "septic tank",
+            "underground void",
+            "buried utility",
+            "vault",
+            "void"
+          ]
+        },
+        {
+          "name": "Misreading the load chart",
+          "tier": 2,
+          "aliases": [
+            "wrong load chart",
+            "misread load chart",
+            "load chart error",
+            "wrong chart",
+            "capacity chart"
+          ]
+        },
+        {
+          "name": "Underestimating the load weight",
+          "tier": 2,
+          "aliases": [
+            "wrong load weight",
+            "unknown load weight",
+            "load heavier than expected",
+            "underestimated weight"
+          ]
+        },
+        {
+          "name": "Driving across a slope",
+          "tier": 2,
+          "aliases": [
+            "side slope",
+            "sidehill",
+            "traversing a slope",
+            "crossing a slope"
+          ]
+        },
+        {
+          "name": "Overloaded work platform",
+          "tier": 2,
+          "aliases": [
+            "too many people on the platform",
+            "platform overload",
+            "overloaded platform",
+            "too many workers",
+            "overloaded basket"
+          ]
+        },
+        {
+          "name": "Off-center load",
+          "tier": 2,
+          "aliases": [
+            "load not centered on the forks",
+            "uncentered load",
+            "unbalanced load",
+            "load off center",
+            "uneven load"
+          ]
+        },
+        {
+          "name": "Loading onto a trailer",
+          "tier": 2,
+          "aliases": [
+            "trailer ramps",
+            "ramp slipped",
+            "loading ramps",
+            "off the trailer",
+            "unloading from a trailer"
+          ]
+        },
+        {
+          "name": "High center of gravity",
+          "tier": 3,
+          "aliases": [
+            "high CG",
+            "raised center of gravity",
+            "top heavy"
+          ]
+        },
+        {
+          "name": "Ground saturated by rain",
+          "tier": 3,
+          "aliases": [
+            "rain",
+            "wet ground",
+            "saturated soil",
+            "saturated ground",
+            "heavy rain"
+          ]
+        },
+        {
+          "name": "Thawing ground",
+          "tier": 3,
+          "aliases": [
+            "ground thaw",
+            "thawed ground",
+            "spring thaw",
+            "frozen ground thawing",
+            "frozen ground"
+          ]
+        },
+        {
+          "name": "Tire failure",
+          "tier": 3,
+          "aliases": [
+            "flat tire",
+            "tire blowout",
+            "underinflated tires",
+            "low tire pressure"
+          ]
+        },
+        {
+          "name": "Wind on a large panel",
+          "tier": 3,
+          "aliases": [
+            "sail area",
+            "sail effect",
+            "large wind area",
+            "wind on the load"
+          ]
+        },
+        {
+          "name": "Load snagged",
+          "tier": 3,
+          "aliases": [
+            "snagged load",
+            "hung up load",
+            "load hung up",
+            "caught load"
+          ]
+        },
+        {
+          "name": "Pulling on a stuck load",
+          "tier": 3,
+          "aliases": [
+            "freeing a stuck load",
+            "load frozen down",
+            "load stuck",
+            "pulling a stuck load free",
+            "pulling stumps"
+          ]
+        },
+        {
+          "name": "Swinging over the side",
+          "tier": 3,
+          "aliases": [
+            "over the side",
+            "side over end",
+            "swinging sideways on a slope"
+          ]
+        },
+        {
+          "name": "Load swinging",
+          "tier": 3,
+          "aliases": [
+            "load swing",
+            "swinging load",
+            "pendulum swing",
+            "suspended load swinging"
+          ]
+        },
+        {
+          "name": "Collision with another vehicle",
+          "tier": 3,
+          "aliases": [
+            "struck by a vehicle",
+            "collision",
+            "hit by a truck"
+          ]
+        },
+        {
+          "name": "Digging under its own tracks",
+          "tier": 4,
+          "aliases": [
+            "undercutting the tracks",
+            "digging under the tracks",
+            "undercutting",
+            "excavating under the machine"
+          ]
+        },
+        {
+          "name": "Tilting the mast forward",
+          "tier": 4,
+          "aliases": [
+            "mast tilt",
+            "forward tilt",
+            "tilting forward"
+          ]
+        },
+        {
+          "name": "Pushing from the platform",
+          "tier": 4,
+          "aliases": [
+            "pushing or pulling from the platform",
+            "horizontal force from platform",
+            "manual force",
+            "pulling from the basket"
+          ]
+        },
+        {
+          "name": "Hydraulic failure",
+          "tier": 4,
+          "aliases": [
+            "cylinder failure",
+            "outrigger cylinder failure",
+            "jack failure",
+            "hydraulic leak",
+            "loss of hydraulic pressure"
+          ]
+        },
+        {
+          "name": "Missing tire ballast",
+          "tier": 5,
+          "aliases": [
+            "tire ballast",
+            "no tire ballast",
+            "liquid ballast",
+            "ballast"
+          ]
+        },
+        {
+          "name": "Earthquake",
+          "tier": 5,
+          "aliases": [
+            "seismic shaking",
+            "ground shaking",
+            "seismic event"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-truck-load-securement",
+      "topic": "statics-dynamics",
+      "text": "Name a way to keep a load from sliding or shifting on a flatbed truck or trailer",
+      "difficulty": "intro",
+      "fe": [
+        "statics",
+        "construction"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Ratchet straps",
+          "tier": 0,
+          "aliases": [
+            "straps",
+            "tie-down straps",
+            "cargo straps",
+            "web straps",
+            "tie downs"
+          ]
+        },
+        {
+          "name": "Chains",
+          "tier": 0,
+          "aliases": [
+            "tie-down chains",
+            "chains and binders",
+            "transport chain"
+          ]
+        },
+        {
+          "name": "Load binders",
+          "tier": 0,
+          "aliases": [
+            "binders",
+            "ratchet binder",
+            "lever binder",
+            "boomer"
+          ]
+        },
+        {
+          "name": "Rope",
+          "tier": 0,
+          "aliases": [
+            "rope tie-downs",
+            "tie-down rope"
+          ]
+        },
+        {
+          "name": "Blocking",
+          "tier": 1,
+          "aliases": [
+            "blocks",
+            "wood blocking",
+            "blocking and bracing"
+          ]
+        },
+        {
+          "name": "Wheel chocks",
+          "tier": 1,
+          "aliases": [
+            "chocks",
+            "chock blocks"
+          ]
+        },
+        {
+          "name": "Dunnage",
+          "tier": 1,
+          "aliases": [
+            "dunnage boards",
+            "lumber dunnage"
+          ]
+        },
+        {
+          "name": "Bracing",
+          "tier": 1,
+          "aliases": [
+            "braces"
+          ]
+        },
+        {
+          "name": "Headache rack",
+          "tier": 1,
+          "aliases": [
+            "bulkhead",
+            "headboard",
+            "front-end structure",
+            "header board",
+            "cab guard"
+          ]
+        },
+        {
+          "name": "Edge protectors",
+          "tier": 1,
+          "aliases": [
+            "corner protectors",
+            "edge guards",
+            "corner guards",
+            "edge protection"
+          ]
+        },
+        {
+          "name": "Stakes and stake pockets",
+          "tier": 1,
+          "aliases": [
+            "stakes",
+            "side stakes",
+            "stake pockets",
+            "side posts",
+            "posts"
+          ]
+        },
+        {
+          "name": "Cargo net",
+          "tier": 1,
+          "aliases": [
+            "netting",
+            "nets"
+          ]
+        },
+        {
+          "name": "Bungee cords",
+          "tier": 1,
+          "aliases": [
+            "bungee"
+          ]
+        },
+        {
+          "name": "Friction mats",
+          "tier": 2,
+          "aliases": [
+            "anti-slip mats",
+            "anti-skid mats",
+            "rubber mats"
+          ]
+        },
+        {
+          "name": "Steel banding",
+          "tier": 2,
+          "aliases": [
+            "banding",
+            "strapping",
+            "steel strapping",
+            "bands"
+          ]
+        },
+        {
+          "name": "Stretch wrap",
+          "tier": 2,
+          "aliases": [
+            "shrink wrap",
+            "plastic wrap"
+          ]
+        },
+        {
+          "name": "Wire rope",
+          "tier": 2,
+          "aliases": [
+            "cable tie-down",
+            "cable",
+            "steel cable"
+          ]
+        },
+        {
+          "name": "Load bars",
+          "tier": 2,
+          "aliases": [
+            "cargo bars",
+            "load locks",
+            "shoring bars"
+          ]
+        },
+        {
+          "name": "Winch straps",
+          "tier": 2,
+          "aliases": [
+            "winches",
+            "flatbed winch"
+          ]
+        },
+        {
+          "name": "Spreading the weight evenly",
+          "tier": 2,
+          "aliases": [
+            "balanced load",
+            "center the load",
+            "load placement",
+            "weight distribution",
+            "even weight distribution",
+            "low center of gravity"
+          ]
+        },
+        {
+          "name": "Side rails",
+          "tier": 2,
+          "aliases": [
+            "sideboards",
+            "side kit",
+            "rails"
+          ]
+        },
+        {
+          "name": "Lowering the bucket or blade",
+          "tier": 3,
+          "aliases": [
+            "lower the attachments",
+            "bucket down",
+            "lower the blade",
+            "lower the boom",
+            "attachments lowered",
+            "bucket on the deck"
+          ]
+        },
+        {
+          "name": "Dunnage bags",
+          "tier": 3,
+          "aliases": [
+            "air bags",
+            "inflatable dunnage",
+            "airbag dunnage"
+          ]
+        },
+        {
+          "name": "Rechecking straps on the road",
+          "tier": 3,
+          "aliases": [
+            "retighten straps",
+            "check straps",
+            "recheck tie-downs",
+            "retightening"
+          ]
+        },
+        {
+          "name": "Rub rail tie points",
+          "tier": 3,
+          "aliases": [
+            "rub rail"
+          ]
+        },
+        {
+          "name": "Twist locks",
+          "tier": 3,
+          "aliases": [
+            "container locks"
+          ]
+        },
+        {
+          "name": "Pipe chocks",
+          "tier": 3,
+          "aliases": [
+            "pipe stakes",
+            "pipe wedges",
+            "wedges"
+          ]
+        },
+        {
+          "name": "Coil racks",
+          "tier": 4,
+          "aliases": [
+            "coil cradle"
+          ]
+        },
+        {
+          "name": "Locking the articulation joint",
+          "tier": 4,
+          "aliases": [
+            "articulation lock",
+            "articulation joint lock",
+            "steering lock"
+          ]
+        },
+        {
+          "name": "Direct tie-downs",
+          "tier": 4,
+          "aliases": [
+            "tied to the cargo"
+          ]
+        },
+        {
+          "name": "Indirect tie-downs",
+          "tier": 4,
+          "aliases": [
+            "tie over",
+            "over the top"
+          ]
+        },
+        {
+          "name": "Minimum number of tie-downs",
+          "tier": 5,
+          "aliases": [
+            "tiedown count",
+            "number of tie-downs",
+            "tiedown rule"
+          ],
+          "note": "49 CFR 393.110: an article over 10 ft needs two tie-downs for the first 10 ft plus one per extra 10 ft or part of it."
+        },
+        {
+          "name": "Aggregate working load limit",
+          "tier": 5,
+          "aliases": [
+            "aggregate WLL",
+            "working load limit",
+            "WLL",
+            "half the cargo weight"
+          ],
+          "note": "49 CFR 393.106(d): the tie-downs' combined working load limit must be at least half the cargo's weight."
+        },
+        {
+          "name": "Grade 70 transport chain",
+          "tier": 5,
+          "aliases": [
+            "G70 chain",
+            "grade 70 chain",
+            "G70",
+            "yellow chain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sta-speed-braking-design-value",
+      "topic": "statics-dynamics",
+      "text": "Name a road or traffic design value worked out from speed, braking or friction",
+      "difficulty": "fe",
+      "fe": [
+        "dynamics",
+        "transportation"
+      ],
+      "addedOn": "2026-12-21",
+      "answers": [
+        {
+          "name": "Stopping sight distance",
+          "tier": 0,
+          "aliases": [
+            "SSD",
+            "stopping distance",
+            "stopping sight"
+          ]
+        },
+        {
+          "name": "Braking distance",
+          "tier": 0,
+          "aliases": [
+            "brake distance"
+          ]
+        },
+        {
+          "name": "Superelevation",
+          "tier": 0,
+          "aliases": [
+            "banking",
+            "superelevation rate",
+            "bank angle",
+            "e"
+          ]
+        },
+        {
+          "name": "Minimum curve radius",
+          "tier": 0,
+          "aliases": [
+            "curve radius",
+            "minimum radius",
+            "radius of curve",
+            "horizontal curve radius"
+          ]
+        },
+        {
+          "name": "Yellow change interval",
+          "tier": 0,
+          "aliases": [
+            "yellow interval",
+            "yellow time",
+            "amber time",
+            "yellow light time",
+            "yellow light duration",
+            "yellow light",
+            "amber"
+          ]
+        },
+        {
+          "name": "Side friction factor",
+          "tier": 1,
+          "aliases": [
+            "side friction",
+            "friction factor",
+            "f",
+            "lateral friction"
+          ]
+        },
+        {
+          "name": "Perception-reaction distance",
+          "tier": 1,
+          "aliases": [
+            "reaction distance",
+            "brake reaction distance",
+            "PRT distance"
+          ]
+        },
+        {
+          "name": "All-red interval",
+          "tier": 1,
+          "aliases": [
+            "all red",
+            "red clearance interval",
+            "all-red clearance",
+            "red clearance"
+          ]
+        },
+        {
+          "name": "Crest vertical curve length",
+          "tier": 1,
+          "aliases": [
+            "crest curve",
+            "crest curve length",
+            "vertical curve length",
+            "length of vertical curve"
+          ]
+        },
+        {
+          "name": "Sag vertical curve length",
+          "tier": 1,
+          "aliases": [
+            "sag curve",
+            "sag curve length",
+            "headlight sight distance"
+          ]
+        },
+        {
+          "name": "Passing sight distance",
+          "tier": 1,
+          "aliases": [
+            "PSD",
+            "passing distance"
+          ]
+        },
+        {
+          "name": "Runaway truck ramp length",
+          "tier": 1,
+          "aliases": [
+            "truck escape ramp",
+            "escape ramp",
+            "runaway ramp",
+            "arrester bed length",
+            "arrester bed"
+          ]
+        },
+        {
+          "name": "Deceleration lane length",
+          "tier": 1,
+          "aliases": [
+            "decel lane",
+            "deceleration lane",
+            "decel lane length"
+          ]
+        },
+        {
+          "name": "Acceleration lane length",
+          "tier": 1,
+          "aliases": [
+            "accel lane",
+            "acceleration lane",
+            "merge lane length",
+            "merge lane"
+          ]
+        },
+        {
+          "name": "Intersection sight distance",
+          "tier": 2,
+          "aliases": [
+            "ISD",
+            "sight triangle"
+          ]
+        },
+        {
+          "name": "Decision sight distance",
+          "tier": 2,
+          "aliases": [
+            "DSD"
+          ]
+        },
+        {
+          "name": "Railroad crossing sight distance",
+          "tier": 2,
+          "aliases": [
+            "grade crossing sight distance",
+            "rail crossing sight distance"
+          ]
+        },
+        {
+          "name": "Dilemma zone",
+          "tier": 2,
+          "aliases": [
+            "type I dilemma zone",
+            "indecision zone",
+            "option zone"
+          ]
+        },
+        {
+          "name": "Pavement skid resistance",
+          "tier": 2,
+          "aliases": [
+            "skid resistance",
+            "skid number",
+            "friction number",
+            "pavement friction"
+          ]
+        },
+        {
+          "name": "Work zone taper length",
+          "tier": 2,
+          "aliases": [
+            "taper length",
+            "merging taper",
+            "taper",
+            "lane closure taper"
+          ]
+        },
+        {
+          "name": "Pedestrian clearance interval",
+          "tier": 2,
+          "aliases": [
+            "flashing don't walk",
+            "ped clearance",
+            "pedestrian clearance time"
+          ]
+        },
+        {
+          "name": "Clear zone width",
+          "tier": 3,
+          "aliases": [
+            "clear zone"
+          ]
+        },
+        {
+          "name": "Crash cushion capacity",
+          "tier": 3,
+          "aliases": [
+            "crash cushion",
+            "attenuator",
+            "impact attenuator size"
+          ]
+        },
+        {
+          "name": "Curve advisory speed",
+          "tier": 3,
+          "aliases": [
+            "advisory speed",
+            "ball bank",
+            "ball-bank indicator",
+            "advisory speed plaque"
+          ]
+        },
+        {
+          "name": "Turn lane length",
+          "tier": 3,
+          "aliases": [
+            "left-turn lane length",
+            "turn bay length",
+            "turn lane"
+          ]
+        },
+        {
+          "name": "Superelevation runoff length",
+          "tier": 3,
+          "aliases": [
+            "runoff length",
+            "superelevation transition",
+            "superelevation runoff"
+          ]
+        },
+        {
+          "name": "Critical length of grade",
+          "tier": 4,
+          "aliases": [
+            "climbing lane",
+            "truck climbing lane",
+            "critical grade length"
+          ]
+        },
+        {
+          "name": "Spiral curve length",
+          "tier": 4,
+          "aliases": [
+            "spiral length",
+            "spiral transition",
+            "transition spiral",
+            "spiral curve"
+          ]
+        },
+        {
+          "name": "Tangent runout length",
+          "tier": 4,
+          "aliases": [
+            "tangent runout",
+            "runout"
+          ]
+        },
+        {
+          "name": "Barrier deflection distance",
+          "tier": 4,
+          "aliases": [
+            "working width",
+            "dynamic deflection",
+            "deflection distance"
+          ]
+        },
+        {
+          "name": "Advance detector setback",
+          "tier": 4,
+          "aliases": [
+            "advance detector location",
+            "detector setback",
+            "advance detection"
+          ]
+        },
+        {
+          "name": "Centripetal acceleration rate",
+          "tier": 5,
+          "aliases": [
+            "rate of change of centripetal acceleration",
+            "C factor",
+            "rate of change of lateral acceleration",
+            "jerk"
+          ]
+        },
+        {
+          "name": "Stopping distance on a downgrade",
+          "tier": 3,
+          "aliases": [
+            "grade correction",
+            "downgrade braking distance",
+            "braking on a grade",
+            "effect of grade on stopping"
+          ]
+        }
+      ]
     }
   ]
 }

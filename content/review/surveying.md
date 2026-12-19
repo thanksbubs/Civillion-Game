@@ -142,3 +142,20 @@ Reviewed 6 draft prompts: 6 kept, 0 cut, 1 reworded. 1 answer cut, 3 retiers, 1 
 - sur-survey-job-role: fixed alias casing "bLM cadastral surveyor" to "blm cadastral surveyor". It overlaps eth-firm-job-title on a few titles (party chief, survey technician, CAD technician, GIS analyst), but most of the list is surveying-specific.
 - sur-surveys-disagree-reason, "Earth curvature": cut. On a property-sized survey, curvature is negligible and is not a realistic reason two surveys disagree (grid vs ground covers the real projection effect). It shares some terms with sur-errors and sur-boundary, but the framing is different. Kept.
 - sur-boundary-research-record: no changes. Checked: ICC railroad valuation maps (early 1900s), Sanborn maps.
+
+## Review: round 6 prompts (2026-12-19)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 1 answer cut, 0 retiers, 2 answers renamed, 4 aliases cut, 1 note fixed.
+
+- sur-utility-locating, "DIRT report": cut. CGA's Damage Information Reporting Tool is real, but it reports utility strikes after the fact; it is not used to find or mark utilities. GPR array keeps T5 non-empty.
+- sur-utility-locating, "Tolerance zone": note softened to "Set by state law, commonly 18 or 24 inches either side of the marked utility". The old note said "most states", which I can't confirm state by state. 18 and 24 inches are the common values, but some states use others.
+- sur-utility-locating, "Warning tape": cut alias "caution tape" (barricade tape, not buried warning tape).
+- sur-utility-locating, "APWA color code" alias "color": kept. Cutting it changes nothing, because "color"/"colors" still score the answer through the partial match on "color code". In a locating prompt the word can only mean the color code.
+- sur-utility-locating: confirmed ASCE 38-22 (ASCE/UESI/CI 38-22 replaced CI/ASCE 38-02) and quality levels A–D.
+- sur-site-elevation-label: checked the elevation certificate items against FEMA EC Section C2 (top of bottom floor, next higher floor, LHSM for V zones, attached garage, lowest machinery, LAG, HAG). No changes.
+- sur-field-book-entry: "Page number" renamed "Page number or index" so its "index"/"table of contents" aliases fit. Cut aliases "found" and "set" on "Monuments found or set" (too generic as bare words; "found pin", "iron found" still score).
+- sur-machine-control-term: TTM/SVD/SVL confirmed as Trimble machine-control formats (terrain model, Site Vision design, Site Vision linework). No changes.
+- sur-easement-type: "Lateral support easement" renamed "Support easement" because its alias "subjacent support" (support from below) is not lateral support; both now fit. Bare "public"/"private": kept. They score through the core rule even without the explicit alias ("easement" is a prompt word), and in "Name a type of easement" they can only mean public/private easement. This is the same pattern as "prescriptive", "appurtenant" and "in gross".
+- sur-drone-survey-use: no changes.
+
+Spot check (lead reviewer, 2026-12-19): cut "Navigation servitude" from sur-easement-type (a federal power over navigable waters, not an easement) and "Utility conflict matrix" from sur-utility-locating (a design deliverable, not a way to find or mark utilities). Retiered "Floating easement" and "Support easement" 4→5 to keep tier 5 filled (both are rarely met outside title work).

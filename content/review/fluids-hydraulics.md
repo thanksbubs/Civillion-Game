@@ -186,3 +186,17 @@ Facts checked: Toms 1948 polymer drag reduction (Wikipedia, Toms effect); Giffar
 - flu-reduce-head-loss: kept.
 - flu-nozzle-jet-uses: kept.
 - Coordinator note: the codes-standards twin (cod-pipe-acceptance-test) is also cut; the question is still largely covered by cm-water-sewer-pipe-install-step (testing and disinfection steps), so neither version ships.
+
+## Review: round 6 prompts (2026-12-19)
+Skeptical-PE pass on the 6 round-6 draft prompts in content/drafts/fluids-hydraulics.json. Checks after edits: `content:drafts check --topic fluids-hydraulics` 0 errors, `content:sweep` 0 flagged.
+
+Counts: 6 prompts reviewed, 6 kept, 0 cut, 0 reworded; 1 answer cut; 3 aliases cut; 0 retiers.
+
+- flu-water-main-leak-finding: kept, no changes.
+- flu-fire-hydrant-parts: kept. Cut alias "curb box" on Valve box (a curb box serves a customer service-line curb stop, not the hydrant valve).
+- flu-navigation-lock-parts: kept. Cut alias "lock" on Lock chamber (the prompt's own word).
+- flu-water-tower-parts: kept. Cut alias "container" on Tank (generic).
+- flu-pipe-corrosion-coatings: kept. Coatings checked against water/sewer use: cement-mortar lining (AWWA C104/C205), polyethylene encasement (C105), liquid epoxy and coal-tar epoxy (C210), FBE (C213), tape (C209/C214), heat-shrink sleeves (C216), petrolatum/wax tape (C217), polyurethane (C222), mortar coating (C205), coal tar enamel (C203), extruded polyolefin/3LPE (C215), asphaltic shop coat on ductile iron, arc-sprayed zinc on ductile iron, ceramic epoxy and glass lining for ductile-iron sewer pipe, PVC/HDPE embedded liners for concrete sewer pipe, calcium aluminate mortar for sewer H2S attack.
+  - Cut Three-layer polypropylene (a high-temperature oil and gas pipeline coating; no confirmed water or sewer use).
+  - Kept Rubber lining (used on seawater intake and desalination piping) and Concrete encasement (concrete/mortar keeps steel passive); flagged as the least certain of the kept answers.
+- flu-construction-pumped-fluids: kept, no changes.

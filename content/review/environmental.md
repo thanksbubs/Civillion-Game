@@ -154,3 +154,13 @@ Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 1 answer cut, 3 retiers, 6 
 - env-methane-source, "Human flatulence" alias "people": cut (vague).
 - env-contaminant-fate-transport: no changes. It shares about 8 groundwater terms with hyd-groundwater-wells (seepage velocity, retardation factor and others), well under the near-duplicate line and framed around contaminants.
 - Overlap check: env-tap-water-tastes-off vs env-water-quality-parameter and env-boil-water-advisory-reason, env-treatment-plant-worker-hazard vs job-jobsite-hazard, and env-methane-source vs env-pollution-source and env-greenhouse-gas-climate-term. Each shares some answers but asks a different question. None feels like a repeat.
+
+## Review: round 6 prompts (2026-12-19)
+
+Reviewed 6 draft prompts: 6 kept, 0 cut, 0 reworded. 0 answers cut, 0 retiers, 1 answer added (split out), 6 aliases moved or cut.
+
+- env-construction-dust-control, "Polymer dust palliative": moved the generic aliases "dust suppressant", "chemical dust suppressant", "dust palliative" and "palliative" off it (they name the whole class, which also covers calcium chloride, lignin sulfonate and brine, not polymers in particular) to a new answer "Chemical dust suppressant" (T2; also "chemical palliative").
+- env-wwtp-permit-exceedance, "Whole effluent toxicity failure": cut alias "wet". Bare "wet" reads as wet weather, which would have scored a T4 for the T0 "Heavy rain" idea. "wet test" and "whole effluent toxicity" still score.
+- env-construction-wildlife-protection, "Turbidity curtain": cut alias "floating boom" (an oil-spill containment boom is a different device).
+- Checked and kept: low-alkalinity note (nitrification consumes alkalinity), trichloramine note (indoor pool air), cross bore note, activated sludge diffusion, iron sponge (H2S removal from digester gas), bipolar ionization (marketed and used for odor control at plants), P-trap (keeps sewer gas out of a building), pigging (removes slime layer that makes sulfide).
+- env-sewer-odor-control, env-indoor-air-quality, env-sewer-overflow-cause: no changes.

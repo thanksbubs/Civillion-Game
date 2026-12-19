@@ -150,3 +150,13 @@ Prompts reviewed: 6. Kept: 6 (0 reworded). Cut: 0. Answers cut: 11 (1 split into
 - mom-steel-overload-sign: alias cuts "deflection" (Permanent sag: elastic deflection is not a sign of overload); "peeling paint" (usually just coating failure); "prying" (Separated end plate: prying is a mechanism, not a visible sign). Retiers: Flaking mill scale T1 → T3 (an inspector's tell, not a first answer); Cracked or flaking paint T1 → T2.
 - mom-load-rating-label: no changes. Checked IBC live-load posting, USCG boat capacity plate, CSC plate, RCP D-load class marking.
 - mom-deeper-where-moment-biggest: cut Gerber beam (it puts hinges near the inflection points; it is not made deeper where the moment peaks). Alias cut "shear cap" (Thickened slab at columns: a shear cap is for punching shear). Aliases "Parker truss" and "camelback truss" moved off Bowstring truss into their own answer (a different truss type, also deepest at midspan), T4.
+
+## Review: round 6 prompts (2026-12-19)
+Prompts reviewed: 6. Kept: 6 (0 reworded). Cut: 0. Answers cut: 3. Answers added: 1. Retiers: 0. Aliases cut: 4. Notes fixed: 1.
+
+- mom-bearing-contact-stress-check: cut aliases "disc bearing", "disk bearing" on Pot bearing (a disc bearing is a different bridge bearing type, with a polyether urethane disc); cut alias "contact stress" on Hertz contact (the prompt's own words).
+- mom-dimensionless-quantity: no changes.
+- mom-mill-cert-item: cut alias "killed steel" on Grain size (deoxidation practice, not grain size). Added Vanadium (T3, alias V): routinely reported on A992/A572 certs and missing.
+- mom-lab-experiment: no changes.
+- mom-fracture-surface-feature: Tire tracks note reworded (the marks are dents from a particle pressed repeatedly between mating fatigue fracture faces).
+- mom-composite-member-transformed: cut Reinforced concrete pipe (designed by D-load or direct design, not a transformed section), Steel-laminated elastomeric bearing (designed by shape factor and shear strain, the laminates do not share load in a transformed section), Steel-jacketed column (a confinement retrofit, analyzed with confinement models). 24 answers left (validator warns below the 25 target; above the 15 minimum).
